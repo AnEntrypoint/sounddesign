@@ -1,0 +1,175 @@
+{
+ "slug": "hi-hats-and-noise",
+ "title": "Hi-hats and noise",
+ "section": "drums",
+ "summary": "Short bright noise or metal that carries the time between the kicks. Closed hats mark the sixteenths, the open hat marks the offbeat.",
+ "choose": "White noise is right for techno, psytrance and electro. For jazzier or live breaks use recorded hats, with open and closed ones from the same instrument. For pings with a pitch use synth-percussion.",
+ "why": "Above about 6 kHz the ear hears time much better than pitch. Length and level then make the groove, tone is secondary. Two hits that are exactly equal are recognised at once, so small random changes matter more here than anywhere else in the kit.",
+ "steps": [
+  "Take white noise, or noise mixed with a few inharmonic high partials for metal.",
+  "High-pass at 6 to 9 kHz with 12 to 24 dB per octave. A small resonance of 10 to 25 % at the cutoff gives it a tone.",
+  "Closed: attack 0, decay 20 to 60 ms, sustain 0. Open: decay 150 to 350 ms, on the offbeat eighth.",
+  "Let the closed hat cut off the open one.",
+  "Vary per hit: start point of the noise, cutoff by 1 to 3 semitones, level by 1 to 3 dB, pan by 5 to 15 %.",
+  "Accent by strength: loudest on the offbeat, quiet between.",
+  "Shorten hats under a dense lead, open them in calm parts.",
+  "Low cut on everything, and a gentle cut above 14 kHz if it hisses."
+ ],
+ "settings": [
+  {
+   "name": "High-pass",
+   "sweet": "6 to 9 kHz",
+   "range": "2 to 12 kHz",
+   "below": "sounds like a snare",
+   "above": "only air, lost on small speakers",
+   "moves": "lower for old-school",
+   "basis": "estimate"
+  },
+  {
+   "name": "Closed decay",
+   "sweet": "20 to 60 ms",
+   "range": "5 to 120 ms",
+   "below": "tick",
+   "above": "blurs the sixteenths",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Open decay",
+   "sweet": "150 to 350 ms",
+   "range": "100 to 800 ms",
+   "below": "reads as closed",
+   "above": "covers the next beat",
+   "moves": "end before or on the next kick",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random step on tone and pan",
+   "sweet": "a new value each 1/16",
+   "range": "1/32 to 1/4",
+   "below": "no harm at this end",
+   "above": "large jumps read as another drum",
+   "moves": "depth 5 to 20 % of the range",
+   "basis": "once"
+  },
+  {
+   "name": "Level spread",
+   "sweet": "1 to 3 dB between equal hits, 4 to 8 dB for accents",
+   "range": "0 to 12 dB",
+   "below": "machine like",
+   "above": "holes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pan spread",
+   "sweet": "5 to 15 %",
+   "range": "0 to 40 %",
+   "below": "flat",
+   "above": "time wobbles between the ears",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Likeness of neighbouring hits",
+   "sweet": "below 0.95 correlation",
+   "range": "no more than 0.95",
+   "below": "no harm at this end",
+   "above": "a copied sample is heard",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Level against the kick",
+   "sweet": "-14 to -8 dB peak",
+   "range": "-24 to -5 dB",
+   "below": "no drive",
+   "above": "tires the ear",
+   "moves": "style",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You nod with only the hats playing.",
+  "Open and closed sound like one instrument in two positions.",
+  "After a minute the ear is not tired, and no hit stands out as a repeat."
+ ],
+ "faults": [
+  {
+   "hear": "Machine gun",
+   "cause": "Same sample each time, or noise that restarts at one point",
+   "fix": "Random start point, small changes of tone and pan"
+  },
+  {
+   "hear": "A repeating swish",
+   "cause": "A noise loop read round and round",
+   "fix": "Random start and random length of the stretches"
+  },
+  {
+   "hear": "Two hats that do not belong together",
+   "cause": "Open and closed come from different instruments",
+   "fix": "Take both from one source and change only the decay"
+  },
+  {
+   "hear": "Harsh",
+   "cause": "Peak at 6 to 9 kHz too strong, or no level spread",
+   "fix": "Cut 2 to 4 dB there, lower the quiet hits more"
+  },
+  {
+   "hear": "Drums double when sent to an effect bus",
+   "cause": "The bus passes the dry hit too",
+   "fix": "Block the dry signal on the bus while the effect is not firing"
+  },
+  {
+   "hear": "Swing is lost under leads",
+   "cause": "Hats and lead share the same band",
+   "fix": "Shorten the hats or duck them 1 to 2 dB from the lead"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Pattern from one held note",
+   "change": "Loop a step envelope over noise and give tone and pan a new random value on every sixteenth. One held key plays a living hat line."
+  },
+  {
+   "name": "Metal hat",
+   "change": "4 to 6 square or sine tones with unrelated ratios between 2 and 9 kHz through a high-pass, with noise 6 dB lower."
+  },
+  {
+   "name": "One-player hats",
+   "change": "Closed and open strokes from the same recorded hat, only an EQ on them."
+  },
+  {
+   "name": "Falling hat for the end of a bar",
+   "change": "Decay grows from 40 to 200 ms over four hits."
+  },
+  {
+   "name": "Hat as trigger",
+   "change": "Even the first tick of a hat is enough to start a self-feeding delay, see feedback-sound-design."
+  }
+ ],
+ "notes": [
+  "In our own drums the closed hat has a short fixed metal part and beside it a noise loop that starts anywhere. That keeps the attack steady and the rest alive.",
+  "White noise on the offbeat, percussive envelope and nothing else is a complete techno hat.",
+  "The kick may be exact on every hit. The hats may not."
+ ],
+ "related": [
+  "noise-as-a-source",
+  "percussion-loops",
+  "random-per-note",
+  "synth-percussion",
+  "velocity-and-ghost-notes",
+  "psytrance-grid"
+ ],
+ "terms": [
+  "hihat",
+  "hh",
+  "open hat",
+  "closed hat",
+  "ride",
+  "shaker",
+  "white noise hat",
+  "cymbal",
+  "offbeat hat"
+ ]
+}

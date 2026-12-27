@@ -1,0 +1,156 @@
+{
+ "slug": "kick-processing",
+ "title": "Kick processing",
+ "section": "drums",
+ "summary": "What to do with a kick after it is made or chosen: reshape it in time, level, drive, EQ and room, in the order that does least harm.",
+ "choose": "Use it on samples you cannot rebuild and for the last 10 % of your own kicks. If a kick needs more than about three corrections, build a new one with kick-synthesis or choose another sample.",
+ "why": "A kick passes each frequency at one moment only. A level curve therefore corrects tone without turning phase. An EQ rings and shifts the low wave, and that undoes the fit with the bass.",
+ "steps": [
+  "Compare the sample with a kick you trust, both on a scope and at equal loudness. Write down what is wrong: front, boom, tail or pitch.",
+  "Draw a volume curve with several stages: full front, a dip exactly where the boom is loudest, then the tail.",
+  "Add a pitch envelope of a few milliseconds if the front lacks snap.",
+  "If the wave leans to one side, push it back with bias before any limiter.",
+  "Drive lightly, 1 to 4 dB, only if the kick disappears on small speakers. Shorten the tail again afterwards, since drive lifts it.",
+  "EQ last: broad moves of 1 to 3 dB. No low cut on the fundamental.",
+  "Put any reverb on a copy, not on the kick itself. Print the dry and the roomy kick as two samples.",
+  "Print the finished kick to one sample with its tail faded right out, and keep the muted source."
+ ],
+ "settings": [
+  {
+   "name": "Dip in time where it booms",
+   "sweet": "4 to 8 dB for 20 to 60 ms",
+   "range": "2 to 15 dB",
+   "below": "boom stays",
+   "above": "a hole",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive or soft clip",
+   "sweet": "1 to 4 dB",
+   "range": "0 to 12 dB, more in techno",
+   "below": "no harm at this end",
+   "above": "long tail, buzz on the root",
+   "moves": "style",
+   "basis": "estimate"
+  },
+  {
+   "name": "EQ moves",
+   "sweet": "1 to 3 dB, wide",
+   "range": "up to 6 dB",
+   "below": "no harm at this end",
+   "above": "ringing, shifted low wave",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "none",
+   "range": "up to 25 Hz, 12 dB per octave",
+   "below": "no harm at this end",
+   "above": "weight and phase change",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor on a kick",
+   "sweet": "none, or 2 to 4 dB on a recorded front",
+   "range": "0 to 6 dB",
+   "below": "no harm at this end",
+   "above": "tail swells",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Room copy",
+   "sweet": "-18 to -10 dB under the dry kick, 0.4 to 1.2 s",
+   "range": "-30 to -6 dB",
+   "below": "not heard",
+   "above": "the beat blurs",
+   "moves": "slower and darker styles take more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak level in the mix",
+   "sweet": "-12 to -8 dBFS while you build, loudest single part",
+   "range": "-14 to -6 dBFS",
+   "below": "rest gets too loud",
+   "above": "no headroom",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With all processing bypassed at equal loudness the kick is worse, not only quieter.",
+  "The low wave still lines up with the bass afterwards.",
+  "Peak level of the kick is lower or equal, though it feels harder."
+ ],
+ "faults": [
+  {
+   "hear": "Loud but not hard",
+   "cause": "Limiter flattened the front",
+   "fix": "Lower the input, make the dip in time first"
+  },
+  {
+   "hear": "Buzz on the tail",
+   "cause": "Drive on the whole kick",
+   "fix": "Drive a copy with the tail cut off, or only the click"
+  },
+  {
+   "hear": "Bass and kick fight after EQ",
+   "cause": "The EQ turned the phase of the low wave",
+   "fix": "Remove it, correct in the level curve"
+  },
+  {
+   "hear": "Limiter works on one side only",
+   "cause": "Wave is lopsided",
+   "fix": "Bias until both peaks match, then limit"
+  },
+  {
+   "hear": "Reverb makes the low end muddy",
+   "cause": "Room on the kick itself",
+   "fix": "Copy with a low cut of 80 to 150 Hz, or one that is cut short before the next beat"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Kicks spread over a keyboard",
+   "change": "Load finished bass notes in the low octaves and many finished kicks in the high ones of one sampler. One line plays both, and moving the kick note up or down auditions kicks inside the groove."
+  },
+  {
+   "name": "Two outputs from one player",
+   "change": "Put kicks hard left and basses hard right in the files, so that a stereo player gives two separate channels. If both are already balanced in the samples, one channel is enough."
+  },
+  {
+   "name": "Kick with reverb as a break hit",
+   "change": "Print the kick with a long reverb and keep it for the first beat of a break."
+  },
+  {
+   "name": "Rebuilt instead of repaired",
+   "change": "Trace the sample as sine plus front. All corrections then become curve points."
+  }
+ ],
+ "notes": [
+  "Synth, drive, distortion and EQ all off is a complete kick in minimal styles. Nothing here is a duty.",
+  "Percussion, room and pad belong on other channels than the kick. Decide the routing before you play, so that a wash can be muted without touching the beat.",
+  "Reference values: a kick peaking at -12 dB and a bass at -13 dB summed to -8 dB when their low waves met. The same pair fitted well stays at -12 dB."
+ ],
+ "related": [
+  "kick-synthesis",
+  "kick-click-and-punch",
+  "kick-tail-and-tuning",
+  "kick-and-bass-fit",
+  "eq-and-masking",
+  "saturation-and-clipping",
+  "levels-and-loudness"
+ ],
+ "terms": [
+  "fix a kick",
+  "boomy kick",
+  "kick eq",
+  "kick compression",
+  "kick reverb",
+  "kick sample",
+  "fish shape"
+ ]
+}

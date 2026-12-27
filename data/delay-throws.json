@@ -1,0 +1,218 @@
+{
+ "slug": "delay-throws",
+ "title": "Delay and throws",
+ "section": "mix",
+ "summary": "Echo as rhythm, as a tail for sparse notes, and as an instrument that is thrown in for single hits.",
+ "choose": "Prefer echo to reverb for fast acid lines, squelches and leads: it leaves gaps between the repeats and keeps the note clear. For distance and glue take reverb-choices. For echoes that feed themselves until they sing see feedback-sound-design.",
+ "why": "An echo repeats the attack, so the rhythm stays readable. A dotted eighth against straight sixteenths falls between the notes and makes a second line. If the repeats lose their lows and highs each time, they step back and leave the middle of the mix free.",
+ "steps": [
+  "Set the echo on a send, 100 % wet. Dry notes stay untouched.",
+  "Time: dotted 1/8, both sides linked, ping-pong.",
+  "Feedback 35 to 55 % for a line, 60 to 80 % for one-shots with space around them.",
+  "Low cut 250 to 500 Hz and high cut 4 to 8 kHz inside the loop.",
+  "Leave the send closed. Open it for the last note of a phrase, close it before the next.",
+  "Print the return on its own track. Cut it, fade it, reverse it.",
+  "Duck the return by 3 to 6 dB from the dry sound if the line is dense.",
+  "With random patches: print the dry sound first, cut it, then add the echo to the cuts."
+ ],
+ "settings": [
+  {
+   "name": "Time for leads and acid",
+   "sweet": "dotted 1/8",
+   "range": "1/16 to 1/2",
+   "below": "slap, comb tone",
+   "above": "loses the rhythm",
+   "moves": "tempo",
+   "basis": "several"
+  },
+  {
+   "name": "Free time as a tone",
+   "sweet": "65 ms",
+   "range": "1 to 120 ms",
+   "below": "flanging and comb tones",
+   "above": "separate echoes",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Feedback for a steady line",
+   "sweet": "35 to 55 %",
+   "range": "10 to 75 %",
+   "below": "one echo",
+   "above": "wash",
+   "moves": "density",
+   "basis": "estimate"
+  },
+  {
+   "name": "Feedback for a throw or last word",
+   "sweet": "75 to 95 %",
+   "range": "50 to 99 %",
+   "below": "gone too soon",
+   "above": "self-oscillation above 100 %",
+   "moves": "limiter behind it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix as an insert on the line",
+   "sweet": "anywhere up to about 50 %",
+   "range": "0 to 70 %",
+   "below": "dry",
+   "above": "echo leads over the note",
+   "moves": "background lines may go over 50 %",
+   "basis": "several"
+  },
+  {
+   "name": "Low cut in the loop",
+   "sweet": "250 to 500 Hz",
+   "range": "70 Hz to 1 kHz",
+   "below": "fights the bass",
+   "above": "telephone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Thinning low cut in a dub loop",
+   "sweet": "70 to 560 Hz, one control",
+   "range": "70 to 560 Hz",
+   "below": "mud builds up",
+   "above": "echo becomes thin quickly",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Self-hold",
+   "sweet": "feedback above 95 % only while a key or button is held",
+   "range": "up to 100 %",
+   "below": "no harm at this end",
+   "above": "runs away",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Left, centre, right on whole steps",
+   "sweet": "2, 3 and 4 sixteenths",
+   "range": "1 to 8 sixteenths",
+   "below": "flam",
+   "above": "no relation",
+   "moves": "each tap with its own level",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The rhythm of the dry part is clearer with the echo than without it.",
+  "Echoes stay behind the source, darker and lower.",
+  "The last echo has died before the next important event, or it is meant to cross it."
+ ],
+ "faults": [
+  {
+   "hear": "Low end turns to mud",
+   "cause": "Echo repeats the lows",
+   "fix": "High-pass the return, 250 Hz and up"
+  },
+  {
+   "hear": "Rhythm blurs",
+   "cause": "Dense line and long feedback",
+   "fix": "Fewer notes: let one phrase echo for a few bars, then answer it"
+  },
+  {
+   "hear": "Echo sounds distorted",
+   "cause": "Placed before the drive",
+   "fix": "Behind it"
+  },
+  {
+   "hear": "Tails cut off in the edit",
+   "cause": "Echo was printed with the source",
+   "fix": "Print dry, echo on the audio track"
+  },
+  {
+   "hear": "Echo in the way at the drop",
+   "cause": "Send left open",
+   "fix": "Automate send and feedback to zero one beat before"
+  },
+  {
+   "hear": "Click or pitch jump when the time moves",
+   "cause": "Tape-like repitching",
+   "fix": "Use it on purpose, or a mode that crossfades"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One-shot chain",
+   "change": "Synth, print, level, low cut clear of kick and bass, ping-pong with raised feedback and mix. For sparse accents around a lead."
+  },
+  {
+   "name": "Speeding echo into a pad",
+   "change": "Echo as a send with much feedback. Its rate rises in one smooth curve, pitch bends with it. Its output goes to a large reverb whose send rises, until a pad is left. Record both returns apart."
+  },
+  {
+   "name": "Whoop",
+   "change": "A sine inside an echo whose time is swept by a ramp. Everything in the loop bends."
+  },
+  {
+   "name": "Own echo for each hit",
+   "change": "Time takes a new random value whenever a hit passes a level gate, and the level of the hit pulls the time as well. Two echoes side by side with other random settings for a wider scatter."
+  },
+  {
+   "name": "Climbing repeats",
+   "change": "A pitch shifter or frequency shifter inside the loop: each repeat is a bit higher or lower. The shifter's own delay sets the shortest time, about 23 ms with a typical one."
+  },
+  {
+   "name": "Long vocal or pad throw",
+   "change": "One phrase into echo and a huge reverb, left ringing far past the bar. Print it, then reverse it, chop it, fade it. It lasts longer and is more useful at a slow tempo."
+  },
+  {
+   "name": "One chop, long space",
+   "change": "One short piece, echo mix and feedback high, about three bars of rest, then the next."
+  },
+  {
+   "name": "Band by band",
+   "change": "Send the mids of a drum into the echo, its highs into the reverb, and keep the lows dry."
+  },
+  {
+   "name": "Sideways echo",
+   "change": "Give every frequency band its own delay time without feedback. Clicks and plucks smear like glass. See glass-textures."
+  },
+  {
+   "name": "Reversed echo",
+   "change": "Chorus, then an echo that plays each repeat backwards, with feedback, then reverb. For pads and chords whose tails bend."
+  },
+  {
+   "name": "Pitch-shifting echo with shimmer",
+   "change": "Repeats that climb by an octave or fifth over a struck resonator. A bell turns into something unearthly."
+  },
+  {
+   "name": "Scattered echo",
+   "change": "Dotted 1/4 ping-pong with random offsets, behind a short clustered echo. Glitchy grain around organic plucks."
+  },
+  {
+   "name": "Dub hit",
+   "change": "Feedback just past self-hold on a snare, plus a spring. See snare-processing."
+  }
+ ],
+ "notes": [
+  "Raising the feedback for the last bar is the simplest transition there is.",
+  "An echo rate of dotted 1/8 plus a reverb on the echo only makes a large space with a clean dry sound.",
+  "With a dotted echo, place the notes sparsely. A note on each sixteenth leaves no gap for an answer.",
+  "Put the mix on a macro that ends at about 50 %."
+ ],
+ "related": [
+  "reverb-choices",
+  "feedback-sound-design",
+  "transitions",
+  "dub-chords",
+  "drum-rolls-and-fills",
+  "percussion-loops",
+  "sidechain-and-pumping"
+ ],
+ "terms": [
+  "echo",
+  "ping pong",
+  "dotted eighth",
+  "dub delay",
+  "tape echo",
+  "throw",
+  "feedback",
+  "delay send",
+  "tail"
+ ]
+}

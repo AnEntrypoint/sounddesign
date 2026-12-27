@@ -1,0 +1,164 @@
+{
+ "slug": "goa-and-soft-kicks",
+ "title": "Goa and soft kicks",
+ "section": "drums",
+ "summary": "Rounder, warmer kicks with a low click and a longer body: for goa, psydub, downtempo and deep grooves, and for old-school psytrance.",
+ "choose": "Take it when the kick should carry and not cut, below about 142 BPM or under dense leads. For modern full-on with a tight rolling bass use the harder shape in kick-synthesis. For a boom that fills the whole beat use techno-kick-and-rumble.",
+ "why": "A sweep that starts lower and falls more slowly spends more time between 80 and 250 Hz. That range is heard as warmth. The missing click leaves the top of the mix to hats and acid lines.",
+ "steps": [
+  "One sine, or a sine with a trace of triangle, phase restarted on each hit.",
+  "Start the pitch at 250 to 900 Hz. Let it fall under 120 Hz within 20 to 40 ms and reach the root after 80 to 140 ms.",
+  "Level: attack 1 to 4 ms, body round, fall over 180 to 320 ms. No dip or only a shallow one.",
+  "For the front use something soft: felt, a tom stick, a recorded bounce of a ball, or 5 ms of noise with a low-pass at 2 to 4 kHz.",
+  "Start the body 1 to 4 ms after a recorded front, so that both do not stack.",
+  "Add 1 to 3 dB of soft saturation for the second and third harmonic.",
+  "Tune the tail to the root and end it before the bass note that carries the groove.",
+  "In slow styles send a copy to a dark room, low-cut at 100 Hz."
+ ],
+ "settings": [
+  {
+   "name": "Start of the sweep",
+   "sweet": "250 to 900 Hz",
+   "range": "120 Hz to 2 kHz",
+   "below": "no beat, only a push",
+   "above": "turns into a modern hard kick",
+   "moves": "lower for dub, higher for goa",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time to the resting pitch",
+   "sweet": "80 to 140 ms",
+   "range": "50 to 220 ms",
+   "below": "tight, techno like",
+   "above": "tom or boing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tail length",
+   "sweet": "180 to 320 ms",
+   "range": "120 to 500 ms",
+   "below": "no warmth",
+   "above": "runs into the bass",
+   "moves": "tempo and bass gaps",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack of the body",
+   "sweet": "1 to 4 ms",
+   "range": "0 to 10 ms",
+   "below": "clicky",
+   "above": "sluggish",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass on the front",
+   "sweet": "2 to 5 kHz",
+   "range": "800 Hz to 10 kHz",
+   "below": "no definition",
+   "above": "hard click",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Soft saturation",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 8 dB",
+   "below": "can vanish on small speakers",
+   "above": "furry tail",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fall of an extra click sine",
+   "sweet": "24 to 48 semitones down to the body",
+   "range": "12 to 48 semitones",
+   "below": "front missing",
+   "above": "zap",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Peak of the kick over the bass",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 5 dB",
+   "below": "no pulse",
+   "above": "bass line loses its lead",
+   "moves": "dub: bass may be as loud as the kick",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "It sounds round alone and still marks the beat under a full arrangement.",
+  "No part of it hurts at high volume.",
+  "With the bass muted it is a full note, not a tick."
+ ],
+ "faults": [
+  {
+   "hear": "Vanishes in the mix",
+   "cause": "Nothing above 200 Hz",
+   "fix": "Saturate by 2 to 4 dB, or add a front around 1 to 2 kHz"
+  },
+  {
+   "hear": "Sounds like a tom",
+   "cause": "The fall is too slow or starts too low",
+   "fix": "Shorten it by a third"
+  },
+  {
+   "hear": "Needle at the start",
+   "cause": "Recorded front and sine meet",
+   "fix": "Delay the sine by 1 to 4 ms or give it an attack"
+  },
+  {
+   "hear": "Boomy in the room",
+   "cause": "Tail over 300 ms on a note the room likes",
+   "fix": "Shorten, or dip the level at 60 to 120 ms"
+  },
+  {
+   "hear": "Weak with a rolling bass",
+   "cause": "Tail covers the first bass note",
+   "fix": "Take the fundamental out of that note, or choose the hard kick"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Ball kick",
+   "change": "A recorded bounce on tiles as front, untransposed. A sine body on the root that enters a moment late. A quiet extra sine, tuned two octaves down, whose sweep of 24 to 48 semitones ends on the pitch of the body. A little of that same pitch curve on the body too. Bouncy and round."
+  },
+  {
+   "name": "Old-school front",
+   "change": "Keep your modern body and tail and swap only the front for a duller, shorter one."
+  },
+  {
+   "name": "Filter kick with undertone",
+   "change": "Self-ringing low-pass swept down, with a little oscillator and noise under it, printed to one sample. Warm and slightly dirty."
+  },
+  {
+   "name": "Dub kick",
+   "change": "Start 150 to 300 Hz, no click, tail 250 to 400 ms, drive 2 dB. The bass line is the tune, the kick only leans on it."
+  }
+ ],
+ "notes": [
+  "If the source is a stereo recording from two crossed microphones, listen to each side alone. One is drier and more direct. Copy that one to both sides instead of summing them.",
+  "Use EQ only after the timing of the layers is right. Most dullness and most needles come from timing."
+ ],
+ "related": [
+  "kick-synthesis",
+  "kick-click-and-punch",
+  "kick-tail-and-tuning",
+  "psydub-structure",
+  "dub-bass",
+  "goa-arp"
+ ],
+ "terms": [
+  "warm kick",
+  "round kick",
+  "old school kick",
+  "downtempo kick",
+  "bouncy kick",
+  "deep kick",
+  "soft kick",
+  "dub kick"
+ ]
+}

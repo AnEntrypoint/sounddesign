@@ -9,6 +9,14 @@ WHERE = {s: sec for sec, slugs in MAP['pages'].items() for s in slugs}
 MUST = ['slug', 'title', 'section', 'summary', 'choose', 'why', 'steps', 'settings', 'right', 'faults', 'related', 'terms']
 BANNED = re.compile(r'dash ?glitch|youtube|\bvideo\b.{0,20}\b(he|says)\b|transcript|patreon|https?://|\bserum\b|\bvital\b(?! (?:to|for|that|part))|phase plant|bitwig|cubase|ableton|astrix|shpongle|posford|infected mushroom|\bajja\b|\bwaio\b|timelock|electric universe|liquid soul|mad tribe|sonic species|merkaba|\bgrouch\b|vini vici|kilohearts|arturia|pigments|zebra|fabfilter|massive|u-he|surge\b|reaktor|falcon|spire\b|tristan\b', re.I)
 e = lambda s: html.escape(str(s), quote=True)
+TITLES = {}
+SLUG = re.compile(r'(?<![\w-])(' + '|'.join(sorted((s for s in WHERE if '-' in s), key=len, reverse=True)) + r')(?![\w-])')
+def t(s):
+    """Prose: a slug named in it becomes a link with the page's title."""
+    def link(m):
+        name = TITLES.get(m.group(1))
+        return f'<a href="../{WHERE[m.group(1)]}/{m.group(1)}.html">{e(name)}</a>' if name else m.group(1).replace('-', ' ')
+    return SLUG.sub(link, e(s))
 
 def load():
     pages, bad = {}, []
@@ -53,18 +61,18 @@ def shell(title, body, up, desc=''):
 </html>
 '''
 
-def listed(items, tag='ul'): return f'<{tag}>' + ''.join(f'<li>{e(i)}</li>' for i in items) + f'</{tag}>'
+def listed(items, tag='ul'): return f'<{tag}>' + ''.join(f'<li>{t(i)}</li>' for i in items) + f'</{tag}>'
 
 def page(p, pages):
-    b = [f'<p class="crumb"><a href="../index.html#{p["section"]}">{e(dict((s, t) for s, t, _ in MAP["sections"])[p["section"]])}</a></p>', f'<h1>{e(p["title"])}</h1>', f'<p class="lead">{e(p["summary"])}</p>']
-    b.append(f'<h2 id="choose">When to choose it</h2><p>{e(p["choose"])}</p>')
+    b = [f'<p class="crumb"><a href="../index.html#{p["section"]}">{e(dict((x, y) for x, y, _ in MAP["sections"])[p["section"]])}</a></p>', f'<h1>{e(p["title"])}</h1>', f'<p class="lead">{e(p["summary"])}</p>']
+    b.append(f'<h2 id="choose">When to choose it</h2><p>{t(p["choose"])}</p>')
     b.append('<h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table><thead><tr><th>Setting</th><th>Sweet spot</th><th>Furthest usable</th><th>Too low</th><th>Too high</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>')
     for s in p['settings']:
-        b.append(f'<tr><th scope="row">{e(s["name"])}</th><td class="sweet">{e(s["sweet"])}</td><td>{e(s["range"])}</td><td>{e(s["below"])}</td><td>{e(s["above"])}</td><td>{e(s.get("moves") or "")}</td><td><span class="b {s["basis"]}" title="{BASIS[s["basis"]]}">{s["basis"]}</span></td></tr>')
+        b.append(f'<tr><th scope="row">{e(s["name"])}</th><td class="sweet">{e(s["sweet"])}</td><td>{e(s["range"])}</td><td>{t(s["below"])}</td><td>{t(s["above"])}</td><td>{t(s.get("moves") or "")}</td><td><span class="b {s["basis"]}" title="{BASIS[s["basis"]]}">{s["basis"]}</span></td></tr>')
     b.append('</tbody></table></div>')
-    b.append(f'<h2 id="steps">Build it</h2>{listed(p["steps"], "ol")}<h2 id="why">Why it works</h2><p>{e(p["why"])}</p><h2 id="right">How to tell it is right</h2>{listed(p["right"])}')
-    b.append('<h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody>' + ''.join(f'<tr><td>{e(f["hear"])}</td><td>{e(f["cause"])}</td><td>{e(f["fix"])}</td></tr>' for f in p['faults']) + '</tbody></table></div>')
-    if p.get('variants'): b.append('<h2 id="variants">Variants</h2><dl>' + ''.join(f'<dt>{e(v["name"])}</dt><dd>{e(v["change"])}</dd>' for v in p['variants']) + '</dl>')
+    b.append(f'<h2 id="steps">Build it</h2>{listed(p["steps"], "ol")}<h2 id="why">Why it works</h2><p>{t(p["why"])}</p><h2 id="right">How to tell it is right</h2>{listed(p["right"])}')
+    b.append('<h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody>' + ''.join(f'<tr><td>{e(f["hear"])}</td><td>{t(f["cause"])}</td><td>{t(f["fix"])}</td></tr>' for f in p['faults']) + '</tbody></table></div>')
+    if p.get('variants'): b.append('<h2 id="variants">Variants</h2><dl>' + ''.join(f'<dt>{e(v["name"])}</dt><dd>{t(v["change"])}</dd>' for v in p['variants']) + '</dl>')
     if p.get('notes'): b.append(f'<h2 id="notes">Further notes</h2>{listed(p["notes"])}')
     rel = [r for r in p['related'] if r in pages]
     if rel: b.append('<h2 id="related">Related</h2><p class="rel">' + ' '.join(f'<a href="../{WHERE[r]}/{r}.html">{e(pages[r]["title"])}</a>' for r in rel) + '</p>')
@@ -73,6 +81,7 @@ def page(p, pages):
 
 def main():
     pages, bad = load()
+    TITLES.update({k: p['title'] for k, p in pages.items()})
     for b in bad: print('FAIL', b)
     if bad and '--draft' not in sys.argv: sys.exit(1)
     for sec in MAP['pages']:

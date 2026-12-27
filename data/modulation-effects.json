@@ -1,0 +1,198 @@
+{
+ "slug": "modulation-effects",
+ "title": "Modulation effects",
+ "section": "mix",
+ "summary": "Chorus, flanger, phaser, frequency shifter and very short moving delays: used slowly as life, frozen as a colour, and at audio rate as a sound source.",
+ "choose": "Use slow movement for pads, dull leads and organs, frozen settings for a fixed colour in front of a distortion, audio rate for grindy FM-like tones. Leave bass fundamentals and kicks dry. If two or three effects of this kind already run on a sound, remove one instead of adding another.",
+ "why": "All of them mix a sound with a changed copy of itself. Where both meet out of step, notches appear. A delay makes evenly spaced notches, heard as pitch or metal. An all-pass chain makes few and uneven ones, heard as vowels. A shifter moves each partial by the same number of hertz and breaks the harmony.",
+ "steps": [
+  "Choose the kind by the result: chorus for thickness, flanger for metal, phaser for vowel motion, shifter for unrest.",
+  "Set mix to 100 % first, find the colour with the rate at zero, then go down to 20 to 50 %.",
+  "Set the rate: 0.05 to 0.3 Hz for pads, 0 for colour, one bar to eight bars for a phrase.",
+  "Low cut the effect at 150 to 300 Hz.",
+  "Place it: in front of distortion to feed it, behind distortion for width and air.",
+  "Use feedback for bite, 20 to 60 %.",
+  "For audio rate: freeze the own LFO, set stereo offset to 0, and move the centre by an oscillator that follows the key, with smoothing 0.",
+  "Print the good moments."
+ ],
+ "settings": [
+  {
+   "name": "Rate for life",
+   "sweet": "0.05 to 0.3 Hz",
+   "range": "0 to 1 Hz",
+   "below": "no harm at this end",
+   "above": "seasick",
+   "moves": "faster for organ colours, 5 to 7 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chorus mix",
+   "sweet": "20 to 40 %",
+   "range": "0 to 70 %",
+   "below": "unheard",
+   "above": "washed out",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chorus delay time",
+   "sweet": "8 to 20 ms",
+   "range": "2 to 40 ms",
+   "below": "flanging",
+   "above": "doubling",
+   "moves": "sets the tone when the rate is 0",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phaser feedback",
+   "sweet": "20 to 50 %",
+   "range": "0 to 85 %",
+   "below": "soft",
+   "above": "whistle",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phaser at audio rate, depth",
+   "sweet": "10 to 40 %",
+   "range": "2 to 100 %",
+   "below": "plain saw",
+   "above": "noise",
+   "moves": "start phase fixed, smoothing 0",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rate ratio to the note at audio rate",
+   "sweet": "1, then 0.5 and 2",
+   "range": "0.25 to 8",
+   "below": "slow wobble",
+   "above": "thin, bright",
+   "moves": "exact ratios keep the pitch",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random delay in front of or behind a shifter",
+   "sweet": "5 to 25 ms",
+   "range": "1 to 60 ms",
+   "below": "flanger",
+   "above": "echoes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notch movement of a slow phaser",
+   "sweet": "1 to 3 octaves",
+   "range": "0.5 to 5 octaves",
+   "below": "still",
+   "above": "a siren",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on the effect",
+   "sweet": "150 to 300 Hz",
+   "range": "80 to 600 Hz",
+   "below": "unsteady bass",
+   "above": "thin",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the effect off the sound is flat. With it on you do not name the effect.",
+  "Notes of the same pitch have the same weight.",
+  "In mono the sound keeps its level within 2 dB."
+ ],
+ "faults": [
+  {
+   "hear": "Everything sounds the same",
+   "cause": "Same chorus on all parts",
+   "fix": "One moving part at a time, the rest frozen or dry"
+  },
+  {
+   "hear": "Seasick",
+   "cause": "Rate or depth too high",
+   "fix": "Halve the depth before you lower the rate"
+  },
+  {
+   "hear": "Bass goes soft",
+   "cause": "Lows pass through the effect",
+   "fix": "Low cut on the wet path"
+  },
+  {
+   "hear": "Audio-rate version is unsteady",
+   "cause": "Free start phase, stereo offset or smoothing",
+   "fix": "All three to zero"
+  },
+  {
+   "hear": "Whistle at one spot",
+   "cause": "Feedback on a notch",
+   "fix": "Less feedback, or limit the travel of the centre"
+  },
+  {
+   "hear": "Short notes sound chopped",
+   "cause": "The effect rings on after them",
+   "fix": "Filter with an envelope behind the effect"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Frozen chorus or flanger",
+   "change": "Rate 0, colour set by delay time or by moving the centre by hand. In front of a distortion it reads as resonance or feedback, behind it as unison."
+  },
+  {
+   "name": "Chorus in front of the drive",
+   "change": "Gives short notes a tail and a moving tone. The most used place for FM leads."
+  },
+  {
+   "name": "High feedback, frozen, then gated",
+   "change": "Chorus with 60 to 80 % feedback at rate 0, then a 24 dB low-pass whose envelope closes sooner than the ring. A comb colour with tight notes."
+  },
+  {
+   "name": "Phaser as FM",
+   "change": "Saw with fixed phase, phaser with its own movement stopped, centre moved once per cycle of the note. In tune sidebands, grindy. See phaser-filters."
+  },
+  {
+   "name": "Stacked rounds",
+   "change": "Print this into a wavetable while the oscillator phase or the feedback rises from 0 to full over one bar, switch the phaser off, scan the table, apply the phaser again, print again. Narrow the table to the good part for finer steps."
+  },
+  {
+   "name": "Any effect at audio rate",
+   "change": "The built-in LFO of most effects ends at a few hertz. Drive the parameter from outside with a key-following oscillator, and the effect becomes a synthesis method."
+  },
+  {
+   "name": "Tuning drums by hertz",
+   "change": "A frequency shifter moves all partials by a fixed number. Up to 40 Hz it sounds like a tighter skin. See snare-processing and liquid-drums."
+  },
+  {
+   "name": "Riser helper",
+   "change": "Chorus depth and mix from dry to 50 % on the same macro as the pitch of a riser."
+  }
+ ],
+ "notes": [
+  "Change one thing at a time while printing a wavetable, in one straight ramp.",
+  "A random multi-effect needs a limiter behind it. Render its wild feedback moments, filter them in as a transition.",
+  "Synth effects work on any loop: load the loop as a sample, hold its original note, attack 0, and send it through chorus, phaser and filters. Name the file with its tempo.",
+  "An effect inside a feedback loop is another matter, see feedback-sound-design."
+ ],
+ "related": [
+  "phaser-filters",
+  "comb-filters",
+  "liquid-drums",
+  "stereo-width",
+  "distortion-chains",
+  "resonators-as-effects",
+  "resampling-and-freezing"
+ ],
+ "terms": [
+  "chorus",
+  "flanger",
+  "phaser",
+  "frequency shifter",
+  "ensemble",
+  "vibrato",
+  "frozen chorus",
+  "audio rate modulation",
+  "rotary"
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "slug": "eq-and-masking",
+ "title": "EQ and masking",
+ "section": "mix",
+ "summary": "Giving each sound a place in the spectrum so that all can be heard, with as few and as gentle cuts as possible.",
+ "choose": "Use it when two sounds hide each other. First try another octave, other moments in the bar or another width. EQ is the fourth choice. If the clash moves with the melody, split by place in the stereo field or shape the oscillator instead.",
+ "why": "A louder sound hides quieter ones near and above its own frequency. The hidden part costs level and gives nothing. Taking it away makes both sounds clearer though nothing is louder. The ear is most alert at 1 to 4 kHz, so that is where one sound at a time may lead.",
+ "steps": [
+  "Name the job of each sound in one word: weight, body, bite, sparkle.",
+  "Find the band that does this job: sweep a wide boost and listen for the part you would miss.",
+  "Keep this band, and lower the rest. Low cut first.",
+  "Compare two overlapping sounds. Lower one by 2 to 4 dB where the other has its job.",
+  "Leave 1 to 3 kHz to the lead or to the voice of the moment.",
+  "Low-cut every return of echo and reverb.",
+  "Check in the full mix and in mono. A sound that is thin alone may be right.",
+  "Bypass all at equal loudness. If you do not miss it, remove it."
+ ],
+ "settings": [
+  {
+   "name": "Low cut: leads, pads, effects",
+   "sweet": "150 to 400 Hz",
+   "range": "80 Hz to 1 kHz",
+   "below": "mud under the bass",
+   "above": "thin",
+   "moves": "higher for wide or distorted sounds",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut: hats and small percussion",
+   "sweet": "300 Hz to 1 kHz",
+   "range": "150 Hz to 6 kHz",
+   "below": "rumble",
+   "above": "click only",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip for another sound",
+   "sweet": "2 to 4 dB, one octave wide",
+   "range": "1 to 8 dB",
+   "below": "no change",
+   "above": "hole when the other rests",
+   "moves": "better moved by a sidechain",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift for the job",
+   "sweet": "1 to 3 dB",
+   "range": "up to 6 dB",
+   "below": "no harm at this end",
+   "above": "harsh",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Width of a boost",
+   "sweet": "1 to 2 octaves",
+   "range": "half to three octaves",
+   "below": "rings, resonant",
+   "above": "changes everything",
+   "moves": "narrow only for cuts",
+   "basis": "estimate"
+  },
+  {
+   "name": "Place of the dip against bite in leads",
+   "sweet": "2 to 3 kHz, 2 to 5 dB deep",
+   "range": "1.5 to 5 kHz",
+   "below": "honk, loses body",
+   "above": "loses air, bite stays",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Band of highest alert",
+   "sweet": "keep 1 to 3 kHz for one sound",
+   "range": "1 to 5 kHz",
+   "below": "lead gets no attention",
+   "above": "everyone shouts",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Loudest eighth of an octave over its neighbours",
+   "sweet": "up to 12 dB",
+   "range": "up to 12 dB, more only if it is meant to ring",
+   "below": "no harm at this end",
+   "above": "a whistle or honk",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "2 to 5 kHz against the band below",
+   "sweet": "no louder",
+   "range": "equal or lower",
+   "below": "dull when far lower",
+   "above": "shouts",
+   "moves": "",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "Each sound can be followed by ear in the full mix.",
+  "Muting one sound does not make another one change its tone.",
+  "Most sounds have three bands or fewer."
+ ],
+ "faults": [
+  {
+   "hear": "Lead loses its core in some notes",
+   "cause": "Fixed bands do not follow the melody",
+   "fix": "Split by stereo place or shape the wave, or let the EQ track the key"
+  },
+  {
+   "hear": "Flat and lifeless",
+   "cause": "Too many cuts",
+   "fix": "Remove all, start with low cuts only"
+  },
+  {
+   "hear": "Rings after each drum",
+   "cause": "Narrow boosts",
+   "fix": "Wider band, less gain"
+  },
+  {
+   "hear": "Low end gets weaker after a low cut",
+   "cause": "The cut turns phase and lowers the root",
+   "fix": "Shorten decay and sustain instead"
+  },
+  {
+   "hear": "Good alone, lost in the mix",
+   "cause": "Tuned in solo",
+   "fix": "Set EQ while the mix plays"
+  },
+  {
+   "hear": "Layers sound like four synths",
+   "cause": "No common room",
+   "fix": "One shared reverb, see reverb-choices"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One melody on four layers",
+   "change": "Sparkle, high mid, mid, low mid for punch. Same notes, other sounds. Find the focus of each, cut the rest: take the lows and the highest buzz off a buzzy layer, lift just these highs on another. Subtle amounts."
+  },
+  {
+   "name": "Only the lows make way",
+   "change": "Keep the low part of a melodic drum or guitar. Split at about 325 Hz and let the bass duck only the band below. It fills the gaps of the bass line instead of being cut for good."
+  },
+  {
+   "name": "Take the good part only",
+   "change": "Run a resonance suppressor on the layer with the fine texture and listen to what it removes. Keep that part as the layer. Put the same settings on the other layer, so that it leaves room there. Switch echo and reverb off in both first and back on afterwards."
+  },
+  {
+   "name": "Moving EQ as a sound",
+   "change": "Several wide boosts between 1 and 10 kHz that wander make a plastic, rubbery tone. Narrow ones sound organic and resonant. Shift the whole curve left and right for a simpler version. See rubber-squelch."
+  },
+  {
+   "name": "Key-tracked EQ",
+   "change": "After a comb or a pluck: bands on chosen overtones that follow the note fake the body of an instrument. Better as parallel band-passes than in a row."
+  },
+  {
+   "name": "EQ after a sweep",
+   "change": "Automate an EQ low-pass before echo and reverb if a sound has no free filter."
+  }
+ ],
+ "notes": [
+  "Separate by dynamics too: background soft in attack and compressed, foreground with sharp attacks. It then stands out without being louder.",
+  "For alerts, hits and signals in games put energy at 1 to 3 kHz and keep music away from there. A gunshot may have bass if it also has much of that band.",
+  "Give each new part another register, another tone and a free place in the bar. If all three are the same as an old part, EQ will not save it.",
+  "A bass and a kick that never sound together may share a peak. There a narrow boost at the same frequency joins them."
+ ],
+ "related": [
+  "levels-and-loudness",
+  "stereo-width",
+  "lead-layering",
+  "bass-processing",
+  "sidechain-and-pumping",
+  "reverb-choices"
+ ],
+ "terms": [
+  "equaliser",
+  "frequency",
+  "masking",
+  "mud",
+  "clash",
+  "low cut",
+  "high pass",
+  "muddy mix",
+  "harsh",
+  "make room"
+ ]
+}

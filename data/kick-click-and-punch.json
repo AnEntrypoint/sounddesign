@@ -1,0 +1,170 @@
+{
+ "slug": "kick-click-and-punch",
+ "title": "Kick click and punch",
+ "section": "drums",
+ "summary": "The first 10 to 30 ms of a kick: the click that makes it readable on any speaker and the fast part of the sweep that is felt as a punch.",
+ "choose": "Use it when the kick has weight but is not heard, or is heard but does not hit. If the weight is missing, work on kick-tail-and-tuning. If a boom covers the punch, the dip described here is better than an EQ.",
+ "why": "Punch is contrast in time. A short loud front followed by a small gap is felt as harder than a front of equal level that runs straight into the body. When the first half wave of the sine and the peak of a click fall together they only add height, not force.",
+ "steps": [
+  "Mute the click and look at the body alone. Its first half wave should be round.",
+  "Choose a click: the first few milliseconds of another kick, a stick, a noise burst, or a second sine with a very fast fall.",
+  "Cut the click before its own low part starts, at 3 to 15 ms, with a fade of 1 to 2 ms.",
+  "Let the body begin 1 to 4 ms late, or give it a short attack, so that its first half wave does not stack on the peak of the click.",
+  "Watch both on a scope and slide the click by fractions of a millisecond until the front is round and even.",
+  "Set a dip in level right after the click, where the boom is loudest. The outline should look like a fish, not like a ball.",
+  "If the click is a sine: let its fall end on the pitch of the body, two to four octaves lower, and keep it well down in level.",
+  "Compare at equal loudness with a reference and at very low volume."
+ ],
+ "settings": [
+  {
+   "name": "Length of the click",
+   "sweet": "3 to 10 ms",
+   "range": "1 to 25 ms",
+   "below": "a digital tick",
+   "above": "a second drum",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Main tone of the click",
+   "sweet": "2 to 5 kHz, a little at 8 to 11 kHz",
+   "range": "1 to 12 kHz",
+   "below": "boxy knock",
+   "above": "thin tick, clashes with hats",
+   "moves": "style: darker in techno, brighter in full-on",
+   "basis": "estimate"
+  },
+  {
+   "name": "Click level against the body",
+   "sweet": "-12 to -6 dB peak",
+   "range": "-24 to 0 dB",
+   "below": "not heard on small speakers",
+   "above": "clicks on top of the mix",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Late start of the body",
+   "sweet": "1 to 4 ms",
+   "range": "0 to 10 ms",
+   "below": "peaks add up to a needle",
+   "above": "front splits in two",
+   "moves": "set it on a scope",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip after the front",
+   "sweet": "4 to 8 dB for a boomy kick, 2 to 4 dB for a clean one",
+   "range": "0 to 15 dB",
+   "below": "round and lazy",
+   "above": "the body arrives as a second hit",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Extra pitch envelope for snap",
+   "sweet": "+12 to +24 semitones, 3 to 8 ms",
+   "range": "+5 to +48 semitones, 2 to 20 ms",
+   "below": "no change",
+   "above": "a zap",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fall of a sine click",
+   "sweet": "24 to 48 semitones, ending on the pitch of the body",
+   "range": "12 to 60 semitones",
+   "below": "dull",
+   "above": "laser",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Fade at the cut",
+   "sweet": "1 to 2 ms on a zero crossing",
+   "range": "0.3 to 5 ms",
+   "below": "a tick at the seam",
+   "above": "the front of the next part softens",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The kick is still found when you turn the mix down until the bass is gone.",
+  "Muting the click makes the kick go backwards, not change its pitch.",
+  "The front is rounded on the scope and its peak is no more than 1 to 2 dB over the body."
+ ],
+ "faults": [
+  {
+   "hear": "A needle at the start that eats headroom",
+   "cause": "Click and body add up",
+   "fix": "Late start or short attack on the body before you reach for EQ or a limiter"
+  },
+  {
+   "hear": "Click sits beside the kick",
+   "cause": "It lasts too long or has its own low part",
+   "fix": "Shorten it, high-pass it at 500 Hz to 1 kHz"
+  },
+  {
+   "hear": "No punch though the click is loud",
+   "cause": "The body is loudest right behind the click",
+   "fix": "Dip the level 5 to 30 ms after the start"
+  },
+  {
+   "hear": "Still no transient after all shaping",
+   "cause": "The sample has none",
+   "fix": "Change the sample. No shaping makes a front that was never there"
+  },
+  {
+   "hear": "Harsh on headphones",
+   "cause": "Click around 3 to 6 kHz too strong",
+   "fix": "Lower it 2 to 4 dB or fall back to a duller source"
+  },
+  {
+   "hear": "Lopsided wave",
+   "cause": "A recorded click pushes to one side",
+   "fix": "Shift it with bias in a distortion stage until both sides are even, then limit"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Recorded object as the front",
+   "change": "A ball on tiles gives a clean knock, on wood a woody one. Keep it at its own pitch in every key and tune only the sines. Lift its middle and cut its hard attack with a compressor, even it out with bias, limit the top."
+  },
+  {
+   "name": "Joined in three pieces",
+   "change": "For hip-hop, glitch hop, drum and bass: click, body and long tail from three kicks in a row. Turn the phase of body and tail so that the wave runs on unbroken at each seam. There must not be two down cycles in a row. After that you can swap the front for an old-school or a modern one without touching the rest."
+  },
+  {
+   "name": "Click with a gap",
+   "change": "An unrelated click, a dip, then the body. Reads as modern and hard."
+  },
+  {
+   "name": "Original front kept",
+   "change": "When a kick was rebuilt from a record, blend the first few milliseconds of the source back in, by taste."
+  }
+ ],
+ "notes": [
+  "Look at the click on a scope with a high zoom. In a recording the large round waves are the object and the small spiky ones are the room. Cut where they turn spiky.",
+  "Two kicks can also be blended by their settings instead of by their sound. Crossfading audio gives two drums, moving the settings gives one drum between them.",
+  "The bass can take over a little of the click: a rise of 1 to 2 dB in the bass near the main tone of the click makes both read as one body."
+ ],
+ "related": [
+  "kick-synthesis",
+  "kick-tail-and-tuning",
+  "kick-processing",
+  "compression-and-transients",
+  "kick-and-bass-fit",
+  "saturation-and-clipping"
+ ],
+ "terms": [
+  "transient",
+  "attack",
+  "knock",
+  "beater",
+  "punchy kick",
+  "layered kick",
+  "boomy kick",
+  "snap"
+ ]
+}

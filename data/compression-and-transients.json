@@ -1,0 +1,182 @@
+{
+ "slug": "compression-and-transients",
+ "title": "Compression and transients",
+ "section": "mix",
+ "summary": "Changing how a sound moves in level: more front, more tail, or less jumping about.",
+ "choose": "Use it when a sound has the right tone and the wrong shape. If you made the sound yourself, change its envelope first. Synth basses and electronic kicks rarely need a compressor. To make room for a kick use sidechain-and-pumping.",
+ "why": "A compressor turns level down after a delay, the attack time, and lets go after another, the release. A long attack lets the front through and lowers the rest, so the front seems stronger. A short one flattens the front. The tail comes up when the gain is made up.",
+ "steps": [
+  "Say what is wrong: weak front, short tail, or uneven hits.",
+  "Weak front: attack 20 to 80 ms, ratio 3 to 6, release until the next hit, 3 to 8 dB of reduction.",
+  "Uneven hits: attack 0.1 to 3 ms, ratio 8 or limiter, only the peaks touched.",
+  "Short tail: fast attack, fast release, 6 to 10 dB, mixed 20 to 40 % under the dry sound.",
+  "Match loudness, then bypass.",
+  "For random patches put a limiter directly behind the sound, before any echo.",
+  "Decide between one band and several: several for hiss and shine, one for depth."
+ ],
+ "settings": [
+  {
+   "name": "Attack to bring out a front",
+   "sweet": "20 to 80 ms, the longest setting on an offbeat stab",
+   "range": "10 to 250 ms",
+   "below": "front is flattened",
+   "above": "nothing happens",
+   "moves": "note length",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack to hold peaks",
+   "sweet": "0.1 to 3 ms",
+   "range": "0 to 10 ms",
+   "below": "distorts lows",
+   "above": "peaks pass",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release",
+   "sweet": "60 to 200 ms, back before the next hit",
+   "range": "20 ms to 1 s",
+   "below": "pumps and distorts",
+   "above": "never recovers",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction",
+   "sweet": "3 to 8 dB",
+   "range": "1 to 15 dB",
+   "below": "not heard",
+   "above": "small and flat",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio for wild plucks and swells",
+   "sweet": "limiter ratio, 10 to 1 and more",
+   "range": "4 to 1 and more",
+   "below": "peaks pass",
+   "above": "no harm if only peaks are touched",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Mix of a multiband compressor",
+   "sweet": "10 to 30 %",
+   "range": "0 to 100 %",
+   "below": "no lift",
+   "above": "hiss and noise lead",
+   "moves": "100 % for glitch blips",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter after random or resonant patches",
+   "sweet": "2 to 6 dB on peaks",
+   "range": "up to 15 dB for a sweep pressed flat",
+   "below": "a hit jumps out",
+   "above": "no dynamics left",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rounded edge of a volume step",
+   "sweet": "3 ms",
+   "range": "up to 6 % of a beat",
+   "below": "click",
+   "above": "front gets soft",
+   "moves": "",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "At equal loudness the version with compressor says the same more clearly.",
+  "Quiet passages do not grow noisy.",
+  "The meter moves less, the groove does not."
+ ],
+ "faults": [
+  {
+   "hear": "Front disappears",
+   "cause": "Attack too short",
+   "fix": "Lengthen it to 20 ms and more"
+  },
+  {
+   "hear": "Audible hiss on every pluck",
+   "cause": "Multiband compressor on a soft sound",
+   "fix": "Single band, blended"
+  },
+  {
+   "hear": "Pumping without intent",
+   "cause": "Release longer than the gap between hits",
+   "fix": "Shorten it until the gain is back before the next hit"
+  },
+  {
+   "hear": "Limiter works on one half of the wave",
+   "cause": "Lopsided recording",
+   "fix": "Shift with bias first"
+  },
+  {
+   "hear": "Tail of the echo jumps up",
+   "cause": "Compressor behind the echo",
+   "fix": "Put it before the echo"
+  },
+  {
+   "hear": "Loud, but far away",
+   "cause": "Front and body have the same level",
+   "fix": "Less reduction, longer attack"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Stab behind a wall",
+   "change": "Compressor driven hard with the longest attack: the pluck passes, the body is scooped, the tail comes back. Use it moderately on offbeat chords."
+  },
+  {
+   "name": "Late front",
+   "change": "Give an offbeat stab a tiny delay and attack of 2 to 8 ms, so that it stands just behind the kick. It pokes out though it is not louder."
+  },
+  {
+   "name": "Swept lead held flat",
+   "change": "A resonant sweep into a limiter with a low ceiling. All level jumps of the peak turn into tone."
+  },
+  {
+   "name": "Noise turned into a tail",
+   "change": "A little noise in a chord stab and a multiband compressor mixed low: the noise is lifted into a wash that seems to be a room."
+  },
+  {
+   "name": "Transient by design",
+   "change": "Envelope with a strong front and a very low, long tail replaces both compressor and reverb."
+  },
+  {
+   "name": "Follower as a dynamic",
+   "change": "Let the level of another rhythmic sound open gain and high-pass of this one. It takes over that groove. Attack 1 to 5 ms, release 40 to 120 ms."
+  },
+  {
+   "name": "Found sound as a drum",
+   "change": "Compress to lift the middle and tame the hard attack, bias against the lean, limiter on top."
+  }
+ ],
+ "notes": [
+  "After a synth's multiband stage everything sounds finished. Judge it again the next day at 20 % mix.",
+  "Random hits are best printed and levelled before the echo, so that the echo does not repeat the outliers.",
+  "On acoustic models use the compressor without make-up gain, just to keep the strike down."
+ ],
+ "related": [
+  "levels-and-loudness",
+  "sidechain-and-pumping",
+  "kick-click-and-punch",
+  "envelopes",
+  "saturation-and-clipping",
+  "snare-processing"
+ ],
+ "terms": [
+  "compressor",
+  "limiter",
+  "transient shaper",
+  "multiband",
+  "ott",
+  "punch",
+  "attack release",
+  "glue",
+  "parallel compression"
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "slug": "drum-rolls-and-fills",
+ "title": "Drum rolls and fills",
+ "section": "drums",
+ "summary": "Dense repeats and short breaks in the pattern that tell the listener that something ends or begins.",
+ "choose": "Use a fill every 8 or 16 bars and a roll before a change. In hypnotic styles take something away instead of adding a roll: one missing kick is stronger. For tonal build-ups see risers.",
+ "why": "The ear counts events. When the time between them shrinks, it expects an arrival. Above about 20 to 30 repeats per second single hits fuse into a tone, so a roll can turn into a riser by speed alone.",
+ "steps": [
+  "Mark the first beat that the fill must reach. Work backwards from there.",
+  "Take one hit, for example a snare or tom, and write its repeats inside the last beat, two beats or bar.",
+  "Start with 1/8 or 1/16 and double the rate once or twice, or use spacing that shrinks evenly.",
+  "Draw a level curve: crescendo of 10 to 20 dB for a lift, diminuendo for a throw.",
+  "Move one more thing with it: pitch by 3 to 12 semitones, filter, or reverb send.",
+  "Fade the reverb in only at the end.",
+  "Leave 1/16 to 1/4 of silence before the arrival.",
+  "Take the kick out during the last beat."
+ ],
+ "settings": [
+  {
+   "name": "Repeats in one ratcheted note",
+   "sweet": "24",
+   "range": "3 to 64",
+   "below": "single hits",
+   "above": "a buzz",
+   "moves": "length of the note",
+   "basis": "once"
+  },
+  {
+   "name": "Fastest rate that still reads as hits",
+   "sweet": "1/32 at 140 BPM, about 19 per second",
+   "range": "up to 30 per second",
+   "below": "no urgency",
+   "above": "becomes a tone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rise in level",
+   "sweet": "10 to 20 dB",
+   "range": "4 to 40 dB",
+   "below": "flat",
+   "above": "the start is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rise in pitch",
+   "sweet": "3 to 12 semitones",
+   "range": "0 to 48 semitones",
+   "below": "only faster",
+   "above": "cartoon like",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of a fill",
+   "sweet": "1 beat every 8 bars, 1 bar every 16 or 32",
+   "range": "1/4 to 2 bars",
+   "below": "missed",
+   "above": "stops the dance",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Silence before the arrival",
+   "sweet": "1/16 to 1/4",
+   "range": "0 to 1 bar",
+   "below": "no impact",
+   "above": "energy drops",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb at the end",
+   "sweet": "send from 0 to -6 dB in the last quarter of the roll",
+   "range": "up to 0 dB",
+   "below": "dry stop",
+   "above": "washes over the downbeat",
+   "moves": "cut the tail on the beat",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shrinking gap from hit to hit",
+   "sweet": "each gap 85 to 93 % of the last",
+   "range": "70 to 98 %",
+   "below": "over too soon",
+   "above": "not noticed",
+   "moves": "reverse for slowing down",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With eyes closed you know when the beat returns.",
+  "The first beat after it is the loudest and the driest.",
+  "The fill is not missed when you mute it in every second place."
+ ],
+ "faults": [
+  {
+   "hear": "Machine gun",
+   "cause": "Repeats are equal",
+   "fix": "Level curve and a small change of tone or pitch from hit to hit"
+  },
+  {
+   "hear": "No impact afterwards",
+   "cause": "The roll is louder than what follows",
+   "fix": "Lower the end of the roll by 3 dB, leave a gap"
+  },
+  {
+   "hear": "Arrives early or late",
+   "cause": "Free spacing not tied to the bar",
+   "fix": "Build backwards from the downbeat"
+  },
+  {
+   "hear": "Cheap",
+   "cause": "Standard snare roll in every break",
+   "fix": "Use the lead sound, a voice or a break slice, or take the kick away"
+  },
+  {
+   "hear": "Muddy downbeat",
+   "cause": "Reverb of the roll goes on",
+   "fix": "Cut or duck the tail at the first beat"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Ratchet",
+   "change": "One drum hit split into 24 repeats inside one note, level curve down or up, reverb fading in at the end."
+  },
+  {
+   "name": "Spaced by a curve",
+   "change": "Repeats of one slice whose gaps grow or shrink steadily, off the grid. Slow it down, then fall back in on the beat. Copy and mirror it: first down, then up."
+  },
+  {
+   "name": "Buzz roll on a slice",
+   "change": "Forward loop inside one break slice, shortened by a knob until it hums."
+  },
+  {
+   "name": "Accelerating chop",
+   "change": "One long note of a voice or lead cut into denser and denser repeats, gain fading in, pitch rising, ending exactly on the drop."
+  },
+  {
+   "name": "Filter fill for the bass",
+   "change": "A high-pass switched in only for the fill, with a small cutoff move, then out again. It thins the low end just before it returns."
+  },
+  {
+   "name": "Dub hit",
+   "change": "One snare into a self-feeding echo that builds and is cut on the beat."
+  },
+  {
+   "name": "Bar opener",
+   "change": "Instead of a crash: several gongs layered into one with a very large reverb, small bells for sparkle."
+  },
+  {
+   "name": "Rim that becomes a snare",
+   "change": "Same hit, but its settings travel from one drum to another during the roll."
+  }
+ ],
+ "notes": [
+  "Render the wild moments of a randomised effect and use half-second pieces of them as fills, filtered in.",
+  "A limiter behind any roll with feedback or random effects is not optional."
+ ],
+ "related": [
+  "breakbeats",
+  "risers",
+  "tension-and-release",
+  "snare-synthesis",
+  "transitions",
+  "delay-throws"
+ ],
+ "terms": [
+  "snare roll",
+  "fill",
+  "ratchet",
+  "build-up",
+  "drum fill",
+  "tom roll",
+  "crescendo",
+  "buzz roll"
+ ]
+}

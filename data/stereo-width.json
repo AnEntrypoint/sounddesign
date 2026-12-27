@@ -1,0 +1,210 @@
+{
+ "slug": "stereo-width",
+ "title": "Stereo width",
+ "section": "mix",
+ "summary": "Making sounds wide so that they are also right in mono, and deciding who owns the middle and who the sides.",
+ "choose": "Use width for leads, pads, effects and the top of a bass. Keep kick, sub and the front of the main lead in the middle. If the mix is already crowded at the sides, make something narrow instead. Contrast is what reads as wide.",
+ "why": "Width comes from differences between left and right. If the difference is a delay or a detune of the same tone, both sides partly cancel in mono. If the sides hold different partials, there is nothing to cancel, and the sum is the full original.",
+ "steps": [
+  "Decide for each sound: middle, sides or both.",
+  "Make everything below 120 Hz mono.",
+  "Main lead: middle at full, sides at about 60 %.",
+  "Second layer: middle lowered by 3 to 6 dB, sides at 130 %.",
+  "For one very wide synth: two copies of the same wave with fixed equal phase. One keeps only the odd harmonics, the other only the even ones. Pan them apart.",
+  "Take harmonic 1 out of both and put a sine in the middle, if the sound is a bass.",
+  "Move the pan of single hits by chance or by a slow curve, always in balance with a second layer.",
+  "Press mono. Level may fall by 1 to 3 dB, tone should stay."
+ ],
+ "settings": [
+  {
+   "name": "Mono below",
+   "sweet": "120 Hz",
+   "range": "80 to 200 Hz",
+   "below": "low end wanders",
+   "above": "low synths get narrow",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side under the middle, below 120 Hz",
+   "sweet": "20 dB or more",
+   "range": "15 dB to mono",
+   "below": "no harm at this end",
+   "above": "drops in mono",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Main lead, sides",
+   "sweet": "about 60 %",
+   "range": "0 to 100 %",
+   "below": "small",
+   "above": "core gets weak",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Wide layer, sides",
+   "sweet": "about 130 %",
+   "range": "100 to 180 %",
+   "below": "no contrast to the lead",
+   "above": "hollow",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Wide layer, middle",
+   "sweet": "-3 to -6 dB",
+   "range": "0 to -12 dB",
+   "below": "crowds the lead",
+   "above": "flat and artificial at silence",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Odd and even split, pan of each side",
+   "sweet": "20 to 100 % of hard left and right, on one control",
+   "range": "0 to 100 %",
+   "below": "original mono",
+   "above": "full width, distracting on headphones",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Level of each half in the split",
+   "sweet": "-10 dB each, then by ear",
+   "range": "-14 to -6 dB",
+   "below": "quiet",
+   "above": "clips the sum",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Unison spread for a solid middle",
+   "sweet": "odd number of voices, 3, 5 or 7",
+   "range": "1 to 9",
+   "below": "narrow",
+   "above": "no centre with even numbers",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Random pan per note",
+   "sweet": "10 to 40 %",
+   "range": "0 to 100 %",
+   "below": "static",
+   "above": "ping-pong effect",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay between the sides",
+   "sweet": "avoid for main parts, 8 to 20 ms for effects",
+   "range": "1 to 35 ms",
+   "below": "comb tone",
+   "above": "echo",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Mono keeps the tone and loses only size.",
+  "The middle is occupied by kick, bass and one lead.",
+  "Wide moments feel wide because the bar before was narrow."
+ ],
+ "faults": [
+  {
+   "hear": "Lead disappears in mono",
+   "cause": "Chorus, delay or widener makes the whole width",
+   "fix": "Odd and even split, or add a mono layer below it"
+  },
+  {
+   "hear": "One-sided",
+   "cause": "Bass fundamental was split too",
+   "fix": "Remove harmonic 1 from the split, centre a sine"
+  },
+  {
+   "hear": "Wide but empty",
+   "cause": "All layers at the sides",
+   "fix": "Bring one back to the middle"
+  },
+  {
+   "hear": "Two copies left and right sound mono",
+   "cause": "They are equal",
+   "fix": "Different partials, octave or detune"
+  },
+  {
+   "hear": "Width comes and goes by itself",
+   "cause": "Free phase in the two halves",
+   "fix": "Phase randomness 0 % on both"
+  },
+  {
+   "hear": "Listeners feel dizzy",
+   "cause": "Strong low sounds move",
+   "fix": "Move only what lies above 200 Hz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Folding it back",
+   "change": "A stereo control at the end folds both halves toward the middle. It becomes a width knob you can automate."
+  },
+  {
+   "name": "Works best on rich waves",
+   "change": "FM waves, vowel tables and formants split well. A drawn cycle with one large triangle and a row of small ones gives an FM flavour that spreads far."
+  },
+  {
+   "name": "Two different tables",
+   "change": "Odd partials of one wave, even partials of another. They melt into one new tone. Try pairs by ear. Move both table positions together, or you lose the match."
+  },
+  {
+   "name": "Panning in opposite ways",
+   "change": "Two layers hard left and right, one slow LFO moves both pans in opposite directions. They swap places and the balance never tips."
+  },
+  {
+   "name": "Obvious pan juggling",
+   "change": "Several steps in the middle, then hits left, right, left, right, then middle again."
+  },
+  {
+   "name": "Different hands",
+   "change": "Three similar instruments on the same notes, left, right and centre, each with its own small random strength and timing up to 15 ms. Heard as three players."
+  },
+  {
+   "name": "Width from two voices",
+   "change": "Two unison voices, no detune, spread apart: slight size without beating. For stabs."
+  },
+  {
+   "name": "Fixed differences per voice",
+   "change": "Pan, tuning, cutoff and envelope time a few percent apart on each voice of a chord. Reads as an old polyphonic synth."
+  },
+  {
+   "name": "Opposite shifts",
+   "change": "A frequency shifter or a flanger that runs the other way on the right. For drums and pads, not for the lead."
+  }
+ ],
+ "notes": [
+  "Hard panning one layer left, one right and one centre is the rough version of the same idea and often enough.",
+  "For recordings from crossed microphones: check each side alone, copy the drier one to both sides. That is mono-safe and dry.",
+  "In our own instrument the right side of a phaser gets notches of its own, since equal ones on both sides gave low stabs no width.",
+  "Decide the width of a sound in mono first. If it fails there, no widener will save it."
+ ],
+ "related": [
+  "wide-lead",
+  "unison-and-detune",
+  "bass-processing",
+  "lead-layering",
+  "modulation-effects",
+  "eq-and-masking",
+  "reverb-choices"
+ ],
+ "terms": [
+  "width",
+  "panning",
+  "mid side",
+  "mono compatibility",
+  "widener",
+  "odd even harmonics",
+  "stereo image",
+  "haas"
+ ]
+}

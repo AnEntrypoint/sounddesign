@@ -1,0 +1,189 @@
+{
+ "slug": "bass-processing",
+ "title": "Bass processing",
+ "section": "mix",
+ "summary": "What may be done to a bass after the oscillator, and what is better done inside it.",
+ "choose": "Use it when a finished bass is too dull, too wide, uneven or in the way. If the tone changes with every note, or phase against the kick is the problem, work on the wave itself with bass-phase-and-click or bass-sub-and-harmonics.",
+ "why": "Below 120 Hz one or two partials carry all the level. Every filter or crossover that turns their phase changes the peak and the fit with the kick, though the tone seems the same. Processing in bands, or in the wave, leaves those partials alone.",
+ "steps": [
+  "Fix first what the synth can fix: decay, sustain, partial levels, start phase.",
+  "Split into fundamental, harmonics 2 and 3, and harmonic 4 upward. Split by oscillators or copies, not by a crossover.",
+  "Fundamental: no effect, mono.",
+  "Harmonics 2 and 3: light saturation, 2 to 6 dB, no offset filter on the drive. Match the level again.",
+  "Top: drive, widening, chorus, filter as you like.",
+  "Bring all three into one bus with one shared volume curve for the kick.",
+  "Mix EQ: only above 200 Hz, dips of 1 to 3 dB, one small lift near the main tone of the kick's click.",
+  "Print a version, load one cycle as a wave, and take the effects off. The colour stays, the ringing goes."
+ ],
+ "settings": [
+  {
+   "name": "Saturation on harmonics 2 and 3",
+   "sweet": "2 to 6 dB",
+   "range": "0 to 12 dB",
+   "below": "thin on small speakers",
+   "above": "low mids pile up near 200 Hz",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip after a tube type stage",
+   "sweet": "2 to 4 dB around 200 Hz",
+   "range": "0 to 8 dB",
+   "below": "boxy",
+   "above": "hollow",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix EQ",
+   "sweet": "small cuts, only above about 200 Hz",
+   "range": "up to 6 dB",
+   "below": "no harm at this end",
+   "above": "ringing, notes differ",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut on the bass",
+   "sweet": "none",
+   "range": "up to 25 Hz",
+   "below": "no harm at this end",
+   "above": "only lowers the note itself",
+   "moves": "root near 50 Hz",
+   "basis": "once"
+  },
+  {
+   "name": "Width of the top layer",
+   "sweet": "20 to 50 %",
+   "range": "0 to 100 %",
+   "below": "narrow",
+   "above": "separates from the sub",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side level below 120 Hz",
+   "sweet": "at least 20 dB under the middle",
+   "range": "15 dB under the middle to mono",
+   "below": "no harm at this end",
+   "above": "low end wanders",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Clip point to even octaves",
+   "sweet": "just above the level of the low notes",
+   "range": "0 to 6 dB above it",
+   "below": "dirty low notes",
+   "above": "octaves jump out",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Chorus on a dub bass",
+   "sweet": "rate 0, 10 to 25 % mix, lows excluded",
+   "range": "0 to 40 %",
+   "below": "dry",
+   "above": "swims, weak middle",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor on a synth bass",
+   "sweet": "none",
+   "range": "up to 3 dB",
+   "below": "no harm at this end",
+   "above": "attack flattens",
+   "moves": "a played or gliding bass takes 3 to 6 dB",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Every note has the same weight on a meter, within 2 dB.",
+  "Mono changes only the top.",
+  "Kick and bass together peak no more than 1 dB over the kick."
+ ],
+ "faults": [
+  {
+   "hear": "One note is dull, the next bright",
+   "cause": "A fixed EQ cut hits another harmonic on each note",
+   "fix": "Lower that harmonic inside the wave, so that the cut moves with the note"
+  },
+  {
+   "hear": "Attack gone",
+   "cause": "Fast compressor or a curved volume dip",
+   "fix": "No compressor, volume curve in straight steps"
+  },
+  {
+   "hear": "Notes ring into each other",
+   "cause": "Live all-pass, crossover or narrow EQ",
+   "fix": "Freeze the tone in one cycle"
+  },
+  {
+   "hear": "Clicks in the drive",
+   "cause": "Filter opens faster than the drive can follow",
+   "fix": "Low-pass after the drive on the same envelope"
+  },
+  {
+   "hear": "Clicks from ducking",
+   "cause": "Sudden steps in the volume curve",
+   "fix": "Slant the edges by 1 to 3 ms"
+  },
+  {
+   "hear": "Wide bass disappears in mono",
+   "cause": "Fundamental on one side or chorus on the lows",
+   "fix": "Take harmonic 1 out of the wide part, put a centred sine under it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Dub bass chain",
+   "change": "Gentle multiband compression for life and dirt, distortion, a low-pass behind it on the same envelope, chorus with frozen rate only above the lows, EQ with lows up and top cut, soft volume ducking, last a width of 0 %."
+  },
+  {
+   "name": "Speed garage chain",
+   "change": "Filter that opens slowly, soft clip lightly driven, high cut without resonance against fizz, duck from the kick. A second filter before the clip makes the same move."
+  },
+  {
+   "name": "Tone design before printing",
+   "change": "Tube type saturation, then the dip near 200 Hz, judged on a scope until the cycle looks evenly dense. Print to a wave, put filter and volume curve back."
+  },
+  {
+   "name": "Band by band with its own room",
+   "change": "Low mids into a soft clip, top after its filter into a very short room and a low cut, fundamental clean. For slow psytech."
+  },
+  {
+   "name": "Wide by odd and even",
+   "change": "Odd harmonics on one side, even ones on the other, without harmonic 1, sine in the middle. Use it a little. See stereo-width."
+  },
+  {
+   "name": "Wood and string under a synth",
+   "change": "A quiet recording of only the attack of a muted bass guitar or a low guitar pluck under each note. The synth then reads as an instrument. Raise the tone control for higher notes and vary it a little per section."
+  }
+ ],
+ "notes": [
+  "A key-tracked EQ solves the moving harmonic too, but it needs the notes at the effect and adds delay or phase shift. The wave does it for free.",
+  "Linear-phase EQ is no way out here: it rings before the note.",
+  "A short distortion on the sub, switched on for checking only, makes low-end errors audible.",
+  "If a part is carried by harmonics 1 to 3, raise harmonic 1 by 1 to 3 dB in the wave for weight, not by a low shelf."
+ ],
+ "related": [
+  "bass-sub-and-harmonics",
+  "bass-phase-and-click",
+  "kick-and-bass-fit",
+  "eq-and-masking",
+  "saturation-and-clipping",
+  "stereo-width",
+  "dub-bass"
+ ],
+ "terms": [
+  "bass eq",
+  "bass compression",
+  "bass bus",
+  "low end",
+  "split bass",
+  "bass saturation",
+  "multiband bass",
+  "mono bass"
+ ]
+}

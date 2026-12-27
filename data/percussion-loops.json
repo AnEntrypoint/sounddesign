@@ -1,0 +1,192 @@
+{
+ "slug": "percussion-loops",
+ "title": "Percussion loops",
+ "section": "drums",
+ "summary": "Repeating beds of small hits that glue kick and bass together and give a section its own gait. Made by layering, by random processes that are printed and cut, or from found sounds.",
+ "choose": "Use one when the beat is right but empty between the kicks. For the main break of a track see breakbeats. For single tuned hits see synth-percussion. If the groove is already busy, take hits out before you add a loop.",
+ "why": "A loop is heard as groove when accents repeat and details do not. Printing a random process and repeating the best part gives both: surprising details, and a pattern that can be learned after two rounds.",
+ "steps": [
+  "Decide the job: drive (even sixteenths, quiet) or answer (few hits in the gaps).",
+  "Collect 4 to 8 sounds with different length and height. Trim each start.",
+  "Write one bar with accents off the kick. Then mute a third of the hits.",
+  "Give low hits the middle and small ones places at 20 to 60 % left and right.",
+  "High-pass the group at 150 to 300 Hz and cut its level when the lead enters.",
+  "For life: send the group to a chance-driven retrigger effect whose dry path is blocked, and print several minutes of only its output.",
+  "Keep the best one or two bars. Place them against the dry drums.",
+  "Change one detail every 2 or 4 bars, for example a reversed hit or a muted one."
+ ],
+ "settings": [
+  {
+   "name": "Loop length",
+   "sweet": "1 or 2 bars",
+   "range": "1/2 to 8 bars",
+   "below": "tiring",
+   "above": "not heard as a loop",
+   "moves": "use an odd length such as 3 or 5 beats for drift",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hits per bar",
+   "sweet": "6 to 11 of 16",
+   "range": "2 to 16",
+   "below": "no drive",
+   "above": "no gaps, no groove",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level under the kick",
+   "sweet": "-14 to -8 dB",
+   "range": "-24 to -4 dB",
+   "below": "unheard",
+   "above": "hides the bass attack",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Group low cut",
+   "sweet": "150 to 300 Hz",
+   "range": "80 to 800 Hz",
+   "below": "mud",
+   "above": "thin",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pan of small hits",
+   "sweet": "20 to 60 %",
+   "range": "0 to 100 %",
+   "below": "crowded middle",
+   "above": "falls apart",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Timing drift for a played feel",
+   "sweet": "up to 8 ms late or early",
+   "range": "up to 20 ms",
+   "below": "stiff",
+   "above": "sloppy",
+   "moves": "smaller at high tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chance of a retrigger",
+   "sweet": "20 to 40 % per step",
+   "range": "5 to 70 %",
+   "below": "rarely heard",
+   "above": "no pattern left",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slices for a printed pattern",
+   "sweet": "one per beat",
+   "range": "one per 1/16 to one per bar",
+   "below": "loses the inner motion",
+   "above": "cannot be rearranged",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Slice fade out",
+   "sweet": "5 to 20 ms",
+   "range": "1 to 80 ms",
+   "below": "click",
+   "above": "hits lose length",
+   "moves": "slices must not overlap",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Muting the loop makes the track seem slower. Unmuting it adds no new event you would hum.",
+  "After eight bars you can still find a detail you had not noticed.",
+  "The bass attack is as clear as before."
+ ],
+ "faults": [
+  {
+   "hear": "Drums get louder and hollow",
+   "cause": "Effect return holds the dry hits as well",
+   "fix": "Block the dry path while the effect is idle"
+  },
+  {
+   "hear": "Machine like",
+   "cause": "All hits equal",
+   "fix": "Level steps of 2 to 6 dB, small random changes of tone"
+  },
+  {
+   "hear": "Out of key",
+   "cause": "Printed blips have pitches of their own",
+   "fix": "Tuned resonator or comb on the root, 20 to 40 % wet"
+  },
+  {
+   "hear": "Clicks between slices",
+   "cause": "Overlap or cuts away from a crossing",
+   "fix": "Shorten the slice envelopes, cut on crossings, fade 1 to 5 ms"
+  },
+  {
+   "hear": "Obvious copy",
+   "cause": "A found sound repeats unchanged",
+   "fix": "Stretch or shift the copies by a few percent"
+  },
+  {
+   "hear": "Fights the hats",
+   "cause": "Same band, same place",
+   "fix": "Move the loop to 400 Hz to 4 kHz and the hats above"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sliced glitch pattern",
+   "change": "A row of random blips, one per beat, printed. A stutter looper whose speed follows a drawn, randomised curve runs over it, eight versions, another one in each bar. Print again, cut at every beat, spread the slices over keys. Then write a repeated rhythm, mute some notes, move others up or down: that swaps the slice, not the pitch. A resonator puts it in key."
+  },
+  {
+   "name": "Mouth and body sounds",
+   "change": "Record clicks, pops and nonsense over looped drums in the headphones. Ignore pitch. Cut to single hits at zero crossings with short fades, replace distorted ones. Put them mostly on the grid with a little looseness. Tuned resonator on the root, tame its highs by EQ, delay, then a filter that opens slowly. One long sound reversed leads in."
+  },
+  {
+   "name": "Drum layers inside one patch",
+   "change": "4 or 5 one-shot samples with long decay, key tracking 0 %, all stepped from one shared grid with several patterns you can switch. The synth layers of the same patch follow the keys, the drums do not. The whole intro then lives in one instrument and moves to another tempo or key at once."
+  },
+  {
+   "name": "Loop through a synth",
+   "change": "Print a loop, load it as a sample, hold the note that plays original speed, attack 0. All filters and effects of the synth now work on it. Name the file with its tempo."
+  },
+  {
+   "name": "Loop through a resonator bank",
+   "change": "Feed any random drum loop as exciter into tuned band-passes. The rhythm stays, the tone becomes a chord. See physical-drums."
+  },
+  {
+   "name": "Warped hits",
+   "change": "A single hat, tom or kick into a delay whose time jumps to a new random value at each hit. Render much, keep little. Put only the main hit on the beat and let the tails run freely for a bar or two."
+  },
+  {
+   "name": "Rhythm from another sound",
+   "change": "Take a sound with a pulse of its own, such as the slow beating of detuned voices, stretch it onto the grid and put drum hits exactly on its pulses."
+  }
+ ],
+ "notes": [
+  "Record the effect return alone, for minutes. Choosing is faster than programming.",
+  "Unusable hits often work reversed, before a downbeat.",
+  "Correct a repeated part once and let all copies follow it."
+ ],
+ "related": [
+  "breakbeats",
+  "synth-percussion",
+  "liquid-drums",
+  "hi-hats-and-noise",
+  "probability-and-sequencers",
+  "polyrhythm-and-swing",
+  "resonators-as-effects"
+ ],
+ "terms": [
+  "perc loop",
+  "top loop",
+  "groove",
+  "shaker loop",
+  "tribal",
+  "glitch loop",
+  "stutter",
+  "foley percussion"
+ ]
+}

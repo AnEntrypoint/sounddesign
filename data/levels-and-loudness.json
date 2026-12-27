@@ -1,0 +1,190 @@
+{
+ "slug": "levels-and-loudness",
+ "title": "Levels and loudness",
+ "section": "mix",
+ "summary": "A starting balance, headroom and the order in which things are turned up, so that the mix is loud without a fight at the end.",
+ "choose": "Use it at the start of a mix and whenever something seems too quiet. If a part cannot be heard at a sane level, the cause is masking or missing attack: see eq-and-masking and compression-and-transients. For the release version see finishing.",
+ "why": "Loudness is the average, peaks are the limit. Two low waves of nearly equal size that meet add up to 6 dB more peak and only little loudness. Most of a loud mix is therefore decided where kick and bass meet, not at the limiter.",
+ "steps": [
+  "Set the kick to a peak of -12 dBFS. Leave the master empty.",
+  "Bring the bass to 1 dB under it. Look at the peak of both together. It should stay at -12 dB, at most 1 dB over.",
+  "Add the lead or the voice until the words or the notes are clear at low volume.",
+  "Hats and percussion next: just until they are missed when muted.",
+  "Pads, effects and returns last, each brought up from silence.",
+  "Turn the volume down until only two things are heard. They should be the beat and the lead.",
+  "Check in mono.",
+  "Clip peaks on single sounds by 1 to 3 dB. Only then put 2 to 4 dB of limiter on the sum."
+ ],
+ "settings": [
+  {
+   "name": "Kick peak while mixing",
+   "sweet": "-12 dBFS",
+   "range": "-14 to -6 dBFS",
+   "below": "no practical harm down to about -20",
+   "above": "no headroom",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Bass peak against kick",
+   "sweet": "-1 dB",
+   "range": "-4 to 0 dB",
+   "below": "kick alone",
+   "above": "drags",
+   "moves": "style",
+   "basis": "once"
+  },
+  {
+   "name": "Sum peak of both",
+   "sweet": "-12 dBFS with a kick at -12, no higher than the kick alone",
+   "range": "up to -10 dBFS",
+   "below": "no harm at this end",
+   "above": "limiter pumps on each beat",
+   "moves": "unfitted low waves sum to -8 dBFS",
+   "basis": "once"
+  },
+  {
+   "name": "Lead against the kick, peak",
+   "sweet": "-8 to -4 dB",
+   "range": "-14 to -1 dB",
+   "below": "behind the hats",
+   "above": "hurts",
+   "moves": "density of the lead",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hats, peak against the kick",
+   "sweet": "-14 to -8 dB",
+   "range": "-24 to -5 dB",
+   "below": "no drive",
+   "above": "tiring",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pads, peak against the kick",
+   "sweet": "-20 to -12 dB",
+   "range": "-30 to -8 dB",
+   "below": "unheard",
+   "above": "covers the lead",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spread between sounds of one kind",
+   "sweet": "within 1.5 dB",
+   "range": "up to 1.5 dB",
+   "below": "no harm at this end",
+   "above": "one patch always jumps out",
+   "moves": "measured in the groove, not alone",
+   "basis": "ours"
+  },
+  {
+   "name": "Even loudness over the playing range",
+   "sweet": "within 4 dB",
+   "range": "up to 4 dB",
+   "below": "no harm at this end",
+   "above": "low or high notes vanish",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Single sounds before the mix",
+   "sweet": "about -18 LUFS momentary",
+   "range": "-19.5 to -16.5 LUFS",
+   "below": "fader at the top",
+   "above": "sum clips inside",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Limiter on the sum",
+   "sweet": "2 to 4 dB",
+   "range": "0 to 8 dB",
+   "below": "quiet",
+   "above": "front lost",
+   "moves": "style",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The mix is balanced at the volume of a talk.",
+  "Muting the bass changes the peak by less than 1 dB.",
+  "No fader is near its end."
+ ],
+ "faults": [
+  {
+   "hear": "Loud, but weak",
+   "cause": "Kick and bass add up to a peak",
+   "fix": "Fit them first, see kick-and-bass-fit"
+  },
+  {
+   "hear": "All faders creep up",
+   "cause": "Each new part is turned up instead of making room",
+   "fix": "Lower everything by 6 dB and start from the kick"
+  },
+  {
+   "hear": "Lead vanishes though it is loud",
+   "cause": "Same band and same moment as another part",
+   "fix": "Another octave or another place in the bar"
+  },
+  {
+   "hear": "Random hits jump out",
+   "cause": "Uneven source",
+   "fix": "Limiter on the source, or cut the outliers"
+  },
+  {
+   "hear": "Presets jump in level",
+   "cause": "No common reference",
+   "fix": "Set each one in its own groove to the same loudness"
+  },
+  {
+   "hear": "Mix changes from section to section",
+   "cause": "Same part, other layers",
+   "fix": "Compare each section with the main one at equal volume"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Performed balance",
+   "change": "For dub and organic styles bring in all parts, then ride faders and filters by hand in a few recorded passes. Uneven fades sound played. Correct afterwards."
+  },
+  {
+   "name": "Mix inside the sampler",
+   "change": "When kick and bass are printed, balance them inside the files. They then use one channel on stage."
+  },
+  {
+   "name": "Loudness by limiter",
+   "change": "For breaks and rough styles drive the limiter hard, 6 to 10 dB, as a sound."
+  },
+  {
+   "name": "Quiet plus sharp",
+   "change": "A foreground sound with a sharp front and little level beats a loud soft one, especially over compressed, soft backgrounds."
+  }
+ ],
+ "notes": [
+  "Loudness fools every comparison. 1 dB more always sounds better.",
+  "A hidden layer can sit very low: a plain saw with a large reverb once in a phrase does its work 20 dB down.",
+  "If dial positions change the loudness by more than 6 dB, cap the dial.",
+  "The sweep of a resonant filter changes level by many dB. Even it out at the source."
+ ],
+ "related": [
+  "kick-and-bass-fit",
+  "eq-and-masking",
+  "compression-and-transients",
+  "saturation-and-clipping",
+  "finishing",
+  "judging-by-ear"
+ ],
+ "terms": [
+  "gain staging",
+  "headroom",
+  "balance",
+  "volume",
+  "lufs",
+  "loudness",
+  "limiter",
+  "mix order",
+  "too quiet"
+ ]
+}

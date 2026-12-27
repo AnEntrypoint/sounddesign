@@ -1,0 +1,156 @@
+{
+ "slug": "kick-tail-and-tuning",
+ "title": "Kick tail and tuning",
+ "section": "drums",
+ "summary": "The part of the kick after the punch: which note it stands on, how long it lasts and at which point of its wave it stops. This decides whether a bass can stand next to it.",
+ "choose": "Use it for every kick that shares the low end with a bass line. In styles where the kick is the bass, take techno-kick-and-rumble. If the bass is the part that must move, read kick-and-bass-fit first.",
+ "why": "At 50 Hz one cycle lasts 20 ms. A tail and a bass note that overlap by only one or two cycles either add up to a peak or cancel, depending on where each wave is. Tuning and ending the tail on purpose turns this from luck into a setting.",
+ "steps": [
+  "Find the root of the track and its frequency in the first octave: E 41.2, F 43.7, F sharp 46.2, G 49.0, G sharp 51.9, A 55.0, A sharp 58.3 Hz.",
+  "Put the end of the pitch curve on it. Give the curve two last points of the same height, so that the note stands.",
+  "Cut the length so that the tail dies at about the first sixteenth. The kick will seem longer in the mix, since the bass goes on in its place.",
+  "Turn the level of the last part up for a moment, find a zero crossing, end the curve there, and turn it down again.",
+  "Play the bass. On a scope over one beat, look at the point where the first bass note starts.",
+  "Move the pitch curve of the kick by tiny amounts until the tail passes zero there. This is hardly heard. Shifting the start phase of the bass is clearly heard, so leave that alone.",
+  "Adjust the volume curve of the bass by a little, then stop.",
+  "Do it again for every new key and tempo."
+ ],
+ "settings": [
+  {
+   "name": "Tail note",
+   "sweet": "root of the track",
+   "range": "root, fifth, or no clear note",
+   "below": "weak against the bass",
+   "above": "weak against the bass",
+   "moves": "in keys above A the fifth below is often better",
+   "basis": "several"
+  },
+  {
+   "name": "Tail frequency",
+   "sweet": "43 to 55 Hz",
+   "range": "38 to 65 Hz",
+   "below": "inaudible on small systems",
+   "above": "tom",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "End of the tail with a sub on the kick",
+   "sweet": "about one sixteenth after the start, 100 to 110 ms at 140 BPM",
+   "range": "70 to 130 ms",
+   "below": "a hole before the sub",
+   "above": "sub and tail beat against each other",
+   "moves": "tempo",
+   "basis": "once"
+  },
+  {
+   "name": "End of the tail with a rolling bass",
+   "sweet": "85 to 100 % of the first sixteenth",
+   "range": "60 to 130 %",
+   "below": "the low end has a gap",
+   "above": "peak or loss on the first bass note",
+   "moves": "longer only if the first bass note has no fundamental",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correction of the pitch curve for phase",
+   "sweet": "up to 2 semitones in the middle of the curve",
+   "range": "up to 4 semitones",
+   "below": "no harm at this end",
+   "above": "the kick changes its character",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shape of the end",
+   "sweet": "rounded fall over 20 to 40 ms",
+   "range": "8 to 80 ms",
+   "below": "a click or a sudden stop",
+   "above": "smear",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak of kick plus bass against the kick alone",
+   "sweet": "0 to 1 dB more",
+   "range": "up to 2 dB more",
+   "below": "no harm at this end",
+   "above": "the limiter works on every beat",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Kick and bass on the scope look like one line that runs on.",
+  "The tail is one note and it is the root when you play the root beside it.",
+  "Muting the bass makes the kick seem shorter. That is right."
+ ],
+ "faults": [
+  {
+   "hear": "Bars sound different in weight",
+   "cause": "The bass starts at a random phase",
+   "fix": "Phase randomness 0 %, then align"
+  },
+  {
+   "hear": "Peak where the first bass note starts, looks like a jump in the wave",
+   "cause": "The tail is at the top of its wave there",
+   "fix": "Shift the pitch sweep slightly until it passes zero"
+  },
+  {
+   "hear": "Click at the end",
+   "cause": "The curve stops above zero or away from a crossing",
+   "fix": "End on a crossing with a rounded fall"
+  },
+  {
+   "hear": "Out of tune only sometimes",
+   "cause": "Bass line leaves the root while the tail stays",
+   "fix": "Shorten the tail, or keep the note after the kick on the root"
+  },
+  {
+   "hear": "Too short when soloed",
+   "cause": "You judge it without the bass",
+   "fix": "Judge it with the bass"
+  },
+  {
+   "hear": "Tail droops",
+   "cause": "The pitch curve ends below the root",
+   "fix": "Pull the last points up"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Smooth tail",
+   "change": "Small dip after the click, later part raised, the last slope a curve instead of a sudden drop. Pitch curve with a single bend."
+  },
+  {
+   "name": "Tight low kick",
+   "change": "One clean fall, slightly simplified level curve, very short sample on top. Good default for a fast rolling bass."
+  },
+  {
+   "name": "Half a beat of tail",
+   "change": "For sparse grooves with an offbeat bass. The tail may last up to 1/8 and carries the weight alone."
+  }
+ ],
+ "notes": [
+  "Tuning by ear at 50 Hz is hard. Play the kick two octaves up, tune it against the root, and return.",
+  "If one bass note after the kick has no fundamental, the tail may be longer and louder. The ear fills in the missing tone, because the tail supplies it.",
+  "If the pitch of a sampled kick cannot be moved without harm, a shift of all partials by a few hertz tunes it more naturally than transposing."
+ ],
+ "related": [
+  "kick-and-bass-fit",
+  "kick-synthesis",
+  "kick-processing",
+  "bass-phase-and-click",
+  "bass-sub-and-harmonics",
+  "oscillator-phase"
+ ],
+ "terms": [
+  "kick length",
+  "kick in key",
+  "tune the kick",
+  "kick pitch",
+  "sub alignment",
+  "zero crossing",
+  "kick and sub phase"
+ ]
+}

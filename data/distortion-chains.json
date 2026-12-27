@@ -1,0 +1,210 @@
+{
+ "slug": "distortion-chains",
+ "title": "Distortion chains",
+ "section": "mix",
+ "summary": "Several distortion stages in a row with filters and slow modulation between them. The order of the parts makes the sound more than any single stage.",
+ "choose": "Use a chain for leads, squelches, screeches and growls that must become a new sound. For a little warmth take one stage from saturation-and-clipping. For what a single curve does to a wave see waveshaping-and-folding. Don't put a chain on a full chord or on a bass with its fundamental.",
+ "why": "Distortion makes new tones from every pair of tones it gets. One simple wave gives an ordered, rich result. A complex wave gives so many products that only noise is left. A resonant peak in front of it is one strong extra tone, and moving that peak moves all products at once.",
+ "steps": [
+  "Start with a plain wave: one saw, square or sine pair. If you add a second oscillator, start both at zero level and mix them up, because even 60 dB down is heard after much gain.",
+  "Resonant filter: band-pass, high-pass or low-pass, resonance raised until the peak nearly sings by itself.",
+  "If wanted, a slow or frozen chorus here. It gives short notes a tail and movement.",
+  "Stage 1: diode or tube curve, 15 to 30 dB of drive. Turn its output down by the gain you added.",
+  "Stage 2: another curve, for example a soft clip, 6 to 15 dB.",
+  "Tone filter after the stages: resonant high-pass or low-pass, on a macro. Move this one in the arrangement.",
+  "EQ: lows out, some top off, a small lift where the sound needs presence.",
+  "Echo, then a small dark reverb, both outside the sound if you print it.",
+  "Compressor or limiter last, only to even the sweep out.",
+  "Set the strength pattern after the chain is in place. Its effect cannot be judged before."
+ ],
+ "settings": [
+  {
+   "name": "Number of stages",
+   "sweet": "2",
+   "range": "1 to 4",
+   "below": "thin",
+   "above": "noise",
+   "moves": "each stage with less drive",
+   "basis": "several"
+  },
+  {
+   "name": "Drive of the first stage",
+   "sweet": "15 to 30 dB",
+   "range": "6 to 40 dB",
+   "below": "the peak stays clean",
+   "above": "everything equal",
+   "moves": "input wave",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive of the following stages",
+   "sweet": "6 to 15 dB",
+   "range": "2 to 30 dB",
+   "below": "no added top",
+   "above": "loses the note",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance before the chain",
+   "sweet": "from about 80 % to nearly ringing by itself",
+   "range": "20 to 100 %",
+   "below": "plain fuzz",
+   "above": "whistle over everything",
+   "moves": "lower it when the drive goes up",
+   "basis": "several"
+  },
+  {
+   "name": "Fold stage as one of them",
+   "sweet": "drive 9 to 20 dB, 25 to 100 % mix",
+   "range": "6 to 30 dB, 10 to 100 %",
+   "below": "unheard",
+   "above": "glassy scream",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Resonance of the filter after it",
+   "sweet": "15 to 20 %",
+   "range": "0 to 70 %",
+   "below": "plain cut",
+   "above": "whistle, level jumps",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut after the chain",
+   "sweet": "150 to 400 Hz",
+   "range": "80 Hz to 1 kHz",
+   "below": "fights the bass",
+   "above": "thin",
+   "moves": "350 to 400 Hz for a brass swell drowned in reverb",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chorus rate in front of drive",
+   "sweet": "0, or as slow as it goes",
+   "range": "0 to 1 Hz",
+   "below": "no harm at this end",
+   "above": "seasick",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Level at the end",
+   "sweet": "equal to bypass within 1 dB",
+   "range": "within 3 dB",
+   "below": "cannot be judged",
+   "above": "cannot be judged",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Turning the filter in front changes the character, turning the one behind changes the distance.",
+  "With the source muted there is no hiss that disturbs a pause.",
+  "You still hear which note is played."
+ ],
+ "faults": [
+  {
+   "hear": "White noise instead of a tone",
+   "cause": "Too rich an input, or too many hot stages",
+   "fix": "Simpler wave, one voice, lower the first drive"
+  },
+  {
+   "hear": "Filter sweep sounds dirty and uneven",
+   "cause": "Sweep sits before the chain",
+   "fix": "Move the sweep behind the last stage"
+  },
+  {
+   "hear": "Fizz",
+   "cause": "Open filter before the drive",
+   "fix": "Low-pass before the drive, or high cut without resonance after it"
+  },
+  {
+   "hear": "No attack",
+   "cause": "All stages compress",
+   "fix": "Slow compressor attack at the end, or mix in 20 % of the undriven front"
+  },
+  {
+   "hear": "Level jumps in the sweep",
+   "cause": "Resonance meets the harmonics",
+   "fix": "Limiter after the sweep, ceiling low enough to catch it"
+  },
+  {
+   "hear": "Chord turns to mud",
+   "cause": "Notes multiply with each other",
+   "fix": "Distort each note for itself, or the chord before a comb"
+  },
+  {
+   "hear": "Tail of the delay is distorted",
+   "cause": "Echo sits before the drive",
+   "fix": "Echo behind it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Filter between two stages",
+   "change": "More aggressive, since the second stage saturates the top again. Behind both stages: a cleaner top. Choose the second for long opening sweeps."
+  },
+  {
+   "name": "Chorus first",
+   "change": "Chorus, distortion, optional second stage, echo. Rich and lively, with a moving tail. Works with a resonant high-pass between synth and chorus."
+  },
+  {
+   "name": "Frozen flanger or chorus first",
+   "change": "Rate at zero, sweep position set by hand. A comb filter that reads as resonance or feedback."
+  },
+  {
+   "name": "Two stages with moving pre-filters",
+   "change": "Diode with a gentle peak filter in front, then a soft clip with the same filter. One slow envelope moves both, and a low-pass before them. For brass swells."
+  },
+  {
+   "name": "Growl from two sines",
+   "change": "Sine plus one of its own harmonics into a soft clip with much drive. Raise only the harmonic, 0 to 70 %. It sounds as if the distortion opened. See techno-growl-lead."
+  },
+  {
+   "name": "Squelch with a clip only",
+   "change": "High-pass with low resonance before one soft or hard clip. The low part is gone, the clicky part is driven."
+  },
+  {
+   "name": "Megaphone",
+   "change": "Sine fold with about 9 dB drive, high-pass behind it that follows the pitch curve, chorus, low cut, delay of about 65 ms."
+  },
+  {
+   "name": "Downsampled edge",
+   "change": "A little rate reduction mixed in low under a voice sound. Reads as speech synthesis. See bit-and-rate-reduction."
+  },
+  {
+   "name": "Printed chain",
+   "change": "Record chorus, hard clip and a moving high-pass into the oscillator, clear the effects, add an ordinary filter and a second distortion, record again. Each round is cleaner to play than the full chain."
+  }
+ ],
+ "notes": [
+  "Change the type of each stage before you add a stage.",
+  "A multiband compressor used as a last stage lifts hiss. That helps sirens and glitch sounds and hurts deep plucks.",
+  "Add distortion after printing if the source has random jumps, so that the level can be evened first.",
+  "Orders that worked for whole sounds. Bending resonant lead: soft clip, phaser, dotted ping-pong echo, reverb. Techno lead: hard clip nearly at full, chorus with frozen rate and without lows, a second shaper for grit, low cut, much of a very large reverb on a send. Acid: ensemble, distortion with phaser and EQ, dotted echo. Stepped FM line: comb, distortion, high-pass against boxiness, then a band-pass stepped note by note. Bowed resonator: low-pass, distortion, shimmer, echo, reverb.",
+  "For guitar-like leads the last touch is a compressor that pulls the attack forward against the tails."
+ ],
+ "related": [
+  "waveshaping-and-folding",
+  "saturation-and-clipping",
+  "distorted-resonant-lead",
+  "resonance",
+  "bit-and-rate-reduction",
+  "modulation-effects",
+  "one-shot-screech"
+ ],
+ "terms": [
+  "drive",
+  "overdrive",
+  "fuzz",
+  "guitar pedals",
+  "effect order",
+  "fx chain",
+  "diode",
+  "hard clip",
+  "stacked distortion"
+ ]
+}

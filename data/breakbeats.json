@@ -1,0 +1,180 @@
+{
+ "slug": "breakbeats",
+ "title": "Breakbeats",
+ "section": "drums",
+ "summary": "A recorded drum phrase cut into pieces that can be played in a new order, stretched, repeated and swapped.",
+ "choose": "For jungle, drum and bass, breaks, psydub and for fills in four-to-the-floor music. If only the feel of a live drummer is wanted, leave the loop whole and filter it. For evenly pulsing styles a break needs its kicks removed or it fights the main one.",
+ "why": "A break carries small timing errors, room and spill that glue its hits. When slices keep their own tail and room, any new order still sounds like the same drummer. This is why cutting works better than rebuilding with single hits.",
+ "steps": [
+  "Cut the loop to its exact length, so that it repeats without a jump.",
+  "Slice it: equal parts for a grid you know by heart, or at the transients for clean hits. Correct wrong marks by hand.",
+  "Put each slice on its own key or step, one-shot, with 1 to 3 ms fades.",
+  "Play the slices in their original order first.",
+  "Change little: double a kick, repeat the second beat, copy three steps to another place.",
+  "Make four phrases of one or two bars and order them, instead of one long random pattern.",
+  "Add one macro that shortens a loop inside the slice for stutters.",
+  "Lower hits that jump out one by one, then a limiter for density.",
+  "High-pass at 80 to 150 Hz if another kick or a bass runs along."
+ ],
+ "settings": [
+  {
+   "name": "Slices in the whole loop",
+   "sweet": "32 equal parts",
+   "range": "8 to 64",
+   "below": "cannot be reordered finely",
+   "above": "attacks and tails fall apart",
+   "moves": "use transient slicing for loose playing",
+   "basis": "once"
+  },
+  {
+   "name": "Tempo of the result",
+   "sweet": "120 to 175 BPM",
+   "range": "70 to 190 BPM",
+   "below": "drags",
+   "above": "loses its swing",
+   "moves": "stretch each slice, not the whole loop, beyond 15 % change",
+   "basis": "estimate"
+  },
+  {
+   "name": "Order kept",
+   "sweet": "60 to 80 % of the hits",
+   "range": "20 to 100 %",
+   "below": "no phrase to follow",
+   "above": "nothing new",
+   "moves": "more order in the first bars",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random pieces",
+   "sweet": "1/8 long, random start each",
+   "range": "1/16 to 1/2",
+   "below": "noise",
+   "above": "reads as the original",
+   "moves": "swap ordered and random bars",
+   "basis": "once"
+  },
+  {
+   "name": "Stutter loop inside a slice",
+   "sweet": "60 ms falling to 8 ms",
+   "range": "200 to 2 ms",
+   "below": "only a repeat",
+   "above": "a buzz with a pitch, 1 / length",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop length at rest when modulated",
+   "sweet": "half of its range",
+   "range": "30 to 70 %",
+   "below": "only one direction to move",
+   "above": "only one direction to move",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Limiter on the break",
+   "sweet": "3 to 6 dB",
+   "range": "0 to 12 dB",
+   "below": "loose",
+   "above": "flat, tiring",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slice fades",
+   "sweet": "1 to 3 ms",
+   "range": "0 to 10 ms",
+   "below": "clicks",
+   "above": "soft hits",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "It still sounds like one drummer in one room.",
+  "The backbeat can be found in every bar, also after heavy cutting.",
+  "The first bar tells the listener the pattern, the fourth breaks it."
+ ],
+ "faults": [
+  {
+   "hear": "Clicks",
+   "cause": "Cuts away from zero crossings",
+   "fix": "Fades of 1 to 3 ms"
+  },
+  {
+   "hear": "Sounds like a random generator",
+   "cause": "No fixed bars",
+   "fix": "Swap written and random phrases, keep the second and fourth beat"
+  },
+  {
+   "hear": "Double kick",
+   "cause": "The kick of the break meets the main kick",
+   "fix": "High-pass the break or mute those slices"
+  },
+  {
+   "hear": "Stretched and washed out",
+   "cause": "The whole loop was stretched",
+   "fix": "Stretch or slow each slice for itself, so that every hit stays on time"
+  },
+  {
+   "hear": "Slices play other pitches",
+   "cause": "Notes were transposed",
+   "fix": "In a slice instrument a transposed phrase picks other slices. Tune the slices instead"
+  },
+  {
+   "hear": "No level",
+   "cause": "Peaks of single hits",
+   "fix": "Trim these first, limit after"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Four breaks, one grid",
+   "change": "Cut four breaks into the same number of slices. Any step may then take its hit from another break: the best kick from one, the best snare from another. Per step choose slice, break, direction and loop length."
+  },
+  {
+   "name": "Shrinking loop on one knob",
+   "change": "The first bit of travel switches the slice from one-shot to loop, the rest shortens the loop end toward zero, counted from the slice start. Each hit stutters faster until it buzzes. A second slow random moves it for glitches."
+  },
+  {
+   "name": "Slow slices",
+   "change": "Each slice is read slower while its start stays on the grid. Hits stay in time and smear. Move the amount by an LFO."
+  },
+  {
+   "name": "Pitched break",
+   "change": "A comb filter tuned to the root as colour, 20 to 50 % wet."
+  },
+  {
+   "name": "Sliced synth line",
+   "change": "Print one bar of any squelch, level it, slice it automatically and play the pieces in a new order with the same shrinking loop. Works as a drum part."
+  },
+  {
+   "name": "Random retrigger bus",
+   "change": "Hats, tablas and room hits into a retriggerer with chance on step and length, wet only. Print, choose, place."
+  }
+ ],
+ "notes": [
+  "Reverse and forward loop per step give fills without new samples.",
+  "Old fast breaks and sped-up voices come from short sampler memory: sounds were recorded fast to fit. Working inside that limit leads to that style.",
+  "A sub oscillator under the slices replaces a weak recorded kick."
+ ],
+ "related": [
+  "percussion-loops",
+  "drum-rolls-and-fills",
+  "granular",
+  "resampling-and-freezing",
+  "polyrhythm-and-swing",
+  "compression-and-transients"
+ ],
+ "terms": [
+  "break",
+  "amen",
+  "jungle",
+  "slicing",
+  "chopped break",
+  "drum and bass",
+  "slicer",
+  "sampler drums",
+  "stutter"
+ ]
+}

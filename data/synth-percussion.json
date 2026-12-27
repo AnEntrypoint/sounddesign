@@ -1,0 +1,199 @@
+{
+ "slug": "synth-percussion",
+ "title": "Synth percussion",
+ "section": "drums",
+ "summary": "Small tuned or half-tuned hits between kick and hat: blips, pings, wood, metal and clangs, made from an oscillator, a ringing filter or FM.",
+ "choose": "Use it to fill gaps in a groove and to give a pattern a voice of its own. For hand drums and skins with real resonance use physical-drums. For drums that seem to melt see liquid-drums. For one-shots that lead a transition see zaps.",
+ "why": "A struck object has a clear low tone and overtones that die sooner and are not whole multiples. A short oscillator gives the first, a briefly ringing filter or an inharmonic FM gives the second. The shorter the ring, the more it is wood. The longer and the less harmonic, the more it is metal or glass.",
+ "steps": [
+  "Fundamental: one oscillator, attack 0, sustain 0, decay 30 to 150 ms.",
+  "Pitch envelope on it: 3 to 24 semitones down in 5 to 40 ms.",
+  "Overtone: a resonant band-pass or low-pass tuned above the fundamental, at a ratio such as 1.5, 2.3 or 2.8. Open its resonance by an envelope, so that it rings for a moment only.",
+  "Blend that filter 30 to 60 % with the dry tone.",
+  "Second resonator in series for odd partials: flanger, comb or string type, short feedback, 10 to 40 % wet.",
+  "Move one value of the second filter with a smooth random, so that hits differ.",
+  "Turn strength off for hits that must be equal, on for everything played.",
+  "Finish with an echo in tempo for a spacey one, or distortion for a physical one."
+ ],
+ "settings": [
+  {
+   "name": "Fundamental",
+   "sweet": "150 to 900 Hz",
+   "range": "70 Hz to 3 kHz",
+   "below": "reads as a kick or tom",
+   "above": "a tick",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay of the tone",
+   "sweet": "30 to 150 ms",
+   "range": "8 to 500 ms",
+   "below": "click",
+   "above": "a note, clashes with the lead",
+   "moves": "tempo and density",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch drop",
+   "sweet": "3 to 24 semitones in 5 to 40 ms",
+   "range": "0 to 48 semitones, 2 to 120 ms",
+   "below": "static beep",
+   "above": "a zap",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Overtone ratio",
+   "sweet": "1.5 to 3.2, not whole",
+   "range": "1.2 to 8",
+   "below": "thick",
+   "above": "glassy, detached",
+   "moves": "lower is wood, higher is metal",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance for a ping from noise",
+   "sweet": "70 to 90 % of the way to self-ringing",
+   "range": "50 to 98 %",
+   "below": "only hiss",
+   "above": "a pure whistle",
+   "moves": "leave some noise in",
+   "basis": "estimate"
+  },
+  {
+   "name": "FM offset for a clang",
+   "sweet": "any offset that is not a multiple of 12 semitones, for example 6, 11 or 18",
+   "range": "1 to 40 semitones",
+   "below": "organ like when harmonic",
+   "above": "bright noise",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "FM decay",
+   "sweet": "20 to 80 ms",
+   "range": "5 to 400 ms",
+   "below": "tick",
+   "above": "a bell",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random step for blip patterns",
+   "sweet": "1/16",
+   "range": "1/32 to 1/8",
+   "below": "bubbling",
+   "above": "too sparse to read as a pattern",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "120 to 300 Hz",
+   "range": "60 Hz to 1 kHz",
+   "below": "mud",
+   "above": "thin",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level under the main drums",
+   "sweet": "-10 to -6 dB",
+   "range": "-20 to -3 dB",
+   "below": "unheard",
+   "above": "takes over the beat",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Each hit has a material you can name: wood, tin, glass, skin.",
+  "The pattern can play for 16 bars without asking for attention.",
+  "None of the hits sits exactly on a strong note of the lead unless it is meant to."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like a beep",
+   "cause": "No pitch movement and only one partial",
+   "fix": "Pitch drop of 5 semitones in 10 ms, add the ringing filter"
+  },
+  {
+   "hear": "Out of key",
+   "cause": "Ring too long and tuned by chance",
+   "fix": "Tune the filter to the root or fifth, or shorten the ring below 60 ms"
+  },
+  {
+   "hear": "Harsh whistle",
+   "cause": "Resonance stays open",
+   "fix": "Close it by an envelope in 20 to 80 ms"
+  },
+  {
+   "hear": "Random steps thump in the bass",
+   "cause": "Some values fall below 150 Hz",
+   "fix": "Low cut, or narrow the range"
+  },
+  {
+   "hear": "A few hits jump out",
+   "cause": "Random pitch meets the sensitive band",
+   "fix": "Limiter with 2 to 5 dB, or trim the range"
+  },
+  {
+   "hear": "Always the same",
+   "cause": "Nothing depends on strength or chance",
+   "fix": "Random on the second filter, 5 to 20 % of its range"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Pinging filter",
+   "change": "Noise into a low-pass or band-pass with high but not full resonance, key tracking 100 %, short level envelope. Write an up, down, up, down line and ride the decay by hand while recording. Cut out the best loop."
+  },
+  {
+   "name": "Random noise pings",
+   "change": "Only noise, band-pass 24 dB, a new cutoff every 1/16 around a chosen centre, and a slow one-bar sweep of that centre, downward first."
+  },
+  {
+   "name": "Sine blips on a grid",
+   "change": "One sine, its pitch moved by a loop of 16 drawn random steps, mostly high. The same loop repeats, so it becomes a riff. Fade in smoothing halfway for liquid slides. Print a stepped and a smooth take of each and use them as answers."
+  },
+  {
+   "name": "Clang",
+   "change": "Sine carrier, sine modulator at an odd offset, both without key tracking, one short envelope on level and FM."
+  },
+  {
+   "name": "Drum and bass note in one",
+   "change": "Long decay on the resonators, fundamental at 50 to 90 Hz, drive. The hit ends as a growling note."
+  },
+  {
+   "name": "Skin pluck",
+   "change": "Near triangle wave with stretched partials and no wires, a little of the feeding delays mixed in, longer reverb."
+  }
+ ],
+ "notes": [
+  "Percussion that has no job in the groove should not key-track. Percussion that answers the lead should.",
+  "Record minutes of a random patch without delay, keep the best 5 %, put the delay on the cuts."
+ ],
+ "related": [
+  "physical-drums",
+  "liquid-drums",
+  "noise-as-a-source",
+  "band-pass-ringing",
+  "fm-ratios-and-operators",
+  "percussion-loops",
+  "zaps"
+ ],
+ "terms": [
+  "blip",
+  "perc",
+  "tom",
+  "woodblock",
+  "cowbell",
+  "clang",
+  "ping",
+  "bongo",
+  "metal hit",
+  "glitch percussion",
+  "click"
+ ]
+}

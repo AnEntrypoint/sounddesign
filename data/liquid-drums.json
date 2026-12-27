@@ -1,0 +1,188 @@
+{
+ "slug": "liquid-drums",
+ "title": "Liquid drums",
+ "section": "drums",
+ "summary": "Hand-drum loops that seem to swim: every hit bends, wobbles and leaves a watery trail while the rhythm stays readable.",
+ "choose": "For psydub, psychedelic downtempo and breaks in psytrance. It needs a loop with lows, mids and highs, such as a djembe or tabla pattern. Hats and shakers have too narrow a range and only hiss. If you want a clear pitch from a drum, use resonators-as-effects.",
+ "why": "A frequency shifter moves all partials by the same number of hertz. Low partials move by a large part of their pitch, high ones hardly at all, so the drum bends in a way no real object can. When left and right shift in opposite directions, the motion also turns around the head.",
+ "steps": [
+  "Choose a dry hand-drum loop with a wide range. Make it mono for setting up.",
+  "Low shelf before the shifter, -4 to -9 dB below 200 Hz. The body distorts when it is moved up. A full low cut takes too much.",
+  "Frequency shifter, 100 % wet. Widen its range from the usual twenty hertz to 100 to 400 Hz.",
+  "Random A: stepped random with much smoothing, 3 to 8 Hz, 20 to 40 % depth on the shift. This is the wobble.",
+  "Random B: the same at 0.1 to 0.5 Hz, added on top. This is the slow sweep.",
+  "Restore width by letting the right side shift against the left.",
+  "Hit accent: let the drum trigger a short envelope of 40 to 150 ms that pushes the shift upward by a small amount.",
+  "Put one short random delay before the shifter and one after it, each at about 50 % mix. The first leaves a metallic tail, the shifter then makes it flow.",
+  "Low cut the end, lift a high shelf by 2 to 4 dB.",
+  "Put wobble, sweep, accent and shift on four controls and record several minutes by hand."
+ ],
+ "settings": [
+  {
+   "name": "Shift range",
+   "sweet": "100 to 400 Hz",
+   "range": "20 Hz to 2 kHz",
+   "below": "almost only a phaser",
+   "above": "broken radio",
+   "moves": "lower for low drums",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fast random rate",
+   "sweet": "3 to 8 Hz, smoothed",
+   "range": "1 to 20 Hz",
+   "below": "slow drift only",
+   "above": "rough buzz",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fast random depth",
+   "sweet": "20 to 40 % of the range",
+   "range": "5 to 80 %",
+   "below": "dry loop",
+   "above": "hits lose their place",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slow random rate",
+   "sweet": "0.1 to 0.5 Hz",
+   "range": "0.03 to 1 Hz",
+   "below": "not noticed",
+   "above": "fights the fast one",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low shelf before it",
+   "sweet": "-4 to -9 dB below 200 Hz",
+   "range": "0 to -18 dB",
+   "below": "growl on every low hit",
+   "above": "thin",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Accent envelope on the shift",
+   "sweet": "decay 40 to 150 ms, 10 to 25 % of the range",
+   "range": "10 to 400 ms, 5 to 60 %",
+   "below": "no attack",
+   "above": "every hit is a zap",
+   "moves": "one direction only",
+   "basis": "estimate"
+  },
+  {
+   "name": "Trigger level for the accent",
+   "sweet": "silent below 50 %, then rising",
+   "range": "30 to 70 %",
+   "below": "double triggers",
+   "above": "soft hits missed",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Delay time around the shifter",
+   "sweet": "5 to 25 ms, moved by random up to a third",
+   "range": "1 to 60 ms",
+   "below": "flanging",
+   "above": "separate echoes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay feedback",
+   "sweet": "30 to 60 %",
+   "range": "10 to 85 %",
+   "below": "no tail",
+   "above": "rings over the next hit",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix of each delay",
+   "sweet": "about 50 %",
+   "range": "20 to 80 %",
+   "below": "dry",
+   "above": "rhythm blurs",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You can still clap the original pattern.",
+  "No bar repeats exactly.",
+  "In mono it still bends, only without the turn."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like a phaser",
+   "cause": "Range too small",
+   "fix": "Widen it to more than 100 Hz"
+  },
+  {
+   "hear": "Distorted lows",
+   "cause": "Body shifted upward",
+   "fix": "Deeper low shelf before the shifter"
+  },
+  {
+   "hear": "Accents stutter",
+   "cause": "The trigger fires twice on one hit",
+   "fix": "Move the threshold up, use a trigger curve that is less steep"
+  },
+  {
+   "hear": "Accents smear",
+   "cause": "An envelope follower copies the tail of the drum",
+   "fix": "Let the hit start an own envelope with a set decay"
+  },
+  {
+   "hear": "Rhythm gone",
+   "cause": "Fast random too deep",
+   "fix": "Lower it to 20 %, or mix in 20 to 40 % of the dry loop"
+  },
+  {
+   "hear": "Loop is audible under the effect",
+   "cause": "Same bar over and over",
+   "fix": "Print long takes, cut the best bars together"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Easy version",
+   "change": "One shelf and one shifter with two randoms. Sets up in a few minutes and gives most of the effect."
+  },
+  {
+   "name": "Phaser instead",
+   "change": "4 to 8 stages, feedback 30 to 60 %, centre moved by the same two randoms. Close, but without the bend."
+  },
+  {
+   "name": "Restarted random",
+   "change": "Let each hit also restart the random, so that the same pattern bends in the same way in every bar."
+  },
+  {
+   "name": "Tabla and mouth sounds",
+   "change": "The same chain on tongue clicks or tabla. Shift range 60 to 200 Hz."
+  }
+ ],
+ "notes": [
+  "The amount of width is the difference between left and right shift. Set the motion in mono first, otherwise you only hear the width.",
+  "A manual control for the shift is worth more than another random. Hand moves at the end of a phrase sound intended."
+ ],
+ "related": [
+  "physical-drums",
+  "percussion-loops",
+  "modulation-effects",
+  "psydub-structure",
+  "resonators-as-effects",
+  "all-pass-dispersion"
+ ],
+ "terms": [
+  "watery drums",
+  "liquid percussion",
+  "frequency shifter drums",
+  "psychedelic tabla",
+  "djembe",
+  "wobbly drums",
+  "psydub percussion"
+ ]
+}

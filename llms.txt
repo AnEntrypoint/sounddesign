@@ -28,6 +28,21 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [FM bass](bass/fm-bass.html): A bass from two or three sine-like oscillators where one bends the phase of the other. It gives hard, woody, rubbery or metallic lows that a filter cannot make.
 - [Bendy bass](bass/bendy-bass.html): A bass whose notes fall, rise or swing in pitch. It serves as an answer to a steady bass, as a one-shot, or as a rubbery lead voice in the low register.
 - [Reese and wobble](bass/reese-and-wobble.html): Detuned saws whose slow beating makes a dark moving mass, and the wobble, a filter or pitch that swings in time.
+- [Kick synthesis](drums/kick-synthesis.html): A kick is one sine whose pitch falls very fast and then stands still, shaped by a level curve, with a few milliseconds of click on top. All electronic kicks are this body with other numbers.
+- [Kick click and punch](drums/kick-click-and-punch.html): The first 10 to 30 ms of a kick: the click that makes it readable on any speaker and the fast part of the sweep that is felt as a punch.
+- [Kick tail and tuning](drums/kick-tail-and-tuning.html): The part of the kick after the punch: which note it stands on, how long it lasts and at which point of its wave it stops. This decides whether a bass can stand next to it.
+- [Kick processing](drums/kick-processing.html): What to do with a kick after it is made or chosen: reshape it in time, level, drive, EQ and room, in the order that does least harm.
+- [Goa and soft kicks](drums/goa-and-soft-kicks.html): Rounder, warmer kicks with a low click and a longer body: for goa, psydub, downtempo and deep grooves, and for old-school psytrance.
+- [Techno kick and rumble](drums/techno-kick-and-rumble.html): A kick that owns the low end by itself: short and dry with a sub locked to it, or wide and dark with a rumble made from its own reverb.
+- [Snare synthesis](drums/snare-synthesis.html): A snare is a short falling tone for the body, a noise burst for the attack and a second, washier noise for the tail. Each layer owns one stretch of time.
+- [Snare processing](drums/snare-processing.html): Making an existing snare fit: tuning, tone, tail, room, echo and the jump forward in the mix.
+- [Hi-hats and noise](drums/hi-hats-and-noise.html): Short bright noise or metal that carries the time between the kicks. Closed hats mark the sixteenths, the open hat marks the offbeat.
+- [Synth percussion](drums/synth-percussion.html): Small tuned or half-tuned hits between kick and hat: blips, pings, wood, metal and clangs, made from an oscillator, a ringing filter or FM.
+- [Liquid drums](drums/liquid-drums.html): Hand-drum loops that seem to swim: every hit bends, wobbles and leaves a watery trail while the rhythm stays readable.
+- [Percussion loops](drums/percussion-loops.html): Repeating beds of small hits that glue kick and bass together and give a section its own gait. Made by layering, by random processes that are printed and cut, or from found sounds.
+- [Breakbeats](drums/breakbeats.html): A recorded drum phrase cut into pieces that can be played in a new order, stretched, repeated and swapped.
+- [Drum rolls and fills](drums/drum-rolls-and-fills.html): Dense repeats and short breaks in the pattern that tell the listener that something ends or begins.
+- [Physical drums](drums/physical-drums.html): Drums made like real ones: a short strike feeds a set of ringing tones that stand for skin, wood, metal or a tube.
 - [FM lead](leads/fm-lead.html): A two operator FM tone turned into a lead by what follows it: a slow chorus, a folder or distortion, and a resonant high-pass that is played by hand. It cuts through a full mix with very little low end.
 - [Random FM line](leads/random-fm-line.html): One repeated root note where every step gets its own cutoff, FM depth, pan and length. The changes of tone are heard as a melody.
 - [Forest FM sequence](leads/forest-fm-sequence.html): A long held FM tone that changes its colour on every sixteenth. One random value moves several targets through different curves.
@@ -55,3 +70,15 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Atmosphere from a recording](space/atmosphere-from-a-recording.html): A bed of sound made from a file: a field recording, one chord, or a part of the track itself. It gives a scene its own air.
 - [Dub chords](space/dub-chords.html): One short chord, usually minor, whose life is in its echoes and filter. The note is over at once, the space goes on.
 - [Generative patches](space/generative-patches.html): A patch that plays itself: hold one note and it makes phrases, colours and rhythm that never repeat exactly. You record it and keep the good minutes.
+- [Distortion chains](mix/distortion-chains.html): Several distortion stages in a row with filters and slow modulation between them. The order of the parts makes the sound more than any single stage.
+- [Bass processing](mix/bass-processing.html): What may be done to a bass after the oscillator, and what is better done inside it.
+- [EQ and masking](mix/eq-and-masking.html): Giving each sound a place in the spectrum so that all can be heard, with as few and as gentle cuts as possible.
+- [Compression and transients](mix/compression-and-transients.html): Changing how a sound moves in level: more front, more tail, or less jumping about.
+- [Sidechain and pumping](mix/sidechain-and-pumping.html): Turning one sound down in the rhythm of another, either unheard, to make room for kick and bass, or loudly, as a groove.
+- [Delay and throws](mix/delay-throws.html): Echo as rhythm, as a tail for sparse notes, and as an instrument that is thrown in for single hits.
+- [Reverb choices](mix/reverb-choices.html): Which room for which job: a shared one for glue, a short one for size, a huge one as an instrument, and when none is better.
+- [Stereo width](mix/stereo-width.html): Making sounds wide so that they are also right in mono, and deciding who owns the middle and who the sides.
+- [Modulation effects](mix/modulation-effects.html): Chorus, flanger, phaser, frequency shifter and very short moving delays: used slowly as life, frozen as a colour, and at audio rate as a sound source.
+- [Saturation and clipping](mix/saturation-and-clipping.html): Small amounts of distortion for density, loudness and evenness: tube or tape type curves, soft clip and hard clip.
+- [Levels and loudness](mix/levels-and-loudness.html): A starting balance, headroom and the order in which things are turned up, so that the mix is loud without a fight at the end.
+- [Resonators as effects](mix/resonators-as-effects.html): Tuned combs, band-pass banks and chord resonators placed behind any sound, so that noise, drums, voices or random FM take on the key of the track.

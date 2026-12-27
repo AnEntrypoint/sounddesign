@@ -1,0 +1,179 @@
+{
+ "slug": "techno-kick-and-rumble",
+ "title": "Techno kick and rumble",
+ "section": "drums",
+ "summary": "A kick that owns the low end by itself: short and dry with a sub locked to it, or wide and dark with a rumble made from its own reverb.",
+ "choose": "For techno, minimal and warehouse styles, and for psytrance sections without a rolling bass. Not for a rolling sixteenth bass: the rumble fills exactly the space those notes need. Take kick-synthesis and rolling-psytrance-bass there.",
+ "why": "A rumble is the kick itself, spread in time and ducked by the next kick. As it comes from the same tones it cannot be out of key. The duck makes the gap that gives the beat its push.",
+ "steps": [
+  "Make a dry kick: sine falling to the root, length about one sixteenth, or a filter that whistles by itself with a fast fall of its cutoff.",
+  "Copy it to a second channel. Send the copy into a reverb of 1.5 to 4 s, fully wet, with little width.",
+  "Low-pass the reverb at 100 to 250 Hz with 12 to 24 dB per octave. Cut below 30 Hz.",
+  "Drive it by 3 to 9 dB, then low-pass again if it buzzes.",
+  "Make it mono below 120 Hz.",
+  "Duck it with the kick: silent for the first 60 to 120 ms, back at full by the middle of the beat.",
+  "Set the level so that the rumble is felt between the kicks but not heard as a second bass.",
+  "Print dry kick and rumble as two samples and edit each alone."
+ ],
+ "settings": [
+  {
+   "name": "Dry kick length",
+   "sweet": "90 to 180 ms",
+   "range": "60 to 350 ms",
+   "below": "a tock",
+   "above": "no room for the rumble",
+   "moves": "longer without a rumble",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb time for the rumble",
+   "sweet": "1.5 to 4 s",
+   "range": "0.6 to 10 s",
+   "below": "a slap",
+   "above": "an even drone without a beat",
+   "moves": "shorter at high tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass on the rumble",
+   "sweet": "100 to 250 Hz",
+   "range": "70 to 600 Hz",
+   "below": "only pressure, no movement",
+   "above": "reads as a hall",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Duck: silent after the kick",
+   "sweet": "60 to 120 ms",
+   "range": "30 to 200 ms",
+   "below": "kick loses its front",
+   "above": "the beat gallops",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rumble level under the kick",
+   "sweet": "-12 to -6 dB",
+   "range": "-24 to -3 dB",
+   "below": "not felt",
+   "above": "kick drowns",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive on the rumble",
+   "sweet": "3 to 9 dB",
+   "range": "0 to 24 dB",
+   "below": "thin",
+   "above": "noise wall",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance of a filter kick",
+   "sweet": "just past the point where it whistles by itself",
+   "range": "90 % of that point to full",
+   "below": "no body",
+   "above": "level jumps, hard to control",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Sub note under a kick",
+   "sweet": "starts at zero under the kick, back within 20 to 60 ms",
+   "range": "back within 10 to 120 ms",
+   "below": "beats against the tail",
+   "above": "a hole",
+   "moves": "phase randomness 0 %",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of notes between the kicks, not ducked",
+   "sweet": "2 to 4 dB below the ducked ones",
+   "range": "0 to 8 dB below",
+   "below": "jump out",
+   "above": "groove disappears",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can count the beat with only the rumble playing, since the gaps are clear.",
+  "Mono and stereo are the same below 120 Hz.",
+  "Kick and sub look like one endless sine on a scope."
+ ],
+ "faults": [
+  {
+   "hear": "Mud",
+   "cause": "Rumble open above 300 Hz or not ducked",
+   "fix": "Lower the low-pass, deepen the duck"
+  },
+  {
+   "hear": "Kick loses its hit",
+   "cause": "Rumble comes back too early",
+   "fix": "Hold the duck 20 to 40 ms longer"
+  },
+  {
+   "hear": "Bars differ in weight",
+   "cause": "Sub starts at a random phase, or free running oscillators in the kick",
+   "fix": "Phase randomness 0 %, or print a row of hits and keep one"
+  },
+  {
+   "hear": "Rumble wanders left and right",
+   "cause": "Stereo reverb in the low end",
+   "fix": "Mono below 120 Hz"
+  },
+  {
+   "hear": "Rumble has a wrong note",
+   "cause": "Room tone of the reverb or a click with pitch",
+   "fix": "Feed it only the tail of the kick, or filter the send"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Filter kick",
+   "change": "Oscillators off, ladder low-pass, resonance up until it whistles, very fast envelope from high to low on the cutoff. Then mix a little oscillator and noise under it for an analog undertone. Reverb for more boom."
+  },
+  {
+   "name": "Warehouse layer",
+   "change": "Print the same kick once more with a larger room and lay it over the dry one. Two samples, so each can be cut and filtered alone."
+  },
+  {
+   "name": "Minimal kick with locked sub",
+   "change": "Sine falling to the root, last two points on that root, click with its own short curve, no drive, no EQ. The sub begins as the tail dies, at the same point of the wave. One copy of the sub plays under the kick for two sixteenths on the root. A second copy plays free notes between the kicks, unducked and a little quieter: two short ones and a long one, with a slide or a step of one semitone."
+  },
+  {
+   "name": "One huge thump for an intro",
+   "change": "Any kick, highs lowered a little, into a small, a medium and a large reverb side by side, then two EQs that take out what the rooms pile up, so that only the low thump is left. Print it to one hit."
+  },
+  {
+   "name": "Mid layer over the sub",
+   "change": "Write the sub groove first. Then let an acid line without lows play only the accents of it."
+  }
+ ],
+ "notes": [
+  "Free running oscillators make every hit different. Record a row of hits, let each ring out, choose the best and load that one. Keep the muted source track.",
+  "A little distortion on the low end, switched on for a moment, makes mistakes in the sub audible. Switch it off again.",
+  "One synth and a few plain effects are enough for all drums and melodies of a techno track. For very precise modern kicks a curve editor is the better tool."
+ ],
+ "related": [
+  "kick-synthesis",
+  "kick-tail-and-tuning",
+  "sidechain-and-pumping",
+  "reverb-choices",
+  "techno-structure",
+  "acid-bass",
+  "kick-and-bass-fit"
+ ],
+ "terms": [
+  "rumble",
+  "warehouse kick",
+  "techno bass drum",
+  "reverb kick",
+  "minimal kick",
+  "self oscillating kick",
+  "sub kick",
+  "industrial kick"
+ ]
+}

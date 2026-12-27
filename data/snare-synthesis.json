@@ -1,0 +1,179 @@
+{
+ "slug": "snare-synthesis",
+ "title": "Snare synthesis",
+ "section": "drums",
+ "summary": "A snare is a short falling tone for the body, a noise burst for the attack and a second, washier noise for the tail. Each layer owns one stretch of time.",
+ "choose": "Use it when a snare has to fit a key or a style exactly. For a played, acoustic one with ringing wires use the modal version below or physical-drums. If you already have a good sample, go to snare-processing.",
+ "why": "It is the reverse of a kick. There the tone makes the attack and the noise is an extra. Here the noise makes the attack and the tone only gives size. A tone that falls from the start pulls the ear to the drum head, so it has to stay quiet in the first milliseconds.",
+ "steps": [
+  "Body: one sine with two pitch points, about 250 Hz falling to about 150 Hz. Alone it sounds like a tom.",
+  "Keep its level low for the first 5 to 10 ms, then let it swell and die within 80 to 160 ms.",
+  "Click: a short sharp sample or 2 to 8 ms of noise, high-passed at 1 to 2 kHz.",
+  "Wash: a reverb tail or white noise, high-passed at 300 to 800 Hz. Skip its pre-delay with the start offset and give it 5 to 15 ms attack, so that it has no snap of its own.",
+  "Flavour: wire rattle, noise or a foley hit. Mostly in the attack, a little in the body, nothing in the tail.",
+  "High-pass every layer except the sine.",
+  "Send all of it through one distortion. With the sine kept low, mainly the noise is driven.",
+  "Check that only the wash still sounds after 120 ms, then set the length to the groove."
+ ],
+ "settings": [
+  {
+   "name": "Body pitch",
+   "sweet": "250 falling to 150 Hz",
+   "range": "start 180 to 350 Hz, end 90 to 200 Hz",
+   "below": "reads as a tom or kick",
+   "above": "thin, rim like",
+   "moves": "tune the end to the root or the fifth",
+   "basis": "once"
+  },
+  {
+   "name": "Time of the fall",
+   "sweet": "20 to 50 ms",
+   "range": "8 to 120 ms",
+   "below": "a click",
+   "above": "a tom",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Body length",
+   "sweet": "80 to 160 ms",
+   "range": "40 to 300 ms",
+   "below": "only noise",
+   "above": "a pitched drum",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Click length",
+   "sweet": "2 to 8 ms",
+   "range": "0.5 to 20 ms",
+   "below": "no definition",
+   "above": "a second hit",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass on the noise layers",
+   "sweet": "300 to 800 Hz",
+   "range": "150 Hz to 2 kHz",
+   "below": "mud with the kick",
+   "above": "paper thin",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack of the wash",
+   "sweet": "5 to 15 ms",
+   "range": "0 to 40 ms",
+   "below": "two attacks fight",
+   "above": "a reverse feel",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Total length",
+   "sweet": "150 to 300 ms at 140 BPM",
+   "range": "80 to 700 ms",
+   "below": "a tick",
+   "above": "the beat blurs",
+   "moves": "slower music takes more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive over the sum",
+   "sweet": "3 to 9 dB",
+   "range": "0 to 24 dB",
+   "below": "layers stay apart",
+   "above": "no attack left",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Differences between hits",
+   "sweet": "small changes of pitch, ring and noise, level steps within 3 dB",
+   "range": "up to 3 dB between equal hits",
+   "below": "machine gun",
+   "above": "sounds like a broken drum",
+   "moves": "",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "It reads as one drum, not as a stack.",
+  "Muting the body makes it small, muting the click makes it late, muting the wash makes it dry. If a mute changes nothing, throw the layer out.",
+  "The tail holds only the wash."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like a tom",
+   "cause": "Body too loud at the start or falls too slowly",
+   "fix": "Lower the sine for the first 5 to 10 ms"
+  },
+  {
+   "hear": "Not tight",
+   "cause": "Several layers ring on",
+   "fix": "Only the wash may ring in the tail"
+  },
+  {
+   "hear": "Flam",
+   "cause": "Layers start at different times",
+   "fix": "Trim pre-delay and silence from every start"
+  },
+  {
+   "hear": "Layers do not belong together",
+   "cause": "They come from different rooms",
+   "fix": "Make the wash by sending the flavour hit itself through a large reverb, print it, trim the start"
+  },
+  {
+   "hear": "Weak in the mix",
+   "cause": "No energy at 150 to 250 Hz, or none at 2 to 5 kHz",
+   "fix": "Lift the one that is missing by 2 to 3 dB"
+  },
+  {
+   "hear": "Tone buzzes",
+   "cause": "Sine too hot into the drive",
+   "fix": "Pull the sine down before the distortion, not after"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Three snares in a row",
+   "change": "Attack of one, body of another, tail of a third, joined in time with crossfades, each with its own offset, phase, pitch and gain. A tail that comes a little late turns one whack into a two-part ka-tshh."
+  },
+  {
+   "name": "Industrial",
+   "change": "Flavour from metal or building-site recordings. The wash is the same kind of hit through a huge reverb."
+  },
+  {
+   "name": "Modelled snare with wires",
+   "change": "A near triangle wave whose partials are stretched apart, sustain 0, short decay, plus a second curve that adds level, saw content and soft clipping only at the front. Low cut. Then four very short modulated delays tuned as resonators, each one fed by the others. One alone has a tone, four that feed each other become noise, and that is the wires. A blend of dry skin and wires works as the snare lever. Saturate, shorten again, add a small room, hold the peaks down with a compressor without make-up gain."
+  },
+  {
+   "name": "Rim into snare",
+   "change": "Build both as parameters of the same model and move all settings between them, instead of crossfading two sounds. Good for rolls that open up."
+  }
+ ],
+ "notes": [
+  "Quick variations of the modelled snare come from the delay times of the wires. Hits get their life from strength on level, attack curve and stretch.",
+  "Make drums in batches. Save the finished snare as a template, make many variants in one sitting, throw most of them away the next day.",
+  "Partials that are stretched, not whole multiples, are what the ear takes as a skin instead of a string."
+ ],
+ "related": [
+  "snare-processing",
+  "physical-drums",
+  "drum-rolls-and-fills",
+  "noise-as-a-source",
+  "modal-resonators",
+  "synth-percussion"
+ ],
+ "terms": [
+  "snare drum",
+  "sd",
+  "rimshot",
+  "snare layers",
+  "wires",
+  "acoustic snare",
+  "industrial snare",
+  "backbeat"
+ ]
+}

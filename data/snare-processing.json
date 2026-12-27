@@ -1,0 +1,163 @@
+{
+ "slug": "snare-processing",
+ "title": "Snare processing",
+ "section": "drums",
+ "summary": "Making an existing snare fit: tuning, tone, tail, room, echo and the jump forward in the mix.",
+ "choose": "Use it on samples and on finished synth snares. If the snare has the wrong character at the core, replace a layer in snare-synthesis instead of filtering. For a snare that turns into a transition see drum-rolls-and-fills and delay-throws.",
+ "why": "A snare is short and broad. Small changes in time are heard more than changes in tone: 20 ms more tail or a pre-delay moves it further than 3 dB of EQ.",
+ "steps": [
+  "Trim silence from the start and set the end by the groove, fade over the last 30 to 60 ms.",
+  "Tune it. Move a layered or recorded snare with a frequency shifter by some hertz, a pure synth body by transposing.",
+  "High-pass at 100 to 180 Hz, so that kick and bass keep their place.",
+  "Lift or lower one body band at 150 to 250 Hz and one snap band at 2 to 5 kHz. Not more.",
+  "If the ring of a resonant skin stays, cut that single tone, or shorten the tail.",
+  "Compress only to change the shape: slow attack for more snap, fast attack and no make-up gain to hold a wild peak down.",
+  "Place it in a room by a send: short room for the groove, plate or spring for a feature hit.",
+  "For a dub hit: throw it into a tape-like echo with feedback just past the point where it holds itself, let it build into distortion, print it and cut the end where you want it."
+ ],
+ "settings": [
+  {
+   "name": "Low cut",
+   "sweet": "100 to 180 Hz",
+   "range": "60 to 300 Hz",
+   "below": "mud with the kick",
+   "above": "no size",
+   "moves": "higher in dense mixes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shift for tuning",
+   "sweet": "up to 40 Hz up or down",
+   "range": "up to 120 Hz",
+   "below": "no harm at this end",
+   "above": "hollow, metallic",
+   "moves": "body pitch",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor attack for snap",
+   "sweet": "10 to 30 ms",
+   "range": "3 to 60 ms",
+   "below": "flat",
+   "above": "no effect on the body",
+   "moves": "release 50 to 120 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak taming",
+   "sweet": "2 to 5 dB, no make-up gain",
+   "range": "up to 10 dB",
+   "below": "no harm at this end",
+   "above": "sits behind the mix",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Room send",
+   "sweet": "-18 to -10 dB, 0.3 to 0.8 s",
+   "range": "-30 to -6 dB, up to 2.5 s",
+   "below": "dry",
+   "above": "pushes the beat back",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spring send, against the dry snare",
+   "sweet": "about -20 dB for colour, -8 dB for a feature",
+   "range": "-30 to -3 dB",
+   "below": "not heard",
+   "above": "the boing leads",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo feedback for a build-up",
+   "sweet": "just over self-hold, 100 to 105 %",
+   "range": "90 to 115 %",
+   "below": "dies away",
+   "above": "distorts within a second or two",
+   "moves": "put a limiter behind it",
+   "basis": "once"
+  },
+  {
+   "name": "Comb or resonator blend",
+   "sweet": "10 to 25 % wet",
+   "range": "0 to 50 %",
+   "below": "no added tone",
+   "above": "becomes a tuned plate",
+   "moves": "tune it to the root or fifth",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "It sits with the kick at the same distance from the listener, unless the space is meant.",
+  "In the full mix it is found at low volume.",
+  "Its tail ends before the next important hit."
+ ],
+ "faults": [
+  {
+   "hear": "Papery",
+   "cause": "Low cut too high or body too short",
+   "fix": "Lower the cut to 120 Hz, lengthen the body 20 to 40 ms"
+  },
+  {
+   "hear": "Drags",
+   "cause": "Pre-delay or slow start left in the sample",
+   "fix": "Trim the start"
+  },
+  {
+   "hear": "Tail comes up with every drive stage",
+   "cause": "Distortion lifts quiet parts",
+   "fix": "Shorten the decay again after driving"
+  },
+  {
+   "hear": "Rings a wrong note",
+   "cause": "One strong partial of the skin",
+   "fix": "Shift the drum by some hertz or notch that partial 3 to 8 dB"
+  },
+  {
+   "hear": "Echo runs away in a live set",
+   "cause": "Feedback over 100 % with nothing to stop it",
+   "fix": "Print it, or keep a limiter and one hand on the feedback"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Dub snare",
+   "change": "One hit, echo past self-hold, spring reverb beside it. Printed, the tail can be cut, faded or reversed."
+  },
+  {
+   "name": "Pitched snare",
+   "change": "A little comb filter on the snare adds a note without turning it into a synth."
+  },
+  {
+   "name": "Two-part snare",
+   "change": "Delay only the tail layer by 15 to 40 ms."
+  },
+  {
+   "name": "Snare from kick",
+   "change": "A traced drum plays clean at any pitch when both its tone and its noise part follow the keys. One snare gives a whole tuned set."
+  }
+ ],
+ "notes": [
+  "A shifter moves all partials by the same number of hertz. Their ratios change, as they do on a real drum when the skin is tightened. Transposing keeps the ratios, and that sounds like a slowed or sped recording.",
+  "In our own kits the spring is struck by rim and snare with a strength set for each kit, so it is part of the drum and not of the mix."
+ ],
+ "related": [
+  "snare-synthesis",
+  "delay-throws",
+  "reverb-choices",
+  "compression-and-transients",
+  "drum-rolls-and-fills",
+  "eq-and-masking"
+ ],
+ "terms": [
+  "snare mix",
+  "snare tail",
+  "dub snare",
+  "spring reverb snare",
+  "tune a snare",
+  "frequency shifter",
+  "snare compression"
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "slug": "resonators-as-effects",
+ "title": "Resonators as effects",
+ "section": "mix",
+ "summary": "Tuned combs, band-pass banks and chord resonators placed behind any sound, so that noise, drums, voices or random FM take on the key of the track.",
+ "choose": "Use one when a sound is right in texture and wrong or empty in pitch. For a playable string or bell build the resonator into the synth: comb-filters, modal-resonators, string-models. For already tonal chords it is too much, since each new tone meets each old one.",
+ "why": "A resonator answers only at its own frequencies and rings on after the input stops. Whatever strikes it, the answer has the pitch you set. The input decides rhythm, attack and brightness.",
+ "steps": [
+  "Choose the notes: root alone is always safe, root and fifth nearly always, a minor seventh chord for a section with one harmony.",
+  "Low cut the input at 100 to 250 Hz.",
+  "Run it in parallel, 20 to 50 % wet. Fully wet turns the source into a synth.",
+  "Set feedback so that the ring ends before the next important hit: 60 to 90 %.",
+  "Tune with a held note and a tuner. A comb is often some cents flat at high pitch.",
+  "Take the top off the ring by a low-pass in the loop or an EQ behind it.",
+  "EQ the booming first partial if it joins the bass.",
+  "Echo and reverb after that."
+ ],
+ "settings": [
+  {
+   "name": "Tuning",
+   "sweet": "root of the track",
+   "range": "root, fifth, octave, or a chord of 3 to 5 notes",
+   "below": "no pitch",
+   "above": "wrong with chord changes",
+   "moves": "key",
+   "basis": "several"
+  },
+  {
+   "name": "Octave of a resonator on a lead or drums",
+   "sweet": "root between 100 and 400 Hz",
+   "range": "40 Hz to 2 kHz",
+   "below": "boom",
+   "above": "whistle",
+   "moves": "up is metallic, down is robotic",
+   "basis": "estimate"
+  },
+  {
+   "name": "Blend",
+   "sweet": "20 to 50 %",
+   "range": "5 to 100 %",
+   "below": "unheard",
+   "above": "source gone",
+   "moves": "full wet for plucks and zaps",
+   "basis": "estimate"
+  },
+  {
+   "name": "Feedback",
+   "sweet": "60 to 90 %",
+   "range": "30 to 98 %",
+   "below": "colour only",
+   "above": "drone",
+   "moves": "higher notes need more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ring time",
+   "sweet": "150 to 600 ms",
+   "range": "40 ms to 5 s",
+   "below": "click",
+   "above": "chords run together",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on the input",
+   "sweet": "100 to 250 Hz",
+   "range": "60 to 500 Hz",
+   "below": "sub hits boom",
+   "above": "weak strike",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Damping, low-pass in the loop",
+   "sweet": "2 to 6 kHz",
+   "range": "800 Hz to 15 kHz",
+   "below": "dull",
+   "above": "glass, metal",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Scale snap, amount",
+   "sweet": "near full, just below for a natural tone",
+   "range": "50 to 100 %",
+   "below": "atonal",
+   "above": "robotic",
+   "moves": "spectral, all partials moved",
+   "basis": "once"
+  },
+  {
+   "name": "Low resonator under a line",
+   "sweet": "root near 39 to 60 Hz, parallel, tail filtered",
+   "range": "30 to 120 Hz",
+   "below": "not heard",
+   "above": "fights the bass",
+   "moves": "solo parts only",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The rhythm of the source is intact, and you can sing the note.",
+  "With the track running, nobody hears it as an effect.",
+  "It decays before the harmony moves."
+ ],
+ "faults": [
+  {
+   "hear": "Out of tune by a little",
+   "cause": "Comb tuned by number, not by ear",
+   "fix": "Hold a note, tune to a tuner, then set the octave"
+  },
+  {
+   "hear": "Ringing whistle",
+   "cause": "High partials ring as long as the low ones",
+   "fix": "Damping in the loop, dip at the whistle"
+  },
+  {
+   "hear": "Boom",
+   "cause": "First partial meets the bass",
+   "fix": "EQ it down 6 to 12 dB, or choose one octave higher"
+  },
+  {
+   "hear": "Clashes with the chord",
+   "cause": "Resonator stays while harmony moves",
+   "fix": "Root and fifth only, or automate the notes"
+  },
+  {
+   "hear": "Smeared",
+   "cause": "Ring longer than the pulse",
+   "fix": "Feedback down, or gate it"
+  },
+  {
+   "hear": "Snap to scale adds a smearing tail",
+   "cause": "Analysis window of the effect",
+   "fix": "Print the snapped sound, then chop it from the print"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Chord out of noise",
+   "change": "White noise, plucked by a falling volume shape, through a moving resonant band-pass, then a resonator on a minor seventh chord. No pitched oscillator. Shimmer reverb, or a delay for dub techno."
+  },
+  {
+   "name": "Voice noises in key",
+   "change": "Clicks, pops and nonsense syllables into a resonator on the root, first try the second octave, then an octave lower. Tame its highs. They then belong to the track."
+  },
+  {
+   "name": "Glitch pattern in key",
+   "change": "At the end of a chain of random blips a comb on the root, 30 % wet."
+  },
+  {
+   "name": "Break in a tube",
+   "change": "Comb behind a sliced break as colour, tuned to the root or moved by a macro."
+  },
+  {
+   "name": "Detuned colour",
+   "change": "A comb that is not on the root, mixed at 20 to 40 %, makes an FM line deeper and stranger. EQ it if it booms."
+  },
+  {
+   "name": "Snare tone",
+   "change": "10 to 25 % comb on a snare adds a note without changing the drum."
+  },
+  {
+   "name": "Low organ under a riff",
+   "change": "A very low resonator on the root beside a mid line. Filter its tail."
+  },
+  {
+   "name": "Snap everything to a scale",
+   "change": "A spectral effect moves all partials of any sound to the notes of a minor pentatonic scale. In front of it EQ: lows out, one mid band up. Behind it a resonance tamer, a second EQ and a limiter. For voices, feedback, random FM and growls. Fade it out toward a break and the raw noise returns."
+  },
+  {
+   "name": "Key-tracked EQ as body",
+   "change": "Behind a comb: a bank of parallel band-passes that follow the note, several layouts moved into each other."
+  },
+  {
+   "name": "Printed and frozen",
+   "change": "Record the ring of one hit and use it as a wave or a pad."
+  }
+ ],
+ "notes": [
+  "A comb rings as long as the voice lives. Inside a synth the release must be long. As an effect it does not matter.",
+  "Plus feedback gives all harmonics, minus feedback only the odd ones, hollow and an octave lower.",
+  "Put a comb with some movement behind a static FM tone, very low in the mix, and it lives.",
+  "Echo and reverb after a resonator can be louder than usual, since everything is in key."
+ ],
+ "related": [
+  "comb-filters",
+  "modal-resonators",
+  "percussion-loops",
+  "feedback-sound-design",
+  "vocal-chop",
+  "spectral-filtering",
+  "modulation-effects"
+ ],
+ "terms": [
+  "comb filter effect",
+  "chord resonator",
+  "tuned reverb",
+  "ring",
+  "pitch snap",
+  "autotune effects",
+  "make it in key",
+  "resonator",
+  "spectral scale"
+ ]
+}

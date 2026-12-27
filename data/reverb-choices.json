@@ -1,0 +1,222 @@
+{
+ "slug": "reverb-choices",
+ "title": "Reverb choices",
+ "section": "mix",
+ "summary": "Which room for which job: a shared one for glue, a short one for size, a huge one as an instrument, and when none is better.",
+ "choose": "Use reverb for distance, for glue between layers and for pads. For rhythm and clarity in fast lines take delay-throws. For sounds that others will place in a room, such as game sounds, print none at all.",
+ "why": "The ear judges distance by the share of reflected sound and by the gap between the sound and its first reflection. A short gap and much reverb is far away. A sound with a dry front and a late reverb is near, in a large room.",
+ "steps": [
+  "Set up one main room as a send, fully wet: 1.2 to 2.5 s, low cut 200 to 400 Hz, high cut 6 to 9 kHz.",
+  "Send all layers of one instrument to it. More send is farther, less is nearer.",
+  "Give the middle layer less and the wide layer more.",
+  "Pre-delay: 10 to 30 ms for near sounds, or as long as the attack of the sound.",
+  "Set up a second, huge one, 8 to 20 s, only for single hits and transitions.",
+  "Keep kick, bass and fast low notes out of both.",
+  "Before a drop close the sends one beat early or cut the return.",
+  "Print long tails and treat them as audio: reverse, chop, filter."
+ ],
+ "settings": [
+  {
+   "name": "Main room time",
+   "sweet": "1.2 to 2.5 s",
+   "range": "0.5 to 5 s",
+   "below": "dry, separate",
+   "above": "the mix sinks back",
+   "moves": "slower is longer",
+   "basis": "estimate"
+  },
+  {
+   "name": "Room for drums and bright hits",
+   "sweet": "0.3 to 0.8 s",
+   "range": "0.1 to 1.5 s",
+   "below": "no space",
+   "above": "slows the beat",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pads and cinematic hits",
+   "sweet": "4 to 12 s",
+   "range": "2 s to endless",
+   "below": "ordinary",
+   "above": "next chord collides with the last",
+   "moves": "chord changes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pre-delay with a slow attack",
+   "sweet": "equal to the attack, about 100 ms",
+   "range": "0 to 200 ms",
+   "below": "reverb starts before the sound opens",
+   "above": "a separate echo",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Pre-delay otherwise",
+   "sweet": "10 to 30 ms",
+   "range": "0 to 80 ms",
+   "below": "far away",
+   "above": "slap",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on the send",
+   "sweet": "200 to 400 Hz",
+   "range": "100 Hz to 1 kHz",
+   "below": "mud",
+   "above": "thin",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb on a psytrance lead",
+   "sweet": "barely heard, small, high damping",
+   "range": "0 to 25 % mix",
+   "below": "dry, may be right",
+   "above": "blurs sixteenths",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Rise of the mix for a blooming stab",
+   "sweet": "dry to 75 % over 1 bar",
+   "range": "50 to 100 %, 1/4 to 4 bars",
+   "below": "no bloom",
+   "above": "original lost early",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Tail range on one control",
+   "sweet": "1.2 to 12 s",
+   "range": "1.2 to 12 s",
+   "below": "no room",
+   "above": "endless",
+   "moves": "",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "Muted, it makes the mix smaller. Unmuted, you do not hear a reverb.",
+  "Low end is the same with and without it.",
+  "You can say for each sound how far away it is."
+ ],
+ "faults": [
+  {
+   "hear": "Muddy",
+   "cause": "Lows in the room",
+   "fix": "Low cut on the send, 200 to 400 Hz"
+  },
+  {
+   "hear": "Everything far away",
+   "cause": "Every sound has its own large reverb",
+   "fix": "One shared room, two at most"
+  },
+  {
+   "hear": "Layers do not belong together",
+   "cause": "Different rooms",
+   "fix": "Same room for all layers of the part"
+  },
+  {
+   "hear": "Attack smeared",
+   "cause": "Reverb on a plucked line",
+   "fix": "Longer pre-delay, less send, or build the tail into the envelope"
+  },
+  {
+   "hear": "Volume shape cuts the tail",
+   "cause": "Shape sits behind the reverb",
+   "fix": "Shape the oscillator level instead"
+  },
+  {
+   "hear": "Tail clashes with the next chord",
+   "cause": "Too long",
+   "fix": "One print per chord, exchanged with the chords"
+  },
+  {
+   "hear": "Wrong in a game or film",
+   "cause": "Room printed into the sound",
+   "fix": "Render dry, print colour effects only"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Stacked for cinema",
+   "change": "A small chamber with raised gain, a plate with much mix, then very long reverbs on a parallel channel. Everything low-cut at 350 to 400 Hz first. For rare brass or reese swells."
+  },
+  {
+   "name": "Imitated reverb",
+   "change": "Quiet unison an octave up, a little noise and a long faint tail in the envelope. The attack stays clean. Then only a small real room. For rave stabs, see rave-stab."
+  },
+  {
+   "name": "Long release as a room",
+   "change": "Amp release of 1.5 to 2 s on a swell acts like a reverb before the reverb."
+  },
+  {
+   "name": "Blooming stab",
+   "change": "Stab with its volume shape on the oscillator, reverb mix rising from dry while the note dies. Light drive, low cut before it."
+  },
+  {
+   "name": "Three rooms side by side",
+   "change": "Small, medium and large in parallel sends, EQ behind them against build-up. Print one hit. For intro thumps and low flutes."
+  },
+  {
+   "name": "Only the room",
+   "change": "One pluck per chord into a huge reverb. Record only the wet return, once per chord. Exchange the prints with the chords and move their start so that the pluck is not heard. A pad without a synth."
+  },
+  {
+   "name": "Tail that moves",
+   "change": "Short chord, very long convolved hall, and a high-pass on the result that is swept after the hit. The note stands, the tail brightens."
+  },
+  {
+   "name": "Shimmer or pitch-shifting",
+   "change": "For pads, organ and glass. Send level low, 10 to 25 %, since each pass adds an octave."
+  },
+  {
+   "name": "Spring inside a patch",
+   "change": "An all-pass filter and an all-pass delay in a row, the same pair twice with slightly other times, then gain."
+  },
+  {
+   "name": "Very short, very diffuse echo",
+   "change": "Acts as chorus and small room at once on plucks."
+  },
+  {
+   "name": "Granular reverb",
+   "change": "Holds the sound endlessly from a few grains. For intros and drones."
+  },
+  {
+   "name": "Depth as a performance",
+   "change": "Pan and reverb mix on a two-way pad: the sound moves back into the room and returns dry. Two slow randoms can steer it."
+  }
+ ],
+ "notes": [
+  "Convolution is best for one hit that is written around its tail. A synthetic one is easier to move.",
+  "Low-pass the input of a large reverb and lean on late reflections if the source is bright and clicky.",
+  "Fully wet reverb first and distortion behind it makes a wall. The other way round is a space.",
+  "If a layered lead sounds like several synths, less EQ and one room solves it more often than more EQ."
+ ],
+ "related": [
+  "delay-throws",
+  "stereo-width",
+  "eq-and-masking",
+  "reverse-and-swell",
+  "lead-layering",
+  "rave-stab",
+  "impacts"
+ ],
+ "terms": [
+  "reverb",
+  "room",
+  "hall",
+  "plate",
+  "spring",
+  "shimmer",
+  "pre-delay",
+  "space",
+  "tail",
+  "send",
+  "depth",
+  "convolution"
+ ]
+}

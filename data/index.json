@@ -453,6 +453,278 @@
    ]
   },
   {
+   "slug": "kick-synthesis",
+   "title": "Kick synthesis",
+   "section": "drums",
+   "page": "drums/kick-synthesis.html",
+   "data": "data/kick-synthesis.json",
+   "summary": "A kick is one sine whose pitch falls very fast and then stands still, shaped by a level curve, with a few milliseconds of click on top. All electronic kicks are this body with other numbers.",
+   "terms": [
+    "bass drum",
+    "bd",
+    "sine kick",
+    "psytrance kick",
+    "kick resynthesis",
+    "rip a kick",
+    "pitch envelope kick",
+    "kick from scratch"
+   ]
+  },
+  {
+   "slug": "kick-click-and-punch",
+   "title": "Kick click and punch",
+   "section": "drums",
+   "page": "drums/kick-click-and-punch.html",
+   "data": "data/kick-click-and-punch.json",
+   "summary": "The first 10 to 30 ms of a kick: the click that makes it readable on any speaker and the fast part of the sweep that is felt as a punch.",
+   "terms": [
+    "transient",
+    "attack",
+    "knock",
+    "beater",
+    "punchy kick",
+    "layered kick",
+    "boomy kick",
+    "snap"
+   ]
+  },
+  {
+   "slug": "kick-tail-and-tuning",
+   "title": "Kick tail and tuning",
+   "section": "drums",
+   "page": "drums/kick-tail-and-tuning.html",
+   "data": "data/kick-tail-and-tuning.json",
+   "summary": "The part of the kick after the punch: which note it stands on, how long it lasts and at which point of its wave it stops. This decides whether a bass can stand next to it.",
+   "terms": [
+    "kick length",
+    "kick in key",
+    "tune the kick",
+    "kick pitch",
+    "sub alignment",
+    "zero crossing",
+    "kick and sub phase"
+   ]
+  },
+  {
+   "slug": "kick-processing",
+   "title": "Kick processing",
+   "section": "drums",
+   "page": "drums/kick-processing.html",
+   "data": "data/kick-processing.json",
+   "summary": "What to do with a kick after it is made or chosen: reshape it in time, level, drive, EQ and room, in the order that does least harm.",
+   "terms": [
+    "fix a kick",
+    "boomy kick",
+    "kick eq",
+    "kick compression",
+    "kick reverb",
+    "kick sample",
+    "fish shape"
+   ]
+  },
+  {
+   "slug": "goa-and-soft-kicks",
+   "title": "Goa and soft kicks",
+   "section": "drums",
+   "page": "drums/goa-and-soft-kicks.html",
+   "data": "data/goa-and-soft-kicks.json",
+   "summary": "Rounder, warmer kicks with a low click and a longer body: for goa, psydub, downtempo and deep grooves, and for old-school psytrance.",
+   "terms": [
+    "warm kick",
+    "round kick",
+    "old school kick",
+    "downtempo kick",
+    "bouncy kick",
+    "deep kick",
+    "soft kick",
+    "dub kick"
+   ]
+  },
+  {
+   "slug": "techno-kick-and-rumble",
+   "title": "Techno kick and rumble",
+   "section": "drums",
+   "page": "drums/techno-kick-and-rumble.html",
+   "data": "data/techno-kick-and-rumble.json",
+   "summary": "A kick that owns the low end by itself: short and dry with a sub locked to it, or wide and dark with a rumble made from its own reverb.",
+   "terms": [
+    "rumble",
+    "warehouse kick",
+    "techno bass drum",
+    "reverb kick",
+    "minimal kick",
+    "self oscillating kick",
+    "sub kick",
+    "industrial kick"
+   ]
+  },
+  {
+   "slug": "snare-synthesis",
+   "title": "Snare synthesis",
+   "section": "drums",
+   "page": "drums/snare-synthesis.html",
+   "data": "data/snare-synthesis.json",
+   "summary": "A snare is a short falling tone for the body, a noise burst for the attack and a second, washier noise for the tail. Each layer owns one stretch of time.",
+   "terms": [
+    "snare drum",
+    "sd",
+    "rimshot",
+    "snare layers",
+    "wires",
+    "acoustic snare",
+    "industrial snare",
+    "backbeat"
+   ]
+  },
+  {
+   "slug": "snare-processing",
+   "title": "Snare processing",
+   "section": "drums",
+   "page": "drums/snare-processing.html",
+   "data": "data/snare-processing.json",
+   "summary": "Making an existing snare fit: tuning, tone, tail, room, echo and the jump forward in the mix.",
+   "terms": [
+    "snare mix",
+    "snare tail",
+    "dub snare",
+    "spring reverb snare",
+    "tune a snare",
+    "frequency shifter",
+    "snare compression"
+   ]
+  },
+  {
+   "slug": "hi-hats-and-noise",
+   "title": "Hi-hats and noise",
+   "section": "drums",
+   "page": "drums/hi-hats-and-noise.html",
+   "data": "data/hi-hats-and-noise.json",
+   "summary": "Short bright noise or metal that carries the time between the kicks. Closed hats mark the sixteenths, the open hat marks the offbeat.",
+   "terms": [
+    "hihat",
+    "hh",
+    "open hat",
+    "closed hat",
+    "ride",
+    "shaker",
+    "white noise hat",
+    "cymbal",
+    "offbeat hat"
+   ]
+  },
+  {
+   "slug": "synth-percussion",
+   "title": "Synth percussion",
+   "section": "drums",
+   "page": "drums/synth-percussion.html",
+   "data": "data/synth-percussion.json",
+   "summary": "Small tuned or half-tuned hits between kick and hat: blips, pings, wood, metal and clangs, made from an oscillator, a ringing filter or FM.",
+   "terms": [
+    "blip",
+    "perc",
+    "tom",
+    "woodblock",
+    "cowbell",
+    "clang",
+    "ping",
+    "bongo",
+    "metal hit",
+    "glitch percussion",
+    "click"
+   ]
+  },
+  {
+   "slug": "liquid-drums",
+   "title": "Liquid drums",
+   "section": "drums",
+   "page": "drums/liquid-drums.html",
+   "data": "data/liquid-drums.json",
+   "summary": "Hand-drum loops that seem to swim: every hit bends, wobbles and leaves a watery trail while the rhythm stays readable.",
+   "terms": [
+    "watery drums",
+    "liquid percussion",
+    "frequency shifter drums",
+    "psychedelic tabla",
+    "djembe",
+    "wobbly drums",
+    "psydub percussion"
+   ]
+  },
+  {
+   "slug": "percussion-loops",
+   "title": "Percussion loops",
+   "section": "drums",
+   "page": "drums/percussion-loops.html",
+   "data": "data/percussion-loops.json",
+   "summary": "Repeating beds of small hits that glue kick and bass together and give a section its own gait. Made by layering, by random processes that are printed and cut, or from found sounds.",
+   "terms": [
+    "perc loop",
+    "top loop",
+    "groove",
+    "shaker loop",
+    "tribal",
+    "glitch loop",
+    "stutter",
+    "foley percussion"
+   ]
+  },
+  {
+   "slug": "breakbeats",
+   "title": "Breakbeats",
+   "section": "drums",
+   "page": "drums/breakbeats.html",
+   "data": "data/breakbeats.json",
+   "summary": "A recorded drum phrase cut into pieces that can be played in a new order, stretched, repeated and swapped.",
+   "terms": [
+    "break",
+    "amen",
+    "jungle",
+    "slicing",
+    "chopped break",
+    "drum and bass",
+    "slicer",
+    "sampler drums",
+    "stutter"
+   ]
+  },
+  {
+   "slug": "drum-rolls-and-fills",
+   "title": "Drum rolls and fills",
+   "section": "drums",
+   "page": "drums/drum-rolls-and-fills.html",
+   "data": "data/drum-rolls-and-fills.json",
+   "summary": "Dense repeats and short breaks in the pattern that tell the listener that something ends or begins.",
+   "terms": [
+    "snare roll",
+    "fill",
+    "ratchet",
+    "build-up",
+    "drum fill",
+    "tom roll",
+    "crescendo",
+    "buzz roll"
+   ]
+  },
+  {
+   "slug": "physical-drums",
+   "title": "Physical drums",
+   "section": "drums",
+   "page": "drums/physical-drums.html",
+   "data": "data/physical-drums.json",
+   "summary": "Drums made like real ones: a short strike feeds a set of ringing tones that stand for skin, wood, metal or a tube.",
+   "terms": [
+    "tabla",
+    "djembe",
+    "membrane",
+    "modal drum",
+    "tom",
+    "frame drum",
+    "woodblock",
+    "realistic drum",
+    "organic percussion"
+   ]
+  },
+  {
    "slug": "fm-lead",
    "title": "FM lead",
    "section": "leads",
@@ -894,6 +1166,235 @@
     "chaos",
     "tape loops",
     "endless"
+   ]
+  },
+  {
+   "slug": "distortion-chains",
+   "title": "Distortion chains",
+   "section": "mix",
+   "page": "mix/distortion-chains.html",
+   "data": "data/distortion-chains.json",
+   "summary": "Several distortion stages in a row with filters and slow modulation between them. The order of the parts makes the sound more than any single stage.",
+   "terms": [
+    "drive",
+    "overdrive",
+    "fuzz",
+    "guitar pedals",
+    "effect order",
+    "fx chain",
+    "diode",
+    "hard clip",
+    "stacked distortion"
+   ]
+  },
+  {
+   "slug": "bass-processing",
+   "title": "Bass processing",
+   "section": "mix",
+   "page": "mix/bass-processing.html",
+   "data": "data/bass-processing.json",
+   "summary": "What may be done to a bass after the oscillator, and what is better done inside it.",
+   "terms": [
+    "bass eq",
+    "bass compression",
+    "bass bus",
+    "low end",
+    "split bass",
+    "bass saturation",
+    "multiband bass",
+    "mono bass"
+   ]
+  },
+  {
+   "slug": "eq-and-masking",
+   "title": "EQ and masking",
+   "section": "mix",
+   "page": "mix/eq-and-masking.html",
+   "data": "data/eq-and-masking.json",
+   "summary": "Giving each sound a place in the spectrum so that all can be heard, with as few and as gentle cuts as possible.",
+   "terms": [
+    "equaliser",
+    "frequency",
+    "masking",
+    "mud",
+    "clash",
+    "low cut",
+    "high pass",
+    "muddy mix",
+    "harsh",
+    "make room"
+   ]
+  },
+  {
+   "slug": "compression-and-transients",
+   "title": "Compression and transients",
+   "section": "mix",
+   "page": "mix/compression-and-transients.html",
+   "data": "data/compression-and-transients.json",
+   "summary": "Changing how a sound moves in level: more front, more tail, or less jumping about.",
+   "terms": [
+    "compressor",
+    "limiter",
+    "transient shaper",
+    "multiband",
+    "ott",
+    "punch",
+    "attack release",
+    "glue",
+    "parallel compression"
+   ]
+  },
+  {
+   "slug": "sidechain-and-pumping",
+   "title": "Sidechain and pumping",
+   "section": "mix",
+   "page": "mix/sidechain-and-pumping.html",
+   "data": "data/sidechain-and-pumping.json",
+   "summary": "Turning one sound down in the rhythm of another, either unheard, to make room for kick and bass, or loudly, as a groove.",
+   "terms": [
+    "ducking",
+    "side chain",
+    "volume shaper",
+    "pump",
+    "lfo tool",
+    "trance gate",
+    "breathing",
+    "kick ducks bass"
+   ]
+  },
+  {
+   "slug": "delay-throws",
+   "title": "Delay and throws",
+   "section": "mix",
+   "page": "mix/delay-throws.html",
+   "data": "data/delay-throws.json",
+   "summary": "Echo as rhythm, as a tail for sparse notes, and as an instrument that is thrown in for single hits.",
+   "terms": [
+    "echo",
+    "ping pong",
+    "dotted eighth",
+    "dub delay",
+    "tape echo",
+    "throw",
+    "feedback",
+    "delay send",
+    "tail"
+   ]
+  },
+  {
+   "slug": "reverb-choices",
+   "title": "Reverb choices",
+   "section": "mix",
+   "page": "mix/reverb-choices.html",
+   "data": "data/reverb-choices.json",
+   "summary": "Which room for which job: a shared one for glue, a short one for size, a huge one as an instrument, and when none is better.",
+   "terms": [
+    "reverb",
+    "room",
+    "hall",
+    "plate",
+    "spring",
+    "shimmer",
+    "pre-delay",
+    "space",
+    "tail",
+    "send",
+    "depth",
+    "convolution"
+   ]
+  },
+  {
+   "slug": "stereo-width",
+   "title": "Stereo width",
+   "section": "mix",
+   "page": "mix/stereo-width.html",
+   "data": "data/stereo-width.json",
+   "summary": "Making sounds wide so that they are also right in mono, and deciding who owns the middle and who the sides.",
+   "terms": [
+    "width",
+    "panning",
+    "mid side",
+    "mono compatibility",
+    "widener",
+    "odd even harmonics",
+    "stereo image",
+    "haas"
+   ]
+  },
+  {
+   "slug": "modulation-effects",
+   "title": "Modulation effects",
+   "section": "mix",
+   "page": "mix/modulation-effects.html",
+   "data": "data/modulation-effects.json",
+   "summary": "Chorus, flanger, phaser, frequency shifter and very short moving delays: used slowly as life, frozen as a colour, and at audio rate as a sound source.",
+   "terms": [
+    "chorus",
+    "flanger",
+    "phaser",
+    "frequency shifter",
+    "ensemble",
+    "vibrato",
+    "frozen chorus",
+    "audio rate modulation",
+    "rotary"
+   ]
+  },
+  {
+   "slug": "saturation-and-clipping",
+   "title": "Saturation and clipping",
+   "section": "mix",
+   "page": "mix/saturation-and-clipping.html",
+   "data": "data/saturation-and-clipping.json",
+   "summary": "Small amounts of distortion for density, loudness and evenness: tube or tape type curves, soft clip and hard clip.",
+   "terms": [
+    "soft clip",
+    "hard clip",
+    "tape",
+    "tube",
+    "warmth",
+    "clipper",
+    "bias",
+    "loud",
+    "density"
+   ]
+  },
+  {
+   "slug": "levels-and-loudness",
+   "title": "Levels and loudness",
+   "section": "mix",
+   "page": "mix/levels-and-loudness.html",
+   "data": "data/levels-and-loudness.json",
+   "summary": "A starting balance, headroom and the order in which things are turned up, so that the mix is loud without a fight at the end.",
+   "terms": [
+    "gain staging",
+    "headroom",
+    "balance",
+    "volume",
+    "lufs",
+    "loudness",
+    "limiter",
+    "mix order",
+    "too quiet"
+   ]
+  },
+  {
+   "slug": "resonators-as-effects",
+   "title": "Resonators as effects",
+   "section": "mix",
+   "page": "mix/resonators-as-effects.html",
+   "data": "data/resonators-as-effects.json",
+   "summary": "Tuned combs, band-pass banks and chord resonators placed behind any sound, so that noise, drums, voices or random FM take on the key of the track.",
+   "terms": [
+    "comb filter effect",
+    "chord resonator",
+    "tuned reverb",
+    "ring",
+    "pitch snap",
+    "autotune effects",
+    "make it in key",
+    "resonator",
+    "spectral scale"
    ]
   }
  ]

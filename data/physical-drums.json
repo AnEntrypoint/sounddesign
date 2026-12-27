@@ -1,0 +1,203 @@
+{
+ "slug": "physical-drums",
+ "title": "Physical drums",
+ "section": "drums",
+ "summary": "Drums made like real ones: a short strike feeds a set of ringing tones that stand for skin, wood, metal or a tube.",
+ "choose": "For tabla, frame drums, wooden mallets and organic percussion that should react to playing. It is not the way to a modern psytrance or techno kick, since the low end cannot be fixed exactly. Take kick-synthesis for that.",
+ "why": "A real drum does not hold one pitch. Its partials are not whole multiples, each dies at its own speed, and the skin is tighter for a moment after the strike. Copy these three facts and even plain noise through a few filters is taken for an object.",
+ "steps": [
+  "Exciter: white noise burst of 2 to 15 ms, no filter. Noise works better than a pitched wave, and its decay is already a tone control.",
+  "Resonator: 6 to 24 tuned modes, or band-passes with very high resonance. Fundamental at 80 to 400 Hz by key.",
+  "Partials for a skin: about 1, 1.6, 2.1, 2.3, 2.7, 2.9 times the fundamental.",
+  "Ring: low modes 200 to 700 ms, high ones 30 to 150 ms.",
+  "Pitch envelope 1: from 5 to 12 semitones above down to the note in 10 to 30 ms.",
+  "Pitch envelope 2, opposite and smaller: 1 to 3 semitones, moving over 150 to 500 ms. That is the after-bend of a tabla.",
+  "Strength raises the number and level of high partials and a little of the decay. The fundamental stays strong in soft hits.",
+  "Lower the highest partials by 6 to 12 dB if they bite. Add 1 to 4 dB of saturation."
+ ],
+ "settings": [
+  {
+   "name": "Exciter decay",
+   "sweet": "2 to 15 ms",
+   "range": "0.5 to 80 ms",
+   "below": "thin tick",
+   "above": "breathy, bowed",
+   "moves": "longer for soft mallets",
+   "basis": "estimate"
+  },
+  {
+   "name": "Number of modes",
+   "sweet": "6 to 24",
+   "range": "3 to 64",
+   "below": "toy like",
+   "above": "harder to tune, no gain",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ring of the fundamental",
+   "sweet": "200 to 700 ms",
+   "range": "40 ms to 3 s",
+   "below": "dead wood",
+   "above": "bell",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fast pitch fall",
+   "sweet": "5 to 12 semitones in 10 to 30 ms",
+   "range": "1 to 36 semitones, 4 to 80 ms",
+   "below": "stiff",
+   "above": "a zap",
+   "moves": "harder hits bend more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slow counter bend",
+   "sweet": "1 to 3 semitones over 150 to 500 ms",
+   "range": "0 to 7 semitones, up to 1 s",
+   "below": "plain drum",
+   "above": "slide whistle",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stretch of the partials",
+   "sweet": "5 to 25 % wider than whole multiples",
+   "range": "0 to 80 %",
+   "below": "plucked string",
+   "above": "tin",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Strength on high partials",
+   "sweet": "6 to 15 dB between soft and hard",
+   "range": "0 to 30 dB",
+   "below": "always the same",
+   "above": "soft hits vanish",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "What a hard hit changes",
+   "sweet": "further bend, more ring, more noise, together",
+   "range": "one of them to all three",
+   "below": "volume only, sounds sampled",
+   "above": "every accent sounds like another drum",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Dry strike beside the resonator",
+   "sweet": "-12 to -6 dB",
+   "range": "-40 to 0 dB",
+   "below": "no stick",
+   "above": "noise on top",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Second hit, open and muted",
+   "sweet": "every other hit 30 to 60 % of the decay, 1 to 3 semitones away",
+   "range": "20 to 100 %, 0 to 7 semitones",
+   "below": "even",
+   "above": "two drums",
+   "moves": "levels within 3 dB, or it reads as broken",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can name skin size and beater.",
+  "Soft hits are darker, not only quieter.",
+  "A repeated note does not bring the same sound twice."
+ ],
+ "faults": [
+  {
+   "hear": "Plucked string instead of drum",
+   "cause": "Partials are whole multiples",
+   "fix": "Stretch them, detune upper ones each by a different amount"
+  },
+  {
+   "hear": "Harsh",
+   "cause": "High modes too loud or too long",
+   "fix": "Lower them 6 to 12 dB, shorten to under 100 ms"
+  },
+  {
+   "hear": "No body",
+   "cause": "Fundamental rings no longer than the rest",
+   "fix": "Double its ring, or put a second band-pass in series on the low modes"
+  },
+  {
+   "hear": "Zap at the front",
+   "cause": "Fast pitch fall too wide",
+   "fix": "12 semitones or less"
+  },
+  {
+   "hear": "Tail gets long after drive",
+   "cause": "Saturation lifts it",
+   "fix": "Shorten the ring again"
+  },
+  {
+   "hear": "Tone of one resonator stands alone",
+   "cause": "Only one delay line for rattle",
+   "fix": "Use four and let them feed each other"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Wooden mallet",
+   "change": "Three exact low partials (1, 2, 3 times) plus a few high ones tuned at random and a bit of raw noise. High bank without key tracking keeps a fixed wooden colour. Raise the middle partials and it turns into a string."
+  },
+  {
+   "name": "Acoustic snare",
+   "change": "Stretched near-triangle skin, then four short delays that modulate each other by a sine at quarter-turn offsets. Low cut before them, saturator and small room after. Retune the delay times for another snare. See snare-synthesis."
+  },
+  {
+   "name": "Bendy percussion",
+   "change": "Move the shape of the model itself with the short envelope, not only the pitch."
+  },
+  {
+   "name": "Struck by a recording",
+   "change": "Use a percussion click with a fade as exciter for a tuned comb. Its own pitch may follow the keys or stay fixed. Fixed is steadier."
+  },
+  {
+   "name": "Loop as the hand",
+   "change": "Send any drum loop or random grains into the bank. Each hit strikes the object again."
+  },
+  {
+   "name": "Traced and morphed drums",
+   "change": "Rebuild two hits as tone curve plus noise part, then move all values from one to the other while you play. Record pitch, time and stretch moves over a short pattern and cut out the best hits. A quick way to many tablas and hand drums."
+  },
+  {
+   "name": "Strummed strike",
+   "change": "A short delay with moderate feedback before the bank turns one strike into several. Chorus or reverb in the same place gives a soft onset."
+  }
+ ],
+ "notes": [
+  "Metal, glass and wood models make better drums than the skin models of many synths.",
+  "Doubling a resonant filter in series lengthens its ring without more resonance.",
+  "A traced drum plays clean at any pitch if both tone and noise follow the keys.",
+  "To retune a recorded drum, shift it by hertz. The ratios change as on a skin that is tightened."
+ ],
+ "related": [
+  "modal-resonators",
+  "comb-filters",
+  "liquid-drums",
+  "synth-percussion",
+  "snare-synthesis",
+  "bells-and-mallets",
+  "velocity-and-ghost-notes"
+ ],
+ "terms": [
+  "tabla",
+  "djembe",
+  "membrane",
+  "modal drum",
+  "tom",
+  "frame drum",
+  "woodblock",
+  "realistic drum",
+  "organic percussion"
+ ]
+}

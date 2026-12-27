@@ -1,0 +1,187 @@
+{
+ "slug": "kick-synthesis",
+ "title": "Kick synthesis",
+ "section": "drums",
+ "summary": "A kick is one sine whose pitch falls very fast and then stands still, shaped by a level curve, with a few milliseconds of click on top. All electronic kicks are this body with other numbers.",
+ "choose": "Start here for any kick that has to be tuned, cut to length and fitted to a bass. If you want a room or a real drum, layer a recording or take physical-drums. If the kick only lacks bite, go straight to kick-click-and-punch. For a long distorted boom see techno-kick-and-rumble.",
+ "why": "The ear hears a very fast fall in pitch as a knock, not as a tone. Once the fall slows down, the same sine is heard as weight. Since the wave passes through each frequency only once and at a known time, the level curve also works like an equaliser: a dip at a given moment removes the frequency the sweep is passing just then.",
+ "steps": [
+  "Take one sine, one voice. Restart the phase on every hit, so that all hits are equal.",
+  "Set the resting pitch to the root of the track, or its fifth, between 41 and 58 Hz.",
+  "Give the pitch a one-shot curve. It starts at 2 to 8 kHz, is under 200 Hz after 15 to 25 ms and reaches the resting pitch after 60 to 90 ms. Steep first, then flat, one bend and no wiggle.",
+  "Put the last two points of the pitch curve on the same note, so that the tail stands still.",
+  "Draw the level curve: full at once, a small dip after the click, a rounded body, a smooth fall to exactly zero.",
+  "Set the length by the bass: the tail ends at about the first sixteenth after the kick, or before the first bass note.",
+  "Lay a click of 2 to 10 ms on top. A sine alone sounds dull at the front, because a real click is more complex than one sine can be.",
+  "Look at the sum on a scope beside a kick you trust. It should start rounded, with no needle at the front.",
+  "Set level, then drive, then EQ, in this order and only if something is missing."
+ ],
+ "settings": [
+  {
+   "name": "Resting pitch",
+   "sweet": "43 to 52 Hz, on the root",
+   "range": "38 to 65 Hz",
+   "below": "small speakers lose it, the tail turns slow",
+   "above": "reads as a tom, no weight",
+   "moves": "key of the track",
+   "basis": "estimate"
+  },
+  {
+   "name": "Start of the sweep",
+   "sweet": "2 to 8 kHz for a hard psytrance kick, 250 to 800 Hz for a round one",
+   "range": "150 Hz to 16 kHz",
+   "below": "a thump with no knock",
+   "above": "a separate tick or a laser before the drum",
+   "moves": "a separate click layer allows a lower start",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time to fall under 200 Hz",
+   "sweet": "12 to 25 ms",
+   "range": "5 to 50 ms",
+   "below": "only a tick, then hum",
+   "above": "a pew or tom",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time to the resting pitch",
+   "sweet": "60 to 90 ms",
+   "range": "30 to 160 ms",
+   "below": "thin body",
+   "above": "the tail glides audibly and has no clear note",
+   "moves": "shorter at high tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Total length at 140 to 148 BPM",
+   "sweet": "100 to 190 ms",
+   "range": "70 to 260 ms",
+   "below": "a tock without weight",
+   "above": "covers the first bass note",
+   "moves": "ends near the first or second sixteenth, one sixteenth lasts 15000 / BPM ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level attack of the body",
+   "sweet": "0 to 2 ms",
+   "range": "0 to 8 ms",
+   "below": "no harm at this end",
+   "above": "the front goes soft",
+   "moves": "longer when a sampled click goes first",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip after the click",
+   "sweet": "2 to 5 dB, 5 to 15 ms after the start",
+   "range": "0 to 12 dB",
+   "below": "click and body pile up",
+   "above": "click and body fall apart into two sounds",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Click or original transient on top",
+   "sweet": "2 to 10 ms, by taste",
+   "range": "0 to 20 ms",
+   "below": "dull front",
+   "above": "a second drum is heard",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Unevenness from hit to hit",
+   "sweet": "none on a kick",
+   "range": "no variation at all",
+   "below": "no harm at this end",
+   "above": "the low end breathes and the bass no longer fits",
+   "moves": "other drums want variation",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "On a loud system you hear one event: a knock that turns into weight.",
+  "The tail can be sung or measured as one note. It does not slide.",
+  "The front of the wave is round, no single peak stands more than 1 to 2 dB above the body.",
+  "Every hit draws the same picture on the scope."
+ ],
+ "faults": [
+  {
+   "hear": "A whoop or wobble in the body",
+   "cause": "The pitch curve goes down, up and down again. In a traced kick this comes from a bass note in the source",
+   "fix": "Delete the extra points, leave one bend"
+  },
+  {
+   "hear": "The wave flickers or buzzes",
+   "cause": "Many small points or spikes in the level curve",
+   "fix": "Thin the curve out step by step, keep its outline"
+  },
+  {
+   "hear": "Dull at the front",
+   "cause": "Only the sine is playing",
+   "fix": "Add 2 to 10 ms of click, see kick-click-and-punch"
+  },
+  {
+   "hear": "Boom that hangs in the room",
+   "cause": "Too much level 40 to 120 ms after the start",
+   "fix": "Draw a dip in the level curve at that moment instead of an EQ cut"
+  },
+  {
+   "hear": "Ends with no pitch",
+   "cause": "The last part of the curve still falls",
+   "fix": "Set the last two points to the root"
+  },
+  {
+   "hear": "Every hit is different",
+   "cause": "Free running oscillator or added noise",
+   "fix": "Restart the phase, or record a row of hits and use the best one"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Copied from a finished track",
+   "change": "Cut out one kick, trace its pitch with one curve and its level with a second, and put 2 to 10 ms of the original back on top for the snap. Then move the resting pitch to your key and bend the curves until it is your own."
+  },
+  {
+   "name": "Traced by eye",
+   "change": "No analysis tool: show the reference behind the synth wave, zoom to the same length and move the pitch points until the cycles lie on each other. The start should not stand at the very top. One low point, bend in and bend out. Judge by the wave, since the time axis of such editors is often stretched at the start."
+  },
+  {
+   "name": "Self-ringing filter as the body",
+   "change": "A steep low-pass with so much resonance that it whistles. Its cutoff falls from high to low with a very fast envelope. Mix a little oscillator or noise under it for a dirty, analog undertone. See techno-kick-and-rumble."
+  },
+  {
+   "name": "Two-part kick",
+   "change": "A separate click that has nothing to do with the sine, a small gap in level, then a body with a wide sweep that starts scooped so that it does not fight the click."
+  },
+  {
+   "name": "Three recordings in a row",
+   "change": "Click from one drum, body from another, long tail from a third, joined in time. See kick-click-and-punch."
+  }
+ ],
+ "notes": [
+  "Moving the late points of the level curve up gives more sustain. Lowering the early ones gives more snap for the same peak.",
+  "A slightly triangular wave adds low mids for small speakers. A pure sine is cleaner and easier to fit to a bass.",
+  "In our own instrument hard hits bend further and carry more noise on all drums, but the kick keeps the same tuning on every hit.",
+  "A kick stays almost the same for a whole track. Prepare it once with care, print it to one sample, and spend live modules and voices on sounds that change."
+ ],
+ "related": [
+  "kick-click-and-punch",
+  "kick-tail-and-tuning",
+  "kick-processing",
+  "kick-and-bass-fit",
+  "goa-and-soft-kicks",
+  "techno-kick-and-rumble",
+  "pitch-envelopes"
+ ],
+ "terms": [
+  "bass drum",
+  "bd",
+  "sine kick",
+  "psytrance kick",
+  "kick resynthesis",
+  "rip a kick",
+  "pitch envelope kick",
+  "kick from scratch"
+ ]
+}

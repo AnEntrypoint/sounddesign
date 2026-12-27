@@ -1,0 +1,187 @@
+{
+ "slug": "sidechain-and-pumping",
+ "title": "Sidechain and pumping",
+ "section": "mix",
+ "summary": "Turning one sound down in the rhythm of another, either unheard, to make room for kick and bass, or loudly, as a groove.",
+ "choose": "Unheard ducking for everything with energy under 200 Hz and for wide pads. Loud pumping for sustained chords, drones and noise. If only one note clashes, remove its lowest partial or move the note instead. That keeps the level steady.",
+ "why": "The low end has room for one loud wave at a time. A drawn volume curve is exact: it starts before the kick is there and ends when you say. A compressor waits for the kick, reacts late and lets go by its own rule.",
+ "steps": [
+  "Put a volume curve on the sound or group, synced to 1/4.",
+  "Draw it as steps with nearly straight lines: zero on the kick, full just before the next note. Slant every edge by 1 to 3 ms.",
+  "For a rolling bass: closed on the first sixteenth, a small rise before each note, full level on notes two and three.",
+  "For pads: start at -6 to -12 dB on the beat, back at full after 50 to 70 % of the beat, as a rounded curve.",
+  "Look at the sum with the kick on a scope over one beat.",
+  "Give all sustained layers the same curve, so that they breathe as one.",
+  "Ease it off again until you miss it, then go back one step."
+ ],
+ "settings": [
+  {
+   "name": "Period",
+   "sweet": "1/4",
+   "range": "1/8 to 1/2",
+   "below": "flutter",
+   "above": "not tied to the kick",
+   "moves": "half-time grooves take 1/2",
+   "basis": "several"
+  },
+  {
+   "name": "Depth on a bass",
+   "sweet": "full on the kick",
+   "range": "-12 dB to silence",
+   "below": "peaks add up",
+   "above": "no harm at this end, the kick covers it",
+   "moves": "less if the first note has no fundamental",
+   "basis": "estimate"
+  },
+  {
+   "name": "Depth on pads and drones",
+   "sweet": "6 to 12 dB",
+   "range": "2 dB to silence",
+   "below": "low end crowded",
+   "above": "gate effect",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time to full level, bass",
+   "sweet": "before the second sixteenth",
+   "range": "60 to 200 ms at 145 BPM",
+   "below": "clash with the tail",
+   "above": "gallop, thin bass",
+   "moves": "kick length",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time to full level, pads",
+   "sweet": "50 to 70 % of the beat",
+   "range": "30 to 100 %",
+   "below": "chopped",
+   "above": "never at rest",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Edge of a step",
+   "sweet": "1 to 3 ms",
+   "range": "0.5 to 10 ms",
+   "below": "click",
+   "above": "attack of the note is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Second of two bass notes when ducked by level",
+   "sweet": "about 25 % to hold the peak",
+   "range": "25 to 100 %",
+   "below": "gallop too obvious",
+   "above": "sum peaks over the kick",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Split for ducking only the lows",
+   "sweet": "below 325 Hz",
+   "range": "120 to 500 Hz",
+   "below": "clash remains",
+   "above": "the whole sound breathes",
+   "moves": "key of the bass",
+   "basis": "once"
+  },
+  {
+   "name": "Free notes between kicks, not ducked",
+   "sweet": "2 to 4 dB lower than the ducked ones",
+   "range": "0 to 8 dB lower",
+   "below": "stand out",
+   "above": "lost",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The kick has the same level with and without the other sounds.",
+  "Unheard ducking: with the kick muted you notice it, with the kick on you do not.",
+  "Pumping: it moves the body, and the last quarter of the beat is the loudest."
+ ],
+ "faults": [
+  {
+   "hear": "Clicks",
+   "cause": "Vertical edges",
+   "fix": "Slant by 1 to 3 ms, or place the edge on a crossing"
+  },
+  {
+   "hear": "Bass has no attack",
+   "cause": "A curved ramp eats the front and swells the body",
+   "fix": "Straight steps that open before the note"
+  },
+  {
+   "hear": "Gallop instead of a roll",
+   "cause": "First note too low",
+   "fix": "Remove its fundamental, keep its level"
+  },
+  {
+   "hear": "Pumps on notes that need no room",
+   "cause": "Curve runs through breaks",
+   "fix": "Switch it by section, or drive it from a silent kick"
+  },
+  {
+   "hear": "Effects sit on the kick",
+   "cause": "Echo and reverb returns not ducked",
+   "fix": "Same curve on the return at half depth"
+  },
+  {
+   "hear": "Gate clicks add low end",
+   "cause": "Hard chopping of a deep tone",
+   "fix": "EQ behind the gate, low cut 100 to 200 Hz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One gate for all layers",
+   "change": "Group bass, pads and textures. One duck and one shared pattern gate over everything, printed as a single file, only the reverb sends moved. Three sounds are then heard as one instrument. Let it fall apart into its parts at the drop."
+  },
+  {
+   "name": "Per-band curves",
+   "change": "Instead of a filter: fundamental, low mids and top each have an own volume curve over the beat. The sub opens early and closes late, low mids scoop in a little later, the top only buzzes for a moment. Tiny shifts change the whole groove. See swampy-psytech-bass."
+  },
+  {
+   "name": "Bass ducks the friend",
+   "change": "The bass turns down only the lows of a melodic drum. See eq-and-masking."
+  },
+  {
+   "name": "Pattern gate below full depth",
+   "change": "A trance gate mixed at 50 to 80 % keeps the line connected and still rhythmic. See gated-chord-lead."
+  },
+  {
+   "name": "Foreign groove",
+   "change": "Two followers read a rhythmic sound: one drives gain, one a high-pass on the target."
+  },
+  {
+   "name": "Smooth duck for dub",
+   "change": "Curves without any sudden step, 4 to 8 dB, in the rhythm of the kick."
+  }
+ ],
+ "notes": [
+  "Do not use a compressor for ducking a synth bass. The curve does it earlier, and in the same way each time.",
+  "Without a fundamental on the first note nearly no ducking is needed. With all three notes at full it is the opposite.",
+  "To hear what a sub curve does, tune the sub up an octave while you draw.",
+  "In our own instrument every volume step is rounded over about 3 ms and begins before the beat, so that a note on the beat starts at full level."
+ ],
+ "related": [
+  "kick-and-bass-fit",
+  "compression-and-transients",
+  "levels-and-loudness",
+  "techno-kick-and-rumble",
+  "gated-chord-lead",
+  "swampy-psytech-bass"
+ ],
+ "terms": [
+  "ducking",
+  "side chain",
+  "volume shaper",
+  "pump",
+  "lfo tool",
+  "trance gate",
+  "breathing",
+  "kick ducks bass"
+ ]
+}

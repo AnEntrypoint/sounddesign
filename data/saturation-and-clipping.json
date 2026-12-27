@@ -1,0 +1,179 @@
+{
+ "slug": "saturation-and-clipping",
+ "title": "Saturation and clipping",
+ "section": "mix",
+ "summary": "Small amounts of distortion for density, loudness and evenness: tube or tape type curves, soft clip and hard clip.",
+ "choose": "Use it on single sounds and buses that lack density or have thin peaks. For a new tone use distortion-chains. A sound with many close notes, such as a full pad, takes little of it. If a sound is only too quiet, turn it up.",
+ "why": "A curve lowers the tips of a wave and adds harmonics of what is there. Short peaks cost much level and are hardly heard, so clipping 1 to 3 dB of them away makes room without a change in tone. A deep sine gets overtones that small speakers can play.",
+ "steps": [
+  "Level the source: raise the input until the curve just works on the peaks.",
+  "Choose: soft clip for round density, hard clip for peaks, tube type for low mids, tape type for a softer top.",
+  "Drive by 1 to 3 dB for peaks, 3 to 8 dB for colour.",
+  "Turn the output down to equal loudness and compare.",
+  "Look at the wave. If one half is flatter than the other, add bias until both are equal.",
+  "Filter behind it if fizz appears. In front of it if only one range should work.",
+  "Shorten decays afterwards. All tails have become longer.",
+  "On a group, clip before the limiter."
+ ],
+ "settings": [
+  {
+   "name": "Peaks clipped on drums",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "no harm at this end",
+   "above": "flat, fuzzy hits",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Colour on a bass or synth",
+   "sweet": "3 to 8 dB",
+   "range": "1 to 15 dB",
+   "below": "unheard",
+   "above": "buzz",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hard clip as an effect, mix",
+   "sweet": "a little under 100 %",
+   "range": "20 to 100 %",
+   "below": "weak",
+   "above": "no attack left",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Clip point for octave jumps",
+   "sweet": "just over the level of the low notes",
+   "range": "0 to 6 dB over it",
+   "below": "dirty low notes",
+   "above": "high notes stick out",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Dip behind a tube type curve",
+   "sweet": "2 to 4 dB near 200 Hz",
+   "range": "0 to 8 dB",
+   "below": "boxy",
+   "above": "thin",
+   "moves": "bass only",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level match",
+   "sweet": "same loudness within 0.5 dB",
+   "range": "1 dB",
+   "below": "you judge loudness, not tone",
+   "above": "you judge loudness, not tone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dirt mixed into a voice",
+   "sweet": "20 to 60 % of the control",
+   "range": "0 to 80 %",
+   "below": "clean",
+   "above": "note is lost",
+   "moves": "low notes take less",
+   "basis": "ours"
+  },
+  {
+   "name": "Loudness kept over the drive",
+   "sweet": "same power before and after",
+   "range": "no change by the dial",
+   "below": "a dial that only gets louder",
+   "above": "a dial that only gets louder",
+   "moves": "",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "At equal loudness it is denser and nothing is harsh.",
+  "Peak level fell by 1 to 3 dB, tone and attack stayed.",
+  "The effect cannot be named, only missed."
+ ],
+ "faults": [
+  {
+   "hear": "Tail of reverb and drums much louder",
+   "cause": "Quiet parts come up",
+   "fix": "Shorten them again"
+  },
+  {
+   "hear": "Fizz on the top",
+   "cause": "Bright input",
+   "fix": "Low-pass before it, or a high cut without resonance behind"
+  },
+  {
+   "hear": "Asymmetric flat tops",
+   "cause": "Offset in the source",
+   "fix": "Bias, or a low cut at 20 Hz"
+  },
+  {
+   "hear": "Beating mud on chords",
+   "cause": "Notes modulate each other",
+   "fix": "Less drive, or treat voices alone"
+  },
+  {
+   "hear": "Attack is gone",
+   "cause": "Hard clip deep into the front",
+   "fix": "Clip less, or blend 10 to 20 % of the clean sound"
+  },
+  {
+   "hear": "Phase of the low end moved",
+   "cause": "DC filter or crossover in the stage",
+   "fix": "Switch the filter off, or use separate layers"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Filter that is a saturator",
+   "change": "A driven filter with the cutoff open and no resonance adds heat only. Good on hand drums."
+  },
+  {
+   "name": "Soft clip as last part of a patch",
+   "change": "1 to 3 dB of soft clip behind random or resonant patches makes hits even and helps a squelch stick out."
+  },
+  {
+   "name": "Soft clip second",
+   "change": "Behind a harder stage a soft clip rounds off the crunch. Both take the same moving filter in front."
+  },
+  {
+   "name": "Extra waveshaper for grit",
+   "change": "After chorus or widening, with 2 to 6 dB, for the top only."
+  },
+  {
+   "name": "Low mids only",
+   "change": "Harmonics 2 and 3 of a bass, everything else clean. See bass-processing."
+  },
+  {
+   "name": "Analog gear or models",
+   "change": "Their noise is part of the sound. Print it once and work on the audio, so the noise does not add up."
+  }
+ ],
+ "notes": [
+  "Clipping evens octave jumps better than strength values do, since the louder notes also gain edge.",
+  "Saturation, then EQ, then printing is tone design. The same on the finished bass in the mix is repair.",
+  "A temporary drive on the low end is a good test for mistakes in kick and sub."
+ ],
+ "related": [
+  "distortion-chains",
+  "waveshaping-and-folding",
+  "levels-and-loudness",
+  "bass-processing",
+  "compression-and-transients",
+  "kick-processing"
+ ],
+ "terms": [
+  "soft clip",
+  "hard clip",
+  "tape",
+  "tube",
+  "warmth",
+  "clipper",
+  "bias",
+  "loud",
+  "density"
+ ]
+}
