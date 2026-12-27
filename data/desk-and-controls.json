@@ -1,0 +1,138 @@
+{
+ "slug": "desk-and-controls",
+ "title": "Desk, controls and wiring",
+ "section": "work",
+ "summary": "Placing instruments, knobs and cables so that the hand finds them without the head: what is in reach gets played, all else is furniture.",
+ "choose": "Read it when you set up or rebuild a place to work, or own gear that you never touch. For the acoustics take room-treatment, for the listening path room-and-monitoring, for what the knobs should do in a sound macros-and-playable-range.",
+ "why": "You move two controls at a time at most, and each search breaks the thread. With a mouse you repeat what surely works, with a knob you try what might. A synth that needs a cable and a free table first loses against the small one beside the keyboard, however good it is.",
+ "steps": [
+  "Write down what you used in the last ten sessions. Only this gets a place within arm's length.",
+  "Put the instrument you shape sound on in the centre and the keyboard where your playing hand is. One-handed players move the keys to the side.",
+  "Map four large knobs to macros of the current sound, each to several settings, the same jobs in every patch.",
+  "Put one more knob under the free hand that turns whatever the mouse points at, with a lock.",
+  "Give the interface and other boxes that need no hand a place out of sight. Spectrum, scopes and mixer get a screen of their own.",
+  "Bring the inputs you use often to the front of the desk. Label each point of the patchbay.",
+  "Work like this for some weeks before you build a fixed desk or a rack."
+ ],
+ "settings": [
+  {
+   "name": "Knobs mapped at once",
+   "sweet": "4 large ones on macros",
+   "range": "2 to 8",
+   "below": "mouse for all else",
+   "above": "32 small ones only make you search",
+   "moves": "more on stage if they always mean the same",
+   "basis": "once"
+  },
+  {
+   "name": "Distance of what you play",
+   "sweet": "40 to 70 cm, no standing up",
+   "range": "up to one arm's length",
+   "below": "no harm, but only few things fit",
+   "above": "it is not played",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Settings behind one knob",
+   "sweet": "2 or 3 that belong together",
+   "range": "1 to 5",
+   "below": "the hand does little for the sound",
+   "above": "moves too much at once",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Jump of the knob under the mouse",
+   "sweet": "fine: 0.1 to 0.5 dB a step",
+   "range": "up to 1 dB",
+   "below": "many turns",
+   "above": "steps are heard",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Foot switches for recording",
+   "sweet": "2, one arms and one starts",
+   "range": "1 to 4",
+   "below": "a hand has to leave the synth",
+   "above": "you look down",
+   "moves": "plus one expression pedal",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "From an idea to a sounding, recorded instrument takes under a minute.",
+  "You can reach the four main knobs with your eyes on the arrangement.",
+  "Everything on the desk was touched in the last month."
+ ],
+ "faults": [
+  {
+   "hear": "A good synth collects dust",
+   "cause": "it stands out of reach or has to be plugged in",
+   "fix": "Swap its place with something you do not use, a front input for it, or sell it"
+  },
+  {
+   "hear": "A controller full of knobs and you use the mouse",
+   "cause": "each sound has another layout",
+   "fix": "Four fixed jobs, the rest unmapped"
+  },
+  {
+   "hear": "The mouse knob turns the wrong setting",
+   "cause": "the pointer slipped off",
+   "fix": "A lock on the assignment"
+  },
+  {
+   "hear": "Hum or buzz from a hardware synth",
+   "cause": "unbalanced cable over some metres, or a loop through two mains plugs",
+   "fix": "Balanced outputs and cables. If the synth has none, a short cable into a DI box, and one power strip for all"
+  },
+  {
+   "hear": "Nothing to play on after a gig",
+   "cause": "the only controller is packed or broken",
+   "fix": "A twin with the same mapping, see variants"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Hands-free recording",
+   "change": "Both hands stay on the synth: one switch arms, one starts, an expression pedal moves the cutoff or a macro."
+  },
+  {
+   "name": "Twin for the stage",
+   "change": "Two units of one controller with identical mapping. One stays wired in the studio, the other travels. Nothing is unplugged, a broken unit does not force you to learn a new layout, and the set works as rehearsed. An old synth that can not be replaced stays at home, a copy goes out."
+  },
+  {
+   "name": "Small and movable",
+   "change": "No fixed desk: a table, one keyboard, one box in front of you at the angle you like. Space to put a synth right before you is worth more than a rack on display."
+  }
+ ],
+ "notes": [
+  "Hands find other sounds than the mouse. Search on hardware or a mapped controller, then rebuild the find in software if you need recall.",
+  "A patchbay is passive, so a cheap one sounds the same as a dear one. Costly connectors only last longer.",
+  "Money goes where the hours are: chair, main controller, speakers. A good chair is as much a mixing tool as an equaliser.",
+  "Remove an instrument for a month before you sell it. If you did not miss it, let it go.",
+  "Switching order of speakers and interface, input levels: recording-and-latency. Controls on stage: live-performance."
+ ],
+ "related": [
+  "macros-and-playable-range",
+  "live-performance",
+  "recording-and-latency",
+  "room-treatment",
+  "room-and-monitoring",
+  "habits-and-goals",
+  "project-organisation"
+ ],
+ "terms": [
+  "ergonomics",
+  "controller",
+  "knob",
+  "studio desk",
+  "patchbay",
+  "cables",
+  "foot pedal",
+  "chair",
+  "workspace",
+  "mapping"
+ ]
+}

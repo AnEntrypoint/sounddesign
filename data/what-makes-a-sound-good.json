@@ -195,7 +195,8 @@
   "Restart the wave and filter of a one-voice sound at each note, and fade what was still ringing within 1 ms. It then starts the same and does not click.",
   "Random differences should only go downwards from the designed value (darker, softer). Then no single hit is harsher than the one you approved.",
   "Play one held root. If that pleases, the patch is ready. If only a clever riff makes it nice, go back to filter and movement. The same holds for a pad that lives only by a long chain of effects.",
-  "After each new layer or movement take back the one that is too much before you add the next. The base has to hold with all tricks switched off."
+  "After each new layer or movement take back the one that is too much before you add the next. The base has to hold with all tricks switched off.",
+  "Do not rate a sound by how hard its patch was. One of the most wanted sounds of all is a saw with a new random pitch on each sixteenth and a high-pass filter."
  ],
  "related": [
   "judging-by-ear",

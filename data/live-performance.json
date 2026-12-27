@@ -160,6 +160,14 @@
   {
    "name": "Fishing",
    "change": "Several long passes, one change at a time, then the best cuts are stretched over several roles. Make echo time and echo feedback part of the controls you play, not only the synth. Learn what each control does, then also try some blind."
+  },
+  {
+   "name": "Loop the other players",
+   "change": "Give each player a channel of their own, catch 8 or 16 bars of each and stack them into a bed for the next passage. More than an hour can be carried without a plan."
+  },
+  {
+   "name": "Strength as fade time",
+   "change": "A pad on a fader where a hard hit jumps to the new level and a soft one glides there. On level or filter one soft touch is a swell of 1 to 4 s (estimate), and both hands are free again."
   }
  ],
  "notes": [
@@ -202,7 +210,8 @@
   "playing-parts-in",
   "dj-mixing",
   "intensity-layers",
-  "streaming-a-set"
+  "streaming-a-set",
+  "desk-and-controls"
  ],
  "terms": [
   "jam",

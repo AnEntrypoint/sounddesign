@@ -186,6 +186,10 @@
   {
    "name": "Set of swells from delay times",
    "change": "Print the same hit several times with other delay times, 1/16, 1/8, dotted 1/8 and 1/4 (estimate), feedback 50 to 70 %, and reverse each print. Every time gives another speed of the climb, and all belong together."
+  },
+  {
+   "name": "Every pluck a swell",
+   "change": "A sine with a short pluck, 80 to 200 ms, sparse notes. Reverb of 3 to 6 s, mostly wet, FIRST, then a buffer effect that plays its live input backwards in pieces of 1/4 to 1 bar. Because the tail was washed out before it was turned round there is no hard edge, only blooming. Pieces of 1/16 and less give a skipping disc. Estimate: all numbers."
   }
  ],
  "notes": [

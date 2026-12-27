@@ -95,6 +95,15 @@
    "above": "no harm, only time",
    "moves": "distances to the speakers first, microphone with a known curve",
    "basis": "once"
+  },
+  {
+   "name": "Time on headphones before the verdict slips",
+   "sweet": "20 to 30 minutes",
+   "range": "up to 1 hour with large, light cups",
+   "below": "no harm, too short to finish a pass",
+   "above": "pressure and warmth decide, not the ear",
+   "moves": "comfort of the pair",
+   "basis": "once"
   }
  ],
  "right": [
@@ -146,6 +155,10 @@
   {
    "name": "Louder than the final",
    "change": "A loudness limiter on the listening path shows roughly how the track will stand among finished ones. It never enters the file."
+  },
+  {
+   "name": "After a move or new panels",
+   "change": "For some weeks the ear judges by the old room. Lean on the analysers you know and on two or three references: fast spectrum, waterfall, a waveform you can zoom into, width per band. What seems too loud is then often only the room."
   }
  ],
  "notes": [
@@ -162,7 +175,11 @@
   "You learn the faults of your room and mix around them without knowing. When one room was evened out, old faults that had only shown in cars and on big systems were plain at the desk. If you can not correct the room keep the many cross-checks.",
   "After a correction is switched on give the ears some days, and play known tracks before you mix.",
   "A linear phase mode of the correction made bass and stereo detail clearer in one room. It costs delay, so not while you play. No curve fills a deep hole: placing and absorbers come first.",
-  "To judge unknown speakers or a new room play one or two tracks that you know by heart. With unknown music you only learn what the music is like."
+  "To judge unknown speakers or a new room play one or two tracks that you know by heart. With unknown music you only learn what the music is like.",
+  "Choosing speakers: very clinical ones show all and tire the ear after about two hours, soft ones please and hide faults. For long sessions take the middle. Compare several pairs of one price class in YOUR room and by ear, the name counts little. A small lack of lows is no reason against a pair if you know it and correct it.",
+  "Headphones are a cross-check and no main path where good speakers stand. A pair you also play sets with is the most useful, since you know it by heart.",
+  "Play your music on a large system early, long before it is perfect. One evening tells more about lows and harshness than weeks at the desk.",
+  "In the open air no wall sends sound back: dry, clear, weaker lows. A club adds its own tail, so long low ends suffer there most (estimate)."
  ],
  "related": [
   "judging-by-ear",
@@ -172,7 +189,10 @@
   "mix-bus-and-mastering",
   "ear-training",
   "recording-and-latency",
-  "mix-in-steps"
+  "mix-in-steps",
+  "room-treatment",
+  "desk-and-controls",
+  "mixing-by-bands"
  ],
  "terms": [
   "monitoring",

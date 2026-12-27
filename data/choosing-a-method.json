@@ -148,7 +148,10 @@
   "Real sounds are never one wave but a crowd of sines that come and go. That is why additive and resonator methods get near them.",
   "Resynthesis: a recording cut into single cycles that are played again at any pitch, then shaped with filter and effects.",
   "In a physical model the exciter, a hammer, a pick or any short sample, sets the character of the attack.",
-  "A synth with few effects is no loss, since effects can stand outside. Judge it by its sound source. To find rather than build, browse finished sounds."
+  "A synth with few effects is no loss, since effects can stand outside. Judge it by its sound source. To find rather than build, browse finished sounds.",
+  "A low-pass closing on a saw ends at a sine. Adding overtones to a sine by folding, drive or partials walks the same road the other way. Take the second when you want movement without the well-known filter sound.",
+  "Pattern or performance? The classic acid box has a plain voice and no LFO: its character sits in the sequencer, colour comes from processing. A small mono synth with LFO, noise and sub goes from a known sound to a strange one and back in a moment, but its quirks need learning.",
+  "A small specialist puts you on the right spot at once, a do-all synth makes you decide first. When you always wish for one more filter or layer move to an open modular synth, and use it for what the old one could not do, clouds and atmospheres for example."
  ],
  "related": [
   "filters-and-key-tracking",

@@ -1,0 +1,147 @@
+{
+ "slug": "mixing-by-bands",
+ "title": "Mixing one band at a time",
+ "section": "mix",
+ "summary": "The whole mix is heard through one frequency band after another, and the parts are balanced inside each band until the sum comes out clean.",
+ "choose": "Use it when kick and bass never settle, when the mix is full and still weak, or when you hear that something is wrong and not where. For a first rough balance levels-and-loudness is quicker. For cuts between two single sounds see eq-and-masking.",
+ "why": "Each band has its own actors. Sub and low mids are kick and bass, the mids belong to the synths and the upper part of both, the top to hats and air. In the full mix the loud ones hide the faults of the others. Alone in one band you hear at once who covers whom, and a balance that is right in every band is right in the sum.",
+ "steps": [
+  "Put a splitter with four bands and linear phase on the LISTENING path, all processing off. You only need its solo buttons. It never gets into the render.",
+  "Loop the main part with kick and bass. Solo the sub band. Kick alone, then bass alone, then both.",
+  "Move a wide, gentle EQ on the bass up or down until the kick steps out, then set the level of the bass until both fit in THIS band.",
+  "Play the same band of a reference at equal loudness and compare.",
+  "Go to the low mids and do the same. Check the sub again.",
+  "All synths into one group. Solo the mids. Pull the group down until kick and bass pop out, then raise it until the synths are heard well with kick and bass still in front. That sets the level of the whole music group in one move.",
+  "Top band: hats against the clicks of kick and snare, then air.",
+  "Solo off. Listen to the sum for some minutes, then to a reference.",
+  "Stop when nothing can be turned up or changed without harm."
+ ],
+ "settings": [
+  {
+   "name": "Bands",
+   "sweet": "4",
+   "range": "3 to 6",
+   "below": "kick and synths share a band",
+   "above": "too narrow to judge a groove",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Borders",
+   "sweet": "100 Hz, 400 Hz and 4 kHz",
+   "range": "80 to 150, 250 to 600 Hz, 2 to 6 kHz",
+   "below": "bass and kick are spread over two bands",
+   "above": "the band holds parts that have nothing to do with each other",
+   "moves": "the lowest just above the fundamental of the bass",
+   "basis": "estimate"
+  },
+  {
+   "name": "EQ move on the bass in a band",
+   "sweet": "1 to 3 dB, one to two octaves wide",
+   "range": "up to 6 dB",
+   "below": "nothing moves",
+   "above": "wrong sound or wrong note, not a mix fault",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "High cut on the output for the short test",
+   "sweet": "100 to 120 Hz",
+   "range": "80 to 250 Hz",
+   "below": "only pressure, no rhythm",
+   "above": "mids help the ear and hide the fault",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Share of the time for sub and low mids",
+   "sweet": "more than half",
+   "range": "a third of the time, up to two hours on them alone",
+   "below": "low end left to luck",
+   "above": "ears adapt to bass, pause",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick against bass in the sub band",
+   "sweet": "equal, or kick up to 3 dB over",
+   "range": "kick 6 dB over to bass 2 dB over",
+   "below": "the bass has no weight",
+   "above": "the kick drowns",
+   "moves": "bass-led styles take less kick",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Sub and low mids alone already have the groove: it is what people hear who stand outside the club.",
+  "In each band you can name the leader.",
+  "With all bands back the mix is clearer at the same level.",
+  "With the high cut on, each bass note has a clear start and locks with the kick."
+ ],
+ "faults": [
+  {
+   "hear": "Good in every band, thin in the sum",
+   "cause": "the splitter was left on, or bands were judged at unequal loudness",
+   "fix": "Solo off, same listening level for each band"
+  },
+  {
+   "hear": "Bass has no start with the high cut on",
+   "cause": "front too soft, or covered by the tail of the kick",
+   "fix": "Shorter kick tail or a firmer front, see kick-and-bass-fit"
+  },
+  {
+   "hear": "One region stays empty however loud the rest is",
+   "cause": "no sound lives there",
+   "fix": "Choose or move a part, see register-choice. A sound that fills its place needs no second layer"
+  },
+  {
+   "hear": "A band distorts before it is loud",
+   "cause": "two parts add up in it",
+   "fix": "Take one down in this band only"
+  },
+  {
+   "hear": "Endless work on tiny differences",
+   "cause": "soloed for too long",
+   "fix": "Two or three passes, then the full mix and a pause"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Without a splitter",
+   "change": "A steep low-pass at 100 to 120 Hz on the listening path, switched on for a minute. Then a band-pass moved by hand for the mids."
+  },
+  {
+   "name": "One spectrum, three buses",
+   "change": "Drums, bass and leads on buses of their own, their curves laid over each other in ONE analyser window. Clashes and places that need more ducking are seen at once."
+  },
+  {
+   "name": "Scope and spectrum always open",
+   "change": "Loop a single sound and look at both while you listen. After some months the eye knows where to look before the ear can name the fault."
+  }
+ ],
+ "notes": [
+  "Think of 20 Hz to 20 kHz as a row of tanks. Each is filled as far as it goes before it distorts. Loudness without distortion comes from full tanks and not from the limiter.",
+  "A dip at 200 to 300 Hz and one near 3 kHz are common in finished dance music. Do not cut them into the sum. Look how the sounds in that band work together, and the dip follows.",
+  "Linear phase is right here because it only serves listening. In the signal path of single sounds it has a price, see band-splits-and-phase.",
+  "It takes years to get quick at it. If you do not know what is wrong, the solo buttons at least tell you where."
+ ],
+ "related": [
+  "levels-and-loudness",
+  "kick-and-bass-fit",
+  "eq-and-masking",
+  "reference-listening",
+  "mix-in-steps",
+  "register-choice",
+  "band-splits-and-phase",
+  "room-and-monitoring"
+ ],
+ "terms": [
+  "band solo",
+  "multiband",
+  "frequency balance",
+  "low end",
+  "mix method",
+  "spectrum",
+  "splitter"
+ ]
+}

@@ -164,6 +164,10 @@
   {
    "name": "Stabs and swells on the wheel",
    "change": "A string model with a bow. It needs more attack, more release and more energy fed back than the plucked setting. Put bow pressure on a wheel and hold the note: small quick moves are a staccato rhythm, slow ones long strokes."
+  },
+  {
+   "name": "Bowed box with a sliding glass",
+   "change": "Contact microphones on a wooden box with a few viola and guitar strings and metal rulers. Bow it and slide a small, thick glass over the wood at the same time: the point of contact moves, and notches and vowels wander like in a phaser. A bow bounced on a ruler gives uneven ticks. Then low cut at 60 to 100 Hz (estimate) and into a granular player."
   }
  ],
  "notes": [

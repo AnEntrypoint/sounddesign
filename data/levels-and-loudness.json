@@ -151,6 +151,11 @@
    "hear": "Mix changes from section to section",
    "cause": "Same part, other layers",
    "fix": "Compare each section with the main one at equal volume"
+  },
+  {
+   "hear": "Limiter bites early, though the bass is not loud",
+   "cause": "the wave leans to one side of the zero line, so one half reaches the ceiling first",
+   "fix": "Loop the bass, look at a scope, even it out with a high-pass below 20 to 30 Hz, a bias shift or another start phase (estimate)"
   }
  ],
  "variants": [
@@ -172,7 +177,7 @@
   },
   {
    "name": "Limiter on the output while you write",
-   "change": "Four habits work: always on, never, only at the end, or on the output but bypassed and switched on now and then. We advise the last. It shows early whether the kick gets lost once the track is limited, and that has to be mended in the mix and not after the final render. Compare at equal loudness, or the limiter always wins."
+   "change": "Four habits work: always on, never, only at the end, or on the output but bypassed and switched on now and then. We advise the last. Always on makes sense when prints leave the project as finished sounds. One-shots and loops then all get one peak, -3 dB for example, so that the kit is even. It shows early whether the kick gets lost once the track is limited, and that has to be mended in the mix and not after the final render. Compare at equal loudness, or the limiter always wins."
   }
  ],
  "notes": [
@@ -205,7 +210,8 @@
   "register-choice",
   "group-clipping",
   "mix-from-stems",
-  "mix-in-steps"
+  "mix-in-steps",
+  "mixing-by-bands"
  ],
  "terms": [
   "gain staging",

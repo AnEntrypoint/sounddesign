@@ -190,6 +190,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Mixing a voice](mix/vocal-chain.html): A recorded voice made steady, clean and wide enough to stand in an electronic track, in a fixed order of effects.
 - [Aligning by tiny delays](mix/time-alignment.html): Moving a bass, a layer or an external synth by fractions of a millisecond up to some milliseconds, so that low waves join and hits fall together.
 - [A mix in fixed steps](mix/mix-in-steps.html): One order for the whole mix, from tidy routing to the last fader, with pauses for the ear in it. Each step is finished and then left alone.
+- [Mixing one band at a time](mix/mixing-by-bands.html): The whole mix is heard through one frequency band after another, and the parts are balanced inside each band until the sum comes out clean.
 - [The last mix from stems](mix/mix-from-stems.html): The project is printed to seven or eight stems and mixed once more in an empty session, with all faults repaired before anything reaches the master.
 - [Mastering a track](mix/mix-bus-and-mastering.html): The last few decibels on the whole track, in a fixed order: level, broad tone, a compressor that only touches the tips, a limiter with a safe ceiling, and a check against finished music.
 - [The psytrance grid](music/psytrance-grid.html): The top layer of full-on psytrance: many short sounds that share one rhythm so tightly that they read as one talking machine.
@@ -226,6 +227,8 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Recreating a sound](work/recreating-a-sound.html): Hearing a sound and rebuilding it on what you have: name what it is made of, copy pitch, level, tone and movement in this order, then make it yours.
 - [Training the ear](work/ear-training.html): Short daily drills that make mix decisions faster: rebuild a balance, copy an equaliser, find the room that differs, let go of the last version.
 - [Room, headphones and listening path](work/room-and-monitoring.html): A fixed, honest way to hear the mix: a listening channel behind the master, one correction for each pair of speakers or headphones, the same meters in every project.
+- [Treating a room](work/room-treatment.html): Panels, traps and measuring for a small music room: what to build, how thick, where to hang it, and how to tell that it helped.
+- [Desk, controls and wiring](work/desk-and-controls.html): Placing instruments, knobs and cables so that the hand finds them without the head: what is in reach gets played, all else is furniture.
 - [Ideas and working modes](work/ideas-and-working-modes.html): Ways to get an idea and to keep it alive: limits, one mode at a time, mood before groove, and your own old tracks as material.
 - [Habits, goals and releasing](work/habits-and-goals.html): What keeps a maker of sounds going over years: a fixed rhythm of small sessions, jobs small enough to finish, and getting the work to listeners.
 - [Finishing](work/finishing.html): Getting from a good loop to a done track or sound: collect, decide, print, arrange, balance, stop.

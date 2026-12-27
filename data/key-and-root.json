@@ -103,7 +103,8 @@
   "Learning keys can wait: play in one scale and move the channel.",
   "Usual roots for full-on psytrance at 145 to 150 BPM: G, A, F, D and E.",
   "A recording that is in the key of the track already must go round the common transpose. Play it at its own root.",
-  "The key also decides which octave steps a bass can take. From F the octave up still passes as bass now and then, from A it already sounds like a lead."
+  "The key also decides which octave steps a bass can take. From F the octave up still passes as bass now and then, from A it already sounds like a lead.",
+  "A bass patch belongs to a note. Filter, click and sub were set for one pitch, so write that note into its name, and set these three again when the key changes."
  ],
  "related": [
   "melody-and-scale",

@@ -215,7 +215,8 @@
   "Two ways to a rich tone. Take away: a full wave, then a filter. Add: a sine, made richer by FM or folding, dynamics by short envelopes on the depth, no filter at all. In the second way the depth does the work of the cutoff.",
   "A complex oscillator is a pair of oscillators with a way from one to the other, for FM, phase or ring modulation, and a folder behind the second.",
   "One sine an octave down with two or three kinds of modulation mixed gives as many colours as a folder of complicated tables.",
-  "An oscillator that modulates itself needs no partner: the others stay free for a plain saw, a sub or a second FM voice. Where FM takes two oscillators decide first which one is left for the body."
+  "An oscillator that modulates itself needs no partner: the others stay free for a plain saw, a sub or a second FM voice. Where FM takes two oscillators decide first which one is left for the body.",
+  "No FM in the synth and no key tracking on the LFO? Speed the LFO up into the audio range on the pitch and tune its rate by hand. It is right for one note and inharmonic on all others."
  ],
  "related": [
   "fm-ratios-and-operators",

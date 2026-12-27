@@ -213,6 +213,10 @@
   {
    "name": "Chance on paper",
    "change": "The controlled form of chance: a row of 16 steps goes round four times, and for each note you decide in which rounds it plays. One in all four, one only in the first, one only in the last. It sounds like chance and stays composed. Fixed steps carry the groove, only the extra notes come and go."
+  },
+  {
+   "name": "Kick and its negative",
+   "change": "One Euclid row on sixteenths fires the kick, the same row turned over, all steps without a hit, fires the bass. 4 hits in 16: kick on the beat, bass on the three between. One more kick and one bass note goes by itself. They never meet, and one knob makes the variation."
   }
  ],
  "notes": [

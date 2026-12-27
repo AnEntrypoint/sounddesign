@@ -1,0 +1,166 @@
+{
+ "slug": "room-treatment",
+ "title": "Treating a room",
+ "section": "work",
+ "summary": "Panels, traps and measuring for a small music room: what to build, how thick, where to hang it, and how to tell that it helped.",
+ "choose": "Do it before you buy better speakers, converters or processors, because in a bare room you can not hear what those change. If nothing may be hung up, learn finished music on what you have and check the lows on headphones, see room-and-monitoring.",
+ "why": "A wall sends the sound back late, and at some low tones it adds, at others it cancels. That is why the bass changes when you move your head. A soft absorber brakes moving air. Directly on the wall the air of a low tone hardly moves, further out it moves more, so both thickness and distance from the wall decide how deep a panel works. High tones are taken by nearly anything soft, lows only by depth.",
+ "steps": [
+  "Measure first: a sweep from the left speaker alone and one from the right alone, microphone at the place of your head. Keep both curves.",
+  "Lay the two over each other. Look below 300 Hz: the aim is that left and right are alike, not that the room goes dead.",
+  "Note what each wall is made of. A light plasterboard wall lets lows through and so takes them away, bare concrete throws them back.",
+  "Build frames 10 to 15 cm deep, filled with mineral wool or two pressed layers of thick polyester insulation. Cover them with cloth you can blow through.",
+  "Hang them with an air gap behind, on battens for example, and not flat on the wall.",
+  "First the places beside and above you where a mirror would show a speaker. Then the corners. Then double depth behind your head.",
+  "Give the hard side more panels than the light one.",
+  "Measure again with the microphone in the same place, compare with the first curves, move panels, measure once more.",
+  "Only then set the correction curve for the speakers, which now has little left to do."
+ ],
+ "settings": [
+  {
+   "name": "Depth of a panel",
+   "sweet": "10 to 15 cm",
+   "range": "5 to 30 cm",
+   "below": "takes only highs, the room gets dull and stays boomy",
+   "above": "costs floor space",
+   "moves": "softer material needs more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Air gap behind it",
+   "sweet": "5 to 10 cm",
+   "range": "2 cm up to the depth of the panel",
+   "below": "works like a thinner panel",
+   "above": "no more gain for the space",
+   "moves": "bigger for deeper tones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Soft polyester in place of mineral wool",
+   "sweet": "the thickest there is, two layers pressed into the frame",
+   "range": "1 to 3 layers",
+   "below": "much weaker than wool of equal depth",
+   "above": "hard to close the frame",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Depth behind the listener and in recesses",
+   "sweet": "double",
+   "range": "1 to 3 times the others",
+   "below": "the back wall still answers in the lows",
+   "above": "the seat moves too far forward",
+   "moves": "distance to that wall",
+   "basis": "once"
+  },
+  {
+   "name": "Difference left to right below 300 Hz",
+   "sweet": "under 3 dB",
+   "range": "up to 6 dB",
+   "below": "no harm at this end",
+   "above": "the low end of every mix leans, with trouble near one frequency",
+   "moves": "measured with some smoothing, one third octave",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay time at mid frequencies",
+   "sweet": "0.2 to 0.35 s",
+   "range": "0.15 to 0.5 s",
+   "below": "dead, you add too much reverb",
+   "above": "echoes blur the hits",
+   "moves": "longer in a large room",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay time in the lows against the mids",
+   "sweet": "no more than 1.5 times",
+   "range": "1 to 2.5 times",
+   "below": "no harm, rare in small rooms",
+   "above": "bass notes run into each other",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Corner traps",
+   "sweet": "as deep as fits, 20 to 40 cm, floor to ceiling",
+   "range": "10 to 60 cm",
+   "below": "no effect on lows",
+   "above": "costs floor space",
+   "moves": "a trap on the door where a corner is not free",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The curves of left and right lie closer together than before, most of all at 60 to 200 Hz.",
+  "Moving the head by 20 cm no longer changes the bass much.",
+  "A clap has no ring to it, and speech still sounds natural.",
+  "The correction curve needs smaller lifts and cuts than before."
+ ],
+ "faults": [
+  {
+   "hear": "Mixes sound right at home and have too much or too little at one low tone elsewhere, often near 100 Hz",
+   "cause": "left and right differ more the lower it gets",
+   "fix": "Treat the reflecting side more, measure each side alone"
+  },
+  {
+   "hear": "Room is dull and still booms",
+   "cause": "only thin foam",
+   "fix": "Deep panels with a gap, traps in the corners"
+  },
+  {
+   "hear": "Panels do little in the lows",
+   "cause": "flat on the wall, or wrapped in a closed film",
+   "fix": "Air gap, cloth that lets air through. A thin film mostly costs highs, a thick one stops the panel from working (estimate)"
+  },
+  {
+   "hear": "One hole stays however much you hang up",
+   "cause": "the seat or the speakers stand in a cancelling place",
+   "fix": "Move seat and speakers by 10 to 30 cm before you build more"
+  },
+  {
+   "hear": "Itching and dust",
+   "cause": "bare mineral wool",
+   "fix": "Mask and gloves while you build, closed cloth afterwards, or polyester"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Order for little money",
+   "change": "Two panels at the side reflections, two in the front corners, one double-depth panel behind the head. Then measure and decide."
+  },
+  {
+   "name": "Three hard walls and a light one",
+   "change": "Two panels side by side on the wall across from the light one, traps in every corner you can reach, one on the door, deep ones in the window recess and some behind the speakers."
+  },
+  {
+   "name": "Portable room",
+   "change": "Panels on feet instead of on the wall, 5 to 20 cm away from it: the gap comes free and they move with you."
+  }
+ ],
+ "notes": [
+  "Order of spending: room, measuring microphone, speakers, all else. A laptop in a treated room gives better mixes than a rack in a bare one.",
+  "A measuring program that also shows decay time per band tells more than a plain curve, since a boom can look flat and ring on. For the comparison of left with right a simple calibration tool is enough.",
+  "Absorbers make a room calmer, diffusers keep it lively. In a small room absorbers come first, diffusers only 1.5 m or more from the head (estimate).",
+  "You hear the change at once, but your habits lag. See the variant for a changed room in room-and-monitoring.",
+  "A room you have known for years, with faults you allow for by habit, also gives good mixes. Treat it when mixes keep failing elsewhere in the same way."
+ ],
+ "related": [
+  "room-and-monitoring",
+  "judging-by-ear",
+  "reference-listening",
+  "desk-and-controls",
+  "recording-and-latency"
+ ],
+ "terms": [
+  "acoustics",
+  "absorber",
+  "bass trap",
+  "panel",
+  "insulation",
+  "air gap",
+  "reflection",
+  "diffuser",
+  "measuring microphone",
+  "decay time"
+ ]
+}

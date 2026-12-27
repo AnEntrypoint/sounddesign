@@ -112,6 +112,11 @@
    "hear": "You search forever for the same preset",
    "cause": "The type is right, flavour is not",
    "fix": "Describe it by what it is made of and how it moves, then build"
+  },
+  {
+   "hear": "Your bass seems plain beside the one of a famous record",
+   "cause": "The record mostly uses the same saw and low-pass. What differs is key, duck, neighbours and the last work on the sum",
+   "fix": "Stop copying knob values. Fit bass and kick in your key first, and compare a raw pair only with a raw pair"
   }
  ],
  "variants": [
@@ -150,6 +155,10 @@
   {
    "name": "Four snapshots of a reference",
    "change": "Store an averaged spectrum of the reference in four places: kick and bass alone, light percussion added, full percussion with hats and effects, the busiest build or drop. A short average fits short clips. Lay each curve over the same kind of section in your track, best with a reference in the same key so that the bass peaks meet. An average over a whole track hides which element is wrong."
+  },
+  {
+   "name": "Highest level ever reached in each band",
+   "change": "A second kind of stored curve beside the average. Hold time of the analyser at infinite, so that only the highest level per frequency stays. Play a part of a trusted master with kick and bass alone, store it, then its fullest part. Several tracks laid over each other show a corridor. Shape your own parts with EQ until they run inside it: about nine tenths of the way, weight and punch included. Kick against kick, hats against hats, and never a held maximum against an average."
   }
  ],
  "notes": [
@@ -164,7 +173,7 @@
   "Music with vocals has fuller mids than instrumental club music, so compare within the style. Own tracks mastered by somebody good are ideal. A fine curve suits clean electronic mixes, a coarse one shows only the general tone.",
   "A meter shows errors of 0.1 to 0.3 dB that no ear hears. Small steps matter on clean electronic low end, less elsewhere.",
   "Lay two FROZEN averages over each other, yours and the trusted one, once for a part with only kick and bass and once for a full part. Moving curves can not be compared from memory. More in mix-from-stems.",
-  "Two hollows are normal in finished dance music: about 2 to 6 kHz, where the ear is most sensitive, and about 200 to 800 Hz, which leaves room for kick and bass.",
+  "Two hollows are normal in finished dance music: about 2 to 6 kHz, where the ear is most sensitive, and about 200 to 800 Hz, which leaves room for kick and bass. Read more narrowly the deepest points lie at 200 to 300 Hz and near 3 kHz.",
   "Never let the matching EQ apply its own curve, it comes out far too strong. The graph names the place, 1.5 to 2 kHz for example, then look for the channels that cause it. In that case it was full-range drum hits and one gritty synth.",
   "Mix by ear first, check after it. The curve helps most where the room lies, above all in the bass. Close is good enough."
  ],
@@ -178,7 +187,8 @@
   "mix-bus-and-mastering",
   "ear-training",
   "room-and-monitoring",
-  "mix-from-stems"
+  "mix-from-stems",
+  "mixing-by-bands"
  ],
  "terms": [
   "reference track",

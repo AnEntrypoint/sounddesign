@@ -100,6 +100,16 @@
    "hear": "Hardware sequence drags",
    "cause": "it follows the clock and answers one round later",
    "fix": "Delay the rest of the project while recording, or shift the recording afterwards"
+  },
+  {
+   "hear": "Fast bass from a hardware synth wobbles in time",
+   "cause": "notes and clock over USB share the line with other traffic and jitter",
+   "fix": "Clock as audio, see variants, or record one machine after another and set each on the grid"
+  },
+  {
+   "hear": "Hiss rises in the pauses although every send is closed",
+   "cause": "a noisy echo or reverb box sits on a return, and compression or drive behind it lifts it",
+   "fix": "A mute or level gate BEHIND the effect, closed while nothing rings. Check hiss with the drive on"
   }
  ],
  "variants": [
@@ -122,6 +132,14 @@
   {
    "name": "Synth in time by delaying the rest",
    "change": "A hardware synth comes back late by converter, buffer and effects. Put a sample delay on the group of all SOFTWARE parts. Play kick and hardware sequence, look at both on a scope with a beat grid, start at 2000 samples and turn down until they meet, one setup needed more than 480. Fine-tune on the sixteenths. See time-alignment."
+  },
+  {
+   "name": "Tube preamp as the missing drive",
+   "change": "An old synth without distortion of its own through a tube preamp: raise the input, lower the output by the same amount, compare at equal loudness. 6 to 15 dB (estimate). Best on one plain oscillator. Keep a clean preamp beside it, so that the colour is a choice."
+  },
+  {
+   "name": "Clock as audio",
+   "change": "For several machines at once: a track of pulses leaves the interface into a clock box that leads them all. Exact to the sample for hours, and each machine can be shifted by some ms on the box."
   }
  ],
  "notes": [
@@ -140,7 +158,8 @@
   "vocoder-and-talkbox",
   "bowed-and-blown-tones",
   "time-alignment",
-  "vocal-chain"
+  "vocal-chain",
+  "desk-and-controls"
  ],
  "terms": [
   "microphone",

@@ -175,6 +175,10 @@
   {
    "name": "Eastern trill lead",
    "change": "One saw or narrow pulse, one voice, legato, glide 20 to 50 ms, short and snappy. Low-pass with 30 to 50 % resonance whose cutoff takes a small random value of 3 to 8 semitones on each note, light drive, dotted echo, a small reverb. Notes: minor with raised seventh. Overlap them, wiggle fast between two notes a semitone apart, B and C, D and D sharp, G and G sharp in C, and return to the root in between. Play several takes and keep the best ones. Estimate: all numbers. See modal-and-microtonal-lines."
+  },
+  {
+   "name": "Call of three notes",
+   "change": "A near-sine, flute-like, breath noise 15 to 25 dB under it. Two or three notes with a glide of 80 to 200 ms between them, once in 4 or 8 bars, echo and a large room. Each time it returns change one or two notes. The life is in the little tune and not in the patch. Estimate: the numbers."
   }
  ],
  "notes": [

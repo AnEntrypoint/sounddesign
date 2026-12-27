@@ -149,7 +149,9 @@
   "Hearing for highs tires first. After hours you accept a mix that is too dark, or one that lacks sub. Reference at the start of each hour.",
   "Such a balancer changes levels per band and not phase, and leaves an audible pump in fast music if it stays on: a slower time for the highs helps.",
   "Intros with few highs are meant to be so. Do not correct them to the curve of the drop.",
-  "In a long list of files let the program render all stems in one queue, named before you start."
+  "In a long list of files let the program render all stems in one queue, named before you start.",
+  "Mastering by somebody else: hand over ONE mix and not stems, or another person mixes your track by other ideas. If they find a fault mend the mix.",
+  "What is still made on the sum is perhaps the last 5 %: a little saturation, a little width, light dynamics. All parts pass one processor there and grow together, which separate channels can not do."
  ],
  "related": [
   "mix-bus-and-mastering",

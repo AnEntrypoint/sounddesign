@@ -168,6 +168,10 @@
   {
    "name": "Bed on one channel, played by hand",
    "change": "A wavetable voice under a random note source: 32 steps, Phrygian with some notes left out, the root made more likely, locked to the tempo. Filter moved by an LFO of 0.05 to 0.2 Hz. The reverb send is taken in FRONT of that filter, so there are two layers: a moving one and a steady room. A selector with eight effects, one at a time, chosen by hand or by chance, with one overall mix. Echo with phaser, chorus and reverb only in its feedback path. Four main parameters on the corners of an XY pad: sweep by hand and record some minutes. Estimate: the rate."
+  },
+  {
+   "name": "Chance picks the kind of synthesis",
+   "change": "A voice with several oscillator models, table, FM, speech, string. A held random value on each step chooses the MODEL, an arpeggiator or a slow random row in the scale the notes, reverb fully wet behind it. Turned drier and faster the same voice wanders from kick to snare to hat."
   }
  ],
  "notes": [

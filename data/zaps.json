@@ -213,6 +213,10 @@
   {
    "name": "Falling wobble squelch",
    "change": "One saw on the root of the track. A sine LFO on the pitch in free Hz, 8 to 40 Hz: below about 20 Hz it is a wobble, above it a tone like FM. Depth 5 to 24 semitones. A one-shot ramp pulls the pitch down by up to 60 semitones in 300 to 800 ms, but only after 30 to 80 ms on the clear note: without that start it is only noise. The same ramp slows the wobble to 2 to 5 Hz, so that pitch and wobble sink together. A resonant low-pass, 50 to 75 %, takes the same LFO on its cutoff. Then a short modulated delay as a comb tuned to the note, and another reverb for each hit. Wobble speed and filter on two controls give a family of hits. Estimate: the other numbers."
+  },
+  {
+   "name": "Effect that needs quick notes",
+   "change": "An FM-like tone, envelopes of 200 ms to 2 s and a little chance on the settings of the oscillator itself and not only on the filter. Held it is a long, plain effect. Played in repeated 1/16 or 1/32 each note cuts it off and starts afresh: a gated, talking figure. Low it is atmosphere, high a small detail. Estimate: the numbers."
   }
  ],
  "notes": [

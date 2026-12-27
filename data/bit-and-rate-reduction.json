@@ -160,6 +160,14 @@
   {
    "name": "Fixed crusher, moving filter",
    "change": "An acid line with its cutoff movement switched OFF. Bit and rate reduction at one good, fixed setting. Behind it a low-pass or band-pass swept by hand: half vocal, old goa."
+  },
+  {
+   "name": "Random pings glued by the crusher",
+   "change": "Any plain wave, low-pass with resonance at full, cutoff by a new held random value on each sixteenth over 2 to 4 octaves, amp decay 60 to 150 ms. Alone it sounds bad. Then crusher at 4 to 12 kHz, distortion 6 to 12 dB, echo, reverb, kept as one chain. The pings now seem nearly tuned and read as percussion. Sweep the rate by hand like a filter. For the bright, crunchy leads of late 2000s full-on. Estimate: all numbers but the resonance."
+  },
+  {
+   "name": "Dirt with a frequency",
+   "change": "Degrade the sound by a fast sine or a band of noise that moves its level or read time, in place of a rate reducer. Its frequency can be tuned and swept without steps, so it plays like a filter. 200 Hz to 6 kHz (estimate)."
   }
  ],
  "notes": [

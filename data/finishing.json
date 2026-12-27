@@ -181,6 +181,14 @@
   {
    "name": "List of unfinished tracks",
    "change": "One table with key and mode, tempo, file, percent done, what is good and what is missing. It shows which two projects of equal key and tempo can become one, a good bass here and a good lead there, and which job fits half an hour today. Without it you open twenty files and the drive is gone."
+  },
+  {
+   "name": "Kick and bass as place holders",
+   "change": "Start with a sample kick and a preset bass, write all else, then come back and build the pair. Alone at the start there is nothing to balance them against, and details get polished that nobody hears later. Building them first works as well, as long as you do not FINISH them in solo."
+  },
+  {
+   "name": "Listen where you can not edit",
+   "change": "Play the bounced file outside the project, on a walk or with the arrangement hidden, once on speakers and once on headphones, without a stop. Write every fault down, then mend only the list. List done, track done, no new wishes."
   }
  ],
  "notes": [
@@ -207,7 +215,9 @@
   "Near the end loop the piece for a long time and write down only what sticks out. Take away or mend, add nothing.",
   "A sensible order for a dance track: idea and hook, kick and bass, percussion, stabs and atmosphere, arrangement and effects, lead, transitions, refinement, mix.",
   "Plain older styles come back because listeners have had enough of overproduced tracks. Groove first, production tricks after.",
-  "Everything is in place and the track still feels bare: listen through once, mark the empty places, then make small one-off effects for those places only. A break without a voice can be carried by a synth sound in its place. See zaps and transitions."
+  "Everything is in place and the track still feels bare: listen through once, mark the empty places, then make small one-off effects for those places only. A break without a voice can be carried by a synth sound in its place. See zaps and transitions.",
+  "Three stages for a track, one after the other: all sounds, then the arrangement, then mix and master. Mixed orders mostly end in none of the three.",
+  "Two ways in: with a tune or a sound in mind build that first and kick and bass round it, without an idea loop kick and bass and play over them."
  ],
  "related": [
   "judging-by-ear",

@@ -88,6 +88,15 @@
    "above": "the set creeps up until it clips",
    "moves": "a gain stage behind the fader. The faders themselves are not played",
    "basis": "once"
+  },
+  {
+   "name": "Safety limiter behind live hardware",
+   "sweet": "ratio infinite, threshold just below 0 dB, about -1 dB",
+   "range": "-3 to -0.3 dB",
+   "below": "it works all the time and flattens",
+   "above": "a swept filter clips the interface",
+   "moves": "try it loud before the show, some units turn harsh",
+   "basis": "once"
   }
  ],
  "right": [
@@ -142,6 +151,14 @@
   {
    "name": "Notes beside the stems",
    "change": "Export the notes of leads and arpeggios too. On stage they drive hardware or a modular rack over the fixed stems, moved by octaves or varied, about four note tracks. This is what makes a set really live."
+  },
+  {
+   "name": "Two channels into a mixer",
+   "change": "Send two separate stereo pairs from the interface to a DJ mixer and blend there. More direct than faders in the program with their latency."
+  },
+  {
+   "name": "Longer when they like it",
+   "change": "Loops of kick and bass and of a few layers in place of the finished file: hold a section as long as the floor wants it, lay the tune of one track over the next, tune the live voices to the sound of the track. One half of the controller starts clips, the other switches effects."
   }
  ],
  "notes": [
@@ -153,7 +170,8 @@
   "Store the tempo in EVERY row and not only in the first, so that you can jump in anywhere.",
   "Colours: yellow, orange, red as it gets fuller, white for breaks, one marked line at the end of a track. Leave a synth loop running over the change so there is never silence.",
   "Lay out all rows with their empty blocks first and delete the empties later. A few stay as quick mutes.",
-  "The bass needs more energy? Lower the others."
+  "The bass needs more energy? Lower the others.",
+  "Do not master stems for the stage. Print them at nearly equal level with a light limiter on each or on the sum, and leave room for live hardware. A bit less punch than the record, but more dynamics, and listeners preferred it."
  ],
  "related": [
   "live-performance",

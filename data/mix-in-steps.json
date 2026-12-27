@@ -142,6 +142,10 @@
   {
    "name": "Written while mixing",
    "change": "If every sound was chosen for its place, steps three to seven shrink to small corrections. See register-choice."
+  },
+  {
+   "name": "Channel strips only",
+   "change": "As an exercise mix a track with nothing but a plain EQ, a gate and a compressor on each channel. It works if sounds and arrangement were good, and it shows which other tools you really need."
   }
  ],
  "notes": [
@@ -149,7 +153,9 @@
   "More than one order works. Clean first and level last suits a finished arrangement. Level first suits a sketch and tells you which sounds need no EQ at all.",
   "Sounds that differ only in their echo can share a group and one EQ.",
   "Keep a stored spectrum of a finished track open as a pointer, see reference-listening.",
-  "The last stages on the whole track are another job: mix-from-stems and mix-bus-and-mastering."
+  "The last stages on the whole track are another job: mix-from-stems and mix-bus-and-mastering.",
+  "Sounds that were made complex INSIDE the patch, by layers, modulation and its own effects, need only polish here: one good echo, reverb, EQ, compressor, some tape. Each tool in a long chain also leaves noise and wear. Long chains are for searching.",
+  "Another way through the same work, by frequency and not by tool: mixing-by-bands."
  ],
  "related": [
   "levels-and-loudness",
@@ -161,7 +167,8 @@
   "judging-by-ear",
   "finishing",
   "project-organisation",
-  "time-alignment"
+  "time-alignment",
+  "mixing-by-bands"
  ],
  "terms": [
   "mixdown",

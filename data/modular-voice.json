@@ -155,6 +155,10 @@
   {
    "name": "Two oscillators, modulation in place of a filter",
    "change": "One pitch signal to both. The sine of the first goes into the frequency input of the second, which should run through zero, or the pitch bends. Ratio 1:1 or 2:1, depth by an envelope of 100 to 400 ms, or by a slow random value for a tone that never stands still. Estimate: all numbers, more in fm-ratios-and-operators."
+  },
+  {
+   "name": "Undertones from a divider",
+   "change": "An oscillator into a clock divider: its outputs at 1/2, 1/3, 1/4 are squares an octave, an octave and a fifth, and two octaves below, all locked to the note. Mix two or three quietly, 6 to 12 dB down (estimate), for a sub or a dark chord, low-pass behind them."
   }
  ],
  "notes": [
@@ -171,7 +175,10 @@
   "A module has no fixed role. A mixer can be a row of voltages, a filter a sound source. Ask what it does to a voltage and not what it is called.",
   "Learn comparator, slew, rectifier and the like in one many-in-one module first and buy single ones for what you keep using. Let analog oscillators warm up, 15 to 30 minutes (estimate), before you tune.",
   "On a modular: split clock and pitch once at the start, so each later module gets them without unplugging. A passive split is fine for gates. A pitch voltage drops with each passive split and goes out of tune, so use a buffered one.",
-  "A stereo cable carries two mono signals, pitch left and gate right, split at its end. Not for stereo sources."
+  "A stereo cable carries two mono signals, pitch left and gate right, split at its end. Not for stereo sources.",
+  "Give each utility a job for good: these outputs always clocks, those always chance, two envelopes short, two full, one offset always the octave switch. Patching goes fast, and only tempo and divisions change.",
+  "One rich analog pair for cross modulation and folding gives the colour, all other voices may be digital. Raw oscillators mono in the middle, textures at the sides.",
+  "Kick, snare and voices that share LFOs and envelopes move as one piece. That is how a single system makes a whole jam."
  ],
  "related": [
   "sequencer-logic",

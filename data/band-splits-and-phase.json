@@ -138,7 +138,8 @@
   "Linear phase costs about as much delay as the correction does. Neither is free.",
   "If you like the coloured version, keep it. The aim is to know what a tool does and not to have straight waves.",
   "Raising a loud part always costs something somewhere: dynamics, phase or a band. Choose the price you hear least.",
-  "Every steep low cut on a bass turns phase as well."
+  "Every steep low cut on a bass turns phase as well.",
+  "Where a linear phase EQ pays in a mix: wide, gentle moves on kick and bass alone, since the pair stays lined up. All other channels do well with a normal one. Steep cuts ring in front of the hit, so take minimum phase for them and line the pair up again."
  ],
  "related": [
   "all-pass-dispersion",

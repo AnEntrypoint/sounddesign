@@ -129,6 +129,10 @@
   {
    "name": "Order as played",
    "change": "An arpeggiator set to the order in which the keys were pressed: the order of your fingers is the melody. Set to random, one held chord writes endless lines in key."
+  },
+  {
+   "name": "Tune out of a wrong guess",
+   "change": "Send a noisy or heavily modulated tone into a pitch tracker, its result through the scale snap, and let ANOTHER voice play it. The errors of the tracker are the melody, always in key. Hold the value on each sixteenth if it chatters (estimate)."
   }
  ],
  "notes": [

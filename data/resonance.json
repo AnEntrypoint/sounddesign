@@ -192,6 +192,10 @@
   {
    "name": "Filter that sings alone",
    "change": "No oscillator, resonance at the top, input at zero. The cutoff follows an LFO or a random value that is snapped to the three notes of a minor chord. All other movement of the cutoff must be off, or the notes are wrong. A little noise gives the pure tone a skin, reverb a room. To make a scene of it add a saw one octave below as a tuned floor, not a sine, which is too close to the tone of the filter, and set one hand on the level of the floor and the other on the level of the filter."
+  },
+  {
+   "name": "Texture played as a tune",
+   "change": "A noisy recording without a pitch in a sampler, start point random over the whole file on each note. Low-pass or band-pass with key tracking at 100 %, resonance 85 to 95 %, amp decay 200 ms to 1 s, limiter behind it. The filter sings the note and the sample only feeds it, so each note has another grain. Estimate: the numbers but the tracking."
   }
  ],
  "notes": [

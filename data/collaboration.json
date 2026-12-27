@@ -65,12 +65,12 @@
   },
   {
    "name": "Feedback points per round",
-   "sweet": "3 to 5",
+   "sweet": "3 to 4",
    "range": "1 to 10",
    "below": "nothing changes",
    "above": "motivation goes",
    "moves": "",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Judges who did not make it",
@@ -146,7 +146,9 @@
   "Take work to the other person early. Rough ideas are easier to change and to refuse.",
   "A test that somebody else has to repeat needs the same level, the same notes and the same order. Write these down with the verdict.",
   "Audio or notes? If the programs, versions or instruments differ send audio stems: they always open and say how the part is meant to sound. Add the notes where the partner shall play the part with another sound.",
-  "On commission read the brief two or three times and ask before you start: a headline already makes you imagine your own version. Ask for a clear reference track, use the material you were given, send a preview of the mood before you finish, and give a little more than agreed. See trailer-score."
+  "On commission read the brief two or three times and ask before you start: a headline already makes you imagine your own version. Ask for a clear reference track, use the material you were given, send a preview of the mood before you finish, and give a little more than agreed. See trailer-score.",
+  "Teaching works best at a distance: the pupil makes the track alone, gets three or four concrete points and comes back a week later with them mended. Watching over a shoulder changes little. Look for such an outside ear early and not after years alone.",
+  "While you explain what you do it has to make sense, so you dare less. Do the free hour alone and the technical work, mixing and repairs, in company."
  ],
  "related": [
   "finishing",

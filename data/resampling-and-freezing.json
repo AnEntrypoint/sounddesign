@@ -183,6 +183,10 @@
   {
    "name": "Stretched note as a gated roll",
    "change": "The same sample, one voice, glide on, a pattern on one pitch. Turn the read speed of the stretch by hand: slowed far down its grains are heard one by one, like a gate that rolls. For transitions."
+  },
+  {
+   "name": "Sum and layers",
+   "change": "Print a complex atmosphere or effect as a sum AND each layer apart, for a playable set in all twelve notes. Later you can leave out the layer that disturbs, turn one down or cross layers of different sounds. Nothing can be taken out of a flat file, and shifting it far from its note harms it."
   }
  ],
  "notes": [
@@ -209,7 +213,8 @@
   "Hit a note, export, turn one knob, export again: in a few minutes a folder of related one-shots, and no notes had to be written.",
   "An open synth tempts into small parameters. A printed hit leaves only what counts: envelope, place in the bar and key. More than about five minutes on one patch is a sign to print and go on by cutting.",
   "Check that sound really arrives in the recorder before you begin to play. The best accidents come in the first minutes.",
-  "A bass or any drum from its own prints: printed-bass. Cuts, fades and tails: audio-editing. Whether to print at all, and when: commit-to-audio."
+  "A bass or any drum from its own prints: printed-bass. Cuts, fades and tails: audio-editing. Whether to print at all, and when: commit-to-audio.",
+  "Two hours of recorded playing hold the loops for a whole arrangement. Begin the track with only a few of them and make variations of these. Too many finds can not be joined."
  ],
  "related": [
   "printed-bass",

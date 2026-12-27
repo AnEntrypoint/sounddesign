@@ -140,6 +140,14 @@
   {
    "name": "Sine to one rich frame",
    "change": "Frame A a sine, frame B the single best frame of a rich table. A plain crossfade of level often works best, and an LFO moves it. Soft clip. If the synth has clusters, raise only groups of partials about certain octaves, and use only the settings that stay in tune. A low-pass or a drawn vowel curve behind it. A full bass with a sine at rest."
+  },
+  {
+   "name": "Scribble first",
+   "change": "No idea for a tone? Draw a few random strokes in the table or in a modulation curve and play it. Mostly it is the start of a sound. Then smooth, level and add a second frame."
+  },
+  {
+   "name": "Hardware tone traced by points",
+   "change": "Record one long FM or hardware note, trace one cycle with curve points, then a second one from another moment. Let the editor MOVE the points from shape to shape and write the table. A pulse becomes a saw by its edge travelling, nothing cancels on the way, and a tone that was out of tune over the keys now follows them."
   }
  ],
  "notes": [

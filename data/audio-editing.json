@@ -98,7 +98,7 @@
   },
   {
    "hear": "Bass or hit is late",
-   "cause": "a small silence at the start of the rendered file",
+   "cause": "a silence at the start of the rendered file. Some plug-ins print 30 to 40 ms, a third of a sixteenth at 145 BPM",
    "fix": "Trim to the first movement of the wave, then place it on the grid"
   },
   {

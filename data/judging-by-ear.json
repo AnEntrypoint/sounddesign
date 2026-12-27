@@ -107,6 +107,15 @@
    "above": "hiss",
    "moves": "keep it for the thing that must be noticed",
    "basis": "once"
+  },
+  {
+   "name": "Session in which verdicts hold",
+   "sweet": "up to 3 or 4 hours",
+   "range": "1 to 8 hours, the last ones for tidying only",
+   "below": "no harm",
+   "above": "the eighth hour is never like the first",
+   "moves": "less after a night out, more with food and a walk",
+   "basis": "once"
   }
  ],
  "right": [
@@ -209,7 +218,8 @@
   "A track is thousands of tiny choices. The cutoff of one hat, or 6.3 against 8 kHz, is not heard alone, and together they are the quality. Be honest about whether you hear a change. Keep the oddities you repeat: they are your voice.",
   "A tool that promises better sound often only does more to the signal. That can please and be less true. Compare at equal loudness.",
   "An analysing assistant mostly makes the sound louder and tidies EQ and hiss. Bring the level back down, then judge.",
-  "Pauses belong after the EQ stage and after the dynamics stage of a mix, 5 to 10 minutes, then two or three known tracks before you go on. See mix-in-steps."
+  "Pauses belong after the EQ stage and after the dynamics stage of a mix, 5 to 10 minutes, then two or three known tracks before you go on. See mix-in-steps.",
+  "House rules, such as never more than so many dB of reduction, are good starting points. If it sounds as you want, the way there does not matter."
  ],
  "related": [
   "what-makes-a-sound-good",

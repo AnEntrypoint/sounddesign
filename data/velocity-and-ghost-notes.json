@@ -174,7 +174,8 @@
   "Accents as a layer of their own: decide first how many hits there are, then how many of them are accented and which, 1 of 3 for example. Two strength values are enough to make a loop groove. Roll until it works, then print the notes.",
   "Small random timing and strength on every generated part, as a default and before anything else, keeps layers from sounding like one machine. See playing-parts-in.",
   "Which hit gets which strength, by the two hands of a drummer: drum-programming.",
-  "A sound without a random source: random strength at the note input does the same. Use a small part of the range, 10 to 25 up and down (estimate), and first give strength something to control."
+  "A sound without a random source: random strength at the note input does the same. Use a small part of the range, 10 to 25 up and down (estimate), and first give strength something to control.",
+  "Strength as a spare sequencer: hold one constant root in a note lane and let its strengths drive any setting. Two note lanes, root and tune, then feed four voices."
  ],
  "related": [
   "envelopes",

@@ -173,6 +173,14 @@
   {
    "name": "Arpeggio into atmosphere",
    "change": "A plain arpeggio or lead, dry. First a granular block with an extra layer one octave up and a gentle low-pass at 4 to 8 kHz, then a very large reverb of 8 s and more, one overall mix. Turn a filter IN FRONT of all this by hand: the notes swell and sink inside the room like a crescendo, and the tail never cuts off hard. Estimate: all numbers."
+  },
+  {
+   "name": "Damp forest out of a dry synth",
+   "change": "Any texture of a plain digital synth without effects. Behind it one or two of these: a grain effect, a glitch sequencer, an echo that shifts the pitch of its grains by octaves. LAST a very large, dark, warm reverb of 6 to 12 s, highs cut at 3 to 5 kHz, 40 to 70 % wet. Estimate: all numbers."
+  },
+  {
+   "name": "Cloud out of bubbles",
+   "change": "A sine-like tone full of tiny pitch jumps, see forest-bubble-line, into grains of 50 to 200 ms with random start over 1 to 2 s, then freeze it or chop it. The pitch events are spread in time and the cloud sparkles by itself. Estimate: all numbers."
   }
  ],
  "notes": [

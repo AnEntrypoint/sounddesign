@@ -151,6 +151,11 @@
    "hear": "The tail does not die at the drop",
    "cause": "Notes still play into the echo while the feedback is up",
    "fix": "Stop the notes first, then look at the echo"
+  },
+  {
+   "hear": "Every track sounds alike and atmospheres find no room",
+   "cause": "a dotted eighth echo on every part",
+   "fix": "Echo on one or two parts. For the others write the repeats as quieter notes, or take a room"
   }
  ],
  "variants": [
@@ -193,6 +198,10 @@
   {
    "name": "Two beats of groove into dub",
    "change": "Kick, bass and percussion printed together, cut to two beats, short fade-out, no tail. Dotted 1/4 or dotted 1/8 ping-pong with a filter in the loop. Feedback up to 50 %: above that the repeats of such a full sound begin to distort."
+  },
+  {
+   "name": "Each echo a clip of its own",
+   "change": "Cut the end of a lead and repeat it every dotted quarter into the drop, each copy with a low-pass a little lower, panned left and right if you like. At the next transition open the filter again and add hits between them: the echo has become a rhythm. For a whole part: two copies of the track, one a quarter late and left, one late by another step and right, each with its own EQ and level."
   }
  ],
  "notes": [

@@ -3470,6 +3470,23 @@
    ]
   },
   {
+   "slug": "mixing-by-bands",
+   "title": "Mixing one band at a time",
+   "section": "mix",
+   "page": "mix/mixing-by-bands.html",
+   "data": "data/mixing-by-bands.json",
+   "summary": "The whole mix is heard through one frequency band after another, and the parts are balanced inside each band until the sum comes out clean.",
+   "terms": [
+    "band solo",
+    "multiband",
+    "frequency balance",
+    "low end",
+    "mix method",
+    "spectrum",
+    "splitter"
+   ]
+  },
+  {
    "slug": "mix-from-stems",
    "title": "The last mix from stems",
    "section": "mix",
@@ -4161,6 +4178,46 @@
     "studio setup",
     "interface",
     "impedance"
+   ]
+  },
+  {
+   "slug": "room-treatment",
+   "title": "Treating a room",
+   "section": "work",
+   "page": "work/room-treatment.html",
+   "data": "data/room-treatment.json",
+   "summary": "Panels, traps and measuring for a small music room: what to build, how thick, where to hang it, and how to tell that it helped.",
+   "terms": [
+    "acoustics",
+    "absorber",
+    "bass trap",
+    "panel",
+    "insulation",
+    "air gap",
+    "reflection",
+    "diffuser",
+    "measuring microphone",
+    "decay time"
+   ]
+  },
+  {
+   "slug": "desk-and-controls",
+   "title": "Desk, controls and wiring",
+   "section": "work",
+   "page": "work/desk-and-controls.html",
+   "data": "data/desk-and-controls.json",
+   "summary": "Placing instruments, knobs and cables so that the hand finds them without the head: what is in reach gets played, all else is furniture.",
+   "terms": [
+    "ergonomics",
+    "controller",
+    "knob",
+    "studio desk",
+    "patchbay",
+    "cables",
+    "foot pedal",
+    "chair",
+    "workspace",
+    "mapping"
    ]
   },
   {

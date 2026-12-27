@@ -187,7 +187,8 @@
   "Several LFOs and step rows added into ONE signal and sent to one target give a movement no single LFO has, and it stays in time. Scale each of three sources to about a third, or the sum sticks at the ends. One slow, one stepped and a little chance are usually enough. Estimate: the scaling.",
   "Too few lanes per note? Turn one per-note expression into a control that the synth does read, the modulation wheel for example, and route it inside. Pan needs a lane that goes both ways. Watch what really arrives: host and synth may give the same lane different names.",
   "A knob that moves on the screen is redrawn about 30 times a second, far too slowly for a short envelope. Send the modulator to a scope: there you see its length, its bend and its clicks.",
-  "Two layers that need exactly the same depth: put one control on both for the search, find the value by ear, type it into both and free the control again."
+  "Two layers that need exactly the same depth: put one control on both for the search, find the value by ear, type it into both and free the control again.",
+  "For each synth keep a list of the few settings that answer well to an envelope or to chance, mostly those of the oscillator itself. For effects go there first."
  ],
  "related": [
   "macros-and-playable-range",

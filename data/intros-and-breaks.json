@@ -97,6 +97,15 @@
    "above": "the build is stale",
    "moves": "break where the build already feels as if something has to change",
    "basis": "once"
+  },
+  {
+   "name": "Time in which an intro wins a listener at home",
+   "sweet": "15 to 20 s",
+   "range": "10 to 30 s",
+   "below": "no mood can form",
+   "above": "people skip",
+   "moves": "streaming, not club",
+   "basis": "once"
   }
  ],
  "right": [
@@ -204,6 +213,10 @@
   {
    "name": "Theme from one family",
    "change": "Samples of one kind or one region, flutes, reed and other wood for example, set a theme at once and without research. What counts is what they make people think of. If a sound from elsewhere fits better, take it."
+  },
+  {
+   "name": "One key for 32 bars",
+   "change": "A patch of several dark layers inside one synth, each changing at another slow speed, on a few macros, holds the whole intro on the root. Keep such patches in a folder. Put 32 empty bars before each unfinished track and step through them: a fitting intro takes ten minutes."
   }
  ],
  "notes": [
@@ -225,7 +238,8 @@
   "Chord sequences belong here: full in intro and break, only the root chord once the bass plays. See chords-and-voicing.",
   "For a DJ the opening adds one thing at a time over raw kick and bass. If all enter together two main parts are mixed over each other. See track-structure.",
   "Strange, spacious effect sounds suit intro and break. Take them out when momentum builds.",
-  "A bass line can be taught early: run its groove through a high-pass that sweeps slowly down in the build, then drop into the plain one-note bass. When the full line comes it is known. See track-structure."
+  "A bass line can be taught early: run its groove through a high-pass that sweeps slowly down in the build, then drop into the plain one-note bass. When the full line comes it is known. See track-structure.",
+  "Write the intro last, since it needs what the rest has, but on a fresh day. Something thrown in because you are tired of the track costs the listeners you had."
  ],
  "related": [
   "drops",
