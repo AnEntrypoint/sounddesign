@@ -1,0 +1,212 @@
+{
+ "slug": "modal-resonators",
+ "title": "Modal resonators",
+ "section": "synthesis",
+ "summary": "A bank of narrow band-passes, each one partial of an imagined body, struck by a short noise. Wood, bars, glass, skins and strings differ only in where the partials stand and how long each rings.",
+ "choose": "Take it for mallets, bells, tablas, wood and metal hits, and for pads that are blown or grained through a body. If all partials are whole multiples a comb is cheaper, see comb-filters. If you want the attack to be clangy and controlled by one knob take fm-ratios-and-operators.",
+ "why": "A struck object swings in several fixed ways at once, each with its own frequency and decay. The strike only decides how much each gets. So the exciter gives brightness and touch, the bank gives material and note. Ring time of one band-pass is about 2.2 x Q / frequency.",
+ "steps": [
+  "Make the exciter: white noise, level decay 3 to 15 ms, sustain 0, its own low-pass opened by velocity.",
+  "Set 4 to 6 parallel steep band-passes at 1, 2, 3, 4 and more times the note. For the note A these are 220, 440, 660, 880 Hz.",
+  "Give all of them 100 % key tracking and one control for ring time.",
+  "Put the upper three of them on their own level control: down is wood, up is string.",
+  "Add a second bank from about 7 times the note upward, 1540 Hz here, and move each filter off by another amount with one macro. Its levels matter little, its tuning is the material.",
+  "Leave the upper bank without key tracking if a fixed woody grain should lie on all notes.",
+  "Send velocity mostly to the upper bank and the exciter's brightness, a little to ring time, hardly to the fundamental.",
+  "Add a bit of raw noise on top, then a convolution or plate reverb.",
+  "Keep the bank inside each voice, so tails overlap and are not struck again."
+ ],
+ "settings": [
+  {
+   "name": "Exciter decay",
+   "sweet": "3 to 15 ms",
+   "range": "1 to 100 ms",
+   "below": "needle",
+   "above": "hiss over the tone",
+   "moves": "also changes the tone, not only the attack",
+   "basis": "estimate"
+  },
+  {
+   "name": "Number of partials",
+   "sweet": "6 low, plus a few high",
+   "range": "3 to 40",
+   "below": "flute",
+   "above": "dense, costs CPU",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Q of the low bank",
+   "sweet": "50 to 300",
+   "range": "15 to 1000",
+   "below": "knock",
+   "above": "endless ring",
+   "moves": "ring time falls with frequency at the same Q",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ring of the low partials",
+   "sweet": "0.3 to 2 s",
+   "range": "50 ms to 10 s",
+   "below": "wood block",
+   "above": "gong",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ring of the high partials",
+   "sweet": "a fifth to a half of the low ones",
+   "range": "a tenth to equal",
+   "below": "dull",
+   "above": "glass or metal",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Offset of the high bank",
+   "sweet": "1 to 8 % per filter, all different",
+   "range": "0 to 25 %",
+   "below": "string",
+   "above": "scrap metal",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Partial ratios, wooden or metal bar",
+   "sweet": "1, 2.76, 5.4, 8.9",
+   "range": "each within 10 %",
+   "below": "reads as a string",
+   "above": "reads as scrap",
+   "moves": "tuned mallets have the second near 4",
+   "basis": "estimate"
+  },
+  {
+   "name": "Partial ratios, drum skin",
+   "sweet": "1, 1.59, 2.14, 2.3, 2.65",
+   "range": "each within 10 %",
+   "below": "a dull tone",
+   "above": "a bell",
+   "moves": "close partials, short ring",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the upper bank from velocity",
+   "sweet": "-25 dB soft to -8 dB hard",
+   "range": "-40 to 0 dB",
+   "below": "hard notes stay dull",
+   "above": "soft notes clang",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fundamental from velocity",
+   "sweet": "0 to 4 dB",
+   "range": "0 to 8 dB",
+   "below": "no harm at this end",
+   "above": "soft notes lose their note",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Soft notes are round and still clearly pitched, hard ones show the material.",
+  "Muting the exciter leaves the ring unchanged.",
+  "The high partials are gone before the low ones."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like an organ",
+   "cause": "Attack too soft, or all partials ring equally long",
+   "fix": "Shorter noise, faster decay for high filters"
+  },
+  {
+   "hear": "Harsh top",
+   "cause": "High bank too loud",
+   "fix": "Turn it down 6 dB, low-pass the exciter"
+  },
+  {
+   "hear": "Reads as a chord",
+   "cause": "Detuned partials too low or near each other",
+   "fix": "Move them above 5 times the note, keep the lower ones exact"
+  },
+  {
+   "hear": "Level jumps",
+   "cause": "A key meets a band of the exciter more than others",
+   "fix": "White, not coloured noise, or a light compressor"
+  },
+  {
+   "hear": "All notes have the same clank",
+   "cause": "High bank fixed and too loud",
+   "fix": "Key tracking on, or lower it"
+  },
+  {
+   "hear": "No body",
+   "cause": "Only two or three partials",
+   "fix": "Double the lowest filters in series, or add a sine at the note"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Tabla",
+   "change": "White noise click into a bank, wood or glass spacing. Pitch bend 1: very short, down from high. Bend 2: smaller, other way, much slower. Ring fairly long, velocity on the number of high partials, a filter only as saturator."
+  },
+  {
+   "name": "Bent material",
+   "change": "An envelope or pressure stretches the spacing while it rings: bending percussion, but too much of it sounds broken."
+  },
+  {
+   "name": "Strum",
+   "change": "A short delay with moderate feedback in front of the bank turns one burst into several: 20 to 60 ms, amount on a macro. A chorus or reverb in front smears it to a soft onset."
+  },
+  {
+   "name": "Blown",
+   "change": "Raise attack and sustain of the noise with one macro and mix in one or two pitch shifters with small grains, which chop it. From mallet to wind."
+  },
+  {
+   "name": "Beam with grains",
+   "change": "An inharmonic bar with long release. An envelope follower on a granular texture opens its friction, so each grain strikes. Pressure scales it. A clean high pluck an octave up gives the attack."
+  },
+  {
+   "name": "Bowed",
+   "change": "Friction noise only, no strike. Its level is the loudness: louder is brighter and denser. Second half of the key pressure goes to density and brightness. Low-pass, then distortion: string turns to brass."
+  },
+  {
+   "name": "Drum loop as player",
+   "change": "Any loop or granular player strikes the bank. A plain sine beside it with longer release makes it cleaner."
+  },
+  {
+   "name": "Glossy strike",
+   "change": "A comb in parallel with a very short ring."
+  },
+  {
+   "name": "Woody ping by one filter",
+   "change": "An oscillator for the fundamental, one resonant filter tuned above it whose resonance is opened by an envelope, then a second odd resonator in series. See synth-percussion."
+  }
+ ],
+ "notes": [
+  "Noise beats a pitched oscillator as exciter, since every partial finds something in it.",
+  "Doubling a filter in series lengthens and purifies its ring. It only pays for the lowest partials.",
+  "Tuning counts more than levels in the upper bank. Tune by ear until it stops sounding like a synth.",
+  "In our own work a struck voice was best with full strike noise and key tracking on, and short decays."
+ ],
+ "related": [
+  "bells-and-mallets",
+  "physical-drums",
+  "string-models",
+  "comb-filters",
+  "band-pass-ringing",
+  "synth-percussion",
+  "resonators-as-effects"
+ ],
+ "terms": [
+  "modal synthesis",
+  "physical modelling",
+  "bar",
+  "marimba",
+  "wood",
+  "glass",
+  "tabla",
+  "partials",
+  "resonator bank"
+ ]
+}

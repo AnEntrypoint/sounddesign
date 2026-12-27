@@ -1,0 +1,206 @@
+{
+ "slug": "game-sounds",
+ "title": "Game and interface sounds",
+ "section": "fx",
+ "summary": "Short signals that tell a player what happened: shot, hit, jump, pickup, power-up, alert. Each has one meaning and must be understood at once.",
+ "choose": "Choose this page for games, apps and films, and for playful accents in music. For musical zaps see zaps. For big scene hits see impacts.",
+ "why": "A player hears a sound hundreds of times while other things happen. So it must be short, stand in the band where hearing is sharpest, and mean one thing. Rising pitch reads as gain, falling pitch as loss, inharmonic clang as metal, noise as air or fire. These meanings are learned early and need no explanation.",
+ "steps": [
+  "Write down the mood of the game and three words for each sound before you open a synth. Keep one world: no 8-bit blips over realistic pictures.",
+  "Key tracking off, one voice, one-shot curves with free time in ms.",
+  "Pick the core: sine for energy, FM for metal, square for retro, noise for air.",
+  "Draw one pitch curve that tells the meaning: up for gain, down for loss or shot, up and hold for power.",
+  "Put the main energy between 1 and 3 kHz. Lows may be added below it, never instead of it.",
+  "Sharp start of 0 to 3 ms, total length 60 to 500 ms for actions.",
+  "Print it, pitch or stretch the audio, lay a recorded sound over it.",
+  "Leave delay and reverb out of the file. The game places the sound in its rooms.",
+  "Make 3 to 5 versions with other pitch and length, so repeats don't tire.",
+  "Test all sounds together with music and ambience running."
+ ],
+ "settings": [
+  {
+   "name": "Main band of alerts and hits",
+   "sweet": "1 to 3 kHz",
+   "range": "700 Hz to 5 kHz",
+   "below": "lost under music",
+   "above": "shrill",
+   "moves": "leave this band free in the music",
+   "basis": "once"
+  },
+  {
+   "name": "Action sound length",
+   "sweet": "60 to 300 ms",
+   "range": "30 to 800 ms",
+   "below": "a tick",
+   "above": "overlaps itself",
+   "moves": "slower games allow more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Zap gun, pitch fall",
+   "sweet": "36 to 48 semitones in 80 to 200 ms",
+   "range": "24 to 72 semitones",
+   "below": "a drum",
+   "above": "a click",
+   "moves": "lower rest pitch and larger fall is boomier",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass on the zap",
+   "sweet": "6 to 9 kHz, resonance 0",
+   "range": "3 to 14 kHz",
+   "below": "muffled",
+   "above": "piercing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Metal hit, modulator offset",
+   "sweet": "6, 11 or 13 semitones, never 12",
+   "range": "1 to 30, no multiple of 12",
+   "below": "a chord-like bell",
+   "above": "noise",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Metal hit, decay",
+   "sweet": "100 to 250 ms",
+   "range": "40 to 600 ms",
+   "below": "wood",
+   "above": "a bell",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pickup, octave steps",
+   "sweet": "2 to 3 octaves in 120 to 250 ms",
+   "range": "1 to 4 octaves",
+   "below": "no gain",
+   "above": "a siren",
+   "moves": "one note name only",
+   "basis": "estimate"
+  },
+  {
+   "name": "Jump, pitch rise",
+   "sweet": "7 to 12 semitones in 100 to 180 ms",
+   "range": "3 to 24 semitones",
+   "below": "flat",
+   "above": "a slide whistle",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference between versions",
+   "sweet": "1 to 2 semitones, 10 % length",
+   "range": "0.3 to 4 semitones",
+   "below": "machine gun effect",
+   "above": "reads as another event",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Somebody who has not seen the screen can name what happened.",
+  "It is clear at low volume on a phone.",
+  "You can hear it fifty times in a row without annoyance."
+ ],
+ "faults": [
+  {
+   "hear": "Nobody hears it in the game",
+   "cause": "All energy below 500 Hz",
+   "fix": "Add a layer at 1 to 3 kHz, dip that band in the music"
+  },
+  {
+   "hear": "Echo in open air",
+   "cause": "Reverb printed in the file",
+   "fix": "Print dry"
+  },
+  {
+   "hear": "Tiring",
+   "cause": "One identical file each time, too bright",
+   "fix": "3 to 5 versions, low-pass at 8 kHz"
+  },
+  {
+   "hear": "Click instead of a start",
+   "cause": "Level opens at full on a wave peak",
+   "fix": "1 to 3 ms attack"
+  },
+  {
+   "hear": "Too smooth, like a demo",
+   "cause": "Perfect curves",
+   "fix": "Draw by hand, small unevenness"
+  },
+  {
+   "hear": "Retro sound looks out of place",
+   "cause": "Style of sound and picture differ",
+   "fix": "Decide one world, use 8-bit only there"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Electric shot",
+   "change": "Sine with a fast hand-drawn fall, white noise whose tone is moved by the same curve, both through a low-pass that closes with a second curve. Whole sound up an octave if it is too soft. Slightly more smoothing if too sharp."
+  },
+  {
+   "name": "Bullet on metal",
+   "change": "Sine carrier, silent modulator at an odd offset, one short envelope for level and FM."
+  },
+  {
+   "name": "Hurt voice",
+   "change": "Typed text turned into speech in a wavetable. A one-shot ramp reads through the table, its speed is the speed of speech. Pitch a little down."
+  },
+  {
+   "name": "Power-up",
+   "change": "A machine hum whose pitch climbs to a middle point and holds."
+  },
+  {
+   "name": "Pickup or respawn",
+   "change": "Square wave. A smooth pitch sweep through a quantiser that allows one note name, so it jumps from octave to octave."
+  },
+  {
+   "name": "Jump",
+   "change": "One drawn curve on pitch and on several effect amounts together."
+  },
+  {
+   "name": "Screen interface",
+   "change": "A narrow spike in a spectral filter over noise: tiny digital signals. See spectral-filtering."
+  },
+  {
+   "name": "Eight-bit finish",
+   "change": "Sample rate reduced to 8 to 11 kHz and 4 to 8 bits. Try a flanger before and after it, the order changes the sound."
+  },
+  {
+   "name": "Flying saucer",
+   "change": "Pitch moved by a chaotic, looping random source."
+  }
+ ],
+ "notes": [
+  "Alerts and music can also be kept apart by dynamics: music soft in attack and even, alerts sharp. Then nobody has to be louder.",
+  "Colour effects (chorus, flanger, phaser, distortion, rate reduction) may be printed, space effects not.",
+  "Placeholders first. Come back when all sounds can be heard together.",
+  "Not everything has to be synthesised. A layered recording is often quicker and richer."
+ ],
+ "related": [
+  "zaps",
+  "impacts",
+  "pitch-envelopes",
+  "bit-and-rate-reduction",
+  "finishing",
+  "fm-ratios-and-operators"
+ ],
+ "terms": [
+  "sound effect",
+  "sfx",
+  "ui sound",
+  "pickup",
+  "coin",
+  "laser gun",
+  "hit",
+  "power up",
+  "jump sound",
+  "retro",
+  "8-bit",
+  "notification"
+ ]
+}

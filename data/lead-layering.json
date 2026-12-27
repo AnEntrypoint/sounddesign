@@ -1,0 +1,200 @@
+{
+ "slug": "lead-layering",
+ "title": "Lead layering",
+ "section": "leads",
+ "summary": "Two to four sounds on the same notes, each with its own band, place or job, joined by one room. It makes a large lead from simple parts.",
+ "choose": "Choose it when one sound has the right attack and another the right body, or when a chorus needs more size than the verse. If one patch is nearly right, change that patch: it gives finer control. If the arrangement is full, layers only take space.",
+ "why": "Parts that start together, move together and share a room are heard as one source. Parts that share the same frequencies mask each other and only get louder. So give them the same time and the same space, but different spectra or sides.",
+ "steps": [
+  "Choose one sound for the leading idea. Name what is missing in a word: attack, air, body, width.",
+  "Pick a layer that has only that. Play the same MIDI on all of them.",
+  "For each sound find its focus, the reason you chose it, by sweeping a band-pass over it.",
+  "Cut away the rest: remove almost all lows from the buzzy one, shave its highest buzz, and let another layer have just those highs.",
+  "Set the order in depth: sparkle above 6 kHz, upper mids 2 to 6 kHz, mids 500 Hz to 2 kHz, punch 200 to 500 Hz.",
+  "If the line covers more than an octave, split by place instead of by frequency: a steady one in the middle, a wide moving one at the sides with its middle turned down.",
+  "Align the attacks to within 2 ms, or let the body layer start 5 to 15 ms later on purpose.",
+  "Turn off each layer's own delay and reverb and send all of them to one reverb, fully wet. Middle layer less, wide layer more.",
+  "Group them: gentle compression of 1 to 3 dB, one low cut, one level.",
+  "Mute each in turn. If you miss nothing, delete it."
+ ],
+ "settings": [
+  {
+   "name": "Number of layers",
+   "sweet": "2 to 4",
+   "range": "1 to 6",
+   "below": "no harm at this end",
+   "above": "nobody knows what each does",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Middle layer",
+   "sweet": "mid 100 %, sides about 60 %",
+   "range": "0 to 80 % sides",
+   "below": "narrow",
+   "above": "crowds the wide one",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Wide layer",
+   "sweet": "sides about 130 %, middle -3 to -6 dB",
+   "range": "100 to 180 %, 0 to -12 dB",
+   "below": "overlaid, not separated",
+   "above": "flat and artificial with no middle at all",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Depth of the EQ split",
+   "sweet": "6 to 18 dB",
+   "range": "3 dB to full cut",
+   "below": "mask each other",
+   "above": "holes when the melody moves",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Overlap of neighbouring bands",
+   "sweet": "1/2 to 1 octave",
+   "range": "0 to 2 octaves",
+   "below": "seams",
+   "above": "mud",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of support layers",
+   "sweet": "-6 to -14 dB under the main one",
+   "range": "-20 to 0 dB",
+   "below": "inaudible",
+   "above": "two leads",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time offset of attacks",
+   "sweet": "0 to 2 ms",
+   "range": "0 to 15 ms",
+   "below": "no harm at this end",
+   "above": "flam",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Send to the shared reverb",
+   "sweet": "10 % middle, 25 % wide",
+   "range": "0 to 50 %",
+   "below": "dry collage",
+   "above": "far away",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Group compression",
+   "sweet": "1 to 3 dB, attack 20 to 40 ms",
+   "range": "0 to 6 dB",
+   "below": "loose",
+   "above": "no attack",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Asked how many sounds play, a listener says one.",
+  "Each layer alone sounds incomplete.",
+  "The group is not much louder than the main layer, but larger."
+ ],
+ "faults": [
+  {
+   "hear": "Bigger but duller",
+   "cause": "Layers mask each other",
+   "fix": "Deeper split, fewer layers"
+  },
+  {
+   "hear": "Phasey attack",
+   "cause": "Equal waves with other phases",
+   "fix": "Different wave types, or one of them high-passed"
+  },
+  {
+   "hear": "A layer drops out on some notes",
+   "cause": "Fixed EQ split, wide melody",
+   "fix": "Split by place, or key-tracked filters in the synths"
+  },
+  {
+   "hear": "Two instruments instead of one",
+   "cause": "Different rooms and vibrato",
+   "fix": "One shared reverb, same glide and bend"
+  },
+  {
+   "hear": "Wide layer kills the mono",
+   "cause": "It has no middle",
+   "fix": "Leave at least -12 dB of it in the middle"
+  },
+  {
+   "hear": "Flam",
+   "cause": "Different attack or latency",
+   "fix": "Shift the audio, not the notes"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Rough split",
+   "change": "One layer hard left, one right, one in the middle. Quick and often enough."
+  },
+  {
+   "name": "Take what the tamer removes",
+   "change": "Delay and reverb off. A dynamic resonance tamer on the layer with the good texture, listening only to what it takes away: just the plucky ring. That is the layer. The same settings, normal way round, on the other layer make the gap for it. Then effects again."
+  },
+  {
+   "name": "Question and answer",
+   "change": "Not on top of each other but in turn. Write one phrase as a single line. Give the slides to one copy of the patch and the wobbling notes to another, by inverted mutes. Each has its own high-pass movement, one kept higher. Render dry. The sliding part gets more delay and reverb and 1 dB more level."
+  },
+  {
+   "name": "Pads by band",
+   "change": "One very low dark sound, one high noisy one, listen to the pair, then add only what the middle lacks. All on one channel and one set of effects."
+  },
+  {
+   "name": "One source, split paths",
+   "change": "One oscillator through two or three filters and envelopes: coherent layers without tuning problems. See filters-and-key-tracking."
+  },
+  {
+   "name": "Layers inside one patch",
+   "change": "Fixed steep low- and high-passes on each oscillator, all moved by one envelope and one slow LFO. They read as one instrument. Only their levels are left to mix. Shift the filters with the key of the track."
+  },
+  {
+   "name": "Attack layer",
+   "change": "Only the first 20 to 60 ms of a pluck on a soft lead. Do not let it follow the keys if it is a click."
+  },
+  {
+   "name": "Same tune, other player",
+   "change": "Three similar sounds left, right and centre with small random strengths and timing: a group of players."
+  }
+ ],
+ "notes": [
+  "When many parts share a section, give each another register AND another tone AND a free place in the rhythm. A nylon solo over nylon chords gets lost, a lightly driven one sits.",
+  "Layering finished sounds is fast when ideas are missing. Designing size inside one patch is slower and more exact. Learn both.",
+  "Keep a theme clean and put the wild effects on a copy that only plays in transitions.",
+  "A second version of the lead without its glitches is useful for calm sections."
+ ],
+ "related": [
+  "wide-lead",
+  "stereo-width",
+  "unison-supersaw-lead",
+  "call-and-response",
+  "eq-and-masking",
+  "reverb-choices",
+  "glide-lead"
+ ],
+ "terms": [
+  "stack",
+  "layers",
+  "thick lead",
+  "big lead",
+  "frequency split",
+  "mid side",
+  "one reverb",
+  "question and answer",
+  "double"
+ ]
+}

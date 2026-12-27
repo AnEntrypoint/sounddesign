@@ -1,0 +1,181 @@
+{
+ "slug": "preset-hygiene",
+ "title": "Preset hygiene",
+ "section": "work",
+ "summary": "Saving sounds so that you, others and programs can use them later: right level, right octave, useful controls, honest names, no hidden traps.",
+ "choose": "Use it for everything that will be opened again, and for any set of more than ten sounds. For a one-time effect just print the audio.",
+ "why": "A preset is judged in the first two seconds and used years later. If it is louder than its neighbours it wins unfairly, if it sits in another octave it is passed over, if its wheel does nothing it seems dead. Order in these outer things lets the sound itself be heard.",
+ "steps": [
+  "Set the octave in the oscillator, so that every sound works in the same part of the keyboard.",
+  "Match the loudness in a phrase typical for the sound, within 1.5 dB.",
+  "Put the controls in the same order everywhere: brightness, movement, length, space, for example.",
+  "Limit each control to the range that sounds good, end to end.",
+  "Give wheel, pressure and velocity a clear musical effect.",
+  "Keep echo and reverb low, on one control, or off, and note what was used in the track.",
+  "Test: lowest and highest note, soft and hard, fast repeats, chord, long hold, release.",
+  "Check for stuck notes, clicks, offset and silence at the end.",
+  "Name it by what it is and does, 12 letters or fewer, without famous names.",
+  "Write one line: job, register, best control, tempo or key if it needs one."
+ ],
+ "settings": [
+  {
+   "name": "Loudness between sounds",
+   "sweet": "within 1.5 dB",
+   "range": "0 to 3 dB",
+   "below": "no harm at this end",
+   "above": "choice by level",
+   "moves": "measured in its own groove",
+   "basis": "ours"
+  },
+  {
+   "name": "Controls",
+   "sweet": "4 to 8 named",
+   "range": "1 to 12",
+   "below": "nothing to play",
+   "above": "nobody turns them",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Jump along a control",
+   "sweet": "under 6 dB, no click, no silence",
+   "range": "0 to 6 dB",
+   "below": "no harm at this end",
+   "above": "unplayable",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Range check",
+   "sweet": "even within 4 dB",
+   "range": "0 to 6 dB",
+   "below": "no harm at this end",
+   "above": "notes jump out",
+   "moves": "over the register of its job",
+   "basis": "ours"
+  },
+  {
+   "name": "Name length",
+   "sweet": "up to 12 letters",
+   "range": "3 to 24",
+   "below": "unclear",
+   "above": "cut off on displays",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Reverb and echo in the patch",
+   "sweet": "0 to 15 % or on a control",
+   "range": "0 to 40 %",
+   "below": "may seem bare",
+   "above": "mud in every mix",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Similarity",
+   "sweet": "no two sounds with the same job",
+   "range": "a second one only in another register or length",
+   "below": "no harm at this end",
+   "above": "choice without difference",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Rest before testing the next sound",
+   "sweet": "1 s",
+   "range": "0.5 to 3 s",
+   "below": "tail of the last one is judged",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "Flicking through them you never touch volume or octave.",
+  "A stranger finds the main control in five seconds.",
+  "The file opens in a year and sounds the same."
+ ],
+ "faults": [
+  {
+   "hear": "One preset always chosen, another never",
+   "cause": "Level or brightness differ",
+   "fix": "Level match, then listen again"
+  },
+  {
+   "hear": "Great in solo, mud in a track",
+   "cause": "Printed space and wide lows",
+   "fix": "Space on a control, lows mono"
+  },
+  {
+   "hear": "Wheel seems broken",
+   "cause": "Its target has no effect in this sound",
+   "fix": "Give it another target or a living rest value"
+  },
+  {
+   "hear": "Preset sounds different each day",
+   "cause": "Free phase or random without fence",
+   "fix": "Restart the phase or limit the random range"
+  },
+  {
+   "hear": "Old project changed",
+   "cause": "Preset was overwritten",
+   "fix": "New version, new name. Store numbers that are never reused"
+  },
+  {
+   "hear": "Imported sounds are all huge",
+   "cause": "Their maker wanted to impress",
+   "fix": "Strip the effects first and hear the bare sound"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Tracks before presets",
+   "change": "Save the sound with the notes it was made for as well: a short pattern shows its job."
+  },
+  {
+   "name": "Browse or build",
+   "change": "With a clear sound in mind a simple bass is made faster than found in a list of hundreds. Browse to be surprised, note the good ones, render candidates and compare them in the track. What is wrong for the drop may suit the intro."
+  },
+  {
+   "name": "Templates",
+   "change": "Save a finished drum with its layers as a start: body, click, noise, tail. The next hundred come quickly."
+  },
+  {
+   "name": "Audio library",
+   "change": "Printed one-shots with key and tempo in the name, dry and wet versions, colours for short and long tails."
+  },
+  {
+   "name": "Sample rules",
+   "change": "Take plain, dry samples: they can be shaped into any style. Avoid layers, room, drive and hiss baked in. Clean each one anyway."
+  },
+  {
+   "name": "Multisample for the stage",
+   "change": "Bass low, kicks high on one keyboard, levels balanced inside the file."
+  }
+ ],
+ "notes": [
+  "Approve a sound only after a second person has played it.",
+  "Limits for level, brightness, length and pitch, measured once when the sound was approved, show later whether an update of the synth or an edit has changed it. Our own set is guarded in that way: the mean of three to six notes, with some room for chance.",
+  "Any new parameter should mean as before at its zero, so old sounds stay as they were.",
+  "Fixed numbers for sounds, not places in a list, keep saved songs intact when the list changes."
+ ],
+ "related": [
+  "what-makes-a-sound-good",
+  "macros-and-playable-range",
+  "judging-by-ear",
+  "live-performance",
+  "finishing",
+  "collaboration"
+ ],
+ "terms": [
+  "patch library",
+  "naming",
+  "save presets",
+  "level match presets",
+  "sound bank",
+  "organise",
+  "templates",
+  "macros"
+ ]
+}

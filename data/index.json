@@ -107,6 +107,286 @@
    ]
   },
   {
+   "slug": "pitch-envelopes",
+   "title": "Pitch envelopes",
+   "section": "synthesis",
+   "page": "synthesis/pitch-envelopes.html",
+   "data": "data/pitch-envelopes.json",
+   "summary": "A fast change of pitch at the start of a note, or a drawn pitch path inside it. Depending on depth and time it is heard as a knock, a snap, a laser, a scoop, a whoop or a drop of water.",
+   "terms": [
+    "pitch bend",
+    "pitch drop",
+    "laser",
+    "pew",
+    "scoop",
+    "blip",
+    "womp",
+    "water drop",
+    "siren",
+    "portamento envelope"
+   ]
+  },
+  {
+   "slug": "oscillator-phase",
+   "title": "Oscillator phase",
+   "section": "synthesis",
+   "page": "synthesis/oscillator-phase.html",
+   "data": "data/oscillator-phase.json",
+   "summary": "Where in its cycle a wave starts, and whether that place is the same for every note. It decides whether hits are equal, whether two layers add up or cancel, and how hard a note begins.",
+   "terms": [
+    "phase reset",
+    "retrigger",
+    "random phase",
+    "start phase",
+    "free running",
+    "phase alignment",
+    "hard start",
+    "cancel"
+   ]
+  },
+  {
+   "slug": "unison-and-detune",
+   "title": "Unison and detune",
+   "section": "synthesis",
+   "page": "synthesis/unison-and-detune.html",
+   "data": "data/unison-and-detune.json",
+   "summary": "Several copies of one oscillator, slightly out of tune and spread over the stereo field. It makes a tone broad and alive, and takes away focus in the same measure.",
+   "terms": [
+    "supersaw",
+    "spread",
+    "voices",
+    "beating",
+    "fat",
+    "thick",
+    "cents",
+    "fine tune",
+    "drift",
+    "vintage"
+   ]
+  },
+  {
+   "slug": "filters-and-key-tracking",
+   "title": "Filters and key tracking",
+   "section": "synthesis",
+   "page": "synthesis/filters-and-key-tracking.html",
+   "data": "data/filters-and-key-tracking.json",
+   "summary": "Which filter to take, how steep, where in the chain, and how far its cutoff follows the played note. Most sounds here are decided by the place and the movement of a filter, not by the wave.",
+   "terms": [
+    "low-pass",
+    "high-pass",
+    "band-pass",
+    "cutoff",
+    "slope",
+    "keytrack",
+    "key follow",
+    "ladder",
+    "diode",
+    "subtractive",
+    "two envelopes"
+   ]
+  },
+  {
+   "slug": "resonance",
+   "title": "Resonance",
+   "section": "synthesis",
+   "page": "synthesis/resonance.html",
+   "data": "data/resonance.json",
+   "summary": "The peak a filter builds at its cutoff. Low it is nothing, in the middle it is a vowel, high it is a second tone that whistles, and at the top it is an oscillator of its own.",
+   "terms": [
+    "q",
+    "peak",
+    "emphasis",
+    "self oscillation",
+    "whistle",
+    "squeal",
+    "twang",
+    "ringing"
+   ]
+  },
+  {
+   "slug": "band-pass-ringing",
+   "title": "Ringing band-pass",
+   "section": "synthesis",
+   "page": "synthesis/band-pass-ringing.html",
+   "data": "data/band-pass-ringing.json",
+   "summary": "A narrow band-pass that is struck by clicks, noise or a very low wave and answers with a short tone at its own cutoff. The source gives the time, the filter gives the pitch and colour.",
+   "terms": [
+    "ping",
+    "blip",
+    "bandpass",
+    "bubble",
+    "drip",
+    "squelch",
+    "impulse",
+    "sub saw",
+    "struck filter"
+   ]
+  },
+  {
+   "slug": "comb-filters",
+   "title": "Comb filters",
+   "section": "synthesis",
+   "page": "synthesis/comb-filters.html",
+   "data": "data/comb-filters.json",
+   "summary": "A very short delay fed back into itself. Its repeats come so fast that they are heard as a note. It turns clicks and noise into strings and pipes, and any static tone into something hollow or metallic.",
+   "terms": [
+    "resonator",
+    "flanger",
+    "tuned delay",
+    "feedback comb",
+    "metallic",
+    "hollow",
+    "negative feedback",
+    "pluck"
+   ]
+  },
+  {
+   "slug": "phaser-filters",
+   "title": "Phaser filters",
+   "section": "synthesis",
+   "page": "synthesis/phaser-filters.html",
+   "data": "data/phaser-filters.json",
+   "summary": "A row of notches cut into a spectrum and moved. Slow it is a colour, frozen per note it speaks, and moved at the speed of the note it makes a tone like FM.",
+   "terms": [
+    "notch",
+    "all-pass",
+    "swirl",
+    "talking lead",
+    "audio rate",
+    "false fm",
+    "negative feedback"
+   ]
+  },
+  {
+   "slug": "formants-and-vowels",
+   "title": "Formants and vowels",
+   "section": "synthesis",
+   "page": "synthesis/formants-and-vowels.html",
+   "data": "data/formants-and-vowels.json",
+   "summary": "Two or three resonant peaks at fixed places make any rich tone sound like a mouth. Moving them makes it speak, whatever note is played.",
+   "terms": [
+    "talking",
+    "vowel filter",
+    "mouth",
+    "throat",
+    "voice synth",
+    "wah",
+    "singing synth",
+    "formant filter"
+   ]
+  },
+  {
+   "slug": "fm-basics",
+   "title": "FM and PM basics",
+   "section": "synthesis",
+   "page": "synthesis/fm-basics.html",
+   "data": "data/fm-basics.json",
+   "summary": "One oscillator moves the pitch or phase of another so fast that the movement becomes new overtones. One amount control goes from a pure sine to metal and noise.",
+   "terms": [
+    "frequency modulation",
+    "phase modulation",
+    "index",
+    "carrier",
+    "modulator",
+    "operator",
+    "linear fm",
+    "through zero",
+    "sidebands"
+   ]
+  },
+  {
+   "slug": "fm-ratios-and-operators",
+   "title": "FM ratios and operators",
+   "section": "synthesis",
+   "page": "synthesis/fm-ratios-and-operators.html",
+   "data": "data/fm-ratios-and-operators.json",
+   "summary": "The ratio between modulator and carrier decides whether FM sounds like a string, a reed, a bell or scrap metal. More operators add layers, each with its own envelope.",
+   "terms": [
+    "ratio",
+    "coarse",
+    "inharmonic",
+    "algorithm",
+    "operator stack",
+    "clang",
+    "metallic",
+    "undertones",
+    "c to m ratio"
+   ]
+  },
+  {
+   "slug": "phase-distortion-and-warps",
+   "title": "Phase distortion and warps",
+   "section": "synthesis",
+   "page": "synthesis/phase-distortion-and-warps.html",
+   "data": "data/phase-distortion-and-warps.json",
+   "summary": "Bending the way an oscillator reads its cycle: squeezed, bent, folded, pulse-shaped, split into odd and even, or read by another oscillator. One wave gives many tones without a filter.",
+   "terms": [
+    "pd",
+    "bend",
+    "squeeze",
+    "pwm",
+    "pulse width",
+    "fold",
+    "skew",
+    "warp mode",
+    "stretch",
+    "asym"
+   ]
+  },
+  {
+   "slug": "hard-sync",
+   "title": "Hard sync",
+   "section": "synthesis",
+   "page": "synthesis/hard-sync.html",
+   "data": "data/hard-sync.json",
+   "summary": "One oscillator restarts another at every cycle. The pitch stays with the first, and the second one's pitch turns into a sharp, moving tone colour.",
+   "terms": [
+    "oscillator sync",
+    "slave",
+    "master",
+    "tearing",
+    "reset",
+    "formant sweep",
+    "soft sync"
+   ]
+  },
+  {
+   "slug": "ring-and-amplitude-modulation",
+   "title": "Ring and amplitude modulation",
+   "section": "synthesis",
+   "page": "synthesis/ring-and-amplitude-modulation.html",
+   "data": "data/ring-and-amplitude-modulation.json",
+   "summary": "Multiplying one sound by another. Slow it is tremolo or a gate, fast it splits every partial in two and turns tones into bells, robots and noise.",
+   "terms": [
+    "am",
+    "ringmod",
+    "tremolo",
+    "frequency shifter",
+    "robot",
+    "sum and difference",
+    "gate"
+   ]
+  },
+  {
+   "slug": "wavetables",
+   "title": "Wavetables",
+   "section": "synthesis",
+   "page": "synthesis/wavetables.html",
+   "data": "data/wavetables.json",
+   "summary": "A row of single-cycle waves with one position control. It can hold a filter sweep, a bent wave, a chain of effects or a spoken word, and play it at any pitch.",
+   "terms": [
+    "resample",
+    "single cycle",
+    "frame",
+    "morph",
+    "scan",
+    "position",
+    "print",
+    "freeze",
+    "wavetable synthesis"
+   ]
+  },
+  {
    "slug": "spectral-filtering",
    "title": "Spectral filtering",
    "section": "synthesis",
@@ -203,6 +483,102 @@
     "density",
     "time stretch",
     "window"
+   ]
+  },
+  {
+   "slug": "granular-pitched-microsound",
+   "title": "Pitched microsound",
+   "section": "synthesis",
+   "page": "synthesis/granular-pitched-microsound.html",
+   "data": "data/granular-pitched-microsound.json",
+   "summary": "One tiny sound repeated so fast that the repeats become a note. By changing the repeat rate you glide between a rhythm, a croak and a tone.",
+   "terms": [
+    "click train",
+    "impulse train",
+    "grain rate",
+    "loop length",
+    "stutter",
+    "buzz",
+    "hertz",
+    "varispeed",
+    "microloop"
+   ]
+  },
+  {
+   "slug": "modal-resonators",
+   "title": "Modal resonators",
+   "section": "synthesis",
+   "page": "synthesis/modal-resonators.html",
+   "data": "data/modal-resonators.json",
+   "summary": "A bank of narrow band-passes, each one partial of an imagined body, struck by a short noise. Wood, bars, glass, skins and strings differ only in where the partials stand and how long each rings.",
+   "terms": [
+    "modal synthesis",
+    "physical modelling",
+    "bar",
+    "marimba",
+    "wood",
+    "glass",
+    "tabla",
+    "partials",
+    "resonator bank"
+   ]
+  },
+  {
+   "slug": "string-models",
+   "title": "String models",
+   "section": "synthesis",
+   "page": "synthesis/string-models.html",
+   "data": "data/string-models.json",
+   "summary": "A burst or a stream of noise into a tuned delay with a low-pass in its loop. The same loop is plucked, struck, bowed or blown, depending only on what is fed in.",
+   "terms": [
+    "plucked delay line",
+    "physical modelling",
+    "bow",
+    "pluck",
+    "exciter",
+    "damping",
+    "waveguide",
+    "violin",
+    "guitar",
+    "flute model"
+   ]
+  },
+  {
+   "slug": "all-pass-dispersion",
+   "title": "All-pass dispersion",
+   "section": "synthesis",
+   "page": "synthesis/all-pass-dispersion.html",
+   "data": "data/all-pass-dispersion.json",
+   "summary": "All-pass filters delay low frequencies more than high ones and leave the levels alone. A click turns into a tiny downward chirp. It gives firmer basses, wet squelches and softer drum clicks.",
+   "terms": [
+    "disperser",
+    "all-pass",
+    "phase rotation",
+    "smear",
+    "diffuser",
+    "chirp",
+    "transient shape",
+    "crossover phase"
+   ]
+  },
+  {
+   "slug": "macros-and-playable-range",
+   "title": "Macros and playable range",
+   "section": "synthesis",
+   "page": "synthesis/macros-and-playable-range.html",
+   "data": "data/macros-and-playable-range.json",
+   "summary": "One control that moves several settings along chosen curves between chosen ends. It turns a patch into something that can be played, automated and varied without breaking.",
+   "terms": [
+    "macro",
+    "mod wheel",
+    "assign",
+    "expression",
+    "mpe",
+    "pressure",
+    "curve",
+    "scaling",
+    "mapping",
+    "knob"
    ]
   },
   {
@@ -303,7 +679,9 @@
     "three band bass",
     "low mids",
     "mono bass",
-    "odd even"
+    "odd even",
+    "brazilian bass",
+    "layered bass"
    ]
   },
   {
@@ -401,7 +779,10 @@
     "zenonesque",
     "pumping bass",
     "slow psy bass",
-    "deep psy"
+    "deep psy",
+    "swampy bass",
+    "warp bass",
+    "organic bass"
    ]
   },
   {
@@ -806,7 +1187,9 @@
     "tuned",
     "karplus",
     "ringing",
-    "velocity"
+    "velocity",
+    "loop to lead",
+    "resonator lead"
    ]
   },
   {
@@ -840,7 +1223,9 @@
     "slide",
     "accent",
     "resonant low-pass",
-    "two peaks"
+    "two peaks",
+    "bass-line machine",
+    "diode ladder"
    ]
   },
   {
@@ -857,7 +1242,10 @@
     "mono",
     "atmospheric lead",
     "bend",
-    "melodic"
+    "melodic",
+    "old-school lead",
+    "full-on glide lead",
+    "slide lead"
    ]
   },
   {
@@ -943,6 +1331,228 @@
    ]
   },
   {
+   "slug": "grid-synth-stabs",
+   "title": "Grid synth stabs",
+   "section": "leads",
+   "page": "leads/grid-synth-stabs.html",
+   "data": "data/grid-synth-stabs.json",
+   "summary": "A bar of short, different sounds that share one rhythm and one root note: plucks, chords, zaps and blips handing the line to each other. The typical middle layer of modern psytrance.",
+   "terms": [
+    "grid",
+    "grid lead",
+    "glitch",
+    "plucks",
+    "interlocking",
+    "euclidean",
+    "slices",
+    "hits",
+    "fm pluck",
+    "blips"
+   ]
+  },
+  {
+   "slug": "rave-stab",
+   "title": "Rave stab",
+   "section": "leads",
+   "page": "leads/rave-stab.html",
+   "data": "data/rave-stab.json",
+   "summary": "A short minor chord with a hard front and a thin shining tail, on the offbeat. Its room is built into the sound, so the front stays dry.",
+   "terms": [
+    "chord hit",
+    "offbeat stab",
+    "90s",
+    "piano stab",
+    "supersaw stab",
+    "minor triad",
+    "built-in reverb"
+   ]
+  },
+  {
+   "slug": "dark-chord-stab",
+   "title": "Dark chord stab",
+   "section": "leads",
+   "page": "leads/dark-chord-stab.html",
+   "data": "data/dark-chord-stab.json",
+   "summary": "One heavy, short chord hit with a long shadow. It opens a phrase or closes it, and the space after it is half of the sound.",
+   "terms": [
+    "chord hit",
+    "cinematic hit",
+    "brass hit",
+    "inversion",
+    "minor",
+    "impact chord",
+    "hall stab",
+    "swell"
+   ]
+  },
+  {
+   "slug": "one-shot-screech",
+   "title": "One-shot screech",
+   "section": "leads",
+   "page": "leads/one-shot-screech.html",
+   "data": "data/one-shot-screech.json",
+   "summary": "A single saw note whose ringing filter peak is dragged through two hard distortions. Half a bar of attention, then silence and echoes.",
+   "terms": [
+    "screech",
+    "scream",
+    "accent",
+    "shot",
+    "fx lead",
+    "acid hit",
+    "resonant hit",
+    "yell"
+   ]
+  },
+  {
+   "slug": "rubber-squelch",
+   "title": "Rubber squelch",
+   "section": "leads",
+   "page": "leads/rubber-squelch.html",
+   "data": "data/rubber-squelch.json",
+   "summary": "A very low saw whose pitch drops five octaves through a resonant high-pass. Broad, moving peaks between 1 and 10 kHz make it sound like stretched rubber or crinkled plastic.",
+   "terms": [
+    "rubbery",
+    "plastic",
+    "stretch",
+    "foil",
+    "latex",
+    "balloon",
+    "wet",
+    "squelch",
+    "psydub squelch"
+   ]
+  },
+  {
+   "slug": "filter-squelch",
+   "title": "Filter squelch",
+   "section": "leads",
+   "page": "leads/filter-squelch.html",
+   "data": "data/filter-squelch.json",
+   "summary": "A resonant filter that is dragged quickly across a saw, often against a pitch that moves the other way. The wet, talking comment between the lines of psytrance.",
+   "terms": [
+    "squelch",
+    "psytrance squelch",
+    "wet",
+    "drip",
+    "water drop",
+    "acid blip",
+    "talking filter",
+    "high-pass squelch",
+    "chirp"
+   ]
+  },
+  {
+   "slug": "crushed-formant-squelch",
+   "title": "Crushed formant squelch",
+   "section": "leads",
+   "page": "leads/crushed-formant-squelch.html",
+   "data": "data/crushed-formant-squelch.json",
+   "summary": "A sweeping squelch through a sample-rate or bit reducer. The mirrored tones move against the sweep like the resonances of a mouth, so it seems to talk.",
+   "terms": [
+    "bitcrush",
+    "downsample",
+    "talking squelch",
+    "digital mouth",
+    "aliasing",
+    "lo-fi squelch",
+    "8 bit",
+    "decimator"
+   ]
+  },
+  {
+   "slug": "croak-lead",
+   "title": "Croak lead",
+   "section": "leads",
+   "page": "leads/croak-lead.html",
+   "data": "data/croak-lead.json",
+   "summary": "A held note that croaks: a row of single clicks between rhythm and pitch, pressed through a narrow moving filter. Frog, creaking door or rough throat, played by one or two controls.",
+   "terms": [
+    "croak",
+    "frog",
+    "creak",
+    "throat",
+    "click train",
+    "legato squelch",
+    "forest lead",
+    "ribbit",
+    "rattle"
+   ]
+  },
+  {
+   "slug": "robotic-lead",
+   "title": "Robotic lead",
+   "section": "leads",
+   "page": "leads/robotic-lead.html",
+   "data": "data/robotic-lead.json",
+   "summary": "A line on few notes, often only one, in which every note has another fixed, nasal colour. The change of colour from note to note is heard as speech or as a melody of a machine.",
+   "terms": [
+    "robot",
+    "talking",
+    "machine",
+    "nasal",
+    "tech lead",
+    "psytrance main lead",
+    "one note lead",
+    "sample and hold",
+    "phaser lead"
+   ]
+  },
+  {
+   "slug": "wide-lead",
+   "title": "Wide lead by split harmonics",
+   "section": "leads",
+   "page": "leads/wide-lead.html",
+   "data": "data/wide-lead.json",
+   "summary": "The same wave twice: odd harmonics on one side, even harmonics on the other. It fills the whole width without chorus or detune, and the mono sum is exactly the original wave.",
+   "terms": [
+    "stereo lead",
+    "odd even",
+    "odd and even harmonics",
+    "mono compatible",
+    "super wide",
+    "split harmonics",
+    "width"
+   ]
+  },
+  {
+   "slug": "techno-growl-lead",
+   "title": "Techno growl and lead",
+   "section": "leads",
+   "page": "leads/techno-growl-lead.html",
+   "data": "data/techno-growl-lead.json",
+   "summary": "Two relatives from dark and melodic techno: a long one-shot that growls as one overtone rises into a soft clip, and a repeated two-saw line whose detune is played by hand into a hard clip.",
+   "terms": [
+    "techno lead",
+    "growl",
+    "melodic techno",
+    "reesy",
+    "one-shot growl",
+    "detune lead",
+    "harmonic series",
+    "hard clip",
+    "mod wheel"
+   ]
+  },
+  {
+   "slug": "lead-layering",
+   "title": "Lead layering",
+   "section": "leads",
+   "page": "leads/lead-layering.html",
+   "data": "data/lead-layering.json",
+   "summary": "Two to four sounds on the same notes, each with its own band, place or job, joined by one room. It makes a large lead from simple parts.",
+   "terms": [
+    "stack",
+    "layers",
+    "thick lead",
+    "big lead",
+    "frequency split",
+    "mid side",
+    "one reverb",
+    "question and answer",
+    "double"
+   ]
+  },
+  {
    "slug": "evolving-pad",
    "title": "Evolving pad",
    "section": "space",
@@ -955,7 +1565,8 @@
     "chord bed",
     "moving pad",
     "swell",
-    "ambient"
+    "ambient",
+    "layered pad"
    ]
   },
   {
@@ -985,7 +1596,8 @@
     "blown pad",
     "karplus",
     "wind pad",
-    "clouds into rings"
+    "clouds into rings",
+    "pulsing pad"
    ]
   },
   {
@@ -1166,6 +1778,254 @@
     "chaos",
     "tape loops",
     "endless"
+   ]
+  },
+  {
+   "slug": "zaps",
+   "title": "Zaps and blips",
+   "section": "fx",
+   "page": "fx/zaps.html",
+   "data": "data/zaps.json",
+   "summary": "A very short sound whose pitch or filter moves so fast that the movement is the sound: lasers, drops, whoops, blips. It marks a place in the bar and leaves room at once.",
+   "terms": [
+    "laser",
+    "pew",
+    "blip",
+    "bleep",
+    "whoop",
+    "siren",
+    "one shot",
+    "sfx",
+    "drip",
+    "chirp",
+    "womp",
+    "pitch dive"
+   ]
+  },
+  {
+   "slug": "risers",
+   "title": "Risers",
+   "section": "fx",
+   "page": "fx/risers.html",
+   "data": "data/risers.json",
+   "summary": "A sound that climbs in pitch, brightness, speed or density over 1 to 16 bars and points at one moment. It tells the listener when something will happen.",
+   "terms": [
+    "uplifter",
+    "build up",
+    "sweep up",
+    "noise riser",
+    "tension",
+    "buildup",
+    "swoosh",
+    "whoosh",
+    "loop riser"
+   ]
+  },
+  {
+   "slug": "downlifters-and-sweeps",
+   "title": "Downlifters and sweeps",
+   "section": "fx",
+   "page": "fx/downlifters-and-sweeps.html",
+   "data": "data/downlifters-and-sweeps.json",
+   "summary": "A sound that falls in pitch, brightness and speed after a hit, or a slow filter move over several bars. It lets the energy of the hit run out and hides the join.",
+   "terms": [
+    "downer",
+    "fall",
+    "laser fall",
+    "noise sweep",
+    "sweep down",
+    "drop off",
+    "explosion tail"
+   ]
+  },
+  {
+   "slug": "impacts",
+   "title": "Impacts",
+   "section": "fx",
+   "page": "fx/impacts.html",
+   "data": "data/impacts.json",
+   "summary": "One large event on the first beat of a part: a low thump, a wide crash, a chord in a hall, a gong. It says that something has begun.",
+   "terms": [
+    "boom",
+    "hit",
+    "crash",
+    "slam",
+    "sub drop",
+    "gong",
+    "thump",
+    "section marker",
+    "cinematic hit"
+   ]
+  },
+  {
+   "slug": "reverse-and-swell",
+   "title": "Reverse and swell",
+   "section": "fx",
+   "page": "fx/reverse-and-swell.html",
+   "data": "data/reverse-and-swell.json",
+   "summary": "A sound that grows out of nothing into a beat: a reversed tail, a slow opening reverb, a pick-up before a snare. It pulls the ear forward without a melody.",
+   "terms": [
+    "reversed",
+    "backwards",
+    "suck in",
+    "pick up",
+    "pre echo",
+    "bloom",
+    "inverse reverb",
+    "lead in"
+   ]
+  },
+  {
+   "slug": "transitions",
+   "title": "Transitions",
+   "section": "fx",
+   "page": "fx/transitions.html",
+   "data": "data/transitions.json",
+   "summary": "The bar or two where one part becomes the next. A good one makes the change feel decided. It can be an effect, a cut or only a change in the rhythm.",
+   "terms": [
+    "fill",
+    "section change",
+    "build",
+    "switch",
+    "crush sweep",
+    "filter sweep",
+    "stutter fill",
+    "turnaround"
+   ]
+  },
+  {
+   "slug": "vocal-glitch",
+   "title": "Vocal glitch and stutter",
+   "section": "fx",
+   "page": "fx/vocal-glitch.html",
+   "data": "data/vocal-glitch.json",
+   "summary": "A spoken phrase frozen, stuttered and bent by hand, thrown now and then into an echo. The typical voice of psychedelic intros and breaks.",
+   "terms": [
+    "stutter vocal",
+    "granular voice",
+    "frozen syllable",
+    "spoken intro",
+    "talk",
+    "voice chop",
+    "time stretch vocal"
+   ]
+  },
+  {
+   "slug": "vocoder-and-talkbox",
+   "title": "Vocoder and talk box",
+   "section": "fx",
+   "page": "fx/vocoder-and-talkbox.html",
+   "data": "data/vocoder-and-talkbox.json",
+   "summary": "Words from a voice, notes from a synth. The vocoder joins both, a vowel filter imitates only the mouth. For robot melodies, chants and singing leads.",
+   "terms": [
+    "robot voice",
+    "talking synth",
+    "vowel",
+    "formant filter",
+    "singing synth",
+    "monk voice",
+    "speech",
+    "chant",
+    "sibilance"
+   ]
+  },
+  {
+   "slug": "vocal-chop",
+   "title": "Vocal chop",
+   "section": "fx",
+   "page": "fx/vocal-chop.html",
+   "data": "data/vocal-chop.json",
+   "summary": "Single syllables of a voice, tuned and played as a hook or as rhythm. The words are gone, the human tone stays.",
+   "terms": [
+    "vocal hook",
+    "syllable",
+    "chopped vocal",
+    "colour bass vocal",
+    "sample chop",
+    "sliced voice",
+    "pitched vocal"
+   ]
+  },
+  {
+   "slug": "scary-sounds",
+   "title": "Scary sounds",
+   "section": "fx",
+   "page": "fx/scary-sounds.html",
+   "data": "data/scary-sounds.json",
+   "summary": "Shrieks, creaks and dark drones that make a listener uneasy. For horror scenes, dark intros and the tense part of a break.",
+   "terms": [
+    "horror",
+    "creepy",
+    "shriek",
+    "creak",
+    "dark ambience",
+    "tension",
+    "jump scare",
+    "cinematic",
+    "eerie",
+    "halloween"
+   ]
+  },
+  {
+   "slug": "game-sounds",
+   "title": "Game and interface sounds",
+   "section": "fx",
+   "page": "fx/game-sounds.html",
+   "data": "data/game-sounds.json",
+   "summary": "Short signals that tell a player what happened: shot, hit, jump, pickup, power-up, alert. Each has one meaning and must be understood at once.",
+   "terms": [
+    "sound effect",
+    "sfx",
+    "ui sound",
+    "pickup",
+    "coin",
+    "laser gun",
+    "hit",
+    "power up",
+    "jump sound",
+    "retro",
+    "8-bit",
+    "notification"
+   ]
+  },
+  {
+   "slug": "animal-and-nature-sounds",
+   "title": "Animal and nature sounds",
+   "section": "fx",
+   "page": "fx/animal-and-nature-sounds.html",
+   "data": "data/animal-and-nature-sounds.json",
+   "summary": "Frogs, birds, water, wind, insects and foil, recorded or imitated. In psychedelic music they are the living part of the scene.",
+   "terms": [
+    "frog",
+    "bird",
+    "water drop",
+    "drip",
+    "wind",
+    "insects",
+    "jungle",
+    "forest",
+    "rain",
+    "croak",
+    "field recording",
+    "foil"
+   ]
+  },
+  {
+   "slug": "feedback-sound-design",
+   "title": "Feedback as a sound source",
+   "section": "fx",
+   "page": "fx/feedback-sound-design.html",
+   "data": "data/feedback-sound-design.json",
+   "summary": "An effect that feeds itself until it sings. A delay, filter or resonator becomes the oscillator and your hand on its time and feedback is the player.",
+   "terms": [
+    "self oscillation",
+    "howl",
+    "dub siren",
+    "runaway delay",
+    "no input",
+    "feedback loop",
+    "swarm",
+    "singing delay"
    ]
   },
   {
@@ -1395,6 +2255,388 @@
     "make it in key",
     "resonator",
     "spectral scale"
+   ]
+  },
+  {
+   "slug": "psytrance-grid",
+   "title": "The psytrance grid",
+   "section": "music",
+   "page": "music/psytrance-grid.html",
+   "data": "data/psytrance-grid.json",
+   "summary": "The top layer of full-on psytrance: many short sounds that share one rhythm so tightly that they read as one talking machine.",
+   "terms": [
+    "grid",
+    "sequence layering",
+    "interlocking",
+    "full on groove",
+    "sixteenth pattern",
+    "step sequence",
+    "hocket"
+   ]
+  },
+  {
+   "slug": "tension-and-release",
+   "title": "Tension and release",
+   "section": "music",
+   "page": "music/tension-and-release.html",
+   "data": "data/tension-and-release.json",
+   "summary": "Making the listener want something and then giving it. It works with notes, rhythm, spectrum, space and density, and mostly by leaving things out.",
+   "terms": [
+    "build",
+    "suspense",
+    "contrast",
+    "anticipation",
+    "payoff",
+    "energy",
+    "dissonance",
+    "breakdown"
+   ]
+  },
+  {
+   "slug": "call-and-response",
+   "title": "Call and response",
+   "section": "music",
+   "page": "music/call-and-response.html",
+   "data": "data/call-and-response.json",
+   "summary": "Two sounds or phrases that speak in turn. The first opens, the second answers, and the space between them is part of the music.",
+   "terms": [
+    "question and answer",
+    "dialogue",
+    "answer phrase",
+    "conversation",
+    "counter line",
+    "two leads"
+   ]
+  },
+  {
+   "slug": "variation-over-bars",
+   "title": "Variation over bars",
+   "section": "music",
+   "page": "music/variation-over-bars.html",
+   "data": "data/variation-over-bars.json",
+   "summary": "Keeping a loop alive for minutes: small changes at fixed distances, so that the listener feels progress and never hears a copy.",
+   "terms": [
+    "loop fatigue",
+    "repetition",
+    "development",
+    "automation",
+    "arrangement",
+    "evolve",
+    "progression",
+    "boring loop"
+   ]
+  },
+  {
+   "slug": "intros-and-breaks",
+   "title": "Intros and breaks",
+   "section": "music",
+   "page": "music/intros-and-breaks.html",
+   "data": "data/intros-and-breaks.json",
+   "summary": "The parts without the full groove. An intro builds a place and a pulse, a break takes the floor away and gives the ear something else to hold.",
+   "terms": [
+    "breakdown",
+    "opening",
+    "ambient intro",
+    "dj intro",
+    "atmosphere",
+    "build a scene",
+    "pause"
+   ]
+  },
+  {
+   "slug": "drops",
+   "title": "Drops",
+   "section": "music",
+   "page": "music/drops.html",
+   "data": "data/drops.json",
+   "summary": "The moment the full groove arrives. It succeeds by what was missing before it and by how clear its first bar is.",
+   "terms": [
+    "climax",
+    "peak",
+    "payoff",
+    "first beat",
+    "main part",
+    "chorus",
+    "full groove"
+   ]
+  },
+  {
+   "slug": "melody-and-scale",
+   "title": "Melody and scale",
+   "section": "music",
+   "page": "music/melody-and-scale.html",
+   "data": "data/melody-and-scale.json",
+   "summary": "Which notes to use and how to make a line from them when the sounds are strong and the harmony is simple: one root, a dark scale, few steps.",
+   "terms": [
+    "key",
+    "notes",
+    "phrygian",
+    "harmonic minor",
+    "pentatonic",
+    "harmony",
+    "chords",
+    "tuning",
+    "transpose",
+    "riff writing"
+   ]
+  },
+  {
+   "slug": "polyrhythm-and-swing",
+   "title": "Polyrhythm and swing",
+   "section": "music",
+   "page": "music/polyrhythm-and-swing.html",
+   "data": "data/polyrhythm-and-swing.json",
+   "summary": "Two ways to escape the straight grid: loops of other lengths that drift across the bar, and hits that come a little late on purpose.",
+   "terms": [
+    "groove",
+    "shuffle",
+    "polymeter",
+    "odd loop",
+    "triplets",
+    "timing",
+    "late",
+    "humanise",
+    "euclidean",
+    "off grid"
+   ]
+  },
+  {
+   "slug": "probability-and-sequencers",
+   "title": "Probability and sequencers",
+   "section": "music",
+   "page": "music/probability-and-sequencers.html",
+   "data": "data/probability-and-sequencers.json",
+   "summary": "Letting chance choose notes, colours or gaps inside fences you set. The machine offers, you choose and print.",
+   "terms": [
+    "chance",
+    "generative",
+    "step sequencer",
+    "random notes",
+    "euclidean",
+    "sample and hold",
+    "ratchet",
+    "turing",
+    "density"
+   ]
+  },
+  {
+   "slug": "psydub-structure",
+   "title": "Psydub structure",
+   "section": "music",
+   "page": "music/psydub-structure.html",
+   "data": "data/psydub-structure.json",
+   "summary": "Slow, deep and organic: bass and drums carry the ground, the mixing desk plays the tune, and many small guests come and go.",
+   "terms": [
+    "dub",
+    "psybient",
+    "downtempo",
+    "chill out",
+    "reggae",
+    "desk mixing",
+    "roots",
+    "slow groove"
+   ]
+  },
+  {
+   "slug": "techno-structure",
+   "title": "Techno structure",
+   "section": "music",
+   "page": "music/techno-structure.html",
+   "data": "data/techno-structure.json",
+   "summary": "Few sounds, long arcs, one engine. The kick and what happens between its hits carry the track, and changes are felt before they are noticed.",
+   "terms": [
+    "minimal",
+    "warehouse",
+    "hypnotic",
+    "club track",
+    "loop techno",
+    "arrangement",
+    "tech house"
+   ]
+  },
+  {
+   "slug": "what-makes-a-sound-good",
+   "title": "What makes a sound good",
+   "section": "work",
+   "page": "work/what-makes-a-sound-good.html",
+   "data": "data/what-makes-a-sound-good.json",
+   "summary": "A sound is good when it does one job in the music that no other does, has one thing nobody forgets, and answers the player. The rest can be measured.",
+   "terms": [
+    "quality",
+    "character",
+    "criteria",
+    "checklist",
+    "acceptance",
+    "memorable",
+    "nuance",
+    "taste",
+    "patch design"
+   ]
+  },
+  {
+   "slug": "judging-by-ear",
+   "title": "Judging by ear",
+   "section": "work",
+   "page": "work/judging-by-ear.html",
+   "data": "data/judging-by-ear.json",
+   "summary": "How to decide whether a sound is right without fooling yourself: equal loudness, several places, fresh ears, and numbers for what ears miss.",
+   "terms": [
+    "ab test",
+    "listening",
+    "compare",
+    "ear fatigue",
+    "level match",
+    "monitoring",
+    "blind test",
+    "critical listening",
+    "verdict"
+   ]
+  },
+  {
+   "slug": "one-sample-many-sounds",
+   "title": "One sample, many sounds",
+   "section": "work",
+   "page": "work/one-sample-many-sounds.html",
+   "data": "data/one-sample-many-sounds.json",
+   "summary": "Getting bass, lead, pad, drums and effects out of a single recording. The parts share a colour, so the track holds together by itself.",
+   "terms": [
+    "sampling",
+    "found sound",
+    "field recording",
+    "single sample track",
+    "sampler tricks",
+    "loop length",
+    "resample"
+   ]
+  },
+  {
+   "slug": "resampling-and-freezing",
+   "title": "Resampling and freezing",
+   "section": "work",
+   "page": "work/resampling-and-freezing.html",
+   "data": "data/resampling-and-freezing.json",
+   "summary": "Printing a sound to audio or into a wave, so that chance, chains and heavy effects become a solid piece you can cut, reverse, stretch and play again.",
+   "terms": [
+    "bounce",
+    "print",
+    "render",
+    "freeze",
+    "commit",
+    "wavetable from audio",
+    "record output",
+    "stems",
+    "resample"
+   ]
+  },
+  {
+   "slug": "reference-listening",
+   "title": "Reference listening",
+   "section": "work",
+   "page": "work/reference-listening.html",
+   "data": "data/reference-listening.json",
+   "summary": "Using a finished track as a ruler: for choice of sounds, balance, structure and tuning. You take proportions and roles, not notes.",
+   "terms": [
+    "reference track",
+    "compare",
+    "benchmark",
+    "style study",
+    "analysis",
+    "structure",
+    "inspiration",
+    "a/b"
+   ]
+  },
+  {
+   "slug": "recreating-a-sound",
+   "title": "Recreating a sound",
+   "section": "work",
+   "page": "work/recreating-a-sound.html",
+   "data": "data/recreating-a-sound.json",
+   "summary": "Hearing a sound and rebuilding it on what you have: name what it is made of, copy pitch, level, tone and movement in this order, then make it yours.",
+   "terms": [
+    "resynthesis",
+    "copy a sound",
+    "clone",
+    "reverse engineer",
+    "analyse",
+    "spectrum",
+    "how is it made",
+    "trace"
+   ]
+  },
+  {
+   "slug": "finishing",
+   "title": "Finishing",
+   "section": "work",
+   "page": "work/finishing.html",
+   "data": "data/finishing.json",
+   "summary": "Getting from a good loop to a done track or sound: collect, decide, print, arrange, balance, stop.",
+   "terms": [
+    "complete a track",
+    "workflow",
+    "arrangement",
+    "mixdown",
+    "deadline",
+    "loop to song",
+    "done",
+    "organise"
+   ]
+  },
+  {
+   "slug": "preset-hygiene",
+   "title": "Preset hygiene",
+   "section": "work",
+   "page": "work/preset-hygiene.html",
+   "data": "data/preset-hygiene.json",
+   "summary": "Saving sounds so that you, others and programs can use them later: right level, right octave, useful controls, honest names, no hidden traps.",
+   "terms": [
+    "patch library",
+    "naming",
+    "save presets",
+    "level match presets",
+    "sound bank",
+    "organise",
+    "templates",
+    "macros"
+   ]
+  },
+  {
+   "slug": "live-performance",
+   "title": "Live performance and jamming",
+   "section": "work",
+   "page": "work/live-performance.html",
+   "data": "data/live-performance.json",
+   "summary": "Playing sounds by hand, on stage or into a recorder: few controls, wide musical ranges, safe ends, and routing decided before the first note.",
+   "terms": [
+    "jam",
+    "hardware",
+    "modular",
+    "knobs",
+    "set",
+    "controller",
+    "improvisation",
+    "stage",
+    "hands on",
+    "dawless"
+   ]
+  },
+  {
+   "slug": "collaboration",
+   "title": "Collaboration",
+   "section": "work",
+   "page": "work/collaboration.html",
+   "data": "data/collaboration.json",
+   "summary": "Working on music with others, people or programs: what to send, how much to leave open, how to choose, and how to pass on sounds.",
+   "terms": [
+    "team",
+    "remix",
+    "stems",
+    "feedback",
+    "sharing",
+    "files",
+    "co-write",
+    "brief",
+    "handover"
    ]
   }
  ]

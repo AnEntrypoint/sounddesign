@@ -1,0 +1,181 @@
+{
+ "slug": "downlifters-and-sweeps",
+ "title": "Downlifters and sweeps",
+ "section": "fx",
+ "summary": "A sound that falls in pitch, brightness and speed after a hit, or a slow filter move over several bars. It lets the energy of the hit run out and hides the join.",
+ "choose": "Choose a downlifter on the first beat of a new part, above all when kick or bass have just gone. In the middle of a full groove it only covers the groove: take a short zap there. For the climb before the hit see risers.",
+ "why": "After a loud event the ear expects a decay. A fall over one to four bars gives it a large one that masks missing instruments. If the wobble inside it slows down, the picture is that of something heavy coming to rest.",
+ "steps": [
+  "Noise only, one voice, held or one-shot.",
+  "Band-pass of 24 dB per octave, resonance 40 to 70 %, some drive.",
+  "A one-shot ramp takes the cutoff from about 10 kHz to 150 Hz over 1 to 2 bars, steep first.",
+  "A faster repeating wobble on the same cutoff, in Hz and not in beats, about 12 Hz at the start.",
+  "Let the same ramp slow the wobble down to about 1 Hz, and reduce its depth to a third, not to zero.",
+  "Low cut at 100 to 150 Hz after the synth, then a large reverb and a delay for the splash.",
+  "Start it exactly on the downbeat, with the level full at once.",
+  "Print it, then fade the last quarter so that nobody hears an end."
+ ],
+ "settings": [
+  {
+   "name": "Length",
+   "sweet": "1 to 2 bars",
+   "range": "1 beat to 8 bars",
+   "below": "a zap",
+   "above": "a drone that covers the new part",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cutoff travel",
+   "sweet": "10 kHz to 150 Hz",
+   "range": "15 kHz to 60 Hz",
+   "below": "sounds like closing a door",
+   "above": "the end booms into the bass",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wobble rate, start to end",
+   "sweet": "12 to 1 Hz",
+   "range": "30 to 0.3 Hz",
+   "below": "a slow wah, no laser",
+   "above": "a buzz with its own pitch",
+   "moves": "free time, not synced",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wobble depth, start to end",
+   "sweet": "24 to 8 semitones",
+   "range": "36 to 3 semitones",
+   "below": "plain noise sweep",
+   "above": "chirps without direction",
+   "moves": "never down to zero",
+   "basis": "estimate"
+  },
+  {
+   "name": "Zigzags in the drawn version",
+   "sweet": "3 to 4, each smaller",
+   "range": "2 to 7",
+   "below": "a plain fall",
+   "above": "turns into a wobble",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Resonance",
+   "sweet": "40 to 70 %",
+   "range": "20 to 85 %",
+   "below": "wind",
+   "above": "whistle",
+   "moves": "more is more zappy",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb",
+   "sweet": "4 to 8 s, 30 to 50 % mix",
+   "range": "1.5 to 15 s",
+   "below": "dry and toy-like",
+   "above": "blurs the new part",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slow filter sweep on a group",
+   "sweet": "8 to 16 bars",
+   "range": "2 to 32 bars",
+   "below": "an effect",
+   "above": "nobody hears it",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You feel the drop in energy but the groove under it is clear from the second beat on.",
+  "No clear end can be heard.",
+  "Its lowest part never lifts the bass or the kick."
+ ],
+ "faults": [
+  {
+   "hear": "It hides the first bar of the new part",
+   "cause": "Too loud or too long in the mids",
+   "fix": "Duck it from the kick, lower by 4 dB, fade from beat 3"
+  },
+  {
+   "hear": "Boom at the end",
+   "cause": "Cutoff reaches the bass range with resonance",
+   "fix": "Stop at 150 Hz or raise the low cut"
+  },
+  {
+   "hear": "Only hiss",
+   "cause": "Resonance too low, wobble too shallow",
+   "fix": "Resonance to 60 %, wobble to 24 semitones"
+  },
+  {
+   "hear": "Sounds from a sample pack",
+   "cause": "One even ramp",
+   "fix": "Draw the curve by hand and stretch its points unevenly, quick at first, long at the end"
+  },
+  {
+   "hear": "The pulses stop dead",
+   "cause": "Wobble depth reaches zero",
+   "fix": "Lift the end of the curve that controls the depth"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One drawn curve",
+   "change": "Instead of two LFOs draw the cutoff by hand: three or four zigzags, each smaller than the last, then a long bend down. Draw it over two bars, then squeeze all points to the front and set the length in Hz. Result: a quick laser, then a slow descent. More modern in character."
+  },
+  {
+   "name": "Echo that melts",
+   "change": "Copy a theme, send it to a ping-pong delay with high feedback and automate the rate in one smooth curve. Raise a second send from the delay to a big reverb until only a pad is left. Print delay and reverb returns on separate tracks."
+  },
+  {
+   "name": "Falling recording",
+   "change": "Any climbing foil, voice or loop riser played backwards or with its control turned round."
+  },
+  {
+   "name": "Splash opening",
+   "change": "Noise with the filter up and then down on the first beat of the track."
+  },
+  {
+   "name": "Stepped fall",
+   "change": "A repeating random three-step cell whose average drops with each copy."
+  },
+  {
+   "name": "Low analogue sweep",
+   "change": "One held low root, plain slow filter close, lots of reverb, lows cut after it."
+  },
+  {
+   "name": "Gritty close",
+   "change": "Low-pass and sample-rate reduction close together on one control. See transitions."
+  },
+  {
+   "name": "Dive into clicks",
+   "change": "A detuned saw stack bent down by up to 75 semitones: the beating turns into separate clicks that can become the next rhythm. See reese-and-wobble."
+  }
+ ],
+ "notes": [
+  "Noise needs a big room to seem large. Put the low cut in front of the reverb and not only behind it.",
+  "A sweep on a whole group works because the parts move together. Many separate sweeps cancel each other's direction.",
+  "A one-shot ramp in place of a cycling curve turns any squelch patch into a sweep. Record a long pass while you change ramp and filters by hand, then keep the best bits."
+ ],
+ "related": [
+  "zaps",
+  "risers",
+  "transitions",
+  "impacts",
+  "reverse-and-swell",
+  "noise-as-a-source",
+  "reverb-choices"
+ ],
+ "terms": [
+  "downer",
+  "fall",
+  "laser fall",
+  "noise sweep",
+  "sweep down",
+  "drop off",
+  "explosion tail"
+ ]
+}

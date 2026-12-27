@@ -1,0 +1,192 @@
+{
+ "slug": "croak-lead",
+ "title": "Croak lead",
+ "section": "leads",
+ "summary": "A held note that croaks: a row of single clicks between rhythm and pitch, pressed through a narrow moving filter. Frog, creaking door or rough throat, played by one or two controls.",
+ "choose": "Choose it for long tied squelches, organic answers and forest or psydub leads. For quick single hits take filter-squelch. For a smooth talking lead take acid-lead or formants-and-vowels. It has no low end and should not replace a bass.",
+ "why": "Cycles that come 15 to 60 times a second are heard one by one and as a note at the same time. Every cycle strikes the resonant filter anew, so the filter speaks in little knocks. If the wave has no low harmonics, a closed filter is silent and the sound can be played like an instrument.",
+ "steps": [
+  "Take a saw 3 to 5 octaves below normal. On C3 it should run at 15 to 40 Hz.",
+  "Remove its harmonics below about number 20 in the wave editor. A high-pass inside the oscillator takes out what is left.",
+  "Put a 24 dB band-pass behind it, resonance 60 to 85 %, a little drive.",
+  "Behind that an all-pass smear or diffuser, 20 to 50 % wet, for moisture.",
+  "One macro plays the note: cutoff from the middle of its travel upward, and the oscillator level through a curve that is up almost at once, stays up and falls at the very end. Resting level 0.",
+  "Slow chaos or smoothed random on the cutoff, 3 to 8 semitones.",
+  "Another, independent one on pitch, depth on a second macro: 0 for clear notes, 2 to 7 semitones for squelchy ones.",
+  "Mono, legato, 50 to 150 ms glide. Write long tied notes with rests.",
+  "A little delay, dotted, lows cut.",
+  "Play both macros for some minutes and cut out the best phrases."
+ ],
+ "settings": [
+  {
+   "name": "Rate of the clicks",
+   "sweet": "15 to 60 per second",
+   "range": "6 to 120",
+   "below": "ticks",
+   "above": "a buzz, then a normal saw",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Harmonics removed at the bottom",
+   "sweet": "up to about number 20",
+   "range": "10 to 40",
+   "below": "rumble when the filter closes",
+   "above": "needles",
+   "moves": "fewer if the saw is higher",
+   "basis": "once"
+  },
+  {
+   "name": "Band-pass resonance",
+   "sweet": "60 to 85 %",
+   "range": "35 to 95 %",
+   "below": "scraping",
+   "above": "whistling",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cutoff travel",
+   "sweet": "500 Hz to 4 kHz",
+   "range": "250 Hz to 7 kHz",
+   "below": "mumbling",
+   "above": "sharp",
+   "moves": "the lower half of the filter is not used",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random on pitch",
+   "sweet": "0, or 2 to 7 semitones",
+   "range": "0 to 24",
+   "below": "no harm at this end",
+   "above": "lost note",
+   "moves": "on its own macro",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random on cutoff",
+   "sweet": "3 to 8 semitones at 0.5 to 4 Hz",
+   "range": "0 to 24",
+   "below": "stiff",
+   "above": "nervous",
+   "moves": "its own source",
+   "basis": "estimate"
+  },
+  {
+   "name": "Smear",
+   "sweet": "20 to 50 %",
+   "range": "0 to 100 %",
+   "below": "dry",
+   "above": "laser",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop of a recorded click",
+   "sweet": "7.6 ms for C3",
+   "range": "3 to 50 ms",
+   "below": "a thin buzz",
+   "above": "separate croaks",
+   "moves": "length = 1000 / frequency",
+   "basis": "once"
+  },
+  {
+   "name": "Glide",
+   "sweet": "50 to 150 ms",
+   "range": "20 to 400 ms",
+   "below": "jumps",
+   "above": "slur",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At the bottom of the macro there is silence at once.",
+  "You can sing the note and still count the knocks on low notes.",
+  "One long note stays interesting for four bars."
+ ],
+ "faults": [
+  {
+   "hear": "Low rumble",
+   "cause": "First harmonics still in the wave",
+   "fix": "Delete them, or fade the level out below half cutoff"
+  },
+  {
+   "hear": "Buzzy synth lead",
+   "cause": "Click rate too high",
+   "fix": "An octave down"
+  },
+  {
+   "hear": "Random movement sounds repetitive",
+   "cause": "One source moves pitch and cutoff",
+   "fix": "Two sources with different speeds"
+  },
+  {
+   "hear": "Out of tune in the track",
+   "cause": "Loop length wrong or modulated",
+   "fix": "Tune to the root by ear, take modulation off the length"
+  },
+  {
+   "hear": "Clicks at start and end",
+   "cause": "The macro switches level without a curve",
+   "fix": "Rise over 5 to 10 ms, fall over 30 ms"
+  },
+  {
+   "hear": "Weak in the mix",
+   "cause": "Too narrow",
+   "fix": "Drive after the filter, 6 dB, or a second peak"
+  }
+ ],
+ "variants": [
+  {
+   "name": "From a wooden frog",
+   "change": "Record a scraper or a creak. In a sampler loop ONE click, start offset on the same click, key tracking 100 % on loop length, root corrected with a tuner. A slow envelope lengthens the loop after a while, so a held note opens. Then a rough, driven filter with its cutoff set where it locks into the track. One macro on speed and phase of an LFO on it. Delay and reverb."
+  },
+  {
+   "name": "Played with two wheels",
+   "change": "A granular player with the first click of a kick: position 0, one grain at a time, hard start and quick decay. The grain length is the rate, key tracking on. Wheel one bends the rate both ways, up is faster. Wheel two moves the band-pass. Pan by a smoothed random value. One held note. See granular-pitched-microsound."
+  },
+  {
+   "name": "Croak as a cloud",
+   "change": "The same recording with a longer loop: random start, some smoothing, random length from very small up, loop crossfade, unison or a minor seventh chord on the voices. A pad that still croaks."
+  },
+  {
+   "name": "Grain shifters",
+   "change": "Behind that cloud two pitch shifters side by side, one an octave up, one at the original pitch. Their grain sizes move at random."
+  },
+  {
+   "name": "Exact and loose",
+   "change": "Automate the pitch-random macro: a line with clear notes that melts into squelch at the end of each phrase."
+  },
+  {
+   "name": "Lower and slower",
+   "change": "Rate 6 to 15 per second: a door. Good before a break."
+  }
+ ],
+ "notes": [
+  "The rougher the source, the less the filter has to do. A clicky take beats a warm one.",
+  "The very low saw has the same wealth of clicks as a sample but needs its lows removed. The sample is clean but fixed in colour.",
+  "Tune last, with the track running. Something can be in tune with itself and still sit off key.",
+  "If a session leaves the croak and finds something better, keep that."
+ ],
+ "related": [
+  "granular-pitched-microsound",
+  "band-pass-ringing",
+  "filter-squelch",
+  "rubber-squelch",
+  "animal-and-nature-sounds",
+  "macros-and-playable-range",
+  "all-pass-dispersion"
+ ],
+ "terms": [
+  "croak",
+  "frog",
+  "creak",
+  "throat",
+  "click train",
+  "legato squelch",
+  "forest lead",
+  "ribbit",
+  "rattle"
+ ]
+}

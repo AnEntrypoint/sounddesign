@@ -1,0 +1,218 @@
+{
+ "slug": "judging-by-ear",
+ "title": "Judging by ear",
+ "section": "work",
+ "summary": "How to decide whether a sound is right without fooling yourself: equal loudness, several places, fresh ears, and numbers for what ears miss.",
+ "choose": "Use it at every decision between two versions and at the end of each work session. When you are playing for ideas, leave it out. If only a fact is needed (peak, phase, tuning), measure at once.",
+ "why": "Louder sounds seem better, brighter ones clearer, familiar ones right. The ear also adapts within minutes, and it hears a part differently when it knows what the maker meant. Fair comparison removes these influences one by one.",
+ "steps": [
+  "Match the loudness of the versions within 0.5 dB, by meter and then by ear.",
+  "Switch between them at the same place of the music, 4 to 8 bars each, without looking.",
+  "Judge in three frames: alone, with its group, with the whole track. The last one decides.",
+  "Play at low volume, on headphones, on a small speaker and in mono.",
+  "Listen quietly for detail, loudly only for a minute, for the low end.",
+  "Name the fault in plain words before you touch a control: where in time, where in pitch, how strong.",
+  "Change one thing. Compare again with the old version.",
+  "Use a scope, a spectrum and a level meter for joins, peaks and lows.",
+  "Keep both versions and choose the next day.",
+  "Have a second person say what they hear before you tell them what it is."
+ ],
+ "settings": [
+  {
+   "name": "Loudness match of two versions",
+   "sweet": "0.5 dB",
+   "range": "0 to 1 dB",
+   "below": "no harm at this end",
+   "above": "the louder one wins",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Listening level",
+   "sweet": "70 to 75 dB at the seat",
+   "range": "60 to 85 dB",
+   "below": "lows seem missing",
+   "above": "all sounds good, ears tire",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time on one decision",
+   "sweet": "2 to 5 min",
+   "range": "30 s to 15 min",
+   "below": "first impression only",
+   "above": "you adapt to the fault",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Break",
+   "sweet": "10 min each hour",
+   "range": "5 to 20 min",
+   "below": "no harm at this end",
+   "above": "brightness creeps up",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Repeats of a sound with chance in it",
+   "sweet": "5 or more hits before a verdict",
+   "range": "3 to 256",
+   "below": "you judge one lucky hit",
+   "above": "no harm at this end",
+   "moves": "measurements use the mean of 3 to 6 notes",
+   "basis": "ours"
+  },
+  {
+   "name": "Drums kept from a batch",
+   "sweet": "about 20 % the next day",
+   "range": "5 to 50 %",
+   "below": "too strict",
+   "above": "filler",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Percussion group, peak",
+   "sweet": "-12 dB or lower",
+   "range": "-20 to -11 dB",
+   "below": "groove is missing",
+   "above": "covers kick and bass",
+   "moves": "rough start values",
+   "basis": "once"
+  },
+  {
+   "name": "Kick, bass, both, peak",
+   "sweet": "-12, -13, -12 dB",
+   "range": "2 dB either way",
+   "below": "quiet, no harm",
+   "above": "they add up",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Loudness of sounds in a set",
+   "sweet": "one value for all, for example -18 LUFS momentary for each phrase",
+   "range": "within 1.5 dB",
+   "below": "choice by loudness is excluded, good",
+   "above": "unfair choice",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Alert band of the ear",
+   "sweet": "1 to 3 kHz",
+   "range": "700 Hz to 5 kHz",
+   "below": "needs more level",
+   "above": "hiss",
+   "moves": "keep it for the thing that must be noticed",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You reach the same verdict the next day.",
+  "You can say what is wrong in words that another person could act on.",
+  "The better version is also better at the same meter reading.",
+  "It passes quietly as well as loudly."
+ ],
+ "faults": [
+  {
+   "hear": "New version always seems better",
+   "cause": "It is louder or brighter",
+   "fix": "Level match, a shaper, a clipper and bit reduction all add level: 1 to 6 dB"
+  },
+  {
+   "hear": "Good at night, bad next morning",
+   "cause": "Tired ears",
+   "fix": "Decide after a break, cut highs last"
+  },
+  {
+   "hear": "Thin alone, so you add lows again",
+   "cause": "Solo is the wrong frame",
+   "fix": "Judge it with the group, leave the low cut"
+  },
+  {
+   "hear": "Ugly alone, so you delete it",
+   "cause": "Same error the other way",
+   "fix": "Try it reversed, shortened and at one place of the bar first"
+  },
+  {
+   "hear": "Faders creep up",
+   "cause": "Turning down feels like a loss",
+   "fix": "Start low and bring parts up, move the group and not each channel"
+  },
+  {
+   "hear": "You trust the picture",
+   "cause": "EQ curves and scopes are easy to please",
+   "fix": "Eyes closed for the verdict, screens for the cause"
+  },
+  {
+   "hear": "Low end sounds fine and fails elsewhere",
+   "cause": "Room or headphones",
+   "fix": "Distort or raise the low part by an octave for a moment: errors become audible"
+  },
+  {
+   "hear": "Snare weakens the kick only after mastering",
+   "cause": "Peaks add up at beats 2 and 4",
+   "fix": "Listen through an exaggerated limiter and watch its reduction"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Blind choice",
+   "change": "Somebody else, or shuffled files. Name nothing until the verdict is written."
+  },
+  {
+   "name": "Judge who did not make it",
+   "change": "Give a listener only the files, let them write one sentence about each: what it is for, what stays in mind. Ask beside which music they would place it. Generic answers mean back to work."
+  },
+  {
+   "name": "Two by two",
+   "change": "While you design version two, let version one play. You hear at once whether they answer each other or are the same."
+  },
+  {
+   "name": "Trusted sound beside it",
+   "change": "Load a kick you trust next to the new one. Compare outline on a scope and then ears only."
+  },
+  {
+   "name": "Numbers for limits, words for quality",
+   "change": "Measure what can be a fault: click, offset, peak, level, silence. Judge by words what can be good: weight, nerve, life."
+  },
+  {
+   "name": "Mute test",
+   "change": "Take the sound out for 8 bars. If nobody misses it, leave it out."
+  },
+  {
+   "name": "Delta test",
+   "change": "Listen only to what an effect adds or removes. If that is ugly, use less of it."
+  }
+ ],
+ "notes": [
+  "From our own work: a sound is played softly, firmly and with its controls moving from still to wild, all at equal loudness, before anybody chooses.",
+  "Every bass was tested with every drum set of its family. The outliers in low end and loudness were then heard as grooves, since numbers alone don't say whether an outlier is a fault.",
+  "When a new measurement and an approved sound disagree, we changed the sound or gave it a written exception. We did not loosen the general limit in silence.",
+  "Thresholds are for finding suspects. One of our string pads broke a limit slightly, was judged by ear and stayed.",
+  "Percussion may sound weak alone after its low cut. Other sounds fill that place.",
+  "Kick, bass and percussion together peaked at about -10 dB in one worked example. Get near such values, then go on by ear."
+ ],
+ "related": [
+  "what-makes-a-sound-good",
+  "levels-and-loudness",
+  "reference-listening",
+  "eq-and-masking",
+  "finishing",
+  "kick-and-bass-fit",
+  "compression-and-transients"
+ ],
+ "terms": [
+  "ab test",
+  "listening",
+  "compare",
+  "ear fatigue",
+  "level match",
+  "monitoring",
+  "blind test",
+  "critical listening",
+  "verdict"
+ ]
+}

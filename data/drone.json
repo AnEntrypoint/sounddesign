@@ -124,11 +124,16 @@
   {
    "name": "Pulsing drone",
    "change": "One mono voice, two to three octaves down, plucked by a filter envelope from an even step pattern. A held key keeps it pulsing under any chord."
+  },
+  {
+   "name": "Tube phrases",
+   "change": "Recorded phrases of a blown tube with screeching overtones. Such an instrument has one pitch, set by its length, so choose the set in the root of the bass. The overtones carry the rhythm. Medium share of the common reverb."
   }
  ],
  "notes": [
   "To fake a wind instrument ask what moves on the player, then give that one movement to a resonant filter.",
-  "Found objects near the real instrument, a longer tube for example, save much synthesis."
+  "Found objects near the real instrument, a longer tube for example, save much synthesis.",
+  "An oscillator that feeds a reverb for a pad still needs a fixed note, the root. Left alone it sits out of key."
  ],
  "related": [
   "evolving-pad",

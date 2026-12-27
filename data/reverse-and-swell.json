@@ -1,0 +1,173 @@
+{
+ "slug": "reverse-and-swell",
+ "title": "Reverse and swell",
+ "section": "fx",
+ "summary": "A sound that grows out of nothing into a beat: a reversed tail, a slow opening reverb, a pick-up before a snare. It pulls the ear forward without a melody.",
+ "choose": "Choose it for the last beat or bar before an event, for ghostly pads and to connect vocal pieces. For a long, clearly rising build take risers. If the bar is already full, a gap works better than a swell.",
+ "why": "Natural sounds start loud and die away. Played backwards the energy grows, and the ear waits for the missing blow. When a real hit lands where the reversed one stops, both join into one event and the hit seems larger.",
+ "steps": [
+  "Take a source with a long smooth tail: a reverb print, a cymbal, a chord, a word.",
+  "If the source is short, render it again just for this: slower envelope, more open filter, longer reverb.",
+  "Print it with the tail to the very end, at least one bar.",
+  "Reverse the file. Cut off its own attack, which now stands at the end, 5 to 30 ms before it.",
+  "Place the end exactly on the beat, or 5 to 10 ms before it when another drum hits there.",
+  "Shape the start with a curved fade over the first half.",
+  "Low cut at 200 Hz, higher if the bass goes on beneath it.",
+  "Set the level so that the swell stays 3 to 6 dB under the hit it leads to."
+ ],
+ "settings": [
+  {
+   "name": "Length before a section",
+   "sweet": "1 to 2 bars",
+   "range": "1/2 beat to 8 bars",
+   "below": "reads as a glitch",
+   "above": "tension is spent",
+   "moves": "slow tempo allows more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length before a snare",
+   "sweet": "1/8 to 1/4",
+   "range": "1/16 to 1/2 bar",
+   "below": "not heard as a swell",
+   "above": "covers the groove",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cut before its own attack",
+   "sweet": "5 to 30 ms",
+   "range": "0 to 60 ms",
+   "below": "two hits are heard",
+   "above": "a hole before the beat",
+   "moves": "sharper sources need more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb rise on a stab",
+   "sweet": "dry to 75 % mix in 1 bar",
+   "range": "40 to 100 % in 1/2 to 4 bars",
+   "below": "a plain reverb",
+   "above": "the stab disappears",
+   "moves": "reverb time about 80 % of its travel, lows cut before it",
+   "basis": "once"
+  },
+  {
+   "name": "Source release for a reverse",
+   "sweet": "2 to 4 s",
+   "range": "0.5 to 10 s",
+   "below": "swells too fast",
+   "above": "nothing happens for too long",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Swell attack, synth",
+   "sweet": "500 to 1000 ms",
+   "range": "200 ms to 4 s",
+   "below": "a slow attack, no swell",
+   "above": "loses its place in the bar",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Level against the hit",
+   "sweet": "3 to 6 dB under",
+   "range": "0 to 12 dB under",
+   "below": "weakens the hit",
+   "above": "no pull",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You move forward a little before the beat arrives.",
+  "Only one attack is heard, the real one.",
+  "The moment after the hit is dry and clear."
+ ],
+ "faults": [
+  {
+   "hear": "Swells too quickly",
+   "cause": "The source was a pluck",
+   "fix": "Render one note with slow envelope and open filter for reversing"
+  },
+  {
+   "hear": "Two attacks",
+   "cause": "The reversed transient is still in the file",
+   "fix": "Cut before it"
+  },
+  {
+   "hear": "The hit seems late",
+   "cause": "The swell stops too early",
+   "fix": "Move it so that the last loud moment touches the beat"
+  },
+  {
+   "hear": "Hiss at the end of the swell",
+   "cause": "Bright noise in the reverb becomes the loudest part",
+   "fix": "Low-pass at 6 to 8 kHz, or a filter that opens with it"
+  },
+  {
+   "hear": "Bass gets cloudy",
+   "cause": "Lows of the tail grow into the downbeat",
+   "fix": "Low cut at 200 to 400 Hz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bloom and turn",
+   "change": "A dry saw stab whose own level is a drawn pluck, while a one-bar curve opens the reverb. Print one version that stops dead for the moment before a break, one that fades out, and reverse the long one for the way in."
+  },
+  {
+   "name": "Snare pick-up",
+   "change": "The same snare reversed before a normal one, cut just before its reversed attack, faded in, lower in level."
+  },
+  {
+   "name": "Backwards delay throw",
+   "change": "Print a phrase that rings in echo and reverb far past the bar, then reverse pieces of it. The repeats become a rhythmic climb."
+  },
+  {
+   "name": "Two-part shot",
+   "change": "First shot dry and fading out while a second, wet one fades in. The first works as a lead-in. The cross-fade can also be done with a filter."
+  },
+  {
+   "name": "Backwards into a loop",
+   "change": "One long mouth or percussion sound reversed as the way into its own loop."
+  },
+  {
+   "name": "Smear towards reverse",
+   "change": "A delay with another time for each band, whose curve rises where it normally falls. A cloud swells into each hit without a print. See glass-textures."
+  },
+  {
+   "name": "Failed takes",
+   "change": "Bent echoes and ugly hits that don't work forwards are often right when reversed."
+  },
+  {
+   "name": "Brass swell",
+   "change": "One envelope of 500 to 1000 ms attack opens a low-pass, the pre-filters of two distortions and the resonance of a peak filter. Slight bends down of less than a whole tone make it stranger."
+  }
+ ],
+ "notes": [
+  "Give reversed effects a track of their own with a colour of its own. They need other EQ than their originals.",
+  "The pre-echo of a word, made by reversing the word, adding reverb, printing and turning it back, uses the same rule and suits vocals.",
+  "A tail made at a slower tempo is longer and gives more material."
+ ],
+ "related": [
+  "risers",
+  "transitions",
+  "impacts",
+  "snare-processing",
+  "reverb-choices",
+  "vocal-glitch",
+  "glass-textures"
+ ],
+ "terms": [
+  "reversed",
+  "backwards",
+  "suck in",
+  "pick up",
+  "pre echo",
+  "bloom",
+  "inverse reverb",
+  "lead in"
+ ]
+}

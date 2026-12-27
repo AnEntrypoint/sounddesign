@@ -1,0 +1,210 @@
+{
+ "slug": "formants-and-vowels",
+ "title": "Formants and vowels",
+ "section": "synthesis",
+ "summary": "Two or three resonant peaks at fixed places make any rich tone sound like a mouth. Moving them makes it speak, whatever note is played.",
+ "choose": "Take it for singing leads, talking squelches, choir colours and robot voices. If words must be understood you need a recording or a vocoder, see vocoder-and-talkbox. If only one peak moves you get a wah, and a resonant filter is enough. On bass keep the lowest peak above the fundamental, or the weight goes.",
+ "why": "A throat is a tube with a few strong resonances. The voice changes the note, the mouth changes the resonances, and the two are independent. The ear reads the lowest two peaks as the vowel. If all peaks move together by the same factor, the speaker gets smaller or larger.",
+ "steps": [
+  "Take a saw, a narrow pulse, FM or a voice sample. It needs energy up to 4 kHz.",
+  "Set two band-passes, or a formant filter. Start with A: 730 and 1090 Hz.",
+  "Set the second vowel: E 530 and 1840, I 270 and 2290, O 570 and 840, U 300 and 870 Hz.",
+  "Move from one to the other in 100 ms to 1 s for speech, in 3 to 20 s for a pad.",
+  "Switch key tracking of the peaks off, or to at most 30 %. A mouth does not grow with the note.",
+  "Set one voice and glide for a singer. Slide the note and move the vowel at the same time.",
+  "Put a second control on the size: all peaks up or down by up to 7 semitones.",
+  "Add slight drive, then a dotted eighth delay whose lows are cut, so only mids and highs repeat."
+ ],
+ "settings": [
+  {
+   "name": "Lower peak",
+   "sweet": "230 Hz to 1 kHz",
+   "range": "180 Hz to 1.2 kHz",
+   "below": "hum",
+   "above": "no longer a mouth",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Upper peak",
+   "sweet": "520 Hz to 3.3 kHz",
+   "range": "400 Hz to 4 kHz",
+   "below": "a closed mouth",
+   "above": "whistle",
+   "moves": "always at least 3 semitones above the lower one",
+   "basis": "ours"
+  },
+  {
+   "name": "Amount of formant",
+   "sweet": "40 to 85 %",
+   "range": "15 to 100 %",
+   "below": "a tint",
+   "above": "thin, toy-like",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Time from vowel to vowel, speech",
+   "sweet": "0.1 to 1 s",
+   "range": "40 ms to 2 s",
+   "below": "click",
+   "above": "sleepy",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Time from vowel to vowel, pad",
+   "sweet": "3 to 20 s",
+   "range": "2 to 60 s",
+   "below": "speaks, draws attention",
+   "above": "stands still",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Q of each peak",
+   "sweet": "6 to 12",
+   "range": "3 to 30",
+   "below": "a soft hump",
+   "above": "two whistles",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Size shift of all peaks",
+   "sweet": "-5 to +5 semitones",
+   "range": "-12 to +12 semitones",
+   "below": "giant",
+   "above": "dwarf, insect",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Glide of a singing lead",
+   "sweet": "80 to 200 ms",
+   "range": "40 to 500 ms",
+   "below": "organ",
+   "above": "drunk",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay mix on the voice",
+   "sweet": "0 to about 50 % on a control",
+   "range": "0 to 60 %",
+   "below": "dry",
+   "above": "the words drown",
+   "moves": "dotted eighth, lows cut",
+   "basis": "once"
+  },
+  {
+   "name": "Rate reduction mixed in for a robot",
+   "sweet": "15 to 25 %",
+   "range": "5 to 60 %",
+   "below": "human",
+   "above": "broken radio",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can say which vowel it is, on a low and on a high note.",
+  "The vowel changes and the note doesn't.",
+  "At low volume it still sounds like somebody."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like a wah",
+   "cause": "Only one peak, or both move together",
+   "fix": "Move the second peak more than the first, or the other way"
+  },
+  {
+   "hear": "Vowel changes with the note",
+   "cause": "Key tracking on the peaks",
+   "fix": "Off, or below 30 %"
+  },
+  {
+   "hear": "Nasal and tiring",
+   "cause": "Peaks too narrow around 1 kHz",
+   "fix": "Lower Q, add 20 to 40 % of the dry tone"
+  },
+  {
+   "hear": "No vowel at all",
+   "cause": "Wave too dark",
+   "fix": "Open the source, take a saw or drive it before the filter"
+  },
+  {
+   "hear": "Bass voice without weight",
+   "cause": "Peaks remove the fundamental",
+   "fix": "Sine under it, peaks only on the upper part"
+  },
+  {
+   "hear": "Mumbling",
+   "cause": "Moves too short or too small",
+   "fix": "Hold each vowel at least 80 ms, move the upper peak by more than 4 semitones"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Singing monk",
+   "change": "One saw with its octave set in the oscillator, formant filter, mono with glide. One control goes through all vowels, one sets the throat size. Let the vowel control move the size a little, forward or in reverse. Delay on a fourth control."
+  },
+  {
+   "name": "Yelping monk",
+   "change": "The same, plus a tempo-synced drawn shape on pitch, 0 to +12 semitones, one way only: flat first, then curved bumps at chosen steps."
+  },
+  {
+   "name": "Vocal peaks that part",
+   "change": "A saw through a high-pass and a band-pass, both resonant, each moved by its own slow chaos. They cross and part as no mouth can: between voice and lead. Diode distortion after it. See acid-lead."
+  },
+  {
+   "name": "Stack of band-passes",
+   "change": "Several fixed band-passes in parallel behind a plucked or ringing sound. A vowel-like body for a tuned comb or a gated lead."
+  },
+  {
+   "name": "Vowel in the oscillator",
+   "change": "A formant or speech oscillator needs no filter. Distort it in front of the level stage, so each note has equal dirt, then close it with the envelope. Move the formant with a slow sine at small depth and the decay with a clocked random value."
+  },
+  {
+   "name": "Formant shift on a recording",
+   "change": "Move the formants without the pitch and use it where you would use a filter sweep. Works on chopped voices and vocoder tones."
+  },
+  {
+   "name": "Tube player",
+   "change": "One slowly moving resonant peak on a droning tube or breath recording: the player's mouth. See drone."
+  },
+  {
+   "name": "Synthetic crowd",
+   "change": "Each voice of a chord gets peaks a few semitones apart. See choir-and-vocal-pad."
+  },
+  {
+   "name": "Vowel by crusher",
+   "change": "Lower the sample rate of a moving squelch: the mirrored tones act like formants. See crushed-formant-squelch."
+  }
+ ],
+ "notes": [
+  "Only a few vowels are needed. Two that are far apart, such as I and O, say more than all five.",
+  "Set the octave in the oscillator, so that every version of the patch sits right in the same place on the keyboard.",
+  "To copy a famous talking instrument, read its controls and find the ordinary part behind each one. Vowel, size, bend, glide and echo come down to a saw, a formant filter and a delay.",
+  "Speech rhythm is as telling as the vowels. Uneven lengths sound more like talking than a perfect filter does."
+ ],
+ "related": [
+  "choir-and-vocal-pad",
+  "vocoder-and-talkbox",
+  "crushed-formant-squelch",
+  "resonance",
+  "robotic-lead",
+  "acid-lead",
+  "growl-bass"
+ ],
+ "terms": [
+  "talking",
+  "vowel filter",
+  "mouth",
+  "throat",
+  "voice synth",
+  "wah",
+  "singing synth",
+  "formant filter"
+ ]
+}

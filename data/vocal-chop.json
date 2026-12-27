@@ -1,0 +1,196 @@
+{
+ "slug": "vocal-chop",
+ "title": "Vocal chop",
+ "section": "fx",
+ "summary": "Single syllables of a voice, tuned and played as a hook or as rhythm. The words are gone, the human tone stays.",
+ "choose": "Choose it when a drop or groove needs a human colour with clear notes. For words that should be understood take vocal-glitch or vocoder-and-talkbox. When the lead is already busy, use two or three chops as answers and not a line.",
+ "why": "A vowel has a full harmonic series and moving peaks, so a short piece of it is a ready synth sound with a filter movement inside. Since each syllable has other peaks, a row of them on one pitch already sounds like a phrase.",
+ "steps": [
+  "Collect spoken or sung vowels and short consonants, one to three speakers, 20 to 60 s.",
+  "Cut out silences and breath, level the pieces, set the root of the file if it has one.",
+  "Play the file in a granular or slicing player. Lock the start of new pieces to the tempo, for example every second sixteenth. Start position fully random.",
+  "Pitch each piece freely at random, then force everything to the scale of the track with a spectral pitch snap, or pick the notes by hand.",
+  "Before the snap: low cut at 200 Hz, dip the low mids, lift one mid band that holds the texture.",
+  "After the snap: tame sharp resonances, low cut again, limiter.",
+  "Hold one note, print several loops of 8 bars, keep the best.",
+  "Load the best loop again and play it with a simple rhythm. Each note starts at another place.",
+  "Thin the result to three to eight chops per bar and put echo on the last one."
+ ],
+ "settings": [
+  {
+   "name": "Piece length",
+   "sweet": "80 to 250 ms",
+   "range": "30 to 600 ms",
+   "below": "a click with a tone",
+   "above": "a word",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rate of new pieces",
+   "sweet": "every 2/16",
+   "range": "1/32 to 1/4",
+   "below": "a stream",
+   "above": "a slow phrase",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random start position",
+   "sweet": "100 %",
+   "range": "20 to 100 %",
+   "below": "always the same syllable",
+   "above": "no harm at this end",
+   "moves": "lower it for a repeating hook",
+   "basis": "once"
+  },
+  {
+   "name": "Scale for random pitch",
+   "sweet": "minor pentatonic",
+   "range": "3 to 7 notes",
+   "below": "a drone",
+   "above": "wrong notes meet the chords",
+   "moves": "key of the track",
+   "basis": "several"
+  },
+  {
+   "name": "Snap amount",
+   "sweet": "95 to 100 %",
+   "range": "70 to 100 %",
+   "below": "detuned",
+   "above": "glassy, watery",
+   "moves": "just below full for a natural tone",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fades",
+   "sweet": "2 to 10 ms in, 10 to 40 ms out",
+   "range": "0 to 80 ms",
+   "below": "clicks",
+   "above": "loses the consonant",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "200 to 300 Hz",
+   "range": "100 to 600 Hz",
+   "below": "boomy",
+   "above": "thin and nasal",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chops per bar, hook",
+   "sweet": "3 to 8",
+   "range": "1 to 16",
+   "below": "a one-shot",
+   "above": "a texture",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Room behind a chopped voice",
+   "sweet": "0.8 to 2 s, 10 to 20 %",
+   "range": "dry to 6 s",
+   "below": "glued to the speaker",
+   "above": "next chop is covered",
+   "moves": "tail longer on the last one",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can hum the hook although you can't write its words.",
+  "Every chop starts at once, none has a breath before it.",
+  "It sits in key with the bass and pad with no chop sticking out."
+ ],
+ "faults": [
+  {
+   "hear": "Random chatter, no hook",
+   "cause": "Each pass is new",
+   "fix": "Print, choose two bars, repeat them, change one chop in bar 4"
+  },
+  {
+   "hear": "Smeared chops",
+   "cause": "The scale snap ran on material that was still moving",
+   "fix": "Snap first, print, then chop the print"
+  },
+  {
+   "hear": "Harsh and lossy",
+   "cause": "Snap at full with much top",
+   "fix": "Dip 3 to 6 kHz, resonance tamer, low-pass at 10 kHz"
+  },
+  {
+   "hear": "Falls off the beat",
+   "cause": "Pieces start inside silence",
+   "fix": "Cut silences, or mark the start points"
+  },
+  {
+   "hear": "Too cute",
+   "cause": "High pitch and clean",
+   "fix": "Drop by 5 to 12 semitones, add drive and a darker room"
+  },
+  {
+   "hear": "Clicks",
+   "cause": "No fades",
+   "fix": "2 ms in, 10 ms out"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Position by key",
+   "change": "A per-note value picks the place in the file, so each note has a chosen syllable. Long notes are split into speeding or uneven repeats, each at another place, as answers to a bass."
+  },
+  {
+   "name": "In order, with slips",
+   "change": "Play the loop in order with 5 to 10 % random position and a small lift in pitch at the end of the pattern."
+  },
+  {
+   "name": "Climbing chop",
+   "change": "One syllable, repeats ever closer, gain fading in, pitch bending up, last one on the drop. See risers."
+  },
+  {
+   "name": "Crystal pad",
+   "change": "The same chops held long into a shimmer reverb. See choir-and-vocal-pad."
+  },
+  {
+   "name": "Not a voice at all",
+   "change": "The same player on a chain of bass one-shots or a percussion loop gives odd offbeat grooves. Record minutes, keep the best hits."
+  },
+  {
+   "name": "Sped-up singer",
+   "change": "Pitch and speed tied, 3 to 7 semitones up. The sound of early breakbeat records, when samplers had little memory and voices were recorded fast to fit."
+  },
+  {
+   "name": "Drop fragments",
+   "change": "A cut-up text to speech file without any vocoder as a rhythmic synth part."
+  },
+  {
+   "name": "Long echo chop",
+   "change": "One chop, much echo, three bars of rest. See delay-throws."
+  }
+ ],
+ "notes": [
+  "Random pitch and place become music only by the scale behind them. Put the control there and not on the randomness.",
+  "Vowels carry notes, consonants carry rhythm: mix both.",
+  "Give chops the reverb of the lead, so the voice belongs to the same band."
+ ],
+ "related": [
+  "vocal-glitch",
+  "vocoder-and-talkbox",
+  "granular",
+  "resonators-as-effects",
+  "call-and-response",
+  "one-sample-many-sounds",
+  "breakbeats"
+ ],
+ "terms": [
+  "vocal hook",
+  "syllable",
+  "chopped vocal",
+  "colour bass vocal",
+  "sample chop",
+  "sliced voice",
+  "pitched vocal"
+ ]
+}

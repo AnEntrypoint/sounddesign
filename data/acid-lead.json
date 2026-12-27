@@ -138,6 +138,16 @@
    "hear": "Two peaks sound like one vowel",
    "cause": "both follow one source",
    "fix": "use two sources with different rates"
+  },
+  {
+   "hear": "Slides are not heard",
+   "cause": "The note has died before it arrives",
+   "fix": "More sustain, or link glide and sustain on one control"
+  },
+  {
+   "hear": "Too bright for acid",
+   "cause": "A clean digital saw with full highs",
+   "fix": "Shelf down from 800 Hz in front of the filter"
   }
  ],
  "variants": [
@@ -160,11 +170,34 @@
   {
    "name": "Two saws",
    "change": "Add a second saw with very little detune only to spread the line left and right."
+  },
+  {
+   "name": "Full recipe of the classic bass-line machine",
+   "change": "One saw, shaped by fixed filters before the main one: high-pass 35 Hz at 12 dB with medium to low Q, a peak of 2 to 4 dB at 880 Hz, a high shelf down from about 800 Hz. Main filter: diode-ladder low-pass, resonance high and never at zero. Two decay envelopes on the cutoff: a normal one of 150 to 400 ms for the movement, a very short one of 15 to 40 ms for the bite whose amount follows velocity. A little envelope on resonance and a little velocity straight on the cutoff. Almost no amp sustain. Mono, legato, glide only on overlapping notes, strongly uneven velocities. High-pass at 170 Hz. Controls: decay of the slow envelope only, amount of the slow one fully and the fast one partly, cutoff, and glide together with sustain."
+  },
+  {
+   "name": "Echoes that make room",
+   "change": "Ping-pong delay, hard left and right, 100 % wet in a lane beside the dry sound, then low-pass and high-pass, then reverb. An envelope follower on the dry line turns the wet lane down by 6 to 12 dB and lets it back in 100 to 300 ms. Echoes swell in the gaps."
+  },
+  {
+   "name": "Dirt by band",
+   "change": "Split into bands, another distortion on each, the lowest band clean. Place it before delay and reverb."
+  },
+  {
+   "name": "Played by a loop",
+   "change": "A drum loop with its floor pushed down strikes a tuned comb that follows the notes. Behind it one low-pass opened by a follower on the loop, plus a little velocity, and velocity also on the ring time. The accents come from real hits. Do not let both open the filter fully."
+  },
+  {
+   "name": "Stepped cutoff",
+   "change": "A low-pass with resonance far up and a step pattern on the cutoff, the depth set separately for two layers. The melody comes from the steps, not only from the notes. As single hits it is a bass line."
   }
  ],
  "notes": [
   "Do not fill every sixteenth in the wandering version. Its echoes are part of the line.",
   "In the two peak version keep delay and reverb outside the synth, so printed audio can be cut before the effects.",
+  "Two things in the notes make a line acid: velocities that differ and some notes that overlap. Without them the best filter sounds plain.",
+  "A slide needs sustain. If the amp is a very short pluck the note is gone before the pitch arrives, so raise sustain and glide together.",
+  "The fast velocity-driven envelope is the accent. Because it is separate, the slow decay can be turned live from tight to open and every hit keeps its front.",
   "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
  ],
  "related": [
@@ -173,7 +206,9 @@
   "acid-bass",
   "glide-and-legato",
   "resonance",
-  "delay-throws"
+  "delay-throws",
+  "filters-and-key-tracking",
+  "macros-and-playable-range"
  ],
  "terms": [
   "303",
@@ -182,6 +217,8 @@
   "slide",
   "accent",
   "resonant low-pass",
-  "two peaks"
+  "two peaks",
+  "bass-line machine",
+  "diode ladder"
  ]
 }

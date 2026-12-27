@@ -1,0 +1,166 @@
+{
+ "slug": "reference-listening",
+ "title": "Reference listening",
+ "section": "work",
+ "summary": "Using a finished track as a ruler: for choice of sounds, balance, structure and tuning. You take proportions and roles, not notes.",
+ "choose": "Use it when a style is new to you, when a mix has lost its scale or when you don't know what a part still needs. While searching for ideas of your own, keep references off. To rebuild one sound from a record see recreating-a-sound.",
+ "why": "Ears adapt to whatever plays in the room. A known, finished piece resets them. Compared at equal loudness it shows in seconds what is too dark, too wide or too full, which hours of listening to your own track no longer can.",
+ "steps": [
+  "Choose two or three tracks: one for sound, one for structure, one for low end. Same style and tempo range.",
+  "Load one into the project on its own track, past the master effects.",
+  "Lower it to the loudness of your mix. A finished master is often 6 to 10 LU louder.",
+  "Listen once as a listener and write down what you remember.",
+  "Mark its sections in bars and copy these marks as empty blocks for your track.",
+  "List its sounds by type and role: plucked, struck, blown, noise; who leads, who answers, who fills.",
+  "For each role search or build by type first, by flavour second. Reject good sounds of the wrong flavour.",
+  "Compare in short switches of 4 bars: low end, band 2 to 5 kHz, width, amount of room.",
+  "Check its tuning before you copy any note.",
+  "Change melody, key and details. Keep only the proportions."
+ ],
+ "settings": [
+  {
+   "name": "References",
+   "sweet": "2 to 3",
+   "range": "1 to 5",
+   "below": "you copy it",
+   "above": "you follow nobody",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness match",
+   "sweet": "0.5 dB",
+   "range": "0 to 1 dB",
+   "below": "no harm at this end",
+   "above": "the louder track wins",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction of a finished master",
+   "sweet": "-6 to -10 dB",
+   "range": "-3 to -14 dB",
+   "below": "master still wins",
+   "above": "it sounds weak",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of one switch",
+   "sweet": "4 bars",
+   "range": "2 to 16 bars",
+   "below": "only tone is judged",
+   "above": "memory fades",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tolerance in tone",
+   "sweet": "within 3 dB per octave band",
+   "range": "0 to 6 dB",
+   "below": "copying",
+   "above": "another style",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tuning offset to test",
+   "sweet": "0, -32 cents",
+   "range": "-50 to +50 cents",
+   "below": "no harm at this end",
+   "above": "another key",
+   "moves": "a third of a semitone is 432 Hz tuning",
+   "basis": "estimate"
+  },
+  {
+   "name": "How often",
+   "sweet": "start, middle and end of a session",
+   "range": "1 to 6 times",
+   "below": "you drift",
+   "above": "you stop deciding yourself",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "After the switch you know one thing to change, not ten.",
+  "Your track could stand beside it in a set without reaching for the fader.",
+  "Nobody would name the reference on hearing yours."
+ ],
+ "faults": [
+  {
+   "hear": "Your mix seems dull and small",
+   "cause": "The reference is a loud master",
+   "fix": "Lower it, compare tone only"
+  },
+  {
+   "hear": "Copied notes never fit",
+   "cause": "Other tuning",
+   "fix": "Tune a long note of the reference, shift by cents"
+  },
+  {
+   "hear": "Your track sounds like a copy",
+   "cause": "You took melody or the signature sound",
+   "fix": "Keep structure and proportions, change those two"
+  },
+  {
+   "hear": "Chasing one record's low end",
+   "cause": "Other kick, other key",
+   "fix": "Compare relation of kick and bass, not their curves"
+  },
+  {
+   "hear": "You search forever for the same preset",
+   "cause": "The type is right, flavour is not",
+   "fix": "Describe it by what it is made of and how it moves, then build"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sound map",
+   "change": "Write for each reference sound: register, length, movement, distance, how often. This is a brief for sound design."
+  },
+  {
+   "name": "Four studies",
+   "change": "If a style has several great voices, study each by itself. The average of four sounds like nobody."
+  },
+  {
+   "name": "Structure only",
+   "change": "Take the bar numbers of the changes and nothing else."
+  },
+  {
+   "name": "Copy to learn",
+   "change": "Rebuild 8 bars exactly, then throw them away. What you learned stays."
+  },
+  {
+   "name": "Sketch from a loop",
+   "change": "Start from a ready multi-layer loop: mute its kick and snare and use your own, replace the bass, keep a hat and the melody notes for another sound. Keep notes, not only audio. Filter what you print."
+  },
+  {
+   "name": "Compare drums on a scope",
+   "change": "Outline and timing of a kick you trust beside your own."
+  }
+ ],
+ "notes": [
+  "Name the job of a sound in the reference before you copy it. Many famous sounds are simple and shine by their place.",
+  "From our own work: each new sound had to answer in which records of its style it carries the groove and what it does there. What belonged only to a machine or a decade was dropped.",
+  "A style's typical sound often comes from the limits of its tools. Taking the same limit leads there faster than taking its presets."
+ ],
+ "related": [
+  "recreating-a-sound",
+  "judging-by-ear",
+  "eq-and-masking",
+  "levels-and-loudness",
+  "intros-and-breaks",
+  "what-makes-a-sound-good"
+ ],
+ "terms": [
+  "reference track",
+  "compare",
+  "benchmark",
+  "style study",
+  "analysis",
+  "structure",
+  "inspiration",
+  "a/b"
+ ]
+}

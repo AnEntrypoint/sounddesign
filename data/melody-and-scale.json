@@ -1,0 +1,232 @@
+{
+ "slug": "melody-and-scale",
+ "title": "Melody and scale",
+ "section": "music",
+ "summary": "Which notes to use and how to make a line from them when the sounds are strong and the harmony is simple: one root, a dark scale, few steps.",
+ "choose": "Use it when a lead wanders or clashes, or when a static part must lead into chords. If timbre already moves on every note, stay on one pitch: the ear takes the colour changes as melody. Use more notes when the sound is plain.",
+ "why": "A drone or bass on one note makes each other note a certain distance from home. The flat second, one semitone above home, pulls hardest and gives the dark, eastern colour. The fifth and octave rest. A line works when most of its notes rest and a few pull.",
+ "steps": [
+  "Fix the root by the bass: the key in which its lowest note lies between 40 and 55 Hz.",
+  "Pick one scale: natural minor for neutral, Phrygian for dark, harmonic minor for spice, minor pentatonic when chance chooses the notes.",
+  "Write in one key you know, such as C, and transpose the track by semitones.",
+  "Write the rhythm first, on the root only.",
+  "Move single notes by one or two scale steps. Keep the root on strong beats.",
+  "Hold the range within an octave. Use one leap per phrase.",
+  "Repeat the phrase three times and change the end of the fourth.",
+  "Check it on a plain piano. If it bores there, more sound design will only hide it.",
+  "Check each layer against the bass at low volume."
+ ],
+ "settings": [
+  {
+   "name": "Different notes in a line",
+   "sweet": "3 to 5",
+   "range": "1 to 7",
+   "below": "needs moving timbre",
+   "above": "wanders",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share of root notes",
+   "sweet": "40 to 60 %",
+   "range": "20 to 100 %",
+   "below": "no home",
+   "above": "static, let the timbre move",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Step size",
+   "sweet": "1 to 2 scale steps, one leap",
+   "range": "0 to an octave",
+   "below": "monotone",
+   "above": "jumpy",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Range",
+   "sweet": "5 to 12 semitones",
+   "range": "0 to 24",
+   "below": "flat",
+   "above": "two voices",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Minor scale, semitones",
+   "sweet": "0 2 3 5 7 8 10",
+   "range": "leave out 2 or 8 for a plainer mood",
+   "below": "with fewer notes the mood is open",
+   "above": "a raised third or sixth turns it bright",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phrygian, semitones",
+   "sweet": "0 1 3 5 7 8 10",
+   "range": "leave out 5 or 8 for a reduced version",
+   "below": "without the 1 it is plain minor",
+   "above": "a 2 beside the 1 blurs the colour",
+   "moves": "the 0 to 1 step is the colour",
+   "basis": "once"
+  },
+  {
+   "name": "Harmonic minor, semitones",
+   "sweet": "0 2 3 5 7 8 11",
+   "range": "11 only before the root, or all the time",
+   "below": "with 10 in place of 11 it is plain minor",
+   "above": "long notes on 11 demand the root",
+   "moves": "the raised seventh, 11, is the spice",
+   "basis": "once"
+  },
+  {
+   "name": "Minor pentatonic, semitones",
+   "sweet": "0 3 5 7 10",
+   "range": "add 1 or 2 for colour",
+   "below": "no harm at this end",
+   "above": "an added 8 or 11 brings the clashes back",
+   "moves": "safe for random pitch",
+   "basis": "several"
+  },
+  {
+   "name": "Bass change notes",
+   "sweet": "+1 with -2, or +2 with -1",
+   "range": "never mixed",
+   "below": "static",
+   "above": "key gets lost",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Phrase",
+   "sweet": "2 bars, three alike and one changed",
+   "range": "1 to 8 bars",
+   "below": "a riff",
+   "above": "no memory",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Reference at another tuning",
+   "sweet": "0 cents",
+   "range": "-32 to +10 cents",
+   "below": "copied notes sound flat",
+   "above": "copied notes sound sharp",
+   "moves": "432 against 440 Hz is 32 cents",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can sing it after two hearings.",
+  "Each strong beat feels at rest or clearly pulls.",
+  "It holds against the bare bass and the bare drone."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds happy by accident",
+   "cause": "Major third over a minor bass, or random notes from a full scale",
+   "fix": "Pentatonic or Phrygian, lower the third"
+  },
+  {
+   "hear": "Clashes with the bass",
+   "cause": "Bass moves by +1 or -2 while the lead rests on those notes",
+   "fix": "Lead on root or fifth at these moments"
+  },
+  {
+   "hear": "Copied part never fits the reference",
+   "cause": "The reference is tuned lower or higher",
+   "fix": "Compare a long note with a tuner before you doubt the notes"
+  },
+  {
+   "hear": "No direction",
+   "cause": "All notes are equal",
+   "fix": "One goal note per phrase, reached at its end"
+  },
+  {
+   "hear": "Drone sour",
+   "cause": "Its oscillator is not on the root",
+   "fix": "Send it the root and tune it"
+  },
+  {
+   "hear": "Chords in a robot line",
+   "cause": "Overlapping notes on a synth with several voices",
+   "fix": "One voice"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two chord world",
+   "change": "Phrygian on G: G A flat B flat C D E flat F. Chords on its steps: Gm, A flat, B flat, Cm, D diminished, E flat, Fm. All can be tried over a G drone. The mood comes from the step Gm to A flat. Small triads high up in several inversions give many parts from the same two chords."
+  },
+  {
+   "name": "Linking chord",
+   "change": "A static part into a progression: name the scale, list its chords, try each one between the parts on a plain piano until one leads. Then share its notes among the synths."
+  },
+  {
+   "name": "Darker triad",
+   "change": "Move the top note of the minor triad down an octave. Same notes, more weight."
+  },
+  {
+   "name": "Bend through a scale",
+   "change": "Pitch bend into a quantiser: a held root jumps through scale steps like a guitar. Or hold a note and flick to the note above. See quantised-slide-lead."
+  },
+  {
+   "name": "Borrow the bass",
+   "change": "No idea for a lead? Copy the bass part up an octave or more. It locks at once. Then change notes."
+  },
+  {
+   "name": "Random with a fence",
+   "change": "A riff generator over 32 steps with a reduced Phrygian scale. Re-roll until a phrase appears, then freeze and edit."
+  },
+  {
+   "name": "Theme by phrasing",
+   "change": "A sine, few notes in minor, the last six as triplets against the straight grid. The whole character lies in the timing."
+  },
+  {
+   "name": "Two notes, twice",
+   "change": "Two notes up, again two up, one up, three times, then a descending figure."
+  },
+  {
+   "name": "Out of key on purpose",
+   "change": "A lead about half a semitone off can still groove, alone and quiet against a strong root. Test it on somebody else."
+  },
+  {
+   "name": "Garage roots",
+   "change": "Root, the fourth and the semitone below that fourth, many repeated roots, then octaves. The groove was there before the scale."
+  },
+  {
+   "name": "From a player",
+   "change": "Turn a recorded guitar figure into notes, clean one good cycle, correct the timing, loop it. No bend data."
+  }
+ ],
+ "notes": [
+  "A sound with inharmonic partials has no fixed key. Keep it short or snap it.",
+  "Octaves are always right for effects.",
+  "With glide, the notes' overlaps are part of the melody. See glide-and-legato.",
+  "Try the root and also the fifth for a kick's tail. The fifth is sometimes better.",
+  "Learning keys can wait: play in one scale and move the channel."
+ ],
+ "related": [
+  "quantised-slide-lead",
+  "bass-patterns",
+  "tension-and-release",
+  "call-and-response",
+  "glide-and-legato",
+  "polyrhythm-and-swing",
+  "psydub-structure",
+  "drone"
+ ],
+ "terms": [
+  "key",
+  "notes",
+  "phrygian",
+  "harmonic minor",
+  "pentatonic",
+  "harmony",
+  "chords",
+  "tuning",
+  "transpose",
+  "riff writing"
+ ]
+}

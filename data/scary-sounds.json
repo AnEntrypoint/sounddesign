@@ -1,0 +1,184 @@
+{
+ "slug": "scary-sounds",
+ "title": "Scary sounds",
+ "section": "fx",
+ "summary": "Shrieks, creaks and dark drones that make a listener uneasy. For horror scenes, dark intros and the tense part of a break.",
+ "choose": "Choose it when fear or unease is wanted and there is space around it. In a dense mix only the shrieks survive. For darkness with harmony take a drone or a dark chord stab instead.",
+ "why": "The ear is warned by sounds that behave like living or breaking things: irregular friction, screaming peaks between 1 and 4 kHz, pitches that slide between the notes, and rooms whose size can't be told. Regular rhythm calms, so avoid it. Silence before the sound does half of the work.",
+ "steps": [
+  "Build a bed: a low drone from a stretched bowed or scraped recording, 10 to 20 times longer, tuned low, for example near C1 to C2.",
+  "Use two copies with different stretch and start point, 5 to 10 cents apart, so voices pass each other slowly.",
+  "Add small random movement on a low-pass between 300 Hz and 1.5 kHz, slower than 0.2 Hz.",
+  "Place single scrapes, creaks and springs on top, 5 to 20 s apart and never at equal distances.",
+  "Shriek: sustained friction noise into three to five narrow resonators at unrelated pitches between 1.5 and 6 kHz. Bend all of them together by hand, 2 to 7 semitones.",
+  "Move a quiet layer from left to right while another moves the opposite way.",
+  "Leave 1 to 3 s of near silence before the loudest event.",
+  "One long dark reverb for the bed, almost none on the nearest scrape."
+ ],
+ "settings": [
+  {
+   "name": "Drone fundamental",
+   "sweet": "30 to 65 Hz",
+   "range": "25 to 110 Hz",
+   "below": "not heard on small speakers",
+   "above": "reads as a chord",
+   "moves": "small speakers want overtones at 150 to 400 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stretch",
+   "sweet": "10 to 20 times",
+   "range": "4 to 50 times",
+   "below": "still a bow",
+   "above": "static fog",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Detune between copies",
+   "sweet": "5 to 10 cents",
+   "range": "2 to 40 cents",
+   "below": "one voice",
+   "above": "out of tune in a musical way",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shriek band",
+   "sweet": "2 to 4 kHz",
+   "range": "1 to 7 kHz",
+   "below": "a groan",
+   "above": "a whistle, painful",
+   "moves": "keep it short when loud",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shriek length",
+   "sweet": "0.4 to 2 s",
+   "range": "0.1 to 5 s",
+   "below": "a squeak",
+   "above": "tiring",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time between events",
+   "sweet": "5 to 20 s, uneven",
+   "range": "2 to 60 s",
+   "below": "a rhythm forms",
+   "above": "tension fades",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Opposite pan movement",
+   "sweet": "100 % left and right at 0.05 to 0.2 Hz",
+   "range": "30 to 100 %",
+   "below": "no movement",
+   "above": "dizzy when fast",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the bed",
+   "sweet": "20 to 30 dB under the shriek",
+   "range": "12 to 40 dB",
+   "below": "no contrast",
+   "above": "bed is lost",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You turn your head for a quiet detail.",
+  "No two events are alike or equally far apart.",
+  "The bed alone is already uncomfortable after ten seconds."
+ ],
+ "faults": [
+  {
+   "hear": "Funny instead of scary",
+   "cause": "Clean synth sweep, or too much of it",
+   "fix": "Use friction and wood, fewer events, less pitch travel"
+  },
+  {
+   "hear": "Only loud",
+   "cause": "No quiet moment before it",
+   "fix": "Take 6 dB off the bed and add a pause"
+  },
+  {
+   "hear": "Hurts the ear",
+   "cause": "Narrow peaks near 3 kHz held for long",
+   "fix": "Shorten, or move the peak all the time"
+  },
+  {
+   "hear": "Sounds like a sample pack",
+   "cause": "Known reverb, equal distances",
+   "fix": "Own recordings, uneven spacing, a dry near sound"
+  },
+  {
+   "hear": "Bed turns into a chord",
+   "cause": "Clear intervals between copies",
+   "fix": "Bring detune under 20 cents, or use one pitch only"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bowed metal",
+   "change": "A tight, rosined bow on a rod, a ruler clamped to a table, the tines of a rake, or the straight edge of a saw blade that you bend for swoops. On springs the shrieks are very high. A contact microphone helps, little reverb."
+  },
+  {
+   "name": "Broken wheel",
+   "change": "Two strings rubbed by a wooden wheel turned unevenly, so that the friction catches and slips: a creaking folk drone. As synth: noise into a tuned comb, its level a slow uneven zigzag."
+  },
+  {
+   "name": "Own monster chromatic",
+   "change": "Print the bed, find its strongest low peak on a spectrum (often some cents off a note), set it as root in a granular player and play it an octave or more below."
+  },
+  {
+   "name": "Horror plucks",
+   "change": "Rulers, hinges and creaking wood in a frozen granular player, played by hand. See vocal-glitch."
+  },
+  {
+   "name": "Scraped layer",
+   "change": "Sandpaper, wood and springs over the drone, quiet, near and dry."
+  },
+  {
+   "name": "Backwards breath",
+   "change": "Reversed breath or word before the shriek. See reverse-and-swell."
+  },
+  {
+   "name": "Brass from below",
+   "change": "Friction into a string model, then low-pass and distortion. See bowed-and-blown-tones."
+  },
+  {
+   "name": "Noise into cloud",
+   "change": "A large granular cloud of an object, random start and length, chord of minor seconds."
+  }
+ ],
+ "notes": [
+  "Recordings beat synthesis here, because irregular friction is hard to program and easy to play.",
+  "Gaps between bow strokes can be faded together before stretching. The stretch then has no holes.",
+  "Uneasy music works the same way: a tone a few cents wrong, a loop that never lines up."
+ ],
+ "related": [
+  "drone",
+  "atmosphere-from-a-recording",
+  "bowed-and-blown-tones",
+  "animal-and-nature-sounds",
+  "granular-cloud-pad",
+  "reverse-and-swell",
+  "feedback-sound-design"
+ ],
+ "terms": [
+  "horror",
+  "creepy",
+  "shriek",
+  "creak",
+  "dark ambience",
+  "tension",
+  "jump scare",
+  "cinematic",
+  "eerie",
+  "halloween"
+ ]
+}

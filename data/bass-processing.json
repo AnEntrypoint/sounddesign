@@ -165,7 +165,9 @@
   "A key-tracked EQ solves the moving harmonic too, but it needs the notes at the effect and adds delay or phase shift. The wave does it for free.",
   "Linear-phase EQ is no way out here: it rings before the note.",
   "A short distortion on the sub, switched on for checking only, makes low-end errors audible.",
-  "If a part is carried by harmonics 1 to 3, raise harmonic 1 by 1 to 3 dB in the wave for weight, not by a low shelf."
+  "If a part is carried by harmonics 1 to 3, raise harmonic 1 by 1 to 3 dB in the wave for weight, not by a low shelf.",
+  "Smear only the upper band: split the bass, leave the low band dry and mono, and put all-pass smear, some reverb and transient shaping on the upper one, mixed in a little. Space and wetness without a loss in the lows.",
+  "All-pass smear on boxy low mids makes them rounder at about 30 % wet. At 100 % it was too much."
  ],
  "related": [
   "bass-sub-and-harmonics",

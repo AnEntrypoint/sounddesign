@@ -160,11 +160,20 @@
   {
    "name": "Glossy strike",
    "change": "A second comb in parallel with a very short ring adds a polished click to the attack."
+  },
+  {
+   "name": "String choir",
+   "change": "Four plucked and bowed instruments play related parts. Give each another space: some short and dry, some with echo, some with much reverb, all into one group with one shared reverb. Double some hits on more layers as accents. The difference in attack and distance sounds like several players."
+  },
+  {
+   "name": "Drawn exciter",
+   "change": "A hand-drawn one-shot curve with odd humps as the exciter's envelope, on noise, on an oscillator of any tuning, or on both. An ordinary envelope can't make these humps. Comb tuning 0 for the played note, -12 for an octave lower."
   }
  ],
  "notes": [
   "Curved modulation responses sound organic, straight ones mechanical.",
-  "Two short all-pass stages in series, doubled with slightly different times, make a small spring-like space inside the patch."
+  "Two short all-pass stages in series, doubled with slightly different times, make a small spring-like space inside the patch.",
+  "Pan, distance and attack set players apart more than other notes do."
  ],
  "related": [
   "string-models",

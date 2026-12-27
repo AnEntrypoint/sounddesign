@@ -142,11 +142,22 @@
   {
    "name": "Grains as the exciter",
    "change": "Let a granular player strike the comb. Half pad, half percussion."
+  },
+  {
+   "name": "Drum loop as a gated lead",
+   "change": "A percussion loop is the exciter. A dynamics processor keeps the peaks and pushes down everything between them, even if that sounds wrong alone. Then a tuned resonator that follows the notes at 100 %, its base note set to an A in any octave, or it is out of tune with the keys. Saw-like feedback clicks more, square-like is hollow. Velocity to the ring time: low values short and dry, a few high ones ring open. A second compressor for ringing peaks, then several band-passes in parallel for a vowel-like tone. Copy the notes of the bass an octave or two higher: it locks at once."
+  },
+  {
+   "name": "Speech as the exciter",
+   "change": "A spoken phrase into a reverb that smears it to a stream, then a frequency shifter, then the tuned resonator with played notes. Shift up is thin and resonant, down is dark, and the pitch stays. Speech has no beat: warp the words to the grid first, or move the result."
   }
  ],
  "notes": [
   "It behaves like a synth followed by a resonator effect. The difference is that here every voice has its own ring.",
   "Put the random sources on sample and hold with no running rate, triggered by the note. A running random source would bend the ring.",
+  "Clean the exciter first. All that lies between the peaks becomes a constant hum.",
+  "Changing the exciter with pitch, filter or shift is free modulation: it can't go out of key, since the comb makes the note.",
+  "Start with all velocities low and lift single notes.",
   "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
  ],
  "related": [
@@ -164,6 +175,8 @@
   "tuned",
   "karplus",
   "ringing",
-  "velocity"
+  "velocity",
+  "loop to lead",
+  "resonator lead"
  ]
 }

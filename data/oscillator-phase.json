@@ -1,0 +1,179 @@
+{
+ "slug": "oscillator-phase",
+ "title": "Oscillator phase",
+ "section": "synthesis",
+ "summary": "Where in its cycle a wave starts, and whether that place is the same for every note. It decides whether hits are equal, whether two layers add up or cancel, and how hard a note begins.",
+ "choose": "Fix the phase for every bass, kick, pluck and for any sound that will be rendered to a wavetable. Leave it random for pads, wide stacks and leads that should differ a little from note to note. To change the shape of a wave without changing its spectrum take all-pass-dispersion.",
+ "why": "One wave alone sounds the same at any phase, but its first milliseconds don't, and two waves at the same pitch do not either: in step they add up to 6 dB, half a cycle apart they vanish. In a bass one cycle lasts 20 ms, so the phase is a good part of the note.",
+ "steps": [
+  "Set phase randomness to 0 % and turn on restart at each note.",
+  "Look at the first cycle on a scope. Turn the start phase until the wave begins at zero and moves at once. With a saw, start just before its jump if you want a click, just after it if you don't.",
+  "Start 5 to 15 degrees early if the level envelope needs a moment, so that the first movement isn't lost.",
+  "With two oscillators at one pitch, turn the second one until both cycles rise together. Judge by level: the right place is the loudest and fullest.",
+  "With a kick, compare the sum at the join. Move the end of the kick's pitch curve a little, not the start phase of the bass.",
+  "For a stack that should be wide, keep one oscillator at fixed phase and in tune as the ground, and let the detuned ones run free.",
+  "Strike ten equal notes and look at them. In a bass all pictures must be the same."
+ ],
+ "settings": [
+  {
+   "name": "Phase randomness, bass, kick, pluck",
+   "sweet": "0 %",
+   "range": "0 to 3 %",
+   "below": "no harm at this end",
+   "above": "each hit has another punch and sub level",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Phase randomness, leads",
+   "sweet": "0 to 30 %, or full for small life",
+   "range": "0 to 100 %",
+   "below": "machine-like repeats",
+   "above": "the attack comes and goes",
+   "moves": "short notes want less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phase randomness, pads and unison",
+   "sweet": "100 %",
+   "range": "30 to 100 %",
+   "below": "a loud zap at the start as all voices line up",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Start of a saw bass",
+   "sweet": "at the start of the cycle or up to 15 degrees before it",
+   "range": "0 to 30 degrees early",
+   "below": "the click is missing",
+   "above": "a gap or a second click",
+   "moves": "which number this is differs from synth to synth",
+   "basis": "several"
+  },
+  {
+   "name": "Start of a sine sub that has to click",
+   "sweet": "90 degrees",
+   "range": "0 to 90 degrees",
+   "below": "soft start at 0",
+   "above": "a hard tick",
+   "moves": "use 0 when the level fades in anyway",
+   "basis": "once"
+  },
+  {
+   "name": "Match of sub and kick tail",
+   "sweet": "the join looks like one wave on the scope",
+   "range": "within 30 degrees",
+   "below": "no harm at this end",
+   "above": "bump, hole or half a wobble for some milliseconds",
+   "moves": "redo it for each key and tempo",
+   "basis": "several"
+  },
+  {
+   "name": "Fade of the old note in a one-voice sound",
+   "sweet": "1 ms",
+   "range": "0.5 to 5 ms",
+   "below": "click",
+   "above": "smears the new attack",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Phase offset between twin saw and square",
+   "sweet": "0, both rising together",
+   "range": "up to 20 degrees",
+   "below": "no harm at this end",
+   "above": "thin, hollow low end",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Ten hits look the same on the scope and peak within 0.5 dB.",
+  "Muting one of two layers makes the sound thinner, never louder.",
+  "The bass has the same level in every bar."
+ ],
+ "faults": [
+  {
+   "hear": "The bass is loud in one bar and gone in the next",
+   "cause": "Random phase between two low layers or against the kick",
+   "fix": "Phase randomness 0 % on both, then align them once"
+  },
+  {
+   "hear": "Two oscillators sound thinner than one",
+   "cause": "Their cycles run against each other",
+   "fix": "Turn the second one until the level is highest"
+  },
+  {
+   "hear": "Attack missing",
+   "cause": "The wave's first movement passes before the envelope is open",
+   "fix": "Move the start 5 to 15 degrees earlier, set attack to the true minimum"
+  },
+  {
+   "hear": "Click at each start",
+   "cause": "The wave begins far from zero",
+   "fix": "Start at a zero crossing, or give the level 0.5 to 2 ms"
+  },
+  {
+   "hear": "A synth drum changes with each hit",
+   "cause": "Free running oscillator",
+   "fix": "Restart it, or record a row of hits with full tails and use the best one"
+  },
+  {
+   "hear": "Resampled wave is cut in the wrong place",
+   "cause": "The source was not aligned to the start of its cycle",
+   "fix": "Phase random 0, attack 0, start at the cycle start for each new pass"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Grounded detune",
+   "change": "Oscillator 1: fixed phase, no detune. Oscillator 2: several voices, 2 % detune, random phase. The first keeps pitch and attack, the second moves."
+  },
+  {
+   "name": "Phase that settles",
+   "change": "Send a short envelope to a control that shifts the phases of the single partials, so they start scattered and come together. The onset sounds blown or bowed, the body is steady."
+  },
+  {
+   "name": "Phase as a tone control",
+   "change": "Move the phase with a sine that follows the key and runs at audio rate. That is phase modulation, see fm-basics."
+  },
+  {
+   "name": "Phase ramp as movement",
+   "change": "While rendering a wavetable let the phase rise from 0 to full over one bar. Every frame gets another relation to the effect behind it."
+  },
+  {
+   "name": "Printed versions",
+   "change": "If the phase can't be fixed, render several takes of the same note and choose the best one."
+  },
+  {
+   "name": "Start random on noise",
+   "change": "A noise or breath sample used as an exciter should start at a random place on each note. Here equality is the fault."
+  }
+ ],
+ "notes": [
+  "In our own instrument chance is kept off pitch and phase. Differences between equal notes go into filter, noise and level only.",
+  "Changing the phase of a bass is clearly heard in its attack. Changing the last part of the kick's pitch curve is hardly heard. That is why the kick gives way.",
+  "With locked phase a sub that takes over from a short kick looks and sounds like one endless sine.",
+  "Switching harmonics off inside an additive wave leaves the others in place. A steep EQ turns their phase.",
+  "To hear faults in the lows, put a distortion on the group for a moment. It makes beating and gaps audible."
+ ],
+ "related": [
+  "bass-phase-and-click",
+  "kick-and-bass-fit",
+  "all-pass-dispersion",
+  "unison-and-detune",
+  "wavetables",
+  "rolling-psytrance-bass"
+ ],
+ "terms": [
+  "phase reset",
+  "retrigger",
+  "random phase",
+  "start phase",
+  "free running",
+  "phase alignment",
+  "hard start",
+  "cancel"
+ ]
+}

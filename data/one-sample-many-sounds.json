@@ -1,0 +1,188 @@
+{
+ "slug": "one-sample-many-sounds",
+ "title": "One sample, many sounds",
+ "section": "work",
+ "summary": "Getting bass, lead, pad, drums and effects out of a single recording. The parts share a colour, so the track holds together by itself.",
+ "choose": "Choose it when a track lacks identity, when you are stuck with presets, or for a scene of its own. If you need a clean, exact sound such as a main kick, build that one normally.",
+ "why": "What a recording is depends on how much of it you read at once. A few milliseconds repeated are a wave with a pitch, 50 to 200 ms are a grain or a hit, seconds are a texture. The same file therefore gives every role, and all of them keep its fingerprint.",
+ "steps": [
+  "Record or choose 5 to 60 s with several textures in it: tone, noise, attack, gap.",
+  "Clean it: cut at zero crossings, fade the end to true zero, low cut the rumble, normalise.",
+  "Find its pitch with a tuner or a spectrum and set the root.",
+  "Wave: loop one cycle or one click, line up the start, trim the length until the tuner shows the played note. Length follows the keys at 100 %. Low-passed, this is the bass.",
+  "Lead: the same loop through a band-pass or a driven filter, glide on.",
+  "Pad: a longer loop with random start and length, cross-fade, 4 to 8 voices.",
+  "Drums: single attacks cut to 30 to 200 ms, pitched, enveloped.",
+  "Effects: stretch, reverse, shrink the loop while the pitch climbs.",
+  "Put bass, pad and texture under one duck and one gate, so that they read as one instrument."
+ ],
+ "settings": [
+  {
+   "name": "Loop as a wave",
+   "sweet": "2 to 20 ms, one cycle",
+   "range": "1 to 40 ms",
+   "below": "whistle",
+   "above": "separate clicks",
+   "moves": "length in ms is 1000 / Hz: C3 is 7.6 ms",
+   "basis": "several"
+  },
+  {
+   "name": "Loop as a texture",
+   "sweet": "0.2 to 2 s",
+   "range": "50 ms to 10 s",
+   "below": "a buzz",
+   "above": "the recording is recognised",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cross-fade of the loop",
+   "sweet": "10 to 40 % of its length",
+   "range": "0 to 50 %",
+   "below": "clicks",
+   "above": "hollow, phasey",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Key tracking of the loop length",
+   "sweet": "100 %",
+   "range": "100 % for notes, 0 % for effects",
+   "below": "out of tune",
+   "above": "out of tune",
+   "moves": "correct the root after switching it on",
+   "basis": "once"
+  },
+  {
+   "name": "Transposition",
+   "sweet": "-12 to -24 semitones changes the object",
+   "range": "-36 to +24",
+   "below": "same object",
+   "above": "aliasing, mush",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Processing rounds",
+   "sweet": "3 to 5",
+   "range": "1 to 10",
+   "below": "source still plain",
+   "above": "all ends as noise",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fades on cuts",
+   "sweet": "2 to 10 ms",
+   "range": "0.5 to 50 ms",
+   "below": "clicks",
+   "above": "attack lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch correction of the recording",
+   "sweet": "leave 5 to 15 cents of drift and the whole attack",
+   "range": "0 to 50 cents",
+   "below": "robotic",
+   "above": "can't be played as notes",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Nobody guesses the source, but everybody hears that the parts belong together.",
+  "The bass is in tune with the track and not only with itself.",
+  "The recording could be replaced and the track would become another one."
+ ],
+ "faults": [
+  {
+   "hear": "Loop is out of key",
+   "cause": "Random still moves its length, or it was tuned alone",
+   "fix": "Remove random, tune inside the track"
+  },
+  {
+   "hear": "Clicks in the loop",
+   "cause": "Ends don't meet",
+   "fix": "Zero crossings, short cross-fade"
+  },
+  {
+   "hear": "Everything sounds like the same mush",
+   "cause": "All parts use long grains",
+   "fix": "One part as a wave, one as hits, one as texture"
+  },
+  {
+   "hear": "Bass has no floor",
+   "cause": "Source holds no lows",
+   "fix": "A sine under it, or an octave down"
+  },
+  {
+   "hear": "Stereo take collapses in mono",
+   "cause": "The two sides are different places in the room",
+   "fix": "Listen to each side, copy the direct one to both"
+  },
+  {
+   "hear": "Noisy tail in a found hit",
+   "cause": "Room after the object",
+   "fix": "Raise the display gain, cut where round waves turn into spikes"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Croak and cloud",
+   "change": "The same frog: a loop of one click is a croaking synth, a longer loop with a moving start is a pad. Try both directions before you look for another sample."
+  },
+  {
+   "name": "Noise into harmony",
+   "change": "Split a noisy file into single tones, blur, shift by some Hz, print, repeat stronger. After several rounds play it in a granular or single-cycle player."
+  },
+  {
+   "name": "Your own track as source",
+   "change": "Render the synth group or the kick and bass and make drone, riser and glitches of it."
+  },
+  {
+   "name": "Pad machine",
+   "change": "Print a bed from any pad synth and turn it into waves for sharper sounds."
+  },
+  {
+   "name": "Synth effects on a loop",
+   "change": "Load a loop in a synth's sample oscillator, attack 0, hold the note of the original speed: all its effects work on the loop. Write the tempo into the file name."
+  },
+  {
+   "name": "Kick and bass on one keyboard",
+   "change": "One multisample, bass in the low octaves, several kicks in the high ones, one line plays both. Hard left and right for separate outputs if needed."
+  },
+  {
+   "name": "Vowel bank",
+   "change": "A minute of vowels is a hook, a pad and a stab bank."
+  },
+  {
+   "name": "Tube",
+   "change": "A cardboard tube: octave down and a moving peak is a didgeridoo, high keys a pan flute. The longer the tube, the closer to the real one."
+  }
+ ],
+ "notes": [
+  "A sound that is hard to synthesise is often easy from a similar real object.",
+  "Choose between takes by character, clicky or warm, and keep the others.",
+  "Limits shape styles: short memory once led to sped-up voices and chopped breaks. Take one limit on purpose.",
+  "If the session drifts away from the plan, follow it. Keep what is good under a name that says what it is, not what you were looking for."
+ ],
+ "related": [
+  "resampling-and-freezing",
+  "granular",
+  "atmosphere-from-a-recording",
+  "croak-lead",
+  "vocal-chop",
+  "animal-and-nature-sounds",
+  "recreating-a-sound"
+ ],
+ "terms": [
+  "sampling",
+  "found sound",
+  "field recording",
+  "single sample track",
+  "sampler tricks",
+  "loop length",
+  "resample"
+ ]
+}

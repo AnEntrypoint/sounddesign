@@ -118,11 +118,20 @@
   {
    "name": "Random partials",
    "change": "One held note, a new set of partials each 16th. See glass textures."
+  },
+  {
+   "name": "One drifting voice into a clocked echo",
+   "change": "A digital oscillator on the root, its tone moved by a slow LFO of small depth, through a filter and a level stage. A few notes in Phrygian into an echo that runs on the sequencer's clock, its settings lightly modulated. The echo makes the rhythm while the tone drifts under it."
+  },
+  {
+   "name": "Still pitch, moving tone",
+   "change": "Two sines modulate each other's phase and hold the root. A gate that sends each clock step to one of two outputs by chance opens the level. One random source is tried on several inputs and kept where it sounds best. The ear follows the tone as if it were a melody."
   }
  ],
  "notes": [
   "Turn delay and reverb off when you record a random patch that will be cut on the grid. Add them again on the finished cut.",
-  "Different scaling curves per target hide that all movement comes from one random source."
+  "Different scaling curves per target hide that all movement comes from one random source.",
+  "Record dry and wet in the same pass, since a random patch never repeats. The dry take serves as a sharp part, the wet one as scenery."
  ],
  "related": [
   "random-per-note",

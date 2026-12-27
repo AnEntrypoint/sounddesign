@@ -78,6 +78,15 @@
    "above": "holes",
    "basis": "estimate",
    "moves": ""
+  },
+  {
+   "name": "Ducking of the bed",
+   "sweet": "3 to 6 dB, in quarters",
+   "range": "0 to 12 dB",
+   "below": "a flat carpet",
+   "above": "pumps like an effect",
+   "moves": "after the EQ, before the reverb",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -131,6 +140,10 @@
   {
    "name": "Pad machine as a source",
    "change": "Print a bed from any pad synth and turn it into a table or sample elsewhere, for sharper sounds the pad synth can't make."
+  },
+  {
+   "name": "Bed that takes part",
+   "change": "A field recording of birds and leaves: EQ, then ducking in time with the kick, then reverb. The background joins the groove."
   }
  ],
  "notes": [

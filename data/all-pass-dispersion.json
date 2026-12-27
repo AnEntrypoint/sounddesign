@@ -1,0 +1,197 @@
+{
+ "slug": "all-pass-dispersion",
+ "title": "All-pass dispersion",
+ "section": "synthesis",
+ "summary": "All-pass filters delay low frequencies more than high ones and leave the levels alone. A click turns into a tiny downward chirp. It gives firmer basses, wet squelches and softer drum clicks.",
+ "choose": "Take it when a sound has a hard, thin or boxy peak but the right spectrum, or when a dry gate should sound wet. In most cases print it into the wave. If you want an audible pitch fall use pitch-envelopes. If the tone itself is wrong, no phase tool will help.",
+ "why": "A saw or click has all partials lined up at one instant. That makes a high peak. If each partial arrives at a slightly other time, the peak is lower at equal loudness, so the sound can be turned up. The ear hears a delay of a few milliseconds between highs and lows as one object with a firm front, longer ones as a chirp.",
+ "steps": [
+  "Hold a low note, for example A at 110 Hz.",
+  "Put a chain of all-pass filters on it, about 6 stages. Turn on key tracking and set the centre to an octave of the note, 110 to 500 Hz.",
+  "Watch the wave: you want fast ripples that slow into a low sweep, evenly above and below zero, like a tiny kick in each cycle.",
+  "Stop when it wobbles or lasts longer than half the note.",
+  "Render one long note with filter, ducking and phase randomness off. Keep one steady frame as a wavetable.",
+  "Shift its start to the beginning of the cycle, correct its level, and put your filter and envelopes behind it.",
+  "For squelches and drums leave the chain live, but in front of reverb and delay.",
+  "For a bass that already exists split it and disperse only the part above 120 Hz."
+ ],
+ "settings": [
+  {
+   "name": "Centre, bass",
+   "sweet": "400 to 500 Hz, about 472 Hz, or an octave of the note",
+   "range": "100 Hz to 1 kHz",
+   "below": "rings in the sub",
+   "above": "only the click changes",
+   "moves": "key tracking on",
+   "basis": "several"
+  },
+  {
+   "name": "Stages",
+   "sweet": "5 to 7",
+   "range": "2 to 20",
+   "below": "no change",
+   "above": "wobbly, a zap",
+   "moves": "three stacked two-crossover splits give the same amount",
+   "basis": "several"
+  },
+  {
+   "name": "Resonance of the stages",
+   "sweet": "about 18 %",
+   "range": "0 to 50 %",
+   "below": "gentle",
+   "above": "rings at one frequency",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Mix, live on low mids",
+   "sweet": "about 30 %",
+   "range": "10 to 60 %",
+   "below": "boxy",
+   "above": "too drastic, hollow at half",
+   "moves": "set it at 100 % to find the frequency, then go back",
+   "basis": "once"
+  },
+  {
+   "name": "Drive in the chain",
+   "sweet": "0 to 6 dB",
+   "range": "0 to 12 dB",
+   "below": "clean",
+   "above": "buzz",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Smear on a clap or snare click",
+   "sweet": "2 to 8 ms",
+   "range": "1 to 20 ms",
+   "below": "hard click",
+   "above": "a chirp",
+   "moves": "centre 1 to 4 kHz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Smear on a gated squelch",
+   "sweet": "10 to 40 ms",
+   "range": "5 to 80 ms",
+   "below": "dry tick",
+   "above": "laser",
+   "moves": "several units in series",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay per band as an effect",
+   "sweet": "0 to 300 ms across the spectrum",
+   "range": "0 to 1.5 s",
+   "below": "a chirp",
+   "above": "separate echoes",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The spectrum before and after is the same within 1 dB.",
+  "The peak is 2 to 5 dB lower at the same loudness.",
+  "The note ends clean. Nothing rings into the next one."
+ ],
+ "faults": [
+  {
+   "hear": "The bass smears into the next note",
+   "cause": "The chain runs live",
+   "fix": "Print it into the wave"
+  },
+  {
+   "hear": "Laser at each note",
+   "cause": "Too many stages",
+   "fix": "Go down to 5 or 6"
+  },
+  {
+   "hear": "The first cycle is weak",
+   "cause": "The live chain needs time to fill",
+   "fix": "Print it, take a later cycle"
+  },
+  {
+   "hear": "Low notes good, high notes thin",
+   "cause": "No key tracking",
+   "fix": "Turn it on, or print it"
+  },
+  {
+   "hear": "Metallic buzz, muddy mids",
+   "cause": "Smear low in the bass adds mids",
+   "fix": "Dip the mids behind it, or keep it as the buzz it is"
+  },
+  {
+   "hear": "Hollow at half mix",
+   "cause": "Dry and turned phase cancel",
+   "fix": "0, 30 or 100 %, or use it on one band only"
+  },
+  {
+   "hear": "Kick and bass no longer fit",
+   "cause": "The phase of the fundamental moved",
+   "fix": "Keep harmonic 1 out of the chain, then align again"
+  }
+ ],
+ "variants": [
+  {
+   "name": "With other tools",
+   "change": "Several multiband units that do nothing but split and join turn the phase at each crossover: three units with two crossovers each. About ten are too many."
+  },
+  {
+   "name": "Drawn phase",
+   "change": "In an additive oscillator offset the phase of each harmonic by a simple curve, most at the bottom, least at the top. With a sine as base wave the bend itself makes the tone, round and saw-like."
+  },
+  {
+   "name": "Two frames",
+   "change": "Little smear in the first frame and more in the last. Position is then a phase and punch control for the upper layers. Leave the sub alone."
+  },
+  {
+   "name": "Snaking wave",
+   "change": "Run a dispersed saw through the chain while centre and resonance rise over one bar. Print, and repeat two or three times. See wavetables."
+  },
+  {
+   "name": "Gated squelch",
+   "change": "A filtered saw cut at 1/16, two or three chains, light drive, reverb: every tick becomes a wet chirp. See filter-squelch."
+  },
+  {
+   "name": "Wet croak",
+   "change": "A diffuser as second filter behind a resonant band-pass. See croak-lead."
+  },
+  {
+   "name": "Bass buzz",
+   "change": "Split at about 134 Hz, a tuned smear on mids and top near an upper harmonic, then an envelope filter. A dirty shine for house-type basses."
+  },
+  {
+   "name": "Softer clap",
+   "change": "Take part of the click with 0.5 to 2 ms fade, the rest with a smear. More fade alone loses the hit."
+  },
+  {
+   "name": "Glass smear",
+   "change": "Each band gets its own delay from a slowly changing curve. Plucks turn into swells that seem reversed. See glass-textures."
+  }
+ ],
+ "notes": [
+  "A spectral smear and an EQ are independent. Decide the tone first, then the phase.",
+  "A linear-phase EQ is not the answer to phase shift on bass, since it rings before the note.",
+  "Any steep crossover or high-pass on a bass is also a small disperser, wanted or not.",
+  "Saturation behind a dispersed wave reacts more gently, since there is no single peak."
+ ],
+ "related": [
+  "bass-phase-and-click",
+  "rolling-psytrance-bass",
+  "wavetables",
+  "oscillator-phase",
+  "filter-squelch",
+  "bass-processing",
+  "glass-textures"
+ ],
+ "terms": [
+  "disperser",
+  "all-pass",
+  "phase rotation",
+  "smear",
+  "diffuser",
+  "chirp",
+  "transient shape",
+  "crossover phase"
+ ]
+}

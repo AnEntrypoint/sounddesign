@@ -1,0 +1,193 @@
+{
+ "slug": "granular-pitched-microsound",
+ "title": "Pitched microsound",
+ "section": "synthesis",
+ "summary": "One tiny sound repeated so fast that the repeats become a note. By changing the repeat rate you glide between a rhythm, a croak and a tone.",
+ "choose": "Take it for croaks, drips, buzzing rolls, risers that turn from rhythm into pitch, and to make a playable tone from any recording. For washes and stretched voices take granular. For a normal bass or lead an oscillator is easier to tune.",
+ "why": "Up to about 15 repeats a second the ear counts them, from about 30 on it hears a pitch equal to the rate: 100 repeats a second sound as 100 Hz. Between the two lies a rough zone that reads as croak or growl. The content of the grain sets the colour, the rate sets the note.",
+ "steps": [
+  "Pick one click: the first 2 to 10 ms of a kick, a wood scrape, a hat, one crackle.",
+  "Fix the play position on it. No scan, no random, one grain at a time.",
+  "Shape the grain: full at once, then a very fast decay, so each repeat is sharp.",
+  "Set the repeat period. It is 1000 / f in milliseconds: 7.6 ms for C3, 20 ms for a low croak, 60 ms for separate ticks.",
+  "Let the period follow the key at 100 %, so an octave lower halves the rate. Then set the root with a tuner.",
+  "Send a wheel or an envelope to the period, both ways, and set the normal pitch bend to 0.",
+  "Feed it into a resonant 24 dB band-pass that is played by another hand or a slow random value.",
+  "Pan each repeat a little with a smoothed random value.",
+  "Record a long performance on one held note, keep the best parts, then add a ping-pong delay outside."
+ ],
+ "settings": [
+  {
+   "name": "Repeat rate, croak zone",
+   "sweet": "15 to 60 a second",
+   "range": "5 to 300 a second",
+   "below": "separate ticks",
+   "above": "an ordinary buzz",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Grain length",
+   "sweet": "2 to 10 ms, never longer than the period",
+   "range": "0.5 to 40 ms",
+   "below": "thin tick",
+   "above": "repeats melt together",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Window",
+   "sweet": "full level at the start, falling fast",
+   "range": "any with a hard start",
+   "below": "soft window: no click, a hum",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Overlap",
+   "sweet": "1",
+   "range": "1 to 2",
+   "below": "no harm at this end",
+   "above": "comb colour",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Key tracking of the period",
+   "sweet": "100 %",
+   "range": "0 to 100 %",
+   "below": "same rate on all keys",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Wheel range on the rate",
+   "sweet": "1 to 2 octaves each way",
+   "range": "0.3 to 4 octaves",
+   "below": "stiff",
+   "above": "only extremes",
+   "moves": "up is faster",
+   "basis": "estimate"
+  },
+  {
+   "name": "Band-pass resonance",
+   "sweet": "60 to 85 %",
+   "range": "30 to 95 %",
+   "below": "dull",
+   "above": "whistle",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop shrink for a roll",
+   "sweet": "from 1/8 or 1/16 down to 5 to 20 ms",
+   "range": "down to 1 ms",
+   "below": "still a rhythm",
+   "above": "a tone",
+   "moves": "one macro over the last beat",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random pan rate",
+   "sweet": "2 to 6 Hz, smoothed",
+   "range": "0 to 1/16",
+   "below": "mono",
+   "above": "jumps",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A slow bend passes from ticks through a croak to a note without a jump.",
+  "In the pitched zone a tuner shows the played key.",
+  "With the filter closed nothing rumbles."
+ ],
+ "faults": [
+  {
+   "hear": "Click between repeats is dull",
+   "cause": "Window with a slow start",
+   "fix": "Skew the window to a hard start"
+  },
+  {
+   "hear": "Out of tune in the track",
+   "cause": "Length modulated, or root set wrong",
+   "fix": "Remove modulation, tune against the root of the track, then add it back"
+  },
+  {
+   "hear": "Falls apart on low keys",
+   "cause": "The period gets longer than 40 ms",
+   "fix": "Play higher, or use it as rhythm"
+  },
+  {
+   "hear": "Buzz without character",
+   "cause": "Grain contains only one part of a wave",
+   "fix": "Choose a clickier or rougher take"
+  },
+  {
+   "hear": "Clicks at the loop edge",
+   "cause": "Loop points off the zero crossing",
+   "fix": "Crossfade of 0.5 to 2 ms"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Loop as an oscillator",
+   "change": "In a plain sampler loop one click only, start offset on the same click, loop length tuned to the key. An envelope that lengthens the loop after a while makes a held note open out."
+  },
+  {
+   "name": "Rhythm into tone",
+   "change": "Speed up a one-beat loop of kick and three bass notes until the beats fuse and the tone goes on rising. Attack 0, release so short that the ends don't overlap. Chorus depth and mix rise with it. A build-up."
+  },
+  {
+   "name": "Tone into rhythm",
+   "change": "Bend a detuned stack down by six octaves: its beating slows to clicks. Render, stretch to the grid, put drums on the hits."
+  },
+  {
+   "name": "Braking roll",
+   "change": "One long envelope on loop length, cutoff and level. A bongo goes from buzz to separate hits that slow down. Let the last one fall on the off-beat eighth."
+  },
+  {
+   "name": "Shrinking foil",
+   "change": "Raise the pitch of a crackle recording and shorten its loop with the same control: it begins to stutter and buzz. Backwards it is a downlifter."
+  },
+  {
+   "name": "Stuttering slices",
+   "change": "Each slice of a break loops from its own start, the loop end moves toward zero with one macro. Every hit stutters, faster and up to a buzz."
+  },
+  {
+   "name": "Without a controller",
+   "change": "Slow randoms on rate and cutoff, each with its own source, instead of the two wheels."
+  },
+  {
+   "name": "Low saw instead of a click",
+   "change": "A saw four octaves down is a click train too. The sample version has no low end to clean up and offers other clicks. See croak-lead."
+  }
+ ],
+ "notes": [
+  "The same recording gives two families: a very short loop is a synth, a longer one with a moving start is a texture.",
+  "A kick's transient is a good grain, since it holds everything from the lows to the air in a few milliseconds.",
+  "Cut a recording at a zero crossing, denoise it, and normalise before you make loops of milliseconds. Every flaw repeats a hundred times a second."
+ ],
+ "related": [
+  "croak-lead",
+  "granular",
+  "band-pass-ringing",
+  "filter-squelch",
+  "risers",
+  "drum-rolls-and-fills",
+  "comb-filters"
+ ],
+ "terms": [
+  "click train",
+  "impulse train",
+  "grain rate",
+  "loop length",
+  "stutter",
+  "buzz",
+  "hertz",
+  "varispeed",
+  "microloop"
+ ]
+}

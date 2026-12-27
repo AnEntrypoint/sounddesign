@@ -1,0 +1,187 @@
+{
+ "slug": "animal-and-nature-sounds",
+ "title": "Animal and nature sounds",
+ "section": "fx",
+ "summary": "Frogs, birds, water, wind, insects and foil, recorded or imitated. In psychedelic music they are the living part of the scene.",
+ "choose": "Choose it for intros, breaks and as small answers in the groove. In a full drop one croak or drop works, a bird bed only clouds the hats. For recorded beds without animals see atmosphere-from-a-recording.",
+ "why": "Animals make sound with one small vibrating part and one moving cavity. That is a source with a movable pitch and a filter with one or two peaks. Water drops are air bubbles whose pitch rises. Wind is noise through a wandering band. If you copy the movement and not the exact tone, the ear completes the rest.",
+ "steps": [
+  "Decide what moves in the real thing: throat, bubble, wing, wind around an edge.",
+  "Pick the source: clicks for frogs, sine for birds and drops, noise for wind and sea, a crackle recording for fire and foil.",
+  "Give it one or two band-passes with Q 4 to 12 as the body and move them with the pitch.",
+  "Croak: 15 to 45 clicks a second, each through a band-pass at 400 Hz to 1.2 kHz, rate falling slightly over 200 to 500 ms.",
+  "Drop: sine curving upward by an octave within 40 to 120 ms, fade 60 ms, other speed for each drop.",
+  "Bird: sine at 2 to 6 kHz with two or three quick drawn pitch bends of 3 to 9 semitones, 60 to 200 ms each.",
+  "Wind: noise, band-pass at 300 Hz to 1 kHz, Q 2 to 5, cutoff and level moved by one slow random at 0.1 to 0.4 Hz.",
+  "Repeat each with new random values and uneven pauses. Two equal calls give it away.",
+  "Place them in one outdoor space: short, dull reverb or a few faint echoes."
+ ],
+ "settings": [
+  {
+   "name": "Croak click rate",
+   "sweet": "15 to 45 Hz",
+   "range": "8 to 90 Hz",
+   "below": "separate knocks",
+   "above": "a buzzing note",
+   "moves": "slower for large animals",
+   "basis": "estimate"
+  },
+  {
+   "name": "Croak body",
+   "sweet": "400 Hz to 1.2 kHz",
+   "range": "250 Hz to 2.5 kHz",
+   "below": "a bump",
+   "above": "an insect",
+   "moves": "smaller animal, higher",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop length for a playable croak",
+   "sweet": "one click period, 2 to 20 ms",
+   "range": "1 to 120 ms",
+   "below": "buzz with no voice",
+   "above": "falls apart into single croaks",
+   "moves": "pitch is 1 over the loop length",
+   "basis": "several"
+  },
+  {
+   "name": "Drop, pitch rise",
+   "sweet": "10 to 24 semitones in 40 to 120 ms",
+   "range": "5 to 36 semitones",
+   "below": "a pluck",
+   "above": "a zap",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drops on an eighth grid",
+   "sweet": "40 to 50 % of the steps",
+   "range": "20 to 70 %",
+   "below": "a leak",
+   "above": "a sequence",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Wind cutoff",
+   "sweet": "300 Hz to 1 kHz",
+   "range": "150 Hz to 3 kHz",
+   "below": "rumble",
+   "above": "hiss",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bird bed level",
+   "sweet": "-30 to -24 dB under the mix",
+   "range": "-40 to -15 dB",
+   "below": "unheard",
+   "above": "masks the hats",
+   "moves": "louder in a break",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bed ducking",
+   "sweet": "3 to 6 dB, in quarters",
+   "range": "0 to 12 dB",
+   "below": "a flat carpet",
+   "above": "pumps like an effect",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You see an animal or a place, not a synth.",
+  "No call is repeated exactly.",
+  "The bed moves with the groove and disappears when the drop needs the room."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like a toy",
+   "cause": "Same call each time",
+   "fix": "Random pitch of 1 to 2 semitones, length 20 %, pauses uneven"
+  },
+  {
+   "hear": "Croak sounds like a motor",
+   "cause": "Click rate constant",
+   "fix": "Let it fall by 10 to 20 % and vary per call"
+  },
+  {
+   "hear": "Nature bed fights the hats",
+   "cause": "Insects and birds sit at 4 to 10 kHz",
+   "fix": "Dip that band or use the bed only in breaks"
+  },
+  {
+   "hear": "Rumble in the field recording",
+   "cause": "Wind and traffic",
+   "fix": "Low cut at 150 to 250 Hz"
+  },
+  {
+   "hear": "Croak out of key",
+   "cause": "Loop tuned alone but not against the track, or random on its length",
+   "fix": "Remove random on the length, tune again in the track"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Playable frog",
+   "change": "A scraped wooden frog or any rasp. Loop one single click, start point lined up with it, loop length following the keys at 100 %, tuned with a tuner. Held notes slowly lengthen the loop and open into separate croaks. Glide on. See croak-lead."
+  },
+  {
+   "name": "Rough filter on a rough source",
+   "change": "The same through a driven, non-linear filter, cutoff set by hand to where it locks in with the track. One control moves phase and speed of its LFO together."
+  },
+  {
+   "name": "Frog cloud",
+   "change": "Longer loop, random start, random length, loop cross-fade, several voices in a minor seventh chord."
+  },
+  {
+   "name": "Croak from a synth",
+   "change": "A saw several octaves down with its lowest 20 harmonics removed, through a 24 dB band-pass. The clicks croak and leave no rumble."
+  },
+  {
+   "name": "Jungle that breathes",
+   "change": "Own field recording of birds: EQ, tempo-locked ducking, then reverb. Even the background takes part in the rhythm."
+  },
+  {
+   "name": "Tube and foil",
+   "change": "Blowing through a cardboard tube an octave down is a didgeridoo, high keys a pan flute. Crackling foil with rising pitch and a shrinking loop is a riser."
+  },
+  {
+   "name": "Drops as a lead",
+   "change": "Sine drops on one note, random speed of the rise, eighths with gaps, distortion, filtered reverb."
+  },
+  {
+   "name": "Rain stick as a sign",
+   "change": "A nature sound that always closes a section. See transitions."
+  }
+ ],
+ "notes": [
+  "Two recordings of one object differ in character, clicky or warm. Choose by that and keep the other as a spare.",
+  "To record a found sound: cut on zero crossings, end on a fade, remove rumble before you print, steady the pitch only partly.",
+  "An octave down is often enough to change what an object seems to be."
+ ],
+ "related": [
+  "croak-lead",
+  "atmosphere-from-a-recording",
+  "drone",
+  "zaps",
+  "bowed-and-blown-tones",
+  "one-sample-many-sounds",
+  "reverb-choices"
+ ],
+ "terms": [
+  "frog",
+  "bird",
+  "water drop",
+  "drip",
+  "wind",
+  "insects",
+  "jungle",
+  "forest",
+  "rain",
+  "croak",
+  "field recording",
+  "foil"
+ ]
+}

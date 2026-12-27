@@ -1,0 +1,210 @@
+{
+ "slug": "techno-structure",
+ "title": "Techno structure",
+ "section": "music",
+ "summary": "Few sounds, long arcs, one engine. The kick and what happens between its hits carry the track, and changes are felt before they are noticed.",
+ "choose": "Choose it from 120 to 145 BPM when hypnosis matters more than melody. For bright, busy grooves take psytrance-grid. For slow and organic pieces take psydub-structure.",
+ "why": "When little changes, the ear becomes sensitive to small moves: a decay 20 ms longer, a filter opened slightly further. So one slow control can carry 32 bars. The low end is one instrument: kick, tail and sub take turns so closely that they are heard as one.",
+ "steps": [
+  "Make the kick, tuned and short, its tail over after about one sixteenth.",
+  "Write the sub groove: the root under the tail for the first two sixteenths, then free notes between the kicks.",
+  "Set the room: a wet copy of the kick placed on the offbeat, see techno-kick-and-rumble.",
+  "Write the mid voice on the accents of the sub line, with its lows cut.",
+  "Hats from noise on constant sixteenths. Move their decay, not their level.",
+  "Choose two or three slow controls: decay, cutoff, send. Give each its own length, 8, 16 and 32 bars.",
+  "Record live passes with your hands on these controls over the running loop.",
+  "Arrange by muting: add or remove one element each 8 or 16 bars.",
+  "Place one break where the kick leaves for 8 to 16 bars, and keep the room or a drone in it."
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "126 to 138 BPM",
+   "range": "118 to 150 BPM",
+   "below": "house",
+   "above": "hard styles",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Elements at once",
+   "sweet": "5 to 7",
+   "range": "3 to 10",
+   "below": "bare",
+   "above": "crowded",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change of one element",
+   "sweet": "every 8 to 16 bars",
+   "range": "4 to 32 bars",
+   "below": "restless",
+   "above": "static",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick tail ends",
+   "sweet": "at the first sixteenth",
+   "range": "0.7 to 2 sixteenths",
+   "below": "no body",
+   "above": "covers the sub",
+   "moves": "the sub takes over in phase",
+   "basis": "once"
+  },
+  {
+   "name": "Wet kick copy",
+   "sweet": "2/16 after the kick",
+   "range": "1/16 to 3/16",
+   "below": "joins the kick",
+   "above": "joins the next one",
+   "moves": "tune in ms against the open hat",
+   "basis": "once"
+  },
+  {
+   "name": "Bar-long filter ramp on a bass",
+   "sweet": "one bar, not restarted by notes",
+   "range": "1/2 to 4 bars",
+   "below": "a wobble",
+   "above": "unnoticed",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Slow control",
+   "sweet": "20 to 50 % of its travel in 16 bars",
+   "range": "5 to 100 %",
+   "below": "unnoticed",
+   "above": "a build",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lateness of offbeat hats",
+   "sweet": "10 to 15 ms",
+   "range": "0 to 25 ms",
+   "below": "stiff",
+   "above": "limps",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tension note in the sub",
+   "sweet": "+1 semitone",
+   "range": "+1 to +3",
+   "below": "static",
+   "above": "melody",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Repeated lead note",
+   "sweet": "root and octave",
+   "range": "1 to 3 notes",
+   "below": "the sound must move a lot",
+   "above": "turns into melodic techno",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You could mix it out at any 16 bars.",
+  "With closed eyes you can't say when an element came in.",
+  "Kick and sub look like one endless wave on a scope."
+ ],
+ "faults": [
+  {
+   "hear": "Boring",
+   "cause": "No slow movement",
+   "fix": "One control per 16 bars, hand recorded"
+  },
+  {
+   "hear": "Busy",
+   "cause": "Too many riffs",
+   "fix": "Keep one, turn the others into noise or percussion"
+  },
+  {
+   "hear": "Kick loses weight when the bass enters",
+   "cause": "Both sound at once",
+   "fix": "Duck, move the phase by the kick's pitch curve, take the sub off the kick"
+  },
+  {
+   "hear": "Whoosh is late or early",
+   "cause": "Synced time only",
+   "fix": "Switch the delay to ms and tune with the open hat"
+  },
+  {
+   "hear": "Acid part fills the lows",
+   "cause": "Its own bass",
+   "fix": "Low cut at 120 Hz, sub below it"
+  },
+  {
+   "hear": "Slow ramp never heard",
+   "cause": "Each note restarts it",
+   "fix": "Free running, retrigger off"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One synth, one track",
+   "change": "All drums and tones from one instrument with a self-ringing filter: kick, tuned percussion, hats, stabs. Print each, pick the best hits. Good for ideas. For very precise modern styles use dedicated kick tools."
+  },
+  {
+   "name": "Melodic techno",
+   "change": "A row of simple notes in octaves, repeated. One wheel raises detune and cutoff together. Record many passes, keep the best chops. See lead-layering."
+  },
+  {
+   "name": "Growl accents",
+   "change": "One long note with an automated harmonic, cut to its best moments. See techno-growl-lead."
+  },
+  {
+   "name": "Minimal, Brazilian type bass",
+   "change": "Four layers held in their bands by fixed filters, one envelope and one bar-long falling ramp on all filters: the bass closes through the bar. Root and flat second. See bass-sub-and-harmonics."
+  },
+  {
+   "name": "Speed garage",
+   "change": "Whomping bass with accent on the second beat, alternating octaves, a high-pass wobble in fills."
+  },
+  {
+   "name": "Industrial",
+   "change": "Snare and hits from construction sounds, room from the same material."
+  },
+  {
+   "name": "Percussion from one gate",
+   "change": "Noise and a synth share one three-lane gate and can be faded into each other live."
+  },
+  {
+   "name": "Warehouse by layers",
+   "change": "The same kick printed again with other rooms as a second sample over the dry one."
+  },
+  {
+   "name": "Call for two",
+   "change": "Kick and bass hold, a voice and a stab answer each other once in 4 bars."
+  }
+ ],
+ "notes": [
+  "Groove is fixed, colour moves. Don't modulate the swing.",
+  "Judge the kick length with the sub: the kick alone always seems too short.",
+  "Write the sub groove first. The mid voice follows its accents.",
+  "A slow open hat or a closed hat that becomes open is a full section change here."
+ ],
+ "related": [
+  "techno-kick-and-rumble",
+  "hi-hats-and-noise",
+  "acid-bass",
+  "techno-growl-lead",
+  "polyrhythm-and-swing",
+  "tension-and-release",
+  "live-performance"
+ ],
+ "terms": [
+  "minimal",
+  "warehouse",
+  "hypnotic",
+  "club track",
+  "loop techno",
+  "arrangement",
+  "tech house"
+ ]
+}

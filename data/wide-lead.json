@@ -1,0 +1,182 @@
+{
+ "slug": "wide-lead",
+ "title": "Wide lead by split harmonics",
+ "section": "leads",
+ "summary": "The same wave twice: odd harmonics on one side, even harmonics on the other. It fills the whole width without chorus or detune, and the mono sum is exactly the original wave.",
+ "choose": "Choose it for leads, stabs and mid basses that must be very wide and still survive a mono system. If you want a warm, moving width take unison-and-detune. If the track already has two wide parts, keep the lead narrow, see stereo-width. Pure sines and very dark sounds have nothing to split.",
+ "why": "Width is a difference between the ears. Usually it comes from delays or detune, and these cancel in mono. Here each overtone lives on one side only, so nothing can cancel. The left ear gets a hollow square-like tone, the right one a tone that seems an octave higher, and the brain joins them.",
+ "steps": [
+  "Take two oscillators with the same wave, same pitch, same position. Phase randomness 0 on both, no detune.",
+  "In the first keep only the odd harmonics. In the second only the even ones. Many synths have a warp for it, otherwise edit the wave.",
+  "Set both to about -10 dB and compare with the single original. The sum should sound the same.",
+  "Take harmonic 1 out of the odd copy if the sound goes below 200 Hz. Put it back as a plain sine in the middle.",
+  "Pan the first left and the second right, both on one control: 0 is mono, 10 % is subtle, 50 to 100 % full.",
+  "Whatever moves the wave position or warp must move both copies alike.",
+  "Filter, envelope and drive: one filter for both, the same settings on each side. Drive each side alone, not the sum.",
+  "Check in mono: level and tone must stay."
+ ],
+ "settings": [
+  {
+   "name": "Pan of each half",
+   "sweet": "30 to 70 %",
+   "range": "0 to 100 %",
+   "below": "mono",
+   "above": "the two ears hear two instruments on headphones",
+   "moves": "full for effects and for the drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of each half",
+   "sweet": "-10 dB, then by ear",
+   "range": "-14 to -6 dB",
+   "below": "weaker than the single wave",
+   "above": "too loud against the single wave",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Phase randomness",
+   "sweet": "0 %",
+   "range": "0 %",
+   "below": "no harm at this end",
+   "above": "comb filtering, mono changes",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Detune between the halves",
+   "sweet": "0 cents",
+   "range": "0 to 3 cents",
+   "below": "no harm at this end",
+   "above": "slow change of colour, mono no longer exact",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Fundamental",
+   "sweet": "in the middle as a sine",
+   "range": "up to 120 to 200 Hz in the middle",
+   "below": "no harm at this end",
+   "above": "bass on one side only",
+   "moves": "harmonic 1 is odd and would sit on one side",
+   "basis": "once"
+  },
+  {
+   "name": "Harmonics in the wave",
+   "sweet": "more than 12 strong ones",
+   "range": "6 and more",
+   "below": "one side is empty",
+   "above": "no harm at this end",
+   "moves": "FM-like and growling waves split best",
+   "basis": "estimate"
+  },
+  {
+   "name": "Width by section",
+   "sweet": "20 to 40 % verse, 70 to 100 % drop",
+   "range": "0 to 100 %",
+   "below": "no lift into the drop",
+   "above": "nothing left to open",
+   "moves": "automate slowly or on the bar line",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mono loss",
+   "sweet": "under 1 dB",
+   "range": "under 3 dB",
+   "below": "no harm at this end",
+   "above": "phase is not aligned",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The mono switch makes it narrow and nothing else.",
+  "Muting one side leaves a hollow or a higher tone, not the same tone.",
+  "The low end stays in the middle when you turn the width up."
+ ],
+ "faults": [
+  {
+   "hear": "Leans to one side",
+   "cause": "The two halves have different loudness, the odd one is usually stronger",
+   "fix": "Trim by ear, about 1 to 3 dB"
+  },
+  {
+   "hear": "Bass on the left",
+   "cause": "Harmonic 1 in the odd half",
+   "fix": "Remove it, sine in the middle"
+  },
+  {
+   "hear": "Mono changes the tone",
+   "cause": "Random phase, or different settings on each side",
+   "fix": "Phase randomness 0, link all controls"
+  },
+  {
+   "hear": "Width disappears after distortion",
+   "cause": "The drive makes all harmonics on both sides, or both sides go through one mono drive",
+   "fix": "Less drive, stereo drive, or split after it"
+  },
+  {
+   "hear": "Sounds like two instruments",
+   "cause": "Full width on headphones with few harmonics",
+   "fix": "Pan 50 %, or a richer wave"
+  },
+  {
+   "hear": "Smeared",
+   "cause": "Chorus or unison added on top",
+   "fix": "Leave one of the two out"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Drawn FM look-alike",
+   "change": "A single cycle with one large triangle followed by a row of small ones, split into odd and even. It has the taste of classic FM and spreads very far."
+  },
+  {
+   "name": "FM table",
+   "change": "Split an FM-like wavetable and move its position in both halves together. Clean, wide stabs and leads."
+  },
+  {
+   "name": "Two tables",
+   "change": "Odd harmonics of one wave and even harmonics of another. They melt into a new tone. Run through pairs until one fits, then sweep a rough band-pass or high-pass filter over it."
+  },
+  {
+   "name": "Wide growl bass",
+   "change": "Growling table split left and right, fundamental removed from ALL frames, mono sine sub, distortion. See growl-bass."
+  },
+  {
+   "name": "Wide top on an old bass",
+   "change": "Copy the wave of a finished psytrance bass into both halves, remove harmonic 1, put a mono sine under it. Width at 10 to 25 %."
+  },
+  {
+   "name": "Swapping sides",
+   "change": "Let the width control go from -50 to +50: the halves trade places. Slow, or as steps."
+  },
+  {
+   "name": "Folding at the end",
+   "change": "A stereo control behind it that folds the sides inward does the same as the pan control and can be automated."
+  }
+ ],
+ "notes": [
+  "Panning two equal copies left and right gives mono, only louder.",
+  "It works best on complicated waves. On a plain saw it is audible but modest.",
+  "Delay and reverb behind it can be narrower than usual, since the source is already wide."
+ ],
+ "related": [
+  "stereo-width",
+  "unison-and-detune",
+  "unison-supersaw-lead",
+  "wavetables",
+  "lead-layering",
+  "growl-bass",
+  "oscillator-phase"
+ ],
+ "terms": [
+  "stereo lead",
+  "odd even",
+  "odd and even harmonics",
+  "mono compatible",
+  "super wide",
+  "split harmonics",
+  "width"
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "slug": "hard-sync",
+ "title": "Hard sync",
+ "section": "synthesis",
+ "summary": "One oscillator restarts another at every cycle. The pitch stays with the first, and the second one's pitch turns into a sharp, moving tone colour.",
+ "choose": "Take it for tearing leads, bright plucks and stabs that need presence on small speakers. The finished lead is on sync-lead. For a smoother vocal colour take formants-and-vowels, for glassy or metallic take fm-basics. It is too edgy for pads and too thin alone for basses.",
+ "why": "The second wave is cut off in the middle of its cycle and begins again, so the result repeats exactly at the rate of the first one. The cut makes a corner, and the corner carries many overtones. A strong region forms around the second oscillator's own frequency and moves with it like a formant.",
+ "steps": [
+  "Take two oscillators. Listen only to the second one, the slave, and switch on sync to the first.",
+  "Tune the slave 7 to 12 semitones above the master. Below the master sync does little.",
+  "Move the slave's pitch with an envelope: 12 to 24 semitones, falling in 200 to 500 ms, or rising slowly.",
+  "Mix in 20 to 40 % of the clean master for body.",
+  "Low-pass at 5 to 8 kHz. The corner is bright enough without the last octave.",
+  "Let velocity scale the depth of the sweep.",
+  "Check the highest note. If tones move against the note, lower the sweep there."
+ ],
+ "settings": [
+  {
+   "name": "Slave at rest, above the master",
+   "sweet": "7 to 12 semitones",
+   "range": "0 to 36 semitones",
+   "below": "almost a plain wave",
+   "above": "thin and shrill",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sweep depth",
+   "sweet": "12 to 24 semitones",
+   "range": "3 to 48 semitones",
+   "below": "a tint",
+   "above": "siren",
+   "moves": "less at high notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sweep time, lead",
+   "sweet": "200 to 500 ms",
+   "range": "40 ms to 4 s",
+   "below": "a click",
+   "above": "the note becomes a riser",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sweep time, pluck or stab",
+   "sweet": "60 to 150 ms",
+   "range": "20 to 300 ms",
+   "below": "tick",
+   "above": "lead",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Upper limit of the slave",
+   "sweet": "below 6 kHz",
+   "range": "up to 0.4 of the sample rate",
+   "below": "no harm at this end",
+   "above": "tones that move against the note",
+   "moves": "needs a band-limited corner",
+   "basis": "ours"
+  },
+  {
+   "name": "Clean master in the mix",
+   "sweet": "20 to 40 %",
+   "range": "0 to 70 %",
+   "below": "nasal and thin",
+   "above": "the effect hides",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slave wave",
+   "sweet": "saw",
+   "range": "sine to pulse",
+   "below": "sine is soft and vocal",
+   "above": "pulse is hollow and hard",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rest position by scale steps",
+   "sweet": "7, 12, 19, 24 semitones",
+   "range": "any",
+   "below": "no harm at this end",
+   "above": "random colours",
+   "moves": "each is another strong overtone",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The note is clear although the colour runs through more than an octave.",
+  "In a slow sweep you hear single overtones pass by like a row of notes.",
+  "No whistle in the top octave of the keyboard."
+ ],
+ "faults": [
+  {
+   "hear": "The pitch seems to jump",
+   "cause": "The slave is louder at one overtone than the master note",
+   "fix": "Add clean master, narrow the sweep"
+  },
+  {
+   "hear": "Digital dirt on high notes",
+   "cause": "Corner without band limiting",
+   "fix": "Oversample, or limit the slave to 6 kHz"
+  },
+  {
+   "hear": "Hiss at the top",
+   "cause": "Slave far above the master with a saw",
+   "fix": "Low-pass at 5 to 8 kHz, or a softer slave wave"
+  },
+  {
+   "hear": "No effect",
+   "cause": "Slave tuned below or equal to the master",
+   "fix": "Raise it by 7 semitones or more"
+  },
+  {
+   "hear": "Tiring in a loop",
+   "cause": "The same sweep on every note",
+   "fix": "Velocity or a small random value on depth and time"
+  }
+ ],
+ "variants": [
+  {
+   "name": "FM kept in place by sync",
+   "change": "Oscillator 2 drives the linear FM input of oscillator 1 by some amount, and a square of oscillator 2 also restarts oscillator 1. Each cycle begins with the modulator, so the drifting, out-of-tune side of analog-style FM is gone. Little FM is a normal lead, much is a grind."
+  },
+  {
+   "name": "Soft sync",
+   "change": "The slave turns round instead of restarting, or only restarts when it is nearly ready. Hollower, less bright."
+  },
+  {
+   "name": "Sync with a window",
+   "change": "Fade the slave to zero before each restart. The corner is gone and the tone sings like a formant, clean up to high notes."
+  },
+  {
+   "name": "Slow opening",
+   "change": "A ramp of 2 to 8 bars on the slave's pitch: a riser that never leaves the key."
+  },
+  {
+   "name": "Stepped",
+   "change": "Put the slave on 7, 12, 19 and 24 semitones, one per step. The overtones play a second line."
+  },
+  {
+   "name": "Sync as a front",
+   "change": "Only the first 30 to 80 ms move, then the slave stands on an octave. A hard attack for a saw stab."
+  },
+  {
+   "name": "Growl layer",
+   "change": "Sync a mid layer above a mono sub, drive it lightly, low-pass it at 2 to 3 kHz and move the slave in rhythm."
+  }
+ ],
+ "notes": [
+  "Unlike FM, sync can't get out of tune by its ratio: any slave pitch gives a harmonic tone.",
+  "Detuned stacks should sync each voice to its own master, or the voices stop beating.",
+  "A drive behind sync mostly adds hiss. In front of a drive a low-pass is worth more.",
+  "Most numbers here are estimates. Treat them as a start."
+ ],
+ "related": [
+  "sync-lead",
+  "phase-distortion-and-warps",
+  "formants-and-vowels",
+  "fm-basics",
+  "wavetables"
+ ],
+ "terms": [
+  "oscillator sync",
+  "slave",
+  "master",
+  "tearing",
+  "reset",
+  "formant sweep",
+  "soft sync"
+ ]
+}

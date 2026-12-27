@@ -1,0 +1,192 @@
+{
+ "slug": "crushed-formant-squelch",
+ "title": "Crushed formant squelch",
+ "section": "leads",
+ "summary": "A sweeping squelch through a sample-rate or bit reducer. The mirrored tones move against the sweep like the resonances of a mouth, so it seems to talk.",
+ "choose": "Choose it for digital, cheeky comments and for a second colour beside an analog squelch. For an actual vowel take formants-and-vowels. On chords or on long reverb tails it only makes noise. If the track is warm and organic, mix it in low or leave it out.",
+ "why": "Everything above half of the new sample rate folds back down. As the source rises, its folded copies fall, and the crossing lines look on a spectrum like two formants gliding. Less resolution in level adds a noise that breathes with the sound.",
+ "steps": [
+  "Start from a short dry squelch: saw, resonant filter, drawn one-shot curve of 200 to 600 ms on pitch (12 to 36 semitones) and on cutoff (2 to 4 octaves).",
+  "Turn off its delay and reverb.",
+  "Put a low-pass in front of the reducer and tie it to the rate: both on one macro, cutoff near half of the sample rate.",
+  "Set the rate to 5 to 10 kHz and sweep the source. Look for the place where it speaks.",
+  "Let the resonance of the front low-pass get smaller toward one end of the macro, or that end whistles.",
+  "Turn output smoothing up if it tears, down if it should spit.",
+  "Behind it: low-pass at 6 to 10 kHz, slight drive.",
+  "Mix 40 to 100 %. Then delay, then reverb.",
+  "Record several passes with another curve or rate and keep the ones that sound like words."
+ ],
+ "settings": [
+  {
+   "name": "Sample rate",
+   "sweet": "5 to 10 kHz",
+   "range": "2 to 18 kHz",
+   "below": "a doorbell",
+   "above": "no effect",
+   "moves": "moves with the source's brightness",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bits, squelchy version",
+   "sweet": "3 to 6",
+   "range": "1 to 10",
+   "below": "only noise",
+   "above": "clean",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Source curve",
+   "sweet": "200 to 600 ms",
+   "range": "80 ms to 2 s",
+   "below": "a tick",
+   "above": "a slow filter",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Front low-pass",
+   "sweet": "near half of the sample rate",
+   "range": "a quarter to the full rate",
+   "below": "dark",
+   "above": "harsh folding",
+   "moves": "tied to the rate",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance in front",
+   "sweet": "20 to 50 %, less toward one end",
+   "range": "0 to 70 %",
+   "below": "plain",
+   "above": "whistle",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix",
+   "sweet": "40 to 100 %",
+   "range": "15 to 100 %",
+   "below": "a hint",
+   "above": "no harm if the source is dry",
+   "moves": "under a voice 15 to 25 %",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonant high-pass behind a bit reducer",
+   "sweet": "400 Hz to 3 kHz, moved at 0.1 to 0.5 Hz, resonance 30 to 60 %",
+   "range": "200 Hz to 6 kHz",
+   "below": "dirt only",
+   "above": "thin whistle",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass behind it",
+   "sweet": "6 to 10 kHz",
+   "range": "3 to 14 kHz",
+   "below": "dull",
+   "above": "sandy",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Transition by crush",
+   "sweet": "about 4 beats",
+   "range": "2 beats to 4 bars",
+   "below": "a cut",
+   "above": "tiring",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You could write down what it says as syllables.",
+  "The note or root is still felt.",
+  "Its echoes are as clear as the sound."
+ ],
+ "faults": [
+  {
+   "hear": "Constant sand",
+   "cause": "Reverb or delay in front of the reducer",
+   "fix": "Move them behind it"
+  },
+  {
+   "hear": "Harsh tearing",
+   "cause": "Too much above half the rate",
+   "fix": "Close the front low-pass with the rate, smoothing up"
+  },
+  {
+   "hear": "No speech, only a bell",
+   "cause": "The source stands still",
+   "fix": "More movement in pitch and cutoff"
+  },
+  {
+   "hear": "Steps when the rate is swept",
+   "cause": "Coarse control of the reducer",
+   "fix": "A tool with finer steps, or render several fixed rates"
+  },
+  {
+   "hear": "Out of tune",
+   "cause": "Folded tones on their own pitches",
+   "fix": "Tie the rate to 16 or 32 times the note"
+  },
+  {
+   "hear": "Thin",
+   "cause": "Bits lowered alone",
+   "fix": "Clean low layer under it, or use the rate instead"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bit squelch",
+   "change": "Any lead or sequence through few bits, then a resonant high-pass that is moved slowly. The coarse steps leave something thin and wet, and the filter travels through it. Smoothing before the reducer calms it, dither after it adds noise."
+  },
+  {
+   "name": "Rate filter on a lead",
+   "change": "Low-pass and sample rate on one macro as a replacement for a normal filter sweep. The cutoff may go quite low, so the highs are caught inside."
+  },
+  {
+   "name": "Hand-over between two leads",
+   "change": "Both leads have the same chain. The first closes over about four beats, the second comes in fully closed and opens. At the bottom all sounds have the same bell-like tone, so nobody hears where one ends."
+  },
+  {
+   "name": "Dirty break filter",
+   "change": "Kick and bass group through crusher and filter: one macro for the mix from 0 to 100 %, one for cutoff and rate. For intros and breaks in place of a clean filter."
+  },
+  {
+   "name": "Robot voice",
+   "change": "Saw through a formant filter with glide, slight drive, rate reduction low in the mix. Reads as computer speech."
+  },
+  {
+   "name": "Flanger first",
+   "change": "A flanger in front of the reducer: its notches turn into chatter."
+  },
+  {
+   "name": "Short vowel ticks",
+   "change": "Resonance swell of 6 to 10 ms and two mouth peaks: tiny consonants. In our own set these worked at 1/16."
+  }
+ ],
+ "notes": [
+  "Fewer bits: noisy, thin, less range between loud and soft. Lower rate: bell-like, inharmonic, moves when the rate moves. For sweeps take the rate, for grit the bits.",
+  "A dry, simple source gives clear words. A rich one gives gravel.",
+  "Reducers differ. Try two before you judge the idea."
+ ],
+ "related": [
+  "bit-and-rate-reduction",
+  "filter-squelch",
+  "formants-and-vowels",
+  "transitions",
+  "robotic-lead",
+  "zaps"
+ ],
+ "terms": [
+  "bitcrush",
+  "downsample",
+  "talking squelch",
+  "digital mouth",
+  "aliasing",
+  "lo-fi squelch",
+  "8 bit",
+  "decimator"
+ ]
+}

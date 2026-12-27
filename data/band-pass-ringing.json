@@ -1,0 +1,193 @@
+{
+ "slug": "band-pass-ringing",
+ "title": "Ringing band-pass",
+ "section": "synthesis",
+ "summary": "A narrow band-pass that is struck by clicks, noise or a very low wave and answers with a short tone at its own cutoff. The source gives the time, the filter gives the pitch and colour.",
+ "choose": "Take it for blips, pings, wet ticks, croaks and squelches whose pitch is played by the cutoff. When the tone must stay exactly in tune over the keyboard take comb-filters or modal-resonators. For one moving vowel over a held note take a normal resonant filter.",
+ "why": "A click contains all frequencies at once. The filter keeps one and lets it die away in about 2.2 x Q / frequency seconds. If the clicks come slower than about 20 a second you hear drops, faster than that you hear a note with a mouth.",
+ "steps": [
+  "Choose the striker: a saw tuned 3 to 4 octaves down, one click repeated, noise with a short envelope, or a gated wave.",
+  "Take the low harmonics out of it, so that a closed filter means silence and not rumble.",
+  "Set a 24 dB band-pass and raise resonance until each click pings.",
+  "Move the cutoff: by hand, by one random value per step, or by a drawn curve.",
+  "Give pitch of the striker and cutoff separate sources. If both move together the ear learns the pattern at once.",
+  "Add a little drive in or after the filter.",
+  "Compress to lift the short tones. Then cut the lows.",
+  "Render several minutes without delay and reverb, cut out the good drops, then add the delay."
+ ],
+ "settings": [
+  {
+   "name": "Slope",
+   "sweet": "24 dB per octave",
+   "range": "12 to 48 dB per octave",
+   "below": "rest of the source leaks",
+   "above": "thin",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Resonance",
+   "sweet": "70 to 90 % of the way to ringing by itself, Q 15 to 60",
+   "range": "Q 6 to 200",
+   "below": "click without tone",
+   "above": "whistle that never stops",
+   "moves": "lower Q for fast steps",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cutoff range",
+   "sweet": "300 Hz to 4 kHz",
+   "range": "150 Hz to 8 kHz",
+   "below": "mud",
+   "above": "needles",
+   "moves": "start from about the middle",
+   "basis": "estimate"
+  },
+  {
+   "name": "Very low saw as striker",
+   "sweet": "36 to 48 semitones below the keyboard note",
+   "range": "24 to 60 semitones",
+   "below": "an ordinary bass note",
+   "above": "single ticks far apart",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Rate of clicks",
+   "sweet": "8 to 80 a second",
+   "range": "1 to 300 a second",
+   "below": "drops",
+   "above": "a pitched buzz",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random step on the striker's pitch",
+   "sweet": "1/16, about half depth",
+   "range": "1/32 to 1/8, 20 to 100 %",
+   "below": "static",
+   "above": "noise of events",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Random step on the cutoff",
+   "sweet": "1/4, about three quarters of the travel",
+   "range": "1/16 to 1/2, 30 to 100 %",
+   "below": "one colour",
+   "above": "shrill and dull by turns",
+   "moves": "its own source, not the one for pitch",
+   "basis": "once"
+  },
+  {
+   "name": "Harmonics removed at the bottom",
+   "sweet": "all below about number 20",
+   "range": "number 10 to 40",
+   "below": "rumble at closed cutoff",
+   "above": "thin at open cutoff",
+   "moves": "for saws three or more octaves down",
+   "basis": "once"
+  },
+  {
+   "name": "Share of silent steps",
+   "sweet": "70 % at 1/16, 50 to 60 % at 1/8",
+   "range": "30 to 85 %",
+   "below": "a stream",
+   "above": "a few lonely ticks",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "With the filter closed there is silence.",
+  "Each step has its own size and place, yet all belong to one animal.",
+  "The dry version already grooves without delay."
+ ],
+ "faults": [
+  {
+   "hear": "Low rumble under the drops",
+   "cause": "The striker still has its first harmonics",
+   "fix": "Remove them in the wave, or high-pass in front of the filter"
+  },
+  {
+   "hear": "Steps click at the edges",
+   "cause": "Cutoff jumps while the filter still rings loudly",
+   "fix": "5 to 20 ms release, or 1 to 3 ms smoothing on the random value"
+  },
+  {
+   "hear": "All drops sound alike",
+   "cause": "Range too small, or one source moves everything",
+   "fix": "Widen the cutoff range, use two random sources with different clocks"
+  },
+  {
+   "hear": "Some drops are far too loud",
+   "cause": "The peak meets a strong harmonic",
+   "fix": "Compressor with fast attack, then a limiter"
+  },
+  {
+   "hear": "It hisses more than it pings",
+   "cause": "Resonance too low for a noise source",
+   "fix": "Raise it to about 85 %"
+  },
+  {
+   "hear": "Squelch turns into a lead note",
+   "cause": "Striker above 60 Hz",
+   "fix": "Tune it down an octave"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Random squelches from a sub saw",
+   "change": "Saw 48 semitones down, one long held note. Stepped random at 1/16 on pitch, another at 1/4 on the band-pass. Compressor, then a second 24 dB filter by hand to thin the top. Cut into quarter notes and spread sparsely."
+  },
+  {
+   "name": "One note, random mouth",
+   "change": "Saw, band-pass, one new cutoff per note, upward only. One pitch in 1/16, about 70 % of the notes removed by chance. Lows cut."
+  },
+  {
+   "name": "Noise pings with a slope",
+   "change": "Noise only, stepped random at 1/16 around a centre, plus a slow bipolar sweep of the centre over one bar, downward first. Keep the random range small enough that the sweep is heard."
+  },
+  {
+   "name": "Gated wet ticks",
+   "change": "Plain saw, moving band-pass, second filter with its own movement, level cut by a 1/16 gate with rounded ramps, several all-pass smearing stages, slight distortion, reverb."
+  },
+  {
+   "name": "Tuned drum",
+   "change": "Noise into a resonant ladder filter, key tracking on, resonance high but not full. Play up, down, up, down and ride the decay by hand."
+  },
+  {
+   "name": "Hand-played click train",
+   "change": "A click repeated at a rate you bend with one wheel while the other wheel moves the band-pass. See granular-pitched-microsound."
+  },
+  {
+   "name": "Vowel stack",
+   "change": "Several band-passes in parallel at fixed places turn any plucked or ringing source into a voice-like tone. See formants-and-vowels."
+  }
+ ],
+ "notes": [
+  "If a synth has no value per note, take a random source at its slowest speed and let it restart for each voice. The value then hardly moves while the note sounds.",
+  "A level envelope is not needed when the filter rings: the ring is the envelope.",
+  "Two of these lines, one low and one high, answer each other well when they never sound on the same step."
+ ],
+ "related": [
+  "resonance",
+  "filter-squelch",
+  "croak-lead",
+  "noise-as-a-source",
+  "modal-resonators",
+  "random-per-note",
+  "synth-percussion"
+ ],
+ "terms": [
+  "ping",
+  "blip",
+  "bandpass",
+  "bubble",
+  "drip",
+  "squelch",
+  "impulse",
+  "sub saw",
+  "struck filter"
+ ]
+}

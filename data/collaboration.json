@@ -1,0 +1,168 @@
+{
+ "slug": "collaboration",
+ "title": "Collaboration",
+ "section": "work",
+ "summary": "Working on music with others, people or programs: what to send, how much to leave open, how to choose, and how to pass on sounds.",
+ "choose": "Use it for remixes, bands, commissions and for tasks split between workers. When the idea is not yet clear to yourself, spend one more session alone first.",
+ "why": "A finished arrangement leaves no room for a partner, a bare idea leaves too much. A simple loop with key, tempo and mood gives a frame and a gap. People also judge better what they did not make, so a second pair of ears is the cheapest improvement there is.",
+ "steps": [
+  "Agree on three things: key, tempo, and one line about the mood.",
+  "Send a loop of 8 to 16 bars, not an arrangement: rhythm and one idea.",
+  "Add dry and wet versions of each part, all starting at the same bar.",
+  "Include the notes (MIDI), not only audio.",
+  "Say what is fixed and what is free.",
+  "Answer with several options: three small ideas rather than one large one.",
+  "Expect that most will be dropped. Mark what you would miss.",
+  "One person decides at the end, named from the start.",
+  "Give feedback as place, fault, wish: bar 33, lead covers the voice, darker or later.",
+  "Keep a common folder with dated versions, never overwrite."
+ ],
+ "settings": [
+  {
+   "name": "Material sent first",
+   "sweet": "one loop of 8 to 16 bars, 3 to 6 parts",
+   "range": "4 to 32 bars, 1 to 12 parts",
+   "below": "no idea",
+   "above": "no room",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Options returned",
+   "sweet": "3 to 5",
+   "range": "1 to 10",
+   "below": "one take it or leave it",
+   "above": "nobody listens",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share that is used",
+   "sweet": "20 to 40 %",
+   "range": "5 to 100 %",
+   "below": "normal",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak level of files",
+   "sweet": "-6 dB",
+   "range": "-12 to -1 dB",
+   "below": "noise",
+   "above": "clipping",
+   "moves": "24 bit, same sample rate",
+   "basis": "estimate"
+  },
+  {
+   "name": "Silence at file start",
+   "sweet": "all files start at the same bar",
+   "range": "0 to 1 bar of count-in",
+   "below": "files must be placed by hand",
+   "above": "empty minutes in each file",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Feedback points per round",
+   "sweet": "3 to 5",
+   "range": "1 to 10",
+   "below": "nothing changes",
+   "above": "motivation goes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Judges who did not make it",
+   "sweet": "1 to 2",
+   "range": "1 to 5",
+   "below": "own view only",
+   "above": "average taste",
+   "moves": "they must not know the intention",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "The partner can start within five minutes without a question.",
+  "The result has something neither of you would have made.",
+  "Nobody has to ask which version is the current one."
+ ],
+ "faults": [
+  {
+   "hear": "Partner only adds decoration",
+   "cause": "You sent a finished piece",
+   "fix": "Send less: drums, bass, one idea"
+  },
+  {
+   "hear": "Parts don't fit",
+   "cause": "Key, tuning or tempo not stated",
+   "fix": "Write them into every file name"
+  },
+  {
+   "hear": "Can't be mixed",
+   "cause": "Reverb and limiter printed",
+   "fix": "Dry versions as well"
+  },
+  {
+   "hear": "Endless versions",
+   "cause": "Nobody decides",
+   "fix": "Name who decides and a date"
+  },
+  {
+   "hear": "Vague feedback",
+   "cause": "Only like or dislike",
+   "fix": "Ask for bar, fault and wish"
+  },
+  {
+   "hear": "Everything from everybody is kept",
+   "cause": "Politeness",
+   "fix": "Agree before that most will be dropped"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Player and producer",
+   "change": "The producer sends a groove, the player sends back many short figures. Notes can be taken from the recording and played by synths."
+  },
+  {
+   "name": "Hidden judge",
+   "change": "The maker writes down what the sound is about and keeps it closed. The judge writes what they hear. Compare."
+  },
+  {
+   "name": "Sound for others",
+   "change": "Deliver dry one-shots, a wet version of the best, and loops with key and tempo. Leave the arranging to them."
+  },
+  {
+   "name": "Task for a program or a new worker",
+   "change": "Give the job of the sound, register, length, what it plays beside, what it must not sound like, and how it will be measured. A reference alone leads to a copy."
+  },
+  {
+   "name": "Split by strength",
+   "change": "One makes many options quickly, the other chooses and joins them."
+  }
+ ],
+ "notes": [
+  "Register, tone and place in the bar are the three things to agree on when several people add parts. A new part should be free in all three.",
+  "Take work to the other person early. Rough ideas are easier to change and to refuse.",
+  "A test that somebody else has to repeat needs the same level, the same notes and the same order. Write these down with the verdict."
+ ],
+ "related": [
+  "finishing",
+  "judging-by-ear",
+  "preset-hygiene",
+  "psydub-structure",
+  "what-makes-a-sound-good",
+  "reference-listening"
+ ],
+ "terms": [
+  "team",
+  "remix",
+  "stems",
+  "feedback",
+  "sharing",
+  "files",
+  "co-write",
+  "brief",
+  "handover"
+ ]
+}

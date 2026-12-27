@@ -1,0 +1,203 @@
+{
+ "slug": "robotic-lead",
+ "title": "Robotic lead",
+ "section": "leads",
+ "summary": "A line on few notes, often only one, in which every note has another fixed, nasal colour. The change of colour from note to note is heard as speech or as a melody of a machine.",
+ "choose": "Choose it for technical, dark psytrance leads and for sections where a melody would be too sweet. For flowing motion take forest-fm-sequence, for a hummable line glide-lead. If words should be recognised take vocoder-and-talkbox. It needs space: with a busy grid on top it turns to noise.",
+ "why": "A robot voice jumps between fixed mouth shapes without gliding. A value that is picked at the start of a note and held does the same with a filter or an FM tone. As the pitch stands still, the ear follows the colour instead.",
+ "steps": [
+  "Take a sine with a small fold as carrier. Take a second sine 12 to 24 semitones lower, own output off, to push its phase. Push 30 to 80 %, or true FM of only 5 to 20 %.",
+  "Leave the start phase random, so that hits differ slightly.",
+  "Chorus at low mix, 15 to 25 %, before everything else.",
+  "18 dB filter with resonance behind it. Try low-pass first, then switch it to high-pass: the tail then lives in the highs and does not muddy.",
+  "Distortion with a diode curve, then a second distortion of another kind.",
+  "Behind both place the filter that is swept. In front of the distortion the sweep gets dirty.",
+  "Put fold, phase push and the last filter on one macro, each with its own limits.",
+  "Move that macro by velocity, and give the notes random velocities. This is as varied as true chance, but it repeats and can be edited.",
+  "Shorten decay and sustain until it is a pluck of 80 to 200 ms, with some long notes.",
+  "Write a static line on the root with one or two foreign notes. Delay dotted eighth, both sides equal, and a little reverb.",
+  "Render a pass without delay and reverb, mute the bad notes, put the effects back."
+ ],
+ "settings": [
+  {
+   "name": "Phase push",
+   "sweet": "30 to 80 %",
+   "range": "10 to 100 %",
+   "below": "flute",
+   "above": "hiss",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Modulator",
+   "sweet": "12 semitones below or more",
+   "range": "12 to 36 below",
+   "below": "bright, not robotic",
+   "above": "wobble",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Values per note",
+   "sweet": "one new value per note, held",
+   "range": "each 1/16 to each beat",
+   "below": "no speech",
+   "above": "a jittery stream",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Spread of the macro",
+   "sweet": "30 to 60 % of its travel",
+   "range": "10 to 100 %",
+   "below": "one word",
+   "above": "unrelated sounds",
+   "moves": "leave room for a slow sweep on top",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance of a phaser version",
+   "sweet": "75 to 90 %",
+   "range": "50 to 90 %",
+   "below": "dull",
+   "above": "rings and whistles",
+   "moves": "negative feedback",
+   "basis": "once"
+  },
+  {
+   "name": "Amp decay",
+   "sweet": "80 to 200 ms",
+   "range": "40 to 500 ms",
+   "below": "ticks",
+   "above": "blurs the change of colour",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes in a bar of 16",
+   "sweet": "8 to 12 with doubles and gaps",
+   "range": "4 to 16",
+   "below": "accents",
+   "above": "carpet",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive, two stages",
+   "sweet": "12 to 24 and 6 to 12 dB",
+   "range": "3 to 36 dB",
+   "below": "polite",
+   "above": "colours all become alike",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay",
+   "sweet": "dotted eighth, 35 to 55 % feedback",
+   "range": "eighth to quarter, 15 to 70 %",
+   "below": "dry",
+   "above": "covers the next words",
+   "moves": "lows cut",
+   "basis": "several"
+  },
+  {
+   "name": "Reverb return",
+   "sweet": "only above 1.5 to 3 kHz",
+   "range": "300 Hz to 5 kHz",
+   "below": "hall",
+   "above": "no space at all",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The rhythm of the colours is more memorable than the notes.",
+  "Each note keeps its colour until it ends.",
+  "Repeating the bar repeats the words."
+ ],
+ "faults": [
+  {
+   "hear": "Like a wah pedal",
+   "cause": "The value moves within the note",
+   "fix": "Sample and hold at the note's start, no smoothing"
+  },
+  {
+   "hear": "All notes nearly alike",
+   "cause": "Spread too small, or drive so hard that it evens all",
+   "fix": "Wider range, 6 dB less drive"
+  },
+  {
+   "hear": "One note jumps out",
+   "cause": "That colour meets a resonance",
+   "fix": "Change its velocity, or limit after the filter"
+  },
+  {
+   "hear": "Muddy tail",
+   "cause": "Low-pass version with delay",
+   "fix": "High-pass version, cut the delay at 400 Hz"
+  },
+  {
+   "hear": "Thin",
+   "cause": "Everything lives above 1 kHz",
+   "fix": "A second saw or sine at the note, 12 dB lower"
+  },
+  {
+   "hear": "Different every time you play",
+   "cause": "True random",
+   "fix": "Random velocities in the clip, or render"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Speaking phaser",
+   "change": "Saw 12 semitones down, FM by a second oscillator with its volume at zero, also 12 down. A phaser-type filter, negative feedback, morph at one end, resonance high but under 90 %. A random value at each note start on its centre. A second random on amp sustain through a step-shaped curve, so notes are either short or held; move the threshold until the long ones fall on the best colours. Amp decay so short that the note ends on the grid. One pitch, the bass's root, 1/16 with gaps and doubles. Ping-pong at dotted eighth with much feedback, reverb with only the top of its tail, a trace of distortion last."
+  },
+  {
+   "name": "Chopped tech version",
+   "change": "Same patch as in the steps, held, cut by a synced volume pattern. Base and depth of the macro slowly move, so the repeating rhythm changes its words. EQ out the lows that the gate clicks add. See phaser-gated-lead."
+  },
+  {
+   "name": "Two sines and chance",
+   "change": "Two sine oscillators on one held note push each other's phase. Each clock step goes at random to one of two outputs, one of which opens the level. One random source, smooth or stepped, is tried on several inputs and stays where it sounds best. A low-pass behind it if needed."
+  },
+  {
+   "name": "Machine mouth",
+   "change": "A formant or speech oscillator straight into distortion and then into the level stage, no filter. Slow sine on the formant, clocked random on the decay."
+  },
+  {
+   "name": "Drifting digital voice",
+   "change": "One complex digital oscillator in key, slow movement of small depth on its shape, filter, clean level stage. A clocked delay whose settings drift slightly makes a rhythm from few notes. A second darker echo as its own track, 100 % wet."
+  },
+  {
+   "name": "Full and sparse",
+   "change": "Keep the unbroken pattern for the main part. For the other, cut its audio into equal pieces, remove and shift some, and let echoes fill the gaps."
+  }
+ ],
+ "notes": [
+  "For the rhythm: record with quantise at 1/16, one key, double taps without thinking, and clean it up afterwards. That is less even than plain sixteenths and suits the changing colour.",
+  "Tune the synth so that C plays the root, then write in C.",
+  "Record dry and wet at the same time when chance is on. The pass will not come back.",
+  "An envelope of the level behind the distortion keeps the dirt even on every note. In front of it the tone gets cleaner as the note dies."
+ ],
+ "related": [
+  "phaser-gated-lead",
+  "phaser-filters",
+  "random-per-note",
+  "fm-lead",
+  "forest-fm-sequence",
+  "formants-and-vowels",
+  "crushed-formant-squelch",
+  "vocoder-and-talkbox"
+ ],
+ "terms": [
+  "robot",
+  "talking",
+  "machine",
+  "nasal",
+  "tech lead",
+  "psytrance main lead",
+  "one note lead",
+  "sample and hold",
+  "phaser lead"
+ ]
+}

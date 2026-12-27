@@ -152,13 +152,22 @@
   {
    "name": "Dub",
    "change": "Slides and gaps, notes that begin off the beat. See dub-bass."
+  },
+  {
+   "name": "Few notes, organic",
+   "change": "About five syncopated notes in the pattern in place of 12 or 24. Three notes per beat mark every sixteenth and act as a strict ruler: swung or free rolls then sound wrong and muddy. With few notes, rolls of three or five hits fit in the holes, and so do low stabs."
+  },
+  {
+   "name": "One offbeat note as a build",
+   "change": "Before a change replace the pattern by a single note repeated on the offbeat, cut from the same bass, and take out some stabs. Energy goes up because the groove got simpler. See tension-and-release."
   }
  ],
  "notes": [
   "Offbeat bass before a fuller roll makes the roll sound bigger without any change of level. The same holds for the gallop.",
   "Changing the note an octave up is also a way to give the second half of an eight bar phrase more light.",
   "In a short pattern for the end of four bars, three endings work: +1 then -2, a short gallop an octave up, or the last note an octave up.",
-  "A low root and a kick can live in one multisample, bass in the low octaves and kicks in the high ones, so that one sequence plays both. Useful for live sets."
+  "A low root and a kick can live in one multisample, bass in the low octaves and kicks in the high ones, so that one sequence plays both. Useful for live sets.",
+  "Congas, bongos or tabla in the same rhythm give each bass note another top. The line seems played by hand."
  ],
  "related": [
   "rolling-psytrance-bass",

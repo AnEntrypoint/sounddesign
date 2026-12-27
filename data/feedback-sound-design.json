@@ -1,0 +1,192 @@
+{
+ "slug": "feedback-sound-design",
+ "title": "Feedback as a sound source",
+ "section": "fx",
+ "summary": "An effect that feeds itself until it sings. A delay, filter or resonator becomes the oscillator and your hand on its time and feedback is the player.",
+ "choose": "Choose it for wild effects, risers, drones and dub hits, when chance may join in. Not for parts that must be the same each time, unless you print them. For a controlled ringing tone take a tuned resonator (resonators-as-effects).",
+ "why": "A loop that returns as much as it takes keeps ringing at the frequencies that fit into its length: one cycle is one trip through the delay. At 100 % feedback it holds, above it grows until something limits it. So time sets pitch, feedback sets life, and whatever stands in the loop acts again on every trip.",
+ "steps": [
+  "Put a delay fully wet on a track, time in ms and not in beats, 5 to 50 ms for tones, 100 to 400 ms for clouds.",
+  "Put a limiter behind it and turn your monitors down before anything else.",
+  "Feed it one short sound: a hat tick is enough. After that it feeds itself.",
+  "Map three controls: time, feedback, and difference between left and right.",
+  "Raise feedback until it sings, about 95 to 102 %. Sweep the time for pitch, lower the feedback to mute it.",
+  "Put a filter in the loop: low cut at 100 Hz, high cut at 5 to 8 kHz. Without it one band takes over.",
+  "Add one changing thing to the loop: a pitch shifter for climbing or falling, a frequency shifter for bell-like drift.",
+  "Ride it by hand, record 5 to 10 minutes, keep the best few seconds.",
+  "Normalise the cuts, fade the ends, use them as one-shots."
+ ],
+ "settings": [
+  {
+   "name": "Feedback while it sings",
+   "sweet": "95 to 102 %",
+   "range": "85 to 110 %",
+   "below": "dies away",
+   "above": "runs into the limiter",
+   "moves": "filter in the loop allows more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time for a tone",
+   "sweet": "5 to 20 ms, that is 200 to 50 Hz",
+   "range": "1 to 40 ms",
+   "below": "whistle",
+   "above": "separate clicks",
+   "moves": "pitch is 1000 over the time in ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Left and right difference",
+   "sweet": "1 to 5 %",
+   "range": "0 to 20 %",
+   "below": "mono",
+   "above": "two unrelated tones",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch step per repeat",
+   "sweet": "+1 to +3 semitones, or -1 to -3",
+   "range": "5 cents to 12 semitones",
+   "below": "only a chorus",
+   "above": "gone within a few repeats",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shortest time with a shifter in the loop",
+   "sweet": "about 23 ms",
+   "range": "10 to 50 ms",
+   "below": "the tool can't do it",
+   "above": "no harm at this end",
+   "moves": "each tool with delay in the loop adds to it",
+   "basis": "once"
+  },
+  {
+   "name": "Loop filter",
+   "sweet": "100 Hz to 6 kHz",
+   "range": "60 Hz to 12 kHz",
+   "below": "booms or thin",
+   "above": "screams",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Limiter ceiling",
+   "sweet": "-6 dB",
+   "range": "-12 to -1 dB",
+   "below": "quiet",
+   "above": "speakers and ears at risk",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kept share of a recording",
+   "sweet": "2 to 5 %",
+   "range": "1 to 20 %",
+   "below": "too strict",
+   "above": "dull parts stay",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "It moves under your hand like an instrument.",
+  "It never sits at the limiter for more than a moment.",
+  "The cut you keep has a start, a turn and an end."
+ ],
+ "faults": [
+  {
+   "hear": "One painful whistle",
+   "cause": "One band has all the energy",
+   "fix": "High cut in the loop, dip that band, move the time"
+  },
+  {
+   "hear": "Only dense noise",
+   "cause": "Feedback far over 100 %",
+   "fix": "Back to 97 %, ride it"
+  },
+  {
+   "hear": "Pitch jumps in steps",
+   "cause": "Delay time is synced or changes without gliding",
+   "fix": "Free ms, repitch mode instead of cross-fade"
+  },
+  {
+   "hear": "Clashes with the track",
+   "cause": "Free pitch",
+   "fix": "Scale snap behind it, or tune the time to the root"
+  },
+  {
+   "hear": "Can't be repeated",
+   "cause": "That is its nature",
+   "fix": "Record from the first second on"
+  },
+  {
+   "hear": "Low end swells",
+   "cause": "No low cut in the loop",
+   "fix": "Low cut at 100 to 150 Hz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Grain swarm",
+   "change": "Set the delay to repitch or to change its buffer in steps: rougher. A cross-fade mode is smoother. With a pitch shifter in the loop this gives endless climbing or falling runs."
+  },
+  {
+   "name": "Snapped to a scale",
+   "change": "Feedback, gentle EQ, spectral pitch snap to a minor pentatonic, EQ again, reverb. The random tones become melody. A one-voice tuner is the cheap way."
+  },
+  {
+   "name": "Dub hit",
+   "change": "One snare into a tape-like echo just over self-hold plus a spring. It builds up into distortion and never stops. Print it, cut the tail where you want it. See snare-processing."
+  },
+  {
+   "name": "Frozen chorus",
+   "change": "A chorus with rate 0 and feedback up: each voice is a small fixed resonator, a dirty digital little room. A natural reverb behind it for size."
+  },
+  {
+   "name": "Frozen flanger",
+   "change": "Rate 0, offset low, centre moved by hand: a comb that sounds like feedback on a guitar. In front of a distortion it opens like a growl."
+  },
+  {
+   "name": "Phaser against a wall",
+   "change": "Phaser with high feedback, type and centre moved, printed as a wavetable."
+  },
+  {
+   "name": "Filter as the tone",
+   "change": "A low-pass with so much resonance that it whistles. A fast cutoff envelope turns the whistle into a kick, key tracking into a tuned drum. See techno-kick-and-rumble."
+  },
+  {
+   "name": "Tail gate",
+   "change": "A high-feedback chorus or comb leaves ringing. A filter with its own envelope behind it cuts the ring into rhythm."
+  },
+  {
+   "name": "FM that feeds itself",
+   "change": "Carrier back into its own modulator. See fm-bass."
+  }
+ ],
+ "notes": [
+  "Work with feedback under the hand and not under an LFO: a person hears when it is about to tip over.",
+  "In our own instrument feedback above 95 % counts only while a key is held. Letting go always brings the echo back under control.",
+  "A frozen reverb should run without loss and without movement, else it slowly changes colour."
+ ],
+ "related": [
+  "delay-throws",
+  "resonators-as-effects",
+  "comb-filters",
+  "risers",
+  "transitions",
+  "saturation-and-clipping",
+  "resampling-and-freezing"
+ ],
+ "terms": [
+  "self oscillation",
+  "howl",
+  "dub siren",
+  "runaway delay",
+  "no input",
+  "feedback loop",
+  "swarm",
+  "singing delay"
+ ]
+}

@@ -139,6 +139,10 @@
   {
    "name": "Riff off the bar",
    "change": "Overlapping notes in a loop of three beats through a nearly whistling filter: the slides fall on other places in each bar."
+  },
+  {
+   "name": "Slide written in the notes",
+   "change": "Gap between two notes: no slide. Overlap: slide. Two notes with the same start: a slide into the sounding note, and the one placed a few ticks earlier is where it comes from. A few ticks off the grid: a shorter or later slide. Edit these before you touch the glide time."
   }
  ],
  "notes": [
@@ -148,7 +152,9 @@
   "On a flute or voice let the noisy blow sound only when a new phrase begins, not on tied notes. A curved glide sounds more like a player than a straight one.",
   "In dub the gaps make the groove as much as the slides do.",
   "Dragging the bend by a whole tone or less on a big swelling chord makes it stranger and more cinematic.",
-  "On an additive or physical model, glide needs smooth retuning of the whole model, which some engines cannot do. Test it before writing the line."
+  "On an additive or physical model, glide needs smooth retuning of the whole model, which some engines cannot do. Test it before writing the line.",
+  "If overlaps give chords instead of slides, the voice count is not 1.",
+  "A very short amp decay hides every slide. More glide needs more sustain."
  ],
  "related": [
   "glide-lead",

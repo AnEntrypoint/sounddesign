@@ -1,0 +1,196 @@
+{
+ "slug": "vocal-glitch",
+ "title": "Vocal glitch and stutter",
+ "section": "fx",
+ "summary": "A spoken phrase frozen, stuttered and bent by hand, thrown now and then into an echo. The typical voice of psychedelic intros and breaks.",
+ "choose": "Choose it for intros, breaks and short answers when words may be half understood. If a voice should carry notes take vocoder-and-talkbox. For a rhythmic hook made of syllables take vocal-chop.",
+ "why": "Speech is recognised from tiny pieces, so even 50 ms of a word still sounds human. When the play position stops while the grains go on, the syllable freezes: the ear hears a voice that does something no mouth can. Moving the position by hand keeps the timing of a person.",
+ "steps": [
+  "Take a dry spoken phrase, clear and slow, with few words. Low cut at 120 Hz, silence cut out.",
+  "Load it in a granular player. Playback off: a held key repeats the piece under the head.",
+  "Grain length 60 to 120 ms, 2 to 6 grains at once.",
+  "Put four things on controls: position (its ends limited to the good words), grain length, direction (down is backwards, up is forwards), send to the echo.",
+  "Add small random amounts per grain: pan 30 %, pitch up to 20 cents, start 5 to 20 ms, level 1 to 3 dB.",
+  "Echo on a bus, fully wet: dotted eighth, both sides linked, ping-pong, 60 to 75 % feedback. Its send stays closed until a word should fly.",
+  "Hold one key and play the controls for several minutes over the groove. Record all of it.",
+  "Cut the best pieces, place them in gaps, leave one to three bars between them.",
+  "Gate low noise, EQ, and fade each cut by 5 to 10 ms."
+ ],
+ "settings": [
+  {
+   "name": "Grain length",
+   "sweet": "60 to 120 ms",
+   "range": "10 to 400 ms",
+   "below": "a buzz, words are gone",
+   "above": "plain playback with a blur",
+   "moves": "shorter for robots, longer for ghosts",
+   "basis": "estimate"
+  },
+  {
+   "name": "Grains at once",
+   "sweet": "2 to 6",
+   "range": "1 to 16",
+   "below": "holes, clicks",
+   "above": "smooth pad, no stutter",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random pitch per grain",
+   "sweet": "5 to 20 cents",
+   "range": "0 to 100 cents",
+   "below": "static",
+   "above": "drunken choir",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Position travel",
+   "sweet": "one phrase of 3 to 8 words",
+   "range": "one word to 20 s",
+   "below": "always the same syllable",
+   "above": "hits silences",
+   "moves": "limit both ends",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo time",
+   "sweet": "dotted 1/8",
+   "range": "1/16 to 1/4",
+   "below": "comb tone",
+   "above": "loses the groove",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Echo feedback on a throw",
+   "sweet": "60 to 75 %",
+   "range": "40 to 95 %",
+   "below": "no tail",
+   "above": "never clears",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Last word",
+   "sweet": "feedback just under 100 %, mix 50 %",
+   "range": "80 to 98 %, 30 to 70 %",
+   "below": "stops too early",
+   "above": "runs away",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Formant shift",
+   "sweet": "-5 to +5 semitones",
+   "range": "-12 to +12 semitones",
+   "below": "little child or insect above, giant below",
+   "above": "unreadable",
+   "moves": "pitch stays",
+   "basis": "estimate"
+  },
+  {
+   "name": "Space between phrases",
+   "sweet": "1 to 3 bars",
+   "range": "1 beat to 8 bars",
+   "below": "crowded",
+   "above": "feels like an accident",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You catch about half of the words and want to hear it again.",
+  "The stutters fall with the groove, though they are not exactly on it.",
+  "The voice is in front of the pads and never over the lead."
+ ],
+ "faults": [
+  {
+   "hear": "Clicks and rough edges",
+   "cause": "Grain window too hard, or silence under the head",
+   "fix": "Softer window, longer overlap, limit the position"
+  },
+  {
+   "hear": "Always the same trick",
+   "cause": "Only position is moved",
+   "fix": "Change direction, length and echo send as well"
+  },
+  {
+   "hear": "Muddy word soup",
+   "cause": "Echo always open",
+   "fix": "Send only single words"
+  },
+  {
+   "hear": "Hiss gets loud",
+   "cause": "Compressed source with room noise",
+   "fix": "Gate, low-pass at 9 kHz, or a better recording"
+  },
+  {
+   "hear": "Sounds chopped by a machine",
+   "cause": "All cuts on sixteenths",
+   "fix": "Keep the hand-played timing, move only the first hit to the grid"
+  },
+  {
+   "hear": "Ess sounds spit",
+   "cause": "Repeated sibilants",
+   "fix": "Limit the head to vowels, dip 5 to 8 kHz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Alien",
+   "change": "The direction control moves coarse pitch instead, both ways, with the original in the middle."
+  },
+  {
+   "name": "Formant ride",
+   "change": "Shift the formants without changing the pitch and use that shift like a filter over the phrase. Then filter, delay and perhaps a little bit reduction."
+  },
+  {
+   "name": "Two words in turn",
+   "change": "The unprocessed sample alternates between two words under the granular take, so the message stays readable."
+  },
+  {
+   "name": "Old sampler stretch",
+   "change": "Any looping sampler: a fixed very short loop, 20 to 60 ms, while an envelope moves the loop start through the word. The attack time of that envelope is the reading speed. Pitch stays, length changes. Loop length tunes the dirt."
+  },
+  {
+   "name": "Mouth noise loop",
+   "change": "Record clicks, pops, nonsense and sung bits over the drums, cut single hits at zero crossings with small fades, build a loop near the grid. A resonator on the root of the track joins it to the music. EQ down the ring, delay, slow filter opening. Stretch the obvious repeats so that they differ."
+  },
+  {
+   "name": "Creaking objects",
+   "change": "The same patch with rulers, hinges and toys: horror plucks. See scary-sounds."
+  },
+  {
+   "name": "Accelerating repeats",
+   "change": "One syllable cut into ever closer repeats before a drop. See risers."
+  },
+  {
+   "name": "Reordered sentence",
+   "change": "Words as single samples behind one key, forwards, backwards or random. See vocoder-and-talkbox."
+  }
+ ],
+ "notes": [
+  "Record yourself in headphones with the drums on, much more than needed, and don't mind the pitch. A pop filter saves takes: breath bursts can't be repaired.",
+  "If one side of a stereo take is distorted, copy the clean side to both.",
+  "Let the voice sit out of the way: one phrase every four bars is a voice, a constant stream is a texture."
+ ],
+ "related": [
+  "vocal-chop",
+  "vocoder-and-talkbox",
+  "granular",
+  "delay-throws",
+  "intros-and-breaks",
+  "scary-sounds",
+  "formants-and-vowels"
+ ],
+ "terms": [
+  "stutter vocal",
+  "granular voice",
+  "frozen syllable",
+  "spoken intro",
+  "talk",
+  "voice chop",
+  "time stretch vocal"
+ ]
+}

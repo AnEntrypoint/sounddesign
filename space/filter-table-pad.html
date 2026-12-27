@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<header><a class="home" href="../index.html">sounddesign</a><nav><a href="../index.html#synthesis">Synthesis</a><a href="../index.html#bass">Bass</a><a href="../index.html#drums">Drums</a><a href="../index.html#leads">Leads and stabs</a><a href="../index.html#space">Pads and atmospheres</a><a href="../index.html#mix">Mixing and processing</a></nav></header>
+<header><a class="home" href="../index.html">sounddesign</a><nav><a href="../index.html#synthesis">Synthesis</a><a href="../index.html#bass">Bass</a><a href="../index.html#drums">Drums</a><a href="../index.html#leads">Leads and stabs</a><a href="../index.html#space">Pads and atmospheres</a><a href="../index.html#fx">Effects and one-shots</a><a href="../index.html#mix">Mixing and processing</a><a href="../index.html#music">Arrangement and rhythm</a><a href="../index.html#work">Ways of working</a></nav></header>
 <main>
 <p class="crumb"><a href="../index.html#space">Pads and atmospheres</a></p>
 <h1>Filter table pad</h1>
@@ -30,7 +30,7 @@
 <h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>hissy and vague</td><td>a noise source</td><td>use a pitched sample; noise works only for effects</td></tr><tr><td>thin</td><td>the ripples remove the fundamental in some frames</td><td>sine or low-passed saw on the note, outside the spectral filter</td></tr><tr><td>a bump at regular times</td><td>loop ends in the sample</td><td>forward and back loop, or pull the loop end in a little</td></tr><tr><td>two layers instead of one</td><td>the saw layer is too bright</td><td>lower its cutoff until its top meets the lowest partials of the sample</td></tr></tbody></table></div>
 <h2 id="variants">Variants</h2><dl><dt>Moving filtered noise</dt><dd>The same table over a looped noise recording, scanned by hand: wind, machine or interface textures. Expect it to be too noisy for a chord.</dd><dt>Single partials</dt><dd>Draw one very narrow spike as the curve and move it. It isolates near-single tones: small digital signals for screens and science fiction.</dd><dt>Piano source</dt><dd>Swap the flute for a held piano note. Raise the key tracking of the low-pass until high notes open up, then take a third of it back.</dd></dl>
 <h2 id="notes">Further notes</h2><ul><li>The control that was cutoff becomes frame position as soon as the curve comes from a table. Rename it on your panel.</li><li>Changing the speed at which the sample itself is read is a second, independent movement.</li></ul>
-<h2 id="related">Related</h2><p class="rel"><a href="../space/evolving-pad.html">Evolving pad</a> <a href="../synthesis/spectral-filtering.html">Spectral filtering</a> <a href="../space/granular-cloud-pad.html">Granular cloud pad</a> <a href="../space/glass-textures.html">Glass textures</a></p>
+<h2 id="related">Related</h2><p class="rel"><a href="../space/evolving-pad.html">Evolving pad</a> <a href="../synthesis/spectral-filtering.html">Spectral filtering</a> <a href="../synthesis/phaser-filters.html">Phaser filters</a> <a href="../synthesis/comb-filters.html">Comb filters</a> <a href="../space/granular-cloud-pad.html">Granular cloud pad</a> <a href="../space/glass-textures.html">Glass textures</a></p>
 <p class="raw"><a href="../data/filter-table-pad.json">This page as JSON</a></p>
 </main>
 <footer>A working reference for building sounds. Values are what we expect to hold; each one is marked with what it rests on.</footer>

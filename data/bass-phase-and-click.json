@@ -150,7 +150,7 @@
   },
   {
    "name": "Processed bass frozen",
-   "change": "Print a whole effect chain (compression, drive) with the filter off into one cycle, then filter and play it like a plain oscillator with all effects off."
+   "change": "Print a whole effect chain (compression, drive) with the filter off into one cycle, then filter and play it like a plain oscillator with all effects off. Morphing the frame a little towards a plain drawn wave gives back low end."
   },
   {
    "name": "Hard click wanted",

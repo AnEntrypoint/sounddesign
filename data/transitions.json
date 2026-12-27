@@ -1,0 +1,204 @@
+{
+ "slug": "transitions",
+ "title": "Transitions",
+ "section": "fx",
+ "summary": "The bar or two where one part becomes the next. A good one makes the change feel decided. It can be an effect, a cut or only a change in the rhythm.",
+ "choose": "Choose the smallest means that works: first change what plays, then use an effect of the track's own sounds, then a separate riser or crash. Skip it when two parts already flow into each other: test the bare cut first. For long tension see tension-and-release.",
+ "why": "The ear accepts a new part when it was warned or when something covers the join. Warnings are learned within the track itself: a sound that always closes a section soon means end of section. A cover works when both parts are pushed into one common colour, so nobody hears where one stops.",
+ "steps": [
+  "Play the hard cut between the two parts and listen for what is missing: warning, energy, key or space.",
+  "If energy is missing, thin the last bar: bass out, then percussion, one gap before the beat.",
+  "If a warning is missing, pick one or two of the track's sounds as section enders and use them at every end, in the same place.",
+  "If the colours differ too much, send both parts through one strong effect. Close it over 4 beats, cut at the darkest point, open it on the new part.",
+  "If the keys differ, put one linking chord between them. See melody-and-scale.",
+  "Print the effect as audio, cut on the beat, fade 5 to 20 ms.",
+  "Leave the first beat of the new part dry.",
+  "Compare with the bare cut at equal loudness. If the cut wins, keep the cut."
+ ],
+ "settings": [
+  {
+   "name": "Shared-effect transition",
+   "sweet": "4 beats",
+   "range": "1 beat to 4 bars",
+   "below": "a glitch",
+   "above": "a hole in the energy",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low-pass before the rate reduction",
+   "sweet": "both on one control, down to 300 to 800 Hz",
+   "range": "150 Hz to 2 kHz",
+   "below": "still tearing at the top",
+   "above": "nothing changes",
+   "moves": "leads can go lower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rate reduction at the closed end",
+   "sweet": "1.5 to 4 kHz",
+   "range": "600 Hz to 8 kHz",
+   "below": "only a hum",
+   "above": "source still recognisable, join is heard",
+   "moves": "follows the cutoff",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance during the sweep",
+   "sweet": "30 %, falling towards one end",
+   "range": "0 to 60 %",
+   "below": "flat",
+   "above": "whistles",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Thinning before a change",
+   "sweet": "1 to 2 bars",
+   "range": "1 beat to 8 bars",
+   "below": "nobody notices",
+   "above": "the floor empties",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Feedback of a delay in the last bar",
+   "sweet": "75 to 95 %",
+   "range": "50 to 105 %",
+   "below": "no lift",
+   "above": "runs away",
+   "moves": "close it on the beat",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slice repeats, spacing",
+   "sweet": "each gap 0.7 to 0.85 of the last",
+   "range": "0.5 to 0.95",
+   "below": "a buzz at once",
+   "above": "sounds even",
+   "moves": "above 1 it slows down",
+   "basis": "estimate"
+  },
+  {
+   "name": "Section enders",
+   "sweet": "1 to 3 fixed sounds",
+   "range": "1 to 5",
+   "below": "ends come as a surprise",
+   "above": "meaning is lost",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A listener who does not know the track moves differently one bar before the change.",
+  "No bar is quieter in the lows than you intended.",
+  "If you mute the effect, the arrangement still changes in a clear way."
+ ],
+ "faults": [
+  {
+   "hear": "The change sounds like a mistake",
+   "cause": "No sign before it, or a sign in another place each time",
+   "fix": "Use the same ender in the same place twice before you rely on it"
+  },
+  {
+   "hear": "The effect tail buries the new part",
+   "cause": "Delay and reverb sit in front of the crusher or filter",
+   "fix": "Space goes last, and its send closes on the beat"
+  },
+  {
+   "hear": "The crushed part turns into constant noise",
+   "cause": "The source had its own reverb",
+   "fix": "Feed it dry, add delay and reverb afterwards"
+  },
+  {
+   "hear": "Fill drags",
+   "cause": "Repeats slow down and never return to the beat",
+   "fix": "Let the last repeat fall exactly on the beat or the last offbeat eighth"
+  },
+  {
+   "hear": "All transitions sound the same",
+   "cause": "One preset for all",
+   "fix": "Two or three kinds, each used for one type of change"
+  },
+  {
+   "hear": "Low end disappears early",
+   "cause": "Filter on the whole mix",
+   "fix": "Filter the group without kick and bass, or let the bass keep one offbeat note"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Crush to crush",
+   "change": "Two leads, each through the same low-pass and rate reduction. One closes over 4 beats, the other comes in closed and opens. Fully crushed, nearly all sounds have the same bell tone, so the join can't be heard."
+  },
+  {
+   "name": "Crushed kick and bass",
+   "change": "Drum and bass group with one control for wet share and one for cutoff and rate. A gritty filter for intros and breaks in place of the usual one."
+  },
+  {
+   "name": "Slow-down and speed-up repeats",
+   "change": "Repeat one slice from its transient at widening or narrowing distances instead of on the grid, return on the beat. Copy and mirror it, so it falls and climbs."
+  },
+  {
+   "name": "Drum that brakes",
+   "change": "A bongo loops. One long envelope makes the loop longer, moves the filter and fades the level: a buzz turns into single hits. Print it and place the last hit on the offbeat eighth, where the open hat sits."
+  },
+  {
+   "name": "Random effect storm",
+   "change": "A multi-effect with random settings and a limiter behind it. Record the wild feedback moments, filter them in as a join."
+  },
+  {
+   "name": "Modulation as a warning",
+   "change": "Speed up or slow down the filter wobble of an arp while the notes stay in time. The ear reads the new speed as a sign."
+  },
+  {
+   "name": "Slower ramp of the lead",
+   "change": "The lead's stepped modulation is replaced by ramps with a slower or hand-moved rate. Short cuts of it come just before the main lead."
+  },
+  {
+   "name": "High-pass only in the fill",
+   "change": "A high-pass on the bass is switched on for one bar, moved a little, and switched off again. Also for intros."
+  },
+  {
+   "name": "Reversed long throw",
+   "change": "See reverse-and-swell."
+  },
+  {
+   "name": "Raised feedback",
+   "change": "The delay on the lead gets more feedback in the last bar and falls back on the first beat."
+  },
+  {
+   "name": "Spectral fade back",
+   "change": "If a part was snapped to a scale by a spectral effect, fade that effect out before the change, back to its raw noise-like rhythm."
+  },
+  {
+   "name": "Two stepped notes",
+   "change": "At the end of a one-note grid two notes step away and lead over."
+  }
+ ],
+ "notes": [
+  "Check both directions of a change. Moving to flat may flow while flat to moving needs a link.",
+  "Slowing or speeding of anything (repeats, wobble, loop length) is understood by all listeners, since falling and rolling things behave like that.",
+  "For sweeps use the sample rate, since its mirrored tones move. For grit use bits."
+ ],
+ "related": [
+  "risers",
+  "reverse-and-swell",
+  "impacts",
+  "bit-and-rate-reduction",
+  "tension-and-release",
+  "variation-over-bars",
+  "drum-rolls-and-fills",
+  "delay-throws"
+ ],
+ "terms": [
+  "fill",
+  "section change",
+  "build",
+  "switch",
+  "crush sweep",
+  "filter sweep",
+  "stutter fill",
+  "turnaround"
+ ]
+}

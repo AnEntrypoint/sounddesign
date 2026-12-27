@@ -1,0 +1,215 @@
+{
+ "slug": "probability-and-sequencers",
+ "title": "Probability and sequencers",
+ "section": "music",
+ "summary": "Letting chance choose notes, colours or gaps inside fences you set. The machine offers, you choose and print.",
+ "choose": "Choose it to find riffs you would not write, to thin a stream and to keep single-note lines alive. Not for the hook itself once it is found: freeze it. For chance per note inside a patch see random-per-note.",
+ "why": "Pure chance has no memory, so it can't build expectation. Chance on a clock is heard as rhythm, chance in a scale as melody, and chance that is recorded and repeated as a riff. The fences make the music.",
+ "steps": [
+  "Fix three things that stay: clock (1/16), root, length of notes.",
+  "Give chance one job at first: which notes sound, or which colour each has. Not both.",
+  "Fill every step and take notes away by chance: about 70 % removed at 1/16, 50 to 60 % at 1/8.",
+  "Keep a few anchor notes at 100 %, such as the first and the last of the bar.",
+  "Set the spread of the colour value and where its middle lies. Wide spread only on chosen notes.",
+  "Listen for 2 to 5 minutes and record notes or audio.",
+  "Freeze the best two bars. Change single steps by hand.",
+  "Vary the frozen pattern: double length, half range, reversed.",
+  "Turn the chance on again only in fills."
+ ],
+ "settings": [
+  {
+   "name": "Notes kept at 1/16",
+   "sweet": "30 %",
+   "range": "15 to 60 %",
+   "below": "isolated hits",
+   "above": "a plain stream",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Notes kept at 1/8",
+   "sweet": "40 to 50 %",
+   "range": "25 to 75 %",
+   "below": "empty",
+   "above": "full",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Staccato notes round fixed long ones",
+   "sweet": "50 %",
+   "range": "30 to 70 %",
+   "below": "sparse",
+   "above": "no space for echo",
+   "moves": "long notes always play",
+   "basis": "once"
+  },
+  {
+   "name": "Chance gate between two sounds",
+   "sweet": "30 to 40 % each",
+   "range": "20 to 60 %",
+   "below": "many holes",
+   "above": "both at once",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Spread of colour",
+   "sweet": "40 to 70 % of the useful range",
+   "range": "10 to 100 %",
+   "below": "monotone",
+   "above": "no line",
+   "moves": "full range means a new value each pass",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random clock",
+   "sweet": "1/16; second source at 1/8 or dotted 1/8",
+   "range": "1/32 to 1/2 bar",
+   "below": "rattle",
+   "above": "no movement",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Chance of an octave drop",
+   "sweet": "25 %",
+   "range": "10 to 40 %",
+   "below": "rare surprise",
+   "above": "no home",
+   "moves": "downwards only",
+   "basis": "once"
+  },
+  {
+   "name": "New pattern",
+   "sweet": "every 1 to 4 bars",
+   "range": "1 to 16 bars",
+   "below": "no memory",
+   "above": "a loop",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Listening before you choose",
+   "sweet": "3 min",
+   "range": "1 to 10 min",
+   "below": "first idea, not the best",
+   "above": "ears give up",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A second listener thinks that somebody wrote it.",
+  "The groove is still there with every random value at its extreme.",
+  "You can play the same bar again, because it was recorded."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like an accident",
+   "cause": "Random runs without a clock",
+   "fix": "Lock all sources to sixteenths"
+  },
+  {
+   "hear": "Never comes to rest",
+   "cause": "Everything is random",
+   "fix": "Fix notes 1 and 9, root only"
+  },
+  {
+   "hear": "Looped too obviously",
+   "cause": "One source moves all targets in the same way",
+   "fix": "Another response curve for each target, or a second rate"
+  },
+  {
+   "hear": "Harsh single steps",
+   "cause": "The extreme values of the range",
+   "fix": "Narrow the range, or a limiter behind it"
+  },
+  {
+   "hear": "Great bar is gone",
+   "cause": "Not recorded",
+   "fix": "Record notes and audio from the start"
+  },
+  {
+   "hear": "Clicks at jumps",
+   "cause": "Values change while a note sounds",
+   "fix": "New value at note start and hold, 5 to 15 ms release"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One chance, many curves",
+   "change": "One stepped random at 1/16 moves FM depth, cutoff and octave, each through its own bent curve: bulged up prefers high values, bulged down low ones. Nobody hears that it is one source."
+  },
+  {
+   "name": "Step cell build",
+   "change": "Randomise a three-step cell, loop it, lower its average a little at each repeat, go on lower, then play all of it in reverse to climb back. Widen the range as it goes."
+  },
+  {
+   "name": "Smooth random as a switch",
+   "change": "Pass a random value through a steep step curve: on or off. On sustain it gives a mix of short and long notes. Move the threshold until the long ones fall on the good colours."
+  },
+  {
+   "name": "Self-rewriting line",
+   "change": "Pitch change 0 %, random gates and velocities, a new set each bar. How dense the gates are sets the energy."
+  },
+  {
+   "name": "Coin toss clock",
+   "change": "Each clock step goes to one of two outputs by chance: rhythm for two sounds that never meet."
+  },
+  {
+   "name": "Table steps",
+   "change": "A pitch table through a scale quantiser and a tone table with another length, both moved one step per note."
+  },
+  {
+   "name": "Speeding LFO",
+   "change": "A stepped random or another LFO sets the speed of an LFO. The shape rushes and drags, which one LFO can't do."
+  },
+  {
+   "name": "Velocity as recorded chance",
+   "change": "Random velocities in the pattern drive the tone. Re-roll until the riff is good. It then repeats exactly."
+  },
+  {
+   "name": "Euclid",
+   "change": "Hits spread as evenly as possible over 16 steps, another number for each layer. They interlock without programming."
+  },
+  {
+   "name": "Ratchets",
+   "change": "One hit split into up to 24 repeats inside its step, level rising or falling, for fills."
+  },
+  {
+   "name": "Random slices",
+   "change": "1/8 pieces of a loop in random order, turn by turn with the ordered version."
+  },
+  {
+   "name": "Retrigger by chance",
+   "change": "A repeater with chance on an effects bus, dry signal blocked. Record only its output for minutes and place the best bits against the dry drums."
+  }
+ ],
+ "notes": [
+  "Values stored in the notes beat live random: single steps can be corrected instead of rolled again.",
+  "Same source, two tempos: a copy at double length is a slower relative.",
+  "Mix fixed notes with random ones in one pattern. Chance is clearest next to certainty.",
+  "Slice a long random take at the step length of its randomiser. Every cut then falls on a change."
+ ],
+ "related": [
+  "random-per-note",
+  "random-fm-line",
+  "forest-fm-sequence",
+  "polyrhythm-and-swing",
+  "variation-over-bars",
+  "psytrance-grid",
+  "generative-patches"
+ ],
+ "terms": [
+  "chance",
+  "generative",
+  "step sequencer",
+  "random notes",
+  "euclidean",
+  "sample and hold",
+  "ratchet",
+  "turing",
+  "density"
+ ]
+}

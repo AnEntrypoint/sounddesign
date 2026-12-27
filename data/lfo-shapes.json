@@ -157,6 +157,18 @@
   {
    "name": "LFO at the pitch of the note",
    "change": "Let the LFO follow the keys and run at audio rate, smoothing 0. Whatever it moves, a filter, a phaser centre, a level, now produces partials in tune with the note."
+  },
+  {
+   "name": "One pattern, several starting points",
+   "change": "Copy one stepped LFO and start each copy at another place, one for each target. The layers feel related and never do the same thing at once."
+  },
+  {
+   "name": "Ramp over the whole bar",
+   "change": "A falling ramp with rounded ends, one bar long, on the filters of a bass or lead. Turn restart by notes off, or every note begins it again and the arc is never heard."
+  },
+  {
+   "name": "One-way ramp for sweeps",
+   "change": "Change a cyclic LFO to one single ramp and send it to several filters at once: any squelch patch becomes a sweep."
   }
  ],
  "notes": [
@@ -166,7 +178,8 @@
   "Repeated noise plucks: a falling ramp on noise level. Its rate alone makes the groove, and a random source on that rate makes it unpredictable.",
   "A pan sequence of several centre steps, then left, right, left, right, then centre again is heard as juggling; the same steps can also throw the octave of an FM modulator.",
   "Movement of about 1 s on pitch and level together, so small that it is barely audible, gives a copied acoustic tone its life. Let strength set its depth.",
-  "When a slow LFO is so slow that it almost stands (0.001 Hz) it serves as a random starting place for each phrase."
+  "When a slow LFO is so slow that it almost stands (0.001 Hz) it serves as a random starting place for each phrase.",
+  "On a constant stream of sixteenths a stepped LFO on the decay makes better accents than one on the level: 1/4 long at first, then two bars."
  ],
  "related": [
   "envelopes",

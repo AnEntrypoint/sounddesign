@@ -1,0 +1,221 @@
+{
+ "slug": "risers",
+ "title": "Risers",
+ "section": "fx",
+ "summary": "A sound that climbs in pitch, brightness, speed or density over 1 to 16 bars and points at one moment. It tells the listener when something will happen.",
+ "choose": "Choose a riser when the next part needs to be announced. If the groove alone can carry the lift, thin it out instead (tension-and-release): that is often stronger and never sounds like stock material. For the last beat before the hit see reverse-and-swell. For the fall after the hit see downlifters-and-sweeps.",
+ "why": "Several things rise at once when people or machines strain: pitch, brightness, rate, level. The ear joins these into one expectation. The closer the changes come to each other, the nearer the end seems, so a curve that speeds up works better than a straight one. A riser that stops exactly before the hit makes the hit louder without any gain.",
+ "steps": [
+  "Choose the length first: 1 or 2 bars for a small turn, 4 or 8 for a drop. Place the end on the last instant before the downbeat.",
+  "Pick a source: noise for air, a saw through a resonant filter for a scream, or a loop from the track itself for something that belongs.",
+  "Put all movements on one control: pitch or cutoff, effect depth, effect mix.",
+  "Draw the control as a curve that rises slowly first and fast in the last quarter.",
+  "Fade the level in from silence, about 12 dB lower in the first half than at the end.",
+  "Low cut at 200 to 400 Hz, rising with the sound, so that the bass comes back as news.",
+  "Test the control with an LFO of the same length, then remove the LFO and draw or ride it by hand. One patch then fits every build length.",
+  "Cut the sound 1/16 to 1/4 before the downbeat, or let it end exactly on it. Never let it run over the first kick.",
+  "Turn down the reverb in the last beat if the hit should be dry and close."
+ ],
+ "settings": [
+  {
+   "name": "Length",
+   "sweet": "4 bars before a drop, 1 to 2 bars inside a part",
+   "range": "1 beat to 16 bars",
+   "below": "a swoosh, no expectation",
+   "above": "the listener gives up waiting",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter travel, noise riser",
+   "sweet": "300 Hz to 10 kHz",
+   "range": "150 Hz to 16 kHz",
+   "below": "no lift",
+   "above": "all hiss at the end",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch rise, tonal riser",
+   "sweet": "12 to 24 semitones",
+   "range": "5 to 60 semitones",
+   "below": "sounds out of tune",
+   "above": "a whistle, or comic",
+   "moves": "end on the root or the fifth",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch rise, loop riser",
+   "sweet": "36 to 60 semitones",
+   "range": "24 to 72 semitones",
+   "below": "only a faster loop",
+   "above": "inaudible at the end",
+   "moves": "a one-beat loop at 140 BPM turns into a tone after about 4 octaves",
+   "basis": "estimate"
+  },
+  {
+   "name": "Curve",
+   "sweet": "last quarter does half the climb",
+   "range": "straight to very steep",
+   "below": "no urgency",
+   "above": "nothing happens, then a jolt",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level gain start to end",
+   "sweet": "12 dB",
+   "range": "6 to 24 dB",
+   "below": "sits there from the start",
+   "above": "masks the hit",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut at the end",
+   "sweet": "300 to 500 Hz",
+   "range": "150 Hz to 1 kHz",
+   "below": "fills the gap the bass should fill",
+   "above": "thin",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Silence before the hit",
+   "sweet": "1/16 to 1/8",
+   "range": "0 to 1/2 bar",
+   "below": "hit is blurred by the tail",
+   "above": "energy drops",
+   "moves": "longer in slow music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack of a loop sample",
+   "sweet": "0 ms",
+   "range": "0 to 1 ms",
+   "below": "no harm at this end",
+   "above": "the kick in the loop loses its front",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Without looking you know on which beat it will end.",
+  "Muting it makes the drop smaller even though nothing in the drop changed.",
+  "The first kick after it is as clean as in the middle of the part.",
+  "It contains something that you hear again after the drop."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like every other riser",
+   "cause": "Only noise and one filter sweep",
+   "fix": "Build it from the track: the loop, the coming lead, a voice"
+  },
+  {
+   "hear": "The drop seems quiet",
+   "cause": "The riser is louder and wider than the drop",
+   "fix": "Lower it by 3 to 6 dB, narrow it toward the end, cut it earlier"
+  },
+  {
+   "hear": "It stops too early in the ear",
+   "cause": "The curve is spent before the end",
+   "fix": "Move the climb into the last quarter"
+  },
+  {
+   "hear": "Clicks in a fast loop riser",
+   "cause": "Loop ends overlap or do not meet at zero",
+   "fix": "Attack 0, release shorter than the loop, both ends on a zero crossing"
+  },
+  {
+   "hear": "Harsh at the top",
+   "cause": "Resonance and level rise together above 5 kHz",
+   "fix": "Reduce resonance towards the top, low-pass at 10 kHz"
+  },
+  {
+   "hear": "Muddy before the hit",
+   "cause": "Lows and reverb stay to the end",
+   "fix": "Raise the low cut with the sweep, close the reverb send in the last beat"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Loop into tone",
+   "change": "Render one beat of the drop, one kick and three bass notes, loop it in a sampler where speed and pitch are tied, and hold the note of the original tempo. One control raises the pitch until the repeats fuse into a tone that goes on climbing, and brings chorus depth and mix in from dry."
+  },
+  {
+   "name": "Two directions",
+   "change": "The same patch with a percussion loop and with a short render of the coming lead, each with own EQ. One may rise while the other falls. Use the lead's tone, not its whole pattern: a hint, not a spoiler."
+  },
+  {
+   "name": "Laser upward",
+   "change": "Noise, band-pass, fast wobble on the cutoff. A reversed ramp raises cutoff and wobble rate together."
+  },
+  {
+   "name": "Swoosh",
+   "change": "White noise that never stops. One control for filter and pitch, a second one for volume. Up then down at the start of a track is a splash, a slow fade in with a rising filter is a riser."
+  },
+  {
+   "name": "Screaming filter",
+   "change": "Simple wave through a band-pass that rings, then two or three distortions in a row. Sweep the cutoff by hand over held notes."
+  },
+  {
+   "name": "Dense repeats",
+   "change": "One long vocal chop or note cut into ever closer repeats, gain fading in, pitch bending from low to high, the last one on the drop."
+  },
+  {
+   "name": "Endless climb",
+   "change": "A delay near full feedback with a pitch shifter inside its loop. Each repeat is a small step higher. See feedback-sound-design."
+  },
+  {
+   "name": "Foil and paper",
+   "change": "A rustling recording. One control raises the pitch and shortens the loop at the same time, so it starts to stutter and buzz as it climbs. Run it backwards for a fall."
+  },
+  {
+   "name": "Bass octave sweep",
+   "change": "One held root in the lowest octave of a warm synth, a plain slow cutoff sweep, lows cut afterwards, much reverb. Print and raise the level first. Any filter model will do."
+  },
+  {
+   "name": "Swept repeater",
+   "change": "One FM note cut by a note repeater, with cutoff or pan drawn as a sweep across it. Repeats get faster, velocities vary."
+  },
+  {
+   "name": "Slow opening shot",
+   "change": "A saw with distortion whose filter opens over one bar. A filter after both distortions keeps the top cleaner, a filter between them is rougher."
+  },
+  {
+   "name": "Machine start-up",
+   "change": "A humming motor recording whose pitch climbs to a middle point and stays there."
+  },
+  {
+   "name": "Falling cells upward",
+   "change": "Loop a three-step random cell, move its average with each repeat, widen its range, then play the row in reverse to climb back."
+  }
+ ],
+ "notes": [
+  "Clean kick and bass is the best base for a loop riser. Drums and synths are better as layers of their own.",
+  "A sweep with a slowing or quickening LFO gives a riser and a downlifter from the same patch: only the direction of one control changes.",
+  "A reversed pad or delay tail is the riser with the least work. See reverse-and-swell.",
+  "In our own instrument a movement that needs 5 to 7 s to reach its full depth reads as a build, 0.5 to 2 s as a swell."
+ ],
+ "related": [
+  "downlifters-and-sweeps",
+  "reverse-and-swell",
+  "transitions",
+  "tension-and-release",
+  "drops",
+  "feedback-sound-design",
+  "drum-rolls-and-fills",
+  "macros-and-playable-range"
+ ],
+ "terms": [
+  "uplifter",
+  "build up",
+  "sweep up",
+  "noise riser",
+  "tension",
+  "buildup",
+  "swoosh",
+  "whoosh",
+  "loop riser"
+ ]
+}

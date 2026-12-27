@@ -191,7 +191,8 @@
   "Two ways to close the note are taught. A normal envelope with about 20 ms release needs every note shortened by those 20 ms. A one-shot curve that ends at zero needs nothing and is the better choice where the synth has it.",
   "If the synth's own envelopes are loose, use an LFO in one-shot mode with smoothing 0 for level and filter.",
   "Check the true minimum of the attack control. Some synths start slightly above zero.",
-  "Listeners new to the style take the line for a low arpeggio. It is a bass line and should be mixed as one."
+  "Listeners new to the style take the line for a low arpeggio. It is a bass line and should be mixed as one.",
+  "The per-harmonic decay also works on any ready bass wave in place of the saw. Turn its start phase again, since each wave fits the kick at another angle."
  ],
  "related": [
   "bass-filter-envelope",

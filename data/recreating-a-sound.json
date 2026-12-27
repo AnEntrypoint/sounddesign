@@ -1,0 +1,176 @@
+{
+ "slug": "recreating-a-sound",
+ "title": "Recreating a sound",
+ "section": "work",
+ "summary": "Hearing a sound and rebuilding it on what you have: name what it is made of, copy pitch, level, tone and movement in this order, then make it yours.",
+ "choose": "Choose it to learn a style, to get a clean version of a sound that sits in a mix, or to own a sound you have only as a file. If you just need that sound once and may use the recording, sample it.",
+ "why": "A sound is a source, a filter and movements. The ear identifies it mainly by its first 50 ms and by how it moves, much less by its exact spectrum. So a rebuild with the right attack and movement is recognised even with another oscillator.",
+ "steps": [
+  "Loop the clearest single hit. If none is alone, find the bar with the fewest other sounds.",
+  "Say what it is: struck, plucked, blown, noise, voice. Then what moves: pitch, brightness, level, place.",
+  "Pitch: tune the end or the steady part. Is there a fall or rise at the start, how far and how long?",
+  "Level: draw the outline. Time to the peak, dip, decay, tail. Note ms.",
+  "Tone: look at the spectrum of attack, middle and end. All harmonics: saw. Only odd: square. Uneven: FM, bar or metal. No lines: noise.",
+  "Movement: count turns in a beat. Is it the same each time (LFO, envelope) or new on each note (random, velocity)?",
+  "Space last: dry width, echo time, length of the room. Build without them.",
+  "Build with the fewest parts: one source, one filter, one envelope. Add only what is still missing.",
+  "Switch between both at equal loudness, fix the largest difference first.",
+  "Play it with other notes. If it breaks, the original had key tracking or was played in one register only."
+ ],
+ "settings": [
+  {
+   "name": "Order",
+   "sweet": "pitch, level, tone, movement, space",
+   "range": "movement before tone for wobbles and squelches",
+   "below": "you chase tone while the envelope is wrong",
+   "above": "space hides all errors",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peaks used for a rebuild with sines",
+   "sweet": "4 to 12 strongest",
+   "range": "2 to 64",
+   "below": "a flute",
+   "above": "noise of the mix is copied too",
+   "moves": "four are enough for some reeds",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level points in a traced curve",
+   "sweet": "4 to 8",
+   "range": "3 to 20",
+   "below": "too smooth",
+   "above": "flutter and buzz",
+   "moves": "smooth by hand",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch points in a traced drum",
+   "sweet": "3 to 5, one bend",
+   "range": "2 to 8",
+   "below": "wrong knock",
+   "above": "a whoop",
+   "moves": "spikes come from other sounds",
+   "basis": "several"
+  },
+  {
+   "name": "Original attack kept on top",
+   "sweet": "2 to 15 ms",
+   "range": "0 to 40 ms",
+   "below": "dull front",
+   "above": "room and neighbours come in",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "First cycle of a drum",
+   "sweet": "measure in ms and use it as the short envelope, 6 to 10 ms",
+   "range": "3 to 20 ms",
+   "below": "only a click",
+   "above": "the front turns into a pew",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Time spent before you change it",
+   "sweet": "30 to 60 min",
+   "range": "10 min to 3 h",
+   "below": "shallow",
+   "above": "diminishing gain",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With both hidden, somebody else hesitates which is which, or prefers yours.",
+  "It answers velocity and other notes, which a sample would not.",
+  "You can explain it in two sentences."
+ ],
+ "faults": [
+  {
+   "hear": "Right tone, wrong feel",
+   "cause": "Attack or decay off by some ms",
+   "fix": "Zoom in on the first 100 ms of both waves"
+  },
+  {
+   "hear": "Whoop in a traced kick",
+   "cause": "Bass note mixed into the analysis",
+   "fix": "Delete wiggles, leave one falling bend"
+  },
+  {
+   "hear": "Too clean",
+   "cause": "No noise, no unevenness",
+   "fix": "Noise layer in the attack, 2 to 5 cents of drift, light drive"
+  },
+  {
+   "hear": "Never bright enough",
+   "cause": "The original was distorted after the filter",
+   "fix": "Put distortion behind the filter and a high-pass behind that"
+  },
+  {
+   "hear": "Vowel missing",
+   "cause": "One filter peak only",
+   "fix": "Second peak, or a comb or phaser"
+  },
+  {
+   "hear": "Good only on one note",
+   "cause": "No key tracking",
+   "fix": "Cutoff and combs at 100 %, noise and clicks at 0 %"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Take the machine apart",
+   "change": "List the controls of the original (vowel, throat size, bend, glide, echo) and give each an ordinary synth part. A famous singing toy comes down to a saw, a vowel filter, glide and an echo."
+  },
+  {
+   "name": "Drum on two scopes",
+   "change": "Match in this order: note of the tail, level outline, time until the cycles stop getting longer, length of the first cycle. Numbers go straight into the envelopes. When one envelope can't bend enough, add a second, much shorter one: 20 semitones in 10 ms plus 4 in 80 ms."
+  },
+  {
+   "name": "Sine plus attack",
+   "change": "For drums: a sine follows traced pitch and level, 2 to 10 ms of the original on top."
+  },
+  {
+   "name": "Tone plus breath",
+   "change": "For wind: exact low cut on the recording leaves breath, one or two sines give the note. See bowed-and-blown-tones."
+  },
+  {
+   "name": "Overtones by eye",
+   "change": "Copy the levels of the first four harmonics from a spectrogram, three slightly different sets, morph slowly."
+  },
+  {
+   "name": "Search by machine",
+   "change": "Let a program turn the numbers of a patch towards the spectrum and outline of the recording. In our work this gave useful drafts and nothing more: each still needed the ear and a trait of its own."
+  },
+  {
+   "name": "Natural instrument",
+   "change": "Ask what the player's body moves and give that one movement to a resonant filter. Or record a similar real object."
+  }
+ ],
+ "notes": [
+  "Tool names in a description matter little. Look for what the part does: a phaser with a frozen rate is a fixed comb, an LFO in one-shot mode is an envelope, a delay of a few ms with feedback is a string.",
+  "Rebuild first, then move it: other octave, other source, one new movement. A pure copy is an exercise.",
+  "If a sound seems impossible, it may be two sounds in turn, or audio that was cut and reversed."
+ ],
+ "related": [
+  "reference-listening",
+  "kick-synthesis",
+  "fm-basics",
+  "filters-and-key-tracking",
+  "one-sample-many-sounds",
+  "judging-by-ear",
+  "bowed-and-blown-tones"
+ ],
+ "terms": [
+  "resynthesis",
+  "copy a sound",
+  "clone",
+  "reverse engineer",
+  "analyse",
+  "spectrum",
+  "how is it made",
+  "trace"
+ ]
+}

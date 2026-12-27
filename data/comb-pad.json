@@ -145,11 +145,18 @@
   {
    "name": "Chorus before the bank",
    "change": "Chorus or reverb in front of the resonators smears a hard hit into a soft onset."
+  },
+  {
+   "name": "Struck again and again",
+   "change": "The exciter's level curve runs as a repeating tempo-synced shape in place of a one-shot. The string is hit before it dies, the overlapping rings add up to a pad that pulses. A second LFO moves another layer. A chorus with frozen rate and raised feedback behind it adds a dirty digital room, a natural reverb after that adds size."
   }
  ],
  "notes": [
   "Positive feedback gives all harmonics, saw-like. Negative feedback gives odd harmonics only, square-like, and lands an octave lower at the same delay time.",
-  "Left and right combs tuned a little apart are wide but chaotic. Keep them equal when a melody must be clear."
+  "Left and right combs tuned a little apart are wide but chaotic. Keep them equal when a melody must be clear.",
+  "To judge the resonator make the source as short as possible, the release long, play one key and listen to the tail only.",
+  "Work in semitones when you tune source against comb. Unison, an octave down and other intervals each have their own texture where both come close to the same frequencies.",
+  "The exciter can be out of tune, noisy or very high. It colours only the attack."
  ],
  "related": [
   "bowed-and-blown-tones",
@@ -164,6 +171,7 @@
   "blown pad",
   "karplus",
   "wind pad",
-  "clouds into rings"
+  "clouds into rings",
+  "pulsing pad"
  ]
 }

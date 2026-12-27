@@ -1,0 +1,207 @@
+{
+ "slug": "techno-growl-lead",
+ "title": "Techno growl and lead",
+ "section": "leads",
+ "summary": "Two relatives from dark and melodic techno: a long one-shot that growls as one overtone rises into a soft clip, and a repeated two-saw line whose detune is played by hand into a hard clip.",
+ "choose": "Choose the growl for single long gestures over a rolling low end, and the played detune for a hypnotic main line. For bass music with a full low end take growl-bass. For psytrance they are too slow and too broad: take fm-lead or distorted-resonant-lead.",
+ "why": "A soft clip turns two related tones into all their sums and differences. If the second tone is a harmonic of the first, everything new falls on the same harmonic row and the sound stays in tune. Raising only the second tone's level therefore sounds as if the distortion itself opened.",
+ "steps": [
+  "GROWL. Oscillator 1: a sine on the root, for example F1 or F2.",
+  "Oscillator 2: a sine on one of its harmonics, from the 3rd to the 12th. In a harmonic-series table park on a frame where one harmonic is full, never between two.",
+  "One macro moves the level of oscillator 2 from 0 to about 70 %, where both are about equally loud.",
+  "Soft clip with high drive, 18 to 30 dB, and its input turned down until the bottom of the sweep is almost clean.",
+  "Level attack of 20 to 80 ms, so the bare low sine at the start isn't heard.",
+  "Low cut at 100 to 150 Hz, reverb behind it.",
+  "Hold one note of 2 to 4 bars and draw several rises and falls of the macro, each version another curve.",
+  "Render dry, keep only the best part, often the first sweep or the middle. Build the riff from such cuts. Duck it with the kick, sharpen its front with a transient shaper.",
+  "PLAYED LEAD. Saw 1: phase randomness 0, never detuned. Saw 2: four voices, 2 % detune, random phase, fine tune slightly off.",
+  "Both through a low-pass, resonance 0, fairly open at 2 to 5 kHz, then a 24 dB high-pass at 120 to 200 Hz.",
+  "One wheel raises the fine tune of saw 2 from 3 to about 30 cents and opens the low-pass. The pitch wheel has 1 semitone.",
+  "Hard clip almost to the limit at 85 to 95 % mix, volume down, chorus with frozen rate and lows cut, a second shaper for grit, low cut, much very large reverb on a send.",
+  "Few notes, octaves alternating, repeated. Record many passes of the wheel and keep the best bars."
+ ],
+ "settings": [
+  {
+   "name": "Level of the overtone",
+   "sweet": "0 to 70 % of full",
+   "range": "0 to 100 %",
+   "below": "clean sine",
+   "above": "only the overtone is left",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Which harmonic",
+   "sweet": "5 to 9",
+   "range": "2 to 16",
+   "below": "thick, plain",
+   "above": "thin, whistling",
+   "moves": "try each, each is another vowel",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive of the soft clip",
+   "sweet": "18 to 30 dB",
+   "range": "9 to 40 dB",
+   "below": "two tones, no growl",
+   "above": "square, the sweep is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sweeps per note",
+   "sweet": "2 to 4 over 2 to 4 bars",
+   "range": "1 to 16",
+   "below": "a riser",
+   "above": "a wobble bass",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack of the growl",
+   "sweet": "20 to 80 ms",
+   "range": "0 to 200 ms",
+   "below": "low thump on the bass",
+   "above": "no front",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Detune of the moving saw, voices",
+   "sweet": "about 2 %, 4 voices",
+   "range": "0 to 6 %",
+   "below": "stiff",
+   "above": "no grounding",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Fine tune under the wheel",
+   "sweet": "3 to 30 cents",
+   "range": "0 to 60 cents",
+   "below": "no gesture",
+   "above": "wrong note",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch wheel",
+   "sweet": "1 semitone each way",
+   "range": "0.3 to 2",
+   "below": "stiff",
+   "above": "trance",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Hard clip mix",
+   "sweet": "85 to 95 %",
+   "range": "50 to 100 %",
+   "below": "soft",
+   "above": "flat",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay of the repeated notes",
+   "sweet": "150 to 300 ms, sustain 40 to 60 %",
+   "range": "60 ms to 1 s",
+   "below": "plucks",
+   "above": "no attack on repeats",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The growl opens like a throat, and its note never moves.",
+  "With the wheel at rest the lead is in tune, at full travel it nearly tears apart.",
+  "Kick and sub are as heavy as before."
+ ],
+ "faults": [
+  {
+   "hear": "Sour tones in the growl",
+   "cause": "The second oscillator stands between two harmonics",
+   "fix": "Park it on a whole multiple"
+  },
+  {
+   "hear": "Growl sounds like a filter",
+   "cause": "Drive too low",
+   "fix": "6 dB more, input lower"
+  },
+  {
+   "hear": "Boom at the start",
+   "cause": "The bare fundamental",
+   "fix": "Longer attack, low cut at 120 Hz"
+  },
+  {
+   "hear": "Lead out of tune",
+   "cause": "Both saws detuned, or wheel range too large",
+   "fix": "Keep saw 1 untouched, 30 cents at most"
+  },
+  {
+   "hear": "Repeated notes melt",
+   "cause": "Sustain too high",
+   "fix": "Less sustain, decay 200 ms"
+  },
+  {
+   "hear": "Reverb turns to fog",
+   "cause": "It gets the lows and is not ducked",
+   "fix": "Cut the send at 300 Hz, duck 4 to 8 dB"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Chorus in front",
+   "change": "A chorus before the soft clip makes the growl thicker and moving."
+  },
+  {
+   "name": "Frozen flanger in front",
+   "change": "Rate zero, offset low, its centre swept by hand: a comb that reads as resonance or feedback."
+  },
+  {
+   "name": "Band lift",
+   "change": "Multiband compressor behind the growl, one band raised by 3 to 6 dB. Another band gives another animal."
+  },
+  {
+   "name": "Other shapers",
+   "change": "Exchange the soft clip for a fold or a tube curve. The sweep stays, the voice changes."
+  },
+  {
+   "name": "Irregular opening",
+   "change": "Draw uneven shapes for the overtone level in time with a pattern: a talking bass, see growl-bass."
+  },
+  {
+   "name": "Out of key on purpose",
+   "change": "A lead about half a semitone off the track can still groove when it is short, rhythmic and driven. Use it for one part, not beside pads."
+  },
+  {
+   "name": "Singing reese",
+   "change": "Four saw voices, slight detune, sine an octave lower, slow vibrato from key pressure after a bend up of an octave. See reese-and-wobble."
+  }
+ ],
+ "notes": [
+  "The wheel movement is the composition. Make ten passes before you change the patch.",
+  "For a melodic form leave the first saw louder. For a dark one the second.",
+  "The growl cut into pieces makes fills, fake basses and answers from one render."
+ ],
+ "related": [
+  "growl-bass",
+  "reese-and-wobble",
+  "waveshaping-and-folding",
+  "unison-and-detune",
+  "distortion-chains",
+  "techno-structure",
+  "sidechain-and-pumping"
+ ],
+ "terms": [
+  "techno lead",
+  "growl",
+  "melodic techno",
+  "reesy",
+  "one-shot growl",
+  "detune lead",
+  "harmonic series",
+  "hard clip",
+  "mod wheel"
+ ]
+}

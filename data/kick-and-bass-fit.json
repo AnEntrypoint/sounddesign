@@ -33,7 +33,7 @@
    "below": "the roll loses power",
    "above": "the kick no longer leads",
    "moves": "the denser the pattern, the lower",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "First note: fundamental",
@@ -166,13 +166,20 @@
   {
    "name": "No compressor",
    "change": "Shape the bass with the volume curve and the envelopes. A compressor brings back the overlap you removed."
+  },
+  {
+   "name": "Together on the beat",
+   "change": "In slow psytech and Brazilian types the bass plays on the kick and ducks. For a bass that leads the track don't duck to silence: rounded corners against clicks, a slow return. A dip that is too deep is heard as a hole."
   }
  ],
  "notes": [
   "Why the ear forgives the missing fundamental: the tail of the kick supplies the low tone at that moment.",
   "With the fundamental removed from the first note, only light ducking is needed and the first note stays present.",
   "Two reasons for leaving surgical EQ out: it rings, and it turns the phase of just the partials you aligned.",
-  "In our own instrument every bass is measured with every kick set for low end and loudness before it is accepted. A bass that fits only one kick is not finished."
+  "In our own instrument every bass is measured with every kick set for low end and loudness before it is accepted. A bass that fits only one kick is not finished.",
+  "Peak values that serve as a start: kick -12 dB, bass -13 dB, both together again about -12 dB. If the sum is much higher, they overlap or add up in phase.",
+  "Decide who owns the lowest octave. One good division for psytrance: the bass goes deepest and the kick sits a little above it. Then check the mids: dip the kick where the bass has its strong harmonic, and the other way round.",
+  "At a rolling bass the kick should be over well before the offbeat eighth. A longer one runs into the bass and booms."
  ],
  "related": [
   "rolling-psytrance-bass",

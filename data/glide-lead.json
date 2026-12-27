@@ -147,11 +147,25 @@
   {
    "name": "Bent riff",
    "change": "Short notes that overlap the next one, a filter near self-ringing, long reverb, and a riff of three beats over four."
+  },
+  {
+   "name": "Old-school narrow glide lead",
+   "change": "Two saws, both an octave up, one detuned by about 34 cents, no unison: narrow and central. One voice, legato, glide by ear, 60 to 150 ms. Chain: slow chorus at low mix, a little reverb in FRONT of the distortion, distortion, then a high-pass whose cutoff is drawn through the phrase, EQ, a second and harder saturation, and only then delay and reverb for width. The high-pass thins and thickens the dirt itself. Second main control: the detune. Notes: overlap means slide, two notes that start together mean a slide into the note, the first one a hair earlier. Move the last note a little off the grid to change how the slide lands."
+  },
+  {
+   "name": "Talking pair",
+   "change": "The same patch twice. One melody written in one go, slides on one track, wobbling notes on the other by inverted mutes. Each has its own high-pass movement, one kept higher. Render both dry. The slide part gets more delay and reverb and about 1 dB more level."
+  },
+  {
+   "name": "Chopped",
+   "change": "Render dry, repeat a short slice just before a note for a double hit, and keep a second version without these edits for calm sections. Effects go back on the audio track."
   }
  ],
  "notes": [
   "As an extra layer it works best with more delay than feels right alone.",
   "A curve that ramps up into the note was preferred to one that falls into it.",
+  "Reverb or chorus in front of a distortion is normally avoided. In small amounts it makes the drive thicker and stranger. Follow it with a high-pass, since the low mud is amplified too.",
+  "Use the two detuned oscillators when the sound must stay in the middle and survive heavy drive. Use the two stacks when it may be wide and lie further back.",
   "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
  ],
  "related": [
@@ -160,7 +174,9 @@
   "pitch-envelopes",
   "unison-supersaw-lead",
   "delay-throws",
-  "distorted-resonant-lead"
+  "distorted-resonant-lead",
+  "lead-layering",
+  "call-and-response"
  ],
  "terms": [
   "portamento",
@@ -169,6 +185,9 @@
   "mono",
   "atmospheric lead",
   "bend",
-  "melodic"
+  "melodic",
+  "old-school lead",
+  "full-on glide lead",
+  "slide lead"
  ]
 }

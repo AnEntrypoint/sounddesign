@@ -165,13 +165,18 @@
   {
    "name": "Pad turned into a pluck",
    "change": "Put a short decay, 150 to 400 ms, on the cutoff and nothing else: same source, other role."
+  },
+  {
+   "name": "Four layers by band",
+   "change": "Four different soft sounds on the same notes: one very deep and low, one high and noisy, two that only fill the middle. Start with the two extremes, listen to the pair, then add only what is missing between them. None is large alone, the sum is full. One channel and one set of effects make them one instrument."
   }
  ],
  "notes": [
   "Per-note offsets make a digital pad sound old: small fixed differences per voice in pan, fine tune, level, phase, envelope time and cutoff.",
   "A synth whose shortest attack can still be heard is wrong for plucks but no worse for pads, since pads live at the slow end.",
   "A sampled flute layer needs no filter at all under a pad, only its own row of reverb.",
-  "Placing the chord wide, with the tight interval at the top, makes it bigger than more unison does."
+  "Placing the chord wide, with the tight interval at the top, makes it bigger than more unison does.",
+  "Browsing pads: switch off their own effects first, so you hear the bare sound."
  ],
  "related": [
   "filter-table-pad",
@@ -189,6 +194,7 @@
   "chord bed",
   "moving pad",
   "swell",
-  "ambient"
+  "ambient",
+  "layered pad"
  ]
 }

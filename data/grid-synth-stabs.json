@@ -1,0 +1,214 @@
+{
+ "slug": "grid-synth-stabs",
+ "title": "Grid synth stabs",
+ "section": "leads",
+ "summary": "A bar of short, different sounds that share one rhythm and one root note: plucks, chords, zaps and blips handing the line to each other. The typical middle layer of modern psytrance.",
+ "choose": "Choose it when a main lead would be too melodic and a loop too static. For one sound that changes by itself take random-fm-line. For a single accent take one-shot-screech or dark-chord-stab. If the bar already holds a busy lead, two or three hits are enough.",
+ "why": "The ear joins events that come in an even stream into one line, even when each has another tone. Because no two sounds overlap, each can be loud, short and full, and the bass sixteenths stay audible between them.",
+ "steps": [
+  "Write one rhythm of a bar on a plain pluck, all on the root. Leave at least a third of the steps empty.",
+  "Decide for each hit what it is: pluck, chord, long tied note, sweep or blip.",
+  "Copy the track once for each role and mute in every copy the notes of the others. Now no two layers sound together.",
+  "Build the pluck: saw, a sine modulator 12 semitones down with its output off, amp sustain 0, decay 90 to 180 ms. A low-pass with low resonance closes on its own envelope of 50 to 110 ms, so it shuts before the note ends.",
+  "Compress the pluck in one band at part mix, add slight distortion. Render a low and a high octave, several takes, and keep the best.",
+  "Build the ticking saw: saw one or two octaves down, 2 voices, about 9 % detune, two low-passes on one 1/8 curve, fold distortion with moderate drive, chorus with much feedback and frozen rate, then a 24 dB low-pass with a sharper curve that starts fully closed. It cuts off the ring of the chorus.",
+  "Build the blip: a wavetable full of unlike frames, a new random position held for each note, multiband compression behind it.",
+  "Put chords or long notes on the few remaining places.",
+  "Cut all layers below 200 Hz. Send all to one short reverb and one dotted eighth delay with lows cut.",
+  "Play four bars. Change one hit in the second or fourth."
+ ],
+ "settings": [
+  {
+   "name": "Filled steps of 16",
+   "sweet": "7 to 10",
+   "range": "3 to 13",
+   "below": "single accents",
+   "above": "a wall, the bass vanishes",
+   "moves": "fewer at a denser bass",
+   "basis": "estimate"
+  },
+  {
+   "name": "Roles in one bar",
+   "sweet": "3 to 4",
+   "range": "2 to 6",
+   "below": "a loop",
+   "above": "unrelated samples",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Amp decay, pluck",
+   "sweet": "90 to 180 ms",
+   "range": "40 to 350 ms",
+   "below": "tick",
+   "above": "runs into the next hit",
+   "moves": "one 16th is 103 ms at 145 BPM",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter decay against amp decay",
+   "sweet": "about 60 %",
+   "range": "30 to 90 %",
+   "below": "dull tail",
+   "above": "no pluck",
+   "moves": "must be the shorter one",
+   "basis": "estimate"
+  },
+  {
+   "name": "FM modulator of the pluck",
+   "sweet": "12 semitones below, index 1 to 2.5",
+   "range": "0 to 24 semitones, index 0.3 to 5",
+   "below": "plain saw",
+   "above": "clang",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Detune of the ticking saw",
+   "sweet": "about 9 %, 2 voices",
+   "range": "4 to 20 %",
+   "below": "stiff",
+   "above": "soft",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Fold drive",
+   "sweet": "6 to 12 dB",
+   "range": "3 to 18 dB",
+   "below": "clean",
+   "above": "noise",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "200 to 300 Hz",
+   "range": "120 to 500 Hz",
+   "below": "fights the bass",
+   "above": "thin",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level against the main lead",
+   "sweet": "4 to 8 dB lower",
+   "range": "0 to 12 dB lower",
+   "below": "too much attention",
+   "above": "inaudible",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Repeat length",
+   "sweet": "2 or 4 bars with one change",
+   "range": "1 to 8 bars",
+   "below": "a loop is heard",
+   "above": "no pattern is heard",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Muting any layer leaves a hole at once, and no other layer covers it.",
+  "The rhythm still works with all layers replaced by one click.",
+  "Kick and bass lose nothing when the grid enters."
+ ],
+ "faults": [
+  {
+   "hear": "Cluttered",
+   "cause": "Two layers on one step, or tails over the next hit",
+   "fix": "Mute one, shorten decays, gate the effects"
+  },
+  {
+   "hear": "Every hit sounds alike",
+   "cause": "Same filter place and length everywhere",
+   "fix": "One role an octave higher, one long, one only noise"
+  },
+  {
+   "hear": "Out of key though all is on the root",
+   "cause": "A blip or FM tone with a pitch of its own",
+   "fix": "Tuned comb on the root behind it at 20 to 40 %, or transpose the slice"
+  },
+  {
+   "hear": "Gate or slices click",
+   "cause": "Edges too hard",
+   "fix": "1 to 3 ms fade, low cut after the gate"
+  },
+  {
+   "hear": "The groove limps",
+   "cause": "Accents of grid and bass on the same steps",
+   "fix": "Move the strongest hit to the step after a bass note"
+  },
+  {
+   "hear": "Boring after eight bars",
+   "cause": "No variation",
+   "fix": "Swap two roles for a bar, or repeat a pattern and then move one hit"
+  },
+  {
+   "hear": "Pluck hisses",
+   "cause": "Multiband compression",
+   "fix": "Single band, 30 to 50 % mix"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One voice, three parts",
+   "change": "One two-operator FM voice split to three paths. Path 1: short decay on filter, level and FM amount. Path 2: a softer attack. Path 3: no filter, only a repeating gate. Each path gets another number of hits spread evenly over 16 steps, for example 5, 7 and 3. They interlock by themselves and stay one family."
+  },
+  {
+   "name": "Sliced chaos",
+   "change": "Render the random blips over some bars, notes a quarter apart with gaps. Cut at every quarter, each slice on a key. Run a stutter with drawn, changing speed over it, eight versions, one for each bar. Then write a repeating rhythm with the slices: moving a note picks another slice, not another pitch. A resonator on the root pulls it into key."
+  },
+  {
+   "name": "Siren table for the blips",
+   "change": "Saw with fixed phase and a phase-disperse warp. LFO 1 free in Hz on pitch, both ways, LFO 2 with a drawn curve on the speed of LFO 1, both also on the warp. Print it as a wavetable: every frame is another FM-like tone."
+  },
+  {
+   "name": "Octave pluck",
+   "change": "The same patch as the chord stab without its cloud layers, single notes jumping octaves in the gaps of the chord, plus a very quiet ghost layer."
+  },
+  {
+   "name": "Two notes as a bridge",
+   "change": "Two steps up in the ticking saw as the only pitch change, before a new part."
+  },
+  {
+   "name": "Percussion grid",
+   "change": "A noise source and a synth tone behind the same set of gates, with a cross-fade between them. See gated-chord-lead."
+  },
+  {
+   "name": "Shot into shot",
+   "change": "A dry first hit fades out while a second one fades in and carries the delay. Reads as one two-part sound."
+  }
+ ],
+ "notes": [
+  "Do not put every idea into the bar. Six good hits beat twelve.",
+  "Change length, place and order before you design new sounds. Repeat a pattern a few bars, then put one hit where nobody expects it.",
+  "One change every two bars leaves room for the echoes and sounds less looped than one per bar.",
+  "Reversed simple sweeps are free extra shots.",
+  "Because phase differs, plucks from free oscillators should be rendered several times and chosen.",
+  "A click in every step of the rhythm can be replaced by chance: hits spread evenly by rule, or notes with a probability, then frozen when they are good."
+ ],
+ "related": [
+  "dark-chord-stab",
+  "rave-stab",
+  "one-shot-screech",
+  "random-fm-line",
+  "fm-lead",
+  "call-and-response",
+  "psytrance-grid",
+  "polyrhythm-and-swing"
+ ],
+ "terms": [
+  "grid",
+  "grid lead",
+  "glitch",
+  "plucks",
+  "interlocking",
+  "euclidean",
+  "slices",
+  "hits",
+  "fm pluck",
+  "blips"
+ ]
+}

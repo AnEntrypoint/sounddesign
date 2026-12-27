@@ -1,0 +1,201 @@
+{
+ "slug": "resonance",
+ "title": "Resonance",
+ "section": "synthesis",
+ "summary": "The peak a filter builds at its cutoff. Low it is nothing, in the middle it is a vowel, high it is a second tone that whistles, and at the top it is an oscillator of its own.",
+ "choose": "Raise it when the movement of a filter should be heard as a line: acid, squelches, screeches, sweeps. Keep it at zero for rolling basses and for anything that must sit behind the kick. If the ringing tone has to follow the notes exactly, comb-filters are more reliable.",
+ "why": "A filter with feedback returns part of its output at the cutoff frequency. Near full feedback a small push is enough to keep it swinging, so it rings like a sine at the cutoff. The narrower the peak, the longer it rings: time to fall by 60 dB is about 2.2 x Q / frequency, so Q 50 at 1 kHz rings 0.11 s.",
+ "steps": [
+  "Set the cutoff to about 1 kHz and raise resonance until you hear a whistle on top of the note.",
+  "Go back until it only sings when something moves. That is the working point for lines.",
+  "Sweep the cutoff over the whole range you need. If one place shouts, lower the resonance there with the same control.",
+  "Set the level of the oscillator into the filter. A low level lets the peak rule, a high level hides it. Don't settle for equal mixes by habit.",
+  "Only then add distortion after it. The drive makes the peak larger and adds its own harmonics.",
+  "Let an envelope open the resonance as well as the cutoff if the front should be round and the middle wet, or the other way round.",
+  "Trim the output. A peak costs headroom long before it sounds loud."
+ ],
+ "settings": [
+  {
+   "name": "Rolling bass",
+   "sweet": "0 %",
+   "range": "0 to 15 %",
+   "below": "no harm at this end",
+   "above": "whistles as it falls",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Colour on a pad or deep stab",
+   "sweet": "10 to 30 %",
+   "range": "0 to 45 %",
+   "below": "plain",
+   "above": "sings over the chord",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Acid and squelch",
+   "sweet": "65 to 85 %",
+   "range": "40 to 98 %",
+   "below": "no talk",
+   "above": "shrill and thin",
+   "moves": "more drive after it, less resonance",
+   "basis": "estimate"
+  },
+  {
+   "name": "Extra resonance by its own envelope",
+   "sweet": "25 to 50 % on top, over 50 to 300 ms",
+   "range": "10 to 70 %, 6 ms to 1.5 s",
+   "below": "no twang",
+   "above": "a separate whistle",
+   "moves": "short for a twang, long for a fade",
+   "basis": "ours"
+  },
+  {
+   "name": "High-pass in front of a fold or drive",
+   "sweet": "80 %",
+   "range": "50 to 90 %",
+   "below": "drive has no focus",
+   "above": "one pitch dominates everything",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "High-pass behind the drive",
+   "sweet": "15 to 20 %",
+   "range": "5 to 50 %",
+   "below": "sweep is not noticed",
+   "above": "whistle over the dirt",
+   "moves": "rises slightly toward the top of the sweep",
+   "basis": "once"
+  },
+  {
+   "name": "Phaser-type filter for a robotic lead",
+   "sweet": "75 to 90 %",
+   "range": "50 to 90 %",
+   "below": "soft colour",
+   "above": "rings and whistles above 90 %",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Ping from noise",
+   "sweet": "70 to 90 % of the way to self-ringing",
+   "range": "50 to 98 %",
+   "below": "hiss with a colour",
+   "above": "pure tone, no noise left",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter as the oscillator of a kick",
+   "sweet": "full, whistling by itself",
+   "range": "just at the edge to full",
+   "below": "needs a wave under it",
+   "above": "unstable, too loud",
+   "moves": "cutoff envelope is the pitch envelope",
+   "basis": "once"
+  },
+  {
+   "name": "Highest peak in a finished sound",
+   "sweet": "no more than 12 dB above its neighbours, except where it is meant to ring",
+   "range": "up to 18 dB",
+   "below": "no harm at this end",
+   "above": "tires within a minute",
+   "moves": "measured in eighths of an octave",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "The peak is part of the note. You don't look for a second instrument.",
+  "The line can be played at double level without a painful place between 2 and 5 kHz.",
+  "Bypassing the filter makes the sound duller, but not much quieter."
+ ],
+ "faults": [
+  {
+   "hear": "One note of the riff screams",
+   "cause": "The peak meets a harmonic of that note",
+   "fix": "Move the cutoff by 1 to 2 semitones, or lower resonance there"
+  },
+  {
+   "hear": "Sweeps are harsh at the top",
+   "cause": "Same resonance over the whole range",
+   "fix": "Let the sweep control lower the resonance as it rises, or as it falls, by a third"
+  },
+  {
+   "hear": "The bass gets thin when resonance goes up",
+   "cause": "Many filters lose lows with feedback",
+   "fix": "Add a clean sine under it, or drive the filter input more"
+  },
+  {
+   "hear": "Resonance does nothing",
+   "cause": "The source has no energy at the cutoff",
+   "fix": "Take a saw, FM or noise"
+  },
+  {
+   "hear": "Loud jumps between notes",
+   "cause": "Random or stepped cutoff hits harmonics now and then",
+   "fix": "Limiter or compressor right after the filter"
+  },
+  {
+   "hear": "Sounds like a wah pedal",
+   "cause": "One wide peak moved alone",
+   "fix": "Add a second peak, or narrow it and drive it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Velocity plays the clash",
+   "change": "A band-pass that rings at a place foreign to the root, straight into heavy distortion. Velocity picks the place, so each step has another growl. See distorted-resonant-lead."
+  },
+  {
+   "name": "Late peak",
+   "change": "Resonance opened by the same slow envelope as the low-pass: the peak only stands out at the top of the swell. For brassy stabs."
+  },
+  {
+   "name": "Peak in front of the drive",
+   "change": "A peak filter with some drive tuned by ear, so its overtone feeds the distortion."
+  },
+  {
+   "name": "Swept high-pass on a supersaw",
+   "change": "High-pass, medium to high resonance, slow synced sine, then a hard limiter against the level changes. The goa sound."
+  },
+  {
+   "name": "Kick from a whistle",
+   "change": "Ladder low-pass at full resonance, oscillators off, cutoff falls from high to low with a very fast envelope. Add a little wave and noise for dirt."
+  },
+  {
+   "name": "Wide or narrow",
+   "change": "Peaks between 1 and 10 kHz with low Q sound like plastic and foil. The same peaks with high Q sound like glass, wood or an animal."
+  },
+  {
+   "name": "Overtone of a drum",
+   "change": "A resonant filter tuned above the fundamental, its resonance opened by a short envelope, so the overtone rings only at the hit."
+  }
+ ],
+ "notes": [
+  "A resonant filter on a sine or a low note without harmonics is wasted. It needs something to bite on.",
+  "Percent values differ between synths. The place where it begins to whistle is the common reference.",
+  "Resonance and comb feedback behave alike under velocity: harder notes may ring longer.",
+  "Key tracking keeps the peak on the same harmonic, so a line has one colour. Without tracking the peak makes its own melody against the notes."
+ ],
+ "related": [
+  "filters-and-key-tracking",
+  "band-pass-ringing",
+  "distorted-resonant-lead",
+  "acid-lead",
+  "comb-filters",
+  "filter-squelch",
+  "formants-and-vowels"
+ ],
+ "terms": [
+  "q",
+  "peak",
+  "emphasis",
+  "self oscillation",
+  "whistle",
+  "squeal",
+  "twang",
+  "ringing"
+ ]
+}

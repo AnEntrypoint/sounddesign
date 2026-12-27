@@ -1,0 +1,201 @@
+{
+ "slug": "variation-over-bars",
+ "title": "Variation over bars",
+ "section": "music",
+ "summary": "Keeping a loop alive for minutes: small changes at fixed distances, so that the listener feels progress and never hears a copy.",
+ "choose": "Use it on every loop longer than 4 bars. If a loop is weak, variation will not save it: fix the loop first. For large changes see transitions and drops.",
+ "why": "Memory works in groups of 2, 4 and 8 bars. A change at the end of a group confirms it, a change inside it surprises. Too much change removes the pattern that makes changes audible. So most of the music stays and one thing moves.",
+ "steps": [
+  "Make the loop good enough to stand for 8 bars unchanged.",
+  "Copy it to 4 bars. Leave three equal and change the end of the fourth.",
+  "Copy to 16. Change one layer at bar 5, 9 and 13: in, out, octave, filter or length.",
+  "Print each moving part several times with other settings and choose per bar, instead of drawing many automation lanes.",
+  "Prepare a calm and a busy version of the lead. Colour them differently and arrange these blocks.",
+  "Give one slow movement to the whole 16 bars, such as a filter, pan or decay.",
+  "Let one rare event come once in 16 or 32 bars.",
+  "Listen from the start without looking at the screen. Mark where you get bored: change something 2 bars before that place."
+ ],
+ "settings": [
+  {
+   "name": "Small change",
+   "sweet": "every 2 bars",
+   "range": "1 to 4 bars",
+   "below": "restless, no pattern",
+   "above": "loop is heard",
+   "moves": "echoes need 2 bars",
+   "basis": "once"
+  },
+  {
+   "name": "Phrase end change",
+   "sweet": "every 4th bar",
+   "range": "4 to 8 bars",
+   "below": "fussy",
+   "above": "flat",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Layer in or out",
+   "sweet": "every 8 bars",
+   "range": "4 to 16 bars",
+   "below": "a sampler demo",
+   "above": "static",
+   "moves": "techno longer, full-on shorter",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share that changes",
+   "sweet": "10 to 25 % of the notes or one layer",
+   "range": "5 to 50 %",
+   "below": "unnoticed",
+   "above": "a new part",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Printed versions of one part",
+   "sweet": "4 to 5",
+   "range": "2 to 12",
+   "below": "repeats show",
+   "above": "choosing takes too long",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Slow filter or decay drift",
+   "sweet": "20 to 40 % of the travel in 16 bars",
+   "range": "5 to 80 %",
+   "below": "not felt",
+   "above": "sounds like a build",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rare event",
+   "sweet": "1 in 16 to 32 bars",
+   "range": "1 in 8 to once a track",
+   "below": "ordinary",
+   "above": "missed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference of repeated drum hits",
+   "sweet": "1 to 3 dB, 5 to 10 cents, 2 to 6 ms",
+   "range": "0 to 5 dB, 0 to 30 cents, 0 to 15 ms",
+   "below": "a machine",
+   "above": "a bad player",
+   "moves": "none on the kick",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "After two minutes you still can't say when the loop starts.",
+  "If you jump to any place you know roughly where in the part you are.",
+  "No change needs explaining: each sounds as if it had to come."
+ ],
+ "faults": [
+  {
+   "hear": "Still sounds looped",
+   "cause": "Changes sit always on the same beat",
+   "fix": "Move some to beat 2 or the offbeat before the bar"
+  },
+  {
+   "hear": "Hectic",
+   "cause": "Something changes in every bar in every layer",
+   "fix": "One layer at a time, others hold"
+  },
+  {
+   "hear": "Good parts get lost",
+   "cause": "The best bar plays once",
+   "fix": "Repeat it, make it the hook"
+  },
+  {
+   "hear": "Automation chaos",
+   "cause": "20 lanes on one synth",
+   "fix": "Print versions and cut"
+  },
+  {
+   "hear": "Clicks between versions",
+   "cause": "Hard cuts in tails",
+   "fix": "Print dry, put echo and reverb on the track"
+  },
+  {
+   "hear": "Energy drops at each change",
+   "cause": "Something leaves, nothing comes",
+   "fix": "Swap instead of removing"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Render tournament",
+   "change": "Print, change one thing, print again, 4 to 5 times. Choose the next day. Keep the synth copy beside each print."
+  },
+  {
+   "name": "Sweep bank",
+   "change": "For effects: one track per kind so they share one mix setting. Cut and place until no bar of the phrase has the same sweep. Faster and lighter than automating a live synth."
+  },
+  {
+   "name": "Same rhythm, moving range",
+   "change": "A random but repeating velocity pattern sets the tone. Slowly move its base and depth: the riff mutates and keeps its rhythm. Leave room in the range for this."
+  },
+  {
+   "name": "Other start",
+   "change": "One figure begins on beat 1, later on the second sixteenth of beat 2, later on the last sixteenth of beat 3."
+  },
+  {
+   "name": "Few instruments, many rhythms",
+   "change": "The same set of sounds for the whole track, each with several rhythms. Bring them in one by one, inside a group too: first some strings, then more, then all."
+  },
+  {
+   "name": "Transpose the slices",
+   "change": "Move notes of a slice player: other pieces play, the rhythm stays."
+  },
+  {
+   "name": "One dial for pumping",
+   "change": "Two drawn duck shapes, tight and open, faded into each other over the track."
+  },
+  {
+   "name": "Glitch and clean",
+   "change": "The lead once with chopped repeats, once without. The clean one for calm parts."
+  },
+  {
+   "name": "Swap colours",
+   "change": "Odd and even harmonics, left and right, change sides over 8 bars. Mono stays the same."
+  },
+  {
+   "name": "Octaves",
+   "change": "Change which note of the bass jumps, or lift the second half of 8 bars."
+  },
+  {
+   "name": "Full and sparse",
+   "change": "Keep the running lead for the main part. Cut a copy into equal pieces, take some out, shift others, and let echo and reverb fill the gaps. Both belong together, since the material is the same."
+  }
+ ],
+ "notes": [
+  "Repeating with one difference is the oldest form: a, a, a, b.",
+  "From our own instrument work: eight equal notes should not be eight equal sounds. Small random differences downwards from the best value are safe, since no hit becomes harsher than designed.",
+  "A random patch is raw material. Arrangement starts when you group its good moments into a calm and a busy phrase.",
+  "No filter left in the patch: automate an EQ low-pass placed before delay and reverb.",
+  "An arp feels less mechanical when its LFOs run free and don't restart on each note."
+ ],
+ "related": [
+  "transitions",
+  "tension-and-release",
+  "random-per-note",
+  "probability-and-sequencers",
+  "resampling-and-freezing",
+  "psytrance-grid",
+  "intros-and-breaks"
+ ],
+ "terms": [
+  "loop fatigue",
+  "repetition",
+  "development",
+  "automation",
+  "arrangement",
+  "evolve",
+  "progression",
+  "boring loop"
+ ]
+}

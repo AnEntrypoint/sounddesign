@@ -1,0 +1,200 @@
+{
+ "slug": "rubber-squelch",
+ "title": "Rubber squelch",
+ "section": "leads",
+ "summary": "A very low saw whose pitch drops five octaves through a resonant high-pass. Broad, moving peaks between 1 and 10 kHz make it sound like stretched rubber or crinkled plastic.",
+ "choose": "Choose it for playful, wet accents in psytrance and psydub that should sound like a material and not like a synth. For a singing, vocal squelch take filter-squelch. For a croak on a held note take croak-lead. Next to a busy lead it clutters, since it fills the same range.",
+ "why": "The saw is so low that its cycles are half heard as clicks. As the pitch dives, the click rate falls and the material seems to give way. The high-pass takes the weight and leaves the texture between 1 and 10 kHz. Wide peaks there read as foil or rubber, narrow ones as an animal or a glass.",
+ "steps": [
+  "Take one saw, 36 semitones down, later try 48. One voice, legato, 30 to 80 ms glide.",
+  "Send it through a 24 dB high-pass with resonance of 30 to 55 %. Not a band-pass: that would take away what the EQ needs later.",
+  "Use one one-shot curve for pitch and filter. Pitch falls by 60 semitones. The high-pass falls with it, about 3 octaves, from about 2 to 4 kHz to 300 Hz.",
+  "Bend the curve so that the fall spends most of its time in the middle and is quick at both ends. Length 150 to 500 ms.",
+  "Give each note another length of the curve by a held random value, and now and then another octave.",
+  "Soft clip, 6 to 12 dB.",
+  "Add an EQ with three or four wide boosts of 4 to 8 dB between 1 and 10 kHz, Q 0.7 to 1.5, and narrower cuts below 1 kHz.",
+  "Move the boosts along drawn paths: two that meet and part, or one that goes up and back. One control moves them all, a random value drives that control.",
+  "Lower a boost where it bites. Then a limiter, and a short room or a dotted delay.",
+  "Write longer notes with a chance of 40 to 60 % each. Let some overlap: they do not start the curve again and glide in the tail."
+ ],
+ "settings": [
+  {
+   "name": "Saw pitch",
+   "sweet": "36 to 48 semitones down",
+   "range": "24 to 60",
+   "below": "reads as a bass note",
+   "above": "single clicks",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Pitch drop",
+   "sweet": "60 semitones",
+   "range": "36 to 72 semitones",
+   "below": "tom-like",
+   "above": "shrill at the start",
+   "moves": "more needs a lower base",
+   "basis": "once"
+  },
+  {
+   "name": "Length of the curve",
+   "sweet": "150 to 500 ms",
+   "range": "60 ms to 1.2 s",
+   "below": "zap",
+   "above": "slow siren",
+   "moves": "random per note",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass slope",
+   "sweet": "24 dB per octave",
+   "range": "12 to 36 dB",
+   "below": "lows leak",
+   "above": "thin",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "High-pass resonance",
+   "sweet": "30 to 55 %",
+   "range": "10 to 75 %",
+   "below": "plain",
+   "above": "whistle, no longer rubber",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Boosts",
+   "sweet": "3 or 4 between 1 and 10 kHz, 4 to 8 dB",
+   "range": "2 to 6, 2 to 12 dB",
+   "below": "just a filter sweep",
+   "above": "piercing",
+   "moves": "wide Q",
+   "basis": "estimate"
+  },
+  {
+   "name": "Q of the boosts",
+   "sweet": "0.7 to 1.5",
+   "range": "0.4 to 2.5",
+   "below": "tilt, no material",
+   "above": "glassy, organic",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cuts below 1 kHz",
+   "sweet": "2 to 5 dB, Q 2 to 4",
+   "range": "0 to 8 dB",
+   "below": "nasal",
+   "above": "hollow",
+   "moves": "never boost there",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speed of the peaks",
+   "sweet": "one path per note, 200 to 600 ms",
+   "range": "100 ms to 2 s",
+   "below": "jitter",
+   "above": "no motion",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chance of a note",
+   "sweet": "40 to 60 %",
+   "range": "20 to 100 %",
+   "below": "rare",
+   "above": "too many",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You think of a material, not of a filter.",
+  "No two in a row have the same length or path.",
+  "The range below 200 Hz is empty."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like glass or a bird",
+   "cause": "Boosts too narrow",
+   "fix": "Q to 1 or lower"
+  },
+  {
+   "hear": "Nasal, like a telephone",
+   "cause": "Boosts below 1 kHz",
+   "fix": "Move them up, cut at 500 to 900 Hz"
+  },
+  {
+   "hear": "Laser instead of rubber",
+   "cause": "Fall too fast at the start, or straight",
+   "fix": "Bend the curve so that the middle lasts longer"
+  },
+  {
+   "hear": "Shrill front",
+   "cause": "More than 5 octaves, or base pitch too high",
+   "fix": "60 semitones, one octave lower base"
+  },
+  {
+   "hear": "Dry and paper-like",
+   "cause": "No resonance",
+   "fix": "Add 15 % to the high-pass"
+  },
+  {
+   "hear": "Volume jumps",
+   "cause": "A peak meets the resonance",
+   "fix": "Limiter behind the EQ, or lower that boost along its path"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Simple version",
+   "change": "An ordinary EQ whose whole curve is shifted left and right by one control, driven by a random value."
+  },
+  {
+   "name": "Bass version",
+   "change": "Pitch fall of 12 to 24 semitones, low-pass instead of high-pass, resonance swell of about 35 % that dies in 180 ms, sub from a clean sine. In our own set this bounced like a rubber band."
+  },
+  {
+   "name": "Rising",
+   "change": "Curve turned over: as if something is pulled until it snaps. End it hard."
+  },
+  {
+   "name": "Pull and let go",
+   "change": "First 200 ms slow and small, then the full drop in 60 ms."
+  },
+  {
+   "name": "Foil",
+   "change": "Mix in a crackle recording under the same EQ at -15 dB."
+  },
+  {
+   "name": "Answering pair",
+   "change": "One at 36 down and left, one at 48 down and right, never at the same time."
+  }
+ ],
+ "notes": [
+  "Long notes show the sound best. In 1/16 it turns into a tick.",
+  "The EQ is half of the instrument here, so tune it with the sound playing and in the track.",
+  "A band-pass in place of the high-pass gives an ordinary squelch: fine, but another sound."
+ ],
+ "related": [
+  "filter-squelch",
+  "croak-lead",
+  "pitch-envelopes",
+  "band-pass-ringing",
+  "zaps",
+  "bendy-bass",
+  "eq-and-masking"
+ ],
+ "terms": [
+  "rubbery",
+  "plastic",
+  "stretch",
+  "foil",
+  "latex",
+  "balloon",
+  "wet",
+  "squelch",
+  "psydub squelch"
+ ]
+}

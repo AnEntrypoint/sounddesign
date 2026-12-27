@@ -1,0 +1,188 @@
+{
+ "slug": "rave-stab",
+ "title": "Rave stab",
+ "section": "leads",
+ "summary": "A short minor chord with a hard front and a thin shining tail, on the offbeat. Its room is built into the sound, so the front stays dry.",
+ "choose": "Choose it for full-on and rave-coloured parts that need harmony without a pad. For a menacing single hit take dark-chord-stab. For a melody take unison-supersaw-lead. It wears out quickly: a phrase of two bars, then a rest.",
+ "why": "A reverb blurs the attack. Quiet unison an octave higher and some noise with a long low tail give the same feeling of space, but begin exactly with the note. The front, 20 dB above that tail, stays clear.",
+ "steps": [
+  "Write the rhythm first, on the offbeats: short chords between the kicks.",
+  "Use a minor triad and move its top note an octave down. Same notes, darker.",
+  "Oscillator 1: saw, one to three voices, the main tone.",
+  "Oscillator 2: one octave up, 12 to 20 dB lower, 8 or more voices, little detune. A cloud, not a supersaw.",
+  "Oscillator 3: sine two octaves up, a few cents off by ear, some voices, very low. Add a little noise.",
+  "Send everything through a 24 dB high-pass at 250 to 500 Hz, resonance almost zero.",
+  "Level envelope: attack 1 to 3 ms, delay 3 to 10 ms, decay 60 to 120 ms to about -25 dB, then release 300 to 800 ms. The small delay puts the hit just behind the kick.",
+  "Multiband compression at low mix lifts noise and tail. Then a small reverb as a hint.",
+  "Outside: a compressor with slow attack, 30 ms or more, driven by its input. The front passes, the body dips, the tail returns. Then EQ out lows and some mids."
+ ],
+ "settings": [
+  {
+   "name": "Tail level under the front",
+   "sweet": "-28 to -20 dB",
+   "range": "-40 to -10 dB",
+   "below": "dry pluck",
+   "above": "a pad",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay to the tail",
+   "sweet": "60 to 120 ms",
+   "range": "30 to 250 ms",
+   "below": "click",
+   "above": "chord",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release",
+   "sweet": "300 to 800 ms",
+   "range": "100 ms to 2 s",
+   "below": "dry",
+   "above": "mud between the hits",
+   "moves": "shorter at high tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay before the envelope",
+   "sweet": "3 to 10 ms",
+   "range": "0 to 25 ms",
+   "below": "hidden by the kick on shared beats",
+   "above": "late",
+   "moves": "only if it falls close to the kick",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass",
+   "sweet": "250 to 500 Hz, 24 dB",
+   "range": "150 Hz to 1 kHz",
+   "below": "fights the bass",
+   "above": "only air",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Octave cloud",
+   "sweet": "one octave up, 12 to 20 dB lower",
+   "range": "6 to 30 dB lower",
+   "below": "a second chord",
+   "above": "dry",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sine on top",
+   "sweet": "two octaves up, 3 to 10 cents off",
+   "range": "0 to 20 cents",
+   "below": "sterile",
+   "above": "sour",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compressor attack",
+   "sweet": "30 to 100 ms",
+   "range": "10 to 100 ms or the maximum",
+   "below": "front is gone",
+   "above": "no harm at this end",
+   "moves": "gain reduction 3 to 8 dB",
+   "basis": "estimate"
+  },
+  {
+   "name": "Multiband compression, mix",
+   "sweet": "15 to 30 %",
+   "range": "5 to 60 %",
+   "below": "tail stays hidden",
+   "above": "hiss and pumping",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Muted reverbs change little: it still seems to stand in a room.",
+  "The chord is recognised although it is shorter than a sixteenth.",
+  "The kick is not quieter when the stab plays."
+ ],
+ "faults": [
+  {
+   "hear": "Smeared front",
+   "cause": "Reverb or unison too loud",
+   "fix": "Take 6 dB from both, single voice for oscillator 1"
+  },
+  {
+   "hear": "Cheap dance chord",
+   "cause": "Wide supersaw in the main layer, root position",
+   "fix": "One voice in the middle, top note an octave down, minor"
+  },
+  {
+   "hear": "Pokes painfully",
+   "cause": "Front above the snare",
+   "fix": "Clip 2 to 3 dB, or attack 3 ms"
+  },
+  {
+   "hear": "Disappears",
+   "cause": "Hits together with the kick or snare",
+   "fix": "Envelope delay 5 to 10 ms, or move it to the offbeat"
+  },
+  {
+   "hear": "Hiss between hits",
+   "cause": "Multiband compression too strong",
+   "fix": "15 % mix, or gate the tail"
+  },
+  {
+   "hear": "Muddy with the bass",
+   "cause": "Low chord notes",
+   "fix": "High-pass 350 Hz, chord an octave up"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Detuned saw stab",
+   "change": "Plain stack of 5 to 7 detuned saws, decay 150 to 300 ms, no sustain, low-pass closing from 8 kHz. Broad and simple."
+  },
+  {
+   "name": "Bloom",
+   "change": "Saw with 2 voices and no detune, a high-pass inside the oscillator at 25 to 30 % for bite. A pluck curve of one bar on the oscillator level. A second curve of one bar raises the reverb mix from dry to about 75 % at once with no smoothing. Light distortion, reverb time about 80 % of its range, lows cut before it. The note dies while its room opens. Render one take that stops dead for a break and one that fades out."
+  },
+  {
+   "name": "Single companion",
+   "change": "Remove the two upper layers, reset the envelope, and play octave jumps in the gaps."
+  },
+  {
+   "name": "Ghost copy",
+   "change": "The same stab far lower in level on the steps between."
+  },
+  {
+   "name": "From behind",
+   "change": "Reverse the long version of the bloom and end it on the first beat."
+  },
+  {
+   "name": "Gate instead of hits",
+   "change": "Hold the chord and let a pattern cut it, see gated-chord-lead."
+  }
+ ],
+ "notes": [
+  "The groove of the hits carries the part. If it does not work with a piano, the sound will not rescue it.",
+  "Judge the length by the gap after the hit, not by the hit.",
+  "In a sober production leave this colour out: it says nineties at once."
+ ],
+ "related": [
+  "dark-chord-stab",
+  "unison-supersaw-lead",
+  "gated-chord-lead",
+  "grid-synth-stabs",
+  "compression-and-transients",
+  "reverse-and-swell",
+  "dub-chords"
+ ],
+ "terms": [
+  "chord hit",
+  "offbeat stab",
+  "90s",
+  "piano stab",
+  "supersaw stab",
+  "minor triad",
+  "built-in reverb"
+ ]
+}

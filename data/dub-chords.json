@@ -130,7 +130,8 @@
  ],
  "notes": [
   "Volume shape belongs on the source and not on the output when a reverb sits in the patch. Otherwise the shape cuts the tail.",
-  "Strummed versions and a drier chord as a first call make the big one larger."
+  "Strummed versions and a drier chord as a first call make the big one larger.",
+  "Echo first, reverb behind it: the repeats then get the room as well."
  ],
  "related": [
   "delay-throws",

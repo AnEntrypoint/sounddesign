@@ -1,0 +1,196 @@
+{
+ "slug": "live-performance",
+ "title": "Live performance and jamming",
+ "section": "work",
+ "summary": "Playing sounds by hand, on stage or into a recorder: few controls, wide musical ranges, safe ends, and routing decided before the first note.",
+ "choose": "Choose it when automation feels drawn and dead, for acid, dub, leads, breaks and fills, and for sets. For exact edits stay with drawn curves. If something repeats all night without change, prepare it as audio.",
+ "why": "A hand moves several things a little unevenly and reacts to what it hears. The listener senses this as intention. It only works if the controls stay musical at each point, since nobody can aim at a small good spot under pressure.",
+ "steps": [
+  "Decide what stays fixed: kick, bass, clock. Prepare them as samples or simple loops.",
+  "Spend live voices and modulators on what changes: percussion, lead, effects.",
+  "Route first: percussion summed to one mono input, wide sounds and reverb on separate stereo inputs. Pads through a reverb of their own.",
+  "Tune every oscillator on a looped root note before you record. Send drones a note too.",
+  "Give 4 to 8 controls, each with its ends at the last good place.",
+  "Join related values on one control: pitch, effect depth and mix for a build; phase and speed of an LFO; glide and sustain.",
+  "Hold one long note so both hands are free, and play the controls.",
+  "Record each pass, dry and wet apart. Change one thing at a time.",
+  "Practise ways out: a mute, a filter that closes, an effect that stops when you let go.",
+  "Listen the next day, cut the best 10 %."
+ ],
+ "settings": [
+  {
+   "name": "Controls per sound",
+   "sweet": "4 to 8",
+   "range": "2 to 16",
+   "below": "no expression",
+   "above": "you search instead of play",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Useful travel of a control",
+   "sweet": "at least 80 % sounds good",
+   "range": "50 to 100 %",
+   "below": "half of it is wasted",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of a pass",
+   "sweet": "3 to 8 min",
+   "range": "1 to 20 min",
+   "below": "not warmed up",
+   "above": "repeats itself",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Passes",
+   "sweet": "3 to 5",
+   "range": "1 to 10",
+   "below": "few choices",
+   "above": "ears tire",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Extreme settings",
+   "sweet": "only while a key is held",
+   "range": "held or latched with a limiter",
+   "below": "no harm at this end",
+   "above": "feedback runs away",
+   "moves": "feedback over 95 %",
+   "basis": "ours"
+  },
+  {
+   "name": "Rounded edges on mutes and gates",
+   "sweet": "about 3 ms",
+   "range": "1 to 15 ms",
+   "below": "clicks",
+   "above": "late or soft",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Latency of the interface",
+   "sweet": "under 10 ms",
+   "range": "2 to 20 ms",
+   "below": "no harm at this end",
+   "above": "you play late",
+   "moves": "move recordings to the grid by eye",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness change by a full turn",
+   "sweet": "up to 6 dB",
+   "range": "0 to 9 dB",
+   "below": "no harm at this end",
+   "above": "jumps out of the mix",
+   "moves": "",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "You can close your eyes and still play the part.",
+  "No control has a place that you avoid.",
+  "Letting go of everything returns to a good, safe sound."
+ ],
+ "faults": [
+  {
+   "hear": "Set collapses after one wrong turn",
+   "cause": "Controls reach silence or howl",
+   "fix": "Limit their ends, limiter on the effect bus"
+  },
+  {
+   "hear": "All sounds move at once",
+   "cause": "One control moves too many things",
+   "fix": "At most three targets that belong together"
+  },
+  {
+   "hear": "Pad out of key",
+   "cause": "Its oscillator gets no note",
+   "fix": "Send the root"
+  },
+  {
+   "hear": "Clicks behind a filter",
+   "cause": "The module's own envelope sits before the filter",
+   "fix": "Leave the oscillator open, shape the level with a separate stage after the filter"
+  },
+  {
+   "hear": "Great moment lost",
+   "cause": "Recorder was off",
+   "fix": "Record from the start"
+  },
+  {
+   "hear": "Wheel has little range",
+   "cause": "Its start lies at an end",
+   "fix": "Set the base in the middle and modulate both ways"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Desk as an instrument",
+   "change": "Many elements running, then faders, filters and sends in a few recorded passes. Fades become uneven and human. Fix details after."
+  },
+  {
+   "name": "Two wheels",
+   "change": "Pitch wheel for rate or bend, modulation wheel for the filter, one held note."
+  },
+  {
+   "name": "Pressure in two halves",
+   "change": "The first half of a push raises level, the second adds density and brightness: a swell with a late sweep."
+  },
+  {
+   "name": "Bend one note of a chord",
+   "change": "Only the last played note bends while the others ring."
+  },
+  {
+   "name": "One key, one chord",
+   "change": "Pressure moves minor to minor seventh to minor ninth and stops there."
+  },
+  {
+   "name": "Speed and phase together",
+   "change": "One control changes phase and speed of the LFO: each place is another figure. Slow randoms can move the control when your hands are busy."
+  },
+  {
+   "name": "Test with a machine first",
+   "change": "An LFO on the control shows its whole range. Then remove it and use your hand."
+  },
+  {
+   "name": "Held effects",
+   "change": "Repeat, freeze, stop: active only while pressed, and new sound enters a frozen room only as long as it is not full."
+  },
+  {
+   "name": "Fishing",
+   "change": "Several long passes, one change at a time, then the best cuts are stretched over several roles."
+  }
+ ],
+ "notes": [
+  "Clock all random sources from the same sixteenth. Then nothing wild can fall out of time.",
+  "In our own instrument a tape stop bends everything down four octaves within one beat and fades. It works at any moment because it ends in silence.",
+  "Loops and hands should have separate levels, so a solo can be raised without the backing.",
+  "Hand over dry and wet versions when someone else arranges."
+ ],
+ "related": [
+  "macros-and-playable-range",
+  "delay-throws",
+  "feedback-sound-design",
+  "techno-structure",
+  "psydub-structure",
+  "resampling-and-freezing",
+  "preset-hygiene"
+ ],
+ "terms": [
+  "jam",
+  "hardware",
+  "modular",
+  "knobs",
+  "set",
+  "controller",
+  "improvisation",
+  "stage",
+  "hands on",
+  "dawless"
+ ]
+}

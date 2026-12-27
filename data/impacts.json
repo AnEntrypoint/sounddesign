@@ -1,0 +1,188 @@
+{
+ "slug": "impacts",
+ "title": "Impacts",
+ "section": "fx",
+ "summary": "One large event on the first beat of a part: a low thump, a wide crash, a chord in a hall, a gong. It says that something has begun.",
+ "choose": "Choose an impact at section starts and in breaks. One in 16 bars is usually enough, and in a running groove the crash alone is better than a boom, because the low end is taken. For small accents take zaps.",
+ "why": "Size is judged from three things: how low it goes, how long it rings and how much later the room answers. So an impact needs a clear front, a low body and a long, filtered tail. If all three are loud it is only loud, since each hides the other.",
+ "steps": [
+  "Take one source for each job: front (0 to 30 ms), body (30 to 400 ms), tail (up to several seconds).",
+  "Body: any kick, or a sine falling from 120 to 40 Hz in 200 ms, tuned to the root or fifth.",
+  "Front: a click, a metal hit or a cut drum, high-passed at 1 kHz, 6 to 10 dB under the body.",
+  "Tail: send the body to three reverbs side by side, small, medium and large, for example 0.6, 2 and 8 s.",
+  "Behind the reverbs cut what has built up: a wide dip at 150 to 400 Hz, highs down from 4 kHz.",
+  "Print the sum as one file. Cut its start so that nothing stands before the hit.",
+  "Take kick and bass out for its first beat, or duck the tail from them.",
+  "Fade the tail so that it is gone before the next change."
+ ],
+ "settings": [
+  {
+   "name": "Body pitch",
+   "sweet": "36 to 55 Hz",
+   "range": "30 to 90 Hz",
+   "below": "not heard, only eats level",
+   "above": "a drum and not an event",
+   "moves": "root or fifth",
+   "basis": "estimate"
+  },
+  {
+   "name": "Body length",
+   "sweet": "300 to 800 ms",
+   "range": "120 ms to 2 s",
+   "below": "a kick",
+   "above": "blocks the bass line",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tail",
+   "sweet": "4 to 8 s",
+   "range": "1 to 20 s",
+   "below": "small",
+   "above": "mud over the new part",
+   "moves": "bars until the next change",
+   "basis": "estimate"
+  },
+  {
+   "name": "Number of reverbs in a stack",
+   "sweet": "3: small, medium, big",
+   "range": "1 to 4",
+   "below": "one size only, flat",
+   "above": "fog",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut on the tail",
+   "sweet": "120 to 200 Hz",
+   "range": "60 to 400 Hz",
+   "below": "fights kick and bass",
+   "above": "loses its size",
+   "moves": "in a break lower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Crash low cut",
+   "sweet": "1 to 3 kHz",
+   "range": "500 Hz to 5 kHz",
+   "below": "washes into snares and leads",
+   "above": "only fizz",
+   "moves": "long reverb, low level",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chord hit, amp decay",
+   "sweet": "80 to 200 ms, sustain 0",
+   "range": "40 to 500 ms",
+   "below": "only a click goes into the hall",
+   "above": "smears the front",
+   "moves": "designed around the tail",
+   "basis": "estimate"
+  },
+  {
+   "name": "How often",
+   "sweet": "once per section, every 16 to 32 bars",
+   "range": "every 4 bars to once in a track",
+   "below": "parts start unmarked",
+   "above": "loses its meaning",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You could say the bar number from it.",
+  "At low volume you still notice it, by its front.",
+  "The first kick after it is not weaker than the second."
+ ],
+ "faults": [
+  {
+   "hear": "Loud but small",
+   "cause": "All in the mids, no gap between front and tail",
+   "fix": "Dip 200 to 500 Hz, give the reverb 30 to 60 ms of pre-delay"
+  },
+  {
+   "hear": "The drop loses its kick",
+   "cause": "Impact body and first kick fall together",
+   "fix": "Leave out the body in a drop, keep only front and tail"
+  },
+  {
+   "hear": "Phasey crash",
+   "cause": "Modulation inside the reverb",
+   "fix": "Switch the reverb's modulation off"
+  },
+  {
+   "hear": "Rumble that will not go",
+   "cause": "Reverb fed with sub",
+   "fix": "Low cut before the reverb at 60 to 100 Hz"
+  },
+  {
+   "hear": "Sounds pasted on",
+   "cause": "Another room and key than the track",
+   "fix": "Tune the body, use the track's own reverb for the tail"
+  },
+  {
+   "hear": "Tail clicks when it is cut",
+   "cause": "Hard end",
+   "fix": "Fade of 50 to 300 ms"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Kick in a hall",
+   "change": "One hit of your own kick with a long reverb, kept as the hit of the break. It fits, because it is from the track."
+  },
+  {
+   "name": "Chord in a hall",
+   "change": "A short high-passed chord, one hit, long convolution reverb. Sweep the high-pass after the hit, so that only the tail changes colour. Variants: strummed notes, a longer one. Let a drier ordinary chord come first as the question. See dub-chords."
+  },
+  {
+   "name": "Gong and bells",
+   "change": "Several gongs layered into one where a crash would stand, very large reverb on it, less on small tuned cymbals above it, and a wide string chord. For psydub and organic styles."
+  },
+  {
+   "name": "Metal hit",
+   "change": "Sine with FM at an offset that is not a multiple of 12 semitones, key tracking off, envelope of 100 to 400 ms on level and FM. A bullet on steel."
+  },
+  {
+   "name": "Crash as air",
+   "change": "A crash with a very high low cut, long unmodulated reverb and low level: air over the drop and no ringing. Only where a new part starts, not every bar."
+  },
+  {
+   "name": "Brass blast",
+   "change": "One slow swell of about a bar, distorted, low cut at 350 to 400 Hz, drowned in three rooms. In bar 2 of a four bar loop. See evolving-pad."
+  },
+  {
+   "name": "Far hit",
+   "change": "A plain saw lead with much reverb, very quiet, once in the whole track. Heard on the third listening."
+  },
+  {
+   "name": "Foley blow",
+   "change": "Gun reloads, explosions, doors, cut short and placed between beats on several tracks with different EQ and rooms."
+  }
+ ],
+ "notes": [
+  "Keep the printed hit and its reverb apart if you may need to change the length of the tail later.",
+  "Sources with lows, mids and highs of their own need no layering. A single gong or slammed door can do all three jobs.",
+  "In a rolling part the listener takes the change itself as impact. Test the section without any hit first."
+ ],
+ "related": [
+  "transitions",
+  "drops",
+  "intros-and-breaks",
+  "reverb-choices",
+  "kick-tail-and-tuning",
+  "downlifters-and-sweeps",
+  "physical-drums"
+ ],
+ "terms": [
+  "boom",
+  "hit",
+  "crash",
+  "slam",
+  "sub drop",
+  "gong",
+  "thump",
+  "section marker",
+  "cinematic hit"
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "slug": "dark-chord-stab",
+ "title": "Dark chord stab",
+ "section": "leads",
+ "summary": "One heavy, short chord hit with a long shadow. It opens a phrase or closes it, and the space after it is half of the sound.",
+ "choose": "Choose it as a mark in the arrangement: first beat of a phrase, end of a fill, first hit of a grid. For a repeating offbeat chord take rave-stab or dub-chords. For a single note accent take one-shot-screech. More than one or two in four bars take its weight away.",
+ "why": "Low mids and close voicing read as dark: the notes nearest to each other rub in the range where the ear is rough. A short source into a very long room lets the room speak alone, so a filter on the source after the hit changes the tail and not the chord.",
+ "steps": [
+  "Take a minor triad between C3 and C4 and put its top note at the bottom. Try the flat second above the root as a passing colour.",
+  "Sound: two saws a few cents apart, or a saw with some FM, plus a square an octave down at half level.",
+  "Low-pass 24 dB at 600 Hz to 2 kHz, resonance 10 to 20 %, envelope of 2 octaves, decay 150 to 300 ms.",
+  "Amp: attack 0 to 3 ms, decay 200 to 400 ms, sustain 0, release 100 ms.",
+  "Drive it lightly after the filter, 4 to 8 dB. A second soft stage is better than one hard one.",
+  "High-pass at 120 to 200 Hz if a bass plays on, lower if it stands alone.",
+  "Reverb: 3 to 8 s, dark, pre-delay 20 to 60 ms, lows cut at 250 Hz, on a send.",
+  "Place it once in the phrase. Render it, normalise, and leave the bar after it thin.",
+  "Duck the tail with the kick by 3 to 6 dB."
+ ],
+ "settings": [
+  {
+   "name": "Lowest chord note",
+   "sweet": "120 to 250 Hz",
+   "range": "80 to 400 Hz",
+   "below": "mud",
+   "above": "harmless",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cutoff at the hit",
+   "sweet": "1 to 4 kHz, falling to 300 to 600 Hz",
+   "range": "600 Hz to 8 kHz",
+   "below": "a thump",
+   "above": "bright rave stab",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Amp decay",
+   "sweet": "200 to 400 ms",
+   "range": "80 ms to 1 s",
+   "below": "tick",
+   "above": "pad",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter attack for a late opening",
+   "sweet": "1 to 20 ms, or 200 to 350 ms for a swelling stab",
+   "range": "0 to 500 ms",
+   "below": "no harm at this end",
+   "above": "the hit is late",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Reverb time",
+   "sweet": "3 to 8 s",
+   "range": "1 to 20 s",
+   "below": "small",
+   "above": "covers the next part",
+   "moves": "one hit at a time",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pre-delay",
+   "sweet": "20 to 60 ms",
+   "range": "0 to 120 ms",
+   "below": "front is blurred",
+   "above": "an echo",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Highest peak against its neighbours",
+   "sweet": "under 12 dB",
+   "range": "up to 15 dB",
+   "below": "no harm at this end",
+   "above": "rings",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Hits per phrase",
+   "sweet": "1 per 2 to 4 bars",
+   "range": "1 per bar to 1 per 16 bars",
+   "below": "ornament",
+   "above": "forgotten",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Swell version: attack of filter and resonance",
+   "sweet": "0.5 to 1 s",
+   "range": "0.2 to 3 s",
+   "below": "a normal stab",
+   "above": "a pad",
+   "moves": "release 1.5 to 2 s",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "After the hit nobody misses the next beat of music.",
+  "The chord is dark on small speakers too, not only quiet.",
+  "The tail has gone, or is ducked, before the next important sound."
+ ],
+ "faults": [
+  {
+   "hear": "It is only low",
+   "cause": "Darkness made by a filter alone",
+   "fix": "Voicing: top note at the bottom, minor, flat second"
+  },
+  {
+   "hear": "Boom in the room",
+   "cause": "Lows go into the reverb",
+   "fix": "Cut the send at 250 Hz"
+  },
+  {
+   "hear": "Sounds like house",
+   "cause": "Root position, even offbeats",
+   "fix": "Turn the chord round, one hit per phrase"
+  },
+  {
+   "hear": "Weak against the drums",
+   "cause": "No front",
+   "fix": "Add a click of 2 to 5 ms, or 6 dB envelope on the drive"
+  },
+  {
+   "hear": "Tail eats the drop",
+   "cause": "Reverb too long or not ducked",
+   "fix": "Cut the printed tail at the bar line with a fade"
+  },
+  {
+   "hear": "Rough and unclear",
+   "cause": "Thirds below 150 Hz",
+   "fix": "Move the chord up a fourth or drop the third in the low octave"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Chord in a huge hall",
+   "change": "Chord through a high-pass, very tight envelope, one hit into a very long convolved room. Move the high-pass after the hit: only the tail changes, brightening or thinning. Put it on an offbeat. Let a drier, plainer chord come first and this one answer. A strummed version, notes 10 to 30 ms apart, and one that holds longer are good relatives."
+  },
+  {
+   "name": "Swelling brass hit",
+   "change": "Saw with 7 to 9 voices, little detune. Low-pass at 25 to 30 %, then a peak filter with some drive in front of the distortion. One envelope, attack 0.5 to 1 s, sustain 30 %, opens low-pass, resonance of the peak, and the low-Q filters in front of two distortions, diode first and soft clip second. Compressor as limiter, low cut at 350 to 400 Hz, small chamber, plate high in the mix, a very long reverb beside it. One note a bar long, every four bars, moved by octaves. Low it is a reese, in the middle brass. Bend it down by less than a tone for a film-like shiver."
+  },
+  {
+   "name": "Saw in the distance",
+   "change": "A plain saw lead note with a large reverb, very quiet, once in a section. Background, not event."
+  },
+  {
+   "name": "Band-pass print",
+   "change": "Print the hit, then sweep a band-pass over the audio for the second appearance."
+  },
+  {
+   "name": "Reverse lead-in",
+   "change": "Reverse a longer version of the tail and end it on the hit. See reverse-and-swell."
+  },
+  {
+   "name": "Ping-pong end",
+   "change": "Send only the last hit of a section to a delay with 60 to 75 % feedback."
+  }
+ ],
+ "notes": [
+  "Chord hits that need a long tail should be rendered: you can then cut, fade and reverse the tail.",
+  "In our own set a dark stab with a release of only 2 ms worked as a dead stop. The silence after it is also a shadow.",
+  "Judge it with the bar before and after, never alone."
+ ],
+ "related": [
+  "rave-stab",
+  "dub-chords",
+  "one-shot-screech",
+  "grid-synth-stabs",
+  "reverse-and-swell",
+  "reverb-choices",
+  "tension-and-release"
+ ],
+ "terms": [
+  "chord hit",
+  "cinematic hit",
+  "brass hit",
+  "inversion",
+  "minor",
+  "impact chord",
+  "hall stab",
+  "swell"
+ ]
+}

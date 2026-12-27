@@ -1,0 +1,197 @@
+{
+ "slug": "one-shot-screech",
+ "title": "One-shot screech",
+ "section": "leads",
+ "summary": "A single saw note whose ringing filter peak is dragged through two hard distortions. Half a bar of attention, then silence and echoes.",
+ "choose": "Choose it as an accent around a main lead: after a phrase, against the grid, before a change. For a repeating line take distorted-resonant-lead. For something wetter and shorter take filter-squelch. Rare is right: two or three shots in four bars.",
+ "why": "A resonant peak is one strong tone. As it moves through the harmonics of the saw, it hits and misses them, and the distortion turns each meeting into a new set of tones. The saw alone sounds like little. The movement of the peak is the scream.",
+ "steps": [
+  "Take one plain saw, one voice. Tune it well down and try each octave. The octave changes the sound more than anything else.",
+  "12 dB low-pass or band-pass, resonance until it whistles, about 85 to 95 %.",
+  "Draw one curve for the cutoff, restarted by the note, as long as the note: half a bar. Start at 300 Hz, rise to 3 or 4 kHz within the first third, fall back slower with one bump.",
+  "Two distortions in series of different kinds, for example a diode curve and a hard clip. Drive each 15 to 30 dB and turn each output down by the same amount.",
+  "Low cut at 250 Hz, clear of kick and bass.",
+  "Render the note dry, normalise, trim its start.",
+  "On the channel: ping-pong delay with feedback of 45 to 65 % and 30 to 45 % mix.",
+  "Make four or five versions: other curve, other distortion pair, other octave. Keep the two that answer each other."
+ ],
+ "settings": [
+  {
+   "name": "Length",
+   "sweet": "1/2 bar",
+   "range": "1/8 to 2 bars",
+   "below": "a zap",
+   "above": "a lead",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Resonance",
+   "sweet": "85 to 95 % of whistling",
+   "range": "70 to 100 %",
+   "below": "a wah",
+   "above": "only the whistle is left",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak travel",
+   "sweet": "300 Hz to 4 kHz",
+   "range": "150 Hz to 7 kHz",
+   "below": "growl",
+   "above": "pain",
+   "moves": "2 to 5 kHz as passage, not as a stop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Saw pitch",
+   "sweet": "2 to 3 octaves below the lead",
+   "range": "1 to 4 octaves",
+   "below": "thin",
+   "above": "separate clicks",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive per stage",
+   "sweet": "15 to 30 dB",
+   "range": "6 to 40 dB",
+   "below": "polite",
+   "above": "hiss",
+   "moves": "output turned down by the same amount",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch bend version",
+   "sweet": "24 semitones up at the start, 12 for a mild one",
+   "range": "5 to 36 semitones",
+   "below": "not noticed",
+   "above": "a siren",
+   "moves": "then the pitch stands",
+   "basis": "once"
+  },
+  {
+   "name": "Long opening version",
+   "sweet": "1 bar",
+   "range": "1 to 4 bars",
+   "below": "a shot",
+   "above": "a riser",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "200 to 350 Hz",
+   "range": "120 to 600 Hz",
+   "below": "meets the bass",
+   "above": "tinny",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo feedback",
+   "sweet": "45 to 65 %",
+   "range": "20 to 80 %",
+   "below": "dry stop",
+   "above": "fills the space for the next shot",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The sound has a beginning, a middle and an end, like a word.",
+  "You notice when it is missing, and you are not tired of it after 32 bars.",
+  "It is loud in the mix, but no single frequency stays longer than a moment."
+ ],
+ "faults": [
+  {
+   "hear": "A constant whistle",
+   "cause": "Cutoff stands still or resonance too high",
+   "fix": "More movement, resonance down by 10 %"
+  },
+  {
+   "hear": "Fizz without tone",
+   "cause": "Source or drive too dense",
+   "fix": "One saw, less drive in the second stage, low-pass at 9 kHz"
+  },
+  {
+   "hear": "Just a filter sweep",
+   "cause": "Too little drive",
+   "fix": "Add the second distortion, 6 dB more"
+  },
+  {
+   "hear": "Harsh stop at 3 kHz",
+   "cause": "The curve rests there",
+   "fix": "Move the plateau to 1 to 2 kHz"
+  },
+  {
+   "hear": "Covers the lead",
+   "cause": "Both sound together",
+   "fix": "Place it in the rests"
+  },
+  {
+   "hear": "Echo hides the kick",
+   "cause": "No low cut in the return",
+   "fix": "Cut the return at 400 Hz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "With a bend",
+   "change": "The same sound plus a one-shot curve on coarse pitch: from the note up 24 semitones and back, at the start or anywhere in the note, then still. The curve turned over goes down first. Put it where the first screech is not, so they answer."
+  },
+  {
+   "name": "Slow yell",
+   "change": "One bar, slow opening curve, less drive, other distortion types. A widening chorus in front of the distortions. One more filter: between the stages it is aggressive, behind both it is cleaner, which suits a long sweep."
+  },
+  {
+   "name": "Two peaks",
+   "change": "High-pass with a band-pass peak in one filter, both moved: more like a throat."
+  },
+  {
+   "name": "Hand-swept scream",
+   "change": "Hold notes and turn the cutoff by hand. Record long, cut the best half bars. See distorted-resonant-lead."
+  },
+  {
+   "name": "Off-key",
+   "change": "A pitch curve that runs above and below the note and lands on no octave, one soft clip, lows cut in front of it. See filter-squelch."
+  },
+  {
+   "name": "Two-part shot",
+   "change": "A dry first shot fades out while another fades in and carries delay and reverb."
+  },
+  {
+   "name": "Reversed",
+   "change": "The simple rising version, reversed, as a pick-up."
+  },
+  {
+   "name": "Print and crush",
+   "change": "Print the shot, then lower its sample rate with a moving low-pass in front. See crushed-formant-squelch."
+  }
+ ],
+ "notes": [
+  "General chain for shots of all kinds: synth, render, normalise, low cut, ping-pong delay with raised feedback and mix.",
+  "Delay after rendering, not in the synth. You can then move a shot without cutting its echoes.",
+  "A shot that is terrible alone may be right reversed, shorter or at another place in the bar. Try the place before you delete it.",
+  "Vary place and length first: repeat a pattern for some bars, then move one shot to where it is not expected."
+ ],
+ "related": [
+  "distorted-resonant-lead",
+  "filter-squelch",
+  "dark-chord-stab",
+  "grid-synth-stabs",
+  "distortion-chains",
+  "call-and-response",
+  "zaps"
+ ],
+ "terms": [
+  "screech",
+  "scream",
+  "accent",
+  "shot",
+  "fx lead",
+  "acid hit",
+  "resonant hit",
+  "yell"
+ ]
+}

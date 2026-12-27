@@ -1,0 +1,216 @@
+{
+ "slug": "vocoder-and-talkbox",
+ "title": "Vocoder and talk box",
+ "section": "fx",
+ "summary": "Words from a voice, notes from a synth. The vocoder joins both, a vowel filter imitates only the mouth. For robot melodies, chants and singing leads.",
+ "choose": "Choose the vocoder when words must be on given notes. Choose a vowel filter on a saw when only a singing character is wanted: it is simpler and more playable. If the voice should sound human, neither fits: use the plain recording and tune it.",
+ "why": "A voice is split into bands and the level of each band is measured. The same bands of a synth are opened by those levels. So the pitch comes only from the synth and the words only from the voice. The synth must have energy in every band, or there is nothing to shape. A mouth is mainly two or three moving peaks, which is why two band-passes on a saw already say ah and oh.",
+ "steps": [
+  "Voice: dry speech, clear, even in level. Synthetic speech is good enough, since its poor tone is hidden.",
+  "Compress it by 6 to 10 dB and add a little air above 4 kHz for the consonants.",
+  "Synth: one saw, or saw plus some noise, one voice, glide 40 to 80 ms, played an octave around C3.",
+  "16 bands, follower attack 2 to 5 ms, release 30 to 80 ms, no shift, normal width.",
+  "Turn the balance between tone and hiss toward tone until word starts no longer spit, but every word is still understood.",
+  "Cut or warp the speech so that each syllable starts on a note.",
+  "Overlapping notes slide. Leave gaps where the word should start afresh.",
+  "Echo at dotted 1/8 with 30 to 45 % feedback, then reverb behind it.",
+  "Move the formant or band shift slowly for life, 2 to 4 semitones over 4 bars."
+ ],
+ "settings": [
+  {
+   "name": "Bands",
+   "sweet": "16",
+   "range": "8 to 40",
+   "below": "words lost, very robotic",
+   "above": "natural but thin, less machine",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Follower release",
+   "sweet": "30 to 80 ms",
+   "range": "10 to 300 ms",
+   "below": "rattles",
+   "above": "words smear into a pad",
+   "moves": "slower for chords",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tone against hiss",
+   "sweet": "80 to 90 % tone",
+   "range": "50 to 100 %",
+   "below": "words spit",
+   "above": "consonants vanish",
+   "moves": "set again with every new sample",
+   "basis": "estimate"
+  },
+  {
+   "name": "Synth register",
+   "sweet": "C2 to C4",
+   "range": "C1 to C5",
+   "below": "unclear words",
+   "above": "thin, few partials to shape",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Glide, robot lead",
+   "sweet": "40 to 80 ms",
+   "range": "0 to 200 ms",
+   "below": "hard steps",
+   "above": "words slide out of place",
+   "moves": "off when each note takes a new word",
+   "basis": "estimate"
+  },
+  {
+   "name": "Formant shift",
+   "sweet": "-3 to +3 semitones, slow",
+   "range": "-12 to +12 semitones",
+   "below": "static",
+   "above": "child or giant",
+   "moves": "centre for the main vocal",
+   "basis": "estimate"
+  },
+  {
+   "name": "Vowel peaks, open",
+   "sweet": "700 and 1100 Hz",
+   "range": "600 to 900 and 1000 to 1400 Hz",
+   "below": "dull oh",
+   "above": "nasal",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Vowel peaks, round",
+   "sweet": "230 and 520 Hz up to 330 and 830 Hz",
+   "range": "200 to 400 and 450 to 900 Hz",
+   "below": "a hum",
+   "above": "turns into ah",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Vowel travel time",
+   "sweet": "0.1 to 1 s speech, 3 to 20 s pad",
+   "range": "50 ms to 20 s",
+   "below": "a click",
+   "above": "no longer heard as a mouth",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Delay mix on the singing lead",
+   "sweet": "0 to 50 % on a control",
+   "range": "0 to 60 %",
+   "below": "dry and small",
+   "above": "words overlap",
+   "moves": "only mids and highs repeat",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "A stranger can write down the words after two hearings.",
+  "The notes can be sung back without the words.",
+  "No burst of noise at the start of a word."
+ ],
+ "faults": [
+  {
+   "hear": "Words can't be understood",
+   "cause": "Synth too dull or voice too quiet in the highs",
+   "fix": "Brighter saw, noise in the synth, lift the voice above 3 kHz"
+  },
+  {
+   "hear": "Spitting S and T",
+   "cause": "Too much hiss",
+   "fix": "More tone, less noise, a dip of the voice at 6 to 8 kHz"
+  },
+  {
+   "hear": "Line turns into a chord smear",
+   "cause": "Synth is polyphonic and notes overlap",
+   "fix": "One voice with glide"
+  },
+  {
+   "hear": "Dead and flat",
+   "cause": "Static bands and a steady saw",
+   "fix": "Slow shift, a little detune, glide between some notes"
+  },
+  {
+   "hear": "Words drift from the beat",
+   "cause": "Speech has its own timing",
+   "fix": "Cut it into words and place each on a note"
+  },
+  {
+   "hear": "Howl on one note",
+   "cause": "One band and the synth's harmonic meet",
+   "fix": "Lower that band by 3 to 6 dB"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Chant snapped to a scale",
+   "change": "A sung sample with strong vibrato drives the pitch of the synth, which is forced onto a scale. Fast tracking, almost no glide: the vibrato becomes a quick trill between scale notes. One set in use: root, flat second, flat third, flat sixth, flat seventh. Move the formant slowly. The band shift works almost like a filter sweep, band spread gives width."
+  },
+  {
+   "name": "Sparse chops with long tails",
+   "change": "Cut that chant into short pieces, echo mix and feedback well up, about three bars of space, then the next. Or stretch the sample into one long melodic line."
+  },
+  {
+   "name": "New word on each note",
+   "change": "Load the phrase as single words behind the vocoder. Each key press takes the next one: forwards, backwards, back and forth, or random, so the sentence scrambles itself. Legato off. Stretch short words until all last about the same."
+  },
+  {
+   "name": "Chords",
+   "change": "Synth with several voices, one key plays a minor seventh chord. The voice becomes harmony, warm instead of robotic."
+  },
+  {
+   "name": "Crossed bands",
+   "change": "The level of one voice band opens another synth band. Words are lost, the rhythm of speech stays: for drops, fills and scenery. Wider, narrower or shifted bands do it more gently."
+  },
+  {
+   "name": "Singing monk",
+   "change": "One saw, one voice, glide. A vowel filter with two controls: vowel, and throat size, which moves all peaks together. Ping-pong at dotted 1/8 whose lows are cut. Move the vowel while notes slide. The vowel control may also move the size, in either direction, so one hand does more."
+  },
+  {
+   "name": "Yelping monk",
+   "change": "A synced LFO on pitch, upward only, 0 to 12 semitones, drawn flat with curved bumps at chosen steps."
+  },
+  {
+   "name": "Digital robot",
+   "change": "A little sample-rate reduction with some drive, mixed low under a vowel voice."
+  },
+  {
+   "name": "Speech as a lead",
+   "change": "Speech, then reverb to smear it into a stream, then a frequency shifter, then a tuned resonator played by notes. Shift up is thin, down is dark, the note stays."
+  },
+  {
+   "name": "Vowel in the oscillator",
+   "change": "A speech-type oscillator straight into the level stage, no filter behind it, random on its controls. Distortion before the level stage keeps the dirt equal on every note."
+  }
+ ],
+ "notes": [
+  "The voice's own pitch does not matter in a vocoder. It matters only if its pitch drives the synth.",
+  "Listen to single bands alone once: you learn which ones carry the words.",
+  "Set the octave in the oscillator so that all your voice patches sit in the same place on the keys.",
+  "Without a formant filter two band-passes side by side do the job. See formants-and-vowels."
+ ],
+ "related": [
+  "formants-and-vowels",
+  "vocal-glitch",
+  "vocal-chop",
+  "croak-lead",
+  "choir-and-vocal-pad",
+  "resonators-as-effects",
+  "robotic-lead"
+ ],
+ "terms": [
+  "robot voice",
+  "talking synth",
+  "vowel",
+  "formant filter",
+  "singing synth",
+  "monk voice",
+  "speech",
+  "chant",
+  "sibilance"
+ ]
+}

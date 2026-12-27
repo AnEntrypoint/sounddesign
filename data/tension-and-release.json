@@ -1,0 +1,191 @@
+{
+ "slug": "tension-and-release",
+ "title": "Tension and release",
+ "section": "music",
+ "summary": "Making the listener want something and then giving it. It works with notes, rhythm, spectrum, space and density, and mostly by leaving things out.",
+ "choose": "Use it wherever a track feels flat although all sounds are good. First look for something to remove. Only if the part is already thin, add a riser or a drone. In music that is meant to float, such as ambient, keep the arcs very small.",
+ "why": "The ear predicts. A pattern that is known and then broken, a note that wants to move, a missing bass: each leaves an open question. The release is strong in relation to how clear the question was, not how loud the answer is.",
+ "steps": [
+  "Find what the listener relies on: bass, kick, a loop, a key.",
+  "Remove or bend one of these for 1 to 8 bars. One at a time is clearer than all.",
+  "Let one element insist while the others leave: one offbeat note, one pulsing tone.",
+  "Move one value steadily towards the end: density, brightness, speed or register.",
+  "Shorten the units: 4 bars, 2 bars, 1 bar, half a bar.",
+  "Leave a gap of 1/8 to one beat directly before the answer.",
+  "Bring back exactly what was missing, in full, at the first beat.",
+  "Keep something for the next time: the second release needs one element more than the first."
+ ],
+ "settings": [
+  {
+   "name": "Length of an arc",
+   "sweet": "8 to 16 bars",
+   "range": "1 to 64 bars",
+   "below": "an effect",
+   "above": "attention leaves",
+   "moves": "slower styles longer",
+   "basis": "estimate"
+  },
+  {
+   "name": "Missing bass before a drop",
+   "sweet": "1 to 4 bars",
+   "range": "1 beat to 16 bars",
+   "below": "not noticed",
+   "above": "the floor empties",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gap before the release",
+   "sweet": "1/8 to 1 beat",
+   "range": "0 to 1 bar",
+   "below": "weak",
+   "above": "sounds like a fault",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tension note",
+   "sweet": "+1 semitone above the root",
+   "range": "+1, +6 or +11 semitones",
+   "below": "rest",
+   "above": "random",
+   "moves": "short on strong beats, longer on weak ones",
+   "basis": "several"
+  },
+  {
+   "name": "Detuned layer for unease",
+   "sweet": "20 to 50 cents, quiet",
+   "range": "5 to 100 cents",
+   "below": "a chorus",
+   "above": "plainly wrong",
+   "moves": "about 50 cents still grooved in one track",
+   "basis": "estimate"
+  },
+  {
+   "name": "Octave lift of a loop",
+   "sweet": "every 4 to 8 bars",
+   "range": "2 to 16 bars",
+   "below": "a melody",
+   "above": "no climb",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop against the bar",
+   "sweet": "5, 6, 7 or 9 steps over 16",
+   "range": "3 to 15 steps",
+   "below": "no friction",
+   "above": "lost",
+   "moves": "lock it after 1 to 4 bars",
+   "basis": "several"
+  },
+  {
+   "name": "Loudness fall in the tense part",
+   "sweet": "2 to 4 LU under the drop",
+   "range": "0 to 8 LU",
+   "below": "drop can't rise",
+   "above": "a stop",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You lean forward before the change.",
+  "The release would be missed if it came one bar later.",
+  "The drop is not louder than before and still feels larger."
+ ],
+ "faults": [
+  {
+   "hear": "The drop disappoints",
+   "cause": "Nothing was taken away before it",
+   "fix": "Take the bass out for 2 bars, lows of all others too"
+  },
+  {
+   "hear": "Tension without end",
+   "cause": "Release comes too late or only half",
+   "fix": "Shorten the arc, bring back bass and kick together"
+  },
+  {
+   "hear": "Always the same trick",
+   "cause": "Every section uses one riser",
+   "fix": "Change the means: note, density, space, loop length"
+  },
+  {
+   "hear": "Tense all the time",
+   "cause": "Dissonance and density stay up",
+   "fix": "Give 8 calm bars with root and few sounds"
+  },
+  {
+   "hear": "Sounds wrong and not tense",
+   "cause": "Many foreign notes at once",
+   "fix": "One foreign note, the rest on the root"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bass to one note",
+   "change": "Cut the pattern to one single note repeated on the offbeat, taken from the same bass, and take out some stabs. Energy goes up because the groove got simpler. No riser needed."
+  },
+  {
+   "name": "Early change",
+   "change": "Let the listener learn which sounds close a section, always in the same bar. Then play them one bar early: the change is accepted although it is off the eight-bar plan. Thin out before it."
+  },
+  {
+   "name": "Drift and lock",
+   "change": "A loop of six notes over four beats drifts for one or more bars, then is cut so that it meets the bar again. The meeting is the release."
+  },
+  {
+   "name": "Off by a little",
+   "change": "An effect whose bend misses the octave beside others that are in key. The slight clash hides the loop."
+  },
+  {
+   "name": "Dry then wet",
+   "change": "Dry hits for 8 bars, then one with the full room."
+  },
+  {
+   "name": "Voicing",
+   "change": "The same minor triad with its top note an octave lower is darker. Use the dark one before and the normal one after."
+  },
+  {
+   "name": "Slow bends",
+   "change": "Upward note bends over whole bars in a pad. Short bends only sound hurried."
+  },
+  {
+   "name": "Half key",
+   "change": "A chord that belongs to both parts, held, before the harmony moves."
+  },
+  {
+   "name": "Energy by replacement",
+   "change": "Closed hat on the offbeat first. When the open hat takes over, the part rises without a new idea."
+  },
+  {
+   "name": "Wobble rate",
+   "change": "A free filter wobble that speeds up while the notes stay in time."
+  }
+ ],
+ "notes": [
+  "Tension by subtraction leaves headroom for the release. Tension by adding uses it up.",
+  "A part without change is not flat if one small thing in it is open: a loop of nine, a half answered phrase.",
+  "A drone on the root makes every other note a question. See melody-and-scale."
+ ],
+ "related": [
+  "drops",
+  "risers",
+  "transitions",
+  "polyrhythm-and-swing",
+  "melody-and-scale",
+  "variation-over-bars",
+  "psydub-structure",
+  "techno-structure"
+ ],
+ "terms": [
+  "build",
+  "suspense",
+  "contrast",
+  "anticipation",
+  "payoff",
+  "energy",
+  "dissonance",
+  "breakdown"
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "slug": "comb-filters",
+ "title": "Comb filters",
+ "section": "synthesis",
+ "summary": "A very short delay fed back into itself. Its repeats come so fast that they are heard as a note. It turns clicks and noise into strings and pipes, and any static tone into something hollow or metallic.",
+ "choose": "Take it when a sound should ring at the played note or gain a metallic body. For wood, bars and bells, whose overtones are not whole multiples, take modal-resonators. As a mix effect on drums and voices see resonators-as-effects. For moving notches without a pitch take phaser-filters.",
+ "why": "A repeat every 1/f seconds is a tone of frequency f: 10 ms gives 100 Hz, 4.55 ms gives 220 Hz. All whole multiples fit into that time and ring too. If the feedback is turned upside down, only the odd multiples survive and the tone falls an octave. Each round loses a little, so ring time is delay time x 3 / -log10(feedback): at 220 Hz a feedback of 90 % rings 0.3 s, 98 % 1.5 s and 99.5 % 6 s.",
+ "steps": [
+  "Set key tracking to 100 %. Without it the comb drones on one note.",
+  "Hold an A and turn the comb's frequency until a tuner shows A. If it has a base note, set it to an A in any octave. Work in semitones, not in hertz.",
+  "Choose the sign: plus is string and saw, minus is hollow, wind and square.",
+  "Feed it something short: a 5 to 20 ms burst of noise, a click, a drum hit. Or something steady: noise for a bow or a flute.",
+  "Raise the feedback to 96 to 98.5 % for a pluck, and give the voice a long release, or you never hear the ring.",
+  "Set the low-pass inside the loop. It makes the highs die first, as on a real string.",
+  "Let velocity raise the feedback or open the low-pass in the loop.",
+  "Follow it with an EQ or a few band-passes as a body, then a limiter against wild notes."
+ ],
+ "settings": [
+  {
+   "name": "Key tracking",
+   "sweet": "100 %",
+   "range": "99 to 101 %, or 0 for a fixed colour",
+   "below": "out of tune",
+   "above": "out of tune",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Feedback, tuned pluck",
+   "sweet": "96 to 98.5 %",
+   "range": "85 to 99.7 %",
+   "below": "a dull knock",
+   "above": "notes pile up",
+   "moves": "lower notes ring longer at the same value",
+   "basis": "estimate"
+  },
+  {
+   "name": "Feedback, colour on a tone",
+   "sweet": "40 to 80 %",
+   "range": "20 to 90 %",
+   "below": "slight phase colour",
+   "above": "a note of its own",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Exciter length",
+   "sweet": "5 to 20 ms",
+   "range": "1 to 60 ms",
+   "below": "a tick",
+   "above": "covers the ring",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass in the loop",
+   "sweet": "3 to 7 kHz",
+   "range": "800 Hz to 15 kHz",
+   "below": "muffled, short",
+   "above": "wiry and metallic",
+   "moves": "velocity opens it by 1 to 2 octaves",
+   "basis": "estimate"
+  },
+  {
+   "name": "Voice release",
+   "sweet": "0.5 to 3 s",
+   "range": "0.1 to 10 s",
+   "below": "ring cut off, setting seems to do nothing",
+   "above": "notes blur",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Interval between source and comb",
+   "sweet": "unison or an octave below",
+   "range": "-24 to +24 semitones",
+   "below": "dark, robotic",
+   "above": "metallic",
+   "moves": "try fifths for a special colour",
+   "basis": "once"
+  },
+  {
+   "name": "Velocity to feedback",
+   "sweet": "1 to 3 points",
+   "range": "0 to 8 points",
+   "below": "all notes equally long",
+   "above": "some notes never end",
+   "moves": "low velocity dry, a few high ones open",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sweep of a frozen chorus as comb",
+   "sweet": "delay 1 to 15 ms, rate 0, feedback 40 to 80 %",
+   "range": "0.5 to 30 ms",
+   "below": "thin treble colour",
+   "above": "an echo",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch bend range",
+   "sweet": "1 to 2 semitones, sent to the comb and not to the exciter",
+   "range": "0.2 to 12 semitones",
+   "below": "stiff",
+   "above": "sounds like a tape",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "A chromatic scale is in tune, high and low.",
+  "The exciter alone sounds like nothing. The comb gives it a note.",
+  "The tail loses its highs before it loses its level."
+ ],
+ "faults": [
+  {
+   "hear": "Every note has the same pitch",
+   "cause": "No key tracking",
+   "fix": "100 %"
+  },
+  {
+   "hear": "In tune in the middle, sharp or flat at the ends",
+   "cause": "Delay of filters in the loop, or tracking not exactly 100 %",
+   "fix": "Correct tracking by a fraction of a percent, or tune for the used range"
+  },
+  {
+   "hear": "Notes stop dead",
+   "cause": "Voice release too short",
+   "fix": "Release at least as long as the ring"
+  },
+  {
+   "hear": "Single notes explode",
+   "cause": "Source and comb agree on a strong frequency",
+   "fix": "Limiter or compressor behind it, less feedback, or a new interval"
+  },
+  {
+   "hear": "A hum under everything",
+   "cause": "Noise between the hits keeps feeding it",
+   "fix": "Gate or expand the source so that only the peaks get in"
+  },
+  {
+   "hear": "Fine alone, sour in the track",
+   "cause": "Tuned by eye, or a random source on the delay time",
+   "fix": "Tune by ear to the root, remove modulation from the comb pitch"
+  },
+  {
+   "hear": "Pitch bend has no effect",
+   "cause": "The bend moves only the exciter",
+   "fix": "Send the bend to the comb frequency"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Pluck with random front",
+   "change": "Key-tracked comb struck by a click whose vowel, cutoff and pitch are new on each note. Attack always new, tail always in key. See resonant-pluck-lead."
+  },
+  {
+   "name": "Colour on FM",
+   "change": "A subtle comb behind a static FM tone gives life. A comb off the root at 20 to 40 % gives depth and strangeness."
+  },
+  {
+   "name": "Frozen chorus or flanger",
+   "change": "Rate 0, feedback up. In front of a distortion it reads as resonance, behind it as unison, in front of a reverb as a dirty little room."
+  },
+  {
+   "name": "Timing tool that rings",
+   "change": "A delay of about 10 ms with feedback opened only on some steps gives metallic ticks in a hat line."
+  },
+  {
+   "name": "Spread",
+   "change": "Tune left and right a few cents or semitones apart. Chaotic and wide. Off for melodies."
+  },
+  {
+   "name": "Two combs",
+   "change": "A comb with random pitch feeds the tuned one: odd fronts, right notes."
+  },
+  {
+   "name": "Comb pad",
+   "change": "Repeat the exciter in time with the tempo. The rings overlap into a pad that never dies. See comb-pad."
+  },
+  {
+   "name": "Loop as player",
+   "change": "A percussion loop with its floor gated strikes the comb, notes come from the bass line an octave or more up. The loop says when, the notes say which."
+  }
+ ],
+ "notes": [
+  "The wave of the source matters little when it is short. It only colours the front. Noise and an oscillator together are fine.",
+  "The best place to modulate is in front of the comb: pitch, filter or frequency shift of the source changes the tone and can never be out of tune.",
+  "A comb after a glitch chain pulls it into the key at about 30 % wet.",
+  "Saw-like and square-like resonators are just the two signs of the feedback. The saw one clicks more, the square one is hollow."
+ ],
+ "related": [
+  "string-models",
+  "modal-resonators",
+  "resonators-as-effects",
+  "resonant-pluck-lead",
+  "comb-pad",
+  "plucked-strings",
+  "bowed-and-blown-tones",
+  "phaser-filters"
+ ],
+ "terms": [
+  "resonator",
+  "flanger",
+  "tuned delay",
+  "feedback comb",
+  "metallic",
+  "hollow",
+  "negative feedback",
+  "pluck"
+ ]
+}

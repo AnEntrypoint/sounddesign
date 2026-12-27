@@ -1,0 +1,220 @@
+{
+ "slug": "zaps",
+ "title": "Zaps and blips",
+ "section": "fx",
+ "summary": "A very short sound whose pitch or filter moves so fast that the movement is the sound: lasers, drops, whoops, blips. It marks a place in the bar and leaves room at once.",
+ "choose": "Choose a zap for single accents in the holes of a groove, as an answer to a lead, or to announce a break. If the movement should last longer than half a bar take risers or downlifters-and-sweeps. If it should talk or croak, take one of the squelch pages. If it should hit with weight, take impacts.",
+ "why": "A fast glide passes through many frequencies before the ear can name one, so it is heard as an event and not as a note. A filter peak that moves through noise or a rich wave does the same without any pitch. Because no note is heard, a zap fits any harmony. It needs dry space around it, since a tail hides the very movement that makes it.",
+ "steps": [
+  "Take a sine for a clean laser, a saw for a dirty one, noise for a hissing one. One voice, key tracking off, so that each key gives the tuned sound.",
+  "Draw a one-shot pitch curve: start 36 to 60 semitones above the resting pitch, fall in 60 to 200 ms, steep first and then flat. Smoothing 0. Leave the curve a little uneven, a perfect line sounds like a test tone.",
+  "Level: attack 0 to 2 ms, end within 80 to 250 ms, no sustain.",
+  "With noise or a saw use a band-pass of 24 dB per octave, resonance 50 to 75 %, and put the same curve on its cutoff.",
+  "Add a second movement at another speed: a wobble that slows down, a filter that goes the other way, or a new random value for each hit.",
+  "Give a sine some distortion, 6 to 12 dB, so that overtones follow the fall and small speakers can play it.",
+  "Cut the lows at 150 to 300 Hz so that it never meets kick and bass.",
+  "Print it, bring the level up, then put a ping-pong delay with raised feedback on the audio and not in the patch.",
+  "Make 6 to 10 versions by redrawing the curve, then place two or three of them, not all."
+ ],
+ "settings": [
+  {
+   "name": "Pitch fall, laser",
+   "sweet": "36 to 60 semitones",
+   "range": "12 to 84 semitones",
+   "below": "reads as a tom or a siren",
+   "above": "only a click is left",
+   "moves": "less at high notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fall time, laser",
+   "sweet": "60 to 200 ms",
+   "range": "20 to 500 ms",
+   "below": "a tick",
+   "above": "a slide with a pitch, comic",
+   "moves": "shorter at high tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whoop, siren type",
+   "sweet": "24 semitones in one shot",
+   "range": "12 to 36 semitones",
+   "below": "a wobble",
+   "above": "a laser",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Octave-jump zap, depth",
+   "sweet": "24 semitones in three places: low, middle, high",
+   "range": "12 to 36 semitones",
+   "below": "reads as a melody note",
+   "above": "jumps out of the mix",
+   "moves": "octaves only, so it is always in key",
+   "basis": "once"
+  },
+  {
+   "name": "Resonance on noise",
+   "sweet": "50 to 75 %",
+   "range": "30 to 90 %",
+   "below": "a puff of wind",
+   "above": "a whistle with one loud pitch",
+   "moves": "more resonance is more zap",
+   "basis": "estimate"
+  },
+  {
+   "name": "Step rate of random blips",
+   "sweet": "1/16",
+   "range": "1/32 to 1/8",
+   "below": "a rattle",
+   "above": "single notes with no flow",
+   "moves": "always locked to the clock",
+   "basis": "several"
+  },
+  {
+   "name": "Echo time as a tone",
+   "sweet": "65 ms, free",
+   "range": "20 to 120 ms",
+   "below": "a comb tone",
+   "above": "separate repeats",
+   "moves": "filtered, moderate feedback",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "150 to 300 Hz",
+   "range": "80 to 600 Hz",
+   "below": "random steps drop into the sub",
+   "above": "thin and scratchy",
+   "moves": "higher when bass is busy",
+   "basis": "estimate"
+  },
+  {
+   "name": "Zaps in a phrase",
+   "sweet": "1 to 3 in four bars",
+   "range": "1 in sixteen bars to 2 a bar",
+   "below": "no effect",
+   "above": "the ear stops noticing them",
+   "moves": "more in a build",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the zap muted the bar still works, with it the same bar has a place you wait for.",
+  "You can't hum it, but you can imitate it.",
+  "It leaves the bass and the first note of the next beat untouched.",
+  "On small speakers the whole fall is heard and not only its start."
+ ],
+ "faults": [
+  {
+   "hear": "It sounds like a cheap toy laser",
+   "cause": "One even pitch fall on a bare sine",
+   "fix": "Bend the curve, add a little noise and 6 dB of distortion, end it sooner"
+  },
+  {
+   "hear": "A click at the start",
+   "cause": "Level opens at once at a high point of the wave",
+   "fix": "Attack of 1 to 3 ms, or start the wave at zero"
+  },
+  {
+   "hear": "Too sharp, hurts",
+   "cause": "Curve starts far above 8 kHz with smoothing 0",
+   "fix": "Start lower, raise smoothing slightly, low-pass at 8 to 10 kHz with resonance 0"
+  },
+  {
+   "hear": "It clashes with the lead",
+   "cause": "Its end rests on a foreign note",
+   "fix": "Let it end on the root, or keep pitch moves to octaves"
+  },
+  {
+   "hear": "It vanishes in the mix",
+   "cause": "A sine too low in pitch and with no overtones",
+   "fix": "Distort it, or raise it an octave"
+  },
+  {
+   "hear": "The bass jumps when it plays",
+   "cause": "Random steps reach the low end",
+   "fix": "Low cut after the synth, or narrow the random range"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two-speed laser",
+   "change": "Noise into a 24 dB band-pass. A fast wobble on the cutoff, 8 to 20 Hz. A second one-shot ramp pulls down cutoff and wobble rate together, so the pulses slow down as they fall. See downlifters-and-sweeps for the long version."
+  },
+  {
+   "name": "Megaphone whoop",
+   "change": "Sine with a drawn two octave curve. Multiband compression, a sine folder with about 9 dB of drive, then a high-pass whose cutoff follows the same curve, chorus, a 65 ms echo, reverb. Multiband compression suits it, since it gives a crisp top."
+  },
+  {
+   "name": "Stepped bleeps",
+   "change": "One sine. Coarse pitch from a drawn row of 16 random flat steps that repeats, mostly high values. Print one version stepped and one with smoothing turned up half way, which makes liquid slides. A limiter catches the few hits that jump out. Place them as answers to a chord."
+  },
+  {
+   "name": "Pinging noise",
+   "change": "Noise into a 24 dB band-pass with high resonance. Random steps at 1/16 around a chosen centre, on both sides of it. A second, one-bar movement carries the centre down. Keep the random range small enough that the sweep is still heard."
+  },
+  {
+   "name": "Wobble siren",
+   "change": "Saw with a phase-smearing warp. A free pitch LFO swings above and below the note, a second drawn LFO changes the speed of the first, both also move the smear."
+  },
+  {
+   "name": "Frame blips",
+   "change": "Print that siren into a wavetable. Each note takes one random frame and holds it: another tone each time from one patch. Multiband compression lifts the quiet frames. Leave gaps, so it is easy to slice."
+  },
+  {
+   "name": "Drop of water",
+   "change": "Sine whose pitch curves upward, rounded at the end. A random value per note sets the speed of the rise, so every drop has another size. Distortion for overtones, reverb with a filter before and after it."
+  },
+  {
+   "name": "Whoop from an echo",
+   "change": "A steady sine inside a delay whose time is swept by a ramp. The echo bends whatever is in it."
+  },
+  {
+   "name": "Echo that each hit bends",
+   "change": "Single drum hits into a delay. A follower on the hit and a new random value per hit both move the time. Print a lot, keep a few. The ugly ones are good reversed."
+  },
+  {
+   "name": "Another synthesis type each step",
+   "change": "A multi-model oscillator: random picks kick, noise, FM or pluck on every sixteenth, another random the pitch, an LFO with changing speed the tone. Record minutes and cut the best. Also good for fills."
+  },
+  {
+   "name": "Gated wet chirps",
+   "change": "Saw, two moving filters, level cut in sixteenths with rounded ramps, then several all-pass smearers, light distortion, reverb. Redraw the filter curves for rising, falling, slow and quick versions."
+  },
+  {
+   "name": "Womp",
+   "change": "Low register, two octaves of pitch sweep only at the start, a slower filter of its own, and a reverb that waits about 100 ms, the length of the attack."
+  }
+ ],
+ "notes": [
+  "For grids, limit pitch moves of effects to octaves. The harmony then stays with the leads.",
+  "Random blips become a rhythm once all random sources run from the same sixteenth clock. Free-running ones sound like a mistake.",
+  "One zap patch gives a sweep too: replace the cycling curve by one single ramp and send it to several filters.",
+  "Sine for pitch movement, saw or noise for filter movement: a filter needs something to cut."
+ ],
+ "related": [
+  "downlifters-and-sweeps",
+  "risers",
+  "game-sounds",
+  "one-shot-screech",
+  "filter-squelch",
+  "pitch-envelopes",
+  "delay-throws",
+  "psytrance-grid"
+ ],
+ "terms": [
+  "laser",
+  "pew",
+  "blip",
+  "bleep",
+  "whoop",
+  "siren",
+  "one shot",
+  "sfx",
+  "drip",
+  "chirp",
+  "womp",
+  "pitch dive"
+ ]
+}

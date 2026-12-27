@@ -78,6 +78,24 @@
    "above": "blurred attack",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Detune of a single unison saw",
+   "sweet": "about 2 % of the unison range",
+   "range": "0.5 to 5 %",
+   "below": "unison sounds flat",
+   "above": "lows smear, the hit loses its front",
+   "moves": "judge it on the low notes",
+   "basis": "once"
+  },
+  {
+   "name": "Filter decay, gritty type",
+   "sweet": "157 to 185 ms, sustain 0",
+   "range": "100 to 300 ms",
+   "below": "a tick",
+   "above": "no pulse",
+   "moves": "tempo",
+   "basis": "once"
   }
  ],
  "right": [
@@ -123,18 +141,29 @@
   {
    "name": "Vintage spread",
    "change": "Small fixed differences per voice in pan, fine tuning, phase, envelope time, cutoff and resonance. 2 to 5 % each is enough."
+  },
+  {
+   "name": "Gritty phase-modulated saw",
+   "change": "One saw, three octaves down, small unison detune of about 2 %, phase randomness 0 %. A sine that follows the keys, two octaves below the note, moves the phase of the saw at audio rate, full depth, smoothing 0. Low-pass opened by an envelope with sustain 0 and a decay of 157 to 185 ms. Metallic, robotic grit, yet tight, since the start is always the same. If the synth has no phase modulation, a key-tracked LFO at audio rate does it."
+  },
+  {
+   "name": "Pump inside the patch",
+   "change": "Oscillator level at 0. An LFO of 1/4, locked to the song and not to the notes, opens it with a drawn duck: steep dip on the kick, rise after it, smoothing just above 0 against clicks. A second curve, tighter or more open, on the same level. One control fades between both, so the pumping changes through the track."
   }
  ],
  "notes": [
-  "Only the pulse drone and the pad-to-pluck idea come from lessons. The numbers on this page are our judgement until more is gathered.",
-  "Ready loops in this style are good sketches: keep the notes, replace the sounds with your own."
+  "The gritty saw, the inner pump, the pulse drone and the pad-to-pluck idea are taught; the table says which values are. The two-oscillator recipe in the steps is our judgement.",
+  "Ready loops in this style are good sketches: keep the notes, replace the sounds with your own.",
+  "Compare the grit by muting the modulation for a moment. If you miss only fizz, lower it."
  ],
  "related": [
   "bass-patterns",
   "unison-and-detune",
   "bass-filter-envelope",
   "square-saw-bass",
-  "reference-listening"
+  "reference-listening",
+  "sidechain-and-pumping",
+  "phase-distortion-and-warps"
  ],
  "terms": [
   "retro bass",

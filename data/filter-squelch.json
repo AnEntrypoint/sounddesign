@@ -1,0 +1,211 @@
+{
+ "slug": "filter-squelch",
+ "title": "Filter squelch",
+ "section": "leads",
+ "summary": "A resonant filter that is dragged quickly across a saw, often against a pitch that moves the other way. The wet, talking comment between the lines of psytrance.",
+ "choose": "Choose it for short answers and wet accents. For rubber and plastic take rubber-squelch, for croaks on held notes croak-lead, for a digital mouth crushed-formant-squelch. For a line with slides take acid-lead. Keep it out of the main melody: its own pitch is only a gesture.",
+ "why": "The ear follows the resonant peak like the mouth of a speaker. If pitch falls while the peak rises, the two movements part and the sound seems to turn inside out. Closing gives a squelch, opening gives its mirror image.",
+ "steps": [
+  "Take one saw, one voice, and play it LOW, between C1 and C3. High notes don't squelch.",
+  "Put it through a high-pass of 24 to 36 dB with a resonance of 30 to 60 %.",
+  "Use one envelope for two targets in opposite directions: pitch starts 12 to 36 semitones high and falls to the note, the high-pass starts low and rises by 2 to 4 octaves.",
+  "Sustain 0, so a held note squelches once. Decay 120 to 350 ms.",
+  "Bulge the curve: it stays up at first and then falls. That gives the body.",
+  "Lengthen the decay until you hear the whole movement and stop there.",
+  "Velocity to the decay a little and to the cutoff a little, so each hit bends differently.",
+  "Put a second filter behind it for long sweeps by hand, then slight distortion behind that.",
+  "Send: more delay than reverb. Dotted eighth, lows cut at 300 Hz.",
+  "Let a generator write only gates and velocities on one note, new every bar, and keep the good bars."
+ ],
+ "settings": [
+  {
+   "name": "Played note",
+   "sweet": "C1 to C3",
+   "range": "C0 to C4",
+   "below": "single clicks",
+   "above": "a zap",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass slope",
+   "sweet": "36 dB per octave",
+   "range": "12 to 48 dB",
+   "below": "rumble under it",
+   "above": "very thin",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Resonance",
+   "sweet": "30 to 60 %",
+   "range": "15 to 90 %",
+   "below": "a wave of the hand",
+   "above": "whistle",
+   "moves": "24 dB band-pass takes more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch envelope",
+   "sweet": "12 to 36 semitones",
+   "range": "0 to 60",
+   "below": "only a filter",
+   "above": "a laser",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter travel",
+   "sweet": "2 to 4 octaves",
+   "range": "1 to 6 octaves",
+   "below": "dull",
+   "above": "passes too fast",
+   "moves": "against the pitch",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay",
+   "sweet": "120 to 350 ms",
+   "range": "50 ms to 1 s",
+   "below": "tick",
+   "above": "a slow yawn",
+   "moves": "random or by velocity",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance swell in place of a high fixed value",
+   "sweet": "25 to 50 % extra for 50 to 300 ms",
+   "range": "10 to 70 %, 6 ms to 1.5 s",
+   "below": "flat",
+   "above": "squeals",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Drive behind it",
+   "sweet": "3 to 9 dB",
+   "range": "0 to 20 dB",
+   "below": "polite",
+   "above": "hiss",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch of the notes",
+   "sweet": "one note",
+   "range": "one note plus octaves",
+   "below": "no harm at this end",
+   "above": "fights the lead",
+   "moves": "change of pitch 0 %",
+   "basis": "once"
+  },
+  {
+   "name": "Slot in the bar",
+   "sweet": "2 to 4 squelches in 2 bars",
+   "range": "1 to 8",
+   "below": "missed",
+   "above": "a carpet",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "One hit sounds like one syllable with a beginning and an end.",
+  "The sound of the bass stays free: nothing below 150 Hz.",
+  "Four hits in a row are four different words."
+ ],
+ "faults": [
+  {
+   "hear": "Zap instead of squelch",
+   "cause": "Note too high or decay too short",
+   "fix": "Octave down, 200 ms or more"
+  },
+  {
+   "hear": "Rumble when it closes",
+   "cause": "Low-pass or band-pass with a full saw",
+   "fix": "High-pass version, or remove the lowest harmonics"
+  },
+  {
+   "hear": "Cute but weak",
+   "cause": "No drive",
+   "fix": "3 to 6 dB after the filter, soft clip"
+  },
+  {
+   "hear": "Same every time",
+   "cause": "No velocity or random",
+   "fix": "Velocity to decay and cutoff, a new value per note"
+  },
+  {
+   "hear": "Rings into the next one",
+   "cause": "Resonance over 80 % with a long release",
+   "fix": "Release 20 to 60 ms"
+  },
+  {
+   "hear": "Clashes with the chord",
+   "cause": "Pitch curve ends off the note, unwanted",
+   "fix": "End it on the root, or limit the moves to octaves"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Off-key squiggle",
+   "change": "Saw in the higher octave, 24 dB band-pass, high resonance. A freely drawn curve on pitch, both above and below the note, not landing on an octave: 5 to 20 semitones each way. A second drawn curve on cutoff, high to low. One soft or hard clip whose own high-pass, low Q, cuts the lows first, so only the clicky part is driven. Low to high on the cutoff is the inverted squelch. Beside shots in key it breaks the loop feeling."
+  },
+  {
+   "name": "Double, left and right",
+   "change": "One LFO moves cutoff and pitch together twice in its cycle. Another flips the oscillator's pan: first blip left, second right. No effects needed. A single one with another curve shape and no pan is the plain version."
+  },
+  {
+   "name": "Random sub squelches",
+   "change": "A saw 48 semitones down through a 24 dB band-pass, stepped random at 1/16 on pitch with half depth, another at 1/4 on cutoff with three quarters depth. Compressor, then a second low-resonance filter by hand. See band-pass-ringing."
+  },
+  {
+   "name": "Gated wet chirps",
+   "change": "One plain saw, held note. Moving band-pass, then a second filter with its own shape. Level cut by a 1/16 gate whose steps are rounded ramps. Several all-pass smears, light distortion, reverb. Redraw the two filter shapes for rising, falling, slow and quick versions."
+  },
+  {
+   "name": "Water drop",
+   "change": "One sine. A rising ramp, bent into a curve with a rounded end, on pitch, upward only: 12 to 30 semitones in 60 to 250 ms. A held random value per note sets its speed. Distortion gives the sine some overtones, reverb with a filter in front and one behind. One note in eighths, 40 to 50 % of them play. Tables instead of the sine give digital drops."
+  },
+  {
+   "name": "One note, random mouth",
+   "change": "Saw, band-pass, one random cutoff per note upward from a base, lows cut. 1/16 with about 70 % of the notes removed."
+  },
+  {
+   "name": "Octave zap with a tail",
+   "change": "Saw stack, low-pass opened by rounded ramps, more at the end of the phrase where a high-pass also rises. Pitch by a synced LFO with three places over 24 semitones. One held note. Distortion and filter behind it."
+  },
+  {
+   "name": "Sliced",
+   "change": "Record a bar, slice it, play the slices in a new order with a shrinking loop. See breakbeats."
+  }
+ ],
+ "notes": [
+  "Bank first: render several curves and lengths of one patch, each kind on its own track, then cut and place until no bar in the phrase repeats a sweep.",
+  "Make the second version while the first is playing. You hear whether it answers or only repeats.",
+  "In organic and tribal styles the hits may sit slightly off the grid. Lock only the last one before a change.",
+  "Pitch moves by octaves are always safe. Free pitch is a spice.",
+  "Turn delay and reverb off while rendering. Tails cut at the edit are the usual flaw."
+ ],
+ "related": [
+  "rubber-squelch",
+  "croak-lead",
+  "band-pass-ringing",
+  "one-shot-screech",
+  "acid-lead",
+  "resonance",
+  "zaps",
+  "crushed-formant-squelch"
+ ],
+ "terms": [
+  "squelch",
+  "psytrance squelch",
+  "wet",
+  "drip",
+  "water drop",
+  "acid blip",
+  "talking filter",
+  "high-pass squelch",
+  "chirp"
+ ]
+}

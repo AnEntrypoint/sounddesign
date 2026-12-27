@@ -1,0 +1,214 @@
+{
+ "slug": "polyrhythm-and-swing",
+ "title": "Polyrhythm and swing",
+ "section": "music",
+ "summary": "Two ways to escape the straight grid: loops of other lengths that drift across the bar, and hits that come a little late on purpose.",
+ "choose": "Choose polyrhythm to keep a short loop fresh for minutes. Choose swing to make sixteenths breathe. In fast full-on with three bass notes per beat use very little of both, since the bass marks every sixteenth and everything beside it sounds wrong. With a sparse bass you are free.",
+ "why": "A loop of nine steps meets the bar at a new place each time and returns only after nine bars, so the ear hears change where nothing changes. Lateness works differently: a hit 10 to 20 ms behind its place is still heard on its beat but feels heavier and more relaxed.",
+ "steps": [
+  "Write a figure of 5, 6, 7 or 9 sixteenths and let it repeat over 4/4. Keep kick and bass at 16.",
+  "Let it run 2 to 4 bars, then cut it so that it starts again on beat 1.",
+  "For swing, split the sixteenths: odd ones on one lane, even ones on the other.",
+  "Delay only the even lane: a fully wet delay with zero feedback works as a pure shift. Start at 10 ms and go up in steps of 1 ms while the track plays.",
+  "Set it by feel, then never move it again. Movement belongs to decay and tone.",
+  "Give each lane its own decay, moved by a slow stepped LFO, the second copy at another phase.",
+  "Put free rolls in the holes of the bass: three hits in a space where no sixteenth stands, or five hits over two beats.",
+  "Lock the last hit of every fill to a clear place, the offbeat eighth, so the ear finds the grid again."
+ ],
+ "settings": [
+  {
+   "name": "Loop length over 16 steps",
+   "sweet": "9, 7, 6 or 5",
+   "range": "3 to 15",
+   "below": "heard as triplets or a roll",
+   "above": "no pattern",
+   "moves": "shorter drifts faster",
+   "basis": "several"
+  },
+  {
+   "name": "Bars before it locks",
+   "sweet": "2 to 4",
+   "range": "1 to 16",
+   "below": "no drift",
+   "above": "lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lateness of every second sixteenth",
+   "sweet": "10 to 20 ms",
+   "range": "3 to 35 ms",
+   "below": "straight",
+   "above": "limps",
+   "moves": "one sixteenth lasts 15000 / BPM ms, so 10 ms is a tenth of it at 150 BPM",
+   "basis": "estimate"
+  },
+  {
+   "name": "Accent cycle in hats",
+   "sweet": "3 beats over 4",
+   "range": "3 to 7 steps",
+   "below": "march",
+   "above": "random",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Off-grid effect hits",
+   "sweet": "5 to 25 ms late or early",
+   "range": "0 to 40 ms",
+   "below": "stiff",
+   "above": "mistakes",
+   "moves": "organic styles more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Five in two beats",
+   "sweet": "one hit each 40 % of a beat",
+   "range": "3, 5 or 7 hits",
+   "below": "only a triplet feel",
+   "above": "a roll",
+   "moves": "only with a sparse bass",
+   "basis": "once"
+  },
+  {
+   "name": "Bass notes per bar that leave room",
+   "sweet": "4 to 6",
+   "range": "1 to 8",
+   "below": "no floor",
+   "above": "grid is fixed by the bass",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phase offset between copied LFOs",
+   "sweet": "90 to 180 degrees",
+   "range": "20 to 340 degrees",
+   "below": "layers move together",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Euclid hits over 16",
+   "sweet": "3, 5, 7",
+   "range": "2 to 13",
+   "below": "single hits, no pattern",
+   "above": "a stream with a hole",
+   "moves": "another number per layer",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can't count the loop but your body has no doubt about the beat.",
+  "Taking the swing away makes the part feel poorer, not cleaner.",
+  "After the fill the first kick feels like coming home."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like bad timing",
+   "cause": "Different lateness in each layer",
+   "fix": "Same swing for all parts that play sixteenths, or a bass with fewer notes"
+  },
+  {
+   "hear": "Muddy groove",
+   "cause": "Rolls between the notes of a rolling bass",
+   "fix": "Straighten the rolls or thin the bass"
+  },
+  {
+   "hear": "Drift is annoying",
+   "cause": "The loop has a strong accent that keeps moving",
+   "fix": "Lower its accent, or lock it every 2 bars"
+  },
+  {
+   "hear": "No swing audible",
+   "cause": "The shift is on both lanes, or the sound has a slow attack",
+   "fix": "Only the even hits, short attack"
+  },
+  {
+   "hear": "Metallic ring in the hats",
+   "cause": "The shifting delay has feedback",
+   "fix": "Feedback 0, or use the ring now and then on purpose"
+  },
+  {
+   "hear": "Everything pumps together",
+   "cause": "All layers share one LFO phase",
+   "fix": "Move the copies by a quarter or half cycle"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Nine-note runner",
+   "change": "A running line of nine sixteenths, for example taken from a guitar figure. It never sounds obvious."
+  },
+  {
+   "name": "Six against four",
+   "change": "Six scale notes as an arp. Cut it after one or more bars so that it meets the bar, then let it drift again."
+  },
+  {
+   "name": "Three-beat riff",
+   "change": "A bent lead riff of three beats loops against four."
+  },
+  {
+   "name": "Hat with one accent",
+   "change": "Only the accents of the closed hat loop over three beats, all else over four: a polyrhythm from one hat."
+  },
+  {
+   "name": "Stumbling bass",
+   "change": "Some notes exactly on the kick, every second one a little beside it, with ducking. A percussion loop in another rhythm above makes it a polyrhythm. The bass can stay simple. See swampy-psytech-bass."
+  },
+  {
+   "name": "Hand drums on the bass",
+   "change": "Congas or tabla play the bass rhythm. Each hit differs, so each bass note seems different."
+  },
+  {
+   "name": "Four lanes",
+   "change": "A lane for each sixteenth of the beat, each with its own decay, effect and lateness."
+  },
+  {
+   "name": "Colour polyrhythm",
+   "change": "A constant stream of sixteenths, a filter move on every third step only."
+  },
+  {
+   "name": "Triplets at the end",
+   "change": "The last six notes of a phrase as triplets over a straight groove."
+  },
+  {
+   "name": "Slowing roll",
+   "change": "See transitions: the loop gets longer and ends on the offbeat."
+  },
+  {
+   "name": "Beating as rhythm",
+   "change": "A detuned stack dived so low that its beating becomes clicks. Stretch them onto the grid."
+  },
+  {
+   "name": "Tables of 4 and 5",
+   "change": "Pitch steps in fours, colour steps in fives: repeats after 20 notes."
+  }
+ ],
+ "notes": [
+  "Note length makes accents too. On constant sixteenths a moving decay lets hats breathe, enough for a techno loop from noise.",
+  "Snare on 2 and 4 is the anchor that allows everything else to be crooked.",
+  "One LFO copied with other phases is a slow, controlled kind of chance."
+ ],
+ "related": [
+  "percussion-loops",
+  "hi-hats-and-noise",
+  "bass-patterns",
+  "swampy-psytech-bass",
+  "probability-and-sequencers",
+  "variation-over-bars",
+  "techno-structure"
+ ],
+ "terms": [
+  "groove",
+  "shuffle",
+  "polymeter",
+  "odd loop",
+  "triplets",
+  "timing",
+  "late",
+  "humanise",
+  "euclidean",
+  "off grid"
+ ]
+}

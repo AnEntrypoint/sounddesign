@@ -1,0 +1,176 @@
+{
+ "slug": "phaser-filters",
+ "title": "Phaser filters",
+ "section": "synthesis",
+ "summary": "A row of notches cut into a spectrum and moved. Slow it is a colour, frozen per note it speaks, and moved at the speed of the note it makes a tone like FM.",
+ "choose": "Take it for robotic, nasal leads and for liquid movement on rich, steady sounds. It does nothing for a sine. When the ringing has to be in tune take comb-filters. For drums that should sound wet a frequency shifter is stronger, see liquid-drums.",
+ "why": "All-pass filters turn the phase of each frequency by another amount. Mixed with the dry sound, places turned by half a cycle vanish. With feedback the ranges between the notches turn into peaks. Unlike a comb the notches aren't at whole multiples, so they sound like a mouth or a room and not like a note.",
+ "steps": [
+  "Feed it a dense spectrum: FM, a saw stack, noise or a driven tone. If you only have a plain wave, add an unheard modulator to it first.",
+  "Stop the phaser's own movement. Set the centre by hand and listen from end to end.",
+  "Choose the sign of the feedback. The negative version is hollower and often the better one for a voice.",
+  "Raise the feedback until it speaks, at most to about 90 %.",
+  "Decide how the centre moves: one new place on each note, a slow sweep, or a sine that follows the key.",
+  "Keep both channels alike for a lead. Offset them for pads and stabs.",
+  "Put distortion before it for more material, very light distortion after it for glue."
+ ],
+ "settings": [
+  {
+   "name": "Feedback, speaking lead",
+   "sweet": "75 to 90 %",
+   "range": "50 to 90 %",
+   "below": "dull colour",
+   "above": "rings and whistles",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Feedback, slow colour",
+   "sweet": "20 to 50 %",
+   "range": "0 to 70 %",
+   "below": "thin swish",
+   "above": "nasal all the time",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Centre",
+   "sweet": "500 Hz to 3 kHz",
+   "range": "200 Hz to 6 kHz",
+   "below": "affects only the body",
+   "above": "only air",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "New place per note, range",
+   "sweet": "2 to 3 octaves",
+   "range": "1 to 5 octaves",
+   "below": "no phrase",
+   "above": "unrelated sounds",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slow rate",
+   "sweet": "0.05 to 0.2 Hz",
+   "range": "0 to 1 Hz",
+   "below": "frozen",
+   "above": "seasick",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Audio-rate depth",
+   "sweet": "10 to 40 %",
+   "range": "2 to 100 %",
+   "below": "a hint of grain",
+   "above": "harsh noise",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Audio rate, ratio to the note",
+   "sweet": "1",
+   "range": "0.25 to 8",
+   "below": "growl",
+   "above": "metal",
+   "moves": "whole numbers and halves stay in tune",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level change against the dry sound",
+   "sweet": "within 2 dB",
+   "range": "within 4 dB",
+   "below": "loses against the dry one",
+   "above": "seems better only because it is louder",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Several notes on one pitch sound like words.",
+  "Each note keeps its colour until its end when the place is set per note.",
+  "No single place in the sweep whistles."
+ ],
+ "faults": [
+  {
+   "hear": "Nothing happens",
+   "cause": "The source is a sine or very dark",
+   "fix": "Add FM, use a saw, or drive it first"
+  },
+  {
+   "hear": "Whistling",
+   "cause": "Feedback above about 90 %",
+   "fix": "Lower it, or add a soft clip in or after it"
+  },
+  {
+   "hear": "Sweep steps or crackles",
+   "cause": "Smoothing off at slow speed, or the centre moves per block",
+   "fix": "Smoothing on for slow sweeps, off only at audio rate"
+  },
+  {
+   "hear": "Audio-rate version is unstable",
+   "cause": "Free start phase, smoothing or a stereo offset",
+   "fix": "Fixed oscillator phase, smoothing 0, stereo offset 0"
+  },
+  {
+   "hear": "Bass loses weight",
+   "cause": "A notch passes the fundamental",
+   "fix": "High-pass the phaser path at 150 to 300 Hz"
+  },
+  {
+   "hear": "Sounds like the seventies",
+   "cause": "Even triangle movement on a clean chord",
+   "fix": "Move it by random steps, or less often and further"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Speaking gate line",
+   "change": "Saw with an FM modulator, both an octave down, one pitch in broken 1/16. A held random value per note on the centre, a second one switched to on or off on the sustain. See robotic-lead."
+  },
+  {
+   "name": "FM without an FM synth",
+   "change": "Saw with fixed phase, centre moved by a sine at the note's own frequency, smoothing 0. Partials appear in tune with the note. Feedback adds bite, the phaser type changes the tone."
+  },
+  {
+   "name": "Printed rounds",
+   "change": "Render that tone to a wavetable while the oscillator phase, the feedback or the type rises in one straight line over a bar. Switch the phaser off, narrow the table to its best stretch, scan slowly, phase it again."
+  },
+  {
+   "name": "Slow goa colour",
+   "change": "Rate near 0.1 Hz behind a super saw with a resonant high-pass."
+  },
+  {
+   "name": "Ripple table",
+   "change": "A spectral filter with rippled curves gives a phaser whose notches can be anywhere. For pads. See spectral-filtering."
+  },
+  {
+   "name": "In an acid chain",
+   "change": "Phaser between distortion and EQ, or after a soft clip in front of a dotted delay."
+  }
+ ],
+ "notes": [
+  "Any effect works as a synthesis method once an oscillator that follows the key moves its main control. Its own LFO usually ends at a few hertz, so stop it and drive it from outside.",
+  "More stages mean more notches: 4 for a wide swish, 8 to 12 for speech and water.",
+  "In our own instrument each side of a phaser has notches of its own, because equal ones gave low stabs no width."
+ ],
+ "related": [
+  "robotic-lead",
+  "phaser-gated-lead",
+  "comb-filters",
+  "modulation-effects",
+  "fm-basics",
+  "formants-and-vowels"
+ ],
+ "terms": [
+  "notch",
+  "all-pass",
+  "swirl",
+  "talking lead",
+  "audio rate",
+  "false fm",
+  "negative feedback"
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "slug": "string-models",
+ "title": "String models",
+ "section": "synthesis",
+ "summary": "A burst or a stream of noise into a tuned delay with a low-pass in its loop. The same loop is plucked, struck, bowed or blown, depending only on what is fed in.",
+ "choose": "Read this to build the engine. The finished sounds stand on plucked-strings and bowed-and-blown-tones. For bars and bells take modal-resonators. If you want one specific real instrument, a sample or a resynthesis is quicker, see recreating-a-sound.",
+ "why": "A wave runs along a string and back, once for each cycle of the note. The delay is that round trip. At each turn some highs are lost, which the low-pass imitates. A bow sticks and slips many times a second, so it is not one push but a jagged stream of them.",
+ "steps": [
+  "Set a delay or comb filter to the note, key tracking 100 %, feedback 96 to 99.5 %. Tune it with a tuner: the middle of the control is often octaves away.",
+  "Put a low-pass into the loop, 3 to 7 kHz.",
+  "Give the voice a long release. The string is silent as soon as its voice ends.",
+  "Pluck: noise with a spike of 3 to 15 ms, no smoothing. A breathy recorded noise with random start is better than plain white.",
+  "Bow: hold the noise and move its level by a fast curve that rises and then zigzags. Fade that movement in over 100 to 500 ms, add a little random to its rate.",
+  "Blow: the same as the bow, with the feedback turned to minus and the noise tuned lower.",
+  "Filter the noise before the loop: this is the brightness of the player. The low-pass in the loop is the age of the string.",
+  "Velocity: harder opens the loop low-pass, raises the noise and the feedback a little. Leave a floor so soft notes don't vanish.",
+  "Send the pitch bend to the delay, 1 to 2 semitones.",
+  "Add a body: a notch near the fundamental, two or three broad peaks between 200 Hz and 1.5 kHz, then light saturation, chorus and reverb."
+ ],
+ "settings": [
+  {
+   "name": "Feedback, plucked",
+   "sweet": "98 to 99.7 %",
+   "range": "92 to 99.95 %",
+   "below": "banjo",
+   "above": "never ends",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Feedback, bowed or blown",
+   "sweet": "95 to 99 %",
+   "range": "85 to 99.5 %",
+   "below": "breathy",
+   "above": "howls",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass in the loop",
+   "sweet": "3 to 7 kHz",
+   "range": "800 Hz to 14 kHz",
+   "below": "felt",
+   "above": "steel wire",
+   "moves": "velocity 1 to 2 octaves",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pluck length",
+   "sweet": "3 to 15 ms",
+   "range": "1 to 60 ms",
+   "below": "needle",
+   "above": "bow",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bow movement, rate",
+   "sweet": "8 to 25 Hz with random",
+   "range": "4 to 60 Hz",
+   "below": "strokes",
+   "above": "motor",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bow movement, depth",
+   "sweet": "30 to 70 %",
+   "range": "10 to 100 %",
+   "below": "organ",
+   "above": "flutter, make the zigzag shallower",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bow, fade in",
+   "sweet": "100 to 500 ms",
+   "range": "20 ms to 2 s",
+   "below": "scrape",
+   "above": "arrives late",
+   "moves": "fade the depth, don't smooth the shape",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bow against pluck, level",
+   "sweet": "10 to 18 dB less noise for the bow",
+   "range": "6 to 24 dB less",
+   "below": "bow too loud",
+   "above": "bow too soft",
+   "moves": "balance by ear while morphing",
+   "basis": "estimate"
+  },
+  {
+   "name": "Key tracking",
+   "sweet": "100 %",
+   "range": "99 to 101 %",
+   "below": "out of tune",
+   "above": "out of tune",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Bend range",
+   "sweet": "1 to 2 semitones",
+   "range": "0.2 to 5",
+   "below": "stiff",
+   "above": "unreal",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Playing harder changes the tone first and the level second.",
+  "Pluck and bow in the same patch are equally loud.",
+  "The last second of a pluck is almost a sine."
+ ],
+ "faults": [
+  {
+   "hear": "Flutters like a helicopter",
+   "cause": "Bow curve too deep or too even",
+   "fix": "Shallower zigzag, random rate"
+  },
+  {
+   "hear": "Pluck has no attack",
+   "cause": "A leftover level attack from the bow setting",
+   "fix": "Move the level attack to 0 with the same macro"
+  },
+  {
+   "hear": "Synthetic buzz",
+   "cause": "No low-pass in the loop",
+   "fix": "Set it to 4 kHz"
+  },
+  {
+   "hear": "Every pluck identical",
+   "cause": "The noise starts at the same sample",
+   "fix": "Random start for each note"
+  },
+  {
+   "hear": "Fizz in the bow",
+   "cause": "Noise too bright",
+   "fix": "Low-pass 2 to 5 kHz in front, high-pass at 150 Hz against rumble, then make up the gain"
+  },
+  {
+   "hear": "Distortion spits",
+   "cause": "Drive sees the whole noise",
+   "fix": "Low-pass first, drive after it"
+  },
+  {
+   "hear": "Bends don't sound",
+   "cause": "Bend moves the exciter only",
+   "fix": "Send it to the delay"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Pluck to bow on one control",
+   "change": "Move the peak of the exciter curve from the far left to the middle, lower it a little and slow the curve. Or cross-fade two curves in opposite directions. A bent response has a place halfway with a light pluck taken over by a bow. Velocity can drive it: soft and hard notes in one chord differ."
+  },
+  {
+   "name": "Mallet, pluck, bow",
+   "change": "Three exciters in this order on one cross-fade: a short sine-like tone, a noise burst, sustained noise. Neighbours blend naturally."
+  },
+  {
+   "name": "Woodwind",
+   "change": "Minus feedback, bow setting, low register, deeper noise, more reverb and less delay. Other loop types change the instrument completely."
+  },
+  {
+   "name": "Pan pipe or reed pad",
+   "change": "Same patch, exciter with a slow curved attack."
+  },
+  {
+   "name": "Bow on a model oscillator",
+   "change": "If the synth has a string model with a bow: amount on key pressure, position on a slow random value, long attack, several voices so that notes ring on."
+  },
+  {
+   "name": "Ensemble on one note",
+   "change": "Five voices spread over exciter, body, decay and attack instead of tuning."
+  },
+  {
+   "name": "Spring inside the patch",
+   "change": "All-pass filter and all-pass delay in series, the whole doubled with slightly other times."
+  },
+  {
+   "name": "Body by tracked EQ",
+   "change": "Several bands that follow the note, boosting and cutting overtones, two settings morphed from hollow to plucky. Parallel is better than in series."
+  },
+  {
+   "name": "Struck by grains",
+   "change": "Granular texture with short plucky grains on the string: part pad, part percussion."
+  }
+ ],
+ "notes": [
+  "Bend the curves of all modulations. Straight ones sound mechanical.",
+  "Imitate what the player's body moves, for example the hand position or the mouth, and give that one movement to one filter.",
+  "Noise through an open filter is a hat. The same noise through a tuned loop is an instrument.",
+  "Two loops tuned a few cents apart beat like a real pair of strings."
+ ],
+ "related": [
+  "plucked-strings",
+  "bowed-and-blown-tones",
+  "comb-filters",
+  "modal-resonators",
+  "noise-as-a-source",
+  "comb-pad"
+ ],
+ "terms": [
+  "plucked delay line",
+  "physical modelling",
+  "bow",
+  "pluck",
+  "exciter",
+  "damping",
+  "waveguide",
+  "violin",
+  "guitar",
+  "flute model"
+ ]
+}

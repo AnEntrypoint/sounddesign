@@ -1,0 +1,192 @@
+{
+ "slug": "phase-distortion-and-warps",
+ "title": "Phase distortion and warps",
+ "section": "synthesis",
+ "summary": "Bending the way an oscillator reads its cycle: squeezed, bent, folded, pulse-shaped, split into odd and even, or read by another oscillator. One wave gives many tones without a filter.",
+ "choose": "Take a warp when a plain wave should move from within, when random values must stay mild, or when no filter slot is free. For strong metallic tones take fm-basics. For grit that depends on level take waveshaping-and-folding, which works on height instead of time.",
+ "why": "A wave is read at even speed. If one part is read faster and the rest slower, the cycle still lasts as long, so the note stays, but its corners get sharper and overtones appear. A warp therefore never puts a sound out of tune unless it is moved very fast.",
+ "steps": [
+  "Start with a sine for bends and folds, with a saw for splits and filters inside the oscillator.",
+  "Turn each warp slowly over its full range and note the two or three places where the tone speaks.",
+  "Set the resting place at the first of them and let an envelope, velocity or a random value move to the second.",
+  "For the robust psychedelic lead: sine with a small fold, its phase pushed by a sine 12 or more semitones lower.",
+  "Limit the travel. The last 20 % of most warps is thin or noisy.",
+  "Print the result if you like one frame, and use it as a plain wave.",
+  "Check high notes for folding tones, and low-pass if they whistle."
+ ],
+ "settings": [
+  {
+   "name": "Phase push by a low sine",
+   "sweet": "30 to 80 %",
+   "range": "10 to 100 %",
+   "below": "sine",
+   "above": "dense hiss",
+   "moves": "can go much higher than FM amount",
+   "basis": "estimate"
+  },
+  {
+   "name": "FM instead of the push",
+   "sweet": "5 to 20 %",
+   "range": "0 to 40 %",
+   "below": "no change",
+   "above": "pitch blurs",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fold on the same sine",
+   "sweet": "10 to 30 %",
+   "range": "0 to 60 %",
+   "below": "dull",
+   "above": "buzz",
+   "moves": "fold and push together give most variations",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bend of a modulator wave",
+   "sweet": "0 to +10 % sways, near -100 % wobbles",
+   "range": "-100 to +100 %",
+   "below": "tame",
+   "above": "unstable with the modulator two octaves down",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass inside the oscillator",
+   "sweet": "25 to 30 % of its range",
+   "range": "10 to 60 %",
+   "below": "no squelch",
+   "above": "only fizz",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low-pass inside the oscillator for a dark swell",
+   "sweet": "25 to 30 %, opened by an envelope",
+   "range": "10 to 70 %",
+   "below": "silent",
+   "above": "no swell",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Pulse width across voices",
+   "sweet": "-60 to +60 %",
+   "range": "-80 to +80 %",
+   "below": "all alike",
+   "above": "some voices vanish",
+   "moves": "keep the top below the maximum",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slow movement of a warp",
+   "sweet": "0.05 to 0.3 Hz",
+   "range": "0.01 to 2 Hz",
+   "below": "still",
+   "above": "restless",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stretch of partials",
+   "sweet": "1 to 4 %",
+   "range": "0 to 15 %",
+   "below": "a string",
+   "above": "a bell or a drum skin",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The pitch does not move while the warp does.",
+  "The warp can be swept in the track without jumps in level over 6 dB.",
+  "The two resting places sound like two vowels of one voice."
+ ],
+ "faults": [
+  {
+   "hear": "Click or zipper while moving",
+   "cause": "Steps in the control, or a table that jumps between frames",
+   "fix": "Smooth it by 3 to 10 ms, choose a table with even steps"
+  },
+  {
+   "hear": "A pad clicks",
+   "cause": "Warp or table position hits a discontinuity",
+   "fix": "Lower the upper limit"
+  },
+  {
+   "hear": "Pitch rises when the warp moves",
+   "cause": "A phase that keeps moving is a pitch shift",
+   "fix": "Slow the modulation, or move it both ways"
+  },
+  {
+   "hear": "Hollow bass",
+   "cause": "The warp empties the fundamental",
+   "fix": "Clean sine under it, warp only the upper part"
+  },
+  {
+   "hear": "Whistling at high notes",
+   "cause": "Partials above half of the sample rate fold back",
+   "fix": "Oversampling, a lower warp for high notes, low-pass at 12 kHz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Squeeze as tone control",
+   "change": "Squeezing a printed bass wave to one side moves the balance from mids to highs. A cheap tone knob without phase trouble."
+  },
+  {
+   "name": "Odd or even only",
+   "change": "Keep the odd harmonics in one copy and the even in another. The basis of a wide sound without chorus, see wide-lead."
+  },
+  {
+   "name": "Shape into noise",
+   "change": "Frame A is a sine, frame B the same sine with random points on it. A few milliseconds from B to A is a tuned strike noise. The same envelope on a fold gives the thonk."
+  },
+  {
+   "name": "Scrambled partials",
+   "change": "Move the upper partials by a fixed seed. Another seed gives another glass. Step the seed at 1/16, see glass-textures."
+  },
+  {
+   "name": "Partials in clusters",
+   "change": "The same very short envelope on a warp that gathers partials into groups makes a plucked bell more metallic."
+  },
+  {
+   "name": "Blown onset",
+   "change": "A very short envelope on the stretch of the partials, inside the attack. It must not be heard as a pitch blip."
+  },
+  {
+   "name": "Phase smear in the oscillator",
+   "change": "A disperse warp on a saw gives a wobbling laser tone. Two LFOs on pitch and warp make a siren. See zaps."
+  },
+  {
+   "name": "Skin",
+   "change": "Near-triangle wave, partials stretched, short decay: a drum head instead of a string."
+  }
+ ],
+ "notes": [
+  "In a synth with both, phase distortion acts like the mild FM of older digital synths. Under random values it stays musical longer.",
+  "Warps in a stack can have another value for each voice. That is often better than detune for a pad.",
+  "A warp slot can hold a filter. Then the voice has one filter more, already inside the oscillator."
+ ],
+ "related": [
+  "fm-basics",
+  "wavetables",
+  "waveshaping-and-folding",
+  "robotic-lead",
+  "wide-lead",
+  "glass-textures",
+  "hard-sync"
+ ],
+ "terms": [
+  "pd",
+  "bend",
+  "squeeze",
+  "pwm",
+  "pulse width",
+  "fold",
+  "skew",
+  "warp mode",
+  "stretch",
+  "asym"
+ ]
+}

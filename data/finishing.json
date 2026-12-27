@@ -1,0 +1,187 @@
+{
+ "slug": "finishing",
+ "title": "Finishing",
+ "section": "work",
+ "summary": "Getting from a good loop to a done track or sound: collect, decide, print, arrange, balance, stop.",
+ "choose": "Use it when the core idea stands and new sounds no longer make it better. If the core groove does not carry 8 bars alone, finishing is too early: return to kick, bass and hook.",
+ "why": "Making and judging use different attention. Mixed together they block each other: each new idea reopens old decisions. Separate days and printed files make decisions final, and a final decision frees time for the next one.",
+ "steps": [
+  "Write what the track is about in one line: place, mood, one unforgettable element.",
+  "Collect: bring in all layers you may need, unsorted, for one or two sessions.",
+  "Choose the next day: keep what serves the line, delete or park the rest.",
+  "Print parts with chance, feedback or heavy load.",
+  "Set levels before EQ: kick -12 dB peak, bass -13, percussion below -12, then the lead.",
+  "Lay out the sections in blocks of 8 and 16 bars. Copy the full groove over all of them, then take away.",
+  "Write transitions last, only where the bare cut fails.",
+  "Listen through from start to end without stopping, take notes with times, then fix the list.",
+  "Check mono, quiet, small speaker, headphones.",
+  "Render, live with it for a few days, make one last list, finish."
+ ],
+ "settings": [
+  {
+   "name": "Loop strong enough",
+   "sweet": "8 to 16 bars bare without boredom",
+   "range": "4 to 32 bars",
+   "below": "weak base",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Collecting",
+   "sweet": "1 to 2 sessions",
+   "range": "1 to 5",
+   "below": "few choices",
+   "above": "never arranged",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts kept",
+   "sweet": "about half",
+   "range": "20 to 80 %",
+   "below": "empty",
+   "above": "crowded",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Full listens before the end",
+   "sweet": "3 to 5",
+   "range": "2 to 10",
+   "below": "errors stay",
+   "above": "you no longer hear it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes per listen",
+   "sweet": "5 to 10",
+   "range": "1 to 20",
+   "below": "careless",
+   "above": "you are rebuilding",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Headroom before mastering",
+   "sweet": "-6 to -3 dB peak",
+   "range": "-12 to -1 dB",
+   "below": "no harm at this end",
+   "above": "no room for the limiter",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pause before the last check",
+   "sweet": "2 to 7 days",
+   "range": "1 to 30 days",
+   "below": "blind to faults",
+   "above": "interest is gone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drum or sound batches",
+   "sweet": "up to 100 in one go, keep 20 % the next day",
+   "range": "10 to 200",
+   "below": "few choices",
+   "above": "tired ears",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The list of faults gets shorter with each listen and holds only small things.",
+  "You can say what each track does. A track without an answer is gone.",
+  "The project opens and plays without missing parts."
+ ],
+ "faults": [
+  {
+   "hear": "Endless loop of 8 bars",
+   "cause": "No arrangement started",
+   "fix": "Copy the loop over 6 minutes and mute"
+  },
+  {
+   "hear": "Never done",
+   "cause": "New sounds every day",
+   "fix": "Close the collecting phase by date"
+  },
+  {
+   "hear": "Mix and sound design fight",
+   "cause": "Faults of a sound are repaired by EQ",
+   "fix": "Go back to the patch or choose another sound"
+  },
+  {
+   "hear": "Everything loud",
+   "cause": "Faders only went up",
+   "fix": "All down, build again from the kick"
+  },
+  {
+   "hear": "Good parts fight each other",
+   "cause": "Each was judged alone",
+   "fix": "One lead at a time, others answer"
+  },
+  {
+   "hear": "It feels finished but flat",
+   "cause": "No line, no centre",
+   "fix": "Return to the sentence, take away what doesn't serve it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Arrange by taking away",
+   "change": "Full version first, then remove. Faster than adding, and each part is known to fit."
+  },
+  {
+   "name": "Grow from layers",
+   "change": "For organic music: all layers first, order later. The arrangement then follows what fits together."
+  },
+  {
+   "name": "Start with the drop",
+   "change": "Then break and intro from its material."
+  },
+  {
+   "name": "One instrument",
+   "change": "Limit the track to one synth and its prints: fewer choices, stronger family."
+  },
+  {
+   "name": "Groups in groups",
+   "change": "Drones, strings, percussion each in a group, all three in one more. One fader then moves the world part without touching fifteen."
+  },
+  {
+   "name": "Game sounds",
+   "change": "Placeholders for all, then finish them together in the running game."
+  },
+  {
+   "name": "Set of sounds",
+   "change": "Give each place in a set a job first. Leave a place empty rather than fill it. Best sound of a kind first in the list."
+  }
+ ],
+ "notes": [
+  "Use of placeholders is not laziness: a sound can only be judged beside the others.",
+  "Colour and folder of a group should match. You will find things faster in a year.",
+  "Leaving space effects out of files that go to a game, a live set or a collaborator keeps them usable.",
+  "In our own sound sets approval was final: a passed sound kept its number for good and was only changed after being judged again.",
+  "A tool that is laid out differently from your usual one breaks habits. A narrow tool, for example only for pads, can do more for a new idea than another all-round synth."
+ ],
+ "related": [
+  "judging-by-ear",
+  "resampling-and-freezing",
+  "levels-and-loudness",
+  "variation-over-bars",
+  "reference-listening",
+  "collaboration",
+  "drops"
+ ],
+ "terms": [
+  "complete a track",
+  "workflow",
+  "arrangement",
+  "mixdown",
+  "deadline",
+  "loop to song",
+  "done",
+  "organise"
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "slug": "macros-and-playable-range",
+ "title": "Macros and playable range",
+ "section": "synthesis",
+ "summary": "One control that moves several settings along chosen curves between chosen ends. It turns a patch into something that can be played, automated and varied without breaking.",
+ "choose": "Use it on every sound that is swept, performed or randomised. A one-shot sound that never changes needs none. If a movement is always the same, an envelope or LFO is better than a hand.",
+ "why": "A good movement changes several things at once, as a real instrument does: louder is also brighter and longer. A control is playable when equal turns give equal change to the ear. Most raw parameters aren't like that: all the action sits in a small part of their travel.",
+ "steps": [
+  "Name the one gesture the sound lives on: opening, tearing, thinning, talking.",
+  "Find the main setting for it. Turn it end to end and note where you first hear a change and where it stops being good.",
+  "Limit the travel to those two places.",
+  "Bend the curve so the middle of the knob is the middle of the effect.",
+  "Add one or two helpers at small depth, for example a little more resonance or drive on the way up, a little less level.",
+  "Compensate the level, so the sound does not simply get louder.",
+  "Decide who moves it: hand, automation, velocity, pressure, or a slow random value.",
+  "Test it with an LFO from end to end while notes play. Take the LFO off and draw or ride the real movement.",
+  "Limit to 4 macros of which each does one thing you can name."
+ ],
+ "settings": [
+  {
+   "name": "Settings on one macro",
+   "sweet": "2 to 4",
+   "range": "1 to 6",
+   "below": "a bare parameter",
+   "above": "nobody knows what it does",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level change over the travel",
+   "sweet": "under 3 dB",
+   "range": "up to 6 dB",
+   "below": "no harm at this end",
+   "above": "jumps out of the mix",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Used share of a parameter's range",
+   "sweet": "20 to 60 %",
+   "range": "10 to 100 %",
+   "below": "nothing happens",
+   "above": "dead or ugly ends",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Helper resonance on a cutoff sweep",
+   "sweet": "+5 to +15 % toward the top",
+   "range": "-30 to +30 %",
+   "below": "peak gets lost on the way",
+   "above": "whistle",
+   "moves": "negative if the top gets sharp",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch wheel, bass and lead",
+   "sweet": "1 to 2 semitones",
+   "range": "0.3 to 12",
+   "below": "no effect",
+   "above": "sounds like a siren",
+   "moves": "0 if the wheel plays something else",
+   "basis": "several"
+  },
+  {
+   "name": "Delay mix on a macro",
+   "sweet": "0 to about 50 %",
+   "range": "0 to 60 %",
+   "below": "dry",
+   "above": "notes drown",
+   "moves": "lows cut in the return",
+   "basis": "once"
+  },
+  {
+   "name": "Speed-up of several rates together",
+   "sweet": "the same 50 % for all",
+   "range": "0 to 100 %",
+   "below": "parts drift apart",
+   "above": "chaos",
+   "moves": "one macro on loop rate and LFO rates",
+   "basis": "once"
+  },
+  {
+   "name": "Smoothing of a hand control",
+   "sweet": "5 to 20 ms",
+   "range": "0 to 60 ms",
+   "below": "zipper",
+   "above": "lags behind the hand",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Velocity range on a macro",
+   "sweet": "half of its travel",
+   "range": "10 to 100 %",
+   "below": "flat",
+   "above": "no room for a slow sweep",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Every place of every control is usable in the track.",
+  "No click, silence or level jump over 6 dB anywhere on the way.",
+  "A stranger can play the patch for a minute and find something."
+ ],
+ "faults": [
+  {
+   "hear": "All the change happens in the last tenth",
+   "cause": "Straight response of an uneven parameter",
+   "fix": "Bend the curve, cut the travel"
+  },
+  {
+   "hear": "Gets louder, not better",
+   "cause": "Drive or resonance without compensation",
+   "fix": "Lower the output on the same macro"
+  },
+  {
+   "hear": "Closed end rumbles",
+   "cause": "The filter lets lows through",
+   "fix": "Let the macro also take the oscillator level to zero at the end, with a curve that is up almost at once"
+  },
+  {
+   "hear": "Movement sounds mechanical",
+   "cause": "Straight ramps, same for all targets",
+   "fix": "Different curves for each target, or draw by hand"
+  },
+  {
+   "hear": "Two copied macros fight",
+   "cause": "One target on both",
+   "fix": "Let one add and the other subtract, or split the jobs"
+  },
+  {
+   "hear": "Automation of one long build-up is a mess",
+   "cause": "Four separate LFOs",
+   "fix": "One macro for all of it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Level plus cutoff",
+   "change": "One knob plays the sound: level jumps up at once, cutoff sweeps from half way, level drops at the very end. A held note becomes an instrument. See croak-lead."
+  },
+  {
+   "name": "Two opposite depths",
+   "change": "One macro takes the first modulator from full to nothing and the second from nothing to full. A morph of two rhythms, two pumping shapes, or bow and pluck."
+  },
+  {
+   "name": "Phase and speed of an LFO together",
+   "change": "Each place of the knob gives another shape of movement. Good for recording variations."
+  },
+  {
+   "name": "Tail and body",
+   "change": "Decay of the slow envelope, amount of both envelopes, cutoff, and glide linked with sustain: four controls for an acid line. Short notes don't have to slide, sliding notes need sustain."
+  },
+  {
+   "name": "Pressure in halves",
+   "change": "The first half of the push is level, the second half brightness or noise. A gesture inside one key."
+  },
+  {
+   "name": "Build-up",
+   "change": "Pitch, effect depth and effect mix on one control, any length."
+  },
+  {
+   "name": "Attack as one control",
+   "change": "The attack of the clean tone and the decay of the noisy onset get longer together, so soft and hard blowing keep their proportions."
+  },
+  {
+   "name": "Macros that wander",
+   "change": "Slow randoms on two macros let a texture change by itself. Small depth."
+  },
+  {
+   "name": "Size and vowel",
+   "change": "Let the vowel control move the size a little too, so one hand covers more."
+  },
+  {
+   "name": "Exponential stretch",
+   "change": "A drawn curve whose late points are pulled apart: quick start, long tail, same shape."
+  }
+ ],
+ "notes": [
+  "Switch off what you tried and did not like. A forgotten modulation is the usual reason for a patch that is out of tune.",
+  "Record long passes with both hands on macros and one held note. The best 10 % are the sound.",
+  "In our own instrument each dial starts at the sound's own value, so a first turn in either direction is heard.",
+  "Tune the patch, not the hand: set the octave in the oscillator, so every preset fits the same place on the keys."
+ ],
+ "related": [
+  "live-performance",
+  "velocity-and-ghost-notes",
+  "lfo-shapes",
+  "random-per-note",
+  "preset-hygiene",
+  "filters-and-key-tracking"
+ ],
+ "terms": [
+  "macro",
+  "mod wheel",
+  "assign",
+  "expression",
+  "mpe",
+  "pressure",
+  "curve",
+  "scaling",
+  "mapping",
+  "knob"
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "slug": "fm-basics",
+ "title": "FM and PM basics",
+ "section": "synthesis",
+ "summary": "One oscillator moves the pitch or phase of another so fast that the movement becomes new overtones. One amount control goes from a pure sine to metal and noise.",
+ "choose": "Take FM for bright, hard and changing tones with few parts: leads, bells, donks, grids, random lines. If a warm tone with a clear fundamental is wanted, start from a saw and a filter. For how the ratio decides between tone and clang go on to fm-ratios-and-operators.",
+ "why": "The modulator adds pairs of partials at carrier plus and minus whole multiples of the modulator frequency. The index, that is the depth divided by the modulator's frequency, sets how many: roughly index + 1 pairs are strong. If carrier and modulator stand in whole-number ratio all pairs fall on one harmonic row and the tone is in tune.",
+ "steps": [
+  "Take a sine as carrier. Take a second sine as modulator, its own output at zero.",
+  "Choose phase modulation if the synth offers both. It is the same idea with a steadier pitch and a wider usable range.",
+  "Tune the modulator 12 or 24 semitones below for a growling lead, equal for a plain bright tone, above for bells.",
+  "Raise the amount until the pitch begins to blur, then go back by a quarter.",
+  "Give the amount an envelope with zero sustain for plucks, or keep it steady for a tone that is cut by gates.",
+  "Send velocity to the envelope depth and a little to a constant amount, so that hard notes stay bright.",
+  "Put a filter behind it. FM throws energy over the whole spectrum: a band-pass or high-pass gives it a place.",
+  "EQ and limit after it, since the level per note varies."
+ ],
+ "settings": [
+  {
+   "name": "Index, clear lead",
+   "sweet": "1.5 to 4",
+   "range": "0.5 to 8",
+   "below": "sine",
+   "above": "noise with a pitch",
+   "moves": "lower on high notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Index, bell or pluck at the hit",
+   "sweet": "1.5 to 4, falling to 0 to 0.3",
+   "range": "0.3 to 8",
+   "below": "soft flute",
+   "above": "clang",
+   "moves": "velocity scales it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Index, noise and forest tones",
+   "sweet": "4 to 10",
+   "range": "2 to 25",
+   "below": "tame",
+   "above": "white noise",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Modulator below the carrier, leads",
+   "sweet": "12 to 24 semitones",
+   "range": "0 to 36",
+   "below": "only brighter",
+   "above": "wobble instead of tone",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Envelope on the amount, pluck",
+   "sweet": "30 to 150 ms",
+   "range": "5 to 800 ms",
+   "below": "tick",
+   "above": "wah",
+   "moves": "curve strongly bent, fast first",
+   "basis": "estimate"
+  },
+  {
+   "name": "Constant amount in the body from velocity",
+   "sweet": "0 to 15 % of the depth",
+   "range": "0 to 30 %",
+   "below": "body is a plain sine",
+   "above": "body gets nasal",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Feedback on an operator",
+   "sweet": "5 to 25 %",
+   "range": "0 to 60 %",
+   "below": "no change",
+   "above": "hiss",
+   "moves": "keep it low if distortion follows",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phase modulation amount against frequency modulation",
+   "sweet": "several times higher for the same change",
+   "range": "2 to 10 times",
+   "below": "dull",
+   "above": "folded noise",
+   "moves": "PD and PM stay usable up to high settings",
+   "basis": "once"
+  },
+  {
+   "name": "PM by an LFO at audio rate",
+   "sweet": "follows the key, 24 semitones down, smoothing off, full depth",
+   "range": "0 to 36 semitones down",
+   "below": "only bright",
+   "above": "wobble",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The pitch is certain at the highest amount you use.",
+  "The tone changes with velocity before the level does.",
+  "Two octaves up it is still a tone, not a hiss."
+ ],
+ "faults": [
+  {
+   "hear": "Pitch goes sharp or flat with more amount",
+   "cause": "True frequency modulation with an offset or a wave that is not symmetrical",
+   "fix": "Use phase modulation or a through-zero type, or a sine as modulator"
+  },
+  {
+   "hear": "Harsh and glassy on high notes",
+   "cause": "Too many partials fold back",
+   "fix": "Lower the amount with key tracking, about 30 to 50 % less per octave"
+  },
+  {
+   "hear": "Thin tone",
+   "cause": "Energy has moved away from the fundamental",
+   "fix": "Add a sine at the note's pitch, or lower the index"
+  },
+  {
+   "hear": "Everything sounds like a telephone",
+   "cause": "Modulator equal or above the carrier and constant",
+   "fix": "Modulator 12 to 24 semitones down, envelope on the amount"
+  },
+  {
+   "hear": "Muddy in the mix",
+   "cause": "Partials all over the spectrum",
+   "fix": "24 dB high-pass or band-pass behind it"
+  },
+  {
+   "hear": "Level jumps from note to note",
+   "cause": "Random or stepped amount",
+   "fix": "Limiter, then EQ"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Kinds of FM",
+   "change": "Classic phase modulation: clean, glassy, controlled. Through-zero frequency modulation: gritty, more analog. Modified FM with a rounded spectrum: soft. Try all three before touching the ratio."
+  },
+  {
+   "name": "Rich modulator",
+   "change": "A wave with harmonics as modulator, such as a harmonic-series table or a wave between sine and squeezed sine, gives denser tones at a lower amount. It also gives a second tone control: its shape."
+  },
+  {
+   "name": "Chains",
+   "change": "Feed one FM pair into the modulator or into the carrier of another. Into the modulator gives moving, vowel-like tones. Into the carrier gives layered ones."
+  },
+  {
+   "name": "Feedback into the modulator",
+   "change": "The carrier's output bends its own modulator. Gnarly basses from two sines. A subtle comb behind it gives them life."
+  },
+  {
+   "name": "FM by an effect",
+   "change": "A phaser moved once per cycle of the note, see phaser-filters."
+  },
+  {
+   "name": "Sampled source",
+   "change": "An external sound can be the carrier or the modulator. Keep the amount very low, 1 to 10 %, or only noise remains."
+  },
+  {
+   "name": "FM as weight in a drone",
+   "change": "A slow pad wave with a little FM from one simple wave gives a deep hit on low notes, under shimmer and a large reverb."
+  }
+ ],
+ "notes": [
+  "The filter, chorus and distortion behind FM often do more for a lead than the operators. FM can stand still while a resonant high-pass in front of a drive is played.",
+  "Do not distort FM chords. Every note's partials react with every other's.",
+  "The amount is the best single place for a random value per note, together with the cutoff.",
+  "The pitch bend and glide must reach both oscillators, or the ratio breaks."
+ ],
+ "related": [
+  "fm-ratios-and-operators",
+  "fm-lead",
+  "fm-bass",
+  "random-fm-line",
+  "phase-distortion-and-warps",
+  "bells-and-mallets",
+  "phaser-filters"
+ ],
+ "terms": [
+  "frequency modulation",
+  "phase modulation",
+  "index",
+  "carrier",
+  "modulator",
+  "operator",
+  "linear fm",
+  "through zero",
+  "sidebands"
+ ]
+}

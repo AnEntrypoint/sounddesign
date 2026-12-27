@@ -1,0 +1,208 @@
+{
+ "slug": "unison-and-detune",
+ "title": "Unison and detune",
+ "section": "synthesis",
+ "summary": "Several copies of one oscillator, slightly out of tune and spread over the stereo field. It makes a tone broad and alive, and takes away focus in the same measure.",
+ "choose": "Choose it for wide leads, supersaw stabs, pads and thick mid basses. For a lead that must stay centred and survive distortion use two oscillators with one fixed detune. For width without beating use the odd and even split on wide-lead. For a sub never use it.",
+ "why": "Two tones a few cents apart beat: their sum swells and fades at the difference of their frequencies. Difference in hertz = frequency x (2 ^ (cents / 1200) - 1). At 440 Hz 10 cents beat 2.5 times a second, at 55 Hz only once in 3 seconds. So the same detune is lively high up and a slow wobble or a hole in the lows.",
+ "steps": [
+  "Decide who holds the pitch. Keep one oscillator, or the middle voice, in tune and in the centre.",
+  "Use an odd number of voices, so there is a middle voice. Start with 7.",
+  "Raise detune until it shimmers, then go back by a third.",
+  "Lower the side voices against the middle one until the note has a clear pitch again.",
+  "Spread them 60 to 100 %. Check in mono: the level should fall by less than 3 dB.",
+  "High-pass the stack at 120 Hz or more and give the lows to a single wave.",
+  "Test on the lowest note of the part, not on a high one.",
+  "Before a distortion use fewer voices and less detune. The drive multiplies the beating.",
+  "Let phase run free, or accept a hard zap at each start."
+ ],
+ "settings": [
+  {
+   "name": "Voices, lead or stab",
+   "sweet": "7",
+   "range": "3 to 16",
+   "below": "a plain wave",
+   "above": "a cloud with no attack",
+   "moves": "odd numbers keep a centre",
+   "basis": "several"
+  },
+  {
+   "name": "Voices in a detuned pair of stacks",
+   "sweet": "7 to 8 in each stack",
+   "range": "3 to 12",
+   "below": "thin",
+   "above": "mud under distortion",
+   "moves": "one stack wide, one narrow and louder",
+   "basis": "once"
+  },
+  {
+   "name": "Voices with width only",
+   "sweet": "2 voices, detune 0",
+   "range": "2 to 4",
+   "below": "mono",
+   "above": "no harm, but only size and no life",
+   "moves": "for stabs",
+   "basis": "once"
+  },
+  {
+   "name": "Outer detune, lead",
+   "sweet": "10 to 20 cents",
+   "range": "4 to 45 cents",
+   "below": "flat, phasey",
+   "above": "out of tune",
+   "moves": "less in low registers and before drive",
+   "basis": "estimate"
+  },
+  {
+   "name": "Detune on a bass layer",
+   "sweet": "about 2 % of the range",
+   "range": "0 to 5 %",
+   "below": "flat and still",
+   "above": "smeared low end, no front",
+   "moves": "judge on the lowest note",
+   "basis": "several"
+  },
+  {
+   "name": "Two oscillators, fixed offset",
+   "sweet": "about 34 cents",
+   "range": "3 to 45 cents",
+   "below": "slow beating like a phaser",
+   "above": "two pitches",
+   "moves": "for old-school mono leads before distortion",
+   "basis": "once"
+  },
+  {
+   "name": "Gridded two-voice saw",
+   "sweet": "about 9 %",
+   "range": "4 to 20 %",
+   "below": "stiff",
+   "above": "loses its bite",
+   "moves": "short notes bear more",
+   "basis": "once"
+  },
+  {
+   "name": "Quiet octave cloud",
+   "sweet": "one octave up, 12 to 20 dB down, many voices, little detune",
+   "range": "6 to 30 dB down",
+   "below": "reads as a second note",
+   "above": "not heard",
+   "moves": "replaces some of the reverb",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fixed differences between voices of a chord",
+   "sweet": "30 to 50 % of the available unevenness",
+   "range": "0 to 60 %",
+   "below": "like one machine",
+   "above": "loose, late notes",
+   "moves": "envelope times, cutoff and pan",
+   "basis": "ours"
+  },
+  {
+   "name": "Low cut of the stack",
+   "sweet": "120 to 250 Hz",
+   "range": "80 to 500 Hz",
+   "below": "lows wander and cancel",
+   "above": "thin",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The note can be named at once and a chord stays readable.",
+  "In mono the sound gets smaller, not hollow.",
+  "Repeated short notes all have an attack."
+ ],
+ "faults": [
+  {
+   "hear": "Seasick lows",
+   "cause": "Beating at less than 1 Hz",
+   "fix": "Mono sub, detune only above 120 to 250 Hz"
+  },
+  {
+   "hear": "No attack",
+   "cause": "Too many voices with random phase, or too much detune",
+   "fix": "5 voices, louder middle voice, or a short clean layer for the front"
+  },
+  {
+   "hear": "Hard zap at every note",
+   "cause": "All voices start in the same phase",
+   "fix": "Random phase, or 3 to 10 ms attack"
+  },
+  {
+   "hear": "Mush after distortion",
+   "cause": "The drive makes sum and difference tones of all voices",
+   "fix": "Two or three voices before the drive, width after it by delay and reverb"
+  },
+  {
+   "hear": "Vanishes in mono",
+   "cause": "Width comes only from the sides",
+   "fix": "Turn the spread down, raise the middle voice"
+  },
+  {
+   "hear": "Static comb colour",
+   "cause": "Detune so small that the voices hardly move apart",
+   "fix": "Double the detune, or accept it as colour"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Detune as a gesture",
+   "change": "One fixed saw and a second one with four voices, about 2 % detune. One wheel raises the fine tune of the second and opens the low-pass at the same time, into a hard clip. See techno-growl-lead."
+  },
+  {
+   "name": "Each voice another pulse width",
+   "change": "Spread the pulse width over the voices from negative to positive and move the whole set slowly. Wide pads that turn inside."
+  },
+  {
+   "name": "Each voice another instrument",
+   "change": "Spread the stack over exciter type, body and decay instead of tuning. Five different strings on one note."
+  },
+  {
+   "name": "Less detune higher up",
+   "change": "Two layers: low mids with more detune, high mids with a few more voices and less detune. The top stays tight."
+  },
+  {
+   "name": "Unison as a chord",
+   "change": "Set the voices to intervals, for example a minor seventh chord, and play one key."
+  },
+  {
+   "name": "Old hardware",
+   "change": "Small fixed offsets per voice in pan, tuning, volume, phase, envelope times and cutoff, plus slow drift."
+  },
+  {
+   "name": "Rhythm from beating",
+   "change": "Detuned voices bent down by several octaves fall apart into clicks. The bend finds a polyrhythm. Render it and stretch it to the grid."
+  },
+  {
+   "name": "Dark stack under a bright layer",
+   "change": "Many voices, little detune, highs cut by a low-pass, as the floor for a glassy spectral layer."
+  }
+ ],
+ "notes": [
+  "Detune in cents beats faster on higher notes. If a part covers three octaves, let detune fall with pitch.",
+  "A chorus with frozen rate gives a similar static thickness with less loss of attack, see modulation-effects.",
+  "Hyper-wide stacks are poor main leads in a dense track. They read as background."
+ ],
+ "related": [
+  "wide-lead",
+  "unison-supersaw-lead",
+  "oscillator-phase",
+  "stereo-width",
+  "lead-layering",
+  "reese-and-wobble",
+  "modulation-effects"
+ ],
+ "terms": [
+  "supersaw",
+  "spread",
+  "voices",
+  "beating",
+  "fat",
+  "thick",
+  "cents",
+  "fine tune",
+  "drift",
+  "vintage"
+ ]
+}

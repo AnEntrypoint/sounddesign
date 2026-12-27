@@ -1,0 +1,210 @@
+{
+ "slug": "wavetables",
+ "title": "Wavetables",
+ "section": "synthesis",
+ "summary": "A row of single-cycle waves with one position control. It can hold a filter sweep, a bent wave, a chain of effects or a spoken word, and play it at any pitch.",
+ "choose": "Take a table when a tone should travel through several colours in tune, or when a costly or unstable treatment should become a plain, stable oscillator. If you only need brighter and darker, a saw with a filter is simpler. If time and noise of the recording matter take granular.",
+ "why": "Any steady tone is one cycle repeated. Store the cycle and you own its spectrum with all phases. Effects like all-pass smear, drive or resonance ring over time when they run live. Frozen into the cycle they start and stop with the note, and every note is the same.",
+ "steps": [
+  "Prepare the source: one voice, phase randomness 0, start at the start of the cycle, attack 0, amp envelope flat, reverb and delay off.",
+  "Switch the filter movement and ducking off. You will put them back behind the new oscillator.",
+  "Hold one long note of known pitch and render it.",
+  "Load it with a window of exactly one cycle of that note. Several loops in one frame mean the pitch was entered wrong.",
+  "For one tone keep the single best loud frame, not the first one. For movement change one thing only while rendering, in one straight ramp over 1 to 4 bars.",
+  "Thin the table to 8 to 10 clearly different frames and morph between them.",
+  "Choose the morph: spectral for smooth travel, plain crossfade when each frame's shape must stay as it is.",
+  "Compare the level with the old sound and correct it. New waves are usually normalised.",
+  "Move position with an envelope, a slow LFO, velocity or a random value, and give the filter back its job."
+ ],
+ "settings": [
+  {
+   "name": "Frames for a smooth travel",
+   "sweet": "about 10",
+   "range": "2 to 64",
+   "below": "a jump",
+   "above": "tiny changes nobody hears, or restlessness",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Frames for one bass tone",
+   "sweet": "1",
+   "range": "1 to 2",
+   "below": "no harm at this end",
+   "above": "the note changes under the kick",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Note to render",
+   "sweet": "low, C2 or the track's root in the middle of the instrument's range",
+   "range": "A1 to C4",
+   "below": "few partials above the window",
+   "above": "few partials stored",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Position movement, pad",
+   "sweet": "one way in 8 to 30 s",
+   "range": "2 s to 2 minutes",
+   "below": "restless",
+   "above": "still",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Position movement, note",
+   "sweet": "60 to 500 ms by envelope",
+   "range": "10 ms to 2 s",
+   "below": "click",
+   "above": "sounds like a pad",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Position per note, random",
+   "sweet": "20 to 80 % of the table",
+   "range": "5 to 100 %",
+   "below": "one sound",
+   "above": "unrelated sounds",
+   "moves": "hold it while the note sounds",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ramp while rendering",
+   "sweet": "1 bar",
+   "range": "1/2 to 8 bars",
+   "below": "neighbouring frames differ too much",
+   "above": "many equal frames",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Level of a harmonic frame beside a sine",
+   "sweet": "0 to 70 %",
+   "range": "0 to 100 %",
+   "below": "plain sine",
+   "above": "louder than the note",
+   "moves": "park on a frame, never between two",
+   "basis": "once"
+  },
+  {
+   "name": "Second harmonic row an octave down",
+   "sweet": "position fully up",
+   "range": "any fixed frame",
+   "below": "soft",
+   "above": "nasal growl",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The table sounds right on a chromatic scale over three octaves.",
+  "The position can be moved in the track without clicks.",
+  "With position still, ten notes are identical."
+ ],
+ "faults": [
+  {
+   "hear": "The new wave is out of tune",
+   "cause": "Wrong window length",
+   "fix": "Enter the exact note, or load by pitch detection"
+  },
+  {
+   "hear": "Clicks while scanning",
+   "cause": "Neighbour frames differ in phase",
+   "fix": "Render with fixed phase, or use spectral morph"
+  },
+  {
+   "hear": "The bass lost its punch after printing",
+   "cause": "The first frame is a fade in, or the wave starts in the middle",
+   "fix": "Take a later frame, shift the start to the zero crossing"
+  },
+  {
+   "hear": "Low velocity frame sounds like another wave",
+   "cause": "Spectral morph between a full wave and one without fundamental",
+   "fix": "Crossfade instead"
+  },
+  {
+   "hear": "Pad table chatters",
+   "cause": "The table jumps between unlike frames",
+   "fix": "Pick another, or reduce it to a few related frames"
+  },
+  {
+   "hear": "Too bright",
+   "cause": "Full spectrum at each frame",
+   "fix": "Low-pass in the second warp slot or behind it, with key tracking"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Dispersed saw",
+   "change": "A saw through a tuned all-pass chain, one frame. The body of modern psytrance basses. See all-pass-dispersion."
+  },
+  {
+   "name": "Rounds",
+   "change": "Render a dispersed saw. Send it through the same chain while cutoff and resonance rise over one bar, render again, and again. Thin to 10 frames. Then chorus, hard clip and a moving high-pass, print once more. Add an ordinary filter and a second drive last. Position alone is now a wild line."
+  },
+  {
+   "name": "Glitch table",
+   "change": "Render a siren whose pitch and phase warp swing. The sweep turns into many FM-like frames. A new random position per note gives blips, see grid-synth-stabs."
+  },
+  {
+   "name": "Square to saw",
+   "change": "A slow morph from square to saw printed as one table. Position chooses the brass share of a bass, see square-saw-bass."
+  },
+  {
+   "name": "Hand-picked line of colours",
+   "change": "Take three or more timbres that suit each other, place them on one line and move slowly between neighbours. Remove the one that spoils the tone. A pad with shimmer and reverb."
+  },
+  {
+   "name": "Few cycles of an instrument",
+   "change": "Cut a few successive cycles from a clarinet or draw them. Crossfade them slowly: a flutter that sounds alive. Believable only near the original register, about C3 to C5."
+  },
+  {
+   "name": "Speech in a table",
+   "change": "A typed or spoken word as a table with a one-shot ramp on position. The speed of the ramp is the speed of speech, lower the pitch a little."
+  },
+  {
+   "name": "Harmonic row",
+   "change": "Each frame is a sine on the next harmonic. As a second oscillator it adds one chosen overtone, as an FM source it is a bright modulator."
+  },
+  {
+   "name": "Two tables interlocked",
+   "change": "Odd harmonics of one, even harmonics of another. Run through pairs until two melt together."
+  },
+  {
+   "name": "Table as a filter curve",
+   "change": "Read the frames as gain over frequency. See spectral-filtering."
+  }
+ ],
+ "notes": [
+  "Render into a spare oscillator so the source patch survives.",
+  "Narrowing the used stretch of the source gives finer steps with the same movement.",
+  "A mild correction, such as less third and fourth harmonic or more fundamental, is best drawn into the wave. It follows every note, which no fixed EQ does.",
+  "Drawn harmonics are cleaner than saturated ones, and don't depend on level. If the third and fourth harmonic are already raised in the wave, turn the saturator's mix down, or the mids get too thick.",
+  "Saturate and equalise before printing, as tone design. What you then hear needs no effects.",
+  "Moving position on two layers must go together if they were made as halves of one wave.",
+  "The table can also be a loop: one click of a recording, repeated at the played pitch. See croak-lead."
+ ],
+ "related": [
+  "all-pass-dispersion",
+  "oscillator-phase",
+  "resampling-and-freezing",
+  "spectral-filtering",
+  "phase-distortion-and-warps",
+  "wide-lead",
+  "bass-phase-and-click"
+ ],
+ "terms": [
+  "resample",
+  "single cycle",
+  "frame",
+  "morph",
+  "scan",
+  "position",
+  "print",
+  "freeze",
+  "wavetable synthesis"
+ ]
+}

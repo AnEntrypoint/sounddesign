@@ -98,6 +98,33 @@
    "above": "washes the kick",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "One-saw version: all-pass smear on the low mids",
+   "sweet": "30 % wet",
+   "range": "10 to 60 %",
+   "below": "boxy",
+   "above": "hollow, too drastic",
+   "moves": "set the frequency at 100 %, then go back",
+   "basis": "once"
+  },
+  {
+   "name": "One-saw version: volume curve",
+   "sweet": "full after a third of the cycle, then slightly down",
+   "range": "25 to 50 %",
+   "below": "meets the kick",
+   "above": "limps",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Notes in the pattern",
+   "sweet": "about 5, where a roll has 12 or more",
+   "range": "3 to 8",
+   "below": "no line",
+   "above": "no room for other grooves",
+   "moves": "",
+   "basis": "once"
   }
  ],
  "right": [
@@ -130,6 +157,11 @@
    "hear": "The buzz sits on top of the hats",
    "cause": "Top band too loud, cutoff too high",
    "fix": "Low-pass at 1 to 2 kHz"
+  },
+  {
+   "hear": "Low end goes soft after smearing",
+   "cause": "The all-pass chain works on the whole bass",
+   "fix": "Split it, leave the low band dry and mono"
   }
  ],
  "variants": [
@@ -148,18 +180,35 @@
   {
    "name": "Rubber answers",
    "change": "Every fourth bar one note with a bend of 7 to 12 semitones, see bendy-bass."
+  },
+  {
+   "name": "One saw, stumbling",
+   "change": "One saw an octave down, phase randomness 0 %, harmonics 3 and 4 raised by 2 to 4 dB for a grind in the low mids. Low-pass of 24 dB, cutoff low, a little pluck from an envelope, one voice, legato, short glide. Then light compression, an all-pass smear on the low mids at 30 %, saturation on the high mids, low cut at 20 Hz, a dip in the mids, ducking last. Some notes exactly on the kick, every second one slightly beside it (15 to 40 ms by our estimate), a slide at the end of the bar."
+  },
+  {
+   "name": "Organic, mid-heavy pluck",
+   "change": "Saw with a lower fundamental and raised next harmonics, plus a short kick click as attack. Short pluck. Split in two bands: only the upper one gets all-pass smear, a little reverb and transient shaping, mixed in low. EQ with a low boost and small moves near 180 and 400 Hz, clean low cut. About five syncopated notes. Tone in the mids gives presence, so few notes still sound fat."
+  },
+  {
+   "name": "Warp note",
+   "change": "The same patch without its click and with a slower attack: a pluck, then a swelling wow. One single note answers the plucks through the same processing."
   }
  ],
  "notes": [
   "The entry is faded, so the start phase of the upper bands gives no click here. Only the sub's phase matters.",
-  "Tiny offsets of the curves are the main control of the groove. Save several versions."
+  "Tiny offsets of the curves are the main control of the groove. Save several versions.",
+  "A bass may play on the kick if it ducks: the ear hears the note only after the kick, and the volume curve becomes part of the groove.",
+  "Raise harmonics in the wave or add them with a saturator, not both at full. The wave edit is cleaner, the saturator reacts to level.",
+  "The style's polyrhythm comes from percussion in another rhythm above. The bass itself can stay simple. Congas or tabla in the bass rhythm give it a new top on each note, as if played by hand."
  ],
  "related": [
   "bass-sub-and-harmonics",
   "kick-and-bass-fit",
   "bendy-bass",
   "psytrance-grid",
-  "sidechain-and-pumping"
+  "sidechain-and-pumping",
+  "polyrhythm-and-swing",
+  "all-pass-dispersion"
  ],
  "terms": [
   "psytech bass",
@@ -167,6 +216,9 @@
   "zenonesque",
   "pumping bass",
   "slow psy bass",
-  "deep psy"
+  "deep psy",
+  "swampy bass",
+  "warp bass",
+  "organic bass"
  ]
 }

@@ -1,0 +1,202 @@
+{
+ "slug": "filters-and-key-tracking",
+ "title": "Filters and key tracking",
+ "section": "synthesis",
+ "summary": "Which filter to take, how steep, where in the chain, and how far its cutoff follows the played note. Most sounds here are decided by the place and the movement of a filter, not by the wave.",
+ "choose": "Read this when a sound is too dull, too bright or uneven over the keyboard. For the whistling peak go to resonance. For a filter that makes the pitch go to comb-filters or band-pass-ringing. If only the tone of one note is wrong, change the wave instead, see wavetables.",
+ "why": "A filter takes away from what is there, so it needs a rich wave. Its cutoff is a fixed frequency: without key tracking low notes keep many harmonics and high notes keep few. With 100 % tracking every note keeps the same number, so all notes have the same colour.",
+ "steps": [
+  "Choose the wave first: saw for filter movement, sine for pitch movement.",
+  "Choose the kind by what should remain. Low-pass keeps the body, high-pass leaves edge and wetness, band-pass leaves a voice, and two resonant filters together make a mouth.",
+  "Set the slope. 12 dB lets the top speak, 18 dB is the middle road for basses, 24 dB closes fully.",
+  "Set key tracking: 100 % for basses and plucks, 10 to 60 % for leads and pads.",
+  "Set the resting cutoff for the softest moment, then add envelope depth for the attack.",
+  "Split the movement over two envelopes added at the cutoff: a fast one for the bite, a slow one for the body. You can then play the slow one live without losing the front.",
+  "Decide the place. Before a distortion the filter decides what is driven. After it, the filter plays with the dirt itself.",
+  "Put the control on one knob and cut off the parts of its travel where nothing is heard.",
+  "Compare filter models at equal loudness. They differ in level."
+ ],
+ "settings": [
+  {
+   "name": "Slope for a rolling bass",
+   "sweet": "18 dB per octave",
+   "range": "12 to 24 dB per octave",
+   "below": "buzz stays on top",
+   "above": "thud, closes too fast",
+   "moves": "gentler slope wants shorter decay",
+   "basis": "once"
+  },
+  {
+   "name": "Slope for a lead high-pass",
+   "sweet": "24 dB per octave",
+   "range": "12 to 36 dB per octave",
+   "below": "lows leak",
+   "above": "sterile, but good for squelches",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Key tracking, bass and pluck",
+   "sweet": "100 %, cutoff at the note itself",
+   "range": "80 to 100 %",
+   "below": "high notes dull, low notes buzz",
+   "above": "high notes harsh",
+   "moves": "then the sweep always ends on the fundamental",
+   "basis": "once"
+  },
+  {
+   "name": "Key tracking, leads and pads",
+   "sweet": "10 to 60 %",
+   "range": "0 to 100 %",
+   "below": "top of the range closes",
+   "above": "top of the range gets sharp",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "High-pass of a lead in the track",
+   "sweet": "about 170 Hz",
+   "range": "120 to 300 Hz",
+   "below": "crowds the bass",
+   "above": "thin, has lost its lower harmonics",
+   "moves": "set it with kick and bass playing, 266 Hz was once too much",
+   "basis": "once"
+  },
+  {
+   "name": "Fast and slow envelope on one cutoff",
+   "sweet": "10 to 20 ms and 70 to 300 ms",
+   "range": "4 to 45 ms and 40 ms to 1 s",
+   "below": "no bite",
+   "above": "they merge into one",
+   "moves": "slow one deeper by about two to one",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bend of the control curve",
+   "sweet": "slower between 300 Hz and 3 kHz",
+   "range": "straight to strongly bent",
+   "below": "all the action in the last tenth of the knob",
+   "above": "the ends feel dead",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Static wave-shaping high-pass",
+   "sweet": "about 35 Hz, 12 dB, medium to low Q",
+   "range": "15 to 40 Hz",
+   "below": "no change",
+   "above": "loses lows",
+   "moves": "it bends the straight ramp of a saw",
+   "basis": "once"
+  },
+  {
+   "name": "Rest cutoff in a dark patch",
+   "sweet": "1 to 2 octaves above the note",
+   "range": "half to 4 octaves above",
+   "below": "only a hum",
+   "above": "no movement left",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The same riff an octave higher has the same colour, not another one.",
+  "The sweep is heard evenly along the whole knob.",
+  "At the closed end the sound is quiet or silent, not muddy."
+ ],
+ "faults": [
+  {
+   "hear": "Low rumble when a band-pass or low-pass closes",
+   "cause": "The wave has strong low harmonics",
+   "fix": "Cut the lowest 10 to 20 harmonics from the wave, or fade the level out at the closed end"
+  },
+  {
+   "hear": "High notes vanish",
+   "cause": "No key tracking",
+   "fix": "Raise it to 30 to 60 %"
+  },
+  {
+   "hear": "The sweep makes the distortion boom",
+   "cause": "The filter is in front of the drive and lets lows in",
+   "fix": "Put the sweep after the drive, or cut the lows first"
+  },
+  {
+   "hear": "A modulator has no effect or moves all notes at once",
+   "cause": "The filter sits in the shared effects, not in the voice",
+   "fix": "Move it into the voice, or make that lane per voice"
+  },
+  {
+   "hear": "Echoes and reverb ring at a filter place",
+   "cause": "Resonant filter behind the effects",
+   "fix": "Move the filter in front of delay and reverb"
+  },
+  {
+   "hear": "Nothing happens although the cutoff moves",
+   "cause": "The wave is a sine",
+   "fix": "Take a saw, a square or FM"
+  }
+ ],
+ "variants": [
+  {
+   "name": "High-pass as the voice",
+   "change": "Saw or FM into a resonant 24 to 36 dB high-pass. Sweeping it upward thins the note to a wet hiss, downward fills it. The usual filter for psychedelic leads and squelches."
+  },
+  {
+   "name": "High-pass and band-pass together",
+   "change": "One saw, two resonant 12 dB filters with separate cutoffs. Two peaks that move apart, cross and meet. See formants-and-vowels."
+  },
+  {
+   "name": "One source, several filters",
+   "change": "Copy one oscillator to two or three paths, each with its own filter, envelope and rhythm: one plucked, one with a soft attack, one gated. Cheaper than several synths, and it stays one family."
+  },
+  {
+   "name": "Filters that draw the wave",
+   "change": "In front of the main filter: high-pass at 35 Hz, a peak of 2 to 4 dB at 880 Hz, a high shelf down from 800 Hz. A straight saw becomes the rounded saw of old acid machines and distorts accordingly."
+  },
+  {
+   "name": "Filter inside, between and behind",
+   "change": "In front of two distortions: smooth. Between them: aggressive, the second stage brightens again. Behind both: clean top, clear sweep."
+  },
+  {
+   "name": "Post filter as a gate",
+   "change": "After chorus or delay with feedback, a 24 dB low-pass with a sharper envelope than the note. It cuts off the ring of the effect."
+  },
+  {
+   "name": "Ladder types",
+   "change": "A transistor ladder is round and thick, a diode ladder is rubbery and squeaks, a clean digital type is exact. Clean for basses, dirty for leads."
+  },
+  {
+   "name": "EQ around a reverb",
+   "change": "Before it cut lows and sharp highs, after it shape the tail."
+  }
+ ],
+ "notes": [
+  "Subtractive work is the easiest to learn: start full, take away. It is also the most predictable.",
+  "A pad becomes a pluck by the filter envelope alone: attack 0, short decay, sustain 0.",
+  "A sweep by hand or by a slow curve on any resonant filter is a riser. Cut its lows, add reverb.",
+  "A filter whose cutoff goes up with velocity gives accents. Keep the range small when a slow sweep has to fit on top.",
+  "A key-tracked EQ after a bass is a way round. Lowering that harmonic in the wave gives the same result without delay or phase."
+ ],
+ "related": [
+  "resonance",
+  "band-pass-ringing",
+  "comb-filters",
+  "bass-filter-envelope",
+  "envelopes",
+  "acid-lead",
+  "spectral-filtering"
+ ],
+ "terms": [
+  "low-pass",
+  "high-pass",
+  "band-pass",
+  "cutoff",
+  "slope",
+  "keytrack",
+  "key follow",
+  "ladder",
+  "diode",
+  "subtractive",
+  "two envelopes"
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "slug": "call-and-response",
+ "title": "Call and response",
+ "section": "music",
+ "summary": "Two sounds or phrases that speak in turn. The first opens, the second answers, and the space between them is part of the music.",
+ "choose": "Choose it when one line feels like a monologue or when several good sounds compete. For a dense machine-like flow take psytrance-grid. If both parts must sound together, separate them by band and width instead (lead-layering).",
+ "why": "A pause after a phrase makes the ear expect a reply. If the reply shares something with the call, such as key, rhythm or patch, and differs in one clear respect, the two are heard as partners. If they share nothing they are only two events.",
+ "steps": [
+  "Write the whole phrase as one line of 1 or 2 bars, so that it holds together.",
+  "Copy it to a second sound: the same patch with another filter movement, octave or room.",
+  "Sort the notes by gesture: slides to one, wobbles or short hits to the other. Mute the opposite notes in each.",
+  "Try other splits until each part makes sense alone.",
+  "Give the caller the first half and leave at least a beat before the answer.",
+  "Set them apart by one or two things: brightness, space, side, register. Not by all of them.",
+  "Print both dry and put the effects back on each track, more echo on the slower one.",
+  "Every fourth time let the answer be missing, late or shorter."
+ ],
+ "settings": [
+  {
+   "name": "Length of a call",
+   "sweet": "1/2 to 2 bars",
+   "range": "1 beat to 4 bars",
+   "below": "a hit",
+   "above": "no longer a question",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gap before the answer",
+   "sweet": "1/8 to 1 beat",
+   "range": "0 to 1 bar",
+   "below": "one line",
+   "above": "forgotten",
+   "moves": "filled by the echo of the call",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference in brightness",
+   "sweet": "about one octave of cutoff",
+   "range": "3 to 24 semitones",
+   "below": "same speaker",
+   "above": "strangers",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference in space",
+   "sweet": "5 to 10 % more send on one",
+   "range": "0 to 30 %",
+   "below": "flat",
+   "above": "one leaves the room",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the answer",
+   "sweet": "0 to 3 dB under the call",
+   "range": "-6 to +2 dB",
+   "below": "an echo",
+   "above": "steals the lead",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pan",
+   "sweet": "10 to 30 % apart",
+   "range": "0 to 70 %",
+   "below": "both in the way",
+   "above": "tennis",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bars per exchange",
+   "sweet": "2",
+   "range": "1 to 8",
+   "below": "chatter",
+   "above": "link is lost",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Missing answers",
+   "sweet": "one of four",
+   "range": "none to one of two",
+   "below": "predictable",
+   "above": "no partnership",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can sing the call and somebody else would know when to come in.",
+  "Muting the answer leaves an open question.",
+  "Both are clearly two voices and clearly one family."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like two songs",
+   "cause": "Different key, rhythm and tone",
+   "fix": "Build the answer from the same patch or the same notes"
+  },
+  {
+   "hear": "Sounds like one long line",
+   "cause": "No gap, same colour",
+   "fix": "Leave a beat, move the filter of one by an octave"
+  },
+  {
+   "hear": "They step on each other",
+   "cause": "Echo tails of the call cover the answer",
+   "fix": "Shorter feedback, or duck the echo from the answer"
+  },
+  {
+   "hear": "Answers become boring",
+   "cause": "Always the same reply",
+   "fix": "Three replies, or one that comes from another instrument"
+  },
+  {
+   "hear": "Bass answer weakens the groove",
+   "cause": "Kick loses its partner for too long",
+   "fix": "Only on the first beat of every second bar"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bass with a slower twin",
+   "change": "Remove the bass under the first kick of every second bar and put one long note there that starts an octave up and slides down. Same patch, longer filter decay, some attack, glide. See bendy-bass."
+  },
+  {
+   "name": "Warp note",
+   "change": "The same bass without its click and with a slow envelope: a pluck, then a swelling wow. One single note answers the plucks. A second voice without a new sound."
+  },
+  {
+   "name": "Two glide leads",
+   "change": "One melody split into slides and wobbles, each with its own high-pass movement. The slides get more echo and a little more level."
+  },
+  {
+   "name": "Two screeches",
+   "change": "Half a bar each, the second with a pitch bend and at another place in the bar."
+  },
+  {
+   "name": "Chord and small talk",
+   "change": "A big washed chord, then dry bleeps or a plain chord as reply."
+  },
+  {
+   "name": "Voice against bass",
+   "change": "Tuned chops in the holes of a bass phrase, long notes split into speeding repeats."
+  },
+  {
+   "name": "Three versions of one random patch",
+   "change": "Print it with other octave and tone and let the prints talk."
+  },
+  {
+   "name": "Juggling by chance",
+   "change": "Two patches on one pattern, each with 30 % chance per note."
+  },
+  {
+   "name": "Drums",
+   "change": "A tom or hand drum repeats the last three notes of the bass."
+  },
+  {
+   "name": "Dub",
+   "change": "The desk answers: the echo of a chord or rim is the reply. Leave room for it."
+  },
+  {
+   "name": "Two echoes",
+   "change": "One sound twitches left, then right, by a stepped pan: a call and reply in half a beat."
+  }
+ ],
+ "notes": [
+  "Design the second sound while the first is playing. You hear at once whether it answers or only repeats.",
+  "Record two played instruments in one pass when they answer each other, so that the timing stays human.",
+  "If you need a third voice, let it speak only once in 8 bars."
+ ],
+ "related": [
+  "psytrance-grid",
+  "glide-lead",
+  "lead-layering",
+  "bass-patterns",
+  "melody-and-scale",
+  "variation-over-bars",
+  "delay-throws"
+ ],
+ "terms": [
+  "question and answer",
+  "dialogue",
+  "answer phrase",
+  "conversation",
+  "counter line",
+  "two leads"
+ ]
+}

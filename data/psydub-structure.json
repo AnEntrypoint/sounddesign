@@ -1,0 +1,220 @@
+{
+ "slug": "psydub-structure",
+ "title": "Psydub structure",
+ "section": "music",
+ "summary": "Slow, deep and organic: bass and drums carry the ground, the mixing desk plays the tune, and many small guests come and go.",
+ "choose": "Choose it at 60 to 100 BPM (or double count) when a piece should unfold rather than drop. For dance floors take techno-structure or the full-on pages. For a piece without beat take generative-patches and pads.",
+ "why": "At a slow tempo there is much time between two hits. Echo and reverb can fill it and are heard as music of their own. A groove made of gaps invites guests, so many sounds fit, as long as each has its register, tone and place in the bar.",
+ "steps": [
+  "Start with drums and bass. They must hold for one minute alone.",
+  "Bass: slides and rests, 30 to 50 % of the steps empty, minor or Phrygian.",
+  "Build two parts: one where the bass moves through chords, one flat and hypnotic on the root. Odd sounds go to the flat one.",
+  "Collect layers before you arrange: guitar or lute figures, voice noises, hand drums, a pad of printed reverb, zaps.",
+  "Give each new part another register, another tone and a free rhythmic place. If it lacks one of the three, change it or leave it out.",
+  "Send single hits into echo and spring by hand: a rim, the end of a chord, one word.",
+  "Play the mix: ride faders, filters and sends in three to five passes and record each pass.",
+  "Cut the best passes together, then fix details.",
+  "Test both directions between the parts. If flat to moving stumbles, use a linking chord or a break."
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "70 to 90 BPM",
+   "range": "55 to 110 BPM",
+   "below": "stands still",
+   "above": "loses weight",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass and drums alone",
+   "sweet": "1 min",
+   "range": "30 s to 3 min",
+   "below": "ground not set",
+   "above": "needs guests",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Empty steps in the bass",
+   "sweet": "30 to 50 %",
+   "range": "20 to 70 %",
+   "below": "a techno roll",
+   "above": "no ground",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Section",
+   "sweet": "16 to 32 bars",
+   "range": "8 to 64 bars",
+   "below": "jumpy",
+   "above": "drifts off",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Guests at one moment",
+   "sweet": "2 to 4",
+   "range": "1 to 6",
+   "below": "bare",
+   "above": "crowded",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo time",
+   "sweet": "dotted 1/8 or 3/16",
+   "range": "1/16 to 1/2",
+   "below": "comb",
+   "above": "unrelated to the beat",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo feedback, riding",
+   "sweet": "40 to 70 %, thrown to 90 %",
+   "range": "20 to 105 %",
+   "below": "dry",
+   "above": "runs away",
+   "moves": "back within a bar",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut in the echo",
+   "sweet": "70 to 560 Hz, one dial",
+   "range": "50 Hz to 1 kHz",
+   "below": "mud",
+   "above": "tinny",
+   "moves": "each repeat thinner than the last",
+   "basis": "ours"
+  },
+  {
+   "name": "Chord strum",
+   "sweet": "20 to 60 ms",
+   "range": "0 to 120 ms",
+   "below": "keyboard",
+   "above": "falls apart",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Desk passes",
+   "sweet": "3 to 5",
+   "range": "1 to 10",
+   "below": "one idea",
+   "above": "nobody cuts them",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With all guests muted people would still move.",
+  "There is always one thing to follow and never three.",
+  "You can hear a hand on the desk."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like slowed psytrance",
+   "cause": "Straight sixteenth bass and grid sounds",
+   "fix": "Rest and slide, hand drums, plain waves with dirt"
+  },
+  {
+   "hear": "Sounds like a loop with effects",
+   "cause": "Echo on everything all the time",
+   "fix": "Close the sends, throw single hits"
+  },
+  {
+   "hear": "Solo gets lost",
+   "cause": "Same instrument and register as the background",
+   "fix": "Another tone: a slightly driven solo over clean strings"
+  },
+  {
+   "hear": "Muddy middle",
+   "cause": "Handpan, guitar and pad all at 200 to 500 Hz",
+   "fix": "Split the drum: duck only its band below 325 Hz from the bass, reverb on highs, echo on mids"
+  },
+  {
+   "hear": "Drum effects double the drums",
+   "cause": "Dry signal passes the effect send",
+   "fix": "Wet only"
+  },
+  {
+   "hear": "Section change jars",
+   "cause": "Harmony returns without warning",
+   "fix": "Linking chord from the same scale, or 2 bars of drums only"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Glide chords",
+   "change": "Four one-voice synths, a chord note each, glides of different length. See staggered-voice-pad."
+  },
+  {
+   "name": "Loose bubble",
+   "change": "A saw arp that keeps strict time under a high-pass whose wobble is not synced. Its speed drifts between nearly in time and out of time. A change of speed marks the next part."
+  },
+  {
+   "name": "Reverb as a pad",
+   "change": "One hand pan pluck per chord into a huge reverb, wet only, placed with the chords, starts moved so that no pluck is heard."
+  },
+  {
+   "name": "Three lutes",
+   "change": "One riff on three string instruments, left, right and centre, each with own random velocity and timing."
+  },
+  {
+   "name": "Snare that never stops",
+   "change": "Echo just over self-hold plus spring, printed, tail cut by hand."
+  },
+  {
+   "name": "Gong instead of crash",
+   "change": "Gongs and small tuned cymbals with a wide string chord on beat 1 of a part."
+  },
+  {
+   "name": "Mouth loop",
+   "change": "Clicks and nonsense syllables with a resonator on the root. See vocal-glitch."
+  },
+  {
+   "name": "Retrigger breaks",
+   "change": "Hats, tabla and room shots through a random repeater, only the best bits kept, against a one-player hat pattern: open and closed hat from the same instrument."
+  },
+  {
+   "name": "Speeding echo",
+   "change": "The theme's copy in an echo that runs faster and faster into a reverb. The theme itself stays clean."
+  },
+  {
+   "name": "Performed fades",
+   "change": "Uneven fades by hand in place of straight automation lines."
+  },
+  {
+   "name": "High two-note stab",
+   "change": "A two-note stab on the last sixteenth before the bar fits even a dense texture."
+  }
+ ],
+ "notes": [
+  "In our own instrument work roots dub and psydub are different families: in the first the bass line is the tune and chords stay away, the second is neither slow psytrance nor roots with effects.",
+  "Moving to flat usually flows. Flat to moving usually needs help.",
+  "The arrangement grows more naturally when all layers are there before the order is fixed.",
+  "Print everything that runs away or carries noise. The project stays light and the best moment is kept."
+ ],
+ "related": [
+  "dub-bass",
+  "dub-chords",
+  "delay-throws",
+  "staggered-voice-pad",
+  "melody-and-scale",
+  "techno-structure",
+  "generative-patches",
+  "snare-processing"
+ ],
+ "terms": [
+  "dub",
+  "psybient",
+  "downtempo",
+  "chill out",
+  "reggae",
+  "desk mixing",
+  "roots",
+  "slow groove"
+ ]
+}

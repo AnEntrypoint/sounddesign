@@ -1,0 +1,188 @@
+{
+ "slug": "ring-and-amplitude-modulation",
+ "title": "Ring and amplitude modulation",
+ "section": "synthesis",
+ "summary": "Multiplying one sound by another. Slow it is tremolo or a gate, fast it splits every partial in two and turns tones into bells, robots and noise.",
+ "choose": "Take ring modulation to make a recorded or plain sound metallic, or to give drums and voices an unreal edge. Take amplitude modulation if the original note must stay audible. If all partials should move the same way, use a frequency shifter. For metal with a playable pitch fm-ratios-and-operators is easier to tune.",
+ "why": "Multiplying a partial at A by a sine at B gives A + B and A - B, and the two originals disappear. If the multiplying sine stands on an offset, so that it never goes below zero, the original stays and the two new tones are added beside it. A frequency shifter keeps only one of the two.",
+ "steps": [
+  "Choose the carrier frequency: a sine is enough. Start at the note itself.",
+  "For a tone in key tie it to the note at 0.5, 1, 1.5, 2 or 3 times.",
+  "For metal use 1.4, 2.3, 3.7 or a fixed frequency of 200 Hz to 2 kHz.",
+  "Mix 20 to 50 % with the dry sound.",
+  "Give the depth an envelope: strong at the attack, gone after 50 to 200 ms, for a struck front.",
+  "High-pass before it if you don't want new tones in the lows: every partial also makes a lower one.",
+  "Shape the result with a low-pass at 5 to 8 kHz."
+ ],
+ "settings": [
+  {
+   "name": "Tremolo",
+   "sweet": "4 to 7 Hz",
+   "range": "0.5 to 12 Hz",
+   "below": "breathing",
+   "above": "roughness",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Roughness, no new pitch yet",
+   "sweet": "20 to 60 Hz",
+   "range": "15 to 80 Hz",
+   "below": "tremolo",
+   "above": "a new tone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Carrier of a melodic part",
+   "sweet": "follows the notes, at 0.5, 1, 1.5, 2 or 3 times",
+   "range": "0.25 to 8 times",
+   "below": "rough and low",
+   "above": "metal",
+   "moves": "equal ratio doubles the pitch and leaves an offset, block it",
+   "basis": "once"
+  },
+  {
+   "name": "Metal ratio",
+   "sweet": "1.4, 2.3, 3.7",
+   "range": "1.1 to 9",
+   "below": "beating",
+   "above": "thin, only a tick",
+   "moves": "higher is thinner",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fixed carrier, robot voice",
+   "sweet": "30 to 80 Hz",
+   "range": "20 to 200 Hz",
+   "below": "tremolo",
+   "above": "words get lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix",
+   "sweet": "20 to 50 %",
+   "range": "5 to 100 %",
+   "below": "a tint",
+   "above": "the note is gone",
+   "moves": "full only for effects",
+   "basis": "estimate"
+  },
+  {
+   "name": "Frequency shift, drum tuning",
+   "sweet": "5 to 40 Hz",
+   "range": "-100 to +100 Hz",
+   "below": "slow phasing",
+   "above": "metal",
+   "moves": "ratios of the partials change",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random movement of a frequency shift",
+   "sweet": "two smooth randoms, one fast and one slow, opposite in left and right",
+   "range": "a few hertz to some hundred",
+   "below": "chorus",
+   "above": "chaos",
+   "moves": "strong lows distort, lower them first",
+   "basis": "once"
+  },
+  {
+   "name": "Gate as amplitude modulation",
+   "sweet": "1/16, edges 3 ms",
+   "range": "1/8 to 1/64",
+   "below": "pumping",
+   "above": "buzz",
+   "moves": "",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "You know whether the original note is still there, and it is there on purpose.",
+  "Nothing new grumbles below 100 Hz.",
+  "The effect moves with the envelope and not as an even haze."
+ ],
+ "faults": [
+  {
+   "hear": "Growl in the lows",
+   "cause": "Difference tones",
+   "fix": "High-pass in front of it, or a frequency shifter upward"
+  },
+  {
+   "hear": "Every note is out of tune",
+   "cause": "Fixed carrier on a melody",
+   "fix": "Tie the carrier to the note"
+  },
+  {
+   "hear": "Thin, no body",
+   "cause": "The originals are gone",
+   "fix": "Mix in 50 % dry, or use an offset"
+  },
+  {
+   "hear": "Hiss when nothing plays",
+   "cause": "Carrier leaks",
+   "fix": "Gate it with the input, or use the voice envelope after it"
+  },
+  {
+   "hear": "Aliased squeal",
+   "cause": "Sum tones fold back",
+   "fix": "Low-pass both inputs at 8 kHz, or oversample"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Ring-modulated lead that stays in tune",
+   "change": "A saw multiplied by a sine from a second oscillator that plays the same notes, sine at full level. Shift the sine by semitones or whole harmonics to choose the character. Sum and difference keep one ratio to the note, so a tune stays a tune. Thicken it with distortion and chorus behind it."
+  },
+  {
+   "name": "Bell from a plain wave",
+   "change": "Triangle multiplied by a sine at 2.76 times the note. Short envelope on the depth, longer one on the level."
+  },
+  {
+   "name": "Octave trick",
+   "change": "Multiply a sine by itself: the octave comes out clean. With a saw it is a fuzz octave."
+  },
+  {
+   "name": "Shift before a tuned resonator",
+   "change": "A frequency shifter in front of a comb works like another filter: up is thin and resonant, down is dark. The pitch does not change, since the comb makes it. See comb-filters."
+  },
+  {
+   "name": "Shift inside an echo",
+   "change": "A few hertz of shift in the feedback path: each repeat climbs or falls. See feedback-sound-design."
+  },
+  {
+   "name": "Wet drums",
+   "change": "A smoothed random value on a frequency shift, opposite on both sides, over a hand drum loop. See liquid-drums."
+  },
+  {
+   "name": "Feeding each other",
+   "change": "Four very short delays whose times are moved slightly by sines at audio rate, each a quarter turn apart, each fed from the others: single tones melt into snare rattle. See snare-synthesis."
+  },
+  {
+   "name": "Gate at audio rate",
+   "change": "Push a level pattern from 1/64 up into hertz: rhythm becomes a tone on top of the note."
+  }
+ ],
+ "notes": [
+  "A frequency shifter is not a pitch shifter. It adds the same number of hertz to every partial, so whole-number ratios break. On drums that sounds natural, like a tighter skin. On chords it sounds sour.",
+  "The level envelope of a very short note is also a form of modulation: edges under 1 ms add a click across the spectrum.",
+  "A fixed carrier fits one note at most. Keep it for effects and single pitches."
+ ],
+ "related": [
+  "fm-ratios-and-operators",
+  "modulation-effects",
+  "liquid-drums",
+  "bells-and-mallets",
+  "gated-chord-lead",
+  "feedback-sound-design"
+ ],
+ "terms": [
+  "am",
+  "ringmod",
+  "tremolo",
+  "frequency shifter",
+  "robot",
+  "sum and difference",
+  "gate"
+ ]
+}

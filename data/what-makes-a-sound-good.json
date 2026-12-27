@@ -1,0 +1,214 @@
+{
+ "slug": "what-makes-a-sound-good",
+ "title": "What makes a sound good",
+ "section": "work",
+ "summary": "A sound is good when it does one job in the music that no other does, has one thing nobody forgets, and answers the player. The rest can be measured.",
+ "choose": "Use this list to accept or reject a sound before it goes into a track, a kit or an instrument. For the listening itself see judging-by-ear. Don't use it to stop play: judge after making, not while making.",
+ "why": "The ear gets used to anything steady within seconds and wakes up at change. So a sound with a small inner movement stays interesting and a static one tires, however fine its tone. Harshness and level impress at once and tire soonest. That is why first impressions at high volume mislead, and why most of the tests here are about time, softness and context.",
+ "steps": [
+  "Write one sentence: which job in which music, for example the short answer in the holes of a dub bass.",
+  "Write a second one: what nobody forgets about it. If you find nothing, go back to the source and not to the effects.",
+  "Start with a source that is already right in register and attack. Two or three clear steps beat ten corrections.",
+  "Give it one main movement and one small one at another speed.",
+  "Let strength change the tone: soft notes darker, shorter or purer, hard ones brighter, longer or rougher.",
+  "Let equal notes differ slightly, except on kick and sub.",
+  "Measure the plain things: peaks, band between 2 and 5 kHz, side level in the lows, clicks, silence at the end.",
+  "Play it across its range and turn each control from end to end.",
+  "Put it in a groove with its neighbours at equal loudness and listen for its job.",
+  "Ask somebody who doesn't know your sentence what they would remember."
+ ],
+ "settings": [
+  {
+   "name": "Loudest eighth of an octave over its neighbours",
+   "sweet": "at most 12 dB",
+   "range": "0 to 12 dB; more only for sounds meant to ring",
+   "below": "no harm at this end",
+   "above": "one tone pierces, sound shouts",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Band 2 to 5 kHz against the band below",
+   "sweet": "no louder",
+   "range": "-20 to 0 dB",
+   "below": "dull, may be wanted",
+   "above": "harsh in a long session",
+   "moves": "leads for one short moment may exceed it",
+   "basis": "ours"
+  },
+  {
+   "name": "Side level below 120 Hz",
+   "sweet": "at least 20 dB under the middle",
+   "range": "15 dB under to mono",
+   "below": "no harm at this end",
+   "above": "weak low end, drops in mono",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Strength test",
+   "sweet": "play at 40, 80 and 120 of 127: tone differs, not only level",
+   "range": "level may move by 2.5 dB alone if the tone answers clearly",
+   "below": "dead under the hand",
+   "above": "soft notes vanish",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Loudness over the range of its job",
+   "sweet": "within 4 dB",
+   "range": "0 to 4 dB",
+   "below": "no harm at this end",
+   "above": "melody notes jump out",
+   "moves": "key tracking of cutoff and level",
+   "basis": "ours"
+  },
+  {
+   "name": "Level against others of its kind",
+   "sweet": "within 1.5 dB in its own groove",
+   "range": "0 to 3 dB",
+   "below": "choice by loudness is excluded, good",
+   "above": "the louder one always wins",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Difference of equal hits",
+   "sweet": "audible in tone, under 3 dB in level",
+   "range": "0 to 3 dB",
+   "below": "machine gun",
+   "above": "reads as a broken drum",
+   "moves": "none on kick and sub",
+   "basis": "ours"
+  },
+  {
+   "name": "Jump while a control turns",
+   "sweet": "under 6 dB from step to step",
+   "range": "0 to 6 dB",
+   "below": "no harm at this end",
+   "above": "control can't be played",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Share of one method in a set",
+   "sweet": "at most a third of the sounds",
+   "range": "5 of 16",
+   "below": "no harm at this end",
+   "above": "the set sounds like one patch",
+   "moves": "count register, length and brightness too",
+   "basis": "ours"
+  },
+  {
+   "name": "Main movements at once",
+   "sweet": "1 or 2",
+   "range": "0 to 4",
+   "below": "static",
+   "above": "nobody knows what to follow",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Alone in a quiet bar it holds and does not shout.",
+  "Soft playing invites more soft playing.",
+  "It would pass in a finished track of today without repair.",
+  "You can say what would be missing if it were gone.",
+  "You call it up, play one phrase and want to record it."
+ ],
+ "faults": [
+  {
+   "hear": "Impressive at first, tiring after a minute",
+   "cause": "Brightness, level or width do the work",
+   "fix": "Match loudness, cut 2 to 5 kHz by 3 dB and listen again. If nothing is left, start over"
+  },
+  {
+   "hear": "Correct but forgettable",
+   "cause": "No single feature stands out",
+   "fix": "Choose one trait and double it, take the others back"
+  },
+  {
+   "hear": "Sounds like a known machine or decade",
+   "cause": "Stock recipe",
+   "fix": "Change the source or the way it moves, not the effects"
+  },
+  {
+   "hear": "Dead when played",
+   "cause": "Velocity moves only the level",
+   "fix": "Send strength to filter, FM depth, noise or decay"
+  },
+  {
+   "hear": "Good alone, useless in the track",
+   "cause": "Fills all bands and all time",
+   "fix": "Remove what neighbours already do: lows, tail, width"
+  },
+  {
+   "hear": "Noise after much processing",
+   "cause": "Complex source into heavy distortion",
+   "fix": "Simple wave into heavy distortion, or rich source into light. Not both"
+  },
+  {
+   "hear": "A control opens a hole or a scream",
+   "cause": "Its ends were never tested",
+   "fix": "Limit its travel to the useful part"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Simple in, complex out",
+   "change": "Basic wave, resonant filter, as much distortion as it bears in several different stages, and movement on the cutoff. Rich input would only turn to noise."
+  },
+  {
+   "name": "Rich in, clear out",
+   "change": "Phasers, combs and vowel filters only cut what is there: feed them FM or dense waves."
+  },
+  {
+   "name": "Small drifts in several places",
+   "change": "For acoustic truth: tiny movements of pitch, level, phase and tone, none audible alone."
+  },
+  {
+   "name": "Imitate the player",
+   "change": "Ask what moves on the body or the instrument, and give that one movement to one parameter."
+  },
+  {
+   "name": "One gesture",
+   "change": "A single envelope that opens filter, drive and resonance together reads as one living act."
+  },
+  {
+   "name": "Clean attack, dirty body",
+   "change": "The ear judges clarity by the first 30 ms. Let them pass dry, distort what follows."
+  },
+  {
+   "name": "Wrong on purpose",
+   "change": "A loop that never lines up, a bend that misses the octave. One such flaw is a character, three are faults."
+  }
+ ],
+ "notes": [
+  "Our own bar for a sound had five parts: mature, modern, nuanced, diverse, ready for music. A sound that missed one did not go in, and an empty place was better than a filler.",
+  "The sentence about the unforgettable thing was written by the maker and hidden. A judge wrote a second one after listening. If the two did not meet, the sound went back.",
+  "Not every good sound is wide, long or moving. In a full track dry and short sounds are the scarce ones.",
+  "Restart the wave and filter of a one-voice sound at each note, and fade what was still ringing within 1 ms. It then starts the same and does not click.",
+  "Random differences should only go downwards from the designed value (darker, softer). Then no single hit is harsher than the one you approved.",
+  "Opening times of 1 to 20 ms read as a pluck, 0.2 to 2 s as a pad."
+ ],
+ "related": [
+  "judging-by-ear",
+  "velocity-and-ghost-notes",
+  "random-per-note",
+  "macros-and-playable-range",
+  "eq-and-masking",
+  "reference-listening",
+  "finishing"
+ ],
+ "terms": [
+  "quality",
+  "character",
+  "criteria",
+  "checklist",
+  "acceptance",
+  "memorable",
+  "nuance",
+  "taste",
+  "patch design"
+ ]
+}
