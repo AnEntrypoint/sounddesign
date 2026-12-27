@@ -205,6 +205,18 @@
   {
    "name": "Stack of printed instruments",
    "change": "A brass stab and two to four other instruments, each played on the same root and printed with its movement. One sampler for each. Smooth randoms, quick enough to tremble, move the start and the loop length of every layer, slower ones the level of groups, so that pairs of layers swing in and out. Attack and release 1 to 4 s by our estimate. In a chord every note runs through the samples at another speed, which gives a grainy, moving orchestra."
+  },
+  {
+   "name": "One envelope, two jobs",
+   "change": "A soft pad on a synth with one envelope. The level follows the plain gate, the envelope opens the cutoff slowly, 0.8 to 2.5 s by our estimate, so loudness seems to rise with brightness. An LFO on pitch that fades in is a vibrato late in the note. The gate ends at once with the key, so tie the notes or let a reverb close them. Low cut, duck in time with the kick, and only then echo and reverb."
+  },
+  {
+   "name": "Folded saw, read later on one side",
+   "change": "A saw in a table, a wave folder rising from 1 to 32 over its frames and a band-pass sweep that gets rounder half way. Pitched far down it is grainy. A formant warp on top. Three slow LFOs, on table position, warp and filter, each reading a little later on the right side. High-pass of 24 dB, low and without a peak, then a dotted ping-pong echo. Large movement across the room and no chorus."
+  },
+  {
+   "name": "Any rhythm into a carpet",
+   "change": "A wobble bass or any other rhythmic patch into a reverb with size and decay full up. What comes out is a string-like bed that still breathes with the pattern. Low cut, fully wet, printed."
   }
  ],
  "notes": [
@@ -215,7 +227,8 @@
   "Browsing pads: switch off their own effects first, so you hear the bare sound.",
   "Low cut before the last common reverb, not behind it.",
   "Save each stage you like before you go on. The first good version is easily lost under the second.",
-  "Give level and cutoff two separate envelopes. With a shared one the brightness follows the loudness exactly, and the pad does not breathe."
+  "Give level and cutoff two separate envelopes. With a shared one the brightness follows the loudness exactly, and the pad does not breathe.",
+  "A pad that lost its power with the low cut: leave more of the lows in and duck them on each kick. It keeps its weight, and the kick is free."
  ],
  "related": [
   "filter-table-pad",

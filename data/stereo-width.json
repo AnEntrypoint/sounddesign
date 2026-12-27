@@ -200,6 +200,14 @@
   {
    "name": "Opens left, closes right",
    "change": "One lead voice, low-pass moved by a sine LFO whose phase on the right side is half a turn behind the left. Width by movement: the voice stays single. A smaller offset is calmer. The two LFO speeds may also differ a little. Echo behind it."
+  },
+  {
+   "name": "Shift the sides apart",
+   "change": "The lead through a frequency shifter: a few tenths of a hertz to 3 Hz down on the left, the same up on the right, out of a range of 10 Hz. Wide, slowly turning, still in tune. Check in mono, where the sides beat against each other. See frequency-shifting."
+  },
+  {
+   "name": "Four bands, two sides",
+   "change": "Four band-passes side by side at about 100, 200, 300 and 400 Hz, one pair to the left, the other to the right, one control over all of them. A stereo filter for pads. Mind the mono low end: add a plain sub in the middle or move the whole set up."
   }
  ],
  "notes": [
@@ -215,7 +223,8 @@
   "Any effect with separate left and right controls also works on middle and sides: turn left and right into middle and sides in front of it and back behind it. Two compressors or two distortions then do two different jobs.",
   "Distorting the sides of drums mainly lifts the room and blurs the loop. Drive the middle.",
   "Width per band keeps the lows narrow while mids or highs open. Good on a group of sounds, doubtful on a master.",
-  "In a frequency split leave each lane fully wet, since dry signal mixed back in spoils the split. With middle and sides a partial mix is fine."
+  "In a frequency split leave each lane fully wet, since dry signal mixed back in spoils the split. With middle and sides a partial mix is fine.",
+  "Give each side its own copy of a filter and related movements, sine left and cosine right, not the same one. Or one filter with an offset between the sides. An offset between middle and sides keeps the centre steady and moves only the edges."
  ],
  "related": [
   "wide-lead",
@@ -224,7 +233,8 @@
   "lead-layering",
   "modulation-effects",
   "eq-and-masking",
-  "reverb-choices"
+  "reverb-choices",
+  "frequency-shifting"
  ],
  "terms": [
   "width",

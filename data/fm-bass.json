@@ -147,6 +147,18 @@
   {
    "name": "Squelch from falling ratios",
    "change": "Play an FM lead two octaves lower and raise the ratio of every operator to 4 or 8 to make up for it. Now the ratios have room to travel down. Sweep them through whole and broken values by an envelope or by hand: the squelch is in the way between the whole numbers. 100 to 500 ms per sweep is our estimate."
+  },
+  {
+   "name": "Hit that melts into a saw",
+   "change": "One pitch, two layers. Layer one: a sine with phase modulation or folding, opened by a snappy envelope of 40 to 120 ms. Layer two: a saw through a low-pass, and the SAME envelope turned over moves its cutoff. While the hit falls the saw opens. It is heard as one sound that changes. Ducked by the kick. The ms are our estimate."
+  },
+  {
+   "name": "Clean floor and wild voice from one oscillator",
+   "change": "Phase modulation works behind the core of an oscillator, so its pitch stays. Take the plain saw of the carrier as bass, through a filter, and its bent and folded sine as a second voice on another channel. The low end stays steady while the upper voice may be mangled or muted. A third voice for the lead, and it is a small goa track."
+  },
+  {
+   "name": "One note in five steps, techno",
+   "change": "One oscillator with a tone control of the FM or folding kind, one note, no filter. A short pulse envelope, decay 60 to 200 ms, its length moved by a random value and by the steps. A row of FIVE steps on the tone against the straight kick, one step muted. A bit of reverb, ducking. A single note becomes a rolling offbeat groove, at 4 or 3 steps it is ordinary. With grit: a second oscillator modulates the first, its depth moved by a looping rise and fall envelope as a slow wave. Print the hits and the bass notes apart by muting steps, then treat each alone. The ms are our estimate."
   }
  ],
  "notes": [

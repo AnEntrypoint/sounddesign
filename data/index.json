@@ -2691,6 +2691,25 @@
    ]
   },
   {
+   "slug": "frequency-shifting",
+   "title": "Frequency shifting",
+   "section": "mix",
+   "page": "mix/frequency-shifting.html",
+   "data": "data/frequency-shifting.json",
+   "summary": "An effect that adds the same number of hertz to every partial. By tenths of a hertz it widens, by a few hertz it trembles, by tens it retunes a drum, by hundreds it turns anything into metal.",
+   "terms": [
+    "frequency shifter",
+    "hertz",
+    "single sideband",
+    "bode",
+    "inharmonic",
+    "tune drums",
+    "detune by hertz",
+    "barber pole",
+    "tremolo"
+   ]
+  },
+  {
    "slug": "psytrance-grid",
    "title": "The psytrance grid",
    "section": "music",

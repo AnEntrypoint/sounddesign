@@ -188,6 +188,14 @@
   {
    "name": "Nearly a whole track from one key",
    "change": "One random value at 1/16 is shared by two FM voices. Voice A, through a 24 dB band-pass, sounds only when the value is above 70 %, voice B only below 30 %. The 40 % between them are rests, and they make the groove. The same value moves the cutoff of A through another curve. Voice C plays a drawn row of 32 steps over two bars, 12 semitones up and down. Under it a high-passed stack of root, fifth and octave as a pad, see synth-guitar. Echo over all. Add kick, bass and percussion and take layers away to suit."
+  },
+  {
+   "name": "One slow movement, two scale snaps",
+   "change": "Two oscillators follow the same slow, free LFO in pitch. The first is snapped to the root alone and jumps by octaves, the second to a few notes of a minor chord and runs. Both through one low-pass with an LFO of its own. A spectral cut trims the lows of one and the highs of the other. A root and its arpeggio out of one move."
+  },
+  {
+   "name": "Chaos left and right",
+   "change": "Pitch from a chaotic source of the smooth, wandering kind, one round in about half a bar, snapped to a scale. The left and the right side get values a little apart: they play different notes of the same scale. Some unison for size, long effects. It hardly ever repeats a note too often."
   }
  ],
  "notes": [
@@ -213,7 +221,9 @@
   "A patch you can only listen to takes the decisions away. It is a good break, and a source of ideas.",
   "One control on the random depth of the clock speed leads from grid to free time. At 0, with the clock locked to the song, the patch plays random notes in rhythm. At full it floats.",
   "A second random value BEHIND the scale stairs with only three places, 12 down, 0 and 12 up, spreads the register without a wrong note.",
-  "Without scale stairs the same patch sounds microtonal and eerie. A control that crossfades between a straight line and the stairs gives both. Keep the stairs in one place outside the voices, so the scale of all layers is changed at once."
+  "Without scale stairs the same patch sounds microtonal and eerie. A control that crossfades between a straight line and the stairs gives both. Keep the stairs in one place outside the voices, so the scale of all layers is changed at once.",
+  "Random plucks in key into a very long space need bright, short hits. A plucked resonator with random notes from a scale and a large cloud or reverb behind it is a whole scene.",
+  "Chance works better in phrases: some beats on the root, then let the random in, then back. One control on the amount of the random, at 0 the root, moved by an LFO of about four bars or by hand."
  ],
  "related": [
   "random-per-note",

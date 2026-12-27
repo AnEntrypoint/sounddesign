@@ -181,6 +181,14 @@
   {
    "name": "Boom into a pad",
    "change": "One distorted boom into a reverb with size, decay and mix at maximum: the hit becomes a bed for the intro. Slower envelopes stretch it further."
+  },
+  {
+   "name": "Voice stretched too far",
+   "change": "A sung or spoken sample stretched to many times its length by a coarse algorithm, used far outside its safe range on purpose. The audible grains are the sound of the older atmospheres. Compare several algorithms. Transpose to the root of the track, then a large and long reverb."
+  },
+  {
+   "name": "Three lanes from one source",
+   "change": "The same sound into three lanes side by side: one reversed, one through a tuned resonator, one through a frequency shifter, the last one low, since it gets wild first. Add them to taste."
   }
  ],
  "notes": [
@@ -188,7 +196,8 @@
   "To find where a found sound ends, raise the display gain: large round waves are the object, small spiky ones are the room. Cut where they turn spiky.",
   "Steady the pitch of a found sound only as far as needed. A little drift and the untouched transient keep it alive.",
   "A bed made from the lead of the track hints at that lead when it plays in the intro.",
-  "How you hold an object is part of its sound: every point of contact damps it. Hold it with little skin or through rubber, or grip it on purpose for a short dry hit."
+  "How you hold an object is part of its sound: every point of contact damps it. Hold it with little skin or through rubber, or grip it on purpose for a short dry hit.",
+  "To find the note of a noisy texture put a huge, fully wet reverb and a tuner behind it. The reverb takes the average and the needle calms down. If it flickers between two notes a fifth apart the lower one is the root. Fine-tune to the middle, then transpose to the key, and try up as well as down."
  ],
  "related": [
   "granular-cloud-pad",

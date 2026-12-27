@@ -189,6 +189,10 @@
   {
    "name": "FM on finished audio",
    "change": "A frequency shifter whose shift is moved at audio rate makes FM out of a drum loop or any print. If the LFO ends at 100 Hz draw four cycles into its shape, and it reaches 400 Hz. To follow the keys: 27.5 Hz times four drawn cycles is 110 Hz, an A, and the note raises it by one octave for 12 keys. Depth 50 to 500 Hz by our estimate. The same source works on a cutoff or a phase."
+  },
+  {
+   "name": "Loop of a voice as modulator",
+   "change": "A sine is heard, its phase moved by a silent sampler with a sung or spoken take, tuned down by some semitones. The whole take is chaos. A short loop inside it, 5 to 60 ms by our estimate, is a steady tone that sounds grown and not built. Move the loop and it is another instrument."
   }
  ],
  "notes": [
@@ -210,7 +214,10 @@
   "In stacks of three, tiny steps count: between 3.99 and 4.05 on a scale of 10 the tone may already be another one. Set depth finely, move it over small ranges.",
   "A free matrix in place of fixed algorithms: all depths 0, all sines, no detune. Raise one connection at a time and listen. Every classic layout can be rebuilt and the ones between them found.",
   "True frequency modulation stays in tune only with clean sines as modulators. Phase modulation also bears saws and tables and costs less computing power.",
-  "The LFO at the pitch of the note that moves the phase can also move the cutoff: a rough, croaking voice. Its own start phase changes the tone a little."
+  "The LFO at the pitch of the note that moves the phase can also move the cutoff: a rough, croaking voice. Its own start phase changes the tone a little.",
+  "Analog oscillators: linear FM has a rather small range and may wobble. Exponential FM goes much further and drifts out of tune with depth. Phase modulation has nearly the same colours and holds the pitch, so take it for anything tonal. Drift is cured by hard sync from the modulator, or by tuning again at the final depth.",
+  "Two ways to a rich tone. Take away: a full wave, then a filter. Add: a sine, made richer by FM or folding, dynamics by short envelopes on the depth, no filter at all. In the second way the depth does the work of the cutoff.",
+  "A complex oscillator is a pair of oscillators with a way from one to the other, for FM, phase or ring modulation, and a folder behind the second."
  ],
  "related": [
   "fm-ratios-and-operators",

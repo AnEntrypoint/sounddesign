@@ -158,6 +158,14 @@
   {
    "name": "Two layer pluck",
    "change": "Layer A: a supersaw, wide detune. Layer B: a second one with its side voices up and very little detune, brittle and cutting, 3 to 6 dB lower, an octave up. The same low-pass with an envelope on both, decay 150 to 300 ms, sustain down but not to zero. Attack up by a hair against the click, release a little longer. Velocity opens both cutoffs, its range narrowed. One control moves both cutoffs for sweeps. Chorus, treble up, a little saturation. For late nineties trance. The times and dB are our estimate."
+  },
+  {
+   "name": "Sharp full-on arpeggio",
+   "change": "For the melodic full-on of the 2000s. Saws with a little unison, 3 to 5 voices and 6 to 12 cents. A short, sharp pluck, decay 80 to 160 ms. Then much distortion, compression, a phaser, reverb. Straight sixteenths in a minor key: a repeated note, every second one an accent that carries the tune, the figure moving with the bass roots. For the answer copy it, add a second oscillator, make it less plucky, open the filter at its start and work it harder. The numbers are our estimate."
+  },
+  {
+   "name": "Night lead, stack into stacked drives",
+   "change": "A unison stack with some spread, the tune two or three octaves down, glide on overlapped notes. Overdrive, a band-pass of high Q, saturation, then rate reduction with little drive and a low mix. A smooth, slow random, slower than 1/8 and one way only, on the drive. Low cut at 250 Hz and output down INSIDE the patch. A gate with a number of steps that is not 4, 8 or 16. Last a unison on the finished voice for width. No LFO is needed on the tone: the beating of the voices moves the drive. Print it, since it costs much computing power."
   }
  ],
  "notes": [

@@ -198,6 +198,10 @@
   {
    "name": "Tiny snare",
    "change": "A very small short snare, 30 to 80 ms by our estimate, or simply a hat on beats 2 and 4. A huge snare fills the space and makes a heavy straight kick clumsy. The small one leaves the kick its room and the beat grooves. Try it before you build a big stack."
+  },
+  {
+   "name": "Stack by jobs",
+   "change": "Mute all layers and add one at a time. Front: one snare or clap, only its start. Tail: another one with a high, roomy end, its own sharp start cut away. Ring: a conga with a raised formant through a band-pass, very short, for a tin-like colour. Print the stack, cut it shorter, load it as ONE sample. A layer that keeps more than its job masks the others."
   }
  ],
  "notes": [

@@ -164,7 +164,8 @@
   "Detuned stacks should sync each voice to its own master, or the voices stop beating.",
   "A drive behind sync mostly adds hiss. In front of a drive a low-pass is worth more.",
   "Most numbers here are estimates. Treat them as a start.",
-  "Sync loses low mids as it goes up. A plain sine or an unsynced copy of the oscillator at the note gives them back. Leave that one unmoved."
+  "Sync loses low mids as it goes up. A plain sine or an unsynced copy of the oscillator at the note gives them back. Leave that one unmoved.",
+  "With FM held by sync jump the modulator by octaves: strong changes of colour, all in tune. A folder with a little feedback behind it adds more partials."
  ],
  "related": [
   "sync-lead",

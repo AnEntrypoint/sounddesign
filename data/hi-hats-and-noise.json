@@ -188,6 +188,14 @@
   {
    "name": "Strength as length",
    "change": "A synth hat or snare with 16 notes to the bar. Strength moves the DECAY as well as the level. For hats random strengths. For a rolling snare set them by hand: loud and long against soft and short. Print, fix single hits, add a little drive."
+  },
+  {
+   "name": "Hat from partials, played as a line",
+   "change": "A hat sample taken apart and rebuilt from sine partials or a noise model. Pitch, length and formant now move separately. The key follows pitch and pan, strength follows tone. Straight sixteenths with changing notes and strengths, a little echo and reverb: one hat is a whole percussion line. It suits hats and hand drums. A kick that must stay clean gains nothing from it."
+  },
+  {
+   "name": "Noise ticks into a bending echo",
+   "change": "Sharp noise tilted to the highs, decay 10 to 40 ms by our estimate, no sustain, straight sixteenths. An echo whose TIME is moved: long times scatter the ticks, a few ms turn them into a tuned metal ring."
   }
  ],
  "notes": [

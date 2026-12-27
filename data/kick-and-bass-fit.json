@@ -201,7 +201,9 @@
   "Pair them in a group with a scope on it and look at both together.",
   "Set the fader of the kick and bass group first, with its peak at about -12 dB, before any other part is written. Read the spectrum of the sum and not of each. That saves repairs when the project is crowded.",
   "To line up a separate sine: mute the upper parts, look at sine and kick tail on a scope, turn the start phase of the sine only until both swing the same way, unmute. Removing the sine altogether while the kick sounds is stronger and needs no matching, see bass-sub-and-harmonics.",
-  "If kick and bass take their hits from one pattern, so that a step can only belong to one of them, there is little to repair by ducking. They need two separate voices for this and not one player with one voice."
+  "If kick and bass take their hits from one pattern, so that a step can only belong to one of them, there is little to repair by ducking. They need two separate voices for this and not one player with one voice.",
+  "Order on the scope: phase right but the bass still sounding when the kick starts? First shorten or move the notes, and only then use a little ducking for the rest of the overlap.",
+  "With both parts printed as single clips the relation of their phases is the same on every beat."
  ],
  "related": [
   "rolling-psytrance-bass",

@@ -246,7 +246,8 @@
   "To find the key of a reference, play your bass and move it until its lowest peak falls on theirs in the analyser.",
   "A square in place of the saw is rounder and more wooden.",
   "One voice or several? One voice is right as long as every note truly ends before the next and the synth restarts cleanly. If the second note is softer than the first, take several.",
-  "Which way the saw runs matters on such short notes. See oscillator-phase."
+  "Which way the saw runs matters on such short notes. See oscillator-phase.",
+  "By style: more click and top for full-on and progressive, deeper with less click for dark, a square-like wave for slower rhythmic music."
  ],
  "related": [
   "bass-filter-envelope",

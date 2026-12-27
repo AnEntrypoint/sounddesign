@@ -33,7 +33,7 @@
    "below": "wobbles too slowly, especially with a bent wave",
    "above": "thin and glassy",
    "moves": "",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Cutoff spread",
@@ -64,12 +64,12 @@
   },
   {
    "name": "Chance that a note plays",
-   "sweet": "30 to 40 %",
+   "sweet": "25 to 40 %",
    "range": "15 to 80 %",
    "below": "too empty to groove",
    "above": "no difference from a full line",
    "moves": "",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Amp decay",
@@ -168,6 +168,14 @@
   {
    "name": "Saw that sounds like FM",
    "change": "One plain saw into a dirty, digital type of filter, resonance and drive high. A new random cutoff with every NOTE: a free random value at 1/16 drifts against the gate. Then a clean high-pass, since the dirty one lets lows through. The gate pattern stands behind the filters. Echo and reverb in a lane of their own, filtered."
+  },
+  {
+   "name": "FM out of an LFO",
+   "change": "For a synth whose FM is poor. One oscillator, its pitch moved by 48 semitones by an LFO that follows the keys at audio rate. The drawn shape of the LFO is the wave of the modulator: redraw it for another tone. Band-pass behind it, its cutoff moved by two chances at once, a smooth one and a stepped one at 1/16. One note, an octave down, each sixteenth with a chance to play. Tune the LFO in octaves to the note for the cleanest result."
+  },
+  {
+   "name": "Zap line with a new depth on each hit",
+   "change": "A plain oscillator on a low C as reference, transposed to the root of the track, a second one modulates it. Turn the base depth down and add a new random value on each key or each step to the FM depth or to the tone control. Short decay, 60 to 200 ms by our estimate, synced ping-pong echo of the dark analog kind."
   }
  ],
  "notes": [
@@ -177,7 +185,9 @@
   "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
   "When a random value picks one of four sources, send all of them through one filter with one pluck envelope. Each note then has another source and all have the same articulation.",
   "A random value into loudness gives uneven accents. The same value through ten stairs, some at 0 and some at full, gives notes and rests at equal strength: each raised stair is 10 %.",
-  "Keep chorus and unison low on a fast random line. One voice cuts better and every step can be read."
+  "Keep chorus and unison low on a fast random line. One voice cuts better and every step can be read.",
+  "One control for chance and hand: at the bottom a random value moves the filter, and on the way up it takes this random out and becomes the cutoff itself. The change between chance hits and a sweep by hand is typical for forest and hi-tech.",
+  "An FM tone that is only held has little use in a track. Give it a gate or a row of loose sixteenths and keep what falls into place."
  ],
  "related": [
   "fm-lead",

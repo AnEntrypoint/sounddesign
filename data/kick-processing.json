@@ -162,6 +162,10 @@
   {
    "name": "Clip the front down to the body",
    "change": "A kick with its front at 0 dB and its body at -10 dB. A clipper, which has no attack or release, hard at -10 dB, or soft at -7 dB with a knee of about 3 dB. The distance falls from 10 to about 4.5 dB, the peak is about 5 dB lower and the kick sounds as loud as before. Then bring it up by those 4 to 5 dB. Watch the body: as long as it stays round nothing is heard. Print, and draw a small dip in level between front and body for more punch."
+  },
+  {
+   "name": "Kick redrawn on the grid",
+   "change": "A finished, clean kick in a sampler, filter and pitch left alone. Draw its level over a grid of 1/16: the end exactly on the sixteenth, or a curve that rolls off just before it, and two more points for a scoop in the middle. In note values you see at once that kick and first bass note never overlap, at any tempo."
   }
  ],
  "notes": [
@@ -171,7 +175,8 @@
   "Choose dry, plain sweeps as samples. They take any style. Kicks with noise layers, bright tops and much processing are good alone and hard to change.",
   "A transient shaper adds level. Trim and compare at equal loudness, or you only like it for being louder.",
   "Check the start of a printed kick. A few samples of silence or effect delay make it late. Trim to the zero crossing.",
-  "A compressor is the wrong tool against a tall front. With high ratio and low threshold it lets the click through and presses the body down: louder click, thinner kick. Its attack bends the front, its release the body. Use it for shape and a clipper for level."
+  "A compressor is the wrong tool against a tall front. With high ratio and low threshold it lets the click through and presses the body down: louder click, thinner kick. Its attack bends the front, its release the body. Use it for shape and a clipper for level.",
+  "A kick from a synth that was not made for kicks comes out a little different on each hit, since its envelopes are too fast for its control rate. Print one hit and use that. Turn it up first, so that the print is loud and clean, and balance it with the bass afterwards."
  ],
  "related": [
   "kick-synthesis",

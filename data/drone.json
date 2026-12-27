@@ -156,6 +156,14 @@
   {
    "name": "One oscillator, three slots",
    "change": "A single oscillator on a held note through three slots in a row: tone, echo, space. Tone is a filter that can change type and slope, its cutoff moved by a smoothed random. Echo is a multi-tap or a dub delay whose time envelopes pull down as a tape stops. Space is a shimmer. Keep the note held and swap ONE slot at a time, like for like, until it fits. The filter model alone changes the character greatly."
+  },
+  {
+   "name": "Whistle that snaps in and out of tune",
+   "change": "Resonance at the top, so the filter gives a sine of its own, and a saw on the root beside it. Move the cutoff slowly and in STEPS, by scale stairs or a coarse control: now it agrees with the saw, now it beats against it. Dark, uneasy air from two tones."
+  },
+  {
+   "name": "Two sides on two paths",
+   "change": "One long saw an octave down, its lowest lows cut first. Two equal low-passes of a rough old type, one for the left and one for the right. A point runs round a drawn figure, a circle or a star: its left-right place moves the left cutoff, its height the right one. The movements are related and never equal. Echo and reverb behind. A pair of simple waves in FM, the modulator an octave down, works as the source too."
   }
  ],
  "notes": [

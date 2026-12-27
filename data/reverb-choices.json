@@ -228,6 +228,10 @@
   {
    "name": "Room inside the voice",
    "change": "See the five-voice pad in staggered-voice-pad: the smear lies in front of the level envelope, so the space starts and stops with the note and is played like an instrument."
+  },
+  {
+   "name": "Smeared tail",
+   "change": "A lane beside the clean sound: reverb, then a cheap pitch shifter fully wet, whose short grains are the point, a ping-pong echo that scatters them, a second reverb that hides the seams. One control for the amount. Grain noise that no one hears as a fault."
   }
  ],
  "notes": [
@@ -242,7 +246,10 @@
   "To build the loop yourself: add a copy of the end of the chain to its input, through a long delay and a level control. That level is the decay time. Begin with it closed and raise it slowly.",
   "A plate is a sheet of metal with a driver on one spot and a pickup on another: dense, even, no clear room. Very short and fed with a click or a saw it is an instrument. See modal-resonators.",
   "A compressor behind echo and reverb lifts the tails against the dry note and makes a wash. With a low cut that rises at the same time the sound turns to air.",
-  "Filter behind the first reverb and a second, milder reverb behind the filter: the second one smooths the sweep, so it breathes."
+  "Filter behind the first reverb and a second, milder reverb behind the filter: the second one smooths the sweep, so it breathes.",
+  "A plain reverb gets good by what stands round it: a filter or a drive in front, a high-pass with a small bump behind it, widening, a gate. Reverb fully wet in its lane, then the blend. Judge the row and not the unit. Some tail effects cancel each other, so try them in pairs.",
+  "Springs have strong mids that crowd a lead. A plate is smoother.",
+  "Compress the tail and open it with a gate that listens to another sound, a hat for example: the room then moves in the rhythm of that sound. A gate in front of the reverb is the opposite: tails fill the gaps."
  ],
  "related": [
   "delay-throws",

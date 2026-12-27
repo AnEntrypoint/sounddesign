@@ -38,12 +38,12 @@
   },
   {
    "name": "Resonance",
-   "sweet": "30 to 60 %",
+   "sweet": "30 to 50 % in front of a drive, up to 60 % without one",
    "range": "15 to 90 %",
    "below": "a wave of the hand",
    "above": "whistle",
    "moves": "24 dB band-pass takes more",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Pitch envelope",
@@ -216,6 +216,22 @@
   {
    "name": "Two hands of one chaos",
    "change": "One oscillator, gated, resonant filter. A chaotic generator with two outputs moves cutoff and pitch: they wander in a related way and never repeat. Hold both values at each clock step for a stepped version."
+  },
+  {
+   "name": "Sweep into a drive",
+   "change": "The filter stands IN FRONT of the distortion and not at the end of the voice. One control or a synced LFO moves the cutoff, and the same control lifts the resonance to 50 % at the middle of the way and lets it fall again. The drive answers to whatever the filter leaves over, so the grit changes with the sweep. A little echo and reverb. The same sweep behind the drive only takes away dirt that is already there: try both."
+  },
+  {
+   "name": "One chance, two filters",
+   "change": "A saw into a phaser-type filter, then into a resonant band-pass that is mixed with its own input. ONE stepped random moves both cutoffs, but reaches the second through a curve that is turned over or cut in several steps. They move in relation and never side by side."
+  },
+  {
+   "name": "Squelch out of an EQ",
+   "change": "Behind the oscillator an EQ with a low-pass, a high-pass and a notch. The notch is moved at the speed of the note by an oscillator that follows the keys, the gain, place and width of the other bands by envelopes and LFOs. The normal filter comes after it. Three bands that move apart make wet and vowel-like tones that one filter can not."
+  },
+  {
+   "name": "Nervous hi-tech squelch",
+   "change": "An oscillator with FM, and a slow second oscillator as LFO on its tone. New random values go to the pitch of the first and to the SPEED of the second at the same moment. Every step has another note and another wobble. Snap the pitch to a few notes if it has to fit."
   }
  ],
  "notes": [
@@ -225,7 +241,8 @@
   "Pitch moves by octaves are always safe. Free pitch is a spice.",
   "Turn delay and reverb off while rendering. Tails cut at the edit are the usual flaw.",
   "Where it falls counts as much as how it sounds. On the same places as the jumps of the bass a few squelches make a strong groove.",
-  "A free slow LFO on pitch and, turned round, on the cutoff, cut by a gate in tempo, gives a night-time relative. See phaser-gated-lead."
+  "A free slow LFO on pitch and, turned round, on the cutoff, cut by a gate in tempo, gives a night-time relative. See phaser-gated-lead.",
+  "A squelch whose movement ends on a clear, rather high note and not in a croak can follow the roots of a chord row. That makes it a melody."
  ],
  "related": [
   "rubber-squelch",

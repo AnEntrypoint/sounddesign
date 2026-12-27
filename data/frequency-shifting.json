@@ -1,0 +1,186 @@
+{
+ "slug": "frequency-shifting",
+ "title": "Frequency shifting",
+ "section": "mix",
+ "summary": "An effect that adds the same number of hertz to every partial. By tenths of a hertz it widens, by a few hertz it trembles, by tens it retunes a drum, by hundreds it turns anything into metal.",
+ "choose": "For width without detune, for tuning a drum without softening its front, for a swell before a change, and for bells and debris out of loops and pads. Not for moving a melody or a chord to another key: take a pitch shifter, which keeps the ratios. On hats, snares and other noise a small shift does next to nothing. For the whole swimming loop see liquid-drums, for a lead built on it frequency-shift-lead.",
+ "why": "A pitch shifter multiplies all partials, so their ratios stay and the tone remains harmonic. A frequency shifter adds a fixed amount: the distances stay and the ratios change. That is why a chord or a saw soon sounds like a bell. It is also why drums take it well: 30 Hz is several semitones for a body at 100 Hz and nothing for a click at 5 kHz. Mixed with the dry sound, each partial beats against its own copy at the speed of the shift.",
+ "steps": [
+  "Decide the job first, since it sets the range: width up to 3 Hz, tremolo up to 20 Hz, a drum in key up to about 50 Hz, new metallic tones from 100 Hz.",
+  "Set the full range of the control to that job, 10, 20 or 100 Hz, so that the whole travel is usable.",
+  "Width: fully wet, left side down and right side up by the same small amount.",
+  "Tremolo: half wet, the shift drawn from 0 to 20 Hz over 4 bars.",
+  "Drum in key: fully wet. Mark the root of the track in three octaves on an analyser, loop the hit and turn the shift until the peak of its body stands on the nearest mark. Try up as well as down and keep the better one. The fifth works too. It need not be exact, a drum slides anyway.",
+  "Metal: fully wet or half, 100 Hz and more, moved by steps, a drawn curve or a follower on the hits.",
+  "With feedback put a low cut and a high cut INSIDE the loop, so that no bubble of highs and no boom of lows builds up, while the first pass stays full.",
+  "Bring the hits back: a follower with a slow attack on the wet amount, or a compressor behind.",
+  "Match the level, then compare one bar with and one bar without."
+ ],
+ "settings": [
+  {
+   "name": "Shift for width, opposite on both sides",
+   "sweet": "a very small part of a 10 Hz range, about 0.3 to 3 Hz",
+   "range": "0.05 to 10 Hz",
+   "below": "no width, only a slow drift",
+   "above": "out of tune, sides rattle",
+   "moves": "less on low sounds",
+   "basis": "once"
+  },
+  {
+   "name": "Shift as tremolo, mixed with dry",
+   "sweet": "rising from 0 to 20 Hz",
+   "range": "0 to 30 Hz",
+   "below": "a slow swell",
+   "above": "a rough second tone",
+   "moves": "follow the phrase, 4 bars",
+   "basis": "once"
+  },
+  {
+   "name": "Shift to tune a drum",
+   "sweet": "what brings the body to the next root or fifth, mostly 5 to 40 Hz",
+   "range": "up to about 80 Hz either way",
+   "below": "the clash stays",
+   "above": "body and front fall apart",
+   "moves": "larger for high drums",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shift for new metallic tones",
+   "sweet": "100 to 500 Hz",
+   "range": "50 Hz to 2 kHz",
+   "below": "only rough or trembling",
+   "above": "broken radio, a saw turns to noise",
+   "moves": "drums and pads bear more than chords",
+   "basis": "estimate"
+  },
+  {
+   "name": "Feedback round the shifter",
+   "sweet": "30 to 60 %",
+   "range": "0 to 85 %",
+   "below": "one plain copy",
+   "above": "whistles or runs away",
+   "moves": "less with a large shift",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low and high cut in the loop",
+   "sweet": "200 Hz and 5 kHz",
+   "range": "80 to 500 Hz and 2 to 12 kHz",
+   "below": "booms, or loses all air",
+   "above": "thin, or bubbles",
+   "moves": "with the source",
+   "basis": "estimate"
+  },
+  {
+   "name": "Follower on the wet share",
+   "sweet": "about 29 %, one way",
+   "range": "10 to 80 %",
+   "below": "the effect covers the hits",
+   "above": "the effect comes and goes audibly",
+   "moves": "with the level of the loop",
+   "basis": "once"
+  },
+  {
+   "name": "Attack of that follower",
+   "sweet": "15 to 40 ms",
+   "range": "5 to 100 ms",
+   "below": "the front is wet as well",
+   "above": "the effect arrives after the hit is gone",
+   "moves": "shorter for fast loops",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Width: with the effect on, a tuner still shows the same note, and in mono the lead does not vanish.",
+  "Drum: the peak of the body stands on a mark, and the click sounds as before.",
+  "Loop: you can still tap the kick and snare places."
+ ],
+ "faults": [
+  {
+   "hear": "A chord or saw lead turns sour",
+   "cause": "The shift is large enough to break the ratios of the partials",
+   "fix": "Under 3 Hz for anything harmonic, or a pitch shifter"
+  },
+  {
+   "hear": "The drum has lost its front",
+   "cause": "It was resampled or pitch shifted by several semitones",
+   "fix": "Go back to the original and shift by hertz"
+  },
+  {
+   "hear": "Nothing happens on a hat or snare",
+   "cause": "Noise has no partials that could move",
+   "fix": "Leave it out, or use EQ and pitch"
+  },
+  {
+   "hear": "Bubbling highs or a growing boom",
+   "cause": "Feedback piles them up",
+   "fix": "Filters inside the loop, not behind it"
+  },
+  {
+   "hear": "The beat has drowned",
+   "cause": "The hits themselves are wet",
+   "fix": "Follower with a slow attack on the wet share, or keep the kick out"
+  },
+  {
+   "hear": "Unwanted trembling",
+   "cause": "Dry sound is mixed with a small shift",
+   "fix": "Fully wet"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Wide lead",
+   "change": "An existing lead, a range of 10 Hz, a very small value, left down and right up. Other small effects in the feedback path make it wider still."
+  },
+  {
+   "name": "Swell at the phrase end",
+   "change": "Range 20 Hz, about half wet, the amount drawn as a rise over 4 bars in time. Dry and shifted sound beat faster and faster, and the lead trembles into the change."
+  },
+  {
+   "name": "Pad into a riser",
+   "change": "A held pad, the shift moved by a drawn rise with some random on top, 0 to 300 Hz over 4 to 8 bars by our estimate. The pad leaves the harmony on the way up, so end it at the change."
+  },
+  {
+   "name": "Two octaves of a drum set",
+   "change": "Bring several hits to the root in different octaves and one to the fifth. A drum with its body at 123 Hz comes to 92 Hz, an F sharp, by 31 Hz down. See percussion-loops."
+  },
+  {
+   "name": "Broken voice",
+   "change": "Behind a repeater, the shift takes a new held value on each step of the grid. See vocal-glitch."
+  },
+  {
+   "name": "Climbing echoes",
+   "change": "The shifter inside the feedback path of an echo: each repeat stands some hertz higher or lower. See delay-throws and feedback-sound-design."
+  },
+  {
+   "name": "FM on finished audio",
+   "change": "Move the shift at the speed of a note and it is FM on any loop. See fm-basics."
+  }
+ ],
+ "notes": [
+  "In hertz, not in semitones: 6 Hz are a semitone at 100 Hz and a twentieth of a semitone at 2 kHz.",
+  "The width and tremolo ranges were taught as the range of the control, 10 and 20 Hz. The exact values inside them are our reading.",
+  "A range of up to 50 Hz is already a clear effect on full material, and 500 Hz either way is wide.",
+  "Tune drums before the group compressor and the EQ, since the boom moves with them."
+ ],
+ "related": [
+  "liquid-drums",
+  "frequency-shift-lead",
+  "modulation-effects",
+  "percussion-loops",
+  "stereo-width",
+  "kick-tail-and-tuning",
+  "feedback-sound-design"
+ ],
+ "terms": [
+  "frequency shifter",
+  "hertz",
+  "single sideband",
+  "bode",
+  "inharmonic",
+  "tune drums",
+  "detune by hertz",
+  "barber pole",
+  "tremolo"
+ ]
+}

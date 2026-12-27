@@ -175,6 +175,10 @@
   {
    "name": "Leftover reel",
    "change": "Put all unused pieces of a session in random order into one long clip, print it and write date, key and tempo into its name. Load such reels into a random player later. They bring small arrangements and not single hits, which helps when you are stuck."
+  },
+  {
+   "name": "One voice, three jobs",
+   "change": "As a wavetable it is a talking lead, as a silent modulator of a sine it is a grown, organic tone, stretched it is a pad. A voice brings vowels, drift and noise that no oscillator has, and the three belong together."
   }
  ],
  "notes": [

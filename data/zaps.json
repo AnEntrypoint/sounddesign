@@ -205,6 +205,10 @@
   {
    "name": "Zap melted into a texture",
    "change": "A laser with a fixed start phase, a phase smear and a bend like hard sync, printed to a wavetable and played as a gated line. Behind it a granular effect, moved by hand. Nobody hears that the soft texture began as a zap."
+  },
+  {
+   "name": "Random grain",
+   "change": "A noise or sample player with its pitch at the bottom of the range, a random value per note only upward from there. A band-pass whose cutoff takes another, unrelated random. Decay 40 to 150 ms by our estimate. A row of notes gives a row of grains, none alike."
   }
  ],
  "notes": [

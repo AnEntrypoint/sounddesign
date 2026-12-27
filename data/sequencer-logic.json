@@ -125,6 +125,11 @@
    "hear": "Too dense",
    "cause": "Every added voice plays its full pattern",
    "fix": "Thin each one, spread them over octaves"
+  },
+  {
+   "hear": "A click or a short burst at each bar line",
+   "cause": "Smoothing on the master ramp turns its jump back to zero into a fast scan backwards through every curve",
+   "fix": "Smoothing 0 on the ramp, soften the single curves instead"
   }
  ],
  "variants": [
@@ -163,6 +168,14 @@
   {
    "name": "Release fires the next hit",
    "change": "The end of one hit starts the next sound, its end the one after. The timing is loose and follows the length of the samples. Snap it to a grid only if that bothers."
+  },
+  {
+   "name": "One ramp read by many curves",
+   "change": "A plain rising ramp, one bar long, smoothing 0, is the place in the bar. Every target reads it through its own drawn curve: 2 to 4 triangles on the cutoff, slightly bent, another shape on the pitch, 8 or 16 falling fins on the level, 4 or 8 steps for the rest. For twice the speed draw two triangles and leave the rate alone, three give a triplet feel against the others. A change of speed or direction moves all parts together: turn the rate by hand and the whole phrase rushes, runs backwards or melts into a tone. Start the ramp a little later on the right for width."
+  },
+  {
+   "name": "Hidden second voice on some steps",
+   "change": "One running line, a second oscillator at level zero. Beside the notes run two free rows. Row one, or the strength, goes to the cutoff. Row two raises the second oscillator, opens the cutoff a little and adds a quick vibrato that fades in, and most of its steps stay at 0. The accent is another oscillator and not more volume."
   }
  ],
  "notes": [
@@ -178,14 +191,16 @@
   "Let the scale snap take a new note at the same instant the envelope starts, or the pitch may jump inside the note. For the same reason restart a pulse width LFO with each pluck.",
   "Kick on 4 of 16 steps and bass on all other steps of the SAME ring can never meet, see bass-patterns.",
   "Add the gates of three running patterns, each with its own weight, and fire a pulse when the sum passes a threshold: an extra layer that fits, since it is made from what already plays.",
-  "Hat ratchets without programming: run a very fast clock and let a value change its division."
+  "Hat ratchets without programming: run a very fast clock and let a value change its division.",
+  "Draw odd pitch curves that are locked to the gate and the filter, and judge them only after a few rounds. Together they sound like a riff. Bring them into the scale afterwards."
  ],
  "related": [
   "probability-and-sequencers",
   "generative-patches",
   "polyrhythm-and-swing",
   "modulation-routing",
-  "drum-rolls-and-fills"
+  "drum-rolls-and-fills",
+  "lfo-shapes"
  ],
  "terms": [
   "boolean",

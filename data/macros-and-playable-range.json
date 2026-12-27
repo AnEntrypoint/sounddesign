@@ -213,6 +213,10 @@
   {
    "name": "Opening that takes the chance away",
    "change": "The cutoff wanders by a smoothed random value. The control that opens the filter turns the depth of this random down to nothing on the same way. Low is alive, half open is a sweep with odd articulations in it, full is entirely in your hand."
+  },
+  {
+   "name": "Filter that changes its type on the way",
+   "change": "A filter that morphs from low through band to high-pass, all on one control, each target with its own curve. Way one: the cutoff rises and comes back, and only past the middle does the type start to move. Way two: begin as a band-pass, let the type rise to the middle and fall again. With a third curve on the resonance it is one knob and several filters."
   }
  ],
  "notes": [
@@ -239,7 +243,11 @@
   "A filter takes energy away. Tie a gain or oscillator level to the same control with a similar curve, start level a little lower, so that the sound stays even while the filter comes in.",
   "A filter that rests at its lowest place is not off. It leaves a thin or low hum that rubs against the bass, so let the mix go to a real 0.",
   "The hand-over also works on a phaser-type filter behind a saw: at 0 a drawn step pattern moves it, a steep reversed curve takes the depth of the pattern away with the first touch, and the rest of the way is your sweep.",
-  "What deserves a control in a finished sound: start phase, height of the transient, level of the sub, depth of the gate, all effects off, echo feedback. One patch then covers several styles."
+  "What deserves a control in a finished sound: start phase, height of the transient, level of the sub, depth of the gate, all effects off, echo feedback. One patch then covers several styles.",
+  "A control that you turn while you play wants gradual curves. Hard steps belong to controls that choose a state, a section or a pattern.",
+  "The depth of a drawn melody is a switch and no knob: 0 or 100 %. In between all intervals shrink and land beside the scale. Automate it as a jump.",
+  "Send LFOs to the named control and not to the hidden target behind it. The movement then takes over the range and the curve that you already found good, and in a year you still see what moves the filter.",
+  "Build into every random or sequenced filter a way to switch it off and take the cutoff in the hand. Breaks need it, and so does anybody else who plays the patch."
  ],
  "related": [
   "live-performance",

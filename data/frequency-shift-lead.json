@@ -163,7 +163,8 @@
  "notes": [
   "Neither the patch nor the pattern has to be perfect, because all of it gets cut.",
   "A long found moment may stay whole. Not every piece has to be chopped.",
-  "Moving the same modulation to another target is the quickest way to a second voice of the same family."
+  "Moving the same modulation to another target is the quickest way to a second voice of the same family.",
+  "The other uses of a shifter, from a wide lead to a tuned drum, stand in frequency-shifting."
  ],
  "related": [
   "random-fm-line",
@@ -173,7 +174,8 @@
   "macros-and-playable-range",
   "resampling-and-freezing",
   "fm-lead",
-  "stereo-width"
+  "stereo-width",
+  "frequency-shifting"
  ],
  "terms": [
   "hitech",

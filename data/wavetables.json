@@ -73,12 +73,12 @@
   },
   {
    "name": "Ramp while rendering",
-   "sweet": "1 bar",
+   "sweet": "1 to 3 bars, or about 5 s off the grid",
    "range": "1/2 to 8 bars",
    "below": "neighbouring frames differ too much",
    "above": "many equal frames",
    "moves": "",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Level of a harmonic frame beside a sine",
@@ -255,6 +255,22 @@
   {
    "name": "Filter sweep drawn into the table",
    "change": "A complex FM type cycle. On the first and on the last key frame set another phase shift, another filter, low, band, high or comb, and another warp or fold, in this order. An LFO on the position moves all of them at once, for example from distorted to pure. Try drive in front of the comb too. Vertical warp makes a sine squarer without a hard clip, horizontal warp sounds like FM, folding adds overtones, limiting the slope sounds stepped."
+  },
+  {
+   "name": "Squelch stored in the table",
+   "change": "Draw two to four frames, such as a straight saw, a zigzag saw and an uneven one, joined by a plain waveform blend. Then work on the whole table in this order: a window that presses both ends of the cycle to zero, a band-pass whose cutoff goes up and comes down again across the table, wider in the middle so that it rings less there, a wave folder with a changing amount, last a low-pass that takes the fizz of the folder away. A new random position on each note gives another wet vowel each time. An ordinary low-pass and effects behind it, both still free."
+  },
+  {
+   "name": "Phaser caught in the wave",
+   "change": "A plain saw, start phase fixed, through effects that have tone and no length: a phaser whose place is moved by an LFO, a filter, drive. Hold a note while the LFO makes one pass of about 5 s, turn the result into a table and switch the effects off. The same LFO now reads the table. The swirl can be stopped, jumped in and filtered, and it follows the key."
+  },
+  {
+   "name": "Recording as a stutter table",
+   "change": "A short struck or plucked recording, pizzicato for example, as a table with a spectral blend. An envelope or LFO runs through the frames, its path bent so that the first half goes quickly and the second slowly. A random value changes the SPEED of that LFO: stutters and scraps as from a grain player, while the pitch stays with the key."
+  },
+  {
+   "name": "Speech on a grid",
+   "change": "A spoken phrase cut into 64 frames, laid out as 8 by 8. With a short table a smaller grid scans more finely. An LFO moves along one side, a held random value at 1/16 along the other: neighbouring syllables glide and lines jump. An octave down, a filter, a dotted eighth echo with feedback. The clock of the random value is our estimate."
   }
  ],
  "notes": [
@@ -280,7 +296,16 @@
   "If the frame length fits the recorded pitch the position is a playhead: forwards, backwards, slower, frozen or in snippets, and the pitch stands apart from it.",
   "To print a patch give it a slow sweep first, or all frames are the same. Set start and end inside the clean part. The cycle length found from the pitch sounds best, odd lengths such as 2056 or 5000 samples give more complex tables.",
   "Two directions: put 16 related tables in a row and move the position in the table and the choice of the table. Set the position alone first, then add the choice. One held random value on both gives another digital tone at each step, for a mono glitch lead.",
-  "A table carries a complex patch into simpler hardware, which then plays tones its own oscillator can not make."
+  "A table carries a complex patch into simpler hardware, which then plays tones its own oscillator can not make.",
+  "Two neighbouring frames can cancel half way between them: a dead spot with few overtones. Change the order of the frames, or take one out, until the whole way is good to the ear.",
+  "Before you scan at random go through the table slowly and mark the quiet places. Lift only these with a little vertical warp, a soft drive inside the frame. Otherwise the jumps in level are heard before the jumps in tone.",
+  "A window at the ends of the cycle makes any wild drawing loop without a click. A soft window rounds, a hard square one is brighter, a rippled one adds a colour of its own.",
+  "Turning the phase of ALL partials only slides the wave. Turning every second one, or only the odd ones, changes the outline and the headroom while the spectrum stays the same. Use it for fine tuning and not as a movement.",
+  "A drawn saw with more of its area above the zero line is taught as the punchier one. Such a wave has an offset, so check its headroom and its start.",
+  "Keep an unbaked copy of the drawing in a spare oscillator and save that version with its chain of steps. A printed table can not be taken apart again.",
+  "A slow scan shows how a synth joins its frames: a coarse one steps audibly. If a slow pad crackles compare the same table in another engine before you blame the table.",
+  "For a spoken word used as a line let the ramp run on under the notes and not restart with each. Every note then says another part of the word. Move the end of the ramp in front of an ugly last part.",
+  "A speech table has three uses: a ramp plays the voice, drawn steps jump in rhythm, one still frame is a plain lead tone. Several leads out of one voice belong together at once."
  ],
  "related": [
   "all-pass-dispersion",

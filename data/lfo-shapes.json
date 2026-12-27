@@ -94,7 +94,7 @@
    "below": "too few notes for a line",
    "above": "rows get hard to hit",
    "moves": "rows and depth must match, or every step is out of tune",
-   "basis": "once"
+   "basis": "several"
   }
  ],
  "right": [
@@ -214,6 +214,14 @@
   {
    "name": "Plucks that speed up and slow down",
    "change": "Square wave, its pulse width moved by an LFO. A falling ramp LFO closes the cutoff, so each round is a pluck. A second LFO moves the SPEED of this ramp: the plucks bunch up and spread out. At the end of each round a pulse restarts the pulse width LFO, so all plucks begin with the same tone, moves a note row on by one and lets the scale snap take the new note. Simple version: a sine LFO into a threshold, each crossing fires an envelope."
+  },
+  {
+   "name": "Pattern whose points move",
+   "change": "A held note, its level opened by a drawn row of evenly spread hits. Other slow LFOs move single points of this drawing: one sideways, which changes the length of a pulse, one up and down, which changes its strength. One more LFO bends another LFO. FM depth and further targets have LFOs of their own. The pattern stays and its details never come back. One control on the depth of it all, echo behind."
+  },
+  {
+   "name": "LFO that moves its own phase",
+   "change": "A sine or saw whose pitch is moved by an LFO, and the output of this LFO goes back into its own phase. Move its speed as well. A gritty digital texture like FM, but not in tune with the note. Print it and play the print as a sample, then it follows the keys."
   }
  ],
  "notes": [
@@ -245,7 +253,12 @@
   "A late and uneven movement: let the depth arrive after a delay, 2.6 s was one value, and modulate the smoothing of the LFO too. Legato decides whether an overlapped note starts it again.",
   "Smooth bent curves whose drawing changes a little at each round sound more organic than plain LFOs.",
   "A table of LFO shapes holds up to about 128 states. Step hard between them and it is a pattern selector for notes, gates or filters, morph and it is a slow change. One lane of automation then writes the variation of a whole track.",
-  "On a selector for movements keep the first quarter of the way still, so that the filter also has a calm position."
+  "On a selector for movements keep the first quarter of the way still, so that the filter also has a calm position.",
+  "One LFO for all targets or one for each? One reads as a single gesture and suits a groove. On a long held patch the ear has it after two rounds: there give level, FM and filter a shape and a speed of their own, and let one of them alter another.",
+  "Reuse a movement in place of a new one: slowed, bent, turned over, folded at zero, held in steps or slewed. Related movements sound like one gesture.",
+  "Change speeds in whole ratios of the clock, half, two, three, four times, and not freely. The part rushes and drags and always lands on the grid.",
+  "Take a finished patch and redraw only the curves between its modulators and targets. It turns into a relative, and you need not understand the rest of it. Good for ambient and self-playing parts.",
+  "To play a gated patch like a normal instrument take away only the LFO connections, keep oscillators and effects, then raise the level that the LFO used to open."
  ],
  "related": [
   "envelopes",

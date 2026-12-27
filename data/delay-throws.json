@@ -234,6 +234,22 @@
   {
    "name": "Echoes that get darker or thinner",
    "change": "For a dry lead. Dotted eighth, feedback high, 60 to 80 % by our estimate, times left and right spread a little apart, low cut and high cut INSIDE the loop: each repeat has less body than the one before, so the tail clears itself out of the way."
+  },
+  {
+   "name": "Tail with a movement of its own",
+   "change": "For a chopped vocal or an acid line. The echo stands fully wet in a lane of its own, the dry sound beside it stays clean. In the lane a saturation and a filter. A follower on the dry input moves the cutoff, turned round, so that the filter opens while the tail fades. Attack 1 to 10 ms, RELEASE 300 ms to 1.5 s: the slow release is the sweep, fired again by every word. For separate words, chops and hits. On a running line the follower never falls: print it there and lay in the good places. The times are our estimate."
+  },
+  {
+   "name": "Pitch-warped tail",
+   "change": "The same lane with a frequency shifter, a delay time in free ms and a resonator on the root. The follower moves the shift AND the time, so the repeats bend. Watch the feedback, moving time makes it ring."
+  },
+  {
+   "name": "Wobbling tail",
+   "change": "Echo of 3/16, reverb, tuned resonator, frequency shifter, a band-pass moved by a fairly fast LFO, 4 to 8 Hz by our estimate, a second echo on another time, 2/8 triplet, and a last reverb. All fully wet in one lane, one control for the amount."
+  },
+  {
+   "name": "Another space in each band",
+   "change": "A lead with a band-pass whose cutoff jumps by chance. Distortion, a high-pass straight behind it, then a split into bands. Top: reverb and ping-pong. Middle: a straight echo of 2/16, or a comb moved by an LFO. Lows dry. When the cutoff jumps the note lands in another band and so in another space. Set the borders where the sound really has energy, an empty band does nothing."
   }
  ],
  "notes": [
@@ -255,7 +271,9 @@
   "Where the send is taken matters. In front of the filter: bright and even, for steady dub echoes. Behind it: follows the sound, for a room that darkens with the lead.",
   "When the delay time moves, a repitch mode bends the pitch like tape, for movement you shall hear. A crossfade mode is soft and close to a reverb, for changes nobody shall notice.",
   "Echo and reverb beside the voice with their own send levels, moved a little by chance, give changing depth without automation.",
-  "An effect behind an echo changes all repeats alike. Inside the loop each repeat is changed once more than the one before. See feedback-sound-design."
+  "An effect behind an echo changes all repeats alike. Inside the loop each repeat is changed once more than the one before. See feedback-sound-design.",
+  "The delay time is one control with three uses: hundreds of ms are a rhythm, 15 to 50 ms a flutter, a few ms a tone. A tuned resonator is a delay whose time is given as a note. Moving the time always bends the pitch.",
+  "If only the treated version shall be heard send in front of the fader and pull the fader of the source down."
  ],
  "related": [
   "reverb-choices",
@@ -267,7 +285,8 @@
   "sidechain-and-pumping",
   "echo-melody-lead",
   "multi-tap-echo",
-  "sequenced-effects"
+  "sequenced-effects",
+  "frequency-shifting"
  ],
  "terms": [
   "echo",

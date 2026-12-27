@@ -181,6 +181,10 @@
   {
    "name": "Fold drawn as a table",
    "change": "A morph from a sine to its third and fifth harmonic looks and sounds like rising fold. Set all phases to zero before the morph, or frames cancel and lose level, then level each frame for itself. Check after loading, since some synths lose that. Only this wave is folded: you can not send another sound through it. Alone it is plain, as a modulator in FM it is strong."
+  },
+  {
+   "name": "Level before the folder",
+   "change": "A sine goes through its level stage FIRST and then into the folder with some feedback. The envelope now sets loudness and brightness at once: a hit starts rich and ends as a sine. Fired by evenly spread hits, a random value on the fold and on a filter behind. For plucks and percussion."
   }
  ],
  "notes": [
@@ -190,7 +194,8 @@
   "Frozen modulation effects before the curve act as a comb filter and read like resonance.",
   "Bands of a multiband shaper turn phase at their borders. On bass use separate oscillators instead.",
   "A spiky, noise-like FM wave gets even when the start phases of its operators are turned until the peaks match and a clip takes the rest.",
-  "Send a plain sound through a shaper with random settings, record what you like and load it as a table. A cheap source of new waves."
+  "Send a plain sound through a shaper with random settings, record what you like and load it as a table. A cheap source of new waves.",
+  "Folding that treats both halves of the wave alike is classic, round and hollow. Folding with a slanted, one-sided curve is grittier and comes near to FM without any modulator."
  ],
  "related": [
   "distortion-chains",

@@ -170,6 +170,10 @@
   {
    "name": "Full and sparse",
    "change": "Keep the running lead for the main part. Cut a copy into equal pieces, take some out, shift others, and let echo and reverb fill the gaps. Both belong together, since the material is the same."
+  },
+  {
+   "name": "Turn the gates against the tune",
+   "change": "A gate row of 8 pulses and a pitch row under one held note. Move the PHASE of the gate row through a staircase of 8 steps: the rhythm begins somewhere else and the tune stays. Eight versions from one pattern, all on the grid. Shift both rows by different amounts for more. Without the stairs the part slides out of time. The stairs need as many steps as the row has equal places."
   }
  ],
  "notes": [
@@ -187,7 +191,10 @@
   "Write one loop, copy it many times and change ONE thing in each: an octave, another scale note, a rest. Keep the best, or use the set as main part, fill and answer.",
   "In long lead parts let something small move over the whole bar, a little panning or a drift of the filter. The mix then seems to turn.",
   "A big final melody: write it full, then take out up to 80 % of the notes. Behind a dense, chaotic part a simple large tune works best.",
-  "The same drums with another bass line feel like another track. If a sketch bores you change the bass first."
+  "The same drums with another bass line feel like another track. If a sketch bores you change the bass first.",
+  "One long note over a patch that holds several patterns arranges faster than notes: four bars, a break, another pattern, all from one automated control.",
+  "A third sequence beside a vowel-like one and a gated FM line should be of another kind and not one more version.",
+  "Older psytrance lived on plain saw sounds and several written hooks in one track, newer tracks often on one loop and much sound design. A second hook is a cheap way to more length. When you take a pattern into a new track change it and keep both versions to compare."
  ],
  "related": [
   "transitions",

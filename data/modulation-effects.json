@@ -200,7 +200,8 @@
   "The speed and feedback of a flanger or phaser are build controls themselves: both up on the way to the drop, feedback just below 100 %.",
   "A filter that is mixed with its dry signal shifts phase. Standing still it lifts a band. Swept, it sounds hollow like a phaser. Keep it still, or fully wet, when the sound shall stay solid.",
   "Move delay time, drive and room size like synth settings, by LFO, envelope or a row of steps. On a tune it sounds odd, for sound design it is the point. Change the ORDER of the effects, or use the same one twice in a row, before you look for a new one.",
-  "A small room out of a chorus: move each delay time by another random source with a tiny depth, 0 to 5 % of the range. An even sine movement does not sound like a room."
+  "A small room out of a chorus: move each delay time by another random source with a tiny depth, 0 to 5 % of the range. An even sine movement does not sound like a room.",
+  "What a shifter does at which range, for width, tremolo, drums and metal: see frequency-shifting."
  ],
  "related": [
   "phaser-filters",
@@ -209,7 +210,8 @@
   "stereo-width",
   "distortion-chains",
   "resonators-as-effects",
-  "resampling-and-freezing"
+  "resampling-and-freezing",
+  "frequency-shifting"
  ],
  "terms": [
   "chorus",

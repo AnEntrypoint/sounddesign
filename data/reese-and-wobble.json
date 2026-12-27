@@ -169,6 +169,10 @@
   {
    "name": "Dirty top without a fundamental",
    "change": "Detuned saws whose first harmonic is taken out. A sine at the same pitch takes its place. Top lane: heavy distortion, then three to six notches in a row, each moved by its own random value. Sine lane: a very quiet noise mixed in, then light saturation, for a little movement. The top may be a mess, since pitch comes from below. The number of notches is our estimate."
+  },
+  {
+   "name": "Row of speeds",
+   "change": "A saw into a low-pass, an LFO at 1/4 on its cutoff. A row of steps multiplies the SPEED of that LFO by whole numbers, 1, 2, 3, 4, 6 or 8: each step has its own division and all of them meet the grid. Second version: a high-pass behind the low-pass, moved by a slower, bent copy of the same curve."
   }
  ],
  "notes": [

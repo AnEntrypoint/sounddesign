@@ -190,6 +190,10 @@
   {
    "name": "One kick, two directions",
    "change": "Two followers on the kick. The inverted one ducks the bass. The plain one opens the filter of a synth, so it makes a stab at the start of each beat. The same kick pulls one part down and pushes another up."
+  },
+  {
+   "name": "High-pass pushed by the kick",
+   "change": "A follower on the kick raises the cutoff of a high-pass on a drone or pad, from 30 Hz to 200 to 400 Hz by our estimate. Only the low end leaves for the kick, the top stays and no pumping is heard. Check the direction first, it is easily turned round."
   }
  ],
  "notes": [
@@ -200,7 +204,9 @@
   "Draw the curve again whenever the kick changes its length.",
   "A bed or atmosphere ducked in quarters at partial depth joins the groove, and nobody hears it as a gate.",
   "A bass that slides or is held for a beat needs the ducker off, or the slide is chopped. See bendy-bass.",
-  "A long tail under a busy part: duck it at each kick, or cut the print at each kick and give every piece a short fade-in. The second way pumps in time by itself."
+  "A long tail under a busy part: duck it at each kick, or cut the print at each kick and give every piece a short fade-in. The second way pumps in time by itself.",
+  "Turn a plain decay upside down on a level and you have the duck without a compressor or a follower.",
+  "Echo and reverb stand behind the duck, or need a duck of their own."
  ],
  "related": [
   "kick-and-bass-fit",

@@ -222,7 +222,9 @@
   "The exact pitch hardly matters for percussion, so FM may be set as wildly as you like.",
   "Let random patches run, record them and keep the good loops. That builds a percussion library of your own.",
   "Any plucky, distorted, short sound can carry the rhythm in place of acoustic drums. Mute the synth parts while you design it, or you judge the wrong thing.",
-  "Print a synth drum while you turn its controls for a few minutes, slice at the hits and load the slices in a sampler. That is a kit of its own, faster than one export per sound."
+  "Print a synth drum while you turn its controls for a few minutes, slice at the hits and load the slices in a sampler. That is a kit of its own, faster than one export per sound.",
+  "A random pitch per note lets one simple pattern run through a whole track without sounding like a repeated sample. Lay it quietly under an ordinary loop.",
+  "Map the played note and its strength to pitch, pan and tone: then the pattern itself makes every hit different and no automation is needed."
  ],
  "related": [
   "physical-drums",

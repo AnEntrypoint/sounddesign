@@ -208,6 +208,10 @@
   {
    "name": "Fill only what is free",
    "change": "Work over the finished kick, bass and drums. Place a few notes of a short, dark, tuned one-shot until a rhythm sits. For the next sound copy these notes to its track and MUTE them: they stay visible as taken places. New notes go only into the gaps. Leave room for a third part, for example squelches."
+  },
+  {
+   "name": "Eight sounds behind one switch",
+   "change": "One control with 8 equal zones, a new random value on each note moves it. Four sources: a wavetable with a band-pass sweep inside, a square, an FM tone, a noise or sample layer pitched far down with a random pitch. The level of each goes through a curve that is up in two zones: 1 and 5, 2 and 6, 3 and 7, 4 and 8. The first half of the travel goes through a high-pass, the second through a band-pass with a random cutoff. Four sources times two filters are eight patches in one. Switch the effects with another random in the same way. States through one filter are louder: lower their steps in the level curves BEFORE you add chance, or only the jumps in level are heard."
   }
  ],
  "notes": [
@@ -223,7 +227,8 @@
   "For single hits use note strength and not automation: one number per note sets noise, depth and cutoff, so each accent is a fixed colour you can call again. Automation is for slow change.",
   "Before a drop or a break: copy the section backwards from the drop and take out pieces, more the earlier it is. Or put effects on single hits so that the energy grows.",
   "Keep a small bank of note rhythms that have worked. Rhythm first, tone second.",
-  "Grid hits, squelches and even glitch noises printed in all twelve keys can be played as tunes. Fix the root of the track first."
+  "Grid hits, squelches and even glitch noises printed in all twelve keys can be played as tunes. Fix the root of the track first.",
+  "Save the empty switch, zones and curves without sounds, as a template. A new set then only needs new sources."
  ],
  "related": [
   "dark-chord-stab",

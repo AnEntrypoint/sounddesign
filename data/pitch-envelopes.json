@@ -198,6 +198,10 @@
   {
    "name": "Speed instead of pitch",
    "change": "Raise the playback speed of a loop until its rhythm fuses into a tone. See granular-pitched-microsound."
+  },
+  {
+   "name": "Run of chord notes at both ends",
+   "change": "An envelope on the pitch over 12 to 24 semitones, snapped to the notes of a minor chord. The attack is then a run up through the chord, the release a run down. The release of the level must be long enough to hear it. The slope sets how the run speeds up. A slew behind the snap makes slides, a held value steps. Any player gets flourishes that fit. The range is our estimate."
   }
  ],
  "notes": [

@@ -231,6 +231,10 @@
   {
    "name": "Percussion group in key",
    "change": "A comb or tuned echo on the whole percussion bus, time snapped to the root, the octave found by ear. Bring the other parts in slowly to judge it. Drums without a clear pitch then belong to the key."
+  },
+  {
+   "name": "Tiny room as a resonator",
+   "change": "A short pluck into a reverb with the smallest size, a high decay and low damping. The reflections stand so close that they ring as one metallic tone. For percussion and odd plucks."
   }
  ],
  "notes": [

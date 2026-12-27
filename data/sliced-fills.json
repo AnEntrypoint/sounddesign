@@ -155,6 +155,14 @@
   {
    "name": "Repeats that climb",
    "change": "A repeater with four rows of their own: rhythm of the repeats, length of the slice, pitch at the START of each repeat and pitch at its END. Each stutter rises or falls by itself. A little compression straight behind it catches the uneven peaks. A bit reducer may follow."
+  },
+  {
+   "name": "Weighted repeats beside the beat",
+   "change": "A repeater on a COPY of the percussion, kick and basic beat untouched. Each length has its own chance: 1/16 and 1/8 high, 1/32 low, the very fast ones rare. Two lengths at 100 % share the hits half and half. Further chances for firing at all, for another place in the loop and for reverse. Learn it with everything at 0 and one value up at a time. Leave long ringing sounds such as the open hat out. Mix it in lightly, or print minutes of it fully wet, keep the best bars, cut the hits that cover snare and kick, and duck it."
+  },
+  {
+   "name": "One note played by the repeater",
+   "change": "A synth patch on ONE note in a loose quantised rhythm. All movement comes from a random repeater behind it. The quickest way from a dull tone to a figure."
   }
  ],
  "notes": [
@@ -163,7 +171,9 @@
   "Take a pattern you like and swap the loop, or keep the loop and make a new pattern. Change one half only and the result stays usable.",
   "Make a time, glitch or grain effect far too strong first and then lower only its mix, until it is a movement round the dry loop. A plain acoustic loop or a percussion loop gets a psychedelic shimmer and keeps its pulse.",
   "Cutting alone sounds mechanical. A filter and a reverb behind it join the pieces. Give every unit its own dry and wet, not one mix for the chain.",
-  "Put the word starts or hits of the material on the grid first. A retrigger takes whatever lies at its step, a gap too."
+  "Put the word starts or hits of the material on the grid first. A retrigger takes whatever lies at its step, a gap too.",
+  "A repeat length set in samples, shorter than 1/128, is no stutter any more but a pitch.",
+  "A printed lead cut in slices gets a new groove from groups of three equal pieces at the start of the bar, after which the line runs on."
  ],
  "related": [
   "breakbeats",

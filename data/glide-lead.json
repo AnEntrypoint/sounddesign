@@ -167,6 +167,10 @@
   {
    "name": "Theremin line on the wheel",
    "change": "A plain tone without a pluck, attack 60 to 200 ms so that notes swell in. Pitch wheel +1 and -2 semitones, a very small vibrato on the second wheel, 5 to 6 Hz and 5 to 20 cents. Slide from note to note with the wheel and always stop at an end or at rest: the way is free, the ends are in the scale. The range is taught, the other numbers are our estimate."
+  },
+  {
+   "name": "Three saws that arrive one after another",
+   "change": "Three oscillators, all on saw, since a different wave makes one voice stick out. Each has a slightly different glide time, for example 60, 80 and 110 ms by our estimate. In the slide they spread, at rest they close up. A light LFO on the cutoff that fades in, a low high-pass with some resonance, distortion, echo, plate reverb. A square an octave below is an option."
   }
  ],
  "notes": [
@@ -174,7 +178,8 @@
   "A curve that ramps up into the note was preferred to one that falls into it.",
   "Reverb or chorus in front of a distortion is normally avoided. In small amounts it makes the drive thicker and stranger. Follow it with a high-pass, since the low mud is amplified too.",
   "Use the two detuned oscillators when the sound must stay in the middle and survive heavy drive. Use the two stacks when it may be wide and lie further back.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
+  "Chords with a glide per voice: every voice slides from its old note to its new one, some up and some down. That sounds richer than one pair of oscillators that glides as a block. A dotted eighth echo and reverb are enough behind it. A synth without it is imitated with one mono track for each chord note."
  ],
  "related": [
   "quantised-slide-lead",

@@ -142,6 +142,10 @@
   {
    "name": "Every second kick is the reference",
    "change": "Put a trusted kick on every second beat and yours on the others, both in one group with a scope and a spectrum. Nothing has to be printed, and front, body and tail can be compared at a glance. After minutes of one thud the ear loses its judgement, and the reference gives it back. They need not become equal."
+  },
+  {
+   "name": "Notes out of a finished track",
+   "change": "Bass: freeze the spectrum on each note, read the lowest strong peak, check it by playing along. Fast tunes: cut the loop, stretch it to twice the length or more, write the notes, then press the notes back to tempo. Find the key first, since stretching blurs the pitch. Compare with a plain, dry sound. Then change the pattern before you use it."
   }
  ],
  "notes": [

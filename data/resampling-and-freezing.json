@@ -200,7 +200,9 @@
   "A bass note played as a sample changes its envelope with the pitch: an octave up lasts half as long, and the fine punch is gone. Play it from the synth, from one sample per key, or as one cycle with new envelopes.",
   "Record many plain notes of a hardware synth in one session. They are raw material for tables and samplers later.",
   "A free-running oscillator starts each note at another phase. Record several single notes, choose the one with the best start, often a little after the beginning of the wave, cut it there and trigger only that one.",
-  "Render a pattern from a generator, roll again, render again. Four such loops in a row are one longer phrase."
+  "Render a pattern from a generator, roll again, render again. Four such loops in a row are one longer phrase.",
+  "If one voice plays two roles mute the steps of the first, print, then mute those of the second and print again. Two tracks, each with its own EQ and room.",
+  "Hit a note, export, turn one knob, export again: in a few minutes a folder of related one-shots, and no notes had to be written."
  ],
  "related": [
   "one-sample-many-sounds",

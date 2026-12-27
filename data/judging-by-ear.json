@@ -200,7 +200,9 @@
   "Turn an effect too far to learn what it does, then set it where it only shows in the mix. Judge a bass tone with the kick and not alone.",
   "Test a bass or a lead in the key and octave of the track, over the working kick. Some are weak on low notes and great a few notes higher, others the reverse. One held C says little.",
   "Put an extreme multiband compressor on a sound for a moment. It lifts tails, clicks and differences between notes that you miss at normal level, and which come out later when the part is driven and loud. Take it off again.",
-  "Look at a modulation on a scope that is swept once per sixteenth. Freeze it and line up its peaks with the start of the note."
+  "Look at a modulation on a scope that is swept once per sixteenth. Freeze it and line up its peaks with the start of the note.",
+  "To judge an effect loop two bars, one with it and one without, on all channels it stands on.",
+  "To judge a synth play it bare: saw, filter, a little reverb. If that is usable the base is good. Its presets show the skill of who made them."
  ],
  "related": [
   "what-makes-a-sound-good",

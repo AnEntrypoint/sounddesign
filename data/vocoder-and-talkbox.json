@@ -210,6 +210,10 @@
   {
    "name": "Three words from one ramp",
    "change": "Three wavetable oscillators, one computer-spoken word in each, two octaves down. One slow ramp LFO: the level of each oscillator is open only in its own third, and its position runs once through the table inside the same third. Slow and clean, since each word has a whole table. Chorus, dotted eighth echo, long reverb with a low cut. For a tune send the same ramp through a stepped curve to the pitch: root, 3 semitones up, 1 up. For a changing throat move the formant warp through another curve. For a chopped lead redraw the ramp as steps, or stop it and move its phase by a held random value at 1/16: words, notes and formants jump together."
+  },
+  {
+   "name": "Bleeps from a voice",
+   "change": "A talking robot without words. A follower on the voice opens the envelope of one oscillator, so it sounds only while somebody speaks. At each tick of a clock in tempo, 1/16 to begin with by our estimate, a sample and hold takes the level of the VOICE, not of noise, and that is the pitch. Saw, sine or triangle, since a square is too thick. Pitch and gate come from the same speech, so it chatters like one."
   }
  ],
  "notes": [

@@ -181,7 +181,11 @@
   "Sort effects by job, filter, echo, space, and swap like for like. Set a rack by ear each time, none fits blindly.",
   "A good test for a finished patch: useful controls, wide and full by itself, playable without printing or heavy processing, a sequence that runs from one held note.",
   "If you build the same grid hit or squelch for every track, print it once as a playable instrument with its processing. The time then goes into placing it.",
-  "Put each chore you repeat on one key: fill a clip with sixteenths, random strengths, random mutes. Ten to twenty presses become one, and you try far more versions."
+  "Put each chore you repeat on one key: fill a clip with sixteenths, random strengths, random mutes. Ten to twenty presses become one, and you try far more versions.",
+  "Write into the patch what each modulator does: this one is the tune, that one the gate. You will use it again months later.",
+  "Keep parts apart from whole patches too: filter shapes, gate rows, melodies, small racks with one control each. A filter shape on another source is a new sound within a minute, and racks can stand inside racks.",
+  "Low cut and output level belong INTO the patch. It then comes back at a normal level.",
+  "Read the manual of the synths you use most. Many good functions stand nowhere else."
  ],
  "related": [
   "what-makes-a-sound-good",

@@ -210,6 +210,18 @@
   {
    "name": "Four unequal band-passes",
    "change": "One saw, one voice, glide. Four band-passes side by side, their centres a little apart, each with another TYPE of drive. One control moves all four by different amounts, some up and some down, a random value moves this control. One common control for resonance, one for drive. Unequal types and opposite moves make it speak."
+  },
+  {
+   "name": "Low pair on one control",
+   "change": "Two band-passes side by side at about 450 and 800 Hz, both moved by one control, each by about 60 % of the way. Two numbers and one knob for a dark, talking pad or squelch."
+  },
+  {
+   "name": "Talking arpeggio",
+   "change": "A table of vowels under an arpeggio. A row of steps chooses the table position for each note, and inside the note the position drifts slowly on. The strength of a note sets the decay of its level. The low-pass of the voice rests closed and is opened by the same row."
+  },
+  {
+   "name": "Stepped formant, wide at the edges",
+   "change": "A saw into a filter with several resonant peaks that move together. A drawn row of steps moves the cutoff: it speaks in rhythm. Offset the filter between MIDDLE and SIDES in place of left and right, so that the centre stays firm. Echo, reverb, and a gate behind it all if the wash gets loose."
   }
  ],
  "notes": [

@@ -196,6 +196,10 @@
   {
    "name": "Low-pass and high-pass side by side",
    "change": "A saw into both at the same time leaves a dip between them, a home-made notch. One control sweeps both cutoffs: a movement like a phaser. In a row the same pair is a band-pass. Send a sine sub straight to the output, past the filters, chorus, echo, reverb and drive on the saw, so that the bottom stays dry and mono."
+  },
+  {
+   "name": "Second filter beside its own input",
+   "change": "A second filter behind the first, a resonant band-pass, mixed only in part with what comes into it. The body stays and a second moving peak stands on top. Fully wet it gets thin."
   }
  ],
  "notes": [
@@ -217,7 +221,9 @@
   "Dirty filter for character where the source is thin, clean filter to cut lows and tails and for all that must not change. Often both, dirty first and clean after.",
   "With full key tracking set the cutoff in semitones: you see at once whether it sits on root or octave, 0, 12, 24. Hertz only to copy another patch.",
   "Which type for what: ladder for classic leads and basses, diode for acid, formant for throats, comb for resonators, phaser type for a phaser you play by hand.",
-  "A drawn LFO shape on the cutoff at several hundred Hz, up to about 1 kHz, with a little resonance grinds. The shape decides the texture."
+  "A drawn LFO shape on the cutoff at several hundred Hz, up to about 1 kHz, with a little resonance grinds. The shape decides the texture.",
+  "Test filters with one long low saw: it holds all partials, so you hear all a filter can do. Feed it FM or finished sounds afterwards.",
+  "The slope is a tone control. Steep filters cut cleanly and make peak and sweep pointed, gentle ones sound open. Several gentle ones in a row are the way between."
  ],
  "related": [
   "resonance",

@@ -150,6 +150,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Levels and loudness](mix/levels-and-loudness.html): A starting balance, headroom and the order in which things are turned up, so that the mix is loud without a fight at the end.
 - [Resonators as effects](mix/resonators-as-effects.html): Tuned combs, band-pass banks and chord resonators placed behind any sound, so that noise, drums, voices or random FM take on the key of the track.
 - [Multi-tap echo and tape loops](mix/multi-tap-echo.html): One loop of delay read at several places. The row of taps is a sequencer, a cloud or a slowly decaying tape loop, depending on how the taps are spaced and how much is fed back.
+- [Frequency shifting](mix/frequency-shifting.html): An effect that adds the same number of hertz to every partial. By tenths of a hertz it widens, by a few hertz it trembles, by tens it retunes a drum, by hundreds it turns anything into metal.
 - [The psytrance grid](music/psytrance-grid.html): The top layer of full-on psytrance: many short sounds that share one rhythm so tightly that they read as one talking machine.
 - [Tension and release](music/tension-and-release.html): Making the listener want something and then giving it. It works with notes, rhythm, spectrum, space and density, and mostly by leaving things out.
 - [Call and response](music/call-and-response.html): Two sounds or phrases that speak in turn. The first opens, the second answers, and the space between them is part of the music.

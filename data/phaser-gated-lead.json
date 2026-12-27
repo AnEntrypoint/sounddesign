@@ -144,6 +144,14 @@
   {
    "name": "Random FM colour under changing gates",
    "change": "One held note on the root of the bass. A plain wave an octave up, its phase moved to about 50 % by a silent oscillator with an odd table, start phase fixed. A random value, new each 1/8, sets the FM depth. No filter. A gate of 16 steps, half a bar long, depth 100 %. Prepare six patterns: a basic one and copies with a few steps raised or dropped. Record the audio for many bars while you switch the patterns by hand. Echo on the print, then cut: each piece ends with a tail that fills its gap. Make the pieces unequal, since equal ones sound mechanical."
+  },
+  {
+   "name": "Gate row with uneven pulses",
+   "change": "Level at zero, opened by one bar of 8 equal pulses with a steep falling curve, no smoothing. Make the third, the sixth and the last longer by a bump, and split the last one in two for a roll of 1/32. Eight equal pulses sound like a machine gun. If the front clicks round it by 1 to 3 ms. The ms are our estimate."
+  },
+  {
+   "name": "Two gate patterns, one fade",
+   "change": "A held note, one LFO for the notes and two gate patterns. A control fades from the first pattern to the second, another adds extra stabs in the holes, a switch turns the tune on or off. Tone, tune and rhythm are three parts, and each can be exchanged alone."
   }
  ],
  "notes": [
@@ -153,7 +161,8 @@
   "When you capture a sweep to a table, move only one thing. Afterwards use a smaller part of it, which gives finer steps through the good zone.",
   "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
   "Any still sound becomes a riff under an exact gate. Save the pattern once and feed other held sounds through it.",
-  "Put the gate depth on a control to calm the rhythm, and one more control that switches all effects off. Record while you turn them, dry first, and cut out the parts that are too wild."
+  "Put the gate depth on a control to calm the rhythm, and one more control that switches all effects off. Record while you turn them, dry first, and cut out the parts that are too wild.",
+  "When you like the tone and not the pattern step through a folder of gate shapes while the track plays, and through melody shapes in the same way. After a few tries it is another sound, and the first good choice is often the best."
  ],
  "related": [
   "gated-chord-lead",

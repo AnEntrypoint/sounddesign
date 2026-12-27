@@ -162,6 +162,10 @@
   {
    "name": "Tabla and mouth sounds",
    "change": "The same chain on tongue clicks or tabla. Shift range 60 to 200 Hz."
+  },
+  {
+   "name": "Shifter that feeds itself",
+   "change": "A finished beat into a frequency shifter with feedback and, in the feedback path, another small effect. A drawn LFO and a follower on the hits move the shift. Low cut and high cut stand INSIDE the loop only. To keep the punch let the follower move the dry and wet balance too, one way, by about 29 %, its attack slowed to 15 to 40 ms by our estimate: the hits pass dry and the liquid part fills in behind them. Or put a compressor behind it that brings the fronts back."
   }
  ],
  "notes": [
@@ -174,7 +178,8 @@
   "modulation-effects",
   "psydub-structure",
   "resonators-as-effects",
-  "all-pass-dispersion"
+  "all-pass-dispersion",
+  "frequency-shifting"
  ],
  "terms": [
   "watery drums",

@@ -218,6 +218,10 @@
   {
    "name": "Effects on the keys",
    "change": "Load about twelve different effects, one on each key, on the kick and bass or on the whole mix. Play them by hand over the running part, record, keep the best take. Or draw it: one long filter sweep, then stutters in the last beats."
+  },
+  {
+   "name": "Filter in front of the echo",
+   "change": "To fade a sequence out or in put the filter BEFORE the echo and not on the channel: the bright repeats still ring while the dry part is already closed."
   }
  ],
  "notes": [

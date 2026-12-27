@@ -163,6 +163,10 @@
   {
    "name": "One click for the whole groove",
    "change": "The same click texture on kick, snare, bass and lead: they seem recorded in one room. Vary all the rest: the snare gets extra noise and reverb, the kick stays dry, the bass is a sine with a little noise and a soft clip under it."
+  },
+  {
+   "name": "Click that survives retuning",
+   "change": "When a synth kick is tuned down its click goes with it and gets dull, tuned up it gets sharp. Give the punch a second short pitch envelope of its own on top of the main one, 12 to 24 semitones in 3 to 8 ms by our estimate, and correct it AFTER the tuning: more after going down, less after going up. One more control for the colour of the snap. Then an EQ dip where the snap bites and a compressor that holds the boom and lifts the front, and print."
   }
  ],
  "notes": [

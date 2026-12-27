@@ -208,7 +208,9 @@
   "Copy a recorded sweep to the second layer, then reduce its range and move its centre. Full travel on a high-pass empties the sound.",
   "Repeat a catchy line with a second sound for the build-up. The listener knows it already, and it feels bigger.",
   "For a morph strip every layer of its own effects. One filter movement, one limiter and one room behind the sum, or tails and LFOs clash and you hear four sounds.",
-  "A finished sound is raw material too: remove modulation, filter and space, look at the bare shape and build on it. Write down which one it was."
+  "A finished sound is raw material too: remove modulation, filter and space, look at the bare shape and build on it. Write down which one it was.",
+  "Groups of oscillators with one role each, every group with its own chain, joined at the end: a small arrangement in one patch under one held note.",
+  "To test a new lead put the tune of the track on it in the right key, with kick and bass running, and not a random phrase in C."
  ],
  "related": [
   "wide-lead",

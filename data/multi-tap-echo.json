@@ -97,6 +97,15 @@
    "above": "no room for repeats",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Taps for a syncopated row",
+   "sweet": "3, 5, 7 and 10 sixteenths, each one repeat",
+   "range": "any places from 1 to 16; 3, 6, 9, 12 for an even row",
+   "below": "too close, a flam",
+   "above": "the row runs into the next bar",
+   "moves": "another hit placement shifts the whole row",
+   "basis": "once"
   }
  ],
  "right": [
@@ -159,6 +168,10 @@
   {
    "name": "Texture that runs by itself",
    "change": "8 bunched, bent, ping-pong taps with a fade into a granular effect, its output back to the input of the taps. A smaller feedback loop may sit inside the large one, and the dry signal may enter in the middle. Raise the feedback slowly to just under the point where it grows, filter inside, limiter behind. One pluck runs for minutes and changes in every round."
+  },
+  {
+   "name": "Rhythm from one hit",
+   "change": "A vocal chop or a single bongo. Four delays side by side, each fully wet with feedback 0, so each is exactly one copy, and a dry lane beside them. Places 3, 5, 7 and 10 sixteenths, or 11 for the last: numbers that do not divide each other. Every tap has its own place, centre, left, right, centre, and its own filter. Behind the group one ordinary echo of 4/16 with feedback repeats the whole figure."
   }
  ],
  "notes": [

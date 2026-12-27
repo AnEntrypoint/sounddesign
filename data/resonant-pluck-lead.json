@@ -150,6 +150,10 @@
   {
    "name": "Speech as the exciter",
    "change": "A spoken phrase into a reverb that smears it to a stream, then a frequency shifter, then the tuned resonator with played notes. Shift up is thin and resonant, down is dark, and the pitch stays. Speech has no beat: warp the words to the grid first, or move the result."
+  },
+  {
+   "name": "No oscillator at all",
+   "change": "Resonance at the top, key tracking 100 %, cutoff typed in as the pitch of the played note, 261.63 Hz for C4. The filter is now a sine with a natural pluck. An arpeggio at 1/16, then a little noise, saw or pulse INTO the filter as texture, and reverb. The cutoff on a held random value at 1/16 in place of the keys gives forest birds."
   }
  ],
  "notes": [

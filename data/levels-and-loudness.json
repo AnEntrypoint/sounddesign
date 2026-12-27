@@ -179,7 +179,8 @@
   "Another taught start: kick peak -2 dB, bass about -12 dB, percussion lower. It is for writing without a limiter and only right when front and body of the kick are about equal. A kick with a click 10 dB over its body has its body at -12 dB with the same meter reading, and nobody hears it. The start with both near -12 dB is for a mix that keeps headroom and for a bass matched in phase.",
   "Cure peaks on the sound that makes them. A limiter on the sum that catches one hot click also pumps the bass and everything else.",
   "A light chain on the output while you write shows roughly how the track could sound and keeps the mood up. It is a reference and no master. Take it off before you mix.",
-  "Two parallel copies of one signal add up: 6 dB for equal copies, about 3 dB to take off for a split in attack and tail, none for a split in middle and sides."
+  "Two parallel copies of one signal add up: 6 dB for equal copies, about 3 dB to take off for a split in attack and tail, none for a split in middle and sides.",
+  "Drive changes the tone, the output level changes the loudness: keep the two apart. Turn down behind every stage, or filter, echo and reverb behind it are hit too hot."
  ],
  "related": [
   "kick-and-bass-fit",

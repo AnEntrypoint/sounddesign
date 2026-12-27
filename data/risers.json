@@ -235,6 +235,14 @@
   {
    "name": "Squelch as long as a bar",
    "change": "A resonant filter whose rise takes exactly one bar, set in the patch, so no automation is needed. A standard sign before a new part in psytrance."
+  },
+  {
+   "name": "Frozen chord that slides away",
+   "change": "One hit of a consonant chord on a plucked sound into a reverb with a large size and a long decay, more wet than usual. Freeze right after the hit. Now turn the SIZE slowly down, with a steep end: the held tail shifts in pitch. It begins in the key and slides out of it. Print, and fade it in without the pluck if that disturbs."
+  },
+  {
+   "name": "Stack that opens into dissonance",
+   "change": "A held chord with unison whose detune or spread grows toward the end of the phrase, from about 5 to 50 cents and more by our estimate, with reverb. The tune is gone at the last beat, and the first beat of the new part puts it right."
   }
  ],
  "notes": [
@@ -246,7 +254,9 @@
   "Cut the lows of the noise inside the patch and not later.",
   "Print many: 4 and 8 bars, with and without pitch, other endings. Do not use the same riser twice in one track.",
   "One hit with a row of rising echo taps is a build of one bar. See multi-tap-echo.",
-  "The curve of a riser must run once and STAY at its last value. A ramp that loops falls back to zero at the end, and the feed of echo and reverb is cut with a jump."
+  "The curve of a riser must run once and STAY at its last value. A ramp that loops falls back to zero at the end, and the feed of echo and reverb is cut with a jump.",
+  "A tone that seems to rise for ever holds tension for as long as you want. Print it and draw the swell by level, since its pitch leads nowhere.",
+  "A held pad through a frequency shifter that is moved by a drawn curve or by chance is a riser too. See frequency-shifting."
  ],
  "related": [
   "downlifters-and-sweeps",

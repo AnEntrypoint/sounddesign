@@ -74,12 +74,12 @@
   },
   {
    "name": "Low cut after the chain",
-   "sweet": "150 to 400 Hz",
+   "sweet": "about 250 Hz",
    "range": "80 Hz to 1 kHz",
    "below": "fights the bass",
    "above": "thin",
    "moves": "350 to 400 Hz for a brass swell drowned in reverb",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Chorus rate in front of drive",
@@ -211,6 +211,10 @@
   {
    "name": "Same band in front and behind",
    "change": "Dirt on the mids of a bass while its lows stay clean. Split in three bands and drive only the middle one. Drive makes new tones outside its band, above all more low end, so put the same band filter once more BEHIND the drive. If the tool treats only one band set two in a row, one for the lows and one for the highs, each with its own drive."
+  },
+  {
+   "name": "Drive that breathes with the pattern",
+   "change": "The wet share of a distortion follows the same step shape that opens the filter or the gate, rounded by a slew. The dirt swells with the rhythm. A second fast curve that acts only on the rise may add a short vibrato to the pitch."
   }
  ],
  "notes": [
@@ -229,7 +233,10 @@
   "A small bump at the corner of the low cut in front of the drive, Q about half, gives the drive more bite. For plain cleaning keep that Q low, or it lifts the very band you want to lower.",
   "Three effects finish most leads, plucks and growls: a little distortion, a little echo, a little reverb, in this order. Large reverbs and grain effects are for pads. Judge the patch dry first.",
   "In a row for a character that builds up, side by side for splits (low, mid, high or middle and sides), then one common compressor and filter for glue.",
-  "In a chain of spectral, time and bit effects try another ORDER before other settings."
+  "In a chain of spectral, time and bit effects try another ORDER before other settings.",
+  "Overdrive, saturation and rate reduction each add other partials. A resonant band-pass between them picks what the next one gets. Harsh stages: little drive and a low mix.",
+  "Drive on a moving filter throws up low peaks nobody asked for. Put the high-pass straight behind the drive and in front of the echoes.",
+  "A slow, smooth random on the drive keeps a held lead alive. At 1/8 it was a little fast."
  ],
  "related": [
   "waveshaping-and-folding",

@@ -198,6 +198,10 @@
   {
    "name": "FM into a row of drives",
    "change": "An FM voice into several distortions in a row, then a filter: a slow opening for a build, fast movement for a main tune. Push the echo feedback up in the last moment before the next part. Low it is a bass, high an old-school melody lead."
+  },
+  {
+   "name": "Phase modulation into a drawn filter",
+   "change": "Plain waves, the whole patch tuned low, glide on. Oscillator two, one harmonic up, moves the phase of the first, a third adds more partials. Then an EQ curve drawn as a low-pass with a bump, or as several narrow peaks and dips, and the WHOLE curve is shifted by an LFO whose depth is on a control. Echo fully wet in its own lane, full width, with a raised band-pass on the tail only. Works with one distorted saw two octaves down and a very slow free LFO as well."
   }
  ],
  "notes": [
@@ -208,7 +212,8 @@
   "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
   "Judge the raw oscillators first, with filter and effects off. A filter hides a dull source.",
   "For a transition: much distortion, a high-pass that opens inwards, slow panning through the bar, printed. Repeat one slice on the beat and let the last bit ring on.",
-  "A saw with two filters and drive speaks over the whole range and is right for a melody of many notes. FM patches sound best at a few pitches: use them for lines on one note and for effects."
+  "A saw with two filters and drive speaks over the whole range and is right for a melody of many notes. FM patches sound best at a few pitches: use them for lines on one note and for effects.",
+  "A drawn or odd filter shows itself only on a source dense in partials. Make the FM rich first, then cut."
  ],
  "related": [
   "random-fm-line",

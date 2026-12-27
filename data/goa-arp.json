@@ -172,6 +172,14 @@
   {
    "name": "Six notes that melt",
    "change": "A droplet-like pluck in a cycle of six notes over 4/4. Raise reverb and effect share slowly until only the atmosphere is left, for the way into a break. Backwards it leads from the intro pad to the theme."
+  },
+  {
+   "name": "Two drawn loops, notes and gates",
+   "change": "Pitch: 16 steps over 4 bars, 12 rows, one row for each semitone, snapped to the scale. Level: 32 falling ramps over 2 bars, at first all equal. Then make some longer and take some away, since the full row has no groove. A phase smear on the oscillator, its amount new by chance on each sixteenth. Both loops are redrawn in seconds and stay in key."
+  },
+  {
+   "name": "Chord notes by chance",
+   "change": "A held chord, an arpeggiator at 1/16 in random order, a low-pass with a short envelope. A held random value at 1/8 moves the cutoff low enough that some notes vanish. Order and brightness are both chance, so phrases seem to come and go. A very slow LFO in place of the random is the calm version."
   }
  ],
  "notes": [

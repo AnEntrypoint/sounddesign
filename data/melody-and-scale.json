@@ -252,7 +252,13 @@
   "Open voicing: raise the third of a minor triad by an octave, C, G, D sharp above. Three notes then sound wide and clear, and the movement of each one can be heard.",
   "How melodic is one number: with little pitch depth in front of the scale stairs a line uses few notes and stays rhythm, with more depth it reaches more and higher notes over the same groove. A good single control for a build.",
   "Choose the scale after the melody. If the snap is a block of its own a line in the wrong mode is repaired by loading other stairs, and its movement stays.",
-  "Tuning files for other temperaments shift each note away from the usual twelve steps. Check any other instrument in the track against them."
+  "Tuning files for other temperaments shift each note away from the usual twelve steps. Check any other instrument in the track against them.",
+  "Choose the key with the ear: write the theme as one long note with kick and bass on C, then transpose theme and bass together, start at A and go down, until all of it speaks. Print only when the key is fixed. That is the advantage of synths over samples.",
+  "In minor the fifth stands 7 semitones above the root and the sixth 8. The number of a scale step is not its number of semitones.",
+  "A round of four bass roots can carry the harmony of a whole track. An arpeggio that stays on one chord above it is correct, one that moves with the roots is stronger.",
+  "One motif gives a full lead: copy a bar over the whole round, shift each copy to the root of its bar, put single parts an octave up at the end of a phrase, or start the figure on another step of the scale. Correct the notes that left the scale. No two bars alike, but small changes are enough.",
+  "Unknown scale? Move all roots until the first one is C, compare with the scales you know, work there and move everything back.",
+  "A chance or LFO melody with only two to four notes open sounds like a riff or a chord and is hardly ever wrong."
  ],
  "related": [
   "quantised-slide-lead",

@@ -216,6 +216,14 @@
   {
    "name": "Ticks with retriggers",
    "change": "A set of one-shots with a strong high front, mostly hats. Cut the end of EVERY sample until only the front is left, with a short fade-out: a retriggered tick is a buzz or a zip, a retriggered full hat is wash. 32 steps in place of 16, each layer with its own length, so the layers drift. Random steps, retriggers, pitch, level, pan and density, with a lowest and a highest number of filled steps set before you roll. Kick and snare stay regular."
+  },
+  {
+   "name": "Top loop without samples",
+   "change": "Hats and snares from a synth voice each, its level opened by a drawn pattern LFO. One control moves the PHASE of several of these patterns in steps of a sixteenth: the hits land in other places and the loop is a new one, or a fill. Back to 0 for the plain groove."
+  },
+  {
+   "name": "Many hand drums as one instrument",
+   "change": "Djembe, toms and large hits of different origin. Bring each to the root of the track in some octave, or to the fifth, with a frequency shifter: see frequency-shifting. Then an EQ for each, boom out of one, the piercing top out of another. Send all to one group with light compression and a little transient shaping. Judge with and without in the track, not in solo. The set then sounds like one tuned instrument."
   }
  ],
  "notes": [
@@ -244,7 +252,9 @@
   "Give each voice of a drum machine its own channel, and see that the doubled sum is muted. The snare can then have its own drive and one stab its own echo. The kick channel alone feeds the ducking.",
   "A pattern with separate sounds beats a printed loop: swap the kick, mute the bass, change the rhythm. After each swap match the level again.",
   "When effects have eaten the body of a hit layer an untreated ordinary one on the same triggers, about half and half, and leave the effects as they are.",
-  "In a loop played by a synth step the pitch with a stepped LFO in time with the track. The speed follows the pitch, and the glitches lock to the beat. Good for the bars before a change."
+  "In a loop played by a synth step the pitch with a stepped LFO in time with the track. The speed follows the pitch, and the glitches lock to the beat. Good for the bars before a change.",
+  "Two layers, two jobs: an ordinary loop holds the groove, a second one with random pitch gives the psychedelic part. Neither has to do both.",
+  "Check percussion with a tone against the bass note as soon as the groove stands. A clash is often noticed only weeks later."
  ],
  "related": [
   "breakbeats",
@@ -257,7 +267,8 @@
   "claps",
   "stereo-width",
   "compression-and-transients",
-  "sliced-fills"
+  "sliced-fills",
+  "frequency-shifting"
  ],
  "terms": [
   "perc loop",

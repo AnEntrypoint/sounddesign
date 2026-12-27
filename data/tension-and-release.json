@@ -36,17 +36,17 @@
   },
   {
    "name": "Gap before the release",
-   "sweet": "1/8 to 1 beat",
+   "sweet": "up to one beat, the last of the bar",
    "range": "0 to 1 bar",
    "below": "weak",
    "above": "sounds like a fault",
    "moves": "",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Tension note",
-   "sweet": "+1 semitone above the root",
-   "range": "+1, +6 or +11 semitones",
+   "sweet": "a semitone above the root, or a semitone above the fifth (8 semitones)",
+   "range": "+1, +5, +6, +8 or +11 semitones",
    "below": "rest",
    "above": "random",
    "moves": "short on strong beats, longer on weak ones",
@@ -173,6 +173,14 @@
   {
    "name": "Filter in front of the room",
    "change": "An extra low-pass or high-pass behind chorus and drive but IN FRONT of the reverb. Close or thin the sound over 4 to 8 bars: the source goes, the tail rings on naturally. Move it by hand, by an envelope or a slow LFO."
+  },
+  {
+   "name": "Sixth to fifth",
+   "change": "Kick and bass stay on the root. A pad holds root and minor sixth, C and G sharp, in the last bar or beats, and on the next downbeat root and fifth, C and G. The rub of one semitone is the tension and its end the release. Two copies, one with a swell and one flat, echo, reverb, printed so that the tail can be cut."
+  },
+  {
+   "name": "Pad that slides into the wrong note",
+   "change": "A simple held pad on the root, tied, a long glide up to the minor sixth near the end of the phrase, 0.5 to 2 s by our estimate, its filter opened slowly by hand and its filter envelope off. Print, cut just before the new bar and leave a short silence."
   }
  ],
  "notes": [
@@ -180,7 +188,11 @@
   "A part without change is not flat if one small thing in it is open: a loop of nine, a half answered phrase.",
   "A drone on the root makes every other note a question. See melody-and-scale.",
   "A riser made of the kick or bass that already plays belongs to the track: first a beat is heard, then a tone.",
-  "Take turns between chaos and melody. After a dense, wild part one simple large tune, and in parts of pure rhythm let the pads share the rhythm by a gate."
+  "Take turns between chaos and melody. After a dense, wild part one simple large tune, and in parts of pure rhythm let the pads share the rhythm by a gate.",
+  "Total silence on the last beat works because the ear fills it in, and the return of kick and bass is the release. Cut every tail for it: a reverb in the hole takes the effect away.",
+  "Resolve ON the downbeat and the energy goes up: right for a drop. Resolve shortly before the bar ends and it goes down: right on the way into a break.",
+  "Once a chord round has come back to its root several times the ear expects it. Change its last chords there and the next part gets a push.",
+  "Further ways to the same rub: a stack whose detune opens, random notes at the end of the bar that snap back, a frequency shifter, a reverb whose size moves, extra stabs that fade into the holes of a gate pattern."
  ],
  "related": [
   "drops",
@@ -191,7 +203,8 @@
   "variation-over-bars",
   "psydub-structure",
   "techno-structure",
-  "bendy-bass"
+  "bendy-bass",
+  "frequency-shifting"
  ],
  "terms": [
   "build",

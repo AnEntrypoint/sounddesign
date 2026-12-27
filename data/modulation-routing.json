@@ -55,7 +55,7 @@
   },
   {
    "name": "Depth of a scale staircase",
-   "sweet": "24 semitones for a two-way source over plus and minus 24, 48 for a one-way source",
+   "sweet": "the full distance from the lowest to the highest note: 48 semitones for 24 up and 24 down. Some synths count a two-way depth from the middle, there 24 does the same",
    "range": "12 to 60 semitones",
    "below": "the stairs fall between the notes",
    "above": "the line leaves its range",
@@ -158,6 +158,10 @@
   {
    "name": "Stopped LFO as a second curve",
    "change": "When a synth gives a control only one curve, let the control move the phase of an LFO that stands still. The drawn shape is then a new curve with outputs of its own. Several of them let one knob move stretch, echo mix and room mix in different ways, and one random value more than a hundred targets."
+  },
+  {
+   "name": "Silent oscillator as a staircase",
+   "change": "For a synth without a scale snap and without an LFO that can stand still. A second oscillator, not heard, set to 0 Hz, its cycle drawn as the stairs of a scale, for minor steps of 2 1 2 2 1 2 2 semitones over 24 rows. It moves the pitch of the heard oscillator. Its PHASE is now the scale step: a hand, an LFO or a random value every 2/16 chooses the note. Depth 48 semitones, since the shape swings both ways. Trim the phase so that it ends exactly on the octave."
   }
  ],
  "notes": [
@@ -170,7 +174,10 @@
   "The count of stairs must fit the depth: 24 stairs for 24 semitones one way, 48 for 24 up and 24 down. Any other count gives wrong notes.",
   "If a gate opens while the pitch is still on its way you hear a slur. Send the ramp through as many stairs as there are gates, 8 or 16, and the pitch only changes when a gate opens.",
   "Each modulation needs two controls, how much and from where. Set the offset first, where the sound sits, then raise the amount.",
-  "Modulation may push a value past the end of its knob, and several sources add up. Formants lower than the control allows, or a comb or flanger pushed far down until it is an audible echo, are reached in this way."
+  "Modulation may push a value past the end of its knob, and several sources add up. Formants lower than the control allows, or a comb or flanger pushed far down until it is an audible echo, are reached in this way.",
+  "Test of a staircase: sweep it slowly over a held C and read the notes. If all intervals are half as large as drawn, the depth was set to one half of a two-way range. Then hold another key: the whole scale must move with it.",
+  "A row of random steps on a stopped LFO is a list of scenes. Send it with plus to some targets and with minus to others, a few through curves with steps, ramps and bends. Each place differs in many things at once, and the way from one scene to the next is also worth hearing.",
+  "If a tool will not do a job ask what the job is in the end, not what the block is called. An oscillator at 0 Hz is a stopped LFO, a looping envelope is an LFO with two slopes, an LFO at the speed of the note is FM."
  ],
  "related": [
   "macros-and-playable-range",
