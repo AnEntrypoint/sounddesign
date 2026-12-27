@@ -115,6 +115,11 @@
    "hear": "Perfect patch rings a bit too long",
    "cause": "you want to open it again",
    "fix": "Leave it. Render, slice, draw fades with different curves: tighter groove, same tone"
+  },
+  {
+   "hear": "The beat stumbles only where the loop starts again",
+   "cause": "the loop points of the sample are not exactly on the bar, or a loop in 3/4 runs in a project in 4/4",
+   "fix": "Check start and end of the loop first, then the time signature"
   }
  ],
  "variants": [

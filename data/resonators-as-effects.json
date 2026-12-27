@@ -203,6 +203,10 @@
   {
    "name": "Speech into a bed",
    "change": "A speech sample into a tuned resonator, 60 to 100 % wet (estimate), its pitch moved by an LFO or a slow random: an atmosphere that is nearly a pad. A new key and another LFO shape make a new sound of the same sample."
+  },
+  {
+   "name": "Ambience out of kick clicks",
+   "change": "Only the fronts cut from kick drums, in a sparse pattern. In this order: an echo with several heads and some drift in time, strong multiband compression up and down, a resonator tuned to a chord, 80 to 95 % wet, a filter, a granular reverb. The speed decides: at 20 to 26 BPM it wobbles like something alive, at 140 it is a glitch. Print there, then stretch to the tempo of the track. Without the resonator it stays a texture; a few resonant filters on notes do the job too."
   }
  ],
  "notes": [
@@ -230,7 +234,8 @@
   "spectral-filtering",
   "modulation-effects",
   "multi-tap-echo",
-  "drone"
+  "drone",
+  "spectral-retuning"
  ],
  "terms": [
   "comb filter effect",

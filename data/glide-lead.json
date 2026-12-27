@@ -179,13 +179,18 @@
   {
    "name": "Call of three notes",
    "change": "A near-sine, flute-like, breath noise 15 to 25 dB under it. Two or three notes with a glide of 80 to 200 ms between them, once in 4 or 8 bars, echo and a large room. Each time it returns change one or two notes. The life is in the little tune and not in the patch. Estimate: the numbers."
+  },
+  {
+   "name": "Rooms that sweep along",
+   "change": "Long tied notes. One control moves the cutoff of the synth AND the filters inside echo and reverb, so the repeats sweep with the lead and seem part of it. The level envelope, turned over, goes to the reverb mix: dry while the note is held, wet when it is let go. Two echoes in a row: the first is modulated and shapes the tone, the second is plain and only repeats. For a small empty place that leads into a fuller part."
   }
  ],
  "notes": [
   "As an extra layer it works best with more delay than feels right alone.",
   "A curve that ramps up into the note was preferred to one that falls into it.",
   "Use the two detuned oscillators when the sound must stay in the middle and survive heavy drive. Use the two stacks when it may be wide and lie further back.",
-  "Chords with a glide per voice: every voice slides from its old note to its new one, some up and some down. That sounds richer than one pair of oscillators that glides as a block. A dotted eighth echo and reverb are enough behind it. A synth without it is imitated with one mono track for each chord note."
+  "Chords with a glide per voice: every voice slides from its old note to its new one, some up and some down. That sounds richer than one pair of oscillators that glides as a block. A dotted eighth echo and reverb are enough behind it. A synth without it is imitated with one mono track for each chord note.",
+  "Distortion, a high-pass and glide make a melodic one-shot lead out of nearly any source. Spend the time on the notes."
  ],
  "related": [
   "quantised-slide-lead",

@@ -183,6 +183,14 @@
   {
    "name": "Freeze into crushed noise",
    "change": "A short sound caught by a reverb freeze becomes a pad, a random resonant band-pass plays on it, and a filter moved by an oscillator climbs from slow movement to audio rate. See reverb-as-instrument."
+  },
+  {
+   "name": "Climb that ends in a laser",
+   "change": "One control drives the sweep, drawn as an automation and not as an envelope: hardly any rise for most of the build, then a shot upward in the last 1/8 to 1/4 (estimate). All in the break leads to this point, and the voice is shifted so that it ends with it."
+  },
+  {
+   "name": "Sweep out of a sequence",
+   "change": "A digital line of the track with a low cut. One control for a phaser or comb type sweep, a second for the level, drawn apart. A long modulated hall behind it, printed with its whole tail. Upward or downward both work."
   }
  ],
  "notes": [

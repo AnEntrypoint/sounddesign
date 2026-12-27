@@ -150,7 +150,7 @@
   },
   {
    "name": "Scale snapping",
-   "change": "Force all partials of any noise, feedback or vocal take onto a pentatonic scale. Equalise before it, tame resonances after it. Random material becomes melodic."
+   "change": "All partials of any noise, feedback or voice pulled onto a pentatonic scale. EQ before it, tame resonances after it. See spectral-retuning."
   },
   {
    "name": "Moving partial set",
@@ -227,7 +227,8 @@
   "stereo-width",
   "additive-synthesis",
   "spectral-delay",
-  "lead-layering"
+  "lead-layering",
+  "spectral-retuning"
  ],
  "terms": [
   "spectral",

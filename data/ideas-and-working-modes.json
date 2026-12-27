@@ -153,6 +153,10 @@
   {
    "name": "Any preset as a stand-in",
    "change": "An empty place needs a tune and not a sound first. Load any near preset, write the line, then design the voice for the notes and the parts around it. The trap is that you get used to the stand-in: copy the track, start from an empty patch and compare the two."
+  },
+  {
+   "name": "Whole band under one hand",
+   "change": "Bass, horns and a high pluck all take the same notes with small random strengths. You play a few notes and hear the full range. Split them later, when each needs a line of its own. The bass then gets the simpler one."
   }
  ],
  "notes": [
@@ -169,7 +173,9 @@
   "A bare starting patch invites more play with a chorus and a little reverb already on it. That is right while you search. Before you call the sound finished mute both once, since they hide a dull source.",
   "A keyboard makes you think in twelve notes. A box, a bow and a contact microphone have no right way: play them, load the result in a granular player, and you own a source nobody else has.",
   "A style repeats itself until something from outside enters. Bring in one element from another genre, or from another craft: a drummer writes other synth lines than a flute player, a painter hears layers.",
-  "Some days away show habits that you do not see at work: always the same synth, always the same vowel filter."
+  "Some days away show habits that you do not see at work: always the same synth, always the same vowel filter.",
+  "Lay a stretch of the finished arrangement, kick, bass and percussion, as a loop outside the song and try new instruments over it. What works goes back in. Write what is to be refined into the timeline, and close a patch that has become too deep.",
+  "Tired of a track: an hour of free sound design gives fresh ears and new samples. If the project begins to play another style move that part to a project of its own."
  ],
  "related": [
   "finishing",

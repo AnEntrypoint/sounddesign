@@ -168,6 +168,10 @@
   {
    "name": "Drone that follows the tune",
    "change": "One voice with a moving tone, split in two. Way one: its own filter, then an echo: the melody. Way two: a low-pass closed far, 200 to 500 Hz (estimate), then a very long reverb: a low drone. Hold a minor chord and let an arpeggiator pick its notes at random, a stepped row moves the tone. The drone always goes where the tune goes, and one sequence sounds like many layers. Move the chord a fourth up for a second part."
+  },
+  {
+   "name": "Module drone in every project",
+   "change": "A dust or particle type of digital noise oscillator, recorded as a drone in a known key and cut into a wavetable. It loses some detail and gains voices, recall and any key. Best pitched down."
   }
  ],
  "notes": [

@@ -184,6 +184,10 @@
   {
    "name": "Played at half speed",
    "change": "Loop four bars with only the kick and delete every second kick: it feels like half the tempo. Play hand percussion on pads to it and find the groove while you go. Squeeze the recorded clip to half its length and lay it over full kick and bass: dense, fast, and with a human feel nobody could play at full speed. Record NOTES and not audio, so the drums do not change with the squeeze. Before that cut the tails of all hits that stick out: fast patterns need short sounds. The other way: let the track run, tap freely, correct the timing and keep the best bits."
+  },
+  {
+   "name": "Second loop out of what a tamer removes",
+   "change": "A dynamic resonance tamer on a loop, listening only to what it takes away: the ringing peaks. Then a gate that cuts the tails and a strong multiband compressor that brings all to one level. Print. Lay it over the first loop, which has the same tamer the normal way round: they share the spectrum. An auto-pan of 16 random steps, rolled until it grooves."
   }
  ],
  "notes": [

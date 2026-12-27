@@ -187,6 +187,10 @@
   {
    "name": "Sum and layers",
    "change": "Print a complex atmosphere or effect as a sum AND each layer apart, for a playable set in all twelve notes. Later you can leave out the layer that disturbs, turn one down or cross layers of different sounds. Nothing can be taken out of a flat file, and shifting it far from its note harms it."
+  },
+  {
+   "name": "Wild FM lead made even",
+   "change": "A high carrier, a second oscillator on its pitch, a third and lower one on the second, then heavy drive. Free phases make each hit differ, with a click in front or a zip at the end. Render ONE long root note, not transposed and without effects, and load it as a table or sample. Every hit is now alike, which is what a sequence needs. The price: a table is mono and has lost some mids. Lift them with an EQ or a drawn curve on the partials. Check the pitch against the key: a wrong slicing length gives a wrong note."
   }
  ],
  "notes": [
@@ -207,14 +211,15 @@
   "Several start points in one recording, played as a sequence, put a drum take in a new order on the spot.",
   "A finished texture as the sample of a synth voice needs no other oscillator: envelope, filter and effects of the synth give it a new life. Some of the best pads are only that.",
   "Print a bed or texture dry of reverb. How much room it needs depends on the arrangement, and a printed room can not be taken off. A dry bed can still become background, riser or instrument.",
-  "Record many plain notes of a hardware synth in one session. They are raw material for tables and samplers later.",
+  "Record many plain notes of a hardware synth in one session. They are raw material for tables and samplers later. The same with modular gear: record sessions of random patches on their own and not wired into one track, write down the key, and make one-shots, grain sources and tables of the best. Every project can then use them.",
   "Render a pattern from a generator, roll again, render again. Four such loops in a row are one longer phrase.",
   "If one voice plays two roles mute the steps of the first, print, then mute those of the second and print again. Two tracks, each with its own EQ and room.",
   "Hit a note, export, turn one knob, export again: in a few minutes a folder of related one-shots, and no notes had to be written.",
   "An open synth tempts into small parameters. A printed hit leaves only what counts: envelope, place in the bar and key. More than about five minutes on one patch is a sign to print and go on by cutting.",
   "Check that sound really arrives in the recorder before you begin to play. The best accidents come in the first minutes.",
   "A bass or any drum from its own prints: printed-bass. Cuts, fades and tails: audio-editing. Whether to print at all, and when: commit-to-audio.",
-  "Two hours of recorded playing hold the loops for a whole arrangement. Begin the track with only a few of them and make variations of these. Too many finds can not be joined."
+  "Two hours of recorded playing hold the loops for a whole arrangement. Begin the track with only a few of them and make variations of these. Too many finds can not be joined.",
+  "If a synced effect can not go slow enough, turn the tempo of the project down, record the pieces and turn it back up."
  ],
  "related": [
   "printed-bass",

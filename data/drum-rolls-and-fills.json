@@ -133,6 +133,16 @@
    "hear": "The low end jumps or thins out during a kick roll",
    "cause": "extra kicks lie over a running bass, and their waves add or cancel",
    "fix": "Cut the bass at each kick and start the same bass slice again after it, or take the bass out for the roll. Small speakers hide this fault, so look at a level meter"
+  },
+  {
+   "hear": "The roll gets louder although all peaks are equal",
+   "cause": "quicker repeats add up in the ear",
+   "fix": "Draw the level down as it speeds up, 3 to 6 dB over the roll (estimate): the drive rises and not the loudness"
+  },
+  {
+   "hear": "A printed kick plays the wrong pitch in the sampler",
+   "cause": "key tracking is on, or the sampler reads a note name in the file name",
+   "fix": "Key tracking 0 % and check the root. The sampler is worth it for rolls, since strength sets each hit"
   }
  ],
  "variants": [
@@ -142,7 +152,7 @@
   },
   {
    "name": "Spaced by a curve",
-   "change": "Repeats of one slice whose gaps grow or shrink steadily, off the grid. Slow it down, then fall back in on the beat. Copy and mirror it: first down, then up."
+   "change": "Repeats of one slice whose gaps grow or shrink steadily, off the grid. Slow it down, then fall back in on the beat. Copy and mirror it: first down, then up. A bent echo tail works in the same way: shift the clip until its most important repeat falls on the beat."
   },
   {
    "name": "Buzz roll on a slice",

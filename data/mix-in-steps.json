@@ -155,7 +155,8 @@
   "Keep a stored spectrum of a finished track open as a pointer, see reference-listening.",
   "The last stages on the whole track are another job: mix-from-stems and mix-bus-and-mastering.",
   "Sounds that were made complex INSIDE the patch, by layers, modulation and its own effects, need only polish here: one good echo, reverb, EQ, compressor, some tape. Each tool in a long chain also leaves noise and wear. Long chains are for searching.",
-  "Another way through the same work, by frequency and not by tool: mixing-by-bands."
+  "Another way through the same work, by frequency and not by tool: mixing-by-bands.",
+  "No fixed chain on every channel. Compressor, EQ and gate on each comes from live desks, where it was for safety. A single sample may need none, one or several tools, and a group no compressor by habit."
  ],
  "related": [
   "levels-and-loudness",

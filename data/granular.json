@@ -222,7 +222,8 @@
   "Free random pitch is rarely musical. Lock it to octaves and you can play melodies in any key, or to a chord when you hold one note.",
   "As an insert effect behind a synth you hear the grains while you design. Load a print into a granular player only if you want to play it with keys.",
   "Grains in time with the beat: granular-loops.",
-  "Spectral player or grains? Spectral is stronger at changing a sound, but its release is long and hard to foresee. When you like the result print it and load it as grains, where place, length and speed are exact."
+  "Spectral player or grains? Spectral is stronger at changing a sound, but its release is long and hard to foresee. When you like the result print it and load it as grains, where place, length and speed are exact.",
+  "Start with ONE grain at a time and the position in your hand. Find the spot, then set the length, then the number."
  ],
  "related": [
   "granular-loops",

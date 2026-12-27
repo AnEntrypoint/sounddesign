@@ -149,6 +149,10 @@
   {
    "name": "Sub hit cleaned in time",
    "change": "For garage, house and breaks. One sine on the root, for example G sharp at 51.9 Hz. Pitch envelope of exactly ONE octave down in 30 to 80 ms: punch. A little distortion. Then a drawn volume curve with a dip of 3 to 8 dB at the moment the falling pitch passes the boomy place, mostly near 70 to 90 Hz, 20 to 40 ms wide: an EQ in time that cleans the hit and leaves the note. The curve holds while the key is down. Notes follow the roots of the chord stab. Estimate: all numbers."
+  },
+  {
+   "name": "Sub that survives under pads",
+   "change": "One sine, a little glide, a trace of noise, saturation of 3 to 9 dB, and LAST a low-pass at 100 to 200 Hz that takes the new highs off again. In a low key under many pads a pure sine gets lost and every change of note feels like a jump in volume. Drive and noise even it out, and it is still only a sub. Estimate: the numbers."
   }
  ],
  "notes": [

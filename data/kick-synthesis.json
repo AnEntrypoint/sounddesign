@@ -192,7 +192,8 @@
   "On one control for the start height of the sweep nearly all character lies in the top 20 %: lower is goa, the very top is a modern click. About 97 % was one favourite. Give that part of the way more travel.",
   "The time to the resting pitch is a share of the length: a quarter of a long kick, a half of a kick that is only one sixteenth long. Both come to about 50 ms.",
   "Body, punch and click as layers of their own: layered-kick.",
-  "To improve a kick that disappoints switch drive, EQ and click off. Then in this order: length, resting pitch, sweep, level of the front, click, and drive only if it is still missed. Length alone often brings most of the gain."
+  "To improve a kick that disappoints switch drive, EQ and click off. Then in this order: length, resting pitch, sweep, level of the front, click, and drive only if it is still missed. Length alone often brings most of the gain.",
+  "If your tool has level, ratio and decay for single upper partials, shape the tone with them in place of drive."
  ],
  "related": [
   "layered-kick",
@@ -203,7 +204,8 @@
   "goa-and-soft-kicks",
   "techno-kick-and-rumble",
   "pitch-envelopes",
-  "reference-listening"
+  "reference-listening",
+  "kick-from-a-sample"
  ],
  "terms": [
   "bass drum",

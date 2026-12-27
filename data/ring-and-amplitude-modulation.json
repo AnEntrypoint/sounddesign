@@ -174,6 +174,10 @@
   {
    "name": "Mono lead made wide",
    "change": "A saw lead multiplied by a simple wave that follows the keys, a colour near a filter, then a resonant filter. The phase of the multiplier differs a little between left and right, 5 to 30 degrees: stereo from one voice. Only a little, or the middle is lost. Estimate: the degrees."
+  },
+  {
+   "name": "Ring stage inside an echo",
+   "change": "A bent synth lead, wheel range up to 48 semitones, checked to land on the octave. An echo with several heads and a ring modulator in it whose frequency FOLLOWS the note, offset by some semitones: it colours like a vowel and does not clang. A band-pass for each head. Keep it as a quiet layer of odd voices under the lead."
   }
  ],
  "notes": [

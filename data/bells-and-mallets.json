@@ -167,6 +167,14 @@
   {
    "name": "Bell in a room that changes size",
    "change": "A sampled glockenspiel, gamelan or other tuned metal, level release 2 to 5 s, or the note is cut before it rings. Behind it an echo in free ms, 5 to 30 ms, feedback raised until it nearly sings, 80 to 95 %. Move its time by 1 to 5 % at 0.1 to 0.3 Hz, in ONE direction only, up or down. Add a random value per note to the time, so each hit rings in another way. Two to four of these with unequal times make a reverb of your own. The ear reads the gap between reflections as the size of a space, so the room seems to grow and shrink. Estimate: all numbers."
+  },
+  {
+   "name": "Thumb piano from a bar model",
+   "change": "A vibraphone or metal bar model struck by a very short impulse. The choice of the model does most of the work. A quick envelope of 10 to 40 ms, sustain 0, opens the inharmonicity: the partials are out of tune only at the first moment and then settle. Strength goes part of the way to the hammer and also to the depth of this envelope, so hard notes get the metal tick. Echo, reverb. Write within about ONE octave, since the real instrument has no more. The few notes convince as much as the tone. Estimate: the ms."
+  },
+  {
+   "name": "Second body only for the strike",
+   "change": "Two resonators side by side and not in a row, both hit by the same impulse. One is the tuned body. The other stands on a noisier material, rings 20 to 60 ms and lies 6 to 12 dB lower: it is heard in the attack alone. Echo and reverb behind both. Estimate: the numbers."
   }
  ],
  "notes": [

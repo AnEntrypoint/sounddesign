@@ -1,0 +1,147 @@
+{
+ "slug": "spectral-retuning",
+ "title": "Noise tuned to a scale",
+ "section": "synthesis",
+ "summary": "Every partial of a recording is pulled to the nearest note of a scale. Scrapes, chains and noise become harmony while their movement stays.",
+ "choose": "Take it for atonal, noisy material that shall become a pad, a bed or an effect in the key of the track. A sound that has a clear pitch already hardly changes: tune it whole, see tuning-recordings. For a clear ring at one note resonators-as-effects is simpler. For a playable lead it is too smeared.",
+ "why": "A noisy sound holds partials everywhere, so after the pull every note of the scale is occupied and the uneven movement of the source plays them by turns. A tonal sound has few partials, and most of them stand near a scale note before anything is done.",
+ "steps": [
+  "Choose a rough source of 2 to 20 s: a dragged chain, a scrape, gravel, a feedback take. Cut the lows at 100 to 200 Hz.",
+  "Load it in a player that works on partials, or put a spectral pitch effect behind it. Large analysis window for beds.",
+  "Set the scale of the track. Begin with root, minor third and fifth, then allow the whole minor scale.",
+  "Turn the amount up slowly from 0 % to full while it plays: chaos turns into harmony. This way itself is an effect, so record it.",
+  "Decide on the attacks: keep the untouched front of each hit for dirt and rhythm, or pull it too for a pure pad.",
+  "Tame ringing peaks behind it, then a reverb of 4 to 10 s.",
+  "Print, load the print and tune it again. After two to four rounds nobody recognises the source."
+ ],
+ "settings": [
+  {
+   "name": "Amount",
+   "sweet": "0 to 100 % as a slow move, 90 to 100 % for a pad",
+   "range": "0 to 100 %",
+   "below": "raw noise",
+   "above": "no harm at this end",
+   "moves": "the source: noise takes full strength, voices less",
+   "basis": "once"
+  },
+  {
+   "name": "Time from raw to tuned",
+   "sweet": "4 to 16 bars",
+   "range": "1 beat to 64 bars",
+   "below": "heard as a switch",
+   "above": "nobody notices the change",
+   "moves": "length of the section",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes allowed",
+   "sweet": "3 to 7 of one minor key",
+   "range": "1 to 7",
+   "below": "one drone note",
+   "above": "nearly noise again",
+   "moves": "fewer when the bass changes notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Analysis window",
+   "sweet": "4096 to 8192 samples",
+   "range": "1024 to 16384",
+   "below": "rough, notes unclear",
+   "above": "every hit is smeared",
+   "moves": "larger for low sources",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rounds of print and retune",
+   "sweet": "2 to 3",
+   "range": "1 to 5",
+   "below": "source is recognised",
+   "above": "thin, watery",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut before it",
+   "sweet": "100 to 200 Hz",
+   "range": "60 to 500 Hz",
+   "below": "lows rumble between two notes",
+   "above": "thin bed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack and release as a pad",
+   "sweet": "0.5 to 2 s and 2 to 4 s",
+   "range": "0 to 5 s and 0.2 to 10 s",
+   "below": "slices are heard",
+   "above": "chords run together",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The root of the track played on a sine agrees with the bed at every moment.",
+  "The movement of the source, its scrapes and pulses, is still there.",
+  "With the amount at 0 it is clearly another world."
+ ],
+ "faults": [
+  {
+   "hear": "Hardly any change",
+   "cause": "the source is tonal already",
+   "fix": "Take something noisier, or add distortion or noise in front"
+  },
+  {
+   "hear": "Dull and too pure",
+   "cause": "few partials, a clean source",
+   "fix": "A detuned saw stack or a rhythmic, noisy recording gives it more to work on"
+  },
+  {
+   "hear": "The attacks are gone",
+   "cause": "fronts are pulled along with the rest",
+   "fix": "Switch the keeping of transients on, or lay the dry front over it"
+  },
+  {
+   "hear": "Clicks and dirt in a pad",
+   "cause": "the dry fronts are kept",
+   "fix": "Switch that off"
+  },
+  {
+   "hear": "Sour against the chord",
+   "cause": "the whole scale sounds at once",
+   "fix": "Only root, minor third and fifth while a chord plays"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Slice by slice",
+   "change": "Cut the recording at its hits and give every slice its own amount: some stay noise, some sing. A percussion line with single notes in key."
+  },
+  {
+   "name": "One saw chord, many timbres",
+   "change": "A chord on a widely detuned saw stack, printed loud, uncut. Retune it and move the settings of the retuning by slow or stepped values: slides like those of a pitch shifter, high whistles, drunken robots. The beating of the detuned voices feeds the process with constant change. A clean saw gives a purer and duller result."
+  },
+  {
+   "name": "From chaos into the drop",
+   "change": "The raw noise runs under the break. Over the last 8 bars the amount rises to full, so that the harmony arrives together with the new part."
+  }
+ ],
+ "notes": [
+  "This acts on the partials and not on the notes. A pitch corrector for a voice moves the whole sound, this one takes it apart.",
+  "Slides between two scale notes jump, since each partial snaps on its own. That broken glide is part of the colour."
+ ],
+ "related": [
+  "spectral-filtering",
+  "resonators-as-effects",
+  "tuning-recordings",
+  "atmosphere-from-a-recording",
+  "frozen-partial-textures"
+ ],
+ "terms": [
+  "scale snap",
+  "pitch quantise",
+  "spectral tuning",
+  "partials to scale",
+  "noise to harmony",
+  "tuned noise"
+ ]
+}

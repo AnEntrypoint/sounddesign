@@ -104,7 +104,7 @@
   {
    "hear": "Clicks in the loop",
    "cause": "Ends don't meet",
-   "fix": "Zero crossings, short cross-fade"
+   "fix": "Zero crossings, short cross-fade. If it still ticks add a short release and let the sample run on past the loop when the key is let go"
   },
   {
    "hear": "Everything sounds like the same mush",
@@ -187,6 +187,10 @@
   {
    "name": "Odd sound as the bass",
    "change": "Pitch a synth hit or an acid-like lead 12 to 36 semitones down (estimate), one voice, and play the bass line with it. More of a face than a ready bass, but less weight: put a sine under it below 100 Hz, see bass-sub-and-harmonics."
+  },
+  {
+   "name": "One hit in four layers",
+   "change": "The same sample on four layers. One: only its front, 5 to 20 ms, so short that no pitch is heard, left untuned to keep the clicky top. Two: a piece of the body as a single cycle or rebuilt from partials, tuned to the root. Three: a false reverb tail made of grains. Four: a rattle, the front once more in grain mode. Each layer answers to strength in another way, so textures come and go. Echo behind it, then print the whole and use it again. Estimate: the ms."
   }
  ],
  "notes": [

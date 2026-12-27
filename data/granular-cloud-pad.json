@@ -189,6 +189,10 @@
   {
    "name": "Your own playing, held still",
    "change": "Play the pad for about two minutes, print it, load it, stop the position and take single fragments. Stay on a stretch with ONE harmony, since a chord change under the head is mud. Switch the root detection of the player OFF: C then gives the recording in its own key, chords and all. With it on the player shifts the material to the key you press. That is right for single notes and mostly wrong for chords."
+  },
+  {
+   "name": "Choir or endless drone from one voice",
+   "change": "A sung vowel near the root of the track. Each note draws a new random start point and HOLDS it. The grains then stand there as long as the key is down. A chord from one voice is a choir, a single root over 32 bars a drone that never repeats exactly. Keep the random range small, 2 to 10 % of the file (estimate), or the notes do not belong together. A blip at each note start means that the new position arrives a moment late: attack of 20 to 50 ms (estimate), or set a fixed place by the start marker and use the offset for the random part only."
   }
  ],
  "notes": [

@@ -146,6 +146,10 @@
   {
    "name": "Gate opened by another sound",
    "change": "The detector listens to a hat or a pattern: a pad then speaks in that rhythm. See gated-chord-lead and sidechain-trigger."
+  },
+  {
+   "name": "Printed room cut by the note",
+   "change": "No gate: print the stab with reverb at 100 %, cut the pre-delay off the front so that it starts on the grid, load it in a sampler and let the note length end it. One long, then, when the ear expects the same, one cut short. A room that stops dead seems larger than a dry stab."
   }
  ],
  "notes": [

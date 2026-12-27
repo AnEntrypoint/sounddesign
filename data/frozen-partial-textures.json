@@ -162,6 +162,10 @@
   {
    "name": "Metal pad from one strike",
    "change": "A metal hit that still has a pitch. Use only the first strike of the file. Rebuild it from its partials, read point frozen or walking slowly, one pass in 10 to 30 s. A gate per partial, 25 to 40 dB under the strongest, takes the noise away. Let left and right be gated apart, thresholds 3 to 6 dB from each other: each side keeps other partials, and the pad is wide without chorus. Attack 0.5 to 1 s, release 2 to 4 s, then only a drive of 3 to 9 dB and a reverb of 4 to 8 s. Estimate: all numbers."
+  },
+  {
+   "name": "Harsh lead turned into a bed",
+   "change": "Take a harsh lead that already plays in the track. An effect that gives every partial an envelope of its own, set to RISE and not to fall: each partial fades in, as if the sound were slowed and reversed. Behind it an ordinary dense reverb, since the blur alone still glitters. Print, normalise and fade the file in. It can then start anywhere without waiting for the buffer to fill, and lead into the very lead it was made from."
   }
  ],
  "notes": [

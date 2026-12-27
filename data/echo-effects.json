@@ -197,7 +197,8 @@
   "Phaser, chorus or a small reverb placed only IN the feedback path change the repeats and never the dry sound. Each pass adds up, so begin with 10 to 20 % (estimate).",
   "Picture of an echo: a recorder with one record head, a playhead further on, and the output fed back. Moving the playhead changes the time and bends what is on the tape. Two playheads at different places, left and right, give an offset rhythm.",
   "Echo and reverb beside the voice with their own send levels, moved a little by chance, give changing depth without automation.",
-  "Where a send inside a synth leaves decides the tail. In front of the filter: a bright room under a dark sound. Behind it: the tail follows every move of the cutoff."
+  "Where a send inside a synth leaves decides the tail. In front of the filter: a bright room under a dark sound. Behind it: the tail follows every move of the cutoff.",
+  "Ping-pong is counted in two ways: left plus right as one repeat or as two. The same dotted 1/4 can be twice as fast in another echo. Set it by ear."
  ],
  "related": [
   "delay-throws",

@@ -375,6 +375,22 @@
    ]
   },
   {
+   "slug": "spectral-retuning",
+   "title": "Noise tuned to a scale",
+   "section": "synthesis",
+   "page": "synthesis/spectral-retuning.html",
+   "data": "data/spectral-retuning.json",
+   "summary": "Every partial of a recording is pulled to the nearest note of a scale. Scrapes, chains and noise become harmony while their movement stays.",
+   "terms": [
+    "scale snap",
+    "pitch quantise",
+    "spectral tuning",
+    "partials to scale",
+    "noise to harmony",
+    "tuned noise"
+   ]
+  },
+  {
    "slug": "all-pass-dispersion",
    "title": "All-pass dispersion",
    "section": "synthesis",
@@ -1156,6 +1172,22 @@
     "rip a kick",
     "pitch envelope kick",
     "kick from scratch"
+   ]
+  },
+  {
+   "slug": "kick-from-a-sample",
+   "title": "Kick rebuilt from a sample",
+   "section": "drums",
+   "page": "drums/kick-from-a-sample.html",
+   "data": "data/kick-from-a-sample.json",
+   "summary": "A kick you like is traced as one curve of pitch and one of level, and a sine plays them. The copy can then be tuned, shortened and changed at any point.",
+   "terms": [
+    "kick trace",
+    "rip a kick",
+    "resynthesised kick",
+    "copy a kick",
+    "kick replacement",
+    "pitch trace"
    ]
   },
   {
@@ -2385,7 +2417,10 @@
     "pan pipe",
     "brass",
     "woodwind",
-    "breath"
+    "breath",
+    "shakuhachi",
+    "horn section",
+    "synth brass"
    ]
   },
   {
@@ -2726,7 +2761,8 @@
     "flute sample",
     "vocal tuning",
     "out of tune",
-    "scale snap"
+    "scale snap",
+    "tabla loop"
    ]
   },
   {

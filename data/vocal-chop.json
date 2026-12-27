@@ -195,6 +195,10 @@
   {
    "name": "Voice on the hits of a conga",
    "change": "A speech sample cut to single syllables, quiet bits out, order shuffled until no word is left. Each slice starts on its consonant, tiny fade, short. Pitch snapped to one note and straightened. Lay them on sixteenths and mute until only the hits of a conga loop remain, one that has been heard alone before. Granular echo, big reverb, then a very long filter sweep over the track. If the voice covers the conga shorten the tails of the conga and raise its attack: the voice takes over the tail."
+  },
+  {
+   "name": "Strength picks the syllable",
+   "change": "A sung phrase with much movement in pitch, in a sampler that follows the pitch along the file and corrects it: from whatever point it starts, the played note is in tune. Strength moves the START place and no longer the loudness, so the row of strengths under the notes chooses the syllables. Attack of 3 to 10 ms (estimate) against clicks. Try low notes as well."
   }
  ],
  "notes": [

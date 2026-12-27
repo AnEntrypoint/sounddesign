@@ -202,7 +202,8 @@
   "A small room out of a chorus: move each delay time by another random source with a tiny depth, 0 to 5 % of the range. An even sine movement does not sound like a room.",
   "What a shifter does at which range, for width, tremolo, drums and metal: see frequency-shifting.",
   "A flanger with feedback until it overdrives is a sound source and no finishing effect: see the flanged drone in phaser-gated-lead.",
-  "A lead that is right and lacks a nuance: move delay time and depth of its slow chorus by small steps. The colour shifts and the sound stays, where a change at the oscillator would be too much."
+  "A lead that is right and lacks a nuance: move delay time and depth of its slow chorus by small steps. The colour shifts and the sound stays, where a change at the oscillator would be too much.",
+  "Many phaser and comb effects have a point on their main control: below it they sound like a chorus, above it like vowels. Find it and keep the movement on one side. A crisp digital line often is better without any of them."
  ],
  "related": [
   "phaser-filters",

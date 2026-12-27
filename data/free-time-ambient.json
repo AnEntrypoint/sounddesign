@@ -147,7 +147,8 @@
   "Without scale stairs the same patch sounds microtonal and eerie. A control that crossfades between a straight line and the stairs gives both. Keep the stairs in one place outside the voices, so the scale of all layers is changed at once.",
   "Random plucks in key into a very long space need bright, short hits. A plucked resonator with random notes from a scale and a large cloud or reverb behind it is a whole scene.",
   "Chance works better in phrases: some beats on the root, then let the random in, then back. One control on the amount of the random, at 0 the root, moved by an LFO of about four bars or by hand.",
-  "A patch you can only listen to takes the decisions away. It is a good break, and a source of ideas."
+  "A patch you can only listen to takes the decisions away. It is a good break, and a source of ideas.",
+  "Sparse ambient is mostly one harmonic sound beside one texture. Put movement and effects on what is there before you add a layer, set one ping on the first beat of the bar and leave the empty space empty."
  ],
  "related": [
   "generative-patches",

@@ -209,6 +209,10 @@
   {
    "name": "Gate, then dirt",
    "change": "Speech for psytrance: a gate FIRST, then extreme drive and compression, maybe a filter. Without the gate the noise between the words becomes as loud as the words. Values: gates-and-expanders. A voice whose echo runs away: delay-throws."
+  },
+  {
+   "name": "Word whose repeats slide",
+   "change": "One dry spoken word into an echo in repitch mode, its time moved slowly up and down: the repeats slide in pitch. In crossfade mode they do not. Feedback a little over 100 % for moments, limiter behind it. Bring time and feedback back before you leave it, or the loop ends in a loud, sharp tone. Print, keep the dry word clean and fade in only from the tail."
   }
  ],
  "notes": [
@@ -223,7 +227,7 @@
   "The fast hard pan left and right is typical for the style. Check in mono that no word is lost.",
   "Treatment sets the scene as much as the words: pitched down reads as techno, in grains as psychedelic. Choose it for the style and not for the sentence alone.",
   "Extreme voice effects also suit pads, atmospheres and synth lines. A sung voice that shall be understood: vocal-chain.",
-  "Spoken words from films and speeches belong to somebody. For music that you release take your own recordings or cleared speech. Creaking wood, rulers and room noises work as well, as long as the sound keeps changing."
+  "Spoken words from films and speeches belong to somebody. For music that you release take your own recordings or cleared speech, and in any case speech without music under it. Creaking wood, rulers and room noises work as well, as long as the sound keeps changing."
  ],
  "related": [
   "vocal-chop",

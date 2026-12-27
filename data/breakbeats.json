@@ -187,6 +187,10 @@
   {
    "name": "Written beat with a chance lane",
    "change": "One sampler, two ways to choose the slice. A written row plays the beat. A second lane, a random value with a trigger of its own, takes over whenever its triggers arrive. It runs all the time, and a mute switch in its TRIGGER line lets it through for the last beat or two of a bar: a fill of random slices, new each time, and the written beat is back at once."
+  },
+  {
+   "name": "One free value for each slice",
+   "change": "32 equal slices, each with one free value in both directions. Send it to the sustain, whose base stands half way, or to the time or mix of an effect behind the sampler. For stutters play a slice in grain mode with the read point frozen and the grain rate locked to 1/32 or 1/64, and move the point a little for life. Three hits twice, then a short change. Slices on the white keys only leave the black ones for a second loop."
   }
  ],
  "notes": [

@@ -200,6 +200,10 @@
   {
    "name": "Rolling pair",
    "change": "Any closed hat cut to one sixteenth. Four in a bar on the offbeat, each followed at once by a copy. The copy fades out with a very steep curve, so it is short and light. The first hit of each pair 1 semitone up: accent by pitch and length and not only by level. Low cut at about 1 kHz. Bring it in as the track climbs to the main drop, and compare with and without it."
+  },
+  {
+   "name": "Hat slices in other roles",
+   "change": "A whole hat loop is heard as hats. A slice of 5 to 30 ms (estimate) has lost that name: put one in the place of the kick, another in that of the snare, and you have the small percussion of quiet, minimal music."
   }
  ],
  "notes": [
@@ -214,7 +218,9 @@
   "For very short hits a fade on the audio clip is cleaner and more exact than the envelope of a sampler.",
   "A groove from straight sixteenths, by accents on every third note and a weak hand: drum-programming.",
   "In a full mix an open hat can lose everything below about 3.5 kHz with a steep cut. A hat that has to carry body keeps more.",
-  "A hat loop without groove: a small level movement in time, 1 to 4 dB (estimate), with another curve than the duck of the bass. It should vary the hats and not pump."
+  "A hat loop without groove: a small level movement in time, 1 to 4 dB (estimate), with another curve than the duck of the bass. It should vary the hats and not pump.",
+  "Kick and bass own the strong fronts, percussion supports. The sweep of most kicks begins below 8 kHz and the sparkle of the hats lies above, so a clash there is rare and needs no treatment.",
+  "On an acoustic kit the pedal hat chokes the open one shortly after it opens: much tighter. Choke some and let others ring, and length becomes an accent."
  ],
  "related": [
   "noise-as-a-source",

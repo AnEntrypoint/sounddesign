@@ -123,7 +123,8 @@
  "notes": [
   "Printing is no duty. It solves two problems, indecision and load. If you have neither, print only what you want to edit.",
   "The files of one session are a stock for later tracks. Put key and tempo in the names.",
-  "Clicks at printed cuts: a fade of a sample to some ms, see audio-editing."
+  "Clicks at printed cuts: a fade of a sample to some ms, see audio-editing.",
+  "For passing files on 32 bit float without dither is the cleanest: peaks over zero can be pulled down later. It costs disk space. 24 bit has no loss that can be heard if nothing clips. Dither belongs to a final file of 24 bit or less."
  ],
  "related": [
   "resampling-and-freezing",

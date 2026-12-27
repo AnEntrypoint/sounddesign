@@ -124,6 +124,10 @@
   {
    "name": "Spare combinations",
    "change": "Drums and pad alone can be the music of the ending screen or of a menu."
+  },
+  {
+   "name": "One high cut arranges the bed",
+   "change": "A long pad or texture through the whole track with a low-pass on it. Draw this one cutoff from start to end: fully open where the bed is the main thing, lower with every part that joins, down to 500 Hz to 1 kHz (estimate). Room is made without touching level or notes."
   }
  ],
  "notes": [

@@ -213,6 +213,10 @@
   {
    "name": "Lead out of noise bursts",
    "change": "Short noise bursts from a random or drawn row of steps strike a bank tuned to whole multiples of the note, the partials of a saw. Rhythm and loudness come from the noise, pitch from the keys. Morph the bank toward a square, or past it. Filter and effects behind it as on any lead. Any sample or loop can be made a playable tone in the same way."
+  },
+  {
+   "name": "Texture as the hammer",
+   "change": "Any finished texture, a grain cloud for example. Print one note, C3, normalise, load it in place of the impulse. Bend the partials while the tail rings: a metal object that suddenly changes shape."
   }
  ],
  "notes": [
@@ -228,7 +232,9 @@
   "Mix striker and body separately. Striker alone is a dry click, body alone a reverberant texture. Most of the colour of real things lies in how several resonators are tuned, weighted and coupled, and little in the strike.",
   "A slow change between two materials we know, metal into wood, is stranger than a fully abstract sound. Nobody has heard it, and both ends are believed at once.",
   "To thin such a sound take partials away at the top or the bottom and leave the cutoff alone, since it sets the pitch.",
-  "A physical model is not natural by its name. Most are banks of tuned resonances, which can sound as digital as any table. Judge the sound and not the label."
+  "A physical model is not natural by its name. Most are banks of tuned resonances, which can sound as digital as any table. Judge the sound and not the label.",
+  "Some models hold whole chords, augmented or diminished: one note sounds a chord. For the same hit each time turn the random off, so that the same partials are struck.",
+  "Struck metal is good in most small models. Tubes and pipes are where a fuller modelling synth is worth it."
  ],
  "related": [
   "bells-and-mallets",

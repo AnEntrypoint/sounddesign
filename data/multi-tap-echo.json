@@ -176,6 +176,14 @@
   {
    "name": "Pluck that grows into a room",
    "change": "One pluck or lead hit. Each repeat of the echo is split into several taps: one tap is one pluck, three are three plucks in the same time. Many taps, 8 to 16, short delay time, level of the taps rising to the next repeat, so every echo swells. During the hit move diffusion from none to deep: the dry pluck ends as a large reverb hit. Low cut at 300 Hz and high cut at 6 kHz on the tail, taps on centre, right, left, a slow LFO of 0.1 to 0.3 Hz on their offset. Feedback very low for a rhythmic accent, high for the extreme. Estimate: all numbers."
+  },
+  {
+   "name": "Tape loop wide by chance",
+   "change": "Every head has its own small time offset for left and right, some heads have the sides swapped. Randomise ONLY these offsets and nothing else: each roll is another stereo picture of the same line. Offsets of 5 to 40 ms (estimate)."
+  },
+  {
+   "name": "All heads by dice",
+   "change": "Eight heads with every value random on a loop that plays alone, a granular reverb behind it. Roll, print what you like, roll again. Limiter behind it, since one roll can jump to full level."
   }
  ],
  "notes": [

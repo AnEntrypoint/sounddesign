@@ -217,6 +217,10 @@
   {
    "name": "Effect that needs quick notes",
    "change": "An FM-like tone, envelopes of 200 ms to 2 s and a little chance on the settings of the oscillator itself and not only on the filter. Held it is a long, plain effect. Played in repeated 1/16 or 1/32 each note cuts it off and starts afresh: a gated, talking figure. Low it is atmosphere, high a small detail. Estimate: the numbers."
+  },
+  {
+   "name": "Zap stab with a second rise",
+   "change": "One falling one-shot curve on pitch AND cutoff, ending exactly on the root. After the fall the cutoff opens again slowly, over about half the distance to the next note: for held notes. If it reads as a toy, lessen the pitch part. Short natural room. Turn the figure round for the answer."
   }
  ],
  "notes": [

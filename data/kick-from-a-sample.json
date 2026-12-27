@@ -1,0 +1,136 @@
+{
+ "slug": "kick-from-a-sample",
+ "title": "Kick rebuilt from a sample",
+ "section": "drums",
+ "summary": "A kick you like is traced as one curve of pitch and one of level, and a sine plays them. The copy can then be tuned, shortened and changed at any point.",
+ "choose": "Take it when a sample is right in character and wrong in key, length or tail, or to learn how a good kick is built. If only the key is off by one or two semitones transpose the sample. For a kick of your own from nothing take kick-synthesis, for a real drum layered-kick.",
+ "why": "An electronic kick is one tone at any moment, so two curves describe nearly all of it. Because the tone runs down through the spectrum, each moment is also a frequency: level over time is its equaliser.",
+ "steps": [
+  "Take a clean single hit. Bring it to full peak and cut it exactly at its first movement.",
+  "Trace pitch and level with a tool, or by eye with the sample shown behind the synth wave.",
+  "Delete most traced points. Keep 4 to 8 on each curve. Set them with straight lines first, bend the lines last.",
+  "Pitch: take away the very first sharp piece of the sweep. The end is flat, on the note of your track.",
+  "Lock the phase from a point early in the tail, so that changes in the sweep before it do not shift the tail that already fits.",
+  "Level: start low and rise within 1 to 3 ms. End with two points, one that holds and one at zero. Smooth the small waves of the trace.",
+  "Lay sample and copy over each other on a scope in two colours. If one is the mirror of the other turn its polarity.",
+  "Correct the tone in the level curve: less level early is less top, a dip later is a cut at the frequency that passes just then.",
+  "Compare by ear at equal loudness, over the bass. Print."
+ ],
+ "settings": [
+  {
+   "name": "Points kept on a curve",
+   "sweet": "4 to 8",
+   "range": "3 to 16",
+   "below": "a generic kick",
+   "above": "wobbles, hard to edit",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level attack of the sine",
+   "sweet": "from low to full in 1 to 3 ms",
+   "range": "0 to 6 ms",
+   "below": "very clicky, since the sweep starts at its highest",
+   "above": "soft front",
+   "moves": "shorter if no click layer is used",
+   "basis": "estimate"
+  },
+  {
+   "name": "First piece of the sweep taken off",
+   "sweet": "1 to 3 ms",
+   "range": "0 to 6 ms",
+   "below": "needle at the front",
+   "above": "punch is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phase lock",
+   "sweet": "from 40 to 60 ms on",
+   "range": "20 to 100 ms",
+   "below": "the sweep can not be changed freely",
+   "above": "the tail moves with every edit",
+   "moves": "length of the kick",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip as an EQ",
+   "sweet": "2 to 5 dB over 5 to 20 ms",
+   "range": "1 to 12 dB over 3 to 40 ms",
+   "below": "not heard",
+   "above": "two hits",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Front of the original on top",
+   "sweet": "2 to 10 ms, or none",
+   "range": "0 to 25 ms",
+   "below": "smoother than the source",
+   "above": "the old pitch is heard",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The tails lie on each other on the scope. Small differences in the upper sweep are normal.",
+  "It plays in the key of the track and ends where you want it.",
+  "The curves have no small waves in them."
+ ],
+ "faults": [
+  {
+   "hear": "A click that the sample does not have",
+   "cause": "the sine starts at full level at the top of the sweep",
+   "fix": "Start the level low, take the first piece off the pitch curve"
+  },
+  {
+   "hear": "The tail no longer fits after each edit",
+   "cause": "the pitch curve in front moves the phase behind it",
+   "fix": "Lock the phase at the start of the tail"
+  },
+  {
+   "hear": "The two waves cancel although they look alike",
+   "cause": "one is upside down",
+   "fix": "Turn the polarity of one"
+  },
+  {
+   "hear": "Flutter in the body",
+   "cause": "too many traced points",
+   "fix": "Delete, keep the outline"
+  },
+  {
+   "hear": "You love it after three hours",
+   "cause": "the work speaks and not the ear",
+   "fix": "Pause, then compare with the reference"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Only the tail replaced",
+   "change": "Keep the first 20 to 40 ms of the sample and let the sine take over behind it, phase matched at the join. The character of the source, a tail in your key. Estimate: the ms."
+  },
+  {
+   "name": "Curves as a stock",
+   "change": "Trace five good kicks of a style and keep only the curves. Put them under each other: what they share is the style, what differs is taste."
+  }
+ ],
+ "notes": [
+  "Whether the sine starts low or hard depends on the click. With a sweep that begins at several kHz a start at full level is too sharp. A round kick with a low sweep, without a click layer, can start at the crest, see kick-synthesis.",
+  "Recorded and heavily layered kicks have more than one tone at a time. A sine can not copy them, keep their front as audio."
+ ],
+ "related": [
+  "kick-synthesis",
+  "kick-tail-and-tuning",
+  "layered-kick",
+  "kick-click-and-punch",
+  "time-alignment"
+ ],
+ "terms": [
+  "kick trace",
+  "rip a kick",
+  "resynthesised kick",
+  "copy a kick",
+  "kick replacement",
+  "pitch trace"
+ ]
+}

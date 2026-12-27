@@ -163,6 +163,10 @@
   {
    "name": "Glitch inside the echo",
    "change": "A long echo whose repeats pass through a crushed micro-buffer (see bit-and-rate-reduction) or another destroying effect, are turned down and go back to the input. Each repeat is crushed, reversed and cut once more. The level in this loop must stay below 1."
+  },
+  {
+   "name": "Raw lead from a feedback oscillator",
+   "change": "An oscillator of the virtual analog type that feeds a short tuned loop back into itself. It sounds driven already, so no distortion and no filter behind it. One voice, a little glide, the glide time drawn up for the last note of the phrase. Without such an oscillator: a saw into a comb that follows the keys, feedback 80 to 95 % (estimate)."
   }
  ],
  "notes": [
@@ -172,7 +176,8 @@
   "Series, parallel, split by band, dry and wet, and feedback are five different instruments made of the same effects. Split low, mid and high with a chain each and you can wreck the top while the floor stands. A feedback line round a whole chain gives results no single effect has.",
   "A chain in a loop has a smallest delay of its own, about 20 ms. That length is also heard as a tone.",
   "Coupled resonators and self-made loops need a button that empties them at once. Without it an endless ring can only be stopped by reloading the patch.",
-  "A reverb whose output returns to its input rings like metal. Let a level follower open that return only while a hit sounds: reverb-as-instrument."
+  "A reverb whose output returns to its input rings like metal. Let a level follower open that return only while a hit sounds: reverb-as-instrument.",
+  "Two ways to hold a loop just over 100 %. A clipper in the loop distorts more with each round: the traditional dub sound. A compressor in the loop, with its own threshold, holds the level down and stays clean."
  ],
  "related": [
   "delay-throws",

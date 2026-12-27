@@ -123,6 +123,10 @@
   {
    "name": "Major voice in a minor track",
    "change": "Choose the voice for its mood, even in the wrong key. Shift the phrase to the root of the track. Then lower only the notes that clash: from C major to C minor E becomes D sharp, B becomes A sharp, and A becomes G sharp where it occurs. By moving a few more notes the phrase gets a new end, and you have a second version."
+  },
+  {
+   "name": "Tabla loop over a straight bass",
+   "change": "The low drum of a tabla bends round its pitch and rubs against a steady bass, and its ornaments run in triplets and other divisions. Flatten the pitch to the root in a sampler that follows the tempo. Or slice it, write a new order on sixteenths and loop single slices to lengthen them. It works on some loops and fails on others: change the loop before you spend an evening on it."
   }
  ],
  "notes": [
@@ -153,6 +157,7 @@
   "flute sample",
   "vocal tuning",
   "out of tune",
-  "scale snap"
+  "scale snap",
+  "tabla loop"
  ]
 }
