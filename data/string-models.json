@@ -187,13 +187,22 @@
   {
    "name": "Struck by grains",
    "change": "Granular texture with short plucky grains on the string: part pad, part percussion."
+  },
+  {
+   "name": "String stab with random gates",
+   "change": "A string model on one note, the root of the bass. A clocked random gate generator fires an envelope on the level; one control shifts how many hits fall and where. The DECAY of that envelope takes a new random value on the same clock, 40 to 400 ms: the notes open and close. A smooth random, clocked too, moves the filter behind the string, 300 Hz to 4 kHz. Compression and distortion after the level. Alone it sounds like chance, over kick and bass it grooves. The numbers are our estimate."
+  },
+  {
+   "name": "String in an even rhythm, drive first",
+   "change": "The same string into a distortion, THEN the filter, then the level. Hits spread evenly by rule over 16 steps, 5 or 7 of them, open the level directly: more order than random gates. Random values on the tone of the string and on the cutoff. Compression last. Drive in front of the filter gives grit that can still be darkened. The number of hits is our estimate."
   }
  ],
  "notes": [
   "Bend the curves of all modulations. Straight ones sound mechanical.",
   "Imitate what the player's body moves, for example the hand position or the mouth, and give that one movement to one filter.",
   "Noise through an open filter is a hat. The same noise through a tuned loop is an instrument.",
-  "Two loops tuned a few cents apart beat like a real pair of strings."
+  "Two loops tuned a few cents apart beat like a real pair of strings.",
+  "A natural string gets darker while it rings. Full brightness to the end sounds synthetic, so let the loop filter or a falling low-pass follow the decay."
  ],
  "related": [
   "plucked-strings",
@@ -201,7 +210,8 @@
   "comb-filters",
   "modal-resonators",
   "noise-as-a-source",
-  "comb-pad"
+  "comb-pad",
+  "generative-patches"
  ],
  "terms": [
   "plucked delay line",

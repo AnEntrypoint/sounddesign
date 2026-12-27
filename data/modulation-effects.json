@@ -96,6 +96,15 @@
    "above": "thin",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Flanger with high feedback on a pluck",
+   "sweet": "60 to 80 % feedback, mixed in until it just bites, 10 to 25 %",
+   "range": "40 to 90 %, 5 to 40 % mix",
+   "below": "no metal",
+   "above": "it takes over the sound",
+   "moves": "high feedback in a small dose is taught, the numbers are our estimate",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -167,6 +176,10 @@
   {
    "name": "Riser helper",
    "change": "Chorus depth and mix from dry to 50 % on the same macro as the pitch of a riser."
+  },
+  {
+   "name": "Stepped chorus as a resonator",
+   "change": "A chorus is a very short delay. Move its delay time, 2 to 15 ms, in hard steps on the 1/16 grid with 40 to 70 % feedback: each step rings like another string or another place on a drum. Mix at full while you set it, then back to 20 to 50 %. The numbers are our estimate."
   }
  ],
  "notes": [
@@ -174,7 +187,9 @@
   "A random multi-effect needs a limiter behind it. Render its wild feedback moments, filter them in as a transition.",
   "Synth effects work on any loop: load the loop as a sample, hold its original note, attack 0, and send it through chorus, phaser and filters. Name the file with its tempo.",
   "An effect inside a feedback loop is another matter, see feedback-sound-design.",
-  "A flanger with one cycle over 8 bars and little feedback gives a random or static sixteenth row a direction. More feedback whistles by itself."
+  "A flanger with one cycle over 8 bars and little feedback gives a random or static sixteenth row a direction. More feedback whistles by itself.",
+  "The speed and feedback of a flanger or phaser are build controls themselves: both up on the way to the drop, feedback just below 100 %.",
+  "A filter that is mixed with its dry signal shifts phase. Standing still it lifts a band. Swept, it sounds hollow like a phaser. Keep it still, or fully wet, when the sound shall stay solid."
  ],
  "related": [
   "phaser-filters",

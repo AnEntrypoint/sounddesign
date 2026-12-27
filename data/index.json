@@ -383,7 +383,9 @@
     "position",
     "print",
     "freeze",
-    "wavetable synthesis"
+    "wavetable synthesis",
+    "speech table",
+    "robot speech"
    ]
   },
   {
@@ -686,6 +688,36 @@
    ]
   },
   {
+   "slug": "goa-bass",
+   "title": "Goa drone bass",
+   "section": "bass",
+   "page": "bass/goa-bass.html",
+   "data": "data/goa-bass.json",
+   "summary": "A sine sub that never stops and a soft saw at the sides, on straight sixteenths. The kick only pushes it down, so a drone rings between the hits.",
+   "terms": [
+    "goa bass",
+    "droning bass",
+    "sub drone",
+    "old school psytrance bass",
+    "sixteenth drone"
+   ]
+  },
+  {
+   "slug": "techno-sub",
+   "title": "Moving techno sub",
+   "section": "bass",
+   "page": "bass/techno-sub.html",
+   "data": "data/techno-sub.json",
+   "summary": "A plain sine that plays its own rhythm across the kick and is shaped by a drawn ducking curve. In much techno it is the only bass, so kick and sub feel like one instrument.",
+   "terms": [
+    "techno bass",
+    "sub bass",
+    "sine bass",
+    "sliding sub",
+    "gate per kick"
+   ]
+  },
+  {
    "slug": "square-saw-bass",
    "title": "Square and saw bass",
    "section": "bass",
@@ -701,6 +733,21 @@
     "hollow bass",
     "brassy bass",
     "progressive bass"
+   ]
+  },
+  {
+   "slug": "progressive-bass",
+   "title": "Progressive psytrance bass",
+   "section": "bass",
+   "page": "bass/progressive-bass.html",
+   "data": "data/progressive-bass.json",
+   "summary": "A warm bass with few, longer notes: offbeats, short and long in turn, now and then a slide. The tune of the line matters more than the pluck.",
+   "terms": [
+    "progressive bass",
+    "offbeat bass",
+    "sliding bass",
+    "warm square bass",
+    "legato bass"
    ]
   },
   {
@@ -765,6 +812,22 @@
     "talking bass",
     "neuro",
     "harmonic sweep"
+   ]
+  },
+  {
+   "slug": "chopped-bass",
+   "title": "Chopped bass",
+   "section": "bass",
+   "page": "bass/chopped-bass.html",
+   "data": "data/chopped-bass.json",
+   "summary": "One bass line played by four or five different sounds, cut into short pieces so that each piece comes from another sound. The notes stay the same and the tone changes every half beat. The bass of glitch hop and related mid-tempo styles.",
+   "terms": [
+    "glitch hop",
+    "midtempo",
+    "chopped",
+    "cut-up bass",
+    "multi-patch bass",
+    "neuro"
    ]
   },
   {
@@ -1255,6 +1318,20 @@
    ]
   },
   {
+   "slug": "high-pass-pluck-lead",
+   "title": "High-pass pluck lead",
+   "section": "leads",
+   "page": "leads/high-pass-pluck-lead.html",
+   "data": "data/high-pass-pluck-lead.json",
+   "summary": "Two low saws in a resonant high-pass whose cutoff is played by hand. The line goes from thin to full and not from dull to bright, so it stays present while it moves.",
+   "terms": [
+    "high-pass lead",
+    "progressive lead",
+    "resonant saw pluck",
+    "thin lead"
+   ]
+  },
+  {
    "slug": "distorted-resonant-lead",
    "title": "Distorted resonant lead",
    "section": "leads",
@@ -1269,6 +1346,20 @@
     "band-pass",
     "big beat",
     "old school"
+   ]
+  },
+  {
+   "slug": "pitch-kick-lead",
+   "title": "Pitch-kicked lead",
+   "section": "leads",
+   "page": "leads/pitch-kick-lead.html",
+   "data": "data/pitch-kick-lead.json",
+   "summary": "A plain saw stack whose pitch drops very fast at the start of each note, so that it hits like a drum. Distortion, partly mixed multiband compression and a high-pass make it hard and bright.",
+   "terms": [
+    "punchy lead",
+    "pitch drop lead",
+    "full-on lead",
+    "drum-like lead"
    ]
   },
   {
@@ -1287,7 +1378,9 @@
     "resonant low-pass",
     "two peaks",
     "bass-line machine",
-    "diode ladder"
+    "diode ladder",
+    "acid gate pattern",
+    "accent and slide"
    ]
   },
   {
@@ -1389,7 +1482,23 @@
     "sixteenths",
     "polymeter",
     "sequence",
-    "running line"
+    "running line",
+    "trance gate arp",
+    "step sequencer lead"
+   ]
+  },
+  {
+   "slug": "echo-melody-lead",
+   "title": "Dreamy echo melody",
+   "section": "leads",
+   "page": "leads/echo-melody-lead.html",
+   "data": "data/echo-melody-lead.json",
+   "summary": "A few square-wave notes and a loud quarter-note echo that carries as much of the tune as the notes. A limiter behind the echo brings both to one level.",
+   "terms": [
+    "dreamy lead",
+    "progressive melody",
+    "quarter delay",
+    "spacious lead"
    ]
   },
   {
@@ -1409,7 +1518,9 @@
     "slices",
     "hits",
     "fm pluck",
-    "blips"
+    "blips",
+    "fm stab",
+    "techy stab"
    ]
   },
   {
@@ -1594,7 +1705,9 @@
     "detune lead",
     "harmonic series",
     "hard clip",
-    "mod wheel"
+    "mod wheel",
+    "pumping saw",
+    "detuned techno lead"
    ]
   },
   {
@@ -1710,7 +1823,11 @@
     "vox",
     "aah",
     "formant pad",
-    "voices"
+    "voices",
+    "gated choir",
+    "chopped choir",
+    "ooh",
+    "ah"
    ]
   },
   {
@@ -1743,7 +1860,10 @@
     "oud",
     "koto",
     "plectrum",
-    "strum"
+    "strum",
+    "electric guitar",
+    "sitar",
+    "dulcimer"
    ]
   },
   {
@@ -1868,7 +1988,9 @@
     "drip",
     "chirp",
     "womp",
-    "pitch dive"
+    "pitch dive",
+    "alien noise",
+    "echo time bend"
    ]
   },
   {
@@ -1976,7 +2098,10 @@
     "spoken intro",
     "talk",
     "voice chop",
-    "time stretch vocal"
+    "time stretch vocal",
+    "retrigger",
+    "buffer repeat",
+    "speech lead"
    ]
   },
   {
@@ -2012,7 +2137,10 @@
     "colour bass vocal",
     "sample chop",
     "sliced voice",
-    "pitched vocal"
+    "pitched vocal",
+    "chant",
+    "triplet gate",
+    "shaman"
    ]
   },
   {
@@ -2076,7 +2204,10 @@
     "rain",
     "croak",
     "field recording",
-    "foil"
+    "foil",
+    "chirp",
+    "trill",
+    "bird call"
    ]
   },
   {
@@ -2466,7 +2597,9 @@
     "late",
     "humanise",
     "euclidean",
-    "off grid"
+    "off grid",
+    "triplet",
+    "3/4"
    ]
   },
   {

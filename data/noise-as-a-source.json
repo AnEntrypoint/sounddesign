@@ -174,13 +174,21 @@
   {
    "name": "Noise as a slow hand",
    "change": "Pitch a noise recording down until it is no longer heard as hiss, mute it, and let it move the pitch of a tone. Small: a living vibrato. Large: chaos. At its normal pitch it only makes the tone hoarse."
+  },
+  {
+   "name": "Noise into a note-tuned echo",
+   "change": "Any short noise pluck into an echo in free time, 1 to 20 ms, both sides moved EQUALLY by the note: one clear string tone. Unequal sides are wide, spacey and less clear. Let the note also raise the feedback and lower the mix, so high notes ring longer without taking over. Times are our estimate. See string-models."
   }
  ],
  "notes": [
   "A breath recording as exciter gives a less electric string than white noise. Give it a random start phase per note, and use its sample pitch as a tone control.",
   "Velocity to the brightness of the noise, not only to its level, makes soft notes round.",
   "In our own drums a noise loop read round and round was recognised as repeating; random start and random length of each stretch removed it.",
-  "A noisy source gives a noisy result under distortion. Drive the tone and add the noise after it if the hiss grows too large."
+  "A noisy source gives a noisy result under distortion. Drive the tone and add the noise after it if the hiss grows too large.",
+  "Noise through a distortion gets hectic. Send it round the drive and duck it with the same curve as the tone, so that it stays part of the sound.",
+  "A noise sample played lower gets darker: a free filter where the layer goes round the main one.",
+  "A noise burst as attack starts from level zero, and only a short envelope opens it. What is left over is a constant hiss.",
+  "Noise, a filter and movement are enough for hats, snares, percussion and odd lines. The filter and how it moves make the character. The kind of noise is a small difference."
  ],
  "related": [
   "modal-resonators",

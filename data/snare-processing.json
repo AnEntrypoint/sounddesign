@@ -96,6 +96,15 @@
    "above": "half of the snare is gone",
    "moves": "not on ghost snares between the kicks",
    "basis": "estimate"
+  },
+  {
+   "name": "Fade-in after the click was removed",
+   "sweet": "1 to 2 ms",
+   "range": "0.5 to 4 ms",
+   "below": "a new click from the cut",
+   "above": "the hit is late",
+   "moves": "when a gate has taken the attack away and the front was trimmed",
+   "basis": "once"
   }
  ],
  "right": [
@@ -133,6 +142,11 @@
    "hear": "The kick loses tone on beats 2 and 4 after mastering",
    "cause": "Snare and kick start together and the limiter ducks both",
    "fix": "Fade the snare in so that it speaks after the kick, or shape less attack and more sustain. Test with an exaggerated limiter. The snare should make it work slightly less than the open hat does"
+  },
+  {
+   "hear": "Kick and snare blur each other",
+   "cause": "Two fronts at the same moment. The peak also eats headroom",
+   "fix": "Remove the front of the snare on those beats and leave it on all others"
   }
  ],
  "variants": [
@@ -159,13 +173,18 @@
   {
    "name": "Pick-up from the same snare",
    "change": "Reverse it, cut it just before its own front, fade it in, set it lower and place it before a normal hit. Only the forward front is heard. See reverse-and-swell."
+  },
+  {
+   "name": "Body on the kick, whole snare beside it",
+   "change": "Two versions of one noisy, slap-like sample. On the beats where the kick plays: no click, only noise and tail. A slow gate takes the first milliseconds away, all lows are cut, the front is trimmed and faded in, see compression-and-transients. The kick is the front of this snare. On the offbeats between the kicks: the untouched sample with its own click, one slightly left and one slightly right, or one to one side, 10 to 30 % by our estimate. Works for every sound that hits together with the kick."
   }
  ],
  "notes": [
   "A shifter moves all partials by the same number of hertz. Their ratios change, as they do on a real drum when the skin is tightened. Transposing keeps the ratios, and that sounds like a slowed or sped recording.",
   "In our own kits the spring is struck by rim and snare with a strength set for each kit, so it is part of the drum and not of the mix.",
   "Keep the hump that carries the punch and dip the band just above it, to make room for the synths.",
-  "Fewer bits, about 12, hold a snare together without dulling it. See bit-and-rate-reduction."
+  "Fewer bits, about 12, hold a snare together without dulling it. See bit-and-rate-reduction.",
+  "Keep an untouched copy of the sample before you process. It is the way back, and it serves for the hits where no kick plays."
  ],
  "related": [
   "snare-synthesis",

@@ -115,7 +115,7 @@
  "variants": [
   {
    "name": "Bloom and turn",
-   "change": "A dry saw stab whose own level is a drawn pluck, while a one-bar curve opens the reverb. Print one version that stops dead for the moment before a break, one that fades out, and reverse the long one for the way in."
+   "change": "A dry saw stab whose own level is a drawn pluck, while a one-bar curve opens the reverb. Print one version that stops dead for the moment before a break, one that fades out, and reverse the long one for the way in. The first note of a melody alone, printed through a very long bright reverb and reversed, leads into that melody and is always in tune. See echo-melody-lead."
   },
   {
    "name": "Snare pick-up",
@@ -144,6 +144,10 @@
   {
    "name": "Brass swell",
    "change": "One envelope of 500 to 1000 ms attack opens a low-pass, the pre-filters of two distortions and the resonance of a peak filter. Slight bends down of less than a whole tone make it stranger."
+  },
+  {
+   "name": "Reversed impact",
+   "change": "Print the low-passed kick with its large room, reverse it and cut off the kick itself at the end. A short fade out that ends slightly before the first beat. A backwards kick heard right in front of the first kick makes that kick weaker."
   }
  ],
  "notes": [

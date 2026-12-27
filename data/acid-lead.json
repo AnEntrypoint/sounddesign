@@ -45,12 +45,12 @@
   },
   {
    "name": "Envelope decay",
-   "sweet": "120 to 350 ms",
+   "sweet": "about 340 ms for a singing line, 120 to 200 ms for a tight one",
    "range": "40 ms to 1 s",
    "below": "ticks",
    "above": "steps blend",
-   "moves": "at 145 BPM a sixteenth is 103 ms",
-   "basis": "estimate"
+   "moves": "at 145 BPM a sixteenth is 103 ms. 340 ms is taught, the short times are our estimate",
+   "basis": "once"
   },
   {
    "name": "Resonance swell",
@@ -63,12 +63,12 @@
   },
   {
    "name": "Slide time",
-   "sweet": "50 to 90 ms",
-   "range": "20 to 200 ms",
+   "sweet": "110 to 160 ms for a clear bend, 50 to 90 ms for tight sixteenths",
+   "range": "20 to 220 ms",
    "below": "reads as a new note",
    "above": "line smears",
-   "moves": "tempo and distance",
-   "basis": "estimate"
+   "moves": "tempo, distance, and how long the tied note lasts: a bend of more than 100 ms needs a tied note longer than a sixteenth. 110 and 160 ms are taught, the short times are our estimate",
+   "basis": "several"
   },
   {
    "name": "Imitated slide by a pitch curve",
@@ -94,8 +94,8 @@
    "range": "sixteenth to dotted quarter, up to 65 %",
    "below": "dry",
    "above": "covers the slides",
-   "moves": "time is taught, feedback is our estimate",
-   "basis": "once"
+   "moves": "time is taught in several lessons, also dotted 1/4 for a sparse bent line. The feedback is our estimate",
+   "basis": "several"
   },
   {
    "name": "Random steps on two peaks",
@@ -104,6 +104,24 @@
    "below": "flutter",
    "above": "too slow for a rhythm",
    "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut when a bass plays",
+   "sweet": "about 250 Hz",
+   "range": "150 to 350 Hz",
+   "below": "clouds bass and echoes",
+   "above": "thin",
+   "moves": "in front of echo and reverb. Check again at the end, since resonance and drive bring lows and mids back",
+   "basis": "several"
+  },
+  {
+   "name": "Second envelope for accents",
+   "sweet": "half the length of the first, 5 to 10 % on cutoff, 15 to 20 % on resonance, a little on drive",
+   "range": "a tenth to two thirds of the length",
+   "below": "no bite",
+   "above": "sharp, shouts",
+   "moves": "one control scales all its amounts at once",
    "basis": "once"
   }
  ],
@@ -190,6 +208,22 @@
   {
    "name": "Stepped cutoff",
    "change": "A low-pass with resonance far up and a step pattern on the cutoff, the depth set separately for two layers. The melody comes from the steps, not only from the notes. As single hits it is a bass line."
+  },
+  {
+   "name": "Goa acid with gates taken away",
+   "change": "The classic bass-line machine, 16 sixteenths all on at first. Mostly root, a few notes on every third step or so: in C minor for example G, two times D sharp, A sharp, G. Then random octaves, accents and slides. Only then switch single steps off while kick and bass play. The notes stay, the rhythm changes, and the line seems to evolve. Shorten the loop over the track, for example to six steps. Low cut at 150 to 250 Hz, a ping-pong echo with only one or two repeats. Plain settings are enough: accents and slides make the acid."
+  },
+  {
+   "name": "Two low filters, accent on one control",
+   "change": "One saw, plus a quieter square from the sub into the same filters. Filter one: low-pass 18 dB, very high resonance, drive up. Filter two behind it for the slow sweep, resonance about 25 %, some drive. Envelope one: decay about 340 ms, sustain 0, about 20 % on cutoff and 20 % on resonance. Envelope two, the accent: half as long with a curve of its own, 5 to 10 % on cutoff one, 10 % on cutoff two, 15 to 20 % on resonance, a little on the drive. Strength of the notes to cutoff about 20 %. Control one moves both cutoffs, each from its own start point. Control two scales all accent amounts. One voice, legato, about 160 ms glide. High shelf slightly up, then a soft clip. Low cut at 250 Hz or higher, a brick-wall limiter that only touches the loud part of the sweep, a dotted eighth echo with its lows cut, low mix, then reverb. The depth numbers are percent of one synth, so set them by ear. The type of filter two was not told: a low-pass of 12 dB is our choice."
+  },
+  {
+   "name": "Bendy band-pass line",
+   "change": "One saw, one voice. Band-pass 24 dB, resonance only about 5 %, drive about 25 %, cutoff low at rest, 300 to 600 Hz by our estimate, and moved by one control with fixed ends through the phrase. Legato, glide about 110 ms, chosen notes overlapped. Then a high-pass with a small bump at its corner, Q about half, straight into a rectifier type distortion at full drive and 70 % mix. Three small wideners: 25 % each of a unison effect and a stereo delay effect, 15 % chorus with unequal delay times. Multiband compression with its mix turned back until the top stops biting. Dotted quarter ping-pong echo, band-filtered, a plate at low mix. Low cut at 250 Hz. More resonance makes it chunkier and more acid. More unison voices make a wider layer."
+  },
+  {
+   "name": "Main lead with a peak at each end",
+   "change": "One saw or pulse, two octaves down. Two resonant filters: a low-pass of 24 dB with about 30 % resonance and a high-pass of 24 dB with about 50 %. The peak of the high-pass is the second voice. Level: sustain 0, decay 300 to 600 ms. A second envelope on the low-pass, strong, about 70 % of the depth, decay about two thirds of the level decay, sustain about 10 %. Then record a long sweep of the low-pass by hand and correct it afterwards. Tube drive about half, mix about half, compression with the output raised for a loud, overdriven tone, an old-style ensemble chorus at 40 % mix, a small reverb at 15 %, low cut at 250 Hz. Outside: widener at 115 to 120 %, echo, a second reverb at about 20 %. Get the grit inside the sound before you mix. The percents are taught, the decay times in ms are our estimate."
   }
  ],
  "notes": [
@@ -198,7 +232,13 @@
   "Two things in the notes make a line acid: velocities that differ and some notes that overlap. Without them the best filter sounds plain.",
   "A slide needs sustain. If the amp is a very short pluck the note is gone before the pitch arrives, so raise sustain and glide together.",
   "The fast velocity-driven envelope is the accent. Because it is separate, the slow decay can be turned live from tight to open and every hit keeps its front.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
+  "Count the hits in place of placing them by eye: one, two, change, one, two, three, change. Groups of three, now and then two or four, run across the bar.",
+  "An accent of the old machine is on or off. It is louder and has another decay. Between them is nothing.",
+  "Record the notes once with ALL gates on. You can take notes out later, but not put them back.",
+  "Echo with one or two repeats is width. Long feedback is atmosphere and covers the groove. Decide which one you want.",
+  "For a long sweep the character of the filter matters more than the oscillators. One saw is enough.",
+  "A limiter behind the resonance belongs to the sound: it holds the level while the filter opens."
  ],
  "related": [
   "distorted-resonant-lead",
@@ -208,7 +248,9 @@
   "resonance",
   "delay-throws",
   "filters-and-key-tracking",
-  "macros-and-playable-range"
+  "macros-and-playable-range",
+  "stereo-width",
+  "reverb-choices"
  ],
  "terms": [
   "303",
@@ -219,6 +261,8 @@
   "resonant low-pass",
   "two peaks",
   "bass-line machine",
-  "diode ladder"
+  "diode ladder",
+  "acid gate pattern",
+  "accent and slide"
  ]
 }

@@ -144,7 +144,8 @@
  "notes": [
   "If the synth has no quantiser for a control, record the bend as notes and quantise those.",
   "The order matters: control, quantiser, then glide. With the glide first the steps turn hard again.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
+  "The drawn relative of this lead is a stepped LFO whose rows are semitones, with a few steps turned into ramps. See goa-arp and lfo-shapes."
  ],
  "related": [
   "glide-lead",

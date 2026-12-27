@@ -153,7 +153,10 @@
   "Tool names in a description matter little. Look for what the part does: a phaser with a frozen rate is a fixed comb, an LFO in one-shot mode is an envelope, a delay of a few ms with feedback is a string.",
   "Rebuild first, then move it: other octave, other source, one new movement. A pure copy is an exercise.",
   "If a sound seems impossible, it may be two sounds in turn, or audio that was cut and reversed.",
-  "The same idea sounds similar and not equal in another synth. Models of analog parts answer less evenly than plain digital random. Take the difference and look for the strong point of the synth you have."
+  "The same idea sounds similar and not equal in another synth. Models of analog parts answer less evenly than plain digital random. Take the difference and look for the strong point of the synth you have.",
+  "Moving a patch to another synth: match the principle and not the dial. Filter slope, stereo spread of the unison, start phase and noise level differ most between synths and explain most of what you hear.",
+  "After long looping of a reference you can no longer judge how close you are. Rest, or ask someone else. A compressed stream also hides details.",
+  "Change glide time, wave or second filter at the end: the structure stays, the identity changes."
  ],
  "related": [
   "reference-listening",

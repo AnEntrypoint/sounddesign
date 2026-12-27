@@ -23,7 +23,7 @@
    "range": "12 to 24 dB per octave",
    "below": "buzz stays on top",
    "above": "thud, closes too fast",
-   "moves": "gentler slope wants shorter decay",
+   "moves": "gentler slope wants shorter decay. 12 dB is taught too, as the cleanest by ear",
    "basis": "once"
   },
   {
@@ -171,7 +171,7 @@
   },
   {
    "name": "Cutoff moved at the speed of the note",
-   "change": "A second, silent oscillator that follows the keys moves the cutoff at audio rate. At the note itself a rasp that stays in tune. At 4, 8 or 16 times the note, 8 was best once, a plain resonant filter gets a ringing, spoken quality. More resonance shows it better. Many effects can not do it, since their modulation is too slow. See croak-lead."
+   "change": "A second, silent oscillator that follows the keys moves the cutoff at audio rate. At the note itself a rasp that stays in tune. At 4, 8 or 16 times the note, 8 was best once, a plain resonant filter gets a ringing, spoken quality. More resonance shows it better. Many effects can not do it, since their modulation is too slow. See croak-lead. In an FM patch one of the modulators can do this job. A little is grit, a lot is clang, and only a high resonance makes it audible. Switch it off when the lead shall cut cleanly."
   },
   {
    "name": "Smallest voice",
@@ -187,7 +187,8 @@
   "A pad becomes a pluck by the filter envelope alone: attack 0, short decay, sustain 0.",
   "A sweep by hand or by a slow curve on any resonant filter is a riser. Cut its lows, add reverb.",
   "A filter whose cutoff goes up with velocity gives accents. Keep the range small when a slow sweep has to fit on top.",
-  "A key-tracked EQ after a bass is a way round. Lowering that harmonic in the wave gives the same result without delay or phase."
+  "A key-tracked EQ after a bass is a way round. Lowering that harmonic in the wave gives the same result without delay or phase.",
+  "A standard envelope falls. On a low-pass that is a pluck. On a high-pass it lets more and more body in, the opposite of a pluck. Turn it upside down or leave it off."
  ],
  "related": [
   "resonance",
@@ -196,7 +197,8 @@
   "bass-filter-envelope",
   "envelopes",
   "acid-lead",
-  "spectral-filtering"
+  "spectral-filtering",
+  "high-pass-pluck-lead"
  ],
  "terms": [
   "low-pass",

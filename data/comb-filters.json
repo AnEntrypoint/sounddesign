@@ -187,7 +187,8 @@
   "The wave of the source matters little when it is short. It only colours the front. Noise and an oscillator together are fine.",
   "The best place to modulate is in front of the comb: pitch, filter or frequency shift of the source changes the tone and can never be out of tune.",
   "A comb after a glitch chain pulls it into the key at about 30 % wet.",
-  "Saw-like and square-like resonators are just the two signs of the feedback. The saw one clicks more, the square one is hollow."
+  "Saw-like and square-like resonators are just the two signs of the feedback. The saw one clicks more, the square one is hollow.",
+  "An echo with sync off, very short, both sides linked and its feedback high but never at 100 % is a comb: any dry blip turns into metal percussion. See synth-percussion."
  ],
  "related": [
   "string-models",
@@ -197,7 +198,8 @@
   "comb-pad",
   "plucked-strings",
   "bowed-and-blown-tones",
-  "phaser-filters"
+  "phaser-filters",
+  "synth-percussion"
  ],
  "terms": [
   "resonator",

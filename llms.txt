@@ -39,11 +39,15 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Bass phase and click](bass/bass-phase-and-click.html): Where in its cycle the wave starts, how its harmonics line up, and how that makes the first milliseconds of a bass note firm, soft or uneven.
 - [Kick and bass fit](bass/kick-and-bass-fit.html): Making kick and bass share the low end so that both are loud and neither moves the other.
 - [Sub and harmonics of a bass](bass/bass-sub-and-harmonics.html): Building a bass from bands of harmonics instead of one wave: the first harmonic as sub, the second and third as body, everything above as character. Each band gets its own length, drive and width.
+- [Goa drone bass](bass/goa-bass.html): A sine sub that never stops and a soft saw at the sides, on straight sixteenths. The kick only pushes it down, so a drone rings between the hits.
+- [Moving techno sub](bass/techno-sub.html): A plain sine that plays its own rhythm across the kick and is shaped by a drawn ducking curve. In much techno it is the only bass, so kick and sub feel like one instrument.
 - [Square and saw bass](bass/square-saw-bass.html): A hollow, brassy bass from a square with some saw in it. It carries more midrange than a saw and speaks well in octave jumps.
+- [Progressive psytrance bass](bass/progressive-bass.html): A warm bass with few, longer notes: offbeats, short and long in turn, now and then a slide. The tune of the line matters more than the pluck.
 - [Acid bass](bass/acid-bass.html): A mono saw or square through a resonant low-pass that is opened by a short envelope on every note, with slides and accents. The filter plays as much of the tune as the notes.
 - [Dub bass](bass/dub-bass.html): A round, dark, played bass with soft starts, slides and holes. It leads the tune in dub, reggae and psydub.
 - [Synthwave bass](bass/synthwave-bass.html): A steady, slightly drifting analog-style bass that repeats eighths or sixteenths with an octave jump, warm in the low mids and clearly plucked.
 - [Growl bass](bass/growl-bass.html): A distorted low voice that opens and closes like a throat. The motion comes from harmonics that rise and fall in front of a clipper.
+- [Chopped bass](bass/chopped-bass.html): One bass line played by four or five different sounds, cut into short pieces so that each piece comes from another sound. The notes stay the same and the tone changes every half beat. The bass of glitch hop and related mid-tempo styles.
 - [Swampy psytech bass](bass/swampy-psytech-bass.html): A slow, wet bass that swells into each beat instead of plucking it. Sub, body and buzz fade in at different moments, so the note opens without a filter.
 - [FM bass](bass/fm-bass.html): A bass from two or three sine-like oscillators where one bends the phase of the other. It gives hard, woody, rubbery or metallic lows that a filter cannot make.
 - [Bendy bass](bass/bendy-bass.html): A bass whose notes fall, rise or swing in pitch. It serves as an answer to a steady bass, as a one-shot, or as a rubbery lead voice in the low register.
@@ -71,7 +75,9 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Frequency shift lead](leads/frequency-shift-lead.html): A plain wave made rough by a lower one, then moved by a frequency shifter and a pitch wobble whose speed changes by chance. Steady for most of the bar and wild at its end. A night-time and hitech sound.
 - [Phaser and gated leads](leads/phaser-gated-lead.html): A long note whose colour is swept without steps, by a modulator in hertz or by the notches of a phaser, and which is cut into rhythm by gates.
 - [Resonant pluck lead](leads/resonant-pluck-lead.html): A tiny click with random colour excites a tuned, ringing comb. The attack is always new and the tail is always in key.
+- [High-pass pluck lead](leads/high-pass-pluck-lead.html): Two low saws in a resonant high-pass whose cutoff is played by hand. The line goes from thin to full and not from dull to bright, so it stays present while it moves.
 - [Distorted resonant lead](leads/distorted-resonant-lead.html): A simple wave through a filter that rings by itself, driven hard into several distortions. Each filter position gives another scream.
+- [Pitch-kicked lead](leads/pitch-kick-lead.html): A plain saw stack whose pitch drops very fast at the start of each note, so that it hits like a drum. Distortion, partly mixed multiband compression and a high-pass make it hard and bright.
 - [Acid lead](leads/acid-lead.html): A sliding saw through a resonant filter whose peak is the real melody. Covers the classic low-pass line and a freer line with two wandering peaks.
 - [Glide lead](leads/glide-lead.html): A mono line that slides between long notes. It is made wide by two detuned stacks and long by a delay that is louder than usual.
 - [Quantised slide lead](leads/quantised-slide-lead.html): A held note bent freely by hand, with the bend snapped to a scale. A short glide smooths the steps, so it plays like a riffing soloist who never hits a wrong note.
@@ -79,6 +85,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Unison supersaw lead](leads/unison-supersaw-lead.html): Many slightly detuned saws on one note. Broad, warm and simple to hear, in a clean, a resonant high-pass and a distorted form.
 - [Gated chord lead](leads/gated-chord-lead.html): A held chord cut into a rhythm by a volume pattern. Harmony and pulse come from one part.
 - [Goa arpeggio](leads/goa-arp.html): A running sixteenth line on few scale notes with a slowly opening filter. Its loop length often does not fit the bar, so a short figure stays fresh.
+- [Dreamy echo melody](leads/echo-melody-lead.html): A few square-wave notes and a loud quarter-note echo that carries as much of the tune as the notes. A limiter behind the echo brings both to one level.
 - [Grid synth stabs](leads/grid-synth-stabs.html): A bar of short, different sounds that share one rhythm and one root note: plucks, chords, zaps and blips handing the line to each other. The typical middle layer of modern psytrance.
 - [Rave stab](leads/rave-stab.html): A short minor chord with a hard front and a thin shining tail, on the offbeat. Its room is built into the sound, so the front stays dry.
 - [Dark chord stab](leads/dark-chord-stab.html): One heavy, short chord hit with a long shadow. It opens a phrase or closes it, and the space after it is half of the sound.

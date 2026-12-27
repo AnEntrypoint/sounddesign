@@ -77,6 +77,15 @@
    "above": "hard notes ring into the next chord",
    "moves": "low notes need less feedback for the same length",
    "basis": "estimate"
+  },
+  {
+   "name": "Strength to a noise or grit layer",
+   "sweet": "about 40 % of its level",
+   "range": "20 to 80 %",
+   "below": "accents only louder",
+   "above": "soft notes lose their top",
+   "moves": "together with FM depth and cutoff",
+   "basis": "once"
   }
  ],
  "right": [
@@ -151,7 +160,9 @@
   "A roll of 24 repeats inside one note works with a strength curve that falls or rises along it, and reverb that fades in at the end.",
   "Our own bar for a finished sound: at strengths 40, 80 and 120 the tone differs, not only the level.",
   "An unbroken line of sixteenths grooves as long as the strengths differ and change the tone, not only the level.",
-  "Strength as tail length: weak notes are ticks, strong ones ring. Set all low first, then lift a few and mute some steps."
+  "Strength as tail length: weak notes are ticks, strong ones ring. Set all low first, then lift a few and mute some steps.",
+  "Strength sent to FM depth instead of level or cutoff: every note gets another tone, which the ear does not expect.",
+  "Strength on decay, cutoff and resonance together: soft hits are short and closed, hard ones long and open. The whole groove is then shaped in one row of numbers."
  ],
  "related": [
   "envelopes",

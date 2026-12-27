@@ -27,12 +27,12 @@
   },
   {
    "name": "Gap",
-   "sweet": "1/8 to 1 beat",
+   "sweet": "1/8 to 1 beat in fast styles, a few beats to one bar in techno",
    "range": "0 to 1 bar",
    "below": "blurred",
    "above": "fault",
-   "moves": "",
-   "basis": "estimate"
+   "moves": "slower and barer music carries more silence. The long one is taught, the short one is our estimate",
+   "basis": "once"
   },
   {
    "name": "Elements in bar 1",
@@ -163,7 +163,10 @@
  "notes": [
   "A drop needs an identity: one thing nobody forgets. Two such things weaken each other.",
   "The best place to save level is the bar before.",
-  "Test it at low volume. If the drop only works loud, the arrangement is not doing its part."
+  "Test it at low volume. If the drop only works loud, the arrangement is not doing its part.",
+  "Let single notes or vowels of the coming hook appear sparsely in the section before. The drop then answers a voice the ear already knows.",
+  "Put all energy into the main drop first. Then copy its bass and drums to the left and take parts away for the section before.",
+  "Stretch the build one or two bars beyond the expected end, with a fragment of the bass in it."
  ],
  "related": [
   "tension-and-release",

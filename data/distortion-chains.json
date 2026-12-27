@@ -98,6 +98,15 @@
    "above": "cannot be judged",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Mix of a stage at full drive",
+   "sweet": "about 70 %",
+   "range": "40 to 85 %",
+   "below": "the dirt is only a layer",
+   "above": "the core of the tone is gone",
+   "moves": "a rectifier or hard clip at 100 % drive. A clean share keeps the note",
+   "basis": "once"
   }
  ],
  "right": [
@@ -186,6 +195,10 @@
   {
    "name": "Dirt by bands",
    "change": "Split into three bands, another distortion on each, the lowest one clean, echo and reverb behind it. Borders at about 150 Hz and 1.5 to 2.5 kHz. For acid leads. The borders are our estimate."
+  },
+  {
+   "name": "Speaker behind the drive",
+   "change": "Raw overdrive fizzes and sounds messy. A cabinet simulation behind it filters it into place. Use one cabinet and one room for all voices of the part, not one each. After each drive stage turn the output down, so that you hear tone and not loudness."
   }
  ],
  "notes": [
@@ -195,7 +208,13 @@
   "Orders that worked for whole sounds. Bending resonant lead: soft clip, phaser, dotted ping-pong echo, reverb. Techno lead: hard clip nearly at full, chorus with frozen rate and without lows, a second shaper for grit, low cut, much of a very large reverb on a send. Acid: ensemble, distortion with phaser and EQ, dotted echo. Stepped FM line: comb, distortion, high-pass against boxiness, then a band-pass stepped note by note. Bowed resonator: low-pass, distortion, shimmer, echo, reverb.",
   "For guitar-like leads the last touch is a compressor that pulls the attack forward against the tails.",
   "Distortion in front of the level stage keeps the dirt equal on each note and the pauses clean. Behind it a fading note gets cleaner. For voice-like leads the first was preferred.",
-  "A little reverb or chorus in front of a distortion makes it thicker and stranger. Low mix, and a high-pass behind it, since the low mud is driven too."
+  "A little reverb or chorus in front of a distortion makes it thicker and stranger. Low mix, and a high-pass behind it, since the low mud is driven too.",
+  "High-pass in front of the drive, low-pass behind it: less low end hits the drive, so it bites, and one control behind it opens the build. Put both on macros and move them slowly over a whole section.",
+  "A reverb in front of a distortion turns a plain saw into a dirty atmosphere. In the track lower its mix, and use a second clean one last for real space.",
+  "Drive in front of a filter adds overtones the filter can shape. Drive behind it reacts to what the filter lets through, so it gets louder and quieter with the sweep.",
+  "Distortion refills what an EQ took out. EQ in front feeds it well, and a second one behind is needed again.",
+  "A gentle tube stage on one rough low-mid band can make it simpler and smoother, while other bands get other dirt.",
+  "A small bump at the corner of the low cut in front of the drive, Q about half, gives the drive more bite. For plain cleaning keep that Q low, or it lifts the very band you want to lower."
  ],
  "related": [
   "waveshaping-and-folding",

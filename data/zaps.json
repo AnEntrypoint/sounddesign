@@ -185,6 +185,14 @@
   {
    "name": "Womp",
    "change": "Low register, two octaves of pitch sweep only at the start, a slower filter of its own, and a reverb that waits about 100 ms, the length of the attack."
+  },
+  {
+   "name": "Alien noises played by hand",
+   "change": "One saw, sub oscillator at zero, one long held note. Resonant low-pass, its envelope off. An LFO on the cutoff, first a sine, then sample and hold. Behind it a dark analog-type echo, then reverb. Put six to eight values on controls and play them together: cutoff, resonance, modulation depth, LFO rate, echo feedback, echo TIME. Turning the time bends the pitch of the repeats. Random filter steps feed the echo, and the echo is then bent: that is the sound. Free rate gives chatter, a clock at 1/8 gives a rhythm. Try both in one take while kick and bass run. Record long and keep the best moments, mistakes too. Start: cutoff 300 Hz to 3 kHz, resonance 60 to 85 %, feedback 50 to 90 %, times 30 to 400 ms, all by our estimate."
+  },
+  {
+   "name": "Filter alone, no oscillator",
+   "change": "All oscillators off, resonance up until the filter rings by itself, an envelope on the cutoff: 24 to 60 semitones down in 60 to 200 ms. A very clean zap with no beating and no rest of a saw under it. With a saw running below you hear its body and wobble as well. The same with the cutoff low is a kick, see kick-synthesis. The numbers are our estimate."
   }
  ],
  "notes": [
@@ -202,7 +210,8 @@
   "pitch-envelopes",
   "delay-throws",
   "psytrance-grid",
-  "frequency-shift-lead"
+  "frequency-shift-lead",
+  "live-performance"
  ],
  "terms": [
   "laser",
@@ -216,6 +225,8 @@
   "drip",
   "chirp",
   "womp",
-  "pitch dive"
+  "pitch dive",
+  "alien noise",
+  "echo time bend"
  ]
 }

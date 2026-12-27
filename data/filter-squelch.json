@@ -107,6 +107,15 @@
    "above": "a carpet",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "about 250 Hz",
+   "range": "150 to 400 Hz",
+   "below": "the falling sweep fills kick and bass",
+   "above": "thin",
+   "moves": "the downward sweep makes much low end",
+   "basis": "once"
   }
  ],
  "right": [
@@ -187,6 +196,14 @@
   {
    "name": "Locked to the accents of the bass",
    "change": "One saw, high-pass with raised resonance, which takes the body out. Pitch from high down to the note, 24 to 48 semitones in 80 to 250 ms, one way, with a bent curve and 5 to 15 ms of attack for a small whoa at the front. An envelope on the cutoff too, up or down. A one-bar LFO on the depth. Rhythm: copy the bass clip, delete the root notes, put the rest on one pitch. Short, quiet ghost notes between, strength to cutoff or level. Then mute, not delete, what crowds the groove. Low cut before any other work on it. The numbers are our estimate."
+  },
+  {
+   "name": "One source for pitch and filter",
+   "change": "A saw through a band-pass, resonance 40 to 70 %. One one-shot curve, a percussive pluck of 100 to 300 ms, goes to the cutoff AND to the coarse pitch at full depth: both travel the SAME way, and that is the plainest squelch. Against each other, as in the steps, it turns inside out instead. Then rate reduction with its mix far down, 15 to 30 %, a compressor that brings the grit out, and the echo last: in front of the compressor its tails are pulled up and squashed. One voice in a busy section, 3 to 5 voices only where little else plays. Low cut at 250 Hz. Let the curve run round for a repeating motion. The numbers except the low cut are our estimate."
+  },
+  {
+   "name": "Stepped sequence from one long note",
+   "change": "The same patch, one voice, echo, drive and compression off while you build. The curve becomes a row of flat steps on a grid of 8 for each turn, 16 where you want double hits, restarted by the note. Pitch and filter jump together at each step: the shape is the melody and one long note plays it. Turn the cutoff by hand while it loops. When something works rebuild that move with a second, slow LFO of 2 to 8 bars. Save each variation as its own sound."
   }
  ],
  "notes": [
@@ -195,7 +212,8 @@
   "In organic and tribal styles the hits may sit slightly off the grid. Lock only the last one before a change.",
   "Pitch moves by octaves are always safe. Free pitch is a spice.",
   "Turn delay and reverb off while rendering. Tails cut at the edit are the usual flaw.",
-  "Where it falls counts as much as how it sounds. On the same places as the jumps of the bass a few squelches make a strong groove."
+  "Where it falls counts as much as how it sounds. On the same places as the jumps of the bass a few squelches make a strong groove.",
+  "A free slow LFO on pitch and, turned round, on the cutoff, cut by a gate in tempo, gives a night-time relative. See phaser-gated-lead."
  ],
  "related": [
   "rubber-squelch",
@@ -205,7 +223,8 @@
   "acid-lead",
   "resonance",
   "zaps",
-  "crushed-formant-squelch"
+  "crushed-formant-squelch",
+  "lfo-shapes"
  ],
  "terms": [
   "squelch",

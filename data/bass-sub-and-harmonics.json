@@ -144,6 +144,11 @@
    "hear": "One harmonic sticks out on some notes only",
    "cause": "A fixed EQ",
    "fix": "Edit the harmonic in the wave, then every note has the same balance"
+  },
+  {
+   "hear": "The cancelled fundamental is still there",
+   "cause": "Level steps of whole percent or a bent level control do not hit the null, or voices, spread or free phase are on",
+   "fix": "Good enough when it is no longer heard. For a clean cut delete harmonic 1 in the wave itself"
   }
  ],
  "variants": [
@@ -178,6 +183,18 @@
   {
    "name": "Four layers locked in their bands",
    "change": "Sub: sine two octaves down, very steep low-pass at 50 to 60 Hz, a little attack, release about 160 ms. Low mids: wide detuned saws into distortion, a resonant low-pass moved by an envelope, then fixed at 140 to 230 Hz. High mids: more saw voices with less detune, hard distortion, level down, high-pass at 800 to 900 Hz with some resonance, low-pass on the same envelope. Click: the highs of a kick sample at fixed pitch. Middle layers with 13 ms attack. One envelope and one bar-long falling ramp, not restarted by notes, move all filters, so four layers read as one instrument. For minimal and Brazilian types."
+  },
+  {
+   "name": "Wrecked top, clean sub",
+   "change": "A saw whose first harmonic is set to zero in an additive editor, start phase fixed. It goes through distortion, reverb and compression, and LAST through a low-pass with a decaying envelope, so the grit is there and the pluck stays clear. A sine at the fundamental goes straight to the output past all of this. You can treat the upper part as badly as you like, since the low tone is never touched. For psytrance with an odd, large bass sound. Decay as for a rolling bass, 70 to 100 ms by our estimate."
+  },
+  {
+   "name": "Fundamental on another pitch",
+   "change": "Remove the first harmonic of the saw, then add your own sine, one voice, mono, and move it by some semitones away from the pitch of the harmonics above: try 3, 5, 7 and 12 down or up. The ear follows the harmonics and feels a weight it can not name. Low-pass on both, one cutoff slightly higher. Level of the sine: sustain about 40 % and a longer decay, so the odd low tone comes mostly with the pluck. Then raise the sustain a little if it is lost. The shift is taught without a number, so these steps are ours. Cut the kick exactly where the new low tone stands, or leave a gap there in its level curve."
+  },
+  {
+   "name": "Take the fundamental out by a turned sine",
+   "change": "A sine of the same pitch, level and start phase, polarity turned, cancels the first harmonic of a saw. Needs one voice each, no spread, fixed phases, and an exact level. It is the way for synths that can not edit harmonics, and it works live on any wave."
   }
  ],
  "notes": [
@@ -189,7 +206,10 @@
   "If the separate sub is silent, the note lies above its low-pass: transpose the sine down.",
   "Put a level control between a hard driven stage and the next filter. You keep the tone of the drive without overloading what follows.",
   "A click layer must not follow the keys. Transposed clicks sound wrong on most notes.",
-  "A crossover or all-pass smear low in the bass, for example a split at 134 Hz, can add a metallic buzz. Nice in small amounts, but it fills the mids, so cut there afterwards."
+  "A crossover or all-pass smear low in the bass, for example a split at 134 Hz, can add a metallic buzz. Nice in small amounts, but it fills the mids, so cut there afterwards.",
+  "For a droning style: sine sub in the centre that never closes, and two saw voices with 3 to 6 cents of detune at the sides, filtered by themselves. Fat without beating against the sub. See goa-bass.",
+  "A drop in level when you add a sub is the sign of cancellation. Fix both phases first.",
+  "If the sine shall be moved in semitones use a full oscillator for it. Many sub sections only offer octaves."
  ],
  "related": [
   "bass-processing",
@@ -197,7 +217,8 @@
   "kick-and-bass-fit",
   "swampy-psytech-bass",
   "stereo-width",
-  "saturation-and-clipping"
+  "saturation-and-clipping",
+  "goa-bass"
  ],
  "terms": [
   "sub bass",

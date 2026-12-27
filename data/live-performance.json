@@ -163,14 +163,17 @@
   },
   {
    "name": "Fishing",
-   "change": "Several long passes, one change at a time, then the best cuts are stretched over several roles."
+   "change": "Several long passes, one change at a time, then the best cuts are stretched over several roles. Make echo time and echo feedback part of the controls you play, not only the synth. Learn what each control does, then also try some blind."
   }
  ],
  "notes": [
   "Clock all random sources from the same sixteenth. Then nothing wild can fall out of time.",
   "In our own instrument a tape stop bends everything down four octaves within one beat and fades. It works at any moment because it ends in silence.",
   "Loops and hands should have separate levels, so a solo can be raised without the backing.",
-  "Hand over dry and wet versions when someone else arranges."
+  "Hand over dry and wet versions when someone else arranges.",
+  "Pieces found in a jam: arrange them to a loop, group them and give the group one rough EQ. Too much cleaning takes the raw nature away.",
+  "A cutoff recorded by hand over a phrase is more varied than an LFO. Write, play, move, switch writing off, listen. Repair single mistakes afterwards.",
+  "One sampler with kick, bass and percussion as parts on their own channels takes less computing power than many plug-ins, and the effects can sit in it too."
  ],
  "related": [
   "macros-and-playable-range",

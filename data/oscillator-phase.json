@@ -86,6 +86,15 @@
    "above": "thin, hollow low end",
    "moves": "",
    "basis": "once"
+  },
+  {
+   "name": "Start of a sine kick",
+   "sweet": "at the crest or trough, 90 or 270 degrees, for punch",
+   "range": "0 to 90 degrees",
+   "below": "soft front at 0",
+   "above": "a click at 90",
+   "moves": "fixed for every hit, never random",
+   "basis": "once"
   }
  ],
  "right": [
@@ -156,7 +165,8 @@
   "Changing the phase of a bass is clearly heard in its attack. Changing the last part of the kick's pitch curve is hardly heard. That is why the kick gives way.",
   "With locked phase a sub that takes over from a short kick looks and sounds like one endless sine.",
   "Switching harmonics off inside an additive wave leaves the others in place. A steep EQ turns their phase.",
-  "To hear faults in the lows, put a distortion on the group for a moment. It makes beating and gaps audible."
+  "To hear faults in the lows, put a distortion on the group for a moment. It makes beating and gaps audible.",
+  "Two oscillators at one pitch can cancel on purpose: a sine with turned polarity removes the first harmonic of a saw. See bass-sub-and-harmonics. Stereo spread, unison or free phase destroy the effect."
  ],
  "related": [
   "bass-phase-and-click",

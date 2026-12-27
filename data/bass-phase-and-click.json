@@ -168,6 +168,10 @@
   {
    "name": "Body start",
    "change": "Start the saw half a cycle after its jump. The note begins softer and rounder and the first jump comes one half cycle later. For kicks that bring much click of their own."
+  },
+  {
+   "name": "Click from a kick sample",
+   "change": "The front of a kick, one-shot, restarted by each note, 5 to 20 ms, through the same filter as the saw and well below it. It belongs to the bass and does not lie on top. The ms are our estimate. See rolling-psytrance-bass."
   }
  ],
  "notes": [

@@ -177,6 +177,10 @@
   {
    "name": "Singing reese",
    "change": "Four saw voices, slight detune, sine an octave lower, slow vibrato from key pressure after a bend up of an octave. See reese-and-wobble."
+  },
+  {
+   "name": "Pumping two-voice saw",
+   "change": "One saw an octave down with only TWO unison voices, 8 to 20 cents apart, until it widens and beats a little but does not read as a chord. A slow LFO moves the detune inside the bar. High-pass at 120 to 300 Hz IN FRONT of the effects: it bites. Then a reverb that belongs to the tone, 20 to 40 % mix, then distortion, then a compressor pressed hard, 10 dB and more. A drawn duck curve once per beat moves the OUTPUT gain of that compressor, so tail and room come up in the gaps: much more pump than ducking alone. Low-pass last, opened over a whole section. A noise layer goes round the distortion and is ducked by the same curve. Let the control of the low-pass also lower the pitch of the noise, which darkens it. A second, clean reverb on the channel. Long notes are a pad. Short ones with one odd high note and a trace of glide are a riff. The cents, Hz and dB are our estimate."
   }
  ],
  "notes": [
@@ -202,6 +206,8 @@
   "detune lead",
   "harmonic series",
   "hard clip",
-  "mod wheel"
+  "mod wheel",
+  "pumping saw",
+  "detuned techno lead"
  ]
 }

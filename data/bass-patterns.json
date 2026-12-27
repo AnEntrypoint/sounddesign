@@ -164,6 +164,14 @@
   {
    "name": "Phrase from blocks",
    "change": "Make several one-bar clips: most of them the flat root, some with a scale note or a small figure up or down. Put one changed bar between flat ones and join them to a phrase of 4 or 8 bars. Make about four phrases and keep the best. Flat bars stay the majority, or the line runs wild."
+  },
+  {
+   "name": "Several basses in turn",
+   "change": "Two to four different patches on their own tracks, notes never together, one shared ducking. Heard as one lively bass. See progressive-bass."
+  },
+  {
+   "name": "Shorter loop in each drop",
+   "change": "From the main line loop only the first two kicks after one drop and an even shorter piece in the next. More drive without a new note."
   }
  ],
  "notes": [
@@ -179,7 +187,8 @@
   "dub-bass",
   "square-saw-bass",
   "psytrance-grid",
-  "variation-over-bars"
+  "variation-over-bars",
+  "progressive-bass"
  ],
  "terms": [
   "offbeat bass",

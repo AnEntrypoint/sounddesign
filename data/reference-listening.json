@@ -138,12 +138,18 @@
   {
    "name": "Compare drums on a scope",
    "change": "Outline and timing of a kick you trust beside your own."
+  },
+  {
+   "name": "Every second kick is the reference",
+   "change": "Put a trusted kick on every second beat and yours on the others, both in one group with a scope and a spectrum. Nothing has to be printed, and front, body and tail can be compared at a glance. After minutes of one thud the ear loses its judgement, and the reference gives it back. They need not become equal."
   }
  ],
  "notes": [
   "Name the job of a sound in the reference before you copy it. Many famous sounds are simple and shine by their place.",
   "From our own work: each new sound had to answer in which records of its style it carries the groove and what it does there. What belonged only to a machine or a decade was dropped.",
-  "A style's typical sound often comes from the limits of its tools. Taking the same limit leads there faster than taking its presets."
+  "A style's typical sound often comes from the limits of its tools. Taking the same limit leads there faster than taking its presets.",
+  "A new style: study one element at a time in several tracks, for example only how the bass moves. Failed first tries mostly carry habits of another style.",
+  "Compare the lowest peak of a reference bass with the harmonics above it. If they do not belong to one pitch, the low tone was replaced or layered. A presence that you feel and can not name often comes from there."
  ],
  "related": [
   "recreating-a-sound",

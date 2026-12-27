@@ -1,0 +1,187 @@
+{
+ "slug": "progressive-bass",
+ "title": "Progressive psytrance bass",
+ "section": "bass",
+ "summary": "A warm bass with few, longer notes: offbeats, short and long in turn, now and then a slide. The tune of the line matters more than the pluck.",
+ "choose": "Choose it for progressive psytrance at about 132 to 140 BPM and for calm, deep parts. For full-on take the rolling-psytrance-bass with short equal notes. For a bass that swells into the beat take the swampy-psytech-bass.",
+ "why": "Long notes need a tail that stays loud, so the filter may not close below the fundamental. With few notes the ear follows their pitch and length, and a slide becomes an event. A gentle 12 dB filter keeps the tail warm.",
+ "steps": [
+  "Write the line first with any plain sound: offbeats, or a note on every other step with each second one much longer.",
+  "One oscillator, one voice, start phase fixed at 0. A saw for grip. For warmth a square, not the ideal digital one but a softer, uneven one taken from an analog-type table.",
+  "Low-pass of 12 dB, ladder type, resonance 0 to 5 %.",
+  "Saw: two envelopes on the cutoff, a narrow one of 15 to 40 ms for the pluck and a wide one of 150 to 400 ms for the body. Lowest cutoff just above the root, 99 Hz was used.",
+  "Square: one filter envelope with about 1 s of decay and a small amount, so it is long and wide. Level sustained.",
+  "Legato on, glide 130 ms. Overlap only the notes that shall slide.",
+  "Soft clip hard but only partly mixed: about 80 % drive, 40 % wet.",
+  "Duck from the kick in quarters. It must be on, also for the droning versions.",
+  "EQ: a low cut near 20 Hz, perhaps one small dip."
+ ],
+ "settings": [
+  {
+   "name": "Filter slope",
+   "sweet": "12 dB per octave",
+   "range": "12 to 18 dB",
+   "below": "buzz stays",
+   "above": "closes too fast for long notes",
+   "moves": "a rolling bass takes 18 dB",
+   "basis": "several"
+  },
+  {
+   "name": "Resonance",
+   "sweet": "0 to 5 %",
+   "range": "0 to 15 %",
+   "below": "no fault, plain and warm",
+   "above": "bounces in the tail",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Lowest cutoff on long notes",
+   "sweet": "just above the root, about 99 Hz",
+   "range": "the root to one octave above it",
+   "below": "the tail goes silent",
+   "above": "buzzing tail",
+   "moves": "short full-on notes may close further",
+   "basis": "once"
+  },
+  {
+   "name": "Decay of the filter, square",
+   "sweet": "about 1 s, small amount",
+   "range": "300 ms to 2 s",
+   "below": "plucky",
+   "above": "static",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Glide between overlapped notes",
+   "sweet": "130 ms",
+   "range": "60 to 200 ms",
+   "below": "no slide heard",
+   "above": "notes never reach their pitch",
+   "moves": "tempo and distance. The ends are our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "Glide of an octave at the end of a bar",
+   "sweet": "380 ms",
+   "range": "200 to 500 ms",
+   "below": "a jump",
+   "above": "reaches the next bar",
+   "moves": "use it seldom",
+   "basis": "once"
+  },
+  {
+   "name": "Soft clip",
+   "sweet": "80 % drive, 40 % wet",
+   "range": "30 to 90 % drive, 20 to 60 % wet",
+   "below": "plain",
+   "above": "the low end flattens",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Key tracking of the cutoff, square",
+   "sweet": "slightly negative, -10 to -25 %",
+   "range": "-40 to 0 %",
+   "below": "high notes too dull",
+   "above": "high notes bring extra highs",
+   "moves": "slightly negative is taught, the numbers are our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "20 Hz",
+   "range": "none to 25 Hz",
+   "below": "rumble",
+   "above": "takes the root",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You can hum the line after two rounds.",
+  "The tail of each long note is still heard when the next kick comes.",
+  "A slide has no second attack in it."
+ ],
+ "faults": [
+  {
+   "hear": "Long notes fade to nothing",
+   "cause": "cutoff falls under the fundamental",
+   "fix": "Raise the floor to just above the root"
+  },
+  {
+   "hear": "The slide starts with a second pluck",
+   "cause": "legato is off, so the overlap starts the envelopes again",
+   "fix": "Legato on"
+  },
+  {
+   "hear": "Every note slides",
+   "cause": "glide is always on or all notes overlap",
+   "fix": "Glide only on legato, gaps before the others"
+  },
+  {
+   "hear": "Edgy, as if distorted",
+   "cause": "an ideal digital square",
+   "fix": "Take a softer square. Compare both through the same filter"
+  },
+  {
+   "hear": "High notes stick out",
+   "cause": "harmonics rise with the pitch",
+   "fix": "Let the cutoff fall slightly as notes rise"
+  },
+  {
+   "hear": "Weak although the sound is good",
+   "cause": "the melody is weak",
+   "fix": "Go back to the notes. No filter saves them"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Short and long saw",
+   "change": "Saw version, a note on every other step, each second one much longer. The tail of the long ones is the groove."
+  },
+  {
+   "name": "Offbeat with an octave slide",
+   "change": "Offbeats, one voice, legato, glide 380 ms. The last note of each bar overlaps one an octave higher and sweeps up to it. The envelopes run on, so the slide has no new pluck."
+  },
+  {
+   "name": "Strummed",
+   "change": "Same patch, six notes of 1/32 in a row like a plucked run on a bass guitar, once per phrase. Ducking on."
+  },
+  {
+   "name": "Droning",
+   "change": "An open, plain saw and one long note. The ducking curve alone makes the rhythm."
+  },
+  {
+   "name": "Several basses as one",
+   "change": "Each of the patches above on its own track, notes in turn, never together, all with the same ducking. Heard as one lively synth, and easier to control than one automated patch."
+  },
+  {
+   "name": "Gliding warm square",
+   "change": "The square version with some overlaps placed on purpose. The notes decide which ones slide."
+  }
+ ],
+ "notes": [
+  "Order of importance for a square: melody, glide, ducking. The sound itself is simple. Finish the line before you touch the EQ.",
+  "A square has only odd harmonics and is less harsh than a saw, so a cut near 20 Hz is often all the EQ. It suits a deep, calm style and not hard full-on.",
+  "Variations out of one line: after the first drop loop only the first two kicks of it, in the next drop an even shorter piece. That drives more. Keep three or four such versions.",
+  "High drive with 40 % mix warms without losing the clean low end."
+ ],
+ "related": [
+  "square-saw-bass",
+  "rolling-psytrance-bass",
+  "bass-patterns",
+  "glide-and-legato",
+  "bass-filter-envelope",
+  "sidechain-and-pumping",
+  "echo-melody-lead"
+ ],
+ "terms": [
+  "progressive bass",
+  "offbeat bass",
+  "sliding bass",
+  "warm square bass",
+  "legato bass"
+ ]
+}

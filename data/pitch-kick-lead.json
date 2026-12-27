@@ -1,0 +1,155 @@
+{
+ "slug": "pitch-kick-lead",
+ "title": "Pitch-kicked lead",
+ "section": "leads",
+ "summary": "A plain saw stack whose pitch drops very fast at the start of each note, so that it hits like a drum. Distortion, partly mixed multiband compression and a high-pass make it hard and bright.",
+ "choose": "Choose it for full-on and old-school rave lines of two or three notes that shall strike between the kicks. If the lead must sing or slide, take the glide-lead: the drop at each start hides a slide. For a thin moving line take the high-pass-pluck-lead.",
+ "why": "A fast fall in pitch is what makes a drum sound struck. On a saw it moves all harmonics at once, and the distortion turns this into a short burst of noise-like tone. The ear takes it as force and not as a melody, as long as it is over after about a tenth of a second.",
+ "steps": [
+  "One saw, 6 unison voices, low detune, 5 to 12 cents.",
+  "Pitch envelope: attack 0, decay about 115 ms with a curve bent inward, sustain 0, one way only, so that it lands exactly on the note. Depth 7 to 24 semitones.",
+  "First filter in front of the distortion, for the tone: low-pass or band-pass at 800 Hz to 3 kHz.",
+  "Diode-type distortion with its own filter in front, 12 to 24 dB.",
+  "Second filter behind it: 24 dB high-pass with a little drive. An envelope with REVERSED amount lets its cutoff rise while the note runs, from about 150 to 500 Hz.",
+  "Multiband compression at 20 to 40 % mix.",
+  "Level: attack 0, decay 120 to 250 ms, sustain 0 to 30 %.",
+  "Echo, reverb and widener on the channel and not in the patch.",
+  "Write two or three scale notes, up, down, down, up, between the kicks. Three equal runs, the fourth changed.",
+  "Bring it in and out with one more filter on the channel."
+ ],
+ "settings": [
+  {
+   "name": "Decay of the pitch drop",
+   "sweet": "100 to 115 ms",
+   "range": "30 to 180 ms",
+   "below": "a click",
+   "above": "a laser on each note",
+   "moves": "shorter at fast notes",
+   "basis": "once"
+  },
+  {
+   "name": "Depth of the pitch drop",
+   "sweet": "7 to 24 semitones",
+   "range": "3 to 48 semitones",
+   "below": "only fatter",
+   "above": "zap",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Voices and detune",
+   "sweet": "6 voices, 5 to 12 cents",
+   "range": "1 to 8 voices, 0 to 20 cents",
+   "below": "narrow",
+   "above": "blunt front",
+   "moves": "6 and low detune are taught, the cents are our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "High-pass behind the drive",
+   "sweet": "24 dB, 150 to 500 Hz",
+   "range": "18 to 36 dB, 100 Hz to 1 kHz",
+   "below": "meets the bass",
+   "above": "thin",
+   "moves": "the slope is taught, the Hz are our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "Drive",
+   "sweet": "12 to 24 dB",
+   "range": "6 to 36 dB",
+   "below": "a dance stack",
+   "above": "noise",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Multiband compression mix",
+   "sweet": "20 to 40 %",
+   "range": "0 to 70 %",
+   "below": "uneven",
+   "above": "flat, hissing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Different notes",
+   "sweet": "2 to 3",
+   "range": "1 to 5",
+   "below": "needs rhythm alone",
+   "above": "loses its hammer",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Repeats before a change",
+   "sweet": "3, the fourth is different",
+   "range": "1 to 7",
+   "below": "no hook",
+   "above": "tiring",
+   "moves": "",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "Without drums the line still has a beat in it.",
+  "A tuner shows the written note after the first tenth of a second.",
+  "Muted effects leave a sound that is already finished."
+ ],
+ "faults": [
+  {
+   "hear": "Every note is out of tune at the end",
+   "cause": "the envelope works both ways or its sustain is not 0",
+   "fix": "One way, sustain 0"
+  },
+  {
+   "hear": "A zap on each note",
+   "cause": "too deep or too long",
+   "fix": "12 semitones, 80 ms"
+  },
+  {
+   "hear": "Dark and sour",
+   "cause": "filter only in front of the drive",
+   "fix": "Add the one behind it, see the notes"
+  },
+  {
+   "hear": "Character gone when you automate",
+   "cause": "the fast envelopes themselves were moved",
+   "fix": "Leave them alone, sweep a separate filter on the channel"
+  },
+  {
+   "hear": "No front in the mix",
+   "cause": "reverb inside the patch or too many voices",
+   "fix": "Space on the channel, 3 to 5 voices"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Any other synth sound",
+   "change": "100 to 115 ms of one-way pitch drop fattens nearly every pluck, FM included. Start at 12 semitones and take back until you do not hear a sweep."
+  },
+  {
+   "name": "Stab",
+   "change": "One note, decay 80 to 120 ms, more room. Set it on the offbeat."
+  }
+ ],
+ "notes": [
+  "A filter in front of the distortion gives an acid, night-time character, since the drive reacts to the sweep. Behind it the tone is brighter and more full-on. With both you have two different sweeps.",
+  "The source is ordinary. The balance between distortion, compression and filter makes the sound, so spend your time there.",
+  "Arrangement: the fast shaping in the patch stays fixed. The extra filter brings the lead in, opens it in the intro, closes it again, and so on up to the break."
+ ],
+ "related": [
+  "pitch-envelopes",
+  "distortion-chains",
+  "high-pass-pluck-lead",
+  "distorted-resonant-lead",
+  "unison-supersaw-lead",
+  "variation-over-bars"
+ ],
+ "terms": [
+  "punchy lead",
+  "pitch drop lead",
+  "full-on lead",
+  "drum-like lead"
+ ]
+}

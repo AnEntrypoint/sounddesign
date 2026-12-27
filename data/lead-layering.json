@@ -135,6 +135,11 @@
    "hear": "Flam",
    "cause": "Different attack or latency",
    "fix": "Shift the audio, not the notes"
+  },
+  {
+   "hear": "The lead drowns when the arrangement gets full",
+   "cause": "its start is smeared, or plucks hit at the same time",
+   "fix": "Move the plucks, less effect, or a noise tick, see the variants"
   }
  ],
  "variants": [
@@ -173,13 +178,27 @@
   {
    "name": "Saw for the note, FM for the grind",
    "change": "Two full patches on the same notes. One: a plain saw into a hard clip. Two: one oscillator modulating another, index 2 to 5, some feedback, into a sine folder. Each has a high-pass of 150 to 300 Hz in front of its shaper and its own distortion of another type. Then one common chain of echo and reverb. Turn the levels down, since the sum clips. For long passages move a high-pass on the channel instead of a low-pass: the lead thins and fills again but stays bright. The numbers are our estimate."
+  },
+  {
+   "name": "Noise tick for a drowned lead",
+   "change": "A synth that plays only slightly coloured noise with the notes of the lead: level from zero, attack 0 to 2 ms, decay 10 to 40 ms, sustain 0. EQ most lows out, 1 kHz and up. Into one group with the dry and the wet print of the lead, then a valve-type compressor with 3 to 6 dB of work, so that tick and lead become one attack. Turn it up until you hear it, then back a little. Zero attack is a sharp click, a tiny rise is softer. The numbers are our estimate. A last resort: on a lead that is already plucky it only makes peaks. Mute it in the emptier parts."
+  },
+  {
+   "name": "Sparkle by arpeggio",
+   "change": "A saw arpeggio lies quietly on top of a held sound: one or two octaves up, sixteenths, 12 to 18 dB under it by our estimate. It gives the still sound a fine moving texture."
   }
  ],
  "notes": [
   "When many parts share a section, give each another register AND another tone AND a free place in the rhythm. A nylon solo over nylon chords gets lost, a lightly driven one sits.",
   "Layering finished sounds is fast when ideas are missing. Designing size inside one patch is slower and more exact. Learn both.",
   "Keep a theme clean and put the wild effects on a copy that only plays in transitions.",
-  "A second version of the lead without its glitches is useful for calm sections."
+  "A second version of the lead without its glitches is useful for calm sections.",
+  "Give each layer inside a patch its own EQ and look at each on a spectrum before the shared effects: what sticks out, and which range belongs to whom.",
+  "Two layers at their old levels add up. Turn them down before a shared distortion, reverb or compressor, or it reacts to the sum.",
+  "Why a lead disappears: too much echo and reverb smears its start, or other plucks sound at the same moment and draw the ear. First move or thin the plucks, then take effect away, and only then add an attack.",
+  "A narrow band-passed lead leaves holes as it moves. A quiet unison saw through a high-pass fills them. With a high-pass there both layers never vanish at once.",
+  "Copy a recorded sweep to the second layer, then reduce its range and move its centre. Full travel on a high-pass empties the sound.",
+  "Repeat a catchy line with a second sound for the build-up. The listener knows it already, and it feels bigger."
  ],
  "related": [
   "wide-lead",

@@ -177,6 +177,10 @@
   {
    "name": "Shaper by wave",
    "change": "Sine folding suits FM and sine-like sources, since it fills a sparse spectrum. Hard clipping suits saws. Give each layer the shaper that fits and sum them only afterwards: a distorted sum makes tones between the layers."
+  },
+  {
+   "name": "Fold drawn as a table",
+   "change": "A morph from a sine to its third and fifth harmonic looks and sounds like rising fold. Set all phases to zero before the morph, or frames cancel and lose level, then level each frame for itself. Check after loading, since some synths lose that. Only this wave is folded: you can not send another sound through it. Alone it is plain, as a modulator in FM it is strong."
   }
  ],
  "notes": [
@@ -195,7 +199,8 @@
   "distorted-resonant-lead",
   "comb-filters",
   "bit-and-rate-reduction",
-  "one-shot-screech"
+  "one-shot-screech",
+  "wavetables"
  ],
  "terms": [
   "fold",

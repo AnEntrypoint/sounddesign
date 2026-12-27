@@ -31,8 +31,8 @@
    "range": "up to 30 per second",
    "below": "no urgency",
    "above": "becomes a tone",
-   "moves": "",
-   "basis": "estimate"
+   "moves": "a pattern with skips at this rate gets too busy, plain repeats do not",
+   "basis": "once"
   },
   {
    "name": "Rise in level",
@@ -87,6 +87,15 @@
    "above": "not noticed",
    "moves": "reverse for slowing down",
    "basis": "estimate"
+  },
+  {
+   "name": "Fade at each cut of kick or bass",
+   "sweet": "2 to 5 ms",
+   "range": "1 to 15 ms",
+   "below": "clicks",
+   "above": "the hit loses its end",
+   "moves": "",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -119,6 +128,11 @@
    "hear": "Muddy downbeat",
    "cause": "Reverb of the roll goes on",
    "fix": "Cut or duck the tail at the first beat"
+  },
+  {
+   "hear": "The low end jumps or thins out during a kick roll",
+   "cause": "extra kicks lie over a running bass, and their waves add or cancel",
+   "fix": "Cut the bass at each kick and start the same bass slice again after it, or take the bass out for the roll. Small speakers hide this fault, so look at a level meter"
   }
  ],
  "variants": [
@@ -157,11 +171,31 @@
   {
    "name": "Roll that brakes",
    "change": "A looped bongo, one long envelope on loop length, cutoff and level together: a buzz becomes single hits that slow down. Print it and put the last hit on the offbeat eighth, so the ear finds the grid before the downbeat."
+  },
+  {
+   "name": "Kick doubles at the end of a bar",
+   "change": "Last bar of a phrase: kicks on eighths, then sixteenths on the last beat. The bass is cut at every extra kick and starts again after it. Builds momentum into the next bar."
+  },
+  {
+   "name": "Kick gallop off the grid before a break",
+   "change": "Kicks beside the eighths with uneven strengths, bass and percussion out. The stable pulse breaks, and a breakdown follows naturally."
+  },
+  {
+   "name": "Rising snare",
+   "change": "A copy of the snare on its own track, sixteenths through the bar, strength in a straight ramp upward. Thirty-seconds for more energy. Or a rhythm: every third step with one skip, started again in bar two. A pattern in thirty-seconds is soon too busy, so stretch it to double length."
+  },
+  {
+   "name": "Kick and snare together",
+   "change": "The first kick of the bar is the normal one with full weight. From the second sixteenth a second kick track with less low end plays the roll, strength rising, then groups of three. The snare runs beside it in plain sixteenths at one strength. Relatives: leave out the first sixteenth and end on double hits, or let the strength fall at the end."
   }
  ],
  "notes": [
   "Render the wild moments of a randomised effect and use half-second pieces of them as fills, filtered in.",
-  "A limiter behind any roll with feedback or random effects is not optional."
+  "A limiter behind any roll with feedback or random effects is not optional.",
+  "Fill or its opposite. Into a stronger part: an even roll that gets faster, percussion keeps running. Into a break: uneven accents, bass and percussion out. Taking percussion out and back gives a stop and go that belongs more to full-on than to goa.",
+  "The peak belongs on the first beat after the fill. If roll, bass and percussion all pile up before it, that beat feels small. Thin out just before.",
+  "Take some low end out of the kicks of the roll but leave its first hit whole. The full kick after the fill then feels bigger.",
+  "Keep fills on their own track with notes: strengths are easy to draw, and the fill gets its own EQ and a little room. Main kick and bass can stay audio."
  ],
  "related": [
   "breakbeats",

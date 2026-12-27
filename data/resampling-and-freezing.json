@@ -169,13 +169,26 @@
   {
    "name": "Freeze the ring",
    "change": "Record what a resonator leaves and use it as a pad."
+  },
+  {
+   "name": "Sample your bass across the keys",
+   "change": "Switch off ducking and any EQ tuned to one note, leave the overall EQ on, channel at unity. Write one note per beat in semitone steps over two octaves from A1, with gaps so that tails end. Print, then again with another filter setting. Effects delay the print a little: slide the whole file once so that the first attack sits just behind the grid line, and only then cut on every beat and drop each slice on its own key. One voice, retrigger. Every hit starts with the same phase and shape, while notes, ducking and effects stay free."
   }
  ],
  "notes": [
   "An audio file can be repeated just before a note for a double hit, can be mirrored, slowed and stretched. A synth can't.",
   "Shape by saturation and EQ before you freeze: it is then part of the tone and not mix processing.",
   "Render to a spare oscillator so the source patch survives.",
-  "Narrow the table to its good area afterwards. The same sweep then moves in finer steps."
+  "Narrow the table to its good area afterwards. The same sweep then moves in finer steps.",
+  "Print the processed hit first. Reversing, cutting and further effects are then quick.",
+  "Let chance move the patch and keep your hands off, record several minutes, then cut the good bits.",
+  "For a lead with a large echo print two files, one dry and one fully wet. You can then low-cut only the wet one, fade them at different times, begin with the dry one alone and change the amount of effect afterwards.",
+  "Record hand moves as live audio and do not render: the moves are kept, and long takes give more choice than programming each change.",
+  "After arranging select all pieces and give each a fade in and out of 1 to 2 ms. That removes the clicks.",
+  "Print dry and with echo, cut both files at the same places and alternate the pieces.",
+  "Performed takes usually get better towards the end. Record minutes and listen from the back.",
+  "A patch with chance in it: print several full passes, keep the best and swap between them in the arrangement.",
+  "With or without the echo in the print? Without it when pieces will be moved, reversed or chopped. With it when the point is to cut the tail to dead silence, or to reverse and slice the tail itself. A live echo rings over every gap."
  ],
  "related": [
   "one-sample-many-sounds",

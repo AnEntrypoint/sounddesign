@@ -22,7 +22,7 @@
    "range": "30 to 90 Hz",
    "below": "not heard, only eats level",
    "above": "a drum and not an event",
-   "moves": "root or fifth",
+   "moves": "root of the bass, or the fifth. Tuning to the root is taught, the Hz are our estimate",
    "basis": "estimate"
   },
   {
@@ -129,7 +129,7 @@
  "variants": [
   {
    "name": "Kick in a hall",
-   "change": "One hit of your own kick with a long reverb, kept as the hit of the break. It fits, because it is from the track."
+   "change": "One hit of your own kick with a long reverb, kept as the hit of the break. It fits, because it is from the track. Cut the tail of the printed kick short, low-pass it at 200 to 800 Hz IN FRONT of the reverb with no drive, so that the click never excites the room. Then an impulse response of a church, hall or large open space, 70 to 100 % wet, 3 to 8 s. You hear the room as the hit. Hz, mix and time are our estimate."
   },
   {
    "name": "Chord in a hall",
@@ -158,12 +158,20 @@
   {
    "name": "Foley blow",
    "change": "Gun reloads, explosions, doors, cut short and placed between beats on several tracks with different EQ and rooms."
+  },
+  {
+   "name": "Tuned impact from a synth",
+   "change": "One kick layer: a sine with a pitch bend of 12 to 36 semitones in 50 to 150 ms, decay 200 to 600 ms, ending on the root of the bass. A resonant filter or distortion for tone, few highs from the start, a click only if wanted. The same large impulse reverb. Tone, click and pitch are all yours. The numbers are our estimate."
   }
  ],
  "notes": [
   "Keep the printed hit and its reverb apart if you may need to change the length of the tail later.",
   "Sources with lows, mids and highs of their own need no layering. A single gong or slammed door can do all three jobs.",
-  "In a rolling part the listener takes the change itself as impact. Test the section without any hit first."
+  "In a rolling part the listener takes the change itself as impact. Test the section without any hit first.",
+  "What is cut in front of a reverb never excites it. A cut behind it only dulls the whole.",
+  "An impulse response can be stretched or shortened without changing the tone as much as a size control does, and any audio file can serve as one. Use the sample rate and channel format your reverb expects.",
+  "A break that starts too suddenly after bare kick and bass needs a hit with a tail on its first beat. Use the same one in the intro and again later, and the track has a sign of its own.",
+  "For a rhythm of large cinematic drums in place of one hit see the stacked trailer drum in physical-drums."
  ],
  "related": [
   "transitions",

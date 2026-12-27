@@ -193,7 +193,9 @@
   "When a new measurement and an approved sound disagree, we changed the sound or gave it a written exception. We did not loosen the general limit in silence.",
   "Thresholds are for finding suspects. One of our string pads broke a limit slightly, was judged by ear and stayed.",
   "Percussion may sound weak alone after its low cut. Other sounds fill that place.",
-  "Kick, bass and percussion together peaked at about -10 dB in one worked example. Get near such values, then go on by ear."
+  "Kick, bass and percussion together peaked at about -10 dB in one worked example. Get near such values, then go on by ear.",
+  "Switch between the group alone and the whole track. A layer that is too bright alone can be right in the mix.",
+  "Test the monitor and recording path before you judge width. One wrong switch makes everything mono."
  ],
  "related": [
   "what-makes-a-sound-good",

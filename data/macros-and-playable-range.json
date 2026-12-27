@@ -188,7 +188,13 @@
   "In our own instrument each dial starts at the sound's own value, so a first turn in either direction is heard.",
   "Tune the patch, not the hand: set the octave in the oscillator, so every preset fits the same place on the keys.",
   "For a dangerous target such as feedback turn the control to 100 % first, then raise the target as far as you ever want to go. The full travel is then safe on stage.",
-  "If two rates belong together one control moves both, with scaled ranges. Check both ends by ear."
+  "If two rates belong together one control moves both, with scaled ranges. Check both ends by ear.",
+  "For a patch of several layers: one filter macro for each layer to fade it in and out, and one for the decay and release of the gates. The rhythm stays, its transients change.",
+  "The note itself is a modulator. Key tracking on cutoff, resonance, decay and echo ties tone to shape: higher is brighter and shorter. The wider the range you play, the wider the change. Use a modulation amount and not only the on and off switch of the filter.",
+  "Two sources on one target run into its limit and differences vanish. Lower the first when you add a second.",
+  "When a control raises feedback let it lower the mix at the same time, or the tail takes over.",
+  "One control on two filters works when each has its own start point, so that both stay in their useful range over the whole turn.",
+  "Worked example of a limit: a sync amount that turns shrill above 75 % is stopped at 75 %. Any automation of the control is then safe."
  ],
  "related": [
   "live-performance",

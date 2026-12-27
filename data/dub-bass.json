@@ -142,12 +142,18 @@
   {
    "name": "Deep, plain",
    "change": "A sine with 2 to 4 dB of drive and the same envelopes, for steppers and techno-leaning dub."
+  },
+  {
+   "name": "Gliding sine for psydub",
+   "change": "One pure sine, one voice, glide 80 to 250 ms, long low notes that overlap, nothing else. No filter, no drive. Write the line one octave higher, where small speakers show the pitch, then drop it into place. The glide time is our estimate."
   }
  ],
  "notes": [
   "The holes in the line make the groove as much as the slides do. When a melodic drum with a good low end plays beside the bass, let its low band sink only when the bass sounds. It then fills the holes.",
   "Scale used in one full example: Phrygian. The step from the root to the flat second gives the dark colour.",
-  "In our own instrument's rules for this family: bass and drums alone must carry a minute before anything else comes in, and plain waves are played with weight and dirt."
+  "In our own instrument's rules for this family: bass and drums alone must carry a minute before anything else comes in, and plain waves are played with weight and dirt.",
+  "Not every sine is clean. Some synths add harmonics. Look at an analyser before you rely on a pure sub.",
+  "Use a full oscillator for the sine even when a simple sub section would do. If you want FM, phase or another shape later you need not rebuild."
  ],
  "related": [
   "bass-patterns",

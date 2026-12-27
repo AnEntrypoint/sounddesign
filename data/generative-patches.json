@@ -142,7 +142,10 @@
   "Record dry and wet in the same pass, since a random patch never repeats. The dry take serves as a sharp part, the wet one as scenery.",
   "A scale limit with few notes, root, third and seventh, is the switch between music and noise. Place it behind the slew, so slides step through the notes.",
   "One random module can drive times, pitch, FM depth, filter, echo and grains. All of it changes at the end of a cycle, which sounds composed. Give each target its own amount.",
-  "Keep a mute and a low output level in front of the speakers while you patch, and look at a modulation on a scope before you listen."
+  "Keep a mute and a low output level in front of the speakers while you patch, and look at a modulation on a scope before you listen.",
+  "Lock all chance to the tempo: gates, decays and cutoffs then sit in the groove. Judge it over kick and bass, not alone. If it is too loose, take evenly spread hits for the gates and leave only the tone to chance.",
+  "On a modular: split clock and pitch once at the start, so each later module gets them without unplugging. A passive split is fine for gates. A pitch voltage drops with each passive split and goes out of tune, so use a buffered one.",
+  "Listen with echo and reverb on the monitor path, but record the dry signal. You hear the final space and can still change it."
  ],
  "related": [
   "random-per-note",

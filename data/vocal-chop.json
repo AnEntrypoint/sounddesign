@@ -97,6 +97,24 @@
    "above": "next chop is covered",
    "moves": "tail longer on the last one",
    "basis": "estimate"
+  },
+  {
+   "name": "Echo on a chanted or spoken voice",
+   "sweet": "1/8 or 1/8 triplet, close to a slap, low feedback",
+   "range": "1/16 to dotted 1/8",
+   "below": "a comb tone",
+   "above": "words blur",
+   "moves": "faster than for synths. For single thrown words the dotted 1/8 in vocal-glitch is right",
+   "basis": "once"
+  },
+  {
+   "name": "Transposition without a special stretch mode",
+   "sweet": "1 semitone",
+   "range": "up to 4 semitones",
+   "below": "out of key with the bass if it was needed",
+   "above": "artefacts",
+   "moves": "a larger shift needs a mode made for voices",
+   "basis": "once"
   }
  ],
  "right": [
@@ -168,12 +186,18 @@
   {
    "name": "Long echo chop",
    "change": "One chop, much echo, three bars of rest. See delay-throws."
+  },
+  {
+   "name": "Endless chant that turns into triplets",
+   "change": "Cut one sustained vowel out of a chant and load it in a sampler: the natural onset plays once, then a loop runs inside the steady part with a cross-fade of 10 to 40 ms. Let the held note start under the end of the real phrase: attack 50 to 200 ms on the copy, a short fade out on the original, and nobody hears the join. Then a volume gate on a grid of 6 or 12 whose DEPTH goes from 0 to full over one or two bars: the endless note starts to chop. Phrase and gated note into one group: low cut, dark echo at 1/8 or 1/8 triplet, nearly a slap, then reverb. One note in the key of the bass. In the silence after a build it leads into a triplet drop. Place single ungated vowels sparsely in the section before, so the ear knows the voice. The ms are our estimate."
   }
  ],
  "notes": [
   "Random pitch and place become music only by the scale behind them. Put the control there and not on the randomness.",
   "Vowels carry notes, consonants carry rhythm: mix both.",
-  "Give chops the reverb of the lead, so the voice belongs to the same band."
+  "Give chops the reverb of the lead, so the voice belongs to the same band.",
+  "Look for samples while your loop plays, in its key and tempo. A chant half a step off is heard at once.",
+  "Dry phrase and gated copy on one bus with one EQ, echo and reverb read as one singer."
  ],
  "related": [
   "vocal-glitch",
@@ -182,7 +206,9 @@
   "resonators-as-effects",
   "call-and-response",
   "one-sample-many-sounds",
-  "breakbeats"
+  "breakbeats",
+  "polyrhythm-and-swing",
+  "gated-chord-lead"
  ],
  "terms": [
   "vocal hook",
@@ -191,6 +217,9 @@
   "colour bass vocal",
   "sample chop",
   "sliced voice",
-  "pitched vocal"
+  "pitched vocal",
+  "chant",
+  "triplet gate",
+  "shaman"
  ]
 }

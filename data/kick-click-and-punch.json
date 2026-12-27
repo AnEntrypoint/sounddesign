@@ -27,12 +27,12 @@
   },
   {
    "name": "Main tone of the click",
-   "sweet": "2 to 5 kHz, a little at 8 to 11 kHz",
+   "sweet": "2 to 5 kHz, the bite at 2.5 to 3 kHz, a little at 8 to 11 kHz",
    "range": "1 to 12 kHz",
    "below": "boxy knock",
    "above": "thin tick, clashes with hats",
-   "moves": "style: darker in techno, brighter in full-on",
-   "basis": "estimate"
+   "moves": "style: darker in techno, brighter in full-on. The bite is taught, the rest is our estimate",
+   "basis": "once"
   },
   {
    "name": "Click level against the body",

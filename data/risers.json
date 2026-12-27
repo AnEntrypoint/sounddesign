@@ -24,7 +24,7 @@
    "below": "a swoosh, no expectation",
    "above": "the listener gives up waiting",
    "moves": "tempo",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Filter travel, noise riser",
@@ -96,6 +96,15 @@
    "below": "no harm at this end",
    "above": "the kick in the loop loses its front",
    "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Envelope attack for an 8 bar pitch climb",
+   "sweet": "12 to 14 s",
+   "range": "the phrase length, 85 to 110 % of it",
+   "below": "it reaches the top early and stands",
+   "above": "the top is never reached, which avoids digital breakup",
+   "moves": "8 bars last 1920 / BPM s, 13.2 s at 145 BPM",
    "basis": "once"
   }
  ],
@@ -197,18 +206,29 @@
   },
   {
    "name": "Kick into a tone",
-   "change": "A short loop of the kicks of the track at double time, cut exactly to tempo or it drifts, played endlessly by one long note, attack 0. One rising curve over 8 bars, one way only, runs once: it raises speed and pitch together until the beat is a buzz, opens a high-pass with a little resonance and adds some reverb, long, large, low-cut. Stop the pitch a little short of its maximum, at about 90 %, since the last part gets ugly."
+   "change": "A short loop of the kicks of the track at double time, cut exactly to tempo or it drifts, played endlessly by one long note, attack 0. One rising curve over 8 bars, one way only, runs once: it raises speed and pitch together until the beat is a buzz, opens a high-pass with a little resonance and adds some reverb, long, large, low-cut. Stop the pitch a little short of its maximum, at about 90 %, since the last part gets ugly. Another build of the same idea: the single kick looped in a sampler, a pitch envelope with an attack of nearly 14 s for 8 bars, no fade in and no effects."
   },
   {
    "name": "Beyond hearing",
    "change": "The same loop with a frequency shift, up to about half of its range, on top of the rise in pitch, through a high-pass of 24 dB, over 8 bars. The shift adds range and metal. Let it peak a bar before the drop, fall, and then leave silence."
+  },
+  {
+   "name": "Noise on one master curve",
+   "change": "White noise, one long note, high-pass with a little resonance. Draw ONE curve over 8 bars, or 4, that runs once: a rise and a fall. Send it to the level, a little to the cutoff, to the speed of a flanger or phaser (faster on the way up, slower on the way down) and to its feedback, up to 90 to 98 % and never 100 %. If wanted also to the pitch of the noise. Flanger or phaser, not both. Then echo and reverb. All tension moves together, and one change of the shape changes everything. The note must start on the bar, or the sweep stands beside it."
+  },
+  {
+   "name": "Slice of the lead into a tone",
+   "change": "Print a metallic lead, take one steady slice, loop it without end in a sampler. Pitch envelope at full depth with an attack as long as the phrase, about 12 s for 8 bars, a little bent. The slice repeats ever faster until the rhythm is a tone. Near the top it breaks up digitally: keep that, or make the attack longer than the note, or lower the depth. Fade it in, since the loop starts abruptly. Echo, reverb."
   }
  ],
  "notes": [
   "Clean kick and bass is the best base for a loop riser. Drums and synths are better as layers of their own.",
   "A sweep with a slowing or quickening LFO gives a riser and a downlifter from the same patch: only the direction of one control changes.",
   "A reversed pad or delay tail is the riser with the least work. See reverse-and-swell.",
-  "In our own instrument a movement that needs 5 to 7 s to reach its full depth reads as a build, 0.5 to 2 s as a swell."
+  "In our own instrument a movement that needs 5 to 7 s to reach its full depth reads as a build, 0.5 to 2 s as a swell.",
+  "White noise has no key and may be pitched freely. A tonal riser has to end in key.",
+  "Cut the lows of the noise inside the patch and not later.",
+  "Print many: 4 and 8 bars, with and without pitch, other endings. Do not use the same riser twice in one track."
  ],
  "related": [
   "downlifters-and-sweeps",
@@ -218,7 +238,8 @@
   "drops",
   "feedback-sound-design",
   "drum-rolls-and-fills",
-  "macros-and-playable-range"
+  "macros-and-playable-range",
+  "modulation-effects"
  ],
  "terms": [
   "uplifter",

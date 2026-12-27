@@ -197,7 +197,11 @@
   "A drum sampler works better with an attack-triggered envelope with its own short decay than with an envelope follower, because the follower copies the tail of the drum.",
   "If a synth's shortest attack is still audible, or it clicks at the end of a decay to zero, it is the wrong one for plucks. Use it for pads, or leave its level open and shape the sound with a separate level stage after the filter.",
   "Where the drive stands matters: a level stage behind the distortion keeps the dirt equal until the end of the note. In front of it the tone gets cleaner as the note fades, and noise stays up between notes.",
-  "Pitch alone gives an endless tone that changes its notes. The rhythm comes from the gate, through an envelope, into the level. Build in this order and listen after each part."
+  "Pitch alone gives an endless tone that changes its notes. The rhythm comes from the gate, through an envelope, into the level. Build in this order and listen after each part.",
+  "For percussive noise a level stage with an exponential response sounds more natural than a straight one. The decay seems shorter after the switch, so set the times again.",
+  "A patch that is cut into rhythm by an LFO under one long note often has a slow attack. Played with separate sixteenths it needs attack 0 and no gate. Add the pumping as its own stage.",
+  "A drawn gate and a slow attack above it work on two time scales: the gate cuts every step, an attack of about half a second softens the start of the phrase.",
+  "One hit with a start and an end: envelope. A motion that goes round under a held note: LFO. Decide before you turn a knob."
  ],
  "related": [
   "lfo-shapes",

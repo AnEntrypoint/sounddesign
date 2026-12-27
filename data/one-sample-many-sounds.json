@@ -174,7 +174,8 @@
   "Choose between takes by character, clicky or warm, and keep the others.",
   "Limits shape styles: short memory once led to sped-up voices and chopped breaks. Take one limit on purpose.",
   "If the session drifts away from the plan, follow it. Keep what is good under a name that says what it is, not what you were looking for.",
-  "Set such a splitter with one part playing alone. The default settings often lose the punch."
+  "Set such a splitter with one part playing alone. The default settings often lose the punch.",
+  "Set loop points after the attack, where the sound is loud and steady, both ends at equal level, with a small fade. Check the root note of the file before you layer it."
  ],
  "related": [
   "resampling-and-freezing",

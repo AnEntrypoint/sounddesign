@@ -81,12 +81,12 @@
   },
   {
    "name": "Glide of a singing lead",
-   "sweet": "80 to 200 ms",
+   "sweet": "about 120 ms",
    "range": "40 to 500 ms",
    "below": "organ",
    "above": "drunk",
    "moves": "",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Delay mix on the voice",
@@ -191,7 +191,8 @@
   "Set the octave in the oscillator, so that every version of the patch sits right in the same place on the keyboard.",
   "To copy a famous talking instrument, read its controls and find the ordinary part behind each one. Vowel, size, bend, glide and echo come down to a saw, a formant filter and a delay.",
   "Speech rhythm is as telling as the vowels. Uneven lengths sound more like talking than a perfect filter does.",
-  "Two peaks at a fixed distance are enough for a vowel. Many exotic filters are plain ones combined."
+  "Two peaks at a fixed distance are enough for a vowel. Many exotic filters are plain ones combined.",
+  "A formant filter with a cutoff of its own: start with the source 1 to 2 octaves down and the cutoff at the very bottom, and let the modulation open it. More harmonics lie under the peaks and the move has its full range."
  ],
  "related": [
   "choir-and-vocal-pad",

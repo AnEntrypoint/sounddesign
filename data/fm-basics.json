@@ -96,6 +96,24 @@
    "above": "wobble",
    "moves": "",
    "basis": "once"
+  },
+  {
+   "name": "Tuning of modulators to the carrier",
+   "sweet": "whole octaves: -24, -12, 0, +12, +24",
+   "range": "-36 to +24 semitones",
+   "below": "slow beating and rough lows",
+   "above": "thin and glassy",
+   "moves": "steps between the octaves soon turn atonal: right for effects, wrong for notes",
+   "basis": "several"
+  },
+  {
+   "name": "Depth control in percent, sine sources",
+   "sweet": "50 to 80 %",
+   "range": "10 to 100 %",
+   "below": "nearly a sine",
+   "above": "noise",
+   "moves": "what a synth calls 100 % differs. Read it as: from a clear edge to just before the pitch blurs",
+   "basis": "several"
   }
  ],
  "right": [
@@ -163,6 +181,10 @@
   {
    "name": "FM as weight in a drone",
    "change": "A slow pad wave with a little FM from one simple wave gives a deep hit on low notes, under shimmer and a large reverb."
+  },
+  {
+   "name": "Distorted modulator",
+   "change": "Overdrive the modulator before it moves the carrier, and leave the carrier clean. The sidebands get richer without more depth. Tune it about two octaves below the carrier, or plain noise is near. Its own output must stay silent: in a shared layer or group it easily slips into the sound."
   }
  ],
  "notes": [
@@ -171,7 +193,14 @@
   "The amount is the best single place for a random value per note, together with the cutoff.",
   "The pitch bend and glide must reach both oscillators, or the ratio breaks.",
   "A saw as modulator on a sine carrier gives grind at once. Take its two lowest harmonics away and pitch it down an octave or two, and it is a click texture: that gives metal and grit in place of plain roughness.",
-  "In a chain of modulators up to three still sound like a synth voice, the fourth makes noise. See the snare in snare-synthesis."
+  "In a chain of modulators up to three still sound like a synth voice, the fourth makes noise. See the snare in snare-synthesis.",
+  "Three things are sold as FM. Phase modulation holds the pitch at any depth: first choice for fast lines, no retuning needed. Modulation in semitones goes wilder and wider but drifts out of tune with depth and has to be tuned again by ear. Modulation in hertz is a third colour.",
+  "Two weak modulators, one on phase and one on frequency, give more variety than one strong one, since each has its own depth and tuning. Then let one modulate the other. Watch the wave while you do it.",
+  "Put chance on the depth and on nothing else, and a line changes its tone while the pitch stands still. See random-fm-line.",
+  "Bend the modulator and not the carrier: a sine that passes a phaser-like warp gains overtones, and the tone gets richer at the same depth. Depth and warp both at 75 to 80 % were used for a lead.",
+  "Sine-like sources give clear metal or bubbles without any filter. Harmonics in the modulator are a second tone control.",
+  "A sine moved by a sine gives a wobble with few highs. Add a separate layer of noise or a looped click for the grit, and the top can be mixed for itself.",
+  "A short envelope on the harmonics of the modulator, by table position, makes a pluck out of a wobble."
  ],
  "related": [
   "fm-ratios-and-operators",

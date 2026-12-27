@@ -148,6 +148,10 @@
   {
    "name": "Feedback FM",
    "change": "Let the carrier feed back into its modulator. See fm-bass."
+  },
+  {
+   "name": "Low saw growl for single hits",
+   "change": "A saw in a low octave, modulated by a sine one octave below it that is not heard itself: FM depth 20 to 50 %. Low-pass with an envelope of 100 to 300 ms, low cut at 100 to 150 Hz so that it does not fight the bass. Print several hits, change the wave, print again: a handful of related growls gives call and answer without a new patch. For techno. The numbers are our estimate."
   }
  ],
  "notes": [
@@ -161,7 +165,9 @@
   "fm-bass",
   "distortion-chains",
   "wavetables",
-  "one-sample-many-sounds"
+  "one-sample-many-sounds",
+  "call-and-response",
+  "chopped-bass"
  ],
  "terms": [
   "growl",

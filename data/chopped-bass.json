@@ -1,0 +1,185 @@
+{
+ "slug": "chopped-bass",
+ "title": "Chopped bass",
+ "section": "bass",
+ "summary": "One bass line played by four or five different sounds, cut into short pieces so that each piece comes from another sound. The notes stay the same and the tone changes every half beat. The bass of glitch hop and related mid-tempo styles.",
+ "choose": "Choose it when the bass is the lead: glitch hop, midtempo, bass music, or a special section of a psytrance track. One single hit with a plain sound must hold the bars together. For a steady floor take rolling-psytrance-bass or techno-sub. When one voice shall talk without cuts take growl-bass. For the same idea in short high notes take grid-synth-stabs.",
+ "why": "The ear holds on to the notes and the rhythm, because these never change, and hears the jumps of tone as speech. Only one piece sounds at a time, so every piece can be full and loud without a clash. Hard cuts to silence between the pieces are heard as part of the rhythm.",
+ "steps": [
+  "Set the drums to half of the tempo, for example 50 in place of 100 BPM, and record a melodic bass line over them. You find longer, calmer phrases than against the fast beat. Then put the tempo back.",
+  "Make the anchor: a simple saw through a low-pass at 200 to 600 Hz, decay 300 to 600 ms, once every two bars together with the kick.",
+  "Render the melodic line 4 or 5 times through quite different sounds: growl, FM, square, a resonant one. Random patches are welcome. Same notes, same length, no change of tempo.",
+  "Print them with their effects, echo tails included if they are part of the tone. As audio they can be cut to dead silence.",
+  "Lay the prints under each other and cut ALL of them at the same places, every half beat.",
+  "Mute until only one piece sounds at each moment. Then move the best pieces freely. They need not keep the order of the recording.",
+  "Cut the lows of all pieces at 90 to 120 Hz and play one clean mono sine below them that follows the notes.",
+  "Fade every cut by 2 to 5 ms. Group the pieces and duck them with the kick.",
+  "Bring everything down to one or two audio tracks and balance the pieces by clip level."
+ ],
+ "settings": [
+  {
+   "name": "Versions of the line",
+   "sweet": "4 to 5",
+   "range": "2 to 10",
+   "below": "a loop is heard",
+   "above": "no family, a sampler demo",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of a piece",
+   "sweet": "half a beat",
+   "range": "1/16 to 1 beat",
+   "below": "a stutter, notes are lost",
+   "above": "plain layers in turn",
+   "moves": "tempo. The ends are our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "Pieces that sound at once",
+   "sweet": "1",
+   "range": "1, plus the sub",
+   "below": "a gap, good if it is meant",
+   "above": "mush, nobody can follow",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Anchor hit",
+   "sweet": "once every 2 bars, with the kick",
+   "range": "once a bar to once in 4 bars",
+   "below": "no home, only fragments",
+   "above": "it is the bass line and the chops are extras",
+   "moves": "the ends are our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "Tempo",
+   "sweet": "95 to 110 BPM",
+   "range": "80 to 130 BPM",
+   "below": "drags",
+   "above": "half beats get too short, take whole beats",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fade at each cut",
+   "sweet": "2 to 5 ms",
+   "range": "0.5 to 15 ms",
+   "below": "clicks",
+   "above": "fronts go soft",
+   "moves": "lower notes need more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut of the pieces over a clean sub",
+   "sweet": "90 to 120 Hz",
+   "range": "60 to 180 Hz",
+   "below": "each piece has another low end",
+   "above": "hollow",
+   "moves": "root note",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ducking by the kick",
+   "sweet": "6 to 12 dB",
+   "range": "0 dB to silence",
+   "below": "kick is covered",
+   "above": "the pieces lose their fronts",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level spread of the pieces",
+   "sweet": "within 3 dB",
+   "range": "0 to 6 dB",
+   "below": "no harm at this end",
+   "above": "one piece always jumps out",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can sing the line although no two pieces sound alike.",
+  "Muting any piece leaves a clear hole in the rhythm.",
+  "The sub is even from piece to piece.",
+  "Kick and anchor hit together are the largest event in two bars."
+ ],
+ "faults": [
+  {
+   "hear": "Mush",
+   "cause": "Two pieces overlap or tails run on",
+   "fix": "One at a time, cut the tails to silence"
+  },
+  {
+   "hear": "Sounds like random samples",
+   "cause": "The notes were changed with the sounds, or there is no anchor",
+   "fix": "Render the same notes each time, put the plain hit back in every second bar"
+  },
+  {
+   "hear": "Low end jumps",
+   "cause": "Every sound brings its own sub",
+   "fix": "Low cut on all, one sine below"
+  },
+  {
+   "hear": "Clicks",
+   "cause": "Cuts away from a zero crossing",
+   "fix": "Fades of 2 to 5 ms"
+  },
+  {
+   "hear": "Echo rings over the gaps",
+   "cause": "The echo runs live on the channel",
+   "fix": "Print it with the sound, then cut"
+  },
+  {
+   "hear": "Busy and flat after eight bars",
+   "cause": "No empty place",
+   "fix": "Leave one half beat in each bar silent, or drop the first hat where kick and bass land"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One patch, several prints",
+   "change": "The same synth with another filter place, FM depth or table position on each pass. A closer family than different sounds."
+  },
+  {
+   "name": "Psytrance version",
+   "change": "Pieces of 1/16 to 1/8 in the holes of a rolling bass, low cut at 250 Hz, no sub below. This is close to grid-synth-stabs."
+  },
+  {
+   "name": "Low growl pieces",
+   "change": "Take two or three of the prints from growl-bass with different motion and let them answer each other."
+  },
+  {
+   "name": "Drums that go with it",
+   "change": "Three-part snare on 2 and 4, see snare-synthesis. Offbeat hat, a shaker above it, the same hat shorter as a running sixteenth, see hi-hats-and-noise. Drum group through a gentle optical type compressor. The first hat of the bar is muted where kick and bass land, so the hit is bigger."
+  },
+  {
+   "name": "Structure",
+   "change": "Build the drop first, copy bass and drums to the left and thin them out. For the build filter the printed drums, and stretch it one or two bars longer than expected with a fragment of the bass."
+  }
+ ],
+ "notes": [
+  "Slow the drums and not the notes: a line that was played at half tempo sits wider when it is brought back to speed.",
+  "Once cut, everything fits on one or two audio tracks, which makes the mix easy.",
+  "The method is taught in one lesson. Rows marked estimate, the build of the anchor and the low cut with a separate sub are our own judgement."
+ ],
+ "related": [
+  "growl-bass",
+  "grid-synth-stabs",
+  "reese-and-wobble",
+  "fm-bass",
+  "resampling-and-freezing",
+  "call-and-response",
+  "snare-synthesis",
+  "unison-supersaw-lead"
+ ],
+ "terms": [
+  "glitch hop",
+  "midtempo",
+  "chopped",
+  "cut-up bass",
+  "multi-patch bass",
+  "neuro"
+ ]
+}

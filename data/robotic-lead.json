@@ -30,12 +30,12 @@
   },
   {
    "name": "Modulator",
-   "sweet": "12 semitones below or more",
+   "sweet": "12 semitones below, 24 as the other choice",
    "range": "12 to 36 below",
-   "below": "bright, not robotic",
+   "below": "at the same pitch it is robotic but smooth, no grain",
    "above": "wobble",
-   "moves": "",
-   "basis": "once"
+   "moves": "lower is grainier",
+   "basis": "several"
   },
   {
    "name": "Values per note",
@@ -171,13 +171,38 @@
   {
    "name": "Full and sparse",
    "change": "Keep the unbroken pattern for the main part. For the other, cut its audio into equal pieces, remove and shift some, and let echoes fill the gaps."
+  },
+  {
+   "name": "Retriggers in place of a sweep",
+   "change": "One voice. Oscillator one is moved by a sine an octave below, about 80 % FM, the sine itself bent by a phaser-like warp at about 75 %. A harsher warp gives a screaming relative. No filter sweep: a spectral, comb-like filter stands still as a colour, narrow, balance a little over the middle. Level: sustain 0, decay 40 to 120 ms, a little release, and a row of steps opens the decay by about a third on some notes. Light distortion at low mix, reverb and compression, and only THEN a retriggerer at 1/16, fully wet, locked to the envelope: 2, 2, 1, 1, 2 repeats per step. Behind it echo, reverb, EQ. Copy the bass pattern and move some notes onto the kick, where the bass is silent. The rhythm of the repeats does the work of a sweep, like a machine that jerks. Decay in ms is our estimate."
+  },
+  {
+   "name": "Random table talker",
+   "change": "One oscillator with a table made from recordings, its frames very unlike each other. Long held notes, two are enough, beginning just before a kick. A random value at 1/16 jumps the table position over 100 % of its length: the held note becomes a row of vowels and noises. No filter, no envelope. A low octave is grainy and guttural, a higher one speaks like a robot. Print several bars, cut in beats, mute weak pieces while it plays, order the rest, fade each cut. Echo at dotted 1/4 last, low mix, its lows cut."
+  },
+  {
+   "name": "Random vowels from two filters",
+   "change": "One saw, two octaves down. A formant filter: base cutoff at the very bottom, formant amount about 25 %, a little drive. Behind it a band-pass, base fairly low, resonance just over half, drive about 30 %. A sample and hold on a clock of 1/16 goes to three places: strongly to the cutoff of the formant filter, 65 to 75 % to the vowel, a little more than that to the band-pass. A new word on each sixteenth. The level of the oscillator is down and opened by a drawn gate pattern, about 75 %, for the digital cut. Level attack about 540 ms, so each phrase swells in under the gate. Then compressor, dotted eighth ping-pong echo with raised feedback, reverb, low cut at about 250 Hz. Notes: long, few, on the root, the last two sixteenths pulled a little early. A formant filter needs a low, rich source and a closed start, or the movement has no range."
+  },
+  {
+   "name": "The same vowels, composed",
+   "change": "When you know what you want, replace the sample and hold by a drawn row of steps and curves over one bar or longer on all its targets. The accents then fall where the groove wants them, and good words come back. Or take a random value at each note start with attack 0 and separate sixteenths, six and a gap, and add the pumping as its own LFO on the level."
+  },
+  {
+   "name": "Basic FM hit",
+   "change": "Oscillator A is heard, oscillator B is a sine at level 0, one octave down, and modulates A: depth 20 to 50 %, swept by hand until it speaks. Band-pass on A with a little drive and resonance, 20 to 40 %. An envelope on the cutoff with a short attack of 5 to 30 ms and a slightly lowered sustain gives a wash. Set cutoff and depth together by ear. Play it an octave lower than you think. Dotted eighth ping-pong echo. A band-pass sweep passes the whole spectrum from both sides, so FM gets grittier than with a low-pass. The numbers are our estimate. Record single hits over kick and bass, print, change the patch, print again: a set of related hits."
   }
  ],
  "notes": [
   "For the rhythm: record with quantise at 1/16, one key, double taps without thinking, and clean it up afterwards. That is less even than plain sixteenths and suits the changing colour.",
   "Tune the synth so that C plays the root, then write in C.",
   "Record dry and wet at the same time when chance is on. The pass will not come back.",
-  "An envelope of the level behind the distortion keeps the dirt even on every note. In front of it the tone gets cleaner as the note dies."
+  "An envelope of the level behind the distortion keeps the dirt even on every note. In front of it the tone gets cleaner as the note dies.",
+  "A lead of stepped vowels from a recorded phrase is a close relative. See the speech tables in wavetables.",
+  "A retrigger behind reverb and distortion cuts their tails too, so the repeats are hard. In front of them the tails blur it.",
+  "With one good source, step through different still filter shapes: each gives a relative for a question and an answer.",
+  "Print a mild and a screaming version and fade the harsh one in over the build. The extreme is for builds and not for the main line.",
+  "A little release makes notes natural, and one voice cuts each tail at the next note."
  ],
  "related": [
   "phaser-gated-lead",
@@ -187,7 +212,8 @@
   "forest-fm-sequence",
   "formants-and-vowels",
   "crushed-formant-squelch",
-  "vocoder-and-talkbox"
+  "vocoder-and-talkbox",
+  "lfo-shapes"
  ],
  "terms": [
   "robot",

@@ -83,12 +83,12 @@
   },
   {
    "name": "Low cut",
-   "sweet": "200 to 300 Hz",
+   "sweet": "about 250 Hz",
    "range": "120 to 500 Hz",
    "below": "fights the bass",
    "above": "thin",
-   "moves": "",
-   "basis": "estimate"
+   "moves": "on the whole lane. The ends are our estimate",
+   "basis": "once"
   },
   {
    "name": "Level against the main lead",
@@ -106,6 +106,15 @@
    "below": "a loop is heard",
    "above": "no pattern is heard",
    "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Echo times of three layers",
+   "sweet": "2/16, 3/16 and 3/8, the last one not ping-pong",
+   "range": "1/16 to 1/2",
+   "below": "repeats fuse with the hit",
+   "above": "repeats cross the next phrase",
+   "moves": "one time for each layer, so that repeats do not fall on each other",
    "basis": "once"
   }
  ],
@@ -179,6 +188,18 @@
   {
    "name": "Shot into shot",
    "change": "A dry first hit fades out while a second one fades in and carries the delay. Reads as one two-part sound."
+  },
+  {
+   "name": "Three gated voices on one held key",
+   "change": "One long note on the root of the bass drives three layers, each with its own step gate, attack almost 0, short decay. Layer one: a saw 12 to 24 semitones down, distorted, then high-pass or band-pass, all lows out: quirky mids. Layer two: a carrier whose phase is moved by a modulator two octaves down that has been distorted FIRST and is not heard itself. Layer three: a table of FM-like waves, tuned low, its phase moved by the distorted output of layer one. Draw each gate into the gaps of the others. A slow LFO or random over one or two bars moves the drive or filter of each layer, so the same pattern has another grain at each hit. Echo per layer: ping-pong 2/16, ping-pong 3/16, straight 3/8. Give each gate another length, not 4, 8 or 16, up to 32 steps. Tuning of layer one in semitones is our estimate."
+  },
+  {
+   "name": "FM stab on strength",
+   "change": "One voice. A sine at -1 octave, its phase moved at full or nearly full depth by a silent oscillator at -2 octaves whose table runs from a sine to more harmonics. An envelope with a very sharp decay, 20 to 60 ms, moves that table position, and a little the cutoff. Top layer: the short attack of a kick sample that LOOPS and follows the keys, so it plays as a rough robotic buzz, tuned up by 7 to 10 steps by ear. Only the FM goes through the filter, the buzz passes it. Strength of the note moves three things at once: level of the buzz by about 40 %, FM depth, cutoff. Then a high-pass and a band-pass in one, partly mixed and standing still, to lift the growling mids, light compression, stereo echo at 1/8 on both sides with high feedback and no ping-pong, low cut on the channel. Root with octave jumps, some overlaps, a fairly long glide that is not heard as a slide. The ms are our estimate."
+  },
+  {
+   "name": "Grid of printed one-shots",
+   "change": "No patch work at all: play the root through 5 to 10 quite different sounds, print each short, soft and hard apart where strength changes the tone. No echo in the print, a short reverb may stay. Transpose each source first, so that one key always gives the root: then every sample fits every place. Lay a proven rhythm on a muted lane as a guide and drop another sound on each of its steps by ear. Low cut at about 250 Hz on the lane, since many small hits add up to mud. Listen with the full track for hits that stick out and trim each clip. Then double some hits, reverse some and leave the grid every few bars. Echo goes on the lane. Rhythm and key stay, so any row of tones holds together."
   }
  ],
  "notes": [
@@ -187,7 +208,13 @@
   "One change every two bars leaves room for the echoes and sounds less looped than one per bar.",
   "Reversed simple sweeps are free extra shots.",
   "Because phase differs, plucks from free oscillators should be rendered several times and chosen.",
-  "A click in every step of the rhythm can be replaced by chance: hits spread evenly by rule, or notes with a probability, then frozen when they are good."
+  "A click in every step of the rhythm can be replaced by chance: hits spread evenly by rule, or notes with a probability, then frozen when they are good.",
+  "Three simple tones that never strike together read as one lively phrase and do not compete for level. It works with three separate synths as well. One patch only makes it easier to judge them together.",
+  "Fast rhythm, slow colour: steps in sixteenths, drive and filter over one or two bars.",
+  "Put one filter control per layer on a macro and one on decay, sustain and release of the gates. The same rhythm then fades voices in and out and gets softer or harder.",
+  "For single hits use note strength and not automation: one number per note sets noise, depth and cutoff, so each accent is a fixed colour you can call again. Automation is for slow change.",
+  "Before a drop or a break: copy the section backwards from the drop and take out pieces, more the earlier it is. Or put effects on single hits so that the energy grows.",
+  "Keep a small bank of note rhythms that have worked. Rhythm first, tone second."
  ],
  "related": [
   "dark-chord-stab",
@@ -197,7 +224,9 @@
   "fm-lead",
   "call-and-response",
   "psytrance-grid",
-  "polyrhythm-and-swing"
+  "polyrhythm-and-swing",
+  "resampling-and-freezing",
+  "chopped-bass"
  ],
  "terms": [
   "grid",
@@ -209,6 +238,8 @@
   "slices",
   "hits",
   "fm pluck",
-  "blips"
+  "blips",
+  "fm stab",
+  "techy stab"
  ]
 }

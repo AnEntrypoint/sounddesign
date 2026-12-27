@@ -22,7 +22,7 @@
    "range": "2 to 24 semitones",
    "below": "sounds like bad tuning",
    "above": "a zap",
-   "moves": "",
+   "moves": "7 semitones, fifth to root, is the melodic size, 24 the dive",
    "basis": "several"
   },
   {
@@ -36,12 +36,12 @@
   },
   {
    "name": "Glide between two long notes",
-   "sweet": "1/16 to 1/8 of a bar",
+   "sweet": "about 175 ms for one beat",
    "range": "30 to 400 ms",
    "below": "a step",
    "above": "never arrives",
-   "moves": "tempo",
-   "basis": "estimate"
+   "moves": "number of notes in a row, tempo. Set again after each change of the pattern. The ends are our estimate",
+   "basis": "once"
   },
   {
    "name": "Womp sweep",
@@ -87,6 +87,15 @@
    "above": "no harm at this end",
    "moves": "",
    "basis": "several"
+  },
+  {
+   "name": "Dive by a synced ramp",
+   "sweet": "24 semitones down within 1/2 bar",
+   "range": "12 or 24 semitones, within 1/4 to 1 bar",
+   "below": "a small gesture",
+   "above": "a whole bar mostly drags",
+   "moves": "fast fall, slow landing. 1/4 gives four dives in a bar",
+   "basis": "once"
   }
  ],
  "right": [
@@ -119,6 +128,16 @@
    "hear": "Two basses at once",
    "cause": "The normal bass was not removed",
    "fix": "Mute the notes under it"
+  },
+  {
+   "hear": "The bend is blurred",
+   "cause": "Two oscillators, noise or a moving filter hide the pitch",
+   "fix": "One oscillator, filter still, layers off"
+  },
+  {
+   "hear": "The slide is chopped",
+   "cause": "Ducker or filter pluck of the rolling bass still runs",
+   "fix": "Bypass both on the copy"
   }
  ],
  "variants": [
@@ -145,6 +164,14 @@
   {
    "name": "Per-note bends",
    "change": "Draw a different small bend for each held note, up on one and down on the next."
+  },
+  {
+   "name": "Glide drop for a break",
+   "change": "Kick, bass and perhaps percussion stop for one beat, later for two. A copy of the track's own bass fills the gap. Only one oscillator, the second makes a held note sound like a lead. Filter envelope off, cutoff still and low enough that mostly lows pass, 150 to 400 Hz by our estimate. Ducker off, level held. One voice, glide about 175 ms, two overlapped notes: from the octave or the fifth down to the root. Longer runs in the minor scale. Bypass the groove tools on the copy and do not delete them. Render three or more and try them at different phrase ends."
+  },
+  {
+   "name": "Synced dive",
+   "change": "The same bass cut to one oscillator, no noise, no layers, filter still and slightly more open for body, ducker off. One held root note. A falling ramp locked to the tempo goes to the coarse pitch, one way only, depth typed in as exactly 24 semitones. One turn lasts 1/2 bar. Bend the ramp so that it falls fast and then settles near the note, with a short flat piece at the end exactly on the root. The listener then hears the root before kick and bass return, and the join sounds meant. The patch fits every tempo."
   }
  ],
  "notes": [
@@ -157,7 +184,10 @@
   "dub-bass",
   "bass-patterns",
   "rubber-squelch",
-  "call-and-response"
+  "call-and-response",
+  "tension-and-release",
+  "drops",
+  "lfo-shapes"
  ],
  "terms": [
   "pitch bend bass",

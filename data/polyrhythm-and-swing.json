@@ -96,6 +96,24 @@
    "above": "a stream with a hole",
    "moves": "another number per layer",
    "basis": "estimate"
+  },
+  {
+   "name": "Gate length against pitch loop",
+   "sweet": "12 steps against 16",
+   "range": "any length except 4, 8 and 16",
+   "below": "loops drift too fast to follow",
+   "above": "the difference is not noticed",
+   "moves": "12 against 16 meets again after 48 steps",
+   "basis": "several"
+  },
+  {
+   "name": "Gate and LFO grid in a triplet part",
+   "sweet": "6 or 12 steps",
+   "range": "3 to 24, multiples of three",
+   "below": "too few places",
+   "above": "smears",
+   "moves": "8 or 16 steps fight a triplet bass",
+   "basis": "once"
   }
  ],
  "right": [
@@ -183,13 +201,21 @@
   {
    "name": "Tables of 4 and 5",
    "change": "Pitch steps in fours, colour steps in fives: repeats after 20 notes."
+  },
+  {
+   "name": "Triplet part",
+   "change": "Still four kicks a bar. Each beat has three equal parts: the kick and two bass notes. Change the grid to 1/8 triplets and not the time signature. A bar of 3/4 is something else: three kicks, and everything loops earlier. It is rare in dance music."
   }
  ],
  "notes": [
   "Note length makes accents too. On constant sixteenths a moving decay lets hats breathe, enough for a techno loop from noise.",
   "Snare on 2 and 4 is the anchor that allows everything else to be crooked.",
   "One LFO copied with other phases is a slow, controlled kind of chance.",
-  "Cut an eight-step sequencer to six steps for a rolling, triplet-like feel over a straight beat."
+  "Cut an eight-step sequencer to six steps for a rolling, triplet-like feel over a straight beat.",
+  "Keep pitch and trigger in two separate loops. The same notes under another gate are a new phrase, and with unequal lengths each note falls on another hit at every round while the pace stays even.",
+  "Gates of odd length and very small random changes of their decay and sustain never repeat exactly. That suits goa, which builds without an end.",
+  "Change the length of a loop over the track, for example from 16 steps to 6. The line develops slowly without a new note and falls back in line every few bars.",
+  "Hats and arpeggio must share the swing of the sixteenths, or they rub."
  ],
  "related": [
   "percussion-loops",
@@ -210,6 +236,8 @@
   "late",
   "humanise",
   "euclidean",
-  "off grid"
+  "off grid",
+  "triplet",
+  "3/4"
  ]
 }

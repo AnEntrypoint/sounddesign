@@ -168,7 +168,8 @@
  "notes": [
   "The same recording gives two families: a very short loop is a synth, a longer one with a moving start is a texture.",
   "A kick's transient is a good grain, since it holds everything from the lows to the air in a few milliseconds.",
-  "Cut a recording at a zero crossing, denoise it, and normalise before you make loops of milliseconds. Every flaw repeats a hundred times a second."
+  "Cut a recording at a zero crossing, denoise it, and normalise before you make loops of milliseconds. Every flaw repeats a hundred times a second.",
+  "A repeater set to the frequency of a note does the same with speech. See vocal-glitch."
  ],
  "related": [
   "croak-lead",

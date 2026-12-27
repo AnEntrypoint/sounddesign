@@ -180,6 +180,18 @@
   {
    "name": "Stuttering loop from one shot",
    "change": "Any one-shot in a sampler: a kick, a click, even a choir. Endless loop over a small part, loop end just past the point where a repeat would be heard, so plain hits play normally. A random value per note, one way only, shortens the loop: some hits become rolls, some short tones. Decay 60 to 200 ms, curved, opened and closed by a drawn one-bar shape that runs with the bar and does not restart on each note. Strength to sustain: weak notes are dry ticks, strong ones ring. 16 steps on one note, most strengths low, a few raised, some muted. A band-pass on a parallel lane, mixed below the dry sound. If all turns tonal, take a longer sample. Swap the sample and you have a related loop. Times are our estimate."
+  },
+  {
+   "name": "Four groups of samples",
+   "change": "About 16 mixed one-shots, acoustic and digital, in four groups, by chance. Each group has its own place left or right, 20 to 60 %, for example one left and three right or two and two, and its own high-pass: 150, 300, 600 and 1200 Hz. Each group gets one colour: saturation, distortion, compression or a frequency shift. Hardly any echo or reverb inside. One compressor over the sum, 2 to 4 dB, attack 10 to 30 ms. Hits go into the gaps of kick, hat and snare. Then find the steps where nothing plays at all and fill them with ONE quiet sample, attack softened to 5 to 15 ms, 12 to 18 dB down. Follow a hit always with one from another group, so the sound jumps like a player with many drums. Groups, own filters and ghost fills are taught, the numbers are our estimate."
+  },
+  {
+   "name": "Crusher build",
+   "change": "Bit or rate reduction and a filter on the loop, both automated over 2 to 8 bars, some hits taken out. The tension ends when the clean full loop drops in. Not a permanent sound."
+  },
+  {
+   "name": "Shaker with a constant room",
+   "change": "A shaker loop, high-passed hard, 500 Hz and up, ducked in time with the kick. A copy on a second channel with a lot of reverb runs quietly through the whole track. It glues dry samples into one space. For dark, atmospheric techno. The Hz are our estimate."
   }
  ],
  "notes": [
@@ -189,7 +201,12 @@
   "Raw samples come in too loud. Start low and bring them up. Turning down later always feels like a loss.",
   "Before the open hat enters play the same offbeat with a closed one. When the open hat takes over the energy rises without a new idea.",
   "Extra hits: tune each a little differently and shift its start slightly, on the grid and inside the sample. Try places while the loop runs.",
-  "Film-type hits, clicks of machines and odd noises between the beats: copies on several channels, each with its own EQ, room and rhythm. This detail makes the groove of organic psytrance."
+  "Film-type hits, clicks of machines and odd noises between the beats: copies on several channels, each with its own EQ, room and rhythm. This detail makes the groove of organic psytrance.",
+  "Samples from many sources have uneven attacks. Level big differences per hit first, then one shared compressor makes them one instrument.",
+  "Set the places roughly at first, and finely when the groove runs.",
+  "Save the routing of four groups as an empty rack and swap the samples.",
+  "A stiff kick, snare and hat pattern is common in psytrance. An irregular layer of samples on top brings the human part.",
+  "A conga or bongo loop cut in pieces, each pitched by hand with a controller, is the older way to the bubbling hand-drum line. One hit with a random pitch per note comes close, see synth-percussion."
  ],
  "related": [
   "breakbeats",
@@ -199,7 +216,9 @@
   "probability-and-sequencers",
   "polyrhythm-and-swing",
   "resonators-as-effects",
-  "claps"
+  "claps",
+  "stereo-width",
+  "compression-and-transients"
  ],
  "terms": [
   "perc loop",

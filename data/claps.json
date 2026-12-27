@@ -133,6 +133,10 @@
   {
    "name": "Loose hands",
    "change": "Shift every hit by up to 8 ms and change the gain by 1 to 2 dB. Organic grooves only."
+  },
+  {
+   "name": "Echo clap as raw material",
+   "change": "A natural clap in which hands are heard, with echo and reverb, printed to a new sample. Reverse it or send it through again. Swap other drums into the same chain: a set of related hits and transitions for techno."
   }
  ],
  "notes": [

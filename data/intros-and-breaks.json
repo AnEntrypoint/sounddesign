@@ -175,13 +175,21 @@
   {
    "name": "Way out of a break",
    "change": "Play the full progression, then only its first part once more, let that ring out while filter and echo feedback rise, then bring in kick and bass. It also leads into a break. Make sure that the notes have stopped, or the echo never dies."
+  },
+  {
+   "name": "Washed chord break",
+   "change": "Another patch on the chord notes of the drop, some notes moved to other octaves. Chorus, large reverb, ducking in quarters. Same harmony, no stabs."
   }
  ],
  "notes": [
   "Sounds that are wrong for the drop, too soft, too long, too odd, are often right here. Keep them.",
   "Slower tempo makes the same delay throws last longer. Material for breaks can be made at half tempo.",
   "A short mute before a new layer makes it audible without raising it.",
-  "A part can announce itself: its own loop with three of four hits muted and a long echo. See delay-throws."
+  "A part can announce itself: its own loop with three of four hits muted and a long echo. See delay-throws.",
+  "In goa the break often keeps the four kicks and only the bass leaves. The energy drops but the endless build is not broken.",
+  "A layer that enters straight over bare kick and bass is abrupt. A snare roll of one bar with rising strength or an opening filter leads it in without a full break.",
+  "Two versions of one melody: a simple one for the intro, a fuller one for the build.",
+  "For a build-up render the drums of the drop and filter them."
  ],
  "related": [
   "drops",
@@ -191,7 +199,8 @@
   "transitions",
   "impacts",
   "tension-and-release",
-  "generative-patches"
+  "generative-patches",
+  "drum-rolls-and-fills"
  ],
  "terms": [
   "breakdown",

@@ -68,8 +68,8 @@
    "range": "0 to 8 ms",
    "below": "no harm at this end",
    "above": "the front goes soft",
-   "moves": "1 to 4 ms when a sampled click goes first, 25 to 30 ms when a separate punch sine carries the front",
-   "basis": "estimate"
+   "moves": "1 to 4 ms when a sampled click goes first, 25 to 30 ms when a separate punch sine carries the front, 10 to 30 ms for a still low layer under a sweep. That a layered body needs a softer attack is taught several times, the short times are our estimate",
+   "basis": "several"
   },
   {
    "name": "Dip after the click",
@@ -167,7 +167,7 @@
   },
   {
    "name": "Self-ringing filter as the body",
-   "change": "A steep low-pass with so much resonance that it whistles. Its cutoff falls from high to low with a very fast envelope. Mix a little oscillator or noise under it for a dirty, analog undertone. See techno-kick-and-rumble."
+   "change": "A steep low-pass with so much resonance that it whistles. Its cutoff falls from high to low with a very fast envelope. Mix a little oscillator or noise under it for a dirty, analog undertone. See techno-kick-and-rumble. Without the undertone it is the clean kick of early goa, a way for synths that have no sine wave. End the fall at 45 to 55 Hz."
   },
   {
    "name": "Two-part kick",
@@ -184,6 +184,18 @@
   {
    "name": "Level curves by style",
    "change": "The pitch curve hardly differs between styles, the level curve does. Full-on: short, front, body and tail within about 3 dB, 100 to 170 ms. Forest: full front, a small dip of 2 to 4 dB into the body, then a very quick stab of tail with a boxy end, 90 to 130 ms, the most punch. Progressive: strong click, a deep hole of 8 to 15 dB at 10 to 40 ms where the body would be, then a long tail of 220 to 350 ms, soft and deep. Slow organic psytech: hardly any click, see goa-and-soft-kicks. The shapes are taught, the numbers are our estimate."
+  },
+  {
+   "name": "Two voices, tail drawn to a reference",
+   "change": "Voice one is only the click: a sine with a very fast bend, 3 to 10 ms. Voice two is punch and body. Shape both roughly, then tune them against each other while both sound. One drawn volume curve over the sum gives the tail the outline of a kick you trust. Compressor, where attack and release matter most, then a second gentle one for an even, bubble-like tail. EQ last, see kick-processing. Trim the end against the bass. Order: click, body, tuning, curve, compression, EQ, low lift, print, trim. The ms are our estimate."
+  },
+  {
+   "name": "Sweep and hum",
+   "change": "Layer one is only the falling sweep: a large bend, a short curved level that dips quickly. Layer two is the same oscillator standing still on the root, for example A at 55 Hz, with an attack of 10 to 30 ms, so it rises while the sweep falls, then a decay of 100 to 250 ms. One trigger for both. Tune only the still layer to the track, set the sweep by ear. It is cleaner than transposing the whole kick. The ms are our estimate."
+  },
+  {
+   "name": "One control from soft to hard",
+   "change": "A sine with a fixed start phase, a very steep one-way pitch curve that runs once, and ONE control on its depth: low is a soft goa kick, high a punchy full-on or progressive one. Level: sustain 0, shorter decay, little release. Instead of still more sweep add the front of a kick sample, once per note, low in level. A little compression, some distortion only for hard night styles."
   }
  ],
  "notes": [
@@ -193,7 +205,14 @@
   "A kick stays almost the same for a whole track. Prepare it once with care, print it to one sample, and spend live modules and voices on sounds that change.",
   "Time is frequency in a sweep. A shorter tail removes boom, a fade-in removes click, a dip in the middle removes body. Do it here before you reach for an EQ or a compressor.",
   "The first milliseconds of a sweep stand out in level. Lower them in the level curve first. Otherwise a limiter reacts to them and not to the body, and differently at each pitch.",
-  "If one curve can not bend enough, add a second and much shorter envelope to the pitch: 20 semitones in about 10 ms for the click, 4 more in about 80 ms for the body."
+  "If one curve can not bend enough, add a second and much shorter envelope to the pitch: 20 semitones in about 10 ms for the click, 4 more in about 80 ms for the body.",
+  "A layer judged alone misleads: the click by itself sounds wrong. Build it by the look of the first cycle and judge when all layers play.",
+  "Two layers loud at the same moment add up or cancel in the lows. Adjust the decay of the first and the attack of the second together.",
+  "Attack and decay alone can not shape a body. Use a level envelope with curves and more stages.",
+  "Change only the top layer, a sample or a synth click, and one low layer gives many kicks.",
+  "Start at the crest of the sine for a harder edge, at zero for a softer one. The jump from silence to the crest is itself a click. Use it when no click layer goes on top, since with one it makes a needle at the front.",
+  "Play the finished synth kick on neighbouring notes against the bass and choose by ear. It need not be the root: in one track in D the kick stood on G.",
+  "A triangle brings a few more harmonics and works as well as a sine. Other waves rarely fit."
  ],
  "related": [
   "kick-click-and-punch",
@@ -202,7 +221,8 @@
   "kick-and-bass-fit",
   "goa-and-soft-kicks",
   "techno-kick-and-rumble",
-  "pitch-envelopes"
+  "pitch-envelopes",
+  "reference-listening"
  ],
  "terms": [
   "bass drum",

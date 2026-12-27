@@ -143,7 +143,8 @@
  "notes": [
   "Clipping is better than velocity for matching octaves here, because it adds edge while it lowers the peak.",
   "The first melody for such a line: down, up, four times down, up, down, up, four times down, up.",
-  "The groove of a garage bass is set by the filter attack. Change it by 10 ms steps against the drums."
+  "The groove of a garage bass is set by the filter attack. Change it by 10 ms steps against the drums.",
+  "A single softer square with a 12 dB filter, 1 s of decay, slides of 130 ms and slightly NEGATIVE key tracking is the calm relative: see progressive-bass. Full tracking keeps short octave jumps equally bright, slightly negative tracking keeps long notes warm."
  ],
  "related": [
   "bass-patterns",
@@ -151,7 +152,8 @@
   "rolling-psytrance-bass",
   "saturation-and-clipping",
   "acid-bass",
-  "reese-and-wobble"
+  "reese-and-wobble",
+  "progressive-bass"
  ],
  "terms": [
   "square bass",

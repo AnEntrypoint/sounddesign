@@ -159,7 +159,11 @@
   "Limits for level, brightness, length and pitch, measured once when the sound was approved, show later whether an update of the synth or an edit has changed it. Our own set is guarded in that way: the mean of three to six notes, with some room for chance.",
   "Any new parameter should mean as before at its zero, so old sounds stay as they were.",
   "Fixed numbers for sounds, not places in a list, keep saved songs intact when the list changes.",
-  "Save each version you like at once, before you experiment on it."
+  "Save each version you like at once, before you experiment on it.",
+  "A patch that holds several layers, each with its own pitch loop, gate and effects, all played by one held note, is a whole bed of chords and lead. Save it. In a new project change key and a few settings: a quick start in your own handwriting.",
+  "A multisampled bass can grow with your tracks: tune only the keys the current track uses, compare with references, save, and go on with the next track. After some projects the whole range is good.",
+  "A well chosen preset for the one standout lead is fine, above all in a style you do not know yet, when the rest is your own.",
+  "Changed glide time, wave and filter give a copied structure its own face."
  ],
  "related": [
   "what-makes-a-sound-good",

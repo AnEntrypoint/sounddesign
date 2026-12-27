@@ -172,13 +172,18 @@
   {
    "name": "Strummed strike",
    "change": "A short delay with moderate feedback before the bank turns one strike into several. Chorus or reverb in the same place gives a soft onset."
+  },
+  {
+   "name": "Stacked trailer drum",
+   "change": "Several samples at once from deep log drums and timpani, each in its own slot, 3 to 5 of them. Release long, 1 to 3 s, so that they ring out: with a short one the drum sounds hollow. Strength is the accent. Several random sources at a rate of 0 Hz: each takes one new value per note and holds it, a roll of the dice and no wobble. Send them lightly to pitch (up to 20 cents), start, level (1 to 2 dB) and cutoff. Write a quick rhythm with clearly different strengths. For cinematic hits. Slots, release and depths are our estimate."
   }
  ],
  "notes": [
   "Metal, glass and wood models make better drums than the skin models of many synths.",
   "Doubling a resonant filter in series lengthens its ring without more resonance.",
   "A traced drum plays clean at any pitch if both tone and noise follow the keys.",
-  "To retune a recorded drum, shift it by hertz. The ratios change as on a skin that is tightened."
+  "To retune a recorded drum, shift it by hertz. The ratios change as on a skin that is tightened.",
+  "Programmed drums sound played by three things: tails that may ring, strengths that differ per hit and set the accent, and a tiny random change on each hit."
  ],
  "related": [
   "modal-resonators",
@@ -187,7 +192,8 @@
   "synth-percussion",
   "snare-synthesis",
   "bells-and-mallets",
-  "velocity-and-ghost-notes"
+  "velocity-and-ghost-notes",
+  "impacts"
  ],
  "terms": [
   "tabla",

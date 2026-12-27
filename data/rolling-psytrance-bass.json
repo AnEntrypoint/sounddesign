@@ -38,12 +38,12 @@
   },
   {
    "name": "Low-pass slope",
-   "sweet": "18 dB per octave",
+   "sweet": "18 dB per octave, or 12 dB where that is the cleaner one in your synth",
    "range": "12 to 24 dB per octave",
    "below": "12 dB leaves a buzzing top",
    "above": "24 dB closes too fast, the note becomes a thud",
-   "moves": "a gentler slope wants a shorter decay",
-   "basis": "once"
+   "moves": "a gentler slope wants a shorter decay. Two answers are taught: 18 dB, and 12 dB after trying every slope from 6 dB up. Loop the line and choose by ear",
+   "basis": "several"
   },
   {
    "name": "Resonance",
@@ -168,6 +168,16 @@
    "hear": "Thin against the kick",
    "cause": "Too much energy above 200 Hz or a high-pass on the bass",
    "fix": "Remove the high-pass, lift the first harmonic in the wave by 1 to 3 dB"
+  },
+  {
+   "hear": "Hits are uneven or slightly distorted in a new patch",
+   "cause": "Hidden defaults: random start phase, often at 100 %, and a resonance of about 10 %",
+   "fix": "Set both to 0 before anything else"
+  },
+  {
+   "hear": "A layer sounds raw and buzzy over the bass",
+   "cause": "The second oscillator or the click does not go through the filter",
+   "fix": "Route every source of the bass into the same filter"
   }
  ],
  "variants": [
@@ -201,7 +211,15 @@
   },
   {
    "name": "Printed notes",
-   "change": "Print each note of the finished bass, two to three octaves from D upward, one sample per note, at a healthy level. Set each start on the zero crossing just before the first jump. Play them with the envelope of the sampler, two decays: a slow one for the body and a fast one for the end. That gives the long body and the clean end together, which a live envelope does not. Two or three such basses serve many tracks."
+   "change": "Print each note of the finished bass, two to three octaves from D upward, one sample per note, at a healthy level. Set each start on the zero crossing just before the first jump. Play them with the envelope of the sampler, two decays: a slow one for the body and a fast one for the end. That gives the long body and the clean end together, which a live envelope does not. Two or three such basses serve many tracks. Take every semitone. One sample stretched over several keys changes speed and tone. Two layers chosen by strength work well: normal, and a second set printed with the filter more open and a longer decay. Set strength to level at zero."
+  },
+  {
+   "name": "Foundation, one saw and one curve",
+   "change": "One saw, start phase fixed, 12 dB low-pass, resonance 0. A single curve on the cutoff, started again by each note: an envelope, or better a one-shot LFO drawn with a rounded, meaty start and a smooth tail that ends at the note. Depth 2.5 to 3.5 octaves, length one sixteenth, by our estimate. Nothing else until the curve is right. Zoom in, change the bend by small steps on the loop, before any other part plays: once a full arrangement lies on top you can not hear what the lows do."
+  },
+  {
+   "name": "Halo and kick click",
+   "change": "A second oscillator with 2 voices, detune 5 to 12 cents by our estimate, clearly quieter than the saw, 10 to 15 dB, for a little air round it. Sweep the detune first, then set the level. Too loud and it competes with the hit. A third source plays the front of a kick sample once per note, just loud enough to add bite and not be heard as a hit of its own. All three go through the SAME filter, so the click opens and closes with the bass. Step through several kick fronts and take the first that punches: the match depends on the bass."
   }
  ],
  "notes": [
@@ -220,7 +238,9 @@
   "kick-and-bass-fit",
   "bass-patterns",
   "bass-sub-and-harmonics",
-  "psytrance-grid"
+  "psytrance-grid",
+  "resampling-and-freezing",
+  "progressive-bass"
  ],
  "terms": [
   "psy bass",

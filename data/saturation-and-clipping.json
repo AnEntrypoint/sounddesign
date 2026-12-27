@@ -87,6 +87,15 @@
    "above": "a dial that only gets louder",
    "moves": "",
    "basis": "ours"
+  },
+  {
+   "name": "Clip mixed beside the clean sound",
+   "sweet": "30 to 60 % wet at 30 to 80 % drive",
+   "range": "10 to 80 % wet",
+   "below": "no change",
+   "above": "flat, lows lost",
+   "moves": "leads 30 to 60 %, basses about 40 % wet at 80 % drive",
+   "basis": "several"
   }
  ],
  "right": [
@@ -155,7 +164,9 @@
  "notes": [
   "Clipping evens octave jumps better than strength values do, since the louder notes also gain edge.",
   "Saturation, then EQ, then printing is tone design. The same on the finished bass in the mix is repair.",
-  "A temporary drive on the low end is a good test for mistakes in kick and sub."
+  "A temporary drive on the low end is a good test for mistakes in kick and sub.",
+  "On a classic subtractive synth the level of the oscillators into the filter is a drive control. Above about 80 % it overdrives the filter a little: sweeter for leads, wrong for clean lush sounds. Many patches start with all of them at 100 %, so turn them down first.",
+  "Drive only the mids and highs: low cut in front of the driven path and the clean sound mixed back. Grit on top, clean low mids."
  ],
  "related": [
   "distortion-chains",

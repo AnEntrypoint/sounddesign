@@ -21,7 +21,7 @@
    "range": "1/32 to 1/2 (ends estimated)",
    "below": "the line drags and changes read as sections",
    "above": "a blur of ticks",
-   "moves": "tempo; two sources at different rates (1/16 and 1/8, then 1/8 dotted) shift against each other",
+   "moves": "tempo; two sources at different rates (1/16 and 1/8, then 1/8 dotted) shift against each other. A quarter is taught as well, for long gated notes",
    "basis": "several"
   },
   {
@@ -161,6 +161,10 @@
   {
    "name": "One way from a safe place",
    "change": "Put the setting where it sounds right and let chance move it in one direction only. Many hits stay clean and some go wild."
+  },
+  {
+   "name": "Three ways to a stepped random",
+   "change": "1: a sample and hold on a clock, 1/16 or a quarter, under a held note. 2: a square LFO on the grid, a second LFO on its depth, and a third, very slow one of about four bars on the speed of the second. It seems random and never leaves the grid, and it works where no random source exists. 3: a random value at each note start. That needs separate notes, for example six sixteenths and a gap, attack at 0, and the notes decide where the change falls."
   }
  ],
  "notes": [
@@ -174,7 +178,11 @@
   "In our own engine variation is never put on pitch or phase, so basses stay exact while their colour differs.",
   "Clock every random source from the sixteenths, even wild ones on pitch, tone type or decay. On the clock it still counts as rhythm, free running it sounds like an accident.",
   "Random pitch: limit it to the notes of one chord. A whole minor scale holds every passing note and sounds chaotic.",
-  "A noise recording pitched so far down that no hiss is left is a smooth random source. Each recording has its own handwriting."
+  "A noise recording pitched so far down that no hiss is left is a smooth random source. Each recording has its own handwriting.",
+  "What a stepped random does depends on its target: on a filter it bubbles, on a table position the whole tone changes. For the second use a table made from recordings. A saw to square table hardly changes and sounds dull.",
+  "The machine offers, you choose. The musical part is where a good moment stands beside your own lines.",
+  "Set the direction: one way keeps the value as the lowest point, both ways moves around it. Random pitch that only goes up sounds one-sided.",
+  "After some trials draw the steps you liked as a fixed shape over one or more bars. Good moments then come back, and accents fall where the groove needs them."
  ],
  "related": [
   "random-fm-line",

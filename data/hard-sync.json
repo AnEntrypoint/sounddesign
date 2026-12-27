@@ -86,6 +86,15 @@
    "above": "random colours",
    "moves": "each is another strong overtone",
    "basis": "estimate"
+  },
+  {
+   "name": "Sync amount on a percent control",
+   "sweet": "35 to 45 % for a pluck, just over half for a lead",
+   "range": "20 to 75 %",
+   "below": "a tint",
+   "above": "low mids disappear",
+   "moves": "75 % is the taught stop for a swept lead. The scale differs between synths",
+   "basis": "several"
   }
  ],
  "right": [
@@ -154,7 +163,8 @@
   "Unlike FM, sync can't get out of tune by its ratio: any slave pitch gives a harmonic tone.",
   "Detuned stacks should sync each voice to its own master, or the voices stop beating.",
   "A drive behind sync mostly adds hiss. In front of a drive a low-pass is worth more.",
-  "Most numbers here are estimates. Treat them as a start."
+  "Most numbers here are estimates. Treat them as a start.",
+  "Sync loses low mids as it goes up. A plain sine or an unsynced copy of the oscillator at the note gives them back. Leave that one unmoved."
  ],
  "related": [
   "sync-lead",

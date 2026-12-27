@@ -98,6 +98,15 @@
    "above": "none",
    "basis": "once",
    "moves": ""
+  },
+  {
+   "name": "Range of one gliding string",
+   "sweet": "about two octaves",
+   "range": "one to three octaves",
+   "below": "jumps between strings",
+   "above": "slides betray a synth",
+   "moves": "one voice per string",
+   "basis": "once"
   }
  ],
  "right": [
@@ -135,7 +144,7 @@
  "variants": [
   {
    "name": "Pluck to bow",
-   "change": "One control moves the peak of the exciter envelope from a spike at the start to a slow rise and fall and lowers its height, since the bow is much louder. Halfway gives a light pluck that a bow takes over. The amp attack has to reach zero at the pluck end or the pluck is lost."
+   "change": "One control moves the peak of the exciter envelope from a spike at the start to a slow rise and fall and lowers its height, since the bow is much louder. Halfway gives a light pluck that a bow takes over. The amp attack has to reach zero at the pluck end or the pluck is lost. Only the strike decides the instrument: swap the pick for a bow recording, one voice, one range, glide kept, no drive and no cabinet, and the guitar reads as a sitar or dulcimer."
   },
   {
    "name": "Mallet, pluck, bow",
@@ -168,12 +177,18 @@
   {
    "name": "Drawn exciter",
    "change": "A hand-drawn one-shot curve with odd humps as the exciter's envelope, on noise, on an oscillator of any tuning, or on both. An ordinary envelope can't make these humps. Comb tuning 0 for the played note, -12 for an octave lower."
+  },
+  {
+   "name": "Overdriven guitar",
+   "change": "A string model struck by a recorded pick. Mix: mostly string, a little of the pick itself, a trace of white noise. Pick position by ear. Brightness at about 70 %, loop cutoff lowered so that upper harmonics die first, decay shortened to 1 to 3 s. Every string is a voice of its own: one voice, glide in proportion to the distance, a range of about two octaves, slightly other glide times. Vibrato on pitch, small, fading in after 300 to 600 ms, depth AND speed by key pressure. All strings into ONE chain: overdrive with input and drive at full and its output down, a second crunch at about 30 %, output down, then a speaker cabinet with a condenser microphone, plate reverb. The cabinet turns the fizz into a guitar. Seconds and ms are our estimate."
   }
  ],
  "notes": [
   "Curved modulation responses sound organic, straight ones mechanical.",
   "Two short all-pass stages in series, doubled with slightly different times, make a small spring-like space inside the patch.",
-  "Pan, distance and attack set players apart more than other notes do."
+  "Pan, distance and attack set players apart more than other notes do.",
+  "Keep a little of the raw strike in the mix: the pick for a guitar, the mallet for a marimba. It makes the model believable.",
+  "Vibrato comes late and small. Too much is heard at once."
  ],
  "related": [
   "string-models",
@@ -181,7 +196,8 @@
   "bells-and-mallets",
   "bowed-and-blown-tones",
   "comb-pad",
-  "velocity-and-ghost-notes"
+  "velocity-and-ghost-notes",
+  "distortion-chains"
  ],
  "terms": [
   "guitar",
@@ -191,6 +207,9 @@
   "oud",
   "koto",
   "plectrum",
-  "strum"
+  "strum",
+  "electric guitar",
+  "sitar",
+  "dulcimer"
  ]
 }

@@ -141,11 +141,19 @@
   {
    "name": "Chesty middle",
    "change": "For slow organic psytech. The usual sine sweep, but its level starts almost at zero and curves in over 10 to 25 ms. The high part of the sweep is hidden, the loudest point lies in the middle, 40 to 80 ms after the start. A round punch with hardly a click. The slow start is taught, the times are our estimate."
+  },
+  {
+   "name": "Chest and click, crossfaded",
+   "change": "Two layers of a sine with a pitch envelope, both tuned together. Chest: a SMALL pitch fall, about a fifth of the full bend range (8 to 16 semitones by our estimate), the curve bent far inward, level attack 3 to 8 ms, so that the click has its own place. Its decay shapes the thump: 150 to 300 ms. Click: the bend at 80 to 100 % of its range (40 semitones and more), very short, decay 5 to 20 ms. One crossfader between the two chooses boom or click. Four on the floor. Boomy, with a round goo in the low mids: the kick of classic goa. Bend amounts and layers are taught, semitones and ms are our estimate."
   }
  ],
  "notes": [
   "If the source is a stereo recording from two crossed microphones, listen to each side alone. One is drier and more direct. Copy that one to both sides instead of summing them.",
-  "Use EQ only after the timing of the layers is right. Most dullness and most needles come from timing."
+  "Use EQ only after the timing of the layers is right. Most dullness and most needles come from timing.",
+  "When the front is lost, soften the attack of the body before you raise the click. Too long an attack takes the punch away. Do this before you design the click.",
+  "Tune the finished kick against the bass in very small steps and by ear. It may sit best slightly off the key of the bass.",
+  "A click that seems too strong alone can be right with the bass. Decide its level when both play.",
+  "The depth of the pitch curve alone leads from a soft goa kick to a hard one. See the one-control version in kick-synthesis."
  ],
  "related": [
   "kick-synthesis",
@@ -153,7 +161,8 @@
   "kick-tail-and-tuning",
   "psydub-structure",
   "dub-bass",
-  "goa-arp"
+  "goa-arp",
+  "goa-bass"
  ],
  "terms": [
   "warm kick",

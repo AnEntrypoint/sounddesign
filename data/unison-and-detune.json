@@ -124,6 +124,15 @@
    "above": "rough above about 10 Hz",
    "moves": "the speed is the difference in Hz and doubles with each octave",
    "basis": "estimate"
+  },
+  {
+   "name": "Voices of a clean detuned techno saw",
+   "sweet": "2",
+   "range": "2 to 4",
+   "below": "no beating",
+   "above": "blurred, a trance stack",
+   "moves": "an octave lower is fatter",
+   "basis": "once"
   }
  ],
  "right": [

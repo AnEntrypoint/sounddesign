@@ -173,6 +173,10 @@
   {
    "name": "Beating sine stack",
    "change": "Three to five units, each a sine with 3 to 7 voices of its own, on different octaves or harmonics, detune 2 to 8 cents and spread a little different in each. The same settings on all would swell together. A little audio-rate phase modulation from one unit into another. Three free LFOs of 0.03 to 0.15 Hz with tiny depth, crossed: LFO one on the detune of unit A and the spread of unit B, and so on. Units split over two lanes, each with a ping-pong echo and reverb at slightly other settings, both into one lane with a low cut and a shared reverb. One voice with glide, so that notes melt. No filter. If a low oscillator only serves to move the others, keep it and cut its lows in the EQ. Voices, cents and rates are our estimate."
+  },
+  {
+   "name": "Reese below, pure tones on top",
+   "change": "A big atmosphere built by band. Low: a detuned reese, two saws 10 to 25 cents apart, low-pass at 200 to 400 Hz. Mids: related reese layers, high-passed at 250 Hz. Top: something quite different, for example sine tones that wander in pan, one turn in 4 to 12 s. A moving filter only on the top layer. The slow beating below and the pure moving tones above are the contrast. Listen to the top alone with its filter open and judge its movement. The numbers are our estimate."
   }
  ],
  "notes": [

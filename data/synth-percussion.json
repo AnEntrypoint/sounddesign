@@ -168,13 +168,37 @@
   {
    "name": "Skin pluck",
    "change": "Near triangle wave with stretched partials and no wires, a little of the feeding delays mixed in, longer reverb."
+  },
+  {
+   "name": "Noise steered by random notes",
+   "change": "Only noise, slightly coloured. Hold one note name over several octaves, C2 to C7, and let a random arpeggiator with a range of 48 semitones choose. The pitch of the notes is never heard: they steer. Note to the cutoff of a resonant low-pass, strongly but not fully, 60 to 85 %. Note to resonance, a little. Note to decay, reversed: high notes are shorter, 200 ms at the bottom to 20 ms at the top. An own envelope adds a little to the cutoff: lower the note amount when you add it, or both hit the limit. A slow LFO on the decay over some bars. Ping-pong echo at dotted 1/8. No random source is needed. Percent and ms are our estimate."
+  },
+  {
+   "name": "Tribal FM line",
+   "change": "Carrier: a square with rounded corners. Modulator: a sine that is not heard. An envelope at full amount on the FM depth, very short, 4 to 80 ms, sustain 0: the stick. A slower level envelope of 100 to 250 ms, sustain 0: the body. Band-pass of 24 dB, driven, its mix on a control. ONE step pattern of 16 steps, one bar long, moves everything a little: shape of the carrier, both decays, cutoff, depth and delay time of a chorus. The chorus with short times and more feedback rings like a skin struck at other places. The echo mix swells over two bars. Write running sixteenths on one note first, change the notes last: sparse, random or arpeggiated. Noise or a drum front on top if it lacks attack. It sounds like one player, since all moves with one pattern. How short the FM envelope was is unclear, so take the ms as our estimate."
+  },
+  {
+   "name": "Bongo with a new pitch on each hit",
+   "change": "One single bongo or conga hit, one-shot, played by the synth. A random value for each note moves its pitch BOTH ways, 2 to 7 semitones; upward only sounds one-sided. High-pass of 6 dB combined with a flanger, or a high-pass and a flanger behind it. Strength goes to three places: decay (soft 40 ms, hard 200 ms), cutoff and resonance or flanger feedback. Tap the line while kick and bass run, quantise to sixteenths, then shape the groove in the row of strengths alone. Set the chance first and then step through samples, since some take pitching better. Low cut. Print several takes dry and put a dotted eighth ping-pong echo on the audio. Semitones and ms are our estimate."
+  },
+  {
+   "name": "Digital blip",
+   "change": "A wavetable from noisy or spectral material with a wet, odd colour. Pitch envelope at full depth on the coarse pitch, sustain 0, decay 10 to 40 ms. Level also sustain 0, 50 to 150 ms. A short odd attack sample on top, restarted by each note. A compressor behind it makes one hit of noise and tone. The falling pitch makes it a drum, the table only gives the colour. The ms are our estimate."
+  },
+  {
+   "name": "Metal from a very short echo",
+   "change": "The digital blip, or any dry hit, into an echo with sync off, both sides linked, time 2 to 12 ms, feedback 70 to 95 %, never 100 %. It rings like a tuned pipe: 5 ms is 200 Hz. The time sets the note, the feedback the length. The numbers are our estimate."
   }
  ],
  "notes": [
   "Percussion that has no job in the groove should not key-track. Percussion that answers the lead should.",
   "Record minutes of a random patch without delay, keep the best 5 %, put the delay on the cuts.",
   "A bubbling random line with a short level envelope is percussion too. See forest-bubble-line.",
-  "For a drum that goes without a seam from pure tone to noise see the FM voice in snare-synthesis."
+  "For a drum that goes without a seam from pure tone to noise see the FM voice in snare-synthesis.",
+  "The exact pitch hardly matters for percussion, so FM may be set as wildly as you like.",
+  "Let random patches run, record them and keep the good loops. That builds a percussion library of your own.",
+  "Any plucky, distorted, short sound can carry the rhythm in place of acoustic drums. Mute the synth parts while you design it, or you judge the wrong thing.",
+  "Print a synth drum while you turn its controls for a few minutes, slice at the hits and load the slices in a sampler. That is a kit of its own, faster than one export per sound."
  ],
  "related": [
   "physical-drums",
@@ -183,7 +207,10 @@
   "band-pass-ringing",
   "fm-ratios-and-operators",
   "percussion-loops",
-  "zaps"
+  "zaps",
+  "modulation-effects",
+  "comb-filters",
+  "random-per-note"
  ],
  "terms": [
   "blip",

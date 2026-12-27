@@ -153,6 +153,14 @@
   {
    "name": "Found sound as a drum",
    "change": "Compress to lift the middle and tame the hard attack, bias against the lean, limiter on top."
+  },
+  {
+   "name": "Expander behind the effects",
+   "change": "For a gated line whose gaps are full of echo and reverb. An expander lowers what lies under its threshold in a curve and does not shut as a gate does: the notes stand apart again and the tail stays. Threshold just under the notes, ratio 1.5 to 3, 4 to 10 dB of reduction, release 80 to 200 ms. Light compression behind it, then ducking. The method is taught, the numbers are our estimate."
+  },
+  {
+   "name": "Gate that removes a click",
+   "change": "For a drum that falls together with a kick. Raise the threshold until only the click passes. Lengthen the attack of the gate until that click is gone, 3 to 15 ms by our estimate. Then lower the threshold until the body and tail are back. Hearing the click alone first makes the setting easy. The hit now starts late: render it, cut the empty front off, fade in over 1 to 2 ms and set it on the grid. See snare-processing."
   }
  ],
  "notes": [
@@ -161,7 +169,9 @@
   "On acoustic models use the compressor without make-up gain, just to keep the strike down.",
   "Choose the attack by what shall be heard. Slow: the first peak passes and stands out against the tail. Fast: the whole hit is held. A transient shaper reaches a similar result more directly.",
   "Balance layers by level and envelope first, then separate by EQ, then compress, then colour. Effects on a wrong balance repair the wrong thing.",
-  "On drums a lower bit depth also evens the level. See bit-and-rate-reduction."
+  "On drums a lower bit depth also evens the level. See bit-and-rate-reduction.",
+  "A formant filter or a resonant band-pass that jumps needs a compressor BEFORE the echo: growls and piercing tones come closer, and the repeats are even as well.",
+  "Set the limiter behind a resonant sweep so that it only touches the peaks while the filter is low. It then holds the level as the filter opens."
  ],
  "related": [
   "levels-and-loudness",

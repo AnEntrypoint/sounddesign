@@ -186,6 +186,18 @@
   {
    "name": "The same with two oscillators",
    "change": "Modulate a saw with a saw, print it into a wavetable, load it and modulate again, twice over. This table is the noise on one oscillator, a sine is the body on the other. Second envelope on the noise level, third on pitch, upward only, both with sustain 0 and short release."
+  },
+  {
+   "name": "Kick under the snare",
+   "change": "A copy of the kick sample with a low-pass at 100 to 150 Hz on each snare, 3 to 8 dB down. Weight from the same family of sound, and it does not double the real kick, since its top is gone. Used in breaks and glitch hop. The numbers are our estimate."
+  },
+  {
+   "name": "Three jobs, three snares",
+   "change": "One tight punchy hip-hop snare, one open, clacky one with room, and the low-passed kick copy. An optical type compressor over the drum group, slow and gentle, 2 to 4 dB by our estimate, makes them tight."
+  },
+  {
+   "name": "Tiny snare",
+   "change": "A very small short snare, 30 to 80 ms by our estimate, or simply a hat on beats 2 and 4. A huge snare fills the space and makes a heavy straight kick clumsy. The small one leaves the kick its room and the beat grooves. Try it before you build a big stack."
   }
  ],
  "notes": [

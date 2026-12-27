@@ -146,6 +146,10 @@
   {
    "name": "Colour table",
    "change": "Resample a sweep between square and saw to one table and choose the mix by position."
+  },
+  {
+   "name": "Offset chord hits",
+   "change": "Plain detuned saws, 5 to 7 voices, 10 to 20 cents, for glitch hop and other mid-tempo styles where a mellow chord sound is too soft. Find the progression by trying chords, then push single hits off the bar line, a sixteenth or an eighth early or late, for the groove. Decay 200 to 600 ms. The same chord notes also give an arpeggio in 1/16 or 1/32 over two or three octaves with an echo for size, printed to audio. Voices, cents and ms are our estimate."
   }
  ],
  "notes": [
@@ -160,7 +164,10 @@
   "goa-arp",
   "gated-chord-lead",
   "glide-lead",
-  "rave-stab"
+  "rave-stab",
+  "high-pass-pluck-lead",
+  "pitch-kick-lead",
+  "chopped-bass"
  ],
  "terms": [
   "supersaw",

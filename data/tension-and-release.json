@@ -161,6 +161,18 @@
   {
    "name": "Wobble rate",
    "change": "A free filter wobble that speeds up while the notes stay in time."
+  },
+  {
+   "name": "Wild layer faded in",
+   "change": "A synced, distorted or detuned copy of the lead comes up slowly over 8 to 16 bars while the plain one stays. The part gets crazier without a new note."
+  },
+  {
+   "name": "Holes that speed the track up",
+   "change": "Take kick and bass out for one beat, the next time for two, and fill the hole with a bass slide. More of these toward the drop feel like acceleration, though the tempo stays. Change their lengths, or they become predictable. See bendy-bass."
+  },
+  {
+   "name": "Filter in front of the room",
+   "change": "An extra low-pass or high-pass behind chorus and drive but IN FRONT of the reverb. Close or thin the sound over 4 to 8 bars: the source goes, the tail rings on naturally. Move it by hand, by an envelope or a slow LFO."
   }
  ],
  "notes": [
@@ -177,7 +189,8 @@
   "melody-and-scale",
   "variation-over-bars",
   "psydub-structure",
-  "techno-structure"
+  "techno-structure",
+  "bendy-bass"
  ],
  "terms": [
   "build",

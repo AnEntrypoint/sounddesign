@@ -1,0 +1,168 @@
+{
+ "slug": "goa-bass",
+ "title": "Goa drone bass",
+ "section": "bass",
+ "summary": "A sine sub that never stops and a soft saw at the sides, on straight sixteenths. The kick only pushes it down, so a drone rings between the hits.",
+ "choose": "Choose it for classic goa, psydub with a steady beat and any track where melody and arrangement carry the music. For modern full-on, where kick and bass stand in front, take the rolling-psytrance-bass with its short separate notes. Some goa tracks have a punchy bass too, so the hook decides, not the name of the style.",
+ "why": "Without gaps the ear hears one low tone with a pulse in it, not single notes. The sine in the middle keeps that tone even, while the two saw voices are at the sides and can not beat against it. The kick needs no gap in the notes, because the ducking makes one.",
+ "steps": [
+  "Sub: one sine two octaves below the played note, no filter, in the centre. Fixed start phase.",
+  "Give its level a small envelope, about 2 to 4 dB of extra level for 30 to 60 ms, sustain high. It pulses but does not stop.",
+  "Side layer: one saw one octave below the played note, two unison voices, a very slight detune, both panned out.",
+  "Send only the saw through a low-pass at 150 to 400 Hz with resonance 0 to 10 %, opened by a normal bass envelope with 60 to 120 ms of decay. The sub goes round the filter.",
+  "Low-cut the saw at 100 to 150 Hz, so that the sides carry no floor.",
+  "Write sixteenths on the root, also on the step where the kick plays.",
+  "Duck the sum in quarters by a drawn curve: down on the kick, back before the second sixteenth.",
+  "Take the top off the bass above 2 to 4 kHz, so that growling low synths have room.",
+  "Set kick and bass 2 to 4 dB lower than in a modern track and let the lines lead."
+ ],
+ "settings": [
+  {
+   "name": "Octave of the sub",
+   "sweet": "2 octaves under the played note, root at 40 to 55 Hz",
+   "range": "35 to 65 Hz",
+   "below": "only felt, not heard",
+   "above": "no floor",
+   "moves": "the octave is taught, the Hz are our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "Octave of the saw",
+   "sweet": "1 octave above the sub",
+   "range": "0 to 2 octaves above it",
+   "below": "fights the sub",
+   "above": "a separate part",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Voices of the saw",
+   "sweet": "2, panned out",
+   "range": "2 to 4",
+   "below": "sits on the sub",
+   "above": "muddy",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Detune of the saw",
+   "sweet": "3 to 6 cents",
+   "range": "1 to 12 cents",
+   "below": "narrow",
+   "above": "muddy and phasey",
+   "moves": "very slight is taught",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sub sustain",
+   "sweet": "70 to 90 % of its peak",
+   "range": "50 to 100 %",
+   "below": "single notes, no drone",
+   "above": "no pulse at all",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter decay on the saw",
+   "sweet": "60 to 120 ms",
+   "range": "30 to 250 ms",
+   "below": "ticks",
+   "above": "drone without a pulse",
+   "moves": "one sixteenth is 103 ms at 145 BPM",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut of the side layer",
+   "sweet": "100 to 150 Hz",
+   "range": "80 to 250 Hz",
+   "below": "wide lows, weak in mono",
+   "above": "hollow",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Duck depth in quarters",
+   "sweet": "12 dB to silence on the kick",
+   "range": "6 dB to silence",
+   "below": "mud under the kick",
+   "above": "none, as long as it opens before the next note",
+   "moves": "longer kicks need more",
+   "basis": "estimate"
+  },
+  {
+   "name": "High cut",
+   "sweet": "2 to 4 kHz",
+   "range": "800 Hz to 8 kHz",
+   "below": "dull",
+   "above": "in the way of low growls",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Between two kicks you hear a tone that goes on, not three notes.",
+  "In mono the bass keeps its weight.",
+  "With the lead muted the low end is calm and a little dark. With the lead on you stop noticing it."
+ ],
+ "faults": [
+  {
+   "hear": "Warbling, hollow lows",
+   "cause": "saw and sine sit in the same place and beat",
+   "fix": "Pan the two saw voices out, low-cut them, less detune"
+  },
+  {
+   "hear": "Muddy",
+   "cause": "detune or the saw's low part too large",
+   "fix": "3 to 6 cents, low cut at 120 Hz"
+  },
+  {
+   "hear": "Kick drowns",
+   "cause": "the note on the kick step is not ducked enough",
+   "fix": "Deeper duck, or a slower return by 10 to 20 ms"
+  },
+  {
+   "hear": "Sounds like a modern roll",
+   "cause": "sub closes after each note",
+   "fix": "Sustain up to 80 % and more"
+  },
+  {
+   "hear": "Drone tires",
+   "cause": "nothing else moves",
+   "fix": "Take the bass out for some bars and leave the kick running, then bring it back"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Punchier",
+   "change": "Sub sustain at 40 to 50 %, saw filter opened 6 semitones more. Half way to a rolling bass."
+  },
+  {
+   "name": "Same line as the lead",
+   "change": "Give the bass the note pattern of the lead, one or two octaves down. Both build the same tension. See melody-and-scale."
+  },
+  {
+   "name": "Bass leaves, kick stays",
+   "change": "The classic goa break: four kicks go on and only this bass drops out. See intros-and-breaks."
+  }
+ ],
+ "notes": [
+  "Low end of goa against modern psytrance: goa has more chest and mids in the kick and a droning sub, and both stand less in front. Modern: a clicky kick, short separate bass notes, low end first.",
+  "Fits the boomy kick in goa-and-soft-kicks.",
+  "For the sound of the nineties write the full melody first and take notes away for the earlier parts, so that it seems to grow."
+ ],
+ "related": [
+  "goa-and-soft-kicks",
+  "rolling-psytrance-bass",
+  "bass-sub-and-harmonics",
+  "sidechain-and-pumping",
+  "goa-arp",
+  "kick-and-bass-fit"
+ ],
+ "terms": [
+  "goa bass",
+  "droning bass",
+  "sub drone",
+  "old school psytrance bass",
+  "sixteenth drone"
+ ]
+}

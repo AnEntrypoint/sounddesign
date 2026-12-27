@@ -184,6 +184,10 @@
   {
    "name": "One side a hair late",
    "change": "For a thin single voice with wild movement, and for claps: copy one side and delay it by 5 to 25 ms. It turns wide and fat. Under about 1 ms it only shifts the place, over 30 ms it is an echo. Check in mono, since the sum gets a comb colour. It is the one time effect that may be printed before cutting."
+  },
+  {
+   "name": "Low cut by middle and side",
+   "change": "For a background layer: cut the lows of the middle far up, 300 to 500 Hz, and those of the sides less, 150 to 250 Hz. The layer seems wider and leaves the centre to kick, bass and lead. Then check the mids; if they are still crowded, cut both. Keep the cut of the sides above 120 Hz, so that the rule for mono lows holds. The method is taught, the numbers are our estimate."
   }
  ],
  "notes": [
@@ -192,7 +196,9 @@
   "In our own instrument the right side of a phaser gets notches of its own, since equal ones on both sides gave low stabs no width.",
   "Decide the width of a sound in mono first. If it fails there, no widener will save it.",
   "Two different layers panned left and right with the main hit in the middle are wider than one sound through a widener.",
-  "Check the width before you add a widener. Resonated and multi-layer pads are mostly wide already."
+  "Check the width before you add a widener. Resonated and multi-layer pads are mostly wide already.",
+  "Several wideners at small amounts, a unison effect, a chorus and a short stereo delay at 15 to 25 % each, add width without smearing. One at full does smear.",
+  "Unison is filler. Use it where little else plays. With many parts keep each to one voice, or they clash at the sides."
  ],
  "related": [
   "wide-lead",

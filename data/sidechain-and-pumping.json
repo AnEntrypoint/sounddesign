@@ -166,6 +166,10 @@
   {
    "name": "Pump drawn inside the patch",
    "change": "The oscillator level is at zero and a drawn duck shape of a quarter opens it, locked to the song and not restarted by the notes, smoothing just above zero. A second, more open shape on the same level: one control fades from the first to the second."
+  },
+  {
+   "name": "Pump at the output of a squeezed compressor",
+   "change": "Compress a sound with its reverb hard, 10 dB and more, then duck the make-up gain with a drawn curve once per beat. The room rises in each gap. For techno pads and stabs. The dB are our estimate."
   }
  ],
  "notes": [
@@ -173,7 +177,9 @@
   "Without a fundamental on the first note nearly no ducking is needed. With all three notes at full it is the opposite.",
   "To hear what a sub curve does, tune the sub up an octave while you draw.",
   "In our own instrument every volume step is rounded over about 3 ms and begins before the beat, so that a note on the beat starts at full level.",
-  "Draw the curve again whenever the kick changes its length."
+  "Draw the curve again whenever the kick changes its length.",
+  "A bed or atmosphere ducked in quarters at partial depth joins the groove, and nobody hears it as a gate.",
+  "A bass that slides or is held for a beat needs the ducker off, or the slide is chopped. See bendy-bass."
  ],
  "related": [
   "kick-and-bass-fit",

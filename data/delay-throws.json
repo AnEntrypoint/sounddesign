@@ -22,7 +22,7 @@
    "range": "1/16 to 1/2",
    "below": "slap, comb tone",
    "above": "loses the rhythm",
-   "moves": "tempo",
+   "moves": "tempo. 1/4 for sparse melodies over an offbeat bass: it lands on the beat and answers the bass",
    "basis": "several"
   },
   {
@@ -105,6 +105,15 @@
    "above": "the sides fall apart",
    "moves": "makes a pattern out of plain sixteenths",
    "basis": "once"
+  },
+  {
+   "name": "Few loud repeats",
+   "sweet": "mix 40 to 60 %, feedback 10 to 25 %, ping-pong",
+   "range": "mix 30 to 70 %, feedback 0 to 35 %",
+   "below": "no answer",
+   "above": "a wash",
+   "moves": "dense and rhythmic, and it clears at once: for goa and acid lines. High mix with low feedback is taught, the numbers are our estimate",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -217,7 +226,15 @@
   "With a dotted echo, place the notes sparsely. A note on each sixteenth leaves no gap for an answer.",
   "Put the mix on a macro that ends at about 50 %.",
   "One repeat, fully wet, feedback 0 is no echo but a shift in time. Use it to push a layer back by some milliseconds, or to place a room on the offbeat. Set it in steps first, then fine in ms against a hat.",
-  "Let the tail duck under its own notes, see sidechain-and-pumping."
+  "Let the tail duck under its own notes, see sidechain-and-pumping.",
+  "Layers that share a rhythm get different echo times, for example 2/16, 3/16 and 3/8, one of them without ping-pong. The repeats miss each other and spread the layers in the picture.",
+  "Short feedback is width, long feedback is atmosphere. One or two repeats make a lead larger without covering the groove.",
+  "Rhythmic leads stay clearer when the echo itself is not modulated.",
+  "An LFO of two bars on the echo mix keeps a dense line from being wet all the time.",
+  "A limiter BEHIND the echo presses the note down and lifts the repeats, so both carry the tune. See echo-melody-lead.",
+  "To make an echo felt and not heard turn it down until single repeats are no longer noticed. Width and sparkle stay.",
+  "A thin sound can take a wetter echo. When a part changes from a full filter to a narrow band-pass, raise the mix with it.",
+  "A live part and its printed or cut copy belong in one group with one echo and one reverb. Automate each before the group. The change from one to the other is then seamless."
  ],
  "related": [
   "reverb-choices",
@@ -226,7 +243,8 @@
   "dub-chords",
   "drum-rolls-and-fills",
   "percussion-loops",
-  "sidechain-and-pumping"
+  "sidechain-and-pumping",
+  "echo-melody-lead"
  ],
  "terms": [
   "echo",

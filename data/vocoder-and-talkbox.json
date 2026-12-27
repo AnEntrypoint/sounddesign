@@ -191,7 +191,8 @@
   "The voice's own pitch does not matter in a vocoder. It matters only if its pitch drives the synth.",
   "Listen to single bands alone once: you learn which ones carry the words.",
   "Set the octave in the oscillator so that all your voice patches sit in the same place on the keys.",
-  "Without a formant filter two band-passes side by side do the job. See formants-and-vowels."
+  "Without a formant filter two band-passes side by side do the job. See formants-and-vowels.",
+  "A spoken word stored as a wavetable is a third way: its position is the playhead, and rhythm and pitch are free of each other. See the speech tables in wavetables."
  ],
  "related": [
   "formants-and-vowels",
@@ -200,7 +201,8 @@
   "croak-lead",
   "choir-and-vocal-pad",
   "resonators-as-effects",
-  "robotic-lead"
+  "robotic-lead",
+  "wavetables"
  ],
  "terms": [
   "robot voice",

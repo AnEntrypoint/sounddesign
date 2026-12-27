@@ -172,12 +172,17 @@
   {
    "name": "Kick of an old drum machine, rebuilt",
    "change": "One sine, resting pitch 45 to 50 Hz, for example G. Two pitch envelopes added: +20 semitones in about 10 ms with a very steep curve, that is the click, and +4 semitones in about 80 ms, that is the body. Level: copy the outline of a sample, a long fall of 300 to 600 ms. Compressor with an attack slow enough for the first punch. Match in this order: note of the tail, outline, time until the cycles stop growing (80 to 100 ms), length of the first cycle (about 6 ms)."
+  },
+  {
+   "name": "Clicky kick made boomy",
+   "change": "A finished psytrance kick through a multiband transient shaper: lows longer and stronger, highs with a softer attack. The strength of the click tells the style."
   }
  ],
  "notes": [
   "Free running oscillators make every hit different. Record a row of hits, let each ring out, choose the best and load that one. Keep the muted source track.",
   "A little distortion on the low end, switched on for a moment, makes mistakes in the sub audible. Switch it off again.",
-  "One synth and a few plain effects are enough for all drums and melodies of a techno track. For very precise modern kicks a curve editor is the better tool."
+  "One synth and a few plain effects are enough for all drums and melodies of a techno track. For very precise modern kicks a curve editor is the better tool.",
+  "A techno kick is darker and boomier than in other dance styles: roll the top off. If a sample does not sit, replace it early and do not process it for hours."
  ],
  "related": [
   "kick-synthesis",
@@ -186,7 +191,8 @@
   "reverb-choices",
   "techno-structure",
   "acid-bass",
-  "kick-and-bass-fit"
+  "kick-and-bass-fit",
+  "techno-sub"
  ],
  "terms": [
   "rumble",

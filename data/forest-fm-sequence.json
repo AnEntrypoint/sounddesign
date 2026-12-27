@@ -88,6 +88,15 @@
    "above": "one note booms through",
    "moves": "tune it to the root",
    "basis": "estimate"
+  },
+  {
+   "name": "Low cut behind a band-pass sweep",
+   "sweet": "225 to 250 Hz",
+   "range": "150 to 400 Hz",
+   "below": "cloudy",
+   "above": "thin",
+   "moves": "follow with a firm high-shelf cut, since the sweep pushes sharp highs",
+   "basis": "once"
   }
  ],
  "right": [
@@ -135,6 +144,10 @@
   {
    "name": "Answering voices",
    "change": "Keep patch and random source. Render three takes that differ only in octave and wave bend. Place them as question and answer. They share a character because they share the source."
+  },
+  {
+   "name": "Folded sine pair",
+   "change": "A table of three frames: sine, third harmonic, fifth harmonic, joined by a spectral morph with all phases at zero, each frame levelled for itself. Position acts as the amount of fold: a sine, then saw-like, then metal. The same table twice: B is silent and modulates A. Band-pass behind, Q 3 to 8, swept by hand from 400 Hz to 4 kHz. Random strength per note goes to the FM depth, so each note has another colour, on one note and an irregular rhythm. High-pass at 225 to 250 Hz, a strong high-shelf cut of 6 to 12 dB above 5 kHz, echo, wide room. B high up is robotic, low down bubbly. Q, sweep and shelf are our estimate."
   }
  ],
  "notes": [

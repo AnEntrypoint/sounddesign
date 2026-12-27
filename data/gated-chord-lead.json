@@ -124,7 +124,7 @@
   },
   {
    "name": "Gate that ends its own reverb",
-   "change": "Reverb first, gate last. Hard and unreal, good for one phrase."
+   "change": "Reverb first, gate last. Hard and unreal, good for one phrase. A step gate then cuts a tone that is full of room, which sounds like a sliced record. Behind the gate use only a little reverb, since it fills the gaps again. See the gated choir in choir-and-vocal-pad."
   },
   {
    "name": "Re-voicing chord",
@@ -142,7 +142,9 @@
  "notes": [
   "Swelling only once per beat is pumping, not gating. Combine both only when the kick pattern is even.",
   "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
-  "A chord that changes key needs a bass that follows, and that sounds uplifting. Over a bass on one root keep the key change for the break. See melody-and-scale."
+  "A chord that changes key needs a bass that follows, and that sounds uplifting. Over a bass on one root keep the key change for the break. See melody-and-scale.",
+  "Many gates start with a soft attack. For a percussive result take it down to just above a click, 0 to 2 ms on material without lows, and mix tied steps with short ones.",
+  "Move the depth of a gate from 0 to full and the chop grows out of the held note. Switching it on is abrupt."
  ],
  "related": [
   "phaser-gated-lead",

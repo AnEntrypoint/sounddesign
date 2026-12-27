@@ -172,6 +172,18 @@
   {
    "name": "Ticks from the timing delay",
    "change": "Open the feedback of that short delay now and then, by a third stepped LFO. At about 10 ms it rings at about 100 Hz with all its overtones, a metal tick on single hits."
+  },
+  {
+   "name": "One noise voice, length per step",
+   "change": "Modular or not: white noise, no filter needed, into a level stage with an EXPONENTIAL response, opened by an envelope with a gate per step. A second row of the sequencer sets the release of the envelope for each step: 20 to 60 ms is a closed hat, 150 to 300 ms an open one. Switch the response first and set the times after it, since the same time sounds shorter. The ms are our estimate."
+  },
+  {
+   "name": "Chance prints, loop repeats",
+   "change": "Six or so different closed hats on neighbouring keys. Hold all keys and let an arpeggiator in random order play one of them on each sixteenth. Weak samples stand out at once: swap them. High-pass, and a very light duck from the kick, 1 to 3 dB, only so that the level breathes. Print some bars, look for the best 1, 2 or 4 and loop these. Endless chance never becomes a groove. The rate and dB are our estimate."
+  },
+  {
+   "name": "Whole set from one cymbal",
+   "change": "One hat sample on the offbeat. The same sample again with a shorter decay and another curve as a running sixteenth. A shaker above it for air. It sounds like one player on one cymbal."
   }
  ],
  "notes": [
@@ -181,7 +193,9 @@
   "With constant sixteenths, move the length and not the level. That makes accents and lets the hats breathe.",
   "Four lanes, one for each sixteenth of the beat, let every step have its own decay, effect and lateness.",
   "Good hat samples are short, clean and like white noise. Resonant, rattling or lo-fi ones cannot be repaired.",
-  "The same gates on a tuned oscillator give a synth part with the same groove. Fade between noise and synth with one control."
+  "The same gates on a tuned oscillator give a synth part with the same groove. Fade between noise and synth with one control.",
+  "Mute the first hat of each bar when kick and bass land there together. The hit gets a bigger boom.",
+  "A short open hat with a ROUNDED fade, 60 to 150 ms by our estimate, sits better between fast bass notes than one that is cut off straight."
  ],
  "related": [
   "noise-as-a-source",
@@ -189,7 +203,8 @@
   "random-per-note",
   "synth-percussion",
   "velocity-and-ghost-notes",
-  "psytrance-grid"
+  "psytrance-grid",
+  "probability-and-sequencers"
  ],
  "terms": [
   "hihat",

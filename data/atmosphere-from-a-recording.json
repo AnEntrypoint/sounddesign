@@ -144,12 +144,17 @@
   {
    "name": "Bed that takes part",
    "change": "A field recording of birds and leaves: EQ, then ducking in time with the kick, then reverb. The background joins the groove."
+  },
+  {
+   "name": "Frozen moment of the own synths",
+   "change": "Send the whole synth group of the track into a granular or spectral texture effect, feedback up, its reverb up. Press freeze: it holds and repeats the piece it has just caught. Now move its controls for some minutes and record. The best part mostly comes late, so drop the first minutes. Behind it: a low cut that is high on the middle and lower on the sides, for example 400 and 200 Hz, an extra dip in the mids on both, and ducking in quarters below full depth, 3 to 8 dB. Lay it over the track, cut it every 8 bars and mute blocks as a test. Fade it out slowly after a drop, bring it back while the energy builds. The Hz and dB are our estimate."
   }
  ],
  "notes": [
   "For stereo field takes listen to left and right alone. Copy the more direct side to both: mono-safe and drier than a sum of both.",
   "To find where a found sound ends, raise the display gain: large round waves are the object, small spiky ones are the room. Cut where they turn spiky.",
-  "Steady the pitch of a found sound only as far as needed. A little drift and the untouched transient keep it alive."
+  "Steady the pitch of a found sound only as far as needed. A little drift and the untouched transient keep it alive.",
+  "A bed made from the lead of the track hints at that lead when it plays in the intro."
  ],
  "related": [
   "granular-cloud-pad",
@@ -157,7 +162,9 @@
   "one-sample-many-sounds",
   "reverb-choices",
   "drone",
-  "animal-and-nature-sounds"
+  "animal-and-nature-sounds",
+  "stereo-width",
+  "sync-lead"
  ],
  "terms": [
   "field recording",

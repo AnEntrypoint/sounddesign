@@ -88,6 +88,24 @@
    "above": "loose",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Sync amount on a percent control",
+   "sweet": "just over half, the control stopped at about 75 %",
+   "range": "20 to 80 %",
+   "below": "nearly a plain saw",
+   "above": "low mids are gone and it tears",
+   "moves": "35 to 45 % for a pluck in an arp. Percent values differ between synths, so set the stop by ear",
+   "basis": "several"
+  },
+  {
+   "name": "Low cut in a psytrance mix",
+   "sweet": "about 200 Hz",
+   "range": "150 to 300 Hz",
+   "below": "fights the bass",
+   "above": "thin",
+   "moves": "behind all effects",
+   "basis": "once"
   }
  ],
  "right": [
@@ -133,17 +151,30 @@
   {
    "name": "Step sweep",
    "change": "Set the slave to fixed intervals, such as 7, 12, 19 and 24 semitones, one per step. The overtones play a second line."
+  },
+  {
+   "name": "Gated lead with a firm bottom",
+   "change": "Three voices on the same note. One: a synced saw, sync just over half, one control on the amount that stops at about 75 % and is drawn through the phrase. Two: a plain sine at the note, which gives back the mids that sync takes away. Three: a square one octave down, straight to the output past filter and effects. The first two go through a high-pass used as an EQ, 150 to 300 Hz by our estimate, then a hard clip at about 60 % drive, then light compression. Behind it: a notch on the ringing tone, once near 1050 Hz but different in each patch, a filtered dotted echo at low mix, reverb, widener, an expander that opens the gaps again, light compression, ducking in quarters, and a last EQ with a low cut at about 200 Hz, a dip in the mids and a little less top. Notes: one rhythm with clear gaps, transposed as a whole, for example by a fifth. Wild on top, solid below."
+  },
+  {
+   "name": "Washed background of the lead",
+   "change": "A copy with fewer notes and no sync movement, the same chain, but echo mix, echo feedback and reverb mix far up: 50 to 80 % by our estimate. It always fits, since it has the tone of the lead."
   }
  ],
  "notes": [
-  "No taught recipe for this page has been gathered yet. All values are our own judgement unless marked otherwise."
+  "Fade the synced layer in over a build and leave the plain layers as they are. The part turns wild without a new note.",
+  "Look for the ring before the effects and cut it there, or echo and reverb multiply it. Use a second EQ behind the drive, because that fills the mids again.",
+  "The taught values are the sync amounts, the clip drive and the low cut. All other rows are our own judgement unless marked otherwise."
  ],
  "related": [
   "hard-sync",
   "fm-lead",
   "unison-supersaw-lead",
   "robotic-lead",
-  "pitch-envelopes"
+  "pitch-envelopes",
+  "goa-arp",
+  "compression-and-transients",
+  "macros-and-playable-range"
  ],
  "terms": [
   "hard sync",

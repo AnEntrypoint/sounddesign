@@ -106,6 +106,15 @@
    "above": "silence between the clicks",
    "moves": "the beating turns into a rhythm",
    "basis": "once"
+  },
+  {
+   "name": "Punch on a saw lead",
+   "sweet": "decay 100 to 115 ms, sustain 0, one way",
+   "range": "30 to 180 ms",
+   "below": "a click",
+   "above": "a laser",
+   "moves": "depth 7 to 24 semitones by our estimate, see pitch-kick-lead",
+   "basis": "once"
   }
  ],
  "right": [
@@ -204,7 +213,8 @@
   "zaps",
   "rubber-squelch",
   "synth-percussion",
-  "lfo-shapes"
+  "lfo-shapes",
+  "pitch-kick-lead"
  ],
  "terms": [
   "pitch bend",

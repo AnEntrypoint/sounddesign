@@ -87,6 +87,24 @@
    "above": "hiss",
    "basis": "estimate",
    "moves": ""
+  },
+  {
+   "name": "Glide of a sung line",
+   "sweet": "about 120 ms",
+   "range": "60 to 250 ms",
+   "below": "a keyboard",
+   "above": "notes arrive late",
+   "moves": "one voice, legato. Several voices would overlap the slices of a gate",
+   "basis": "once"
+  },
+  {
+   "name": "Opposite pan of two copies",
+   "sweet": "35 %, one turn per bar",
+   "range": "15 to 70 %",
+   "below": "static",
+   "above": "swimming",
+   "moves": "",
+   "basis": "once"
   }
  ],
  "right": [
@@ -123,23 +141,39 @@
   {
    "name": "One singer",
    "change": "One voice with glide, vowel on one control, throat size on another. See the vocoder page."
+  },
+  {
+   "name": "Gated choir",
+   "change": "Two sampled sung vowels, a low one such as ooh at C4 and a higher one such as ah at A4, both on the same notes, one voice, legato, glide about 120 ms, a slow line of chord tones. High-pass each at 150 to 300 Hz. Path one: an ensemble of detuned moving copies, light chorus, a lot of reverb, EQ. Path two: a formant filter whose two axes follow two random values, new every quarter, lows and highs cut, another reverb, ping-pong echo. A slow LFO of one bar pans both paths in opposite ways, about 35 %. THEN a gate of 32 steps with an attack of 0 to 2 ms, some steps tied, its decay and sustain moved a little by chance. Behind the gate only a hint of echo and reverb. Since the room comes before the gate, each slice is full to its edges and stops dead, like a chopped old record. Low cut and gate attack in numbers are our estimate."
+  },
+  {
+   "name": "Gated choir from one sample",
+   "change": "A vocal or synth pad sample, looped after its attack where the level is steady, short cross-fade. Low cut and a high-pass filter, since the mids pile up. Impulse reverb, then a step gate where each step is off, half, full or tied and has its own level, echo behind it. One voice with glide. Low octaves suited it better than high ones. Play the length of short and long steps live."
   }
  ],
  "notes": [
-  "Vowel positions in Hz from our own tested sounds: 230/520 to 330/830 for a round singer, 290/700 to 700/1100 for an opening one."
+  "Vowel positions in Hz from our own tested sounds: 230/520 to 330/830 for a round singer, 290/700 to 700/1100 for an opening one.",
+  "One singer becomes a crowd by four small things: detuned moving copies, light chorus, two copies that pan against each other, and a second vowel at the same pitch. A formant filter gives a third character. Watch its resonance in the upper mids.",
+  "Check the root of each sample first, or the layers stand in odd intervals."
  ],
  "related": [
   "formants-and-vowels",
   "vocoder-and-talkbox",
   "granular-cloud-pad",
   "vocal-chop",
-  "evolving-pad"
+  "evolving-pad",
+  "gated-chord-lead",
+  "reverb-choices"
  ],
  "terms": [
   "choir",
   "vox",
   "aah",
   "formant pad",
-  "voices"
+  "voices",
+  "gated choir",
+  "chopped choir",
+  "ooh",
+  "ah"
  ]
 }

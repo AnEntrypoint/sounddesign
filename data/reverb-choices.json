@@ -76,7 +76,7 @@
    "range": "0 to 25 % mix",
    "below": "dry, may be right",
    "above": "blurs sixteenths",
-   "moves": "",
+   "moves": "About 20 % is taught for a main lead, much more only while it is background",
    "basis": "several"
   },
   {
@@ -204,6 +204,14 @@
   {
    "name": "Dirty first, clean behind",
    "change": "A grainy, metallic space such as a chorus with rate 0 and raised feedback as part of the sound, then a natural reverb to make it larger. Each alone is too harsh or too plain."
+  },
+  {
+   "name": "Plate for sounds in front",
+   "change": "A deep hall pushes a lead back. A small plate, pre-delay 0 to 10 ms, lows cut at 300 to 500 Hz, highs at 6 to 8 kHz, stays flat and near, so a main part can take 15 to 30 % of it. The type and the cuts are taught, the numbers are our estimate."
+  },
+  {
+   "name": "Distance as an arrangement",
+   "change": "Draw the reverb mix of the lead: high in the break, where it stands far away, 40 to 60 % by our estimate, then slowly down to about 20 % as it takes the front."
   }
  ],
  "notes": [
@@ -211,7 +219,9 @@
   "Low-pass the input of a large reverb and lean on late reflections if the source is bright and clicky.",
   "Fully wet reverb first and distortion behind it makes a wall. The other way round is a space.",
   "If a layered lead sounds like several synths, less EQ and one room solves it more often than more EQ.",
-  "Much echo and reverb on a pluck works while only kick, bass and percussion play. Take it down with every part that enters."
+  "Much echo and reverb on a pluck works while only kick, bass and percussion play. Take it down with every part that enters.",
+  "Shape the tone in front of a reverb or a compressor and not only behind it, since they react to what comes in. For a drastic cut in front take a filter, not an EQ.",
+  "For hits written around their tail take an impulse of a recorded space. Its length can be stretched without losing the tone, and any wave file may serve as the impulse."
  ],
  "related": [
   "delay-throws",

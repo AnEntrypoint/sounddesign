@@ -173,7 +173,7 @@
   },
   {
    "name": "Borrow the bass",
-   "change": "No idea for a lead? Copy the bass part up an octave or more. It locks at once. Then change notes."
+   "change": "No idea for a lead? Copy the bass part up an octave or more. It locks at once. Then change notes. It works the other way too: give the bass the notes of the lead, and both build the same momentum. Move some notes to the kick, since the bass leaves that place free."
   },
   {
    "name": "Random with a fence",
@@ -202,6 +202,14 @@
   {
    "name": "Key change over a steady bass",
    "change": "Chords that change key need a bass that follows, and a moving bass sounds uplifting. A bass on one root sounds more psychedelic. To have both, change key only in the break, where no bass plays. The steady bass hits harder when it returns."
+  },
+  {
+   "name": "One note moves the chord",
+   "change": "A minor triad runs as an arpeggio, for example C, D sharp, G. In the third or fourth round only its fifth goes up a semitone, G to G sharp. The shape stays and the harmony moves."
+  },
+  {
+   "name": "New voicing for the break",
+   "change": "The same chord notes, some of them moved to other octaves. A break version without leaving the harmony."
   }
  ],
  "notes": [
@@ -211,7 +219,13 @@
   "Try the root and also the fifth for a kick's tail. The fifth is sometimes better.",
   "Learning keys can wait: play in one scale and move the channel.",
   "Learn the shapes of C minor and C Phrygian, write there and transpose the track.",
-  "One note can be the whole melody if the filter has a new value on each hit. There is no wrong note then."
+  "One note can be the whole melody if the filter has a new value on each hit. There is no wrong note then.",
+  "The scale matters more for a running arp than for effects. The arp carries the key, a zap passes before the ear can name its note.",
+  "Two on the root, two higher, two on the root, two higher still, up to the octave, then a run down: tension from a plain pattern. See goa-arp.",
+  "A sequencer with equal steps and few options brings a good pattern faster than an open piano roll. Scroll to an octave where you see no note names and enter by feel. Record each good loop as notes before you go on.",
+  "Show a long line in steps over 16 bars: three notes, four, three again, then all of it. The listener half knows the end, so it feels right.",
+  "Echoes of notes from one scale overlap to chords. One foreign note clashes in the tail.",
+  "The chord part can also feed its own arpeggio: its notes in 1/16 or 1/32 over a few octaves, with echo, printed."
  ],
  "related": [
   "quantised-slide-lead",
@@ -221,7 +235,9 @@
   "glide-and-legato",
   "polyrhythm-and-swing",
   "psydub-structure",
-  "drone"
+  "drone",
+  "echo-melody-lead",
+  "goa-arp"
  ],
  "terms": [
   "key",

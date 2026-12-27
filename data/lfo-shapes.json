@@ -86,6 +86,15 @@
    "above": "the gate turns into a tremolo",
    "moves": "low notes need the longer edge",
    "basis": "ours"
+  },
+  {
+   "name": "Stepped LFO as a sequencer",
+   "sweet": "12 or 24 semitones of depth, the grid with the same number of rows",
+   "range": "12 to 36 semitones",
+   "below": "too few notes for a line",
+   "above": "rows get hard to hit",
+   "moves": "rows and depth must match, or every step is out of tune",
+   "basis": "once"
   }
  ],
  "right": [
@@ -173,6 +182,14 @@
   {
    "name": "Two amplifiers, one inverted",
    "change": "Split a signal to two level stages, left and right, one LFO to both, inverted for one: an autopan. The same trick crossfades any two sounds or two envelopes."
+  },
+  {
+   "name": "Chance from three plain LFOs",
+   "change": "A square LFO on a quarter grid moves the targets, a second LFO its depth, and a third, one turn in about four bars, the speed of the second. It sounds random and stays on the grid. See random-per-note."
+  },
+  {
+   "name": "Filter and noise in one move",
+   "change": "One drawn curve of two bars on a high-pass cutoff and on the level of a noise layer together. One large gesture in place of two small ones."
   }
  ],
  "notes": [
@@ -185,7 +202,16 @@
   "When a slow LFO is so slow that it almost stands (0.001 Hz) it serves as a random starting place for each phrase.",
   "On a constant stream of sixteenths a stepped LFO on the decay makes better accents than one on the level: 1/4 long at first, then two bars.",
   "Use an LFO as a sequencer when you look for surprises. When the rhythm is already set by the bass write notes, they are exact and easy to compare.",
-  "For a movement that shall repeat each bar one slow LFO is enough. Drawn automation tempts into detail that hides the groove."
+  "For a movement that shall repeat each bar one slow LFO is enough. Drawn automation tempts into detail that hides the groove.",
+  "With one row for each semitone you can draw a melody without listening: natural minor stands at 0, 2, 3, 5, 7, 8 and 10. Only the held note decides the key.",
+  "A sloped line in place of a flat step is a glide exactly there. Steep is a zap, shallow a lazy slide. End it on a scale note.",
+  "A curve that runs once over 4 or 8 bars can replace five automation lanes: level, cutoff, pitch, effect speed, effect feedback. See risers.",
+  "Speed as a target: a second LFO or a step on the RATE of the first gives phrases from one voice. Two controlling LFOs need the same length and restart, so copy one and do not draw it twice. Allow triplet and dotted values, or run free, for finer steps.",
+  "Clicks at a change of rate come from a phase lock that throws the LFO back to its place in the bar. Switch that lock off for this use.",
+  "One way or both ways: one way keeps the base value as the lowest point, both ways moves the centre. Look here first when a pitch or speed seems off.",
+  "One step pattern on many targets, each with a small depth: wave shape, decays, filter, effect. The parts move together and it sounds like a player. Another set of targets is another character.",
+  "Type the depth of a pitch move in semitones, 12 or 24, and never set it by eye. The scale of a modulation list is often wider than you think.",
+  "A stepped LFO on pitch is an arpeggiator for a synth that has none. Prove tuning and speed with two or three steps, then draw denser shapes. Keep them: they are a library of patterns for every patch."
  ],
  "related": [
   "envelopes",
@@ -194,7 +220,9 @@
   "gated-chord-lead",
   "sidechain-and-pumping",
   "phaser-filters",
-  "ring-and-amplitude-modulation"
+  "ring-and-amplitude-modulation",
+  "bendy-bass",
+  "high-pass-pluck-lead"
  ],
  "terms": [
   "lfo",

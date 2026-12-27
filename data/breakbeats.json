@@ -151,12 +151,21 @@
   {
    "name": "Random retrigger bus",
    "change": "Hats, tablas and room hits into a retriggerer with chance on step and length, wet only. Print, choose, place."
+  },
+  {
+   "name": "Beat from single hits",
+   "change": "No recorded break. Tempo about 126 BPM. Choose the drums first and go back and forth until they move alone. Two copies of one kick sample: a dry short one for all kicks and one with a printed reverb tail only on the FIRST beat of each bar. Balance them, since reverb lowers the direct hit. Shorten that tail so that it is over before the snare. On each snare lies a copy of the kick with a low-pass at 100 to 150 Hz: a punch from the same family. Low cut on the drum group without the kick. Swing on the sixteenths, 54 to 60 %, the same for hats and arpeggio. The Hz and swing are our estimate."
+  },
+  {
+   "name": "Dirty sine for it",
+   "change": "A sine with a few voices, moved by FM, much glide, heavy distortion, some highs off, and beside it a clean sub straight to the output, since a driven sine loses its lowest tone. It answers a plainer retro bass. FM depth 10 to 40 %, glide 80 to 200 ms, by our estimate. See fm-bass."
   }
  ],
  "notes": [
   "Reverse and forward loop per step give fills without new samples.",
   "Old fast breaks and sped-up voices come from short sampler memory: sounds were recorded fast to fit. Working inside that limit leads to that style.",
-  "A sub oscillator under the slices replaces a weak recorded kick."
+  "A sub oscillator under the slices replaces a weak recorded kick.",
+  "Shorten the ends of all samples until none runs over the snare. That alone tidies a groove."
  ],
  "related": [
   "percussion-loops",
@@ -164,7 +173,9 @@
   "granular",
   "resampling-and-freezing",
   "polyrhythm-and-swing",
-  "compression-and-transients"
+  "compression-and-transients",
+  "snare-synthesis",
+  "fm-bass"
  ],
  "terms": [
   "break",

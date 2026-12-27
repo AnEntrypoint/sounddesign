@@ -97,6 +97,15 @@
    "above": "feels like an accident",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Repeat rate of a slice",
+   "sweet": "8 to 20 a second for a stutter, from 30 a second as a tone",
+   "range": "2 to 2000 a second",
+   "below": "single echoes",
+   "above": "a thin buzz",
+   "moves": "below 20 to 30 a second it is rhythm, above it a note",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -172,12 +181,26 @@
   {
    "name": "Watery voice",
    "change": "A voice in a sampler with a very short endless loop, 20 to 60 ms, and some cross-fade. A slow envelope moves the loop start, so the word is stretched. The voice is then multiplied by a sine, and at the same time it bends the phase of that very sine. Too much of it gets wobbly. Try the sine in semitones and whole harmonics against the voice. Two to four voices of the sine give a moving stereo texture. The same envelope takes them down over the note, so the width moves too. An LFO on the pitch of the sine for extremes."
+  },
+  {
+   "name": "Speech as a synth line",
+   "change": "A repeater that grabs a tiny slice and repeats it at the frequency of the played note. Notes in the low octaves stutter, high ones turn the speech into a tone in key. Clean and level the recording, print it, and stretch it so that a syllable falls on each beat. Play the fifth of the key in several octaves through an arpeggiator, up or random. Behind it a band-pass or a flanger-type filter with a drawn curve on its cutoff, and an auto-pan at 100 % with up to 16 drawn steps. Print, then echo. The pitch comes from the repeat rate, the timbre from the syllable it catches."
+  },
+  {
+   "name": "Rhythmic word repeats",
+   "change": "The same repeater two octaves lower and with a row of steps in place of the arpeggiator: step size 1/16 or 1/8, any length. The voice stutters clearly and does not sing. An octave down halves the speed: about 1/64 becomes 1/32. A shift of the formants gives another speaker."
   }
  ],
  "notes": [
   "Record yourself in headphones with the drums on, much more than needed, and don't mind the pitch. A pop filter saves takes: breath bursts can't be repaired.",
   "If one side of a stereo take is distorted, copy the clean side to both.",
-  "Let the voice sit out of the way: one phrase every four bars is a voice, a constant stream is a texture."
+  "Let the voice sit out of the way: one phrase every four bars is a voice, a constant stream is a texture.",
+  "A trigger on silence repeats silence. Stretch the speech until something stands under every trigger, or shift it by a sixteenth or an eighth for a new variation at no cost.",
+  "Quiet, noisy old speech loses its words after heavy chopping. Lift clarity and level first, print, then mangle.",
+  "Use tiny parts: one whispered repeat, a stutter of two beats. Go from the small version to the wild one before a drop, and keep a slower one for the drop itself.",
+  "Print the glitch, put an echo on the print, cut it and spread the pieces. One phrase gives many variations.",
+  "Speech from the public domain avoids claims.",
+  "The fast hard pan left and right is typical for the style. Check in mono that no word is lost."
  ],
  "related": [
   "vocal-chop",
@@ -196,6 +219,9 @@
   "spoken intro",
   "talk",
   "voice chop",
-  "time stretch vocal"
+  "time stretch vocal",
+  "retrigger",
+  "buffer repeat",
+  "speech lead"
  ]
 }

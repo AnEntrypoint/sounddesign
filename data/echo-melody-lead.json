@@ -1,0 +1,157 @@
+{
+ "slug": "echo-melody-lead",
+ "title": "Dreamy echo melody",
+ "section": "leads",
+ "summary": "A few square-wave notes and a loud quarter-note echo that carries as much of the tune as the notes. A limiter behind the echo brings both to one level.",
+ "choose": "Choose it for progressive and melodic tracks with an offbeat bass and free space in the middle. In dense full-on the tail has no room: take a short dotted echo or a dry goa-arp. If the notes leave the scale often, take less echo.",
+ "why": "Notes of one scale that ring over each other form chords, so a single line sounds like harmony and hints at notes still to come. On quarters the echo falls on the kick and answers a bass that plays between the kicks. The limiter presses the loud note down and lifts the echo, which fills the hole between notes.",
+ "steps": [
+  "Write a short motif in the scale and spread it over 16 bars: first three notes, then four, then three again, then the whole line.",
+  "Oscillator one: a square one octave up, clearly the louder one.",
+  "Oscillator two: a saw or triangle at the note, 3 unison voices, little detune, start phase fixed, 8 to 12 dB lower.",
+  "Low-pass at 1.5 to 4 kHz with a little more resonance than usual, then a gentle resonant high-pass at 150 to 300 Hz.",
+  "Hard shaper at about 60 % drive and 60 % wet. It makes most of the tone.",
+  "Some chorus and reverb, light compression, EQ.",
+  "Echo at 1/4 with many repeats, coloured feedback, the right side shifted by about a quarter of a step, mix turned down until the notes lead.",
+  "Last a brick-wall limiter. Lower its threshold until note and echo are nearly equally loud, then go back 1 to 2 dB."
+ ],
+ "settings": [
+  {
+   "name": "Echo time",
+   "sweet": "1/4",
+   "range": "1/8 to 1/2",
+   "below": "busy, close to a trill",
+   "above": "the tune falls apart",
+   "moves": "dotted times are busier and answer less clearly to an offbeat bass",
+   "basis": "once"
+  },
+  {
+   "name": "Echo feedback",
+   "sweet": "55 to 75 %",
+   "range": "40 to 85 %",
+   "below": "holes",
+   "above": "a cloud",
+   "moves": "high is taught, the numbers are our estimate",
+   "basis": "estimate"
+  },
+  {
+   "name": "Offset of the right side",
+   "sweet": "about 25 %",
+   "range": "0 to 40 %",
+   "below": "stands still",
+   "above": "two rhythms",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Shaper",
+   "sweet": "60 % drive, 60 % wet",
+   "range": "30 to 80 % each",
+   "below": "polite",
+   "above": "buzz in the echo",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Work of the last limiter",
+   "sweet": "4 to 8 dB",
+   "range": "1 to 12 dB",
+   "below": "echo stays behind",
+   "above": "attack is gone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes per bar",
+   "sweet": "1 to 3",
+   "range": "1 to 6",
+   "below": "no tune",
+   "above": "no room for the echo",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of the whole line",
+   "sweet": "16 bars",
+   "range": "4 to 32 bars",
+   "below": "a loop",
+   "above": "forgotten before it ends",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Second oscillator",
+   "sweet": "3 voices, 8 to 12 dB lower",
+   "range": "1 to 5 voices, 4 to 18 dB lower",
+   "below": "plain",
+   "above": "covers the square",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Mute the notes and the echo alone still tells the tune.",
+  "Every overlap sounds like a chord and none like a mistake.",
+  "When the full line comes after 12 bars it feels expected."
+ ],
+ "faults": [
+  {
+   "hear": "Sour tails",
+   "cause": "a note outside the scale rings on",
+   "fix": "Change the note, or shorten the feedback there"
+  },
+  {
+   "hear": "A hole after each note",
+   "cause": "loud attack, quiet echo",
+   "fix": "More work for the limiter behind the echo"
+  },
+  {
+   "hear": "Flat, no attack",
+   "cause": "limiter too low",
+   "fix": "3 dB less work"
+  },
+  {
+   "hear": "The listener knows it after two bars",
+   "cause": "whole line at once",
+   "fix": "Show it in steps over 16 bars"
+  },
+  {
+   "hear": "Rhythm blurs with the hats",
+   "cause": "dotted or 1/8 echo",
+   "fix": "Quarter notes"
+  },
+  {
+   "hear": "Bass gets cloudy",
+   "cause": "lows in the echo",
+   "fix": "High-pass at 250 Hz in the loop"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Reversed way in",
+   "change": "Only the first note of the melody, echo off, through a reverb of 6 to 12 s with a bright tail, printed, reversed, and placed so that it ends at the first note. It is always in tune with what it leads to. The seconds are our estimate."
+  },
+  {
+   "name": "Print and thin",
+   "change": "Print the line without its echo, take notes out and let the echo on the channel fill the gaps."
+  }
+ ],
+ "notes": [
+  "Dreamy leads live between the notes. Few notes, much echo.",
+  "The envelopes hardly matter here. A plain pluck is enough."
+ ],
+ "related": [
+  "delay-throws",
+  "melody-and-scale",
+  "progressive-bass",
+  "reverse-and-swell",
+  "wide-lead",
+  "levels-and-loudness"
+ ],
+ "terms": [
+  "dreamy lead",
+  "progressive melody",
+  "quarter delay",
+  "spacious lead"
+ ]
+}

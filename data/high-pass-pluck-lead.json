@@ -1,0 +1,184 @@
+{
+ "slug": "high-pass-pluck-lead",
+ "title": "High-pass pluck lead",
+ "section": "leads",
+ "summary": "Two low saws in a resonant high-pass whose cutoff is played by hand. The line goes from thin to full and not from dull to bright, so it stays present while it moves.",
+ "choose": "Choose it for the main line in progressive psytrance and for long parts, where a low-pass sweep would take the lead away. For a line whose tone jumps on each note take the robotic-lead or the random-fm-line. For wet comments between lines take the filter-squelch.",
+ "why": "A high-pass with a peak lets the top always through and moves the lower edge of the sound. The peak runs through the low harmonics of the saw and picks them out one by one. The edge of each note stays, only its body comes and goes.",
+ "steps": [
+  "Saw one at -2 octaves, start phase random.",
+  "Saw two at -1 octave, some voices spread over octaves with a little detune, width about a third, level about a third.",
+  "White noise, high-passed, level at zero: only a burst of 5 to 20 ms opens it at the start of each note.",
+  "High-pass with a gentle slope, 12 dB, resonance about half. Its envelope is off.",
+  "Level: attack 0 to 2 ms, decay 100 to 200 ms, sustain 0 to 20 %, release 30 to 80 ms.",
+  "Soft clip or clipper at about 30 % drive and 30 to 40 % wet, with a low cut in front of the driven path only. The clean low mids stay clean.",
+  "Echo at a dotted eighth, 40 to 60 % feedback, wide, no modulation in it. A short reverb, very little. Light compression.",
+  "EQ: lowest lows out, a soft wide dip near 660 Hz if it rings there.",
+  "Record the cutoff by hand across the phrase, 100 Hz to 1.5 kHz."
+ ],
+ "settings": [
+  {
+   "name": "Resonance",
+   "sweet": "35 to 65 %, about half as a start",
+   "range": "30 to 75 %",
+   "below": "only a low cut",
+   "above": "whistles",
+   "moves": "35 to 40 % with a 12 dB filter and a noise layer, 65 % when the filter shall sing. The ends are our estimate",
+   "basis": "several"
+  },
+  {
+   "name": "Slope",
+   "sweet": "12 dB per octave for a gentle, thinning move, 24 dB for a singing peak",
+   "range": "12 to 24 dB",
+   "below": "lows leak, the travel is hardly heard",
+   "above": "hollow at the top of the travel",
+   "moves": "both are taught",
+   "basis": "several"
+  },
+  {
+   "name": "Cutoff travel",
+   "sweet": "100 Hz to 1.5 kHz",
+   "range": "60 Hz to 4 kHz",
+   "below": "meets the bass",
+   "above": "only fizz",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level and width of the second saw",
+   "sweet": "about a third each",
+   "range": "15 to 60 %",
+   "below": "thin",
+   "above": "blurred",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Clip drive and mix",
+   "sweet": "30 % drive, 30 to 40 % wet",
+   "range": "10 to 60 % each",
+   "below": "clean",
+   "above": "flat",
+   "moves": "low cut in front of the driven path at 200 to 400 Hz, our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "Echo",
+   "sweet": "dotted 1/8",
+   "range": "1/8 to dotted 1/4",
+   "below": "rattles with the notes",
+   "above": "answers too late",
+   "moves": "no slow modulation in the tails, or the rhythm blurs",
+   "basis": "several"
+  },
+  {
+   "name": "Noise burst",
+   "sweet": "5 to 20 ms, starts from zero",
+   "range": "2 to 60 ms",
+   "below": "no attack added",
+   "above": "hiss",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Amp decay",
+   "sweet": "100 to 200 ms",
+   "range": "50 to 400 ms",
+   "below": "ticks",
+   "above": "no longer a pluck",
+   "moves": "one sixteenth is 107 ms at 140 BPM",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip against ringing",
+   "sweet": "near 660 Hz, wide, 2 to 4 dB",
+   "range": "400 Hz to 1 kHz",
+   "below": "the wrong band, low mids get thin",
+   "above": "hollow",
+   "moves": "the place is taught, the depth is our estimate",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Over a phrase it grows and shrinks but never leaves.",
+  "Each note has a front you could clap to.",
+  "In the thin position you still know the melody."
+ ],
+ "faults": [
+  {
+   "hear": "Notes swell where they should pluck",
+   "cause": "a normal falling envelope opens a high-pass over time",
+   "fix": "Switch the envelope off or turn it upside down"
+  },
+  {
+   "hear": "Constant hiss",
+   "cause": "noise level is not at zero between bursts",
+   "fix": "Base level zero, let only the envelope open it"
+  },
+  {
+   "hear": "Sounds like dance chords",
+   "cause": "unison set to a minor third or seventh",
+   "fix": "Octaves only"
+  },
+  {
+   "hear": "Muddy after the drive",
+   "cause": "lows go through the clip",
+   "fix": "Low cut in front of the driven path, blend the clean sound back"
+  },
+  {
+   "hear": "Mechanical",
+   "cause": "an LFO moves the cutoff",
+   "fix": "Play it by hand over the phrase"
+  },
+  {
+   "hear": "Echo turns to a cloud",
+   "cause": "modulation in the delay",
+   "fix": "Switch it off"
+  }
+ ],
+ "variants": [
+  {
+   "name": "With an LFO",
+   "change": "A synced sine of one or two bars on the cutoff in place of the hand. More regular, faster to make, good for a second layer."
+  },
+  {
+   "name": "Hard and wide",
+   "change": "The goa form with a stack of saws: see unison-supersaw-lead."
+  },
+  {
+   "name": "Two-bar sweep with noise",
+   "change": "Two saws, the second an octave down with some unison spread, plus noise, all through one high-pass of 12 dB with 35 to 40 % resonance and some drive. One hand-drawn curve of two bars on the cutoff AND on the noise level, noise at about half at its peak: thinning and hiss are one gesture. Hard clip about half, a compressor as glue, low cut with LOW Q, dotted eighth ping-pong echo, a small plate with hardly any pre-delay and both ends cut. A slow minor melody. The level envelope is plain, so notes hold. If the sweep seems weak, check that every oscillator and the noise go through the filter."
+  },
+  {
+   "name": "Gated band-pass from the same patch",
+   "change": "Change the filter to a band-pass. Oscillator levels to zero and a gate pattern on a 1/16 grid opens them. Longer release, 300 to 800 ms by our estimate, so that notes overlap and more of the gate is heard. More echo than before, since the band-pass leaves room. A new part from one patch."
+  },
+  {
+   "name": "Singing glide version",
+   "change": "Saw, plus a second saw one octave up, a slightly different one for variety, or square and pulse. High-pass of 24 dB, resonance about 65 %, a little drive. One voice with a long glide, 200 to 370 ms; the control stood at about 370, its unit was not told. The first note of every second beat overlaps its neighbour and only there it slides. The cutoff is played or drawn all the time: the peak is the singer, and the lows stay free for the bass. Then a squaring type of distortion at about 65 %, chorus, an optional second filter for builds, reverb. Serves hard night styles and bright morning ones. A close relative of acid-lead, with a high-pass."
+  }
+ ],
+ "notes": [
+  "Moving a patch to another synth: copy the principle and not the numbers. Filter slope, the spread of the unison, start phase and the level of the noise explain most of the difference.",
+  "Write it in a key you know and transpose, for example C minor plus 2 for D minor.",
+  "A drawn shape of two bars is not a plain LFO. The warning against LFOs here means a short even sine; a long drawn curve works as well as a hand."
+ ],
+ "related": [
+  "unison-supersaw-lead",
+  "fm-lead",
+  "filters-and-key-tracking",
+  "distortion-chains",
+  "delay-throws",
+  "resonant-pluck-lead",
+  "pitch-kick-lead",
+  "acid-lead",
+  "glide-and-legato",
+  "reverb-choices"
+ ],
+ "terms": [
+  "high-pass lead",
+  "progressive lead",
+  "resonant saw pluck",
+  "thin lead"
+ ]
+}

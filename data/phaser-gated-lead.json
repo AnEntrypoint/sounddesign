@@ -63,12 +63,12 @@
   },
   {
    "name": "Gate depth",
-   "sweet": "70 to 100 %",
+   "sweet": "100 % for a hard cut, 70 % and up for a softer one",
    "range": "40 to 100 %",
    "below": "reads as tremolo",
    "above": "hard cut, needs delay after it",
-   "moves": "",
-   "basis": "estimate"
+   "moves": "100 % is taught for a riff cut from a held tone",
+   "basis": "once"
   },
   {
    "name": "Phaser feedback",
@@ -136,6 +136,14 @@
   {
    "name": "Frozen phaser",
    "change": "Stop the movement and choose notch places by ear. It is a comb like colour that can be changed per section."
+  },
+  {
+   "name": "Pitch against filter, free under a gate",
+   "change": "One saw, one held note. One slow sine LFO, free, 0.1 to 0.6 Hz and not locked to the song, moves the pitch by 5 to 24 semitones and, INVERTED, the cutoff of a driven resonant band-pass: pitch up, filter down. A gate pattern in tempo cuts it. Free sweep under a strict gate never gives the same tone twice and stays in rhythm. Both locked is static, both free is loose. Find the squelch by the centre of the cutoff, then its depth. Print it twice, dry and with echo, cut both at the same places and take a dry piece, a wet piece in turn: the space opens and closes. The Hz and semitones are our estimate."
+  },
+  {
+   "name": "Random FM colour under changing gates",
+   "change": "One held note on the root of the bass. A plain wave an octave up, its phase moved to about 50 % by a silent oscillator with an odd table, start phase fixed. A random value, new each 1/8, sets the FM depth. No filter. A gate of 16 steps, half a bar long, depth 100 %. Prepare six patterns: a basic one and copies with a few steps raised or dropped. Record the audio for many bars while you switch the patterns by hand. Echo on the print, then cut: each piece ends with a tail that fills its gap. Make the pieces unequal, since equal ones sound mechanical."
   }
  ],
  "notes": [
@@ -143,7 +151,8 @@
   "Vary the drawn movement at every use. A copied sweep is recognised at once.",
   "Layer the free version with the in tune version for a full line.",
   "When you capture a sweep to a table, move only one thing. Afterwards use a smaller part of it, which gives finer steps through the good zone.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
+  "Any still sound becomes a riff under an exact gate. Save the pattern once and feed other held sounds through it."
  ],
  "related": [
   "gated-chord-lead",
@@ -151,7 +160,9 @@
   "phaser-filters",
   "modulation-effects",
   "polyrhythm-and-swing",
-  "wavetables"
+  "wavetables",
+  "filter-squelch",
+  "resampling-and-freezing"
  ],
  "terms": [
   "trance gate",

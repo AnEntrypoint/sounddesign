@@ -22,7 +22,7 @@
    "range": "root, fifth, or no clear note",
    "below": "weak against the bass",
    "above": "weak against the bass",
-   "moves": "in keys above A the fifth below is often better",
+   "moves": "in keys above A the fifth below is often better. A boomy kick may also stand slightly off the key",
    "basis": "several"
   },
   {
@@ -166,7 +166,10 @@
   "Tuning by ear at 50 Hz is hard. Play the kick two octaves up, tune it against the root, and return.",
   "If one bass note after the kick has no fundamental, the tail may be longer and louder. The ear fills in the missing tone, because the tail supplies it.",
   "If the pitch of a sampled kick cannot be moved without harm, a shift of all partials by a few hertz tunes it more naturally than transposing.",
-  "When a kick has been made for the track, try the fifth as well as the root. In C, a kick on G was judged better once."
+  "When a kick has been made for the track, try the fifth as well as the root. In C, a kick on G was judged better once.",
+  "Two views on tuning are taught. Root or fifth of the bass, set with a tuner: right for tight modern low ends. By ear in tiny steps, slightly off the key if it sits better: right for boomy goa kicks, where no phase join is planned.",
+  "Compare the outline of two kicks only on the same note. A lower one has longer waves in its tail. Print a kick in the key you will use and put the key in its name.",
+  "A kick that sweeps has no single pitch. With a layer that stands still below it, tune only that layer and leave the sweep alone. See the sweep and hum version in kick-synthesis."
  ],
  "related": [
   "kick-and-bass-fit",

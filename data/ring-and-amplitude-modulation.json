@@ -95,6 +95,15 @@
    "above": "buzz",
    "moves": "",
    "basis": "several"
+  },
+  {
+   "name": "Level modulation as grain in a lead",
+   "sweet": "an oscillator 36 semitones below, 10 to 30 % depth",
+   "range": "24 to 48 semitones below, 5 to 60 %",
+   "below": "nothing heard",
+   "above": "the tone falls apart",
+   "moves": "raise its pitch and the tremble becomes sidebands with more bite. The pitch is taught, the depth is our estimate",
+   "basis": "once"
   }
  ],
  "right": [
@@ -174,7 +183,8 @@
   "liquid-drums",
   "bells-and-mallets",
   "gated-chord-lead",
-  "feedback-sound-design"
+  "feedback-sound-design",
+  "fm-lead"
  ],
  "terms": [
   "am",

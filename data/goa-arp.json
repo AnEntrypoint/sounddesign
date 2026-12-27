@@ -37,11 +37,11 @@
   {
    "name": "Range of notes",
    "sweet": "one octave",
-   "range": "a fifth to two octaves",
+   "range": "a fifth to four octaves",
    "below": "drone",
    "above": "scattered",
-   "moves": "a modest range is taught",
-   "basis": "estimate"
+   "moves": "one octave for a line that climbs from the root to its octave, two octaves up and down for the stepped LFO version in the variants",
+   "basis": "once"
   },
   {
    "name": "Decay",
@@ -136,13 +136,36 @@
   {
    "name": "Pattern by note count",
    "change": "Let a list of scale steps move on by one with each note, and a second list of another length change the tone. Pitch and colour never line up the same way."
+  },
+  {
+   "name": "One held note, two loops",
+   "change": "One plain saw, one voice, one long root note. A stepped LFO, one bar long, moves the pitch by exactly 24 semitones each way. Give the drawing grid 24 rows, so one row is one semitone. First two steps up, two at the root, two down, then fill in steps at 2, 3, 5, 7, 8 and 10 semitones. Replace a few steps by ramps where a slide shall be heard. A second loop cuts the level and has 12 steps against 16 for the pitch, so the pair repeats after 48 steps. Band-pass with Q 8 to 15, its cutoff moved a little by a slow sine. Another gate gives another phrase, another held key moves the whole arp. Q and cutoff depth are our estimate."
+  },
+  {
+   "name": "Root pair and rising answer",
+   "change": "An old mono synth type voice with its sub oscillator up, steps of equal length. Two notes on the root, two a little higher, two on the root, two higher still: fifth, minor sixth, minor seventh, at last the octave. A short gallop down closes the loop. Low-pass far down, 150 to 400 Hz, opened by each note, decay 80 to 200 ms for a pluck, longer for a lead. A random value at 1/8 moves the cutoff by a very small amount. Flanger with 60 to 80 % feedback mixed in only until it bites. Ping-pong echo with a high mix and low feedback. High-pass at 200 to 300 Hz so that the sub does not meet the bass, then widening. The order of notes, the 1/8 and the kind of effects are taught, the numbers are our estimate."
+  },
+  {
+   "name": "Leaping line for chopping",
+   "change": "One plain saw, a resonant low-pass set low and a clean high-pass at 150 to 250 Hz. Level: decay 80 to 200 ms, sustain low. The same envelope opens the low-pass by a small amount, so the pluck is light. Tube-like drive at a high mix, a very small chorus, a little reverb, an exciting compressor whose output is turned down by what it added, low shelf fully down. One held note through a step arpeggiator in sixteenths: semitone steps 0 0 10, 0 0 12, 0 13 tied, 0 0 12, 0 0 0 12 with the last one tied. The leaps of a minor seventh, an octave and a minor ninth over a repeated root make the line. The notes and the order of effects are taught, the numbers are our estimate. Render it and cut it for the end of a section, see transitions."
+  },
+  {
+   "name": "Thin shuffled chord",
+   "change": "A simple wave with some unison, minor triad through an arpeggiator, short decay of 80 to 150 ms. A high-pass set quite high, 600 Hz to 1.5 kHz, so only the top and the pluck stay. Much reverb. Print the notes, then swing the sixteenths as the hats do. It takes no space. For breaks at about 126 BPM. Hz and ms are our estimate."
+  },
+  {
+   "name": "Printed pluck arp with slides",
+   "change": "Two oscillators, only ONE of them with unison and sync at 35 to 45 %, so the other stays firm. Filter on a second envelope: sustain 0, short decay, 80 to 180 ms. A minor triad and the same triad an octave higher, arpeggiator downwards, so the run covers two octaves. In the third round the fifth goes up a semitone. Now print the arpeggiator to notes, switch it and any transposition off and check that it sounds the same. Mute some notes at random for the groove, make every second or third note of one pitch longer, then one voice with 60 to 120 ms glide: long notes slide into the next, short ones stay plucked. With several voices the same edit only blurs. Decay and glide are our estimate."
   }
  ],
  "notes": [
   "Same rhythm, other start: move a figure to begin on beat 1, on the second sixteenth of beat 2, or on the fourth sixteenth of beat 3.",
   "Random riff tools are fine for a first draft. Limit them to a reduced scale, for example five notes of Phrygian, over 32 steps.",
   "Let slow modulators run free over an arp. When they restart with each note every step sounds equal.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
+  "Climb in small steps. A line that goes fifth, sixth, seventh, octave makes the ear wait for the top note. A straight jump to the octave gives it away.",
+  "An arp holds a track together, so keep it in the scale. Short effects may leave it.",
+  "An arpeggiator left alone sounds mechanical. Gaps make the rhythm, so print it and take notes out."
  ],
  "related": [
   "unison-supersaw-lead",
@@ -150,7 +173,11 @@
   "polyrhythm-and-swing",
   "melody-and-scale",
   "variation-over-bars",
-  "delay-throws"
+  "delay-throws",
+  "lfo-shapes",
+  "acid-lead",
+  "transitions",
+  "sync-lead"
  ],
  "terms": [
   "arpeggio",
@@ -158,6 +185,8 @@
   "sixteenths",
   "polymeter",
   "sequence",
-  "running line"
+  "running line",
+  "trance gate arp",
+  "step sequencer lead"
  ]
 }

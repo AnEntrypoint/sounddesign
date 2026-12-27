@@ -67,7 +67,7 @@
    "range": "-12 to +24 semitones from it (estimate)",
    "below": "the fundamental itself is filtered away",
    "above": "always buzzing",
-   "moves": "",
+   "moves": "for long notes just above the fundamental, 99 Hz was used, or the tail goes silent",
    "basis": "once"
   },
   {
@@ -166,9 +166,11 @@
   }
  ],
  "notes": [
-  "Low-pass slope for psytrance bass: 18 dB sits between 12 dB, which leaves buzz, and 24 dB, which closes too fast.",
+  "Low-pass slope for psytrance bass: 18 dB sits between 12 dB, which can leave buzz, and 24 dB, which closes too fast. 12 dB with resonance 0 was also taught as the cleanest after a comparison of all slopes, so step through them on the loop.",
   "Several layers must go through one filter per voice with one envelope. Two separate envelopes don't always restart at the same instant.",
-  "In our own instrument, opening times of 1 to 20 ms read as a pluck and 0.2 to 2 s as a pad. A resonance that falls over 50 to 300 ms reads as a twang."
+  "In our own instrument, opening times of 1 to 20 ms read as a pluck and 0.2 to 2 s as a pad. A resonance that falls over 50 to 300 ms reads as a twang.",
+  "An envelope with four stages mostly lets you bend the fall. A one-shot LFO has as many points as you want: a fat, curved hit and a clean end in one curve. Take the envelope for a quick start and the drawn curve when hit and tail need different shapes.",
+  "High-pass, band-pass and peak filters are no choice for the main bass."
  ],
  "related": [
   "rolling-psytrance-bass",

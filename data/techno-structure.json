@@ -187,7 +187,9 @@
   "Groove is fixed, colour moves. Don't modulate the swing.",
   "Judge the kick length with the sub: the kick alone always seems too short.",
   "Write the sub groove first. The mid voice follows its accents.",
-  "A slow open hat or a closed hat that becomes open is a full section change here."
+  "A slow open hat or a closed hat that becomes open is a full section change here.",
+  "The bass is often only kick and sub. Leave out the mid bass and let deep synths fill the middle from about 100 Hz. See techno-sub.",
+  "Leave the last bar of a loop nearly empty in the sub. The restart hits harder."
  ],
  "related": [
   "techno-kick-and-rumble",
@@ -196,7 +198,8 @@
   "techno-growl-lead",
   "polyrhythm-and-swing",
   "tension-and-release",
-  "live-performance"
+  "live-performance",
+  "techno-sub"
  ],
  "terms": [
   "minimal",

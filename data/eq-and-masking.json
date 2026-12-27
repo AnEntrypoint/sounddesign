@@ -18,12 +18,12 @@
  "settings": [
   {
    "name": "Low cut: leads, pads, effects",
-   "sweet": "150 to 400 Hz",
+   "sweet": "about 250 Hz with a full bass, about 100 Hz where only a sub plays",
    "range": "80 Hz to 1 kHz",
    "below": "mud under the bass",
    "above": "thin",
-   "moves": "higher for wide or distorted sounds",
-   "basis": "estimate"
+   "moves": "225 to 250 Hz is taught for psytrance, 100 Hz for techno without a mid bass. Higher for wide or distorted sounds",
+   "basis": "several"
   },
   {
    "name": "Low cut: hats and small percussion",
@@ -154,7 +154,7 @@
   },
   {
    "name": "Key-tracked EQ",
-   "change": "After a comb or a pluck: bands on chosen overtones that follow the note fake the body of an instrument. Better as parallel band-passes than in a row."
+   "change": "After a comb or a pluck: bands on chosen overtones that follow the note fake the body of an instrument. Better as parallel band-passes than in a row. For a bass in a sampler each key can have its own EQ. Points stand at multiples of the root, for G1 at 49, 98 and 196 Hz. Copy it to the next key and move the points. A cut on one harmonic fits one note only."
   },
   {
    "name": "EQ after a sweep",
@@ -175,7 +175,11 @@
   "Give each new part another register, another tone and a free place in the bar. If all three are the same as an old part, EQ will not save it.",
   "A bass and a kick that never sound together may share a peak. There a narrow boost at the same frequency joins them.",
   "Resonators, reverbs and resonant sweeps pile up low energy that small speakers hide. Low cut first in the channel, before echo and reverb.",
-  "Phase of low cuts: linear phase rings before the hit, on a bass even into the note before. Minimum phase is the better choice there."
+  "Phase of low cuts: linear phase rings before the hit, on a bass even into the note before. Minimum phase is the better choice there.",
+  "A saw played far below its useful range and then high-passed gives dense, quirky mids and highs with no bass to clash. The EQ may stand anywhere in the chain, also in front of a distortion.",
+  "If a new part seems a little off, compare its key with the bass before you touch the EQ. Transposing it often settles it at once.",
+  "EQ twice: the ring of a sound before echo and reverb, or they multiply it, and the balance of the mids after heavy processing. Before you render take only the lowest lows off and leave the big EQ for the audio.",
+  "Solo EQ is a first guess. Set the low cut again when the sound lies on the kick and all plays."
  ],
  "related": [
   "levels-and-loudness",

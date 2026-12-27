@@ -164,7 +164,7 @@
   },
   {
    "name": "Beam with grains",
-   "change": "An inharmonic bar with long release. An envelope follower on a granular texture opens its friction, so each grain strikes. Pressure scales it. A clean high pluck an octave up gives the attack."
+   "change": "An inharmonic bar with long release. An envelope follower on a granular texture opens its friction, so each grain strikes. Pressure scales it. A clean high pluck an octave up gives the attack. Or send a bell through a granular processor first, its input raised and its pitch or position following the note, and let that strike the bank: grains become rung tones, an alien instrument. Try other resonator models behind the same grains."
   },
   {
    "name": "Bowed",
@@ -181,13 +181,18 @@
   {
    "name": "Woody ping by one filter",
    "change": "An oscillator for the fundamental, one resonant filter tuned above it whose resonance is opened by an envelope, then a second odd resonator in series. See synth-percussion."
+  },
+  {
+   "name": "Cowbell as the hammer",
+   "change": "A row of notes plays the bank in pitch, and the same gate triggers a sample as the strike: a clap is dull and wide, a cowbell gives a kalimba or piano-like tone. Let the note also move the speed of the sample (higher is shorter) and its start point (higher is another part of the hit). The bank gives the pitch, the sample the strike."
   }
  ],
  "notes": [
   "Noise beats a pitched oscillator as exciter, since every partial finds something in it.",
   "Doubling a filter in series lengthens and purifies its ring. It only pays for the lowest partials.",
   "Tuning counts more than levels in the upper bank. Tune by ear until it stops sounding like a synth.",
-  "In our own work a struck voice was best with full strike noise and key tracking on, and short decays."
+  "In our own work a struck voice was best with full strike noise and key tracking on, and short decays.",
+  "Anything may strike: speech, claps, bells, tails of a reverb, grains. The bank answers in its own pitch."
  ],
  "related": [
   "bells-and-mallets",
