@@ -247,7 +247,8 @@
   "A square in place of the saw is rounder and more wooden.",
   "One voice or several? One voice is right as long as every note truly ends before the next and the synth restarts cleanly. If the second note is softer than the first, take several.",
   "Which way the saw runs matters on such short notes. See oscillator-phase.",
-  "By style: more click and top for full-on and progressive, deeper with less click for dark, a square-like wave for slower rhythmic music."
+  "By style: more click and top for full-on and progressive, deeper with less click for dark, a square-like wave for slower rhythmic music.",
+  "What a synth needs for this bass: exact, fast envelopes. That comes first. A wave editor is a bonus and effects inside are handy. After that choose by the way of working you like."
  ],
  "related": [
   "bass-filter-envelope",

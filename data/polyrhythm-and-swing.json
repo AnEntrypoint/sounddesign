@@ -94,16 +94,16 @@
    "range": "2 to 13",
    "below": "single hits, no pattern",
    "above": "a stream with a hole",
-   "moves": "another number per layer",
-   "basis": "estimate"
+   "moves": "another number per layer. 4 is the plain kick, 3 leaves gaps of 5, 5 and 6, 7 leaves 3 2 2 3 2 2 2: the one uneven gap is the swing",
+   "basis": "once"
   },
   {
    "name": "Gate length against pitch loop",
-   "sweet": "12 steps against 16",
+   "sweet": "12 steps against 16, or 11 against 7",
    "range": "any length except 4, 8 and 16",
    "below": "loops drift too fast to follow",
    "above": "the difference is not noticed",
-   "moves": "12 against 16 meets again after 48 steps, 14 against 16 after 112",
+   "moves": "two lengths without a common factor meet again only after their product: 11 against 7 after 77 steps, 12 against 16 after 48, 14 against 16 after 112",
    "basis": "several"
   },
   {
@@ -225,6 +225,14 @@
   {
    "name": "Movable loop ends",
    "change": "One drawn modulation bar. Loop start and loop end on two controls, snapped to 16 steps by stairs, or the rhythm falls off the grid. 3 or 4 steps repeat a small cell, more steps open the phrase, and moving both together walks through variations of one drawing."
+  },
+  {
+   "name": "Chord notes on rings of unlike length",
+   "change": "Four layers, each with one note of a chord or scale. Every layer is a ring of 4 steps with ONE hit, the hits on step 1, 2, 3 and 4: that is an ordinary arpeggio. Now change three of the lengths, for example to 3, 7 and 9. The notes drift past each other and the figure hardly ever repeats. Where two meet move one by a step. A pluck whose envelope opens the tone, and a free LFO with a smaller depth on the same target."
+  },
+  {
+   "name": "Two odd loops on one held key",
+   "change": "An arpeggio that restarts after 7 steps. The level of the oscillator is at zero and opened by a row of 11 steps, some on and some off. One long held note, since each new note restarts both. A low-pass takes the sharp edge off. A second layer an octave up with loops of 12 and 5 on the same key: the rhythm is complex, the harmony stays simple."
   }
  ],
  "notes": [
@@ -242,7 +250,10 @@
   "Movement without a new note: draw the note length as a curve over the bar, give swing to single notes and not to the whole pattern, and split single steps into repeats.",
   "A shuffle delays two of every four sixteenths by a share of the step. Keep it constant, a moving shuffle soon sounds out of time.",
   "Give each layer of a percussion loop its own number of steps. The starts meet only seldom, so it never seems to end, though every part is a strict loop.",
-  "A row of five steps over 4/4 comes round only after five bars. Mute one step and let the row move a second setting too, and one note is a groove."
+  "A row of five steps over 4/4 comes round only after five bars. Mute one step and let the row move a second setting too, and one note is a groove.",
+  "Which length: 16 locks to the kick, 12 shifts the accents in a clear way and builds energy, primes such as 7 and 11 change all the time and give figures you would not plan.",
+  "The held note is the reset. Strike it again every 4 or 8 bars and the loops snap back to the start, so its length is the length of the phrase.",
+  "Two ways to an even spread. Forward: choose hits and steps and spread them. Backward: choose a repeating order of GAPS, 1 2 1 2 for example, fill the 16 steps and count what came out. Think in gaps and not in hits. Learn it on 16 steps, then try odd totals."
  ],
  "related": [
   "percussion-loops",

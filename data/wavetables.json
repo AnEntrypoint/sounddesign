@@ -124,6 +124,15 @@
    "above": "muddy, single cycles are heard",
    "moves": "more partials fall into the audible band, less false tones",
    "basis": "once"
+  },
+  {
+   "name": "Repeats of the wave inside one frame",
+   "sweet": "whole numbers, up to 8 in the last frame",
+   "range": "1 to 32",
+   "below": "1 is the plain tone, nothing opens",
+   "above": "thin and shrill, the note is lost",
+   "moves": "at 7.5 repeats the ends of the cycle do not meet: a buzz at the seam",
+   "basis": "once"
   }
  ],
  "right": [
@@ -271,6 +280,26 @@
   {
    "name": "Speech on a grid",
    "change": "A spoken phrase cut into 64 frames, laid out as 8 by 8. With a short table a smaller grid scans more finely. An LFO moves along one side, a held random value at 1/16 along the other: neighbouring syllables glide and lines jump. An octave down, a filter, a dotted eighth echo with feedback. The clock of the random value is our estimate."
+  },
+  {
+   "name": "Sine that counts up",
+   "change": "First frame one sine cycle, last frame the same cycle 8 times, everything between filled in by the tool. Moving the position climbs through the harmonics: a sweep without a filter and without its phase shift. As a silent modulator it is a bright one. For a lead or a squelch."
+  },
+  {
+   "name": "Band-pass sweep in the frames, fold on top",
+   "change": "The same saw in the first and the last of 256 frames. First frame through a low band-pass, last one through a high one, with a steeper slope than the filter of the synth has. Fill in between, raise the level, then a sine fold whose frequency goes from 0.5 to 1.5 over the frames. A random value moves the position, a gate cuts it, an echo behind. One control replaces filter and drive, always in key, and the real filter is free."
+  },
+  {
+   "name": "FM only in the simple half",
+   "change": "A table that goes sine, triangle, square, saw. Write sine FM into the first part only, modulator at the same pitch, 1.0, or an octave down, 0.5, and let it fade out before the square. On sine and triangle FM gives clear new tones, on square and saw soon only noise. Where the table jumps to the saw put a plain crossfade over that stretch. A comb written over all of it last. The position then goes from an FM tone to a bright plain wave. Random position, gate with a varied pattern."
+  },
+  {
+   "name": "Talking table under two drawn curves",
+   "change": "A short stretch of a sung take, only where there is voice, frames aligned in phase and each brought to the same level. NO morph over the whole table, it takes the vowels away. Drive, then a filter. Two drawn LFOs that do not restart, first one bar, then two bars long: one on the position, one on the cutoff. A single held note turns into a phrase."
+  },
+  {
+   "name": "Print, free the modulator, print again",
+   "change": "Two sines, the second silent and moving the frequency of the first. The FM depth climbs from nothing to full in one straight ramp that lasts exactly as long as the recording, one bar for example. Turn the result into the table of oscillator one. The second one is free again: ring modulation or a warp on the new wave, print once more, and so on. No third oscillator is needed. Look at the first frame: if it holds the END of the sweep by mistake delete it, or each pass starts with a jump. At the end a curve of random steps on the position, no filter, no drive."
   }
  ],
  "notes": [
@@ -305,7 +334,16 @@
   "Keep an unbaked copy of the drawing in a spare oscillator and save that version with its chain of steps. A printed table can not be taken apart again.",
   "A slow scan shows how a synth joins its frames: a coarse one steps audibly. If a slow pad crackles compare the same table in another engine before you blame the table.",
   "For a spoken word used as a line let the ramp run on under the notes and not restart with each. Every note then says another part of the word. Move the end of the ramp in front of an ugly last part.",
-  "A speech table has three uses: a ramp plays the voice, drawn steps jump in rhythm, one still frame is a plain lead tone. Several leads out of one voice belong together at once."
+  "A speech table has three uses: a ramp plays the voice, drawn steps jump in rhythm, one still frame is a plain lead tone. Several leads out of one voice belong together at once.",
+  "Work on the two end frames and listen to both: they are the limits of the later sweep, so both have to sound good. The tool fills the middle.",
+  "Taking partials out lowers the level, so raise the frame again, but keep its peaks below full scale: what is left can still add up to clipping.",
+  "Small clicks while an editor recalculates mostly vanish once the table is written. Judge the finished one.",
+  "One smoothing or morph too many wipes out the filter or vowel you just drew. Compare with the version before each process and go back when it got duller. More processes make a wave more complex and not better.",
+  "Test phase alignment on LOW notes. High up the options sound alike, low down they clearly differ.",
+  "If a scan of a recording sounds the same all the way move the window to another place: it needs a real change of tone, as between vowels.",
+  "Keep the plain, the filtered and the folded version as separate tables. Each is a start for another patch.",
+  "Two extreme single cycles drawn by hand, one jagged and one wavy, with a morph between them and a hand-drawn LFO on the position are already a table that nobody else has.",
+  "Body and colour: a plain wave set half way between saw and square, a table faded in beside it for more partials, and one mix control between the two."
  ],
  "related": [
   "all-pass-dispersion",
@@ -332,6 +370,7 @@
   "freeze",
   "wavetable synthesis",
   "speech table",
-  "robot speech"
+  "robot speech",
+  "frozen filter sweep"
  ]
 }

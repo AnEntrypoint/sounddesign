@@ -191,6 +191,10 @@
   {
    "name": "Three throats",
    "change": "The same saw side by side into a high-pass, a gentle band-pass and a low-pass, all moved by the one fast oscillator, their cutoffs slightly apart and on one control. Each has its own EQ and effects and goes straight out. A saved LFO shape or a random value moves them, scaled by a second control that is at zero for most of the bar. A frequency shifter moved by that shape is the wiggle at the end of the bar. Written line, some notes overlapping, glide on. It says wow and oh."
+  },
+  {
+   "name": "Croak from moving partials",
+   "change": "An additive oscillator, all partials shifted up by 24 semitones so that the lowest stands two octaves above the note, and a limit on the highest one. One LFO with a small depth moves two things at once: the spacing of the partials, the fundamental stays put, and a high-pass that works on the partials themselves. No resonance is needed. Tape-type echo, a small room, then turn the band around 200 Hz down and the output up. Rate 2 to 8 Hz by our estimate."
   }
  ],
  "notes": [
@@ -207,7 +211,8 @@
   "rubber-squelch",
   "animal-and-nature-sounds",
   "macros-and-playable-range",
-  "all-pass-dispersion"
+  "all-pass-dispersion",
+  "additive-synthesis"
  ],
  "terms": [
   "croak",

@@ -217,7 +217,9 @@
   "Cure a click with a hair of attack at the start or a hair of release at the end, and no more, or the pluck goes with it.",
   "Attack and decay envelopes want a short trigger, those with a sustain a held gate. The pulse at the end of an envelope can start it again, start another one or fire a drum.",
   "Two curves for one hit: exponential on the level and straight on the cutoff, or the reverse. This changes the hit more than the times do.",
-  "If fast plucks differ from note to note on a scope look for a stage that is not exact to the sample. In one synth only the hold stage was loose. Draw the hold as a flat start of a one-shot curve in seconds."
+  "If fast plucks differ from note to note on a scope look for a stage that is not exact to the sample. In one synth only the hold stage was loose. Draw the hold as a flat start of a one-shot curve in seconds.",
+  "A square on and off signal straight on the level is abrupt. Through a gate that closes level and cutoff together, with a short fall, it becomes round, like a struck object. The fall time is then the main tone control.",
+  "A curve built from two envelopes of unlike length, plus a small third amount on the DRIVE in front of the filter: grit on the first moment, a clean tail. A small amount is enough."
  ],
  "related": [
   "lfo-shapes",

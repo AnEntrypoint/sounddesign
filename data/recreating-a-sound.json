@@ -165,7 +165,12 @@
   "What we call analog tone in a filter is mostly level loss, Q and roll-off that change with the cutoff. Copy these relations and not one still curve. Drive and noise are a second matter.",
   "Published signal charts of good effects can be rebuilt from simple parts. Even a rough copy teaches more than a preset.",
   "The input of an audio interface often blocks DC and bends the wave you want to look at. Record several sources through the same path before you draw conclusions from a scope.",
-  "Learn an unknown synth by its signal path: oscillators, mixer, filters, output, and which modulators belong to each. Ask what feeds what, then send something unusual, such as an oscillator to the cutoff."
+  "Learn an unknown synth by its signal path: oscillators, mixer, filters, output, and which modulators belong to each. Ask what feeds what, then send something unusual, such as an oscillator to the cutoff.",
+  "Every wave, filter, effect and method is a word and a patch is a sentence. You know a saw or an FM tone as you know a guitar: by having heard and used it often. Name the words of a sound first and do not guess knob values.",
+  "Open presets to see which parts made them and take the METHOD, not the sound. Each one is a new word.",
+  "Nobody knows for sure how a sound was made. Look for the most likely way and compare by ear.",
+  "To learn take a synth with one oscillator and everything on one page. One oscillator that can be morphed already gives complex tones.",
+  "Following the flow works. When you already know the result a practised method gets you there faster, and it is easy to bend into something new."
  ],
  "related": [
   "reference-listening",
@@ -175,7 +180,8 @@
   "one-sample-many-sounds",
   "judging-by-ear",
   "bowed-and-blown-tones",
-  "additive-synthesis"
+  "additive-synthesis",
+  "choosing-a-method"
  ],
  "terms": [
   "resynthesis",

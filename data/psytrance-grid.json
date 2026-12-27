@@ -77,8 +77,8 @@
    "range": "2 to 11",
    "below": "too empty",
    "above": "a plain stream",
-   "moves": "different for each layer",
-   "basis": "estimate"
+   "moves": "different for each layer. What the gaps do: see polyrhythm-and-swing",
+   "basis": "once"
   },
   {
    "name": "Random clock",

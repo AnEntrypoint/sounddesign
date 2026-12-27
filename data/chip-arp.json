@@ -1,0 +1,151 @@
+{
+ "slug": "chip-arp",
+ "title": "Chip arp, two layers",
+ "section": "leads",
+ "summary": "An arpeggio on the plain waves of old game machines, made psychedelic by moving only one of two layers.",
+ "choose": "For playful lines, intros, breaks and full-on or chill parts that may smile. Not for a warm or acoustic scene. For a single game effect take game-sounds, for a goa line on a saw goa-arp, for a real crusher colour bit-and-rate-reduction.",
+ "why": "Square, pulse and coarse triangle waves are poor in detail, so the ear follows notes and rhythm. If one copy bends in pitch while the other stands still, both rub and beat in a moving way, and the steady layer still tells the key.",
+ "steps": [
+  "Layer A: a square or pulse wave, clean. Layer B: a rougher wave, a coarse 4-bit triangle or a pulse with some noise.",
+  "Give both one short level envelope: attack 0, decay 80 to 200 ms, sustain 0 to 40 %.",
+  "Arpeggiator on both: a minor triad with its octave, 1/16. Change the step length by hand while you play, 1/16, 1/32, triplets.",
+  "Filter on layer A ONLY: low-pass, some resonance, moved by a slow sine LFO. Layer B stays open.",
+  "LFO on the pitch of layer B alone. Listen: this is the odd part. Then try a little on A as well.",
+  "Balance: A carries the note, B 3 to 9 dB lower.",
+  "Low cut, dotted eighth echo, a small reverb.",
+  "Work on the notes. With waves this plain the melody has to hold by itself."
+ ],
+ "settings": [
+  {
+   "name": "Pitch LFO on one layer",
+   "sweet": "5 to 30 cents at 0.2 to 1 Hz",
+   "range": "2 cents to 2 semitones, 0.05 to 8 Hz",
+   "below": "two waves in unison",
+   "above": "the key is lost",
+   "moves": "more for fills than for the main line",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter LFO on layer A",
+   "sweet": "0.1 to 0.5 Hz, 1 to 2 octaves",
+   "range": "0.03 to 4 Hz, 0.5 to 4 octaves",
+   "below": "static",
+   "above": "wobble covers the arp",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance",
+   "sweet": "30 to 60 %",
+   "range": "0 to 90 %",
+   "below": "plain",
+   "above": "whistles over the tune",
+   "moves": "high values add pinging tones, which may be wanted with a stepped filter",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pulse width",
+   "sweet": "25 or 12.5 % for a nasal tone, 50 % for a hollow one",
+   "range": "5 to 50 %",
+   "below": "thin needle",
+   "above": "the same tone mirrored, nothing new",
+   "moves": "step it, old machines did not glide",
+   "basis": "estimate"
+  },
+  {
+   "name": "Arp rate",
+   "sweet": "1/16",
+   "range": "1/32 to 1/8, for a chord effect 25 to 60 notes a second",
+   "below": "a slow tune",
+   "above": "reads as one buzzing chord",
+   "moves": "change it while playing",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo",
+   "sweet": "dotted 1/8",
+   "range": "1/16 to dotted 1/4",
+   "below": "slap",
+   "above": "overlaps the next chord",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Level of the moving layer",
+   "sweet": "3 to 9 dB under the steady one",
+   "range": "0 to 15 dB under it",
+   "below": "out of tune as a whole",
+   "above": "not heard",
+   "moves": "more pitch movement needs less level",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The tune can be hummed and still something in it swims.",
+  "Mute layer B: a plain game tune is left. Mute layer A: the pitch is unclear.",
+  "It cuts through the drums at a low fader."
+ ],
+ "faults": [
+  {
+   "hear": "Just out of tune",
+   "cause": "both layers move or the steady one is too quiet",
+   "fix": "Move one layer only, raise the other"
+  },
+  {
+   "hear": "A filter or LFO seems to do half of what you expect",
+   "cause": "it is sent to one layer",
+   "fix": "Look at its layer assignment first"
+  },
+  {
+   "hear": "Boring after four bars",
+   "cause": "the notes",
+   "fix": "Better melody, a bass line and a second voice. Effects hide weak writing, bare waves do not"
+  },
+  {
+   "hear": "Too sharp on headphones",
+   "cause": "unfiltered pulse waves",
+   "fix": "High cut at 8 to 10 kHz, or lower the layer by 2 dB"
+  },
+  {
+   "hear": "Beside clean drums it seems pasted on",
+   "cause": "different worlds",
+   "fix": "Slightly distorted acoustic drums or the same crusher on both"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Step row in place of the LFO",
+   "change": "A stepped modulator on the filter gives wilder changes than a sine. With high resonance each step pings."
+  },
+  {
+   "name": "Fast chord",
+   "change": "One voice runs through three notes so fast, 25 to 60 a second by our estimate, that they read as one buzzing chord. The old way to a chord on a machine with few voices."
+  },
+  {
+   "name": "Bare practice",
+   "change": "Write a whole piece with bare waves and no effects: lead, second voice, bass, noise drums. What is missing is melody, harmony or arrangement, and you hear it at once."
+  }
+ ],
+ "notes": [
+  "Plain old waves turn modern through modulation and effects, not through more oscillators.",
+  "For a piece of many small parts one rack with each sound on its own MIDI channel keeps the head on the music.",
+  "Decide for every modulation in a two-layer patch whether it goes to A, to B or to both."
+ ],
+ "related": [
+  "game-sounds",
+  "goa-arp",
+  "lead-layering",
+  "bit-and-rate-reduction",
+  "melody-and-scale",
+  "lfo-shapes"
+ ],
+ "terms": [
+  "chiptune",
+  "8-bit",
+  "game console",
+  "pulse wave",
+  "arpeggio",
+  "retro",
+  "chip"
+ ]
+}

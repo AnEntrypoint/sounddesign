@@ -7,6 +7,25 @@
  },
  "pages": [
   {
+   "slug": "choosing-a-method",
+   "title": "Choosing a synthesis method",
+   "section": "synthesis",
+   "page": "synthesis/choosing-a-method.html",
+   "data": "data/choosing-a-method.json",
+   "summary": "Which way of making a tone to start with, what each one is good at, and a first value for each.",
+   "terms": [
+    "subtractive",
+    "additive",
+    "FM",
+    "wavetable",
+    "physical modelling",
+    "which synth",
+    "method",
+    "beginner",
+    "overview"
+   ]
+  },
+  {
    "slug": "envelopes",
    "title": "Envelopes",
    "section": "synthesis",
@@ -390,7 +409,8 @@
     "freeze",
     "wavetable synthesis",
     "speech table",
-    "robot speech"
+    "robot speech",
+    "frozen filter sweep"
    ]
   },
   {
@@ -673,6 +693,28 @@
     "staircase",
     "mod matrix",
     "step"
+   ]
+  },
+  {
+   "slug": "modular-voice",
+   "title": "A voice from single modules",
+   "section": "synthesis",
+   "page": "synthesis/modular-voice.html",
+   "data": "data/modular-voice.json",
+   "summary": "The smallest patch that plays notes, in software or hardware, how to tune and clock it, and how control signals are mixed.",
+   "terms": [
+    "modular",
+    "eurorack",
+    "patch",
+    "gate",
+    "CV",
+    "voltage",
+    "oscillator",
+    "VCA",
+    "clock",
+    "tuning",
+    "scope",
+    "first patch"
    ]
   },
   {
@@ -1857,6 +1899,23 @@
    ]
   },
   {
+   "slug": "chip-arp",
+   "title": "Chip arp, two layers",
+   "section": "leads",
+   "page": "leads/chip-arp.html",
+   "data": "data/chip-arp.json",
+   "summary": "An arpeggio on the plain waves of old game machines, made psychedelic by moving only one of two layers.",
+   "terms": [
+    "chiptune",
+    "8-bit",
+    "game console",
+    "pulse wave",
+    "arpeggio",
+    "retro",
+    "chip"
+   ]
+  },
+  {
    "slug": "evolving-pad",
    "title": "Evolving pad",
    "section": "space",
@@ -2957,6 +3016,27 @@
     "counter",
     "euclid",
     "clock divider"
+   ]
+  },
+  {
+   "slug": "lo-fi-beat",
+   "title": "Lo-fi beat",
+   "section": "music",
+   "page": "music/lo-fi-beat.html",
+   "data": "data/lo-fi-beat.json",
+   "summary": "A calm hip-hop beat from few, worn sounds: soft kick, dull snare, upright bass, chords from a pad, electric piano and a bed of vinyl crackle.",
+   "terms": [
+    "lo-fi",
+    "lofi",
+    "hip hop",
+    "vinyl",
+    "crackle",
+    "tape",
+    "upright bass",
+    "electric piano",
+    "study beat",
+    "worn",
+    "chill"
    ]
   },
   {

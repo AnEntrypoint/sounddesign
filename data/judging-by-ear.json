@@ -202,7 +202,9 @@
   "Put an extreme multiband compressor on a sound for a moment. It lifts tails, clicks and differences between notes that you miss at normal level, and which come out later when the part is driven and loud. Take it off again.",
   "Look at a modulation on a scope that is swept once per sixteenth. Freeze it and line up its peaks with the start of the note.",
   "To judge an effect loop two bars, one with it and one without, on all channels it stands on.",
-  "To judge a synth play it bare: saw, filter, a little reverb. If that is usable the base is good. Its presets show the skill of who made them."
+  "To judge a synth play it bare: saw, filter, a little reverb. If that is usable the base is good. Its presets show the skill of who made them.",
+  "Some faults are only heard after they are gone. Take one band after another out and listen which one is not missed. Search in this way when something is wrong and you can not name it.",
+  "Test a new synth with a bass against one you trust: is it tight, do the envelopes snap? If they are fast enough for that they are fast enough for plucks and leads. Low computing load is a plus."
  ],
  "related": [
   "what-makes-a-sound-good",

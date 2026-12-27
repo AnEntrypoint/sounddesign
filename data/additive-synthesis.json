@@ -146,6 +146,10 @@
   {
    "name": "Scraped metal scenery",
    "change": "The same material played slowly with its pitch data and a big reverb: organic, though it is made of sines."
+  },
+  {
+   "name": "Pad out of moving partials",
+   "change": "16 partials, a silent modulator an octave below that follows the keys, a little FM. Up to four slow LFOs with different rates, 0.03 to 0.3 Hz by our estimate, each on the LEVEL of one partial: the tone never stands still and no filter moves. Under it two plain oscillators slightly apart, so that they beat. No unison on the partials themselves, it turns to mud. Pan each upper partial to another place and keep the lowest in the centre: wide, and still whole in mono. Echo and reverb."
   }
  ],
  "notes": [
@@ -158,7 +162,11 @@
   "Phase of the partials: a random phase for each one gives a robotic, comb-like colour that changes from note to note. Reset phases are steady, and a bass always needs them. A random start of the whole wave only shifts the beginning.",
   "Three ways to morph between two frames. Crossfade: only levels change, safe. Moving the points of the curve: humps slide, livelier. Level point by point: the phase stands, right for a bass. Try all three on the same pair.",
   "More partials are often not heard. A low note needs more of them than a high one: about 200 reach 10 kHz at 50 Hz, about 20 at 500 Hz. Fewer partials are a phase-free low-pass for a dark bass, and they save load.",
-  "A filter only takes away what is there. A resynthesis can also go the other way and grow new partials from a plain or dull source, most useful after a sound was pitched far down."
+  "A filter only takes away what is there. A resynthesis can also go the other way and grow new partials from a plain or dull source, most useful after a sound was pitched far down.",
+  "A limit on the highest partial is a wall and no slope: nothing above it at all. A filter can not do that. Moved, the tone opens in steps.",
+  "Spread the partials apart while the fundamental stays: a little is rich, more is metallic and robotic, much is dissonant, and the note stays in key.",
+  "A subtractive sound gets its edges from drive and resonance. Built from partials it stays clean, which suits pads, atmospheres and plucks. For grit take another method.",
+  "Shape FM by leaving partials out BEFORE the modulation and not by a filter behind it. See the chosen partials in fm-lead."
  ],
  "related": [
   "modal-resonators",

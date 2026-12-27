@@ -210,7 +210,8 @@
   "For a morph strip every layer of its own effects. One filter movement, one limiter and one room behind the sum, or tails and LFOs clash and you hear four sounds.",
   "A finished sound is raw material too: remove modulation, filter and space, look at the bare shape and build on it. Write down which one it was.",
   "Groups of oscillators with one role each, every group with its own chain, joined at the end: a small arrangement in one patch under one held note.",
-  "To test a new lead put the tune of the track on it in the right key, with kick and bass running, and not a random phrase in C."
+  "To test a new lead put the tune of the track on it in the right key, with kick and bass running, and not a random phrase in C.",
+  "With two layers decide for each filter, LFO and pitch move whether it hits layer A, layer B or both. One layer that moves beside one that stands still is wider and stranger than both moving. See chip-arp."
  ],
  "related": [
   "wide-lead",

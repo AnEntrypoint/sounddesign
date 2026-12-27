@@ -224,6 +224,14 @@
   {
    "name": "Many hand drums as one instrument",
    "change": "Djembe, toms and large hits of different origin. Bring each to the root of the track in some octave, or to the fifth, with a frequency shifter: see frequency-shifting. Then an EQ for each, boom out of one, the piercing top out of another. Send all to one group with light compression and a little transient shaping. Judge with and without in the track, not in solo. The set then sounds like one tuned instrument."
+  },
+  {
+   "name": "Slices on rings",
+   "change": "A drum loop cut into slices, one per key. Several layers of 16 steps, each with another slice and its hits spread evenly, one of them shifted by 5 steps. Then give the layers odd lengths, 11, 13 or 15 by our estimate. Accents apart: of 3 hits one is accented, with a base and an accent strength."
+  },
+  {
+   "name": "Played at half speed",
+   "change": "Loop four bars with only the kick and delete every second kick: it feels like half the tempo. Play hand percussion on pads to it and find the groove while you go. Squeeze the recorded clip to half its length and lay it over full kick and bass: dense, fast, and with a human feel nobody could play at full speed. Record NOTES and not audio, so the drums do not change with the squeeze. Before that cut the tails of all hits that stick out: fast patterns need short sounds. The other way: let the track run, tap freely, correct the timing and keep the best bits."
   }
  ],
  "notes": [

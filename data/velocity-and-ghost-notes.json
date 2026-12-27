@@ -170,7 +170,8 @@
   "With depth both ways round the set value, hard notes go above it and soft ones below. Always leave a floor.",
   "Strength to level alone is stiff. Multiply strength with pressure and a note can swell after its attack. Put a curve between hand and parameter before you blame the patch.",
   "Accents on repeated sixteenths of a drawn decay: first bend all decays alike, then change only two or three. Those are the accents.",
-  "A little strength on the cutoff and a reverb that grows slowly over the phrase can be all that a stiff bell-like tune lacks."
+  "A little strength on the cutoff and a reverb that grows slowly over the phrase can be all that a stiff bell-like tune lacks.",
+  "Accents as a layer of their own: decide first how many hits there are, then how many of them are accented and which, 1 of 3 for example. Two strength values are enough to make a loop groove. Roll until it works, then print the notes."
  ],
  "related": [
   "envelopes",

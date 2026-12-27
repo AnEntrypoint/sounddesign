@@ -177,14 +177,17 @@
   "Modulation may push a value past the end of its knob, and several sources add up. Formants lower than the control allows, or a comb or flanger pushed far down until it is an audible echo, are reached in this way.",
   "Test of a staircase: sweep it slowly over a held C and read the notes. If all intervals are half as large as drawn, the depth was set to one half of a two-way range. Then hold another key: the whole scale must move with it.",
   "A row of random steps on a stopped LFO is a list of scenes. Send it with plus to some targets and with minus to others, a few through curves with steps, ramps and bends. Each place differs in many things at once, and the way from one scene to the next is also worth hearing.",
-  "If a tool will not do a job ask what the job is in the end, not what the block is called. An oscillator at 0 Hz is a stopped LFO, a looping envelope is an LFO with two slopes, an LFO at the speed of the note is FM."
+  "If a tool will not do a job ask what the job is in the end, not what the block is called. An oscillator at 0 Hz is a stopped LFO, a looping envelope is an LFO with two slopes, an LFO at the speed of the note is FM.",
+  "The same LFO on two targets, straight or turned over, sounds deliberate. One LFO for each is more chaotic. Choose on purpose.",
+  "When you swap the source of a hub check whether the new one goes one way or both ways, or all targets shift."
  ],
  "related": [
   "macros-and-playable-range",
   "lfo-shapes",
   "random-per-note",
   "sequencer-logic",
-  "sequenced-effects"
+  "sequenced-effects",
+  "modular-voice"
  ],
  "terms": [
   "transfer curve",

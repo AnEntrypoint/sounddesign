@@ -177,6 +177,14 @@
   {
    "name": "One cycle of a recorded bass",
    "change": "A recorded bass note in a sampler that loops exactly one cycle, root set right, read place standing still. The key can then go up or down an octave and the punch keeps its speed. New movement: a drawn curve per note on filter or tone, and a second one, 1/16 long and exactly zero at its end, on the level. The sampler's own sustain is fully up, so that only the drawn curves shape the note."
+  },
+  {
+   "name": "Big hit from one lead pluck",
+   "change": "Cut ONE hit out of a printed lead and load it in a sampler with its real root. Stretching on, so length and pitch are apart, in a mode for tones. Move the start a little later, past the slow rise it has from the phrase. Drive in the sampler brings the seams of the stretching out: the pluck turns into a pad or a large stab in the very tone of the lead. Filter on the channel, behind that drive, echo and reverb. One hit at the start of a bar, long before the lead comes, and the lead later feels expected. Print a few versions with other notes and rooms: they are the scenery wherever the lead is silent."
+  },
+  {
+   "name": "Stretched note as a gated roll",
+   "change": "The same sample, one voice, glide on, a pattern on one pitch. Turn the read speed of the stretch by hand: slowed far down its grains are heard one by one, like a gate that rolls. For transitions."
   }
  ],
  "notes": [
@@ -202,7 +210,9 @@
   "A free-running oscillator starts each note at another phase. Record several single notes, choose the one with the best start, often a little after the beginning of the wave, cut it there and trigger only that one.",
   "Render a pattern from a generator, roll again, render again. Four such loops in a row are one longer phrase.",
   "If one voice plays two roles mute the steps of the first, print, then mute those of the second and print again. Two tracks, each with its own EQ and room.",
-  "Hit a note, export, turn one knob, export again: in a few minutes a folder of related one-shots, and no notes had to be written."
+  "Hit a note, export, turn one knob, export again: in a few minutes a folder of related one-shots, and no notes had to be written.",
+  "An open synth tempts into small parameters. A printed hit leaves only what counts: envelope, place in the bar and key. More than about five minutes on one patch is a sign to print and go on by cutting.",
+  "Check that sound really arrives in the recorder before you begin to play. The best accidents come in the first minutes."
  ],
  "related": [
   "one-sample-many-sounds",

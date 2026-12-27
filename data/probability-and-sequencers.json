@@ -225,6 +225,10 @@
   {
    "name": "Only the chosen colours pass",
    "change": "A stepped random at 1/16 moves the filter. The same value opens the level through a curve of 20 columns, each worth 5 % of the range: a raised column lets its values through, 5 raised columns are a chance of 25 %. All five at the top: only high filter places are heard. Two high, one middle, one low: the chance is the same, but only the places you like ever sound. The height of a column is the loudness of that place, so turn harsh ones down, and leave some very low as ghost notes. One drawing sets chance, balance and groove. A patch for it: a slightly folded saw, two octaves down, moved by a silent oscillator one octave lower, into a phaser-type filter with inverted feedback and many notches, one long held root."
+  },
+  {
+   "name": "Random line through a soft gate",
+   "change": "Two generators. One writes the pitch: stepped, in time, with a memory so that it partly repeats, behind a note mask that at first lets only octaves through, then a few more notes. The other writes on and off. Send that on and off not to a level but to a soft gate in which level and cutoff close TOGETHER: it sounds struck and not switched, and its fall time, 60 to 400 ms by our estimate, is the main tone control. A third random value, held, on the brightness of the gate. A tape-type echo whose time moves. When the tune is good and the rhythm not, renew only the second generator."
   }
  ],
  "notes": [
@@ -252,7 +256,10 @@
   "Chance that chooses between two drums, kick or snare, is more useful than chance that leaves hits out: there is never both and never a hole.",
   "Allow only the ROOT in the scale snap and any random pitch lands on an octave of the played note. Add the minor third and the fifth, and one held note writes a line that stays in the chord and moves with the key. Always snap behind the modulation and not in front of it.",
   "A stepped random straight on the level gives every loudness and no groove. Cut it to on or off first.",
-  "Two targets that read one chance through different curves sound more meant than two free dice."
+  "Two targets that read one chance through different curves sound more meant than two free dice.",
+  "Three controls describe a random melody: SPREAD, how far notes jump, 0 is one note; BIAS, more low or more high ones; STEPS, from gliding through free to snapped to ever fewer notes. Tune the oscillator to the root of the bass first, then open the spread slowly.",
+  "A fixed rhythm with a few steps under 100 % has small differences in each bar and keeps its pattern.",
+  "A random that does not overwrite the written pattern is a fill: switch it on for the end of the bar and back."
  ],
  "related": [
   "random-per-note",

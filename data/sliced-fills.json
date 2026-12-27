@@ -163,6 +163,14 @@
   {
    "name": "One note played by the repeater",
    "change": "A synth patch on ONE note in a loose quantised rhythm. All movement comes from a random repeater behind it. The quickest way from a dull tone to a figure."
+  },
+  {
+   "name": "New groove by cutting on the beat",
+   "change": "Print the lead, keep the original muted. Cut the copy at each kick and push single pieces one grid step forward or back while it loops. Copy a piece, halve it, copy again: it accelerates. Second version: do not cut at each kick but in groups of three steps against the four."
+  },
+  {
+   "name": "Swap long for short",
+   "change": "Let the attacks be found and cut there. Replace most of the LONG pieces at random by short ones and the line feels faster at the same tempo and tone. Only long ones and it calms down. The share of long and short is a quick control of energy. A short fade-out at the end of every piece."
   }
  ],
  "notes": [

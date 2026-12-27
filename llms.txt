@@ -3,6 +3,7 @@
 Reference for building sounds on any synth. Fetch data/index.json, pick pages by title and terms, then read data/<slug>.json.
 In `settings`, `sweet` is the value to start from, `range` the furthest usable ends, `below` and `above` what goes wrong past them, `basis` what the sweet spot rests on (the ends of the range are our estimate unless the basis is ours) (several: taught in several lessons, once: taught once, ours: measured or judged in our own work, estimate: our estimate).
 
+- [Choosing a synthesis method](synthesis/choosing-a-method.html): Which way of making a tone to start with, what each one is good at, and a first value for each.
 - [Envelopes](synthesis/envelopes.html): A curve started by each note that moves level, cutoff, FM amount or any other value. Its first 50 ms decide whether a sound reads as struck, plucked, blown or bowed.
 - [LFO shapes and rates](synthesis/lfo-shapes.html): A repeating curve that moves a setting. Shape, rate, start point and depth decide whether it reads as breathing, rhythm, wobble, siren or a new tone.
 - [Random values per note](synthesis/random-per-note.html): Each note, or each 16th, gets another value of cutoff, tone, length or pan while the pitch may stay the same. The changes are heard as a melody of colour.
@@ -38,6 +39,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Wave switching inside the cycle](synthesis/wave-switching.html): One voice jumps between two waves within each cycle, or every few cycles. It gives FM-like edges, chopped noise and built-in rhythm without an FM stage or an effect.
 - [Voices and where they are summed](synthesis/voices-and-summing.html): How many notes a synth can hold at once, what happens when a voice is reused, and at which point of the chain all voices become one signal. It decides whether every hit has the same front and whether a chord stays clear through filters and drive.
 - [Modulation routing: curves, stairs and selectors](synthesis/modulation-routing.html): What to put between a modulator and its target: a bent curve, a staircase, a selector, a hold or a hub. With these parts a wild or simple source always lands on useful values.
+- [A voice from single modules](synthesis/modular-voice.html): The smallest patch that plays notes, in software or hardware, how to tune and clock it, and how control signals are mixed.
 - [Rolling psytrance bass](bass/rolling-psytrance-bass.html): A short, bright, percussive saw note on the second, third and fourth sixteenth of every beat, with the kick on the first. Kick and bass together read as one running engine.
 - [Bass patterns](bass/bass-patterns.html): Where the bass notes fall against the kick, how long they last and how they move in pitch. The same patch can carry an intro or a full drop through the pattern alone.
 - [Bass filter envelope](bass/bass-filter-envelope.html): How the brightness of a bass note moves in time. It decides more about punch, weight and character than the choice of wave.
@@ -105,6 +107,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Lead layering](leads/lead-layering.html): Two to four sounds on the same notes, each with its own band, place or job, joined by one room. It makes a large lead from simple parts.
 - [Synth guitar and power chords](leads/synth-guitar.html): A saw stacked in root, fifth and octave into hard distortion. One finger plays a guitar-like riff, a stab or the wide pad of an old game tune.
 - [Hoover](leads/hoover.html): A detuned saw stack played low, whose pitch climbs two octaves and falls back on every note. The classic howling rave sound.
+- [Chip arp, two layers](leads/chip-arp.html): An arpeggio on the plain waves of old game machines, made psychedelic by moving only one of two layers.
 - [Evolving pad](space/evolving-pad.html): A sustained chord sound whose tone keeps changing for as long as it is held. It fills breaks and intros and sits behind leads without asking for attention.
 - [Filter table pad](space/filter-table-pad.html): A pad in which the gain of every partial is redrawn all the time by a table of spectral shapes. It sounds like a very slow, very complex phaser on a real instrument.
 - [Comb and resonator pad](space/comb-pad.html): A pad made by feeding air, grains or loops into tuned resonators. It is half chord, half blown or struck object.
@@ -165,6 +168,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Techno structure](music/techno-structure.html): Few sounds, long arcs, one engine. The kick and what happens between its hits carry the track, and changes are felt before they are noticed.
 - [Music that follows a game](music/adaptive-game-music.html): Small synth voices driven by lists of notes and by values from the game, such as speed or place. The music is made while it plays and never needs a loop point.
 - [Sequencers from clocks, counters and logic](music/sequencer-logic.html): A sequencer is a counter that reads a list. Built from clocks, counters, lists and simple rules it writes beats and melodies that hold together even when chance changes them.
+- [Lo-fi beat](music/lo-fi-beat.html): A calm hip-hop beat from few, worn sounds: soft kick, dull snare, upright bass, chords from a pad, electric piano and a bed of vinyl crackle.
 - [What makes a sound good](work/what-makes-a-sound-good.html): A sound is good when it does one job in the music that no other does, has one thing nobody forgets, and answers the player. The rest can be measured.
 - [Judging by ear](work/judging-by-ear.html): How to decide whether a sound is right without fooling yourself: equal loudness, several places, fresh ears, and numbers for what ears miss.
 - [One sample, many sounds](work/one-sample-many-sounds.html): Getting bass, lead, pad, drums and effects out of a single recording. The parts share a colour, so the track holds together by itself.

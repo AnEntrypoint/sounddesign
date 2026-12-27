@@ -212,6 +212,14 @@
   {
    "name": "Lo-fi kit as a layer",
    "change": "Two plain drawn-wave voices with tone and decay, a kick and a snare, one glue type distortion behind both. Too rough for the main kick of a psytrance track, good as an extra percussion layer."
+  },
+  {
+   "name": "Sweep ends as two rows",
+   "change": "An FM drum voice, a sine whose pitch runs from a start to an end frequency, fired on each sixteenth. The note number sets the START, the pitch bend lane the END. Each step then has a sweep of its own that you draw in the piano roll: rising, falling, still. A line of zaps and drums from one voice."
+  },
+  {
+   "name": "Drum voice as a lead",
+   "change": "All FM and sweep at zero leave a plain sine. Send one fixed note, tune it by ear to the root of the bass, then bring the FM back. Strength moves the release, so each note is another length. Later one long held note under an arpeggiator. A drum synth is an FM synth with a pitch sweep."
   }
  ],
  "notes": [

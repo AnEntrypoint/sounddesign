@@ -200,6 +200,18 @@
   {
    "name": "Second filter beside its own input",
    "change": "A second filter behind the first, a resonant band-pass, mixed only in part with what comes into it. The body stays and a second moving peak stands on top. Fully wet it gets thin."
+  },
+  {
+   "name": "Stack of equal low-passes",
+   "change": "A saw through two to four equal low-passes in a row, one control for all cutoffs, one for all resonances. Slopes and peaks multiply: a crisp, gritty point. So keep the resonance of each low, 10 to 30 % by our estimate, and cut the lows behind the stack, since they pile up. Set the cutoffs a little apart for more grit."
+  },
+  {
+   "name": "Low-pass with a bump that travels",
+   "change": "An EQ as the filter: a low-pass point and a bell in the mids, both moved by one control. The lift of the bell RISES with its frequency, so it does not swell the lows. A second, wide bell is moved through a multiplier, up to ten times faster, and overtakes the cutoff. For leads and basses."
+  },
+  {
+   "name": "Wild filter, then a tame one",
+   "change": "A plain saw into a non-linear filter with feedback, one that howls and jumps. Do not sweep it. Park it at a spot where the saw has become something new, distorted, crushed or ring-like, small moves only. A well-behaved filter behind it does the musical sweep. The wild one is part of the oscillator."
   }
  ],
  "notes": [
@@ -223,7 +235,12 @@
   "Which type for what: ladder for classic leads and basses, diode for acid, formant for throats, comb for resonators, phaser type for a phaser you play by hand.",
   "A drawn LFO shape on the cutoff at several hundred Hz, up to about 1 kHz, with a little resonance grinds. The shape decides the texture.",
   "Test filters with one long low saw: it holds all partials, so you hear all a filter can do. Feed it FM or finished sounds afterwards.",
-  "The slope is a tone control. Steep filters cut cleanly and make peak and sweep pointed, gentle ones sound open. Several gentle ones in a row are the way between."
+  "The slope is a tone control. Steep filters cut cleanly and make peak and sweep pointed, gentle ones sound open. Several gentle ones in a row are the way between.",
+  "A slope that can be turned without steps between 6 and 24 dB is a tone control of its own. Move it by a slow source beside the cutoff.",
+  "A resonance moved by chance or by the keys now and then bites far too hard. A clipper INSIDE the resonance path holds it: the peak then sounds like drive and not like a boosted sine. Without one put a limiter behind the filter and turn down before you test.",
+  "Give the cutoff two inputs, an envelope and something else such as strength, chance or an LFO, and one way to turn the envelope over. Most dance patches need just that.",
+  "A saw under a swept low-pass is worn out. Other things to sweep: the levels of the partials, drawn filter shapes, notches, two peaks.",
+  "A dull filter in the synth is no reason to change the synth: leave it open and move EQ bands behind it. Two humps are the quick way to a psychedelic lead."
  ],
  "related": [
   "resonance",

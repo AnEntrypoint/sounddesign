@@ -1,0 +1,197 @@
+{
+ "slug": "lo-fi-beat",
+ "title": "Lo-fi beat",
+ "section": "music",
+ "summary": "A calm hip-hop beat from few, worn sounds: soft kick, dull snare, upright bass, chords from a pad, electric piano and a bed of vinyl crackle.",
+ "choose": "For relaxed loops, study music, quiet intros and breaks, or as a worn colour beside clean parts. Not for a dance floor: the soft kick has no click to cut through. For a slow piece with long echoes take psydub-structure. For a hard, digital kind of dirt take bit-and-rate-reduction.",
+ "why": "Old tape, records and samplers lost the highs, bent the peaks and added noise. The ear takes this loss for age and nearness. Because kick and snare leave the top free, chords and crackle fill it and nothing sticks out.",
+ "steps": [
+  "Lay a recording of crackle or room noise under the whole beat. Record at least 16 bars of it before you loop.",
+  "Kick: any plain sample. Distortion by bands with the mix turned down, then a high cut that takes the click away, 1 to 3 kHz.",
+  "Snare: the same kind of distortion, but keep its highs and cut a little of the low end, 120 to 200 Hz.",
+  "Render both with no tail, load the prints into a drum sampler and mute the originals. Each drum may have several prints.",
+  "Write kick and snare only, 70 to 90 BPM. Leave hats and rides out at first.",
+  "Bass: a sampled upright, played with the normal stroke and not the hard plucked one. Cut the low mids by 3 to 6 dB at 200 to 350 Hz until it is no longer boomy.",
+  "Chords: two to four simple ones on any soft pad. Tape emulation, firm compression, highs rolled off, a simple ducking from the kick.",
+  "Lead: play an electric piano over the loop by hand, several takes, each note with its own strength. Keep the best one.",
+  "Compare with and without each layer. If the beat works with fewer, leave it so."
+ ],
+ "settings": [
+  {
+   "name": "Crackle before it loops",
+   "sweet": "16 bars",
+   "range": "8 bars to the whole track",
+   "below": "the repeat is heard and gives the loop away",
+   "above": "no fault, only a large file",
+   "moves": "tempo: at 80 BPM 16 bars are 48 s",
+   "basis": "once"
+  },
+  {
+   "name": "Level of the crackle",
+   "sweet": "20 to 30 dB under the drums",
+   "range": "12 to 40 dB under them",
+   "below": "not noticed, the gaps sound digital",
+   "above": "hiss lies on top of the piano",
+   "moves": "lower when the pad is noisy too",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix of the drum distortion",
+   "sweet": "20 to 50 %",
+   "range": "10 to 80 %",
+   "below": "too clean",
+   "above": "brutal, no longer calm",
+   "moves": "taught as turned well down, without a number",
+   "basis": "estimate"
+  },
+  {
+   "name": "High cut on the kick",
+   "sweet": "1 to 3 kHz",
+   "range": "500 Hz to 6 kHz",
+   "below": "only a thump, lost on small speakers",
+   "above": "the click fights with pad and crackle",
+   "moves": "a lot of the highs goes, that much is taught",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on the snare",
+   "sweet": "120 to 200 Hz",
+   "range": "80 to 350 Hz",
+   "below": "muddy beside the kick",
+   "above": "thin tick",
+   "moves": "weight of the kick",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-mid cut on the bass",
+   "sweet": "3 to 6 dB at 200 to 350 Hz",
+   "range": "2 to 10 dB, 150 to 500 Hz",
+   "below": "boomy and too modern",
+   "above": "the wood of the body is gone",
+   "moves": "the recording",
+   "basis": "estimate"
+  },
+  {
+   "name": "High cut on the pad",
+   "sweet": "3 to 6 kHz",
+   "range": "1.5 to 10 kHz",
+   "below": "muffled",
+   "above": "bright and modern",
+   "moves": "lower is more sombre",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compression of the pad",
+   "sweet": "6 to 10 dB",
+   "range": "3 to 15 dB",
+   "below": "chords jump out",
+   "above": "pumps by itself, noise rises",
+   "moves": "taught as quite heavy",
+   "basis": "estimate"
+  },
+  {
+   "name": "Strength of the piano notes",
+   "sweet": "40 to 100 of 127, all different",
+   "range": "25 to 115",
+   "below": "the line vanishes",
+   "above": "each note equal, stiff",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tempo",
+   "sweet": "70 to 90 BPM",
+   "range": "60 to 100 BPM",
+   "below": "drags",
+   "above": "loses the calm",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can leave it running for ten minutes and nothing asks for attention.",
+  "With the crackle muted the beat seems to stop breathing.",
+  "On a small speaker you still hear the chords and the snare, and the kick as a soft push.",
+  "The loop point of the noise can not be found."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like a clean beat with noise on top",
+   "cause": "only the crackle is old",
+   "fix": "Drive and high cut on every part, printed into the samples"
+  },
+  {
+   "hear": "The noise bed repeats",
+   "cause": "loop too short",
+   "fix": "Record 16 bars and more, long cross-fade"
+  },
+  {
+   "hear": "Kick clicks through the chords",
+   "cause": "highs left in",
+   "fix": "Lower its high cut, or trim the start by a fade of 2 to 5 ms"
+  },
+  {
+   "hear": "Harsh and tiring",
+   "cause": "distortion fully wet",
+   "fix": "Turn its mix down, high cut behind it"
+  },
+  {
+   "hear": "Boomy bass",
+   "cause": "low mids of the body",
+   "fix": "Cut at 200 to 350 Hz"
+  },
+  {
+   "hear": "Stiff piano",
+   "cause": "drawn notes with one strength",
+   "fix": "Play them by hand, or change each strength on purpose"
+  },
+  {
+   "hear": "Hits ring into each other in the sampler",
+   "cause": "a tail was printed",
+   "fix": "Render with zero tail or trim by hand"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Only the worn colour",
+   "change": "Three tools make any sound old: distortion blended by its mix, a cut of the highs that leaves the mids, and tape emulation with a little noise. Bake it into the sample. For one element in a clean track, or for an intro that opens into full sound."
+  },
+  {
+   "name": "With hats after all",
+   "change": "A dull shaker or a soft, late hat, 10 to 30 ms behind the grid and far down, after eight or sixteen bars. The late place and the ms are our estimate."
+  },
+  {
+   "name": "Slow part of a psychedelic set",
+   "change": "The same worn kick and crackle under a drone and single echoing plucks. See psydub-structure and atmosphere-from-a-recording."
+  }
+ ],
+ "notes": [
+  "Playing on keys makes uneven strengths by itself: by hand it is harder to repeat a strength than to vary it. Loud notes step forward and soft ones fall back, which gives depth without any effect.",
+  "Leaving parts out is the arrangement. Much percussion fills the mix and complicates it.",
+  "Zero tail also serves other kits: process a hit on an audio track, set the render tail to zero, print, load, mute the original.",
+  "Use noise recorded by yourself or cleared for use.",
+  "The level reduction of a lossy or old sampler colour is in bit-and-rate-reduction. Few bits hurt loops with crashes, a high cut does not."
+ ],
+ "related": [
+  "psydub-structure",
+  "bit-and-rate-reduction",
+  "saturation-and-clipping",
+  "breakbeats",
+  "atmosphere-from-a-recording",
+  "velocity-and-ghost-notes",
+  "kick-processing"
+ ],
+ "terms": [
+  "lo-fi",
+  "lofi",
+  "hip hop",
+  "vinyl",
+  "crackle",
+  "tape",
+  "upright bass",
+  "electric piano",
+  "study beat",
+  "worn",
+  "chill"
+ ]
+}

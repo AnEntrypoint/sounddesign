@@ -202,6 +202,14 @@
   {
    "name": "Phase modulation into a drawn filter",
    "change": "Plain waves, the whole patch tuned low, glide on. Oscillator two, one harmonic up, moves the phase of the first, a third adds more partials. Then an EQ curve drawn as a low-pass with a bump, or as several narrow peaks and dips, and the WHOLE curve is shifted by an LFO whose depth is on a control. Echo fully wet in its own lane, full width, with a raised band-pass on the tail only. Works with one distorted saw two octaves down and a very slow free LFO as well."
+  },
+  {
+   "name": "Chosen partials under FM",
+   "change": "The carrier is a bank of 16 partials with a fader each, the modulator follows the keys one or two octaves BELOW. Take the lowest partial out, since low and low mids get too strong under FM, choose a few in the middle, and add a little of partials 9 to 16 for sparkle. Only then raise the FM. More mid or more top is a fader move, and no filter behind is needed. A harsh, grinding lead."
+  },
+  {
+   "name": "Gated FM riff",
+   "change": "One held note. The heard sine, a silent one an octave down, its depth well up. An LFO of one bar, drawn as spikes on an even pattern over 16 steps, opens the level. The same or another pattern on the FM depth turns the riff into squelches."
   }
  ],
  "notes": [

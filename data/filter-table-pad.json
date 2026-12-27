@@ -127,6 +127,10 @@
   {
    "name": "Piano source",
    "change": "Swap the flute for a held piano note. Raise the key tracking of the low-pass until high notes open up, then take a third of it back."
+  },
+  {
+   "name": "Digital table with analog weight",
+   "change": "A thin digital table, its position slowly moving, pushed into the drive of a low-pass of the analog type. A stepped random value on the cutoff, a little of it on the resonance. The drive gives the weight, the filter rounds off what the drive adds."
   }
  ],
  "notes": [

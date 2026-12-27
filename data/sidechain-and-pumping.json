@@ -194,6 +194,10 @@
   {
    "name": "High-pass pushed by the kick",
    "change": "A follower on the kick raises the cutoff of a high-pass on a drone or pad, from 30 Hz to 200 to 400 Hz by our estimate. Only the low end leaves for the kick, the top stays and no pumping is heard. Check the direction first, it is easily turned round."
+  },
+  {
+   "name": "High-pass as the duck",
+   "change": "In place of the volume a high-pass of 12 dB with low resonance, restarted on each quarter: its cutoff jumps up with the kick and sweeps down again. The lows make room, mids and highs play on. Up to about 150 to 250 Hz by our estimate. For basses whose upper part shall never stop."
   }
  ],
  "notes": [
@@ -206,7 +210,8 @@
   "A bass that slides or is held for a beat needs the ducker off, or the slide is chopped. See bendy-bass.",
   "A long tail under a busy part: duck it at each kick, or cut the print at each kick and give every piece a short fade-in. The second way pumps in time by itself.",
   "Turn a plain decay upside down on a level and you have the duck without a compressor or a follower.",
-  "Echo and reverb stand behind the duck, or need a duck of their own."
+  "Echo and reverb stand behind the duck, or need a duck of their own.",
+  "A drawn duck has two separate values that a compressor ties together: how long it is silent and how fast it comes back. A short, thin kick can still have a slow fade-in of the bass behind it, which gives the middle and last note more weight. Small on small speakers, clear on a big system."
  ],
  "related": [
   "kick-and-bass-fit",

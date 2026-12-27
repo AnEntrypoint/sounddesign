@@ -156,6 +156,10 @@
   {
    "name": "Wide crushed air",
    "change": "A rate reducer on a copy of the percussion group, the rate slightly different left and right. High-pass behind it, then mix it quietly under the dry group. A wide top without a widener, and the punch is untouched, because the dry signal stays."
+  },
+  {
+   "name": "Fixed crusher, moving filter",
+   "change": "An acid line with its cutoff movement switched OFF. Bit and rate reduction at one good, fixed setting. Behind it a low-pass or band-pass swept by hand: half vocal, old goa."
   }
  ],
  "notes": [
@@ -165,7 +169,8 @@
   "As an entrance: automate the rate reducer from strong to clean, like a filter that opens. As a constant effect on a loop keep it light and lift the highs behind it with an EQ.",
   "A buffer has two numbers. Length in seconds is slots divided by clock rate. Repeats a second are clock rate divided by slots, and above about 20 of them you hear a pitch. The same patch goes from crusher through beat repeat to tone.",
   "A tool that is wrong for audio is often right as a colour. Ask what its failure sounds like and blend it with the dry sound.",
-  "Audio through a sample and hold is a crusher. A clock near 50 Hz chops it into slices, a clock in the range of tones is rate reduction, and tuning the clock changes the colour."
+  "Audio through a sample and hold is a crusher. A clock near 50 Hz chops it into slices, a clock in the range of tones is rate reduction, and tuning the clock changes the colour.",
+  "Still or moving? Automated reduction jumps in audible steps. For a smooth sweep leave it still and move the source in front of it or a filter behind it. Move the reducer itself when the steps are welcome: as an entrance, in a rhythm, on a build."
  ],
  "related": [
   "crushed-formant-squelch",

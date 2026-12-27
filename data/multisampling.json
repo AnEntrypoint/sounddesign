@@ -42,7 +42,7 @@
    "below": "machine gun",
    "above": "large set",
    "moves": "percussion gains most",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Notes for a soft layer",
@@ -169,7 +169,11 @@
   "Level before cutting: a limiter with its ceiling between the quietest and the loudest note peaks, then gentle compression. Normalise the pieces afterwards, but only if strength is set by the zones and not by the files.",
   "Save an empty instrument with attack, release, tone, chorus and reverb and the same folder order. The next one is then quick.",
   "Before chance may choose between samples set each start on its transient, each root to its real note, and keep a random start inside the part that has sound. Otherwise some notes come late, silent or out of tune.",
-  "Cuts at sample level: at zero, or with a fade of a few samples. After drawing by hand remove the offset, then normalise only the part that needs it. A strange drawn shape can itself be printed and used as a wave."
+  "Cuts at sample level: at zero, or with a fade of a few samples. After drawing by hand remove the offset, then normalise only the part that needs it. A strange drawn shape can itself be printed and used as a wave.",
+  "Random or fixed order: chance tends to feel slightly more natural, a fixed order may become a loop you hear when the number of takes fits the rhythm. Try both on the real part.",
+  "If a tool sorts by name put the take number at the FRONT of the file names: all takes of all notes can be dropped in at once and fall into layers. Then set the kind of choice for all layers together and give each its place in the order, take 2 is step 2. If it reads names, write root and loudness step into them, A4 and dyn2.",
+  "Save the map in an open format with the files beside it. The instrument then loads in any synth with a multisample oscillator and can use its filters and envelopes.",
+  "Zones for two hands: a sub on the low keys, another set of oscillators or samples on the high ones. One instrument, two parts."
  ],
  "related": [
   "one-sample-many-sounds",

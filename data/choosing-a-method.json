@@ -1,0 +1,174 @@
+{
+ "slug": "choosing-a-method",
+ "title": "Choosing a synthesis method",
+ "section": "synthesis",
+ "summary": "Which way of making a tone to start with, what each one is good at, and a first value for each.",
+ "choose": "Read it when you know the sound you want and not the way to it. If you have a recording to copy take recreating-a-sound first. If you know the method go to its own page.",
+ "why": "A method decides which changes are easy. Taking away from a full wave is quick and predictable. Adding sines is exact. Moving one wave by another gives many partials from two controls. Reading through stored waves changes the whole spectrum at once. The wrong method can often do it too, with ten times the work.",
+ "steps": [
+  "Name the sound: is it struck, plucked, held or noisy? Does it need metal, warmth, speech or a real object?",
+  "Everyday basses, leads and pads: subtractive. A full wave and a filter.",
+  "Metal, grit, robot and hard plucks: FM. Two sines and one depth.",
+  "A tone that changes its body while it sounds, or your own recording as an oscillator: wavetable.",
+  "Exact or pure spectra, glass, slow pads without a filter sweep: additive.",
+  "Strings, pipes, skins and bars: a tuned delay or resonator struck by a short burst.",
+  "Clouds, speech bits, time stretching: granular.",
+  "Build a first draft with one method in ten minutes. If it does not come near change the method and not the settings.",
+  "Only then add a second method for what is still missing, mostly attack or air."
+ ],
+ "settings": [
+  {
+   "name": "Methods in one sound",
+   "sweet": "1 main one, 1 for attack or air",
+   "range": "1 to 3",
+   "below": "nothing to hear",
+   "above": "nobody can say what makes the sound, slow to correct",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Subtractive: rest cutoff",
+   "sweet": "1 to 2 octaves above the note",
+   "range": "half to 4 octaves above it",
+   "below": "dull",
+   "above": "no movement left",
+   "moves": "see filters-and-key-tracking",
+   "basis": "estimate"
+  },
+  {
+   "name": "FM: index",
+   "sweet": "1.5 to 4",
+   "range": "0.5 to 8",
+   "below": "a sine",
+   "above": "noise",
+   "moves": "whole ratios stay harmonic, others turn to metal. See fm-basics",
+   "basis": "estimate"
+  },
+  {
+   "name": "Additive: partials",
+   "sweet": "16 to 64",
+   "range": "8 to 512",
+   "below": "thin, organ-like",
+   "above": "costs load, not heard",
+   "moves": "low notes need more. See additive-synthesis",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wavetable: different frames",
+   "sweet": "about 10",
+   "range": "2 to 256",
+   "below": "steps",
+   "above": "the movement is a blur",
+   "moves": "see wavetables",
+   "basis": "once"
+  },
+  {
+   "name": "Delay or resonator: feedback",
+   "sweet": "96 to 99.5 %",
+   "range": "85 to 99.95 %",
+   "below": "a thud",
+   "above": "rings for ever",
+   "moves": "see string-models and modal-resonators",
+   "basis": "estimate"
+  },
+  {
+   "name": "Granular: length of a grain",
+   "sweet": "80 to 300 ms for pads, 10 to 40 ms for texture",
+   "range": "3 ms to 1 s",
+   "below": "buzz",
+   "above": "the original is heard",
+   "moves": "see granular",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time for a first draft",
+   "sweet": "10 min",
+   "range": "5 to 30 min",
+   "below": "too short to hear what the method can do",
+   "above": "you repair a wrong choice",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The first draft has the right attack and the right kind of movement, even if the tone is off.",
+  "You can say in one sentence what makes the sound.",
+  "Two or three controls change it in the way you want."
+ ],
+ "faults": [
+  {
+   "hear": "Only noise and whistles after much drive and resonance",
+   "cause": "the wave never had the partials",
+   "fix": "Additive, FM or a richer table"
+  },
+  {
+   "hear": "Metallic though it should be warm",
+   "cause": "FM with uneven ratios or too much depth",
+   "fix": "Whole ratios, less depth, or a saw and a filter"
+  },
+  {
+   "hear": "Clean but lifeless",
+   "cause": "bare sines",
+   "fix": "Small drifts per partial, a noise burst in the attack"
+  },
+  {
+   "hear": "Every patch sounds like the last one",
+   "cause": "always the same method",
+   "fix": "Take the method you know least for the next one"
+  },
+  {
+   "hear": "Hours without a result",
+   "cause": "the synth is explored and not the sound",
+   "fix": "Go back to the name of the sound and choose again"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Drums",
+   "change": "Kick: a sine with a falling pitch, a click on top. Snare and hat: noise and a few tones. Metal: FM or many unrelated squares. See kick-synthesis, snare-synthesis and hi-hats-and-noise."
+  },
+  {
+   "name": "Supersaw and unison",
+   "change": "Several plain oscillators, no table needed. See unison-supersaw-lead."
+  },
+  {
+   "name": "Random pitch and texture",
+   "change": "Noise with sample and hold, or a crackle, as source or as a hand. See noise-as-a-source."
+  },
+  {
+   "name": "Voice as a backing",
+   "change": "A sung sample in a granular player for effects and beds. See choir-and-vocal-pad."
+  },
+  {
+   "name": "All in one table synth",
+   "change": "A table can hold a saw for a filter, a row of sines, an FM sweep or a recording. One such synth covers four methods, if you know what to modulate. That knowledge counts more than the synth."
+  }
+ ],
+ "notes": [
+  "Real sounds are never one wave but a crowd of sines that come and go. That is why additive and resonator methods get near them.",
+  "Resynthesis: a recording cut into single cycles that are played again at any pitch, then shaped with filter and effects.",
+  "In a physical model the exciter, a hammer, a pick or any short sample, sets the character of the attack."
+ ],
+ "related": [
+  "filters-and-key-tracking",
+  "fm-basics",
+  "additive-synthesis",
+  "wavetables",
+  "granular",
+  "modal-resonators",
+  "string-models",
+  "recreating-a-sound",
+  "envelopes"
+ ],
+ "terms": [
+  "subtractive",
+  "additive",
+  "FM",
+  "wavetable",
+  "physical modelling",
+  "which synth",
+  "method",
+  "beginner",
+  "overview"
+ ]
+}

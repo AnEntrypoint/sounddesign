@@ -51,7 +51,7 @@
    "range": "-2 to +2 semitones, plus octaves",
    "below": "static, which may be right",
    "above": "the root is lost",
-   "moves": "scale of the track",
+   "moves": "scale of the track. With only ONE changed note in a beat +2, +3 and +7 are taught too",
    "basis": "several"
   },
   {
@@ -175,7 +175,7 @@
   },
   {
    "name": "Cells of one beat",
-   "change": "A cell is a gap on the kick and three sixteenths. Make a handful: flat root, middle note an octave up, last note an octave up, one with a scale note. In C these were G sharp, G and D sharp. Chain them, A A B A or A B C B, and join them to a phrase of 1 or 2 bars. Small blocks give a groove faster than a long line written by hand."
+   "change": "A cell is a gap on the kick and three sixteenths. Make a handful: flat root, middle note an octave up, last note an octave up, one with a scale note. In C these were G sharp, G and D sharp. Chain them, A A B A or A B C B, and join them to a phrase of 1 or 2 bars. Small blocks give a groove faster than a long line written by hand. A way to make them: 2 bars of the flat root are 8 cells. Loop one with the kick and shift ONE of its three notes, two at most, by steps of the minor scale, +3, +2 or +7 for example. Keep some flat. Then place the cells in a row while it plays. Save them all in C as a library of your own."
   },
   {
    "name": "Chance writes, you edit",
@@ -208,7 +208,9 @@
   "Character by interval: the flat root is pure drive, octave jumps are the dark, forest and night colour and not melodic, scale notes are melodic full-on. With busy melodic leads stay near the flat root.",
   "Write in C and transpose the whole channel: +5 is F, +6 F sharp, +7 G. Check envelope and kick tuning by ear after each shift.",
   "Keep a plain main bass and print a set of stranger bass sounds in the same key. Use them only for the last beats of a bar or in breaks.",
-  "If the lead has a moving line of notes let the bass take the same steps. The section then has a direction. One still note serves for one part, the same sound on a progression leads into the next."
+  "If the lead has a moving line of notes let the bass take the same steps. The section then has a direction. One still note serves for one part, the same sound on a progression leads into the next.",
+  "Move all three notes of a beat and it is a tune that fights with the leads. Many flat beats between the changed ones make the changed ones count.",
+  "Write the richest line for the LAST drop first. The earlier versions come from it by putting flat beats in place of changed ones: same material, rising energy."
  ],
  "related": [
   "rolling-psytrance-bass",

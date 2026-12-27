@@ -178,6 +178,10 @@
   {
    "name": "Noise into a note-tuned echo",
    "change": "Any short noise pluck into an echo in free time, 1 to 20 ms, both sides moved EQUALLY by the note: one clear string tone. Unequal sides are wide, spacey and less clear. Let the note also raise the feedback and lower the mix, so high notes ring longer without taking over. Times are our estimate. See string-models."
+  },
+  {
+   "name": "Slow noise twists pitch and filter",
+   "change": "A plain oscillator, its frequency moved by a noise sample that is silent and pitched far down, so that single waves of the noise become gestures. The SAME noise, turned over, moves a band-pass: pitch up, filter down. A drawn LFO on the level cuts it into a rhythm, echo behind. A twisting, half vocal squelch from almost nothing. Few things to step through: kind of noise, its speed, gate shape, kind of filter. Print the good moments."
   }
  ],
  "notes": [
@@ -190,7 +194,10 @@
   "A noise burst as attack starts from level zero, and only a short envelope opens it. What is left over is a constant hiss.",
   "Noise, a filter and movement are enough for hats, snares, percussion and odd lines. The filter and how it moves make the character. The kind of noise is a small difference.",
   "Rhythm locked to an oscillator: let a voice switch slowly between tone and noise, see wave-switching.",
-  "Turn the output down before raw noise goes into crushers and gates. The level jumps, and a crusher that passes few samples may leave only a constant offset."
+  "Turn the output down before raw noise goes into crushers and gates. The level jumps, and a crusher that passes few samples may leave only a constant offset.",
+  "Kinds of noise sound nearly alike as hiss. Pitched down and used as a modulator they differ clearly, so choose the noise by what it does as a hand.",
+  "Digital noise is often a loop. The same sample at the same pitch brings a good squelch back. Real analog noise never repeats.",
+  "Send a noise layer PAST the filter straight to the output: attack and air stay untouched while the tone is filtered and driven."
  ],
  "related": [
   "modal-resonators",

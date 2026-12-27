@@ -175,7 +175,8 @@
   "In front of an echo a movement is repeated by it. Behind the echo it colours everything at once. Change the order of the effects before you change their settings, it does more.",
   "On a percussion bus: a rate reducer on all sixteenths for wide air, short retriggers only here and there. One loop then gives many variations.",
   "Set an echo and a reverb in lanes of their own from the start. A filter on the tails, a parallel way or an overall mix can then be added without building it again.",
-  "After a chaotic row of filters and reverbs put a gate pattern last: the wash gets a rhythm."
+  "After a chaotic row of filters and reverbs put a gate pattern last: the wash gets a rhythm.",
+  "A repeater with an own repeat time for each step works on an arpeggio too. In front of echo and reverb the tails stay smooth, behind them the tails are chopped with it."
  ],
  "related": [
   "sliced-fills",

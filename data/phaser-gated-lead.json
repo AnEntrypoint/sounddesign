@@ -152,6 +152,14 @@
   {
    "name": "Two gate patterns, one fade",
    "change": "A held note, one LFO for the notes and two gate patterns. A control fades from the first pattern to the second, another adds extra stabs in the holes, a switch turns the tune on or off. Tone, tune and rhythm are three parts, and each can be exchanged alone."
+  },
+  {
+   "name": "Many-stage phaser, 13 steps",
+   "change": "One plain saw an octave down, one long low note, lows cut by an EQ. Phaser with 17 to 20 poles and high feedback, 70 to 90 % by our estimate: it turns into a metallic, resonant filter you can play. Limit its lowest and highest frequency to the zone where it bites and move it by hand or a drawn curve, not by its LFO. Behind it a gate of 13 steps against the bar: the accents shift at each round until you reset it. A whole goa riff from one note."
+  },
+  {
+   "name": "Flanged saw drone",
+   "change": "The same low saw into a flanger whose feedback is high enough to overdrive the comb: metal. A second flanger of another make gives a movement that seems to shift the pitch. The same gate behind. Flangers with equal settings differ much, so compare several on one saw."
   }
  ],
  "notes": [
@@ -162,7 +170,8 @@
   "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
   "Any still sound becomes a riff under an exact gate. Save the pattern once and feed other held sounds through it.",
   "Put the gate depth on a control to calm the rhythm, and one more control that switches all effects off. Record while you turn them, dry first, and cut out the parts that are too wild.",
-  "When you like the tone and not the pattern step through a folder of gate shapes while the track plays, and through melody shapes in the same way. After a few tries it is another sound, and the first good choice is often the best."
+  "When you like the tone and not the pattern step through a folder of gate shapes while the track plays, and through melody shapes in the same way. After a few tries it is another sound, and the first good choice is often the best.",
+  "Keep gate curves and tone tables in two separate collections. Any pair is a new sequence. To compare curves hold one long note with a slow move on the table and a little echo, over the running kick and bass."
  ],
  "related": [
   "gated-chord-lead",

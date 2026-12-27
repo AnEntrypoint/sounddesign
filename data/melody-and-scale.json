@@ -258,7 +258,9 @@
   "A round of four bass roots can carry the harmony of a whole track. An arpeggio that stays on one chord above it is correct, one that moves with the roots is stronger.",
   "One motif gives a full lead: copy a bar over the whole round, shift each copy to the root of its bar, put single parts an octave up at the end of a phrase, or start the figure on another step of the scale. Correct the notes that left the scale. No two bars alike, but small changes are enough.",
   "Unknown scale? Move all roots until the first one is C, compare with the scales you know, work there and move everything back.",
-  "A chance or LFO melody with only two to four notes open sounds like a riff or a chord and is hardly ever wrong."
+  "A chance or LFO melody with only two to four notes open sounds like a riff or a chord and is hardly ever wrong.",
+  "Write a tune as numbers: loop a row of steps and change the semitone of each until it works. It needs little theory.",
+  "Usual roots for full-on at 145 to 150 BPM: G, A, F, D and E."
  ],
  "related": [
   "quantised-slide-lead",

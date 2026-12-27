@@ -232,6 +232,10 @@
   {
    "name": "Smeared tail",
    "change": "A lane beside the clean sound: reverb, then a cheap pitch shifter fully wet, whose short grains are the point, a ping-pong echo that scatters them, a second reverb that hides the seams. One control for the amount. Grain noise that no one hears as a fault."
+  },
+  {
+   "name": "Hall as air round a mono lead",
+   "change": "A send: first an EQ that takes the lows out, 300 to 600 Hz by our estimate, then the recorded space of a church, fully wet. Behind it a volume LFO at the rate of the kick, its shape rounded, no hard edge. Only the upper part of the lead gets a room, and the room steps back at every kick. The lead itself stays mono, dry and strong."
   }
  ],
  "notes": [
@@ -249,7 +253,8 @@
   "Filter behind the first reverb and a second, milder reverb behind the filter: the second one smooths the sweep, so it breathes.",
   "A plain reverb gets good by what stands round it: a filter or a drive in front, a high-pass with a small bump behind it, widening, a gate. Reverb fully wet in its lane, then the blend. Judge the row and not the unit. Some tail effects cancel each other, so try them in pairs.",
   "Springs have strong mids that crowd a lead. A plate is smoother.",
-  "Compress the tail and open it with a gate that listens to another sound, a hat for example: the room then moves in the rhythm of that sound. A gate in front of the reverb is the opposite: tails fill the gaps."
+  "Compress the tail and open it with a gate that listens to another sound, a hat for example: the room then moves in the rhythm of that sound. A gate in front of the reverb is the opposite: tails fill the gaps.",
+  "A send in front of the fader does not follow the fader: pull the dry sound down and only the room is left. For breaks, and to judge a room by itself."
  ],
  "related": [
   "delay-throws",

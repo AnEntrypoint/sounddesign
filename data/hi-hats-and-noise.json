@@ -22,7 +22,7 @@
    "range": "2 to 12 kHz",
    "below": "sounds like a snare",
    "above": "only air, lost on small speakers",
-   "moves": "lower for old-school",
+   "moves": "lower for old-school. For a rolling layer from closed hat samples a low cut at about 1 kHz or a little more is taught",
    "basis": "estimate"
   },
   {
@@ -196,6 +196,10 @@
   {
    "name": "Noise ticks into a bending echo",
    "change": "Sharp noise tilted to the highs, decay 10 to 40 ms by our estimate, no sustain, straight sixteenths. An echo whose TIME is moved: long times scatter the ticks, a few ms turn them into a tuned metal ring."
+  },
+  {
+   "name": "Rolling pair",
+   "change": "Any closed hat cut to one sixteenth. Four in a bar on the offbeat, each followed at once by a copy. The copy fades out with a very steep curve, so it is short and light. The first hit of each pair 1 semitone up: accent by pitch and length and not only by level. Low cut at about 1 kHz. Bring it in as the track climbs to the main drop, and compare with and without it."
   }
  ],
  "notes": [
@@ -207,7 +211,8 @@
   "Good hat samples are short, clean and like white noise. Resonant, rattling or lo-fi ones cannot be repaired.",
   "The same gates on a tuned oscillator give a synth part with the same groove. Fade between noise and synth with one control.",
   "Mute the first hat of each bar when kick and bass land there together. The hit gets a bigger boom.",
-  "A short open hat with a ROUNDED fade, 60 to 150 ms by our estimate, sits better between fast bass notes than one that is cut off straight."
+  "A short open hat with a ROUNDED fade, 60 to 150 ms by our estimate, sits better between fast bass notes than one that is cut off straight.",
+  "For very short hits a fade on the audio clip is cleaner and more exact than the envelope of a sampler."
  ],
  "related": [
   "noise-as-a-source",

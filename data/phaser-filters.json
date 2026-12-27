@@ -86,6 +86,15 @@
    "above": "seems better only because it is louder",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Poles, metallic phaser",
+   "sweet": "17 to 20 with high feedback",
+   "range": "4 to 24",
+   "below": "a soft, classic swirl",
+   "above": "64 is too much, the tone falls apart",
+   "moves": "feedback: with little of it many poles only smear",
+   "basis": "once"
   }
  ],
  "right": [
@@ -157,9 +166,11 @@
  ],
  "notes": [
   "Any effect works as a synthesis method once an oscillator that follows the key moves its main control. Its own LFO usually ends at a few hertz, so stop it and drive it from outside.",
-  "More stages mean more notches: 4 for a wide swish, 8 to 12 for speech and water.",
+  "More stages mean more notches: 4 for a wide swish, 8 to 12 for speech and water, 17 to 20 with feedback for grit and metal.",
   "In our own instrument each side of a phaser has notches of its own, because equal ones gave low stabs no width.",
-  "A phaser that stands still, with no offset between the sides, is a filter with several notches and one centre. Give the centre a new random value per note, and each pluck has another hollow colour. Chorus and flanger do the same."
+  "A phaser that stands still, with no offset between the sides, is a filter with several notches and one centre. Give the centre a new random value per note, and each pluck has another hollow colour. Chorus and flanger do the same.",
+  "Which source? A plain low saw shows a comb, a phaser or a vowel filter best, because it holds every region and nothing else distracts: right for a drone that is played by the filter. A finished, filtered or very complex sound shows them least. A denser source, FM or a driven tone, is for a phaser that stands still as a colour.",
+  "Outside a certain zone the sweep does almost nothing. Set the two ends of the control to that zone."
  ],
  "related": [
   "robotic-lead",

@@ -232,6 +232,10 @@
   {
    "name": "Nervous hi-tech squelch",
    "change": "An oscillator with FM, and a slow second oscillator as LFO on its tone. New random values go to the pitch of the first and to the SPEED of the second at the same moment. Every step has another note and another wobble. Snap the pitch to a few notes if it has to fit."
+  },
+  {
+   "name": "Each target its own even pattern",
+   "change": "A sine, a silent second one an octave below moves its frequency, depth well up. Three to four LFOs, each drawn as falling spikes on a grid of 16, each with ANOTHER number of evenly spread hits. One opens the level, one lifts the coarse pitch, upward only, with single slopes bent, one moves a 24 dB band-pass, one more goes where you like. One bar long at first, then slower. Down-sampling mixed in low for a glassy edge, echo last. Level, pitch and filter have accents of their own, so the bar never sounds like one shape. Shift the start points for new takes, print them all."
   }
  ],
  "notes": [
@@ -242,7 +246,9 @@
   "Turn delay and reverb off while rendering. Tails cut at the edit are the usual flaw.",
   "Where it falls counts as much as how it sounds. On the same places as the jumps of the bass a few squelches make a strong groove.",
   "A free slow LFO on pitch and, turned round, on the cutoff, cut by a gate in tempo, gives a night-time relative. See phaser-gated-lead.",
-  "A squelch whose movement ends on a clear, rather high note and not in a croak can follow the roots of a chord row. That makes it a melody."
+  "A squelch whose movement ends on a clear, rather high note and not in a croak can follow the roots of a chord row. That makes it a melody.",
+  "Let the pitch curve go only UP from the note. It then always falls back to the right pitch.",
+  "A slowed noise recording can be the hand that moves pitch and filter against each other. See noise-as-a-source."
  ],
  "related": [
   "rubber-squelch",
@@ -253,7 +259,8 @@
   "resonance",
   "zaps",
   "crushed-formant-squelch",
-  "lfo-shapes"
+  "lfo-shapes",
+  "noise-as-a-source"
  ],
  "terms": [
   "squelch",

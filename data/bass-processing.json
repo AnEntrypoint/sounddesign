@@ -45,11 +45,11 @@
   },
   {
    "name": "Low cut on the bass",
-   "sweet": "none on a clean synth bass; about 20 to 25 Hz, minimum phase, where rumble shows on the analyser",
+   "sweet": "none on a clean synth bass; about 20 to 30 Hz where rumble shows on the analyser",
    "range": "up to 30 Hz",
    "below": "no harm at this end",
    "above": "only lowers the note itself",
-   "moves": "root near 50 Hz. Both ways are taught: no low cut, because it lowers the note, and always one, against rumble. A cut an octave under the root serves both",
+   "moves": "root near 50 Hz. Three ways are taught: none, because it lowers the note; a gentle minimum phase one at 20 to 25 Hz; one as steep as possible at 25 to 30 Hz, against distortion on big systems. With the steep one listen: if it colours the bass relax the slope. A printed or processed bass needs it, a clean one with its root above 45 Hz hardly",
    "basis": "once"
   },
   {
@@ -181,6 +181,14 @@
   {
    "name": "Odd impulse with bite",
    "change": "A convolver with a strange impulse that is no room, for glitchy basses. A convolver smears everything, so exaggerate first: a transient shaper in FRONT with attack and pump up and sustain down. An envelope on the level does the same but leaves nothing after the front. Keep the fundamental beside it."
+  },
+  {
+   "name": "Attack by band",
+   "change": "A transient shaper that works per band. More attack in the LOW band only, then set length and release while that band plays alone. Bring each band back to the level it had: in one case the low band had grown by about 3 dB, and that is loudness and not punch. More attack in the TOP band gives the plucky click of progressive basses."
+  },
+  {
+   "name": "Curve on a printed bass",
+   "change": "For audio or a synth without good envelopes. A volume curve of 1/16 that restarts with each note redraws the envelope, no compressor. Overdo the shape, then lower its mix until it is only a small accent. The same curve on a low-pass gives the filter envelope that is missing."
   }
  ],
  "notes": [
@@ -195,7 +203,11 @@
   "For a hump under a thin bass see the lift and cut in eq-and-masking.",
   "Two small tone moves on a finished bass, best with a spectral tool that changes level and not phase. More sub: split between the first and second harmonic and lift the low side, in place of a new sub layer. More bite: split at 1.2 kHz and lift the high side by 1 to 2 dB. The tiny click hardly shows alone and helps in the full mix. The split points are taught, the dB are our estimate.",
   "An enhancer that splits a bass into bands changes it even with all gains at zero: the crossovers turn the phase and the lows arrive a little later than the click. If that is what you like, one all-pass chain does it with less load and more control. See all-pass-dispersion.",
-  "In a multiband chain let the low band leave before the last effects, so a crusher never touches the bass."
+  "In a multiband chain let the low band leave before the last effects, so a crusher never touches the bass.",
+  "Punch has a place. A bass can have it too far up in the mids. Look at the patch first and move it down, and process afterwards. At slow tempos there is more space, so each note has to carry more.",
+  "Dip the third OR the fourth harmonic, one at a time, while the full pattern loops, and keep whichever suits the note. On a low root these lie at 110 to 220 Hz, below the 200 Hz limit given above. It works on a bass that stays on ONE root. When the notes change the dip hits another partial: then draw it into the wave.",
+  "Multiband compression brings a bright click for progressive and full-on and lifts the top with it. Go back to the EQ and take a little top off again. The same after every stage you add.",
+  "High end: a shelf, gain and corner moved while the track plays, stop where it sounds best."
  ],
  "related": [
   "bass-sub-and-harmonics",

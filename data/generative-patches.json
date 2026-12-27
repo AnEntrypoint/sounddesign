@@ -196,6 +196,10 @@
   {
    "name": "Chaos left and right",
    "change": "Pitch from a chaotic source of the smooth, wandering kind, one round in about half a bar, snapped to a scale. The left and the right side get values a little apart: they play different notes of the same scale. Some unison for size, long effects. It hardly ever repeats a note too often."
+  },
+  {
+   "name": "One knob from still to eventful",
+   "change": "A chord whose pitch comes from a random row. Cutoff, resonance and the slope, from 6 to 24 dB, each move a little. ONE smooth random source, or your hand, sets the spread of the row and the depth of all filter movements at once: turned up there are more notes and more change. For ambient."
   }
  ],
  "notes": [

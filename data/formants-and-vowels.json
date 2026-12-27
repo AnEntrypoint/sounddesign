@@ -222,6 +222,10 @@
   {
    "name": "Stepped formant, wide at the edges",
    "change": "A saw into a filter with several resonant peaks that move together. A drawn row of steps moves the cutoff: it speaks in rhythm. Offset the filter between MIDDLE and SIDES in place of left and right, so that the centre stays firm. Echo, reverb, and a gate behind it all if the wash gets loose."
+  },
+  {
+   "name": "Detuned resonances that part",
+   "change": "A saw into several resonant filters in a row, each cutoff a little off the next, then three band-passes side by side at about 300, 600 and 900 Hz. ONE control moves them all, each by another amount and some the other way. The peaks travel at different speeds, so their distances change: that is what sounds like speech. With a fixed distance it is heard as one filter."
   }
  ],
  "notes": [
@@ -234,7 +238,8 @@
   "Vowels without any filter: draw the levels of the partials with two humps and move the humps. See additive-synthesis.",
   "For a lead in the background: vowel filter with strength and a random value on the vowel, chorus, distortion, echo, and a lift in the low mids. A formant filter that lets only its middle band pass talks most clearly. Types that keep lows and highs sound more real and talk less.",
   "An echo that suits a vowel lead: a dotted eighth made of two taps, spread left and right, behind a light feedback or movement distortion.",
-  "Moving formants needs a smooth source. On a stepped, grainy one it only sounds like a bit crusher."
+  "Moving formants needs a smooth source. On a stepped, grainy one it only sounds like a bit crusher.",
+  "A vowel filter with two axes: an LFO on each, with different speeds, 0.1 to 0.5 Hz and about one and a half times that by our estimate. The vowels then do not repeat. Behind it phaser or flanger and a gate."
  ],
  "related": [
   "choir-and-vocal-pad",

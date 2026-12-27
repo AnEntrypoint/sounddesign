@@ -203,6 +203,10 @@
   {
    "name": "Only the strongest partials",
    "change": "A gate for each partial: all below a threshold are gone and only the strongest blink through, like a bad call. A reverb behind it joins the lonely partials to a glassy cloud. See glass-textures."
+  },
+  {
+   "name": "Harmonic filter beside the cutoff",
+   "change": "A chord through two filters: an ordinary one and one that acts on the levels of the partials with a drawn outline, that of a nylon string for example. A small envelope on both. Sweeping the partials AND the cutoff is richer than the worn sweep of a low-pass alone. For stabs and pads."
   }
  ],
  "notes": [

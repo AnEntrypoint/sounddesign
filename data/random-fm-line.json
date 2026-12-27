@@ -176,6 +176,10 @@
   {
    "name": "Zap line with a new depth on each hit",
    "change": "A plain oscillator on a low C as reference, transposed to the root of the track, a second one modulates it. Turn the base depth down and add a new random value on each key or each step to the FM depth or to the tone control. Short decay, 60 to 200 ms by our estimate, synced ping-pong echo of the dark analog kind."
+  },
+  {
+   "name": "Two-state ratio",
+   "change": "A carrier and an independent sine an octave below, with two or three kinds of modulation mixed, FM and phase for example. A random on or off signal moves the tuning of the modulator between an octave down and the SAME pitch. The note stands, the tone jumps between two colours that both fit. A row of steps with a chance on each, and random values in single lanes."
   }
  ],
  "notes": [

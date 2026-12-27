@@ -257,6 +257,10 @@
   {
    "name": "Phrygian line in two passes",
    "change": "A full clip of sixteenths on the root. Pass one: by chance some notes go up 1 semitone and some down 2, the rest stays: root, flat second, flat seventh. Pass two: by chance some go up 12, some up 24. Random strengths in place of accents. Mute about half of the notes by chance. Every new roll is a usable line. The semitone gives the tension, the octave the energy."
+  },
+  {
+   "name": "Lows out, then a pedal",
+   "change": "The drive of the synth switched off. A low cut whose corner you raise until the boom in the drive is gone, 120 to 250 Hz by our estimate, then an overdrive of the green pedal kind with only drive and tone. Or a saturator with a low cut of its own, driven hard. The lows never reach the drive: the line is clear, cuts in the mids, is heard at a lower fader and leaves room for others. A tone control behind the drive does not do the same."
   }
  ],
  "notes": [
@@ -278,7 +282,8 @@
   "What we take for acid is less the wave than how the notes are joined. Few notes, few octaves, accent and slide: inside these limits you nearly always end up right. A free piano roll soon leaves the style.",
   "For generated patterns set the scale, the number of notes and the share of accents and slides first. Then make two related patterns and switch between them. Minor Phrygian suits.",
   "Accents that change slowly: fire them from two rhythms, the clock and an evenly spread pattern. A random value changes how fast an accent builds up or fades, but renew it only on steps WITHOUT an accent. The line then shifts from bar to bar and does not jump.",
-  "A patch in which LFOs play the line has a second job: switch most of them off and write the tune as notes."
+  "A patch in which LFOs play the line has a second job: switch most of them off and write the tune as notes.",
+  "For a line whose bite follows each note see the drive with an envelope in distortion-chains, for the crushed, half vocal old version see bit-and-rate-reduction."
  ],
  "related": [
   "distorted-resonant-lead",

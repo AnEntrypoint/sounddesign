@@ -176,6 +176,14 @@
   {
    "name": "Hidden second voice on some steps",
    "change": "One running line, a second oscillator at level zero. Beside the notes run two free rows. Row one, or the strength, goes to the cutoff. Row two raises the second oscillator, opens the cutoff a little and adds a quick vibrato that fades in, and most of its steps stay at 0. The accent is another oscillator and not more volume."
+  },
+  {
+   "name": "One-knob hats",
+   "change": "A clock at 1/16, or 1/32 for rolls, AND a free square LFO with a very narrow pulse: only the ticks that fall into the pulse fire the hat. The LFO rate is the whole control: slow is a few hits, faster is denser, which is also a build. Narrow the pulse until one pulse lets one tick through. Restart the LFO each bar and the pattern drifts off and snaps back. For playing live one such control beats a grid of steps."
+  },
+  {
+   "name": "Fast row plus slow row",
+   "change": "A fast row of 4 steps and a slow row of 4 steps that moves on once a bar. Add both pitches FIRST and snap the sum to the scale afterwards: any mixture stays in key and sounds like a change of chords. The level of the slow row is how far the pattern moves. Keep both rows short, or you lose control of the line. A second lane of the slow row may move the tone of a pad: a repeatable movement in place of a random one."
   }
  ],
  "notes": [
@@ -192,7 +200,8 @@
   "Kick on 4 of 16 steps and bass on all other steps of the SAME ring can never meet, see bass-patterns.",
   "Add the gates of three running patterns, each with its own weight, and fire a pulse when the sum passes a threshold: an extra layer that fits, since it is made from what already plays.",
   "Hat ratchets without programming: run a very fast clock and let a value change its division.",
-  "Draw odd pitch curves that are locked to the gate and the filter, and judge them only after a few rounds. Together they sound like a riff. Bring them into the scale afterwards."
+  "Draw odd pitch curves that are locked to the gate and the filter, and judge them only after a few rounds. Together they sound like a riff. Bring them into the scale afterwards.",
+  "With a scale snap any signal is a melody: LFO, envelope, chance. Scale it down to one or two octaves IN FRONT of the snap, then widen by ear. One common snap for line, pad and random notes makes a patch sound composed, and moving its root moves the piece."
  ],
  "related": [
   "probability-and-sequencers",
@@ -200,7 +209,8 @@
   "polyrhythm-and-swing",
   "modulation-routing",
   "drum-rolls-and-fills",
-  "lfo-shapes"
+  "lfo-shapes",
+  "modular-voice"
  ],
  "terms": [
   "boolean",

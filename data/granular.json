@@ -229,6 +229,10 @@
   {
    "name": "Loop length as the thing you play",
    "change": "Record a few moments of the patch in low quality. Turn the loop length by hand: from a phrase to retriggers to a buzz of grains. A second control mixes live sound and loop. Echo or a grain effect behind it."
+  },
+  {
+   "name": "One note, stutter and climb",
+   "change": "A sung or spoken take, one long held note, many read points, forwards or backwards. A slow sine moves pitch, place and length of the grains, random values on place and length make the stutter; the slower the sine, the slower the wander. A separate LFO on the pitch, its shape turned into a rising ramp and its rate raised by hand, climbs again and again: a build out of a voice. Length 20 to 80 ms, ramp 1/4 to 2 bars, by our estimate."
   }
  ],
  "notes": [
