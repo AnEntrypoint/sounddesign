@@ -11,8 +11,8 @@
   "Make the attack a little shorter than the decay: 150 ms up and 220 ms down to start with.",
   "Give the level 0 to 5 ms attack, full sustain and 200 to 500 ms release, so that the note fades and does not stop dead.",
   "Leave the filter open and lift the treble by 2 to 4 dB.",
-  "Send it to a large reverb of its own, without an echo.",
-  "Duck sound and reverb from the kick.",
+  "Send it to a reverb of its own, 2 to 4 s at 20 to 35 %, without an echo.",
+  "Duck sound and reverb from the kick. 6 to 10 dB (estimate).",
   "Write long notes with gaps. One or two in a bar are enough."
  ],
  "settings": [
@@ -124,7 +124,7 @@
  "variants": [
   {
    "name": "Fall only",
-   "change": "Attack 0, depth 12 to 24 semitones, decay 100 to 200 ms: the note drops in from above. Better for short hits. The numbers are our estimate."
+   "change": "Attack 0, depth 12 to 24 semitones, decay 100 to 200 ms: the note drops in from above. Better for short hits. Estimate: all numbers."
   },
   {
    "name": "Darker and lower",
@@ -136,8 +136,8 @@
   }
  ],
  "notes": [
-  "The depth, the octave and the order of attack and decay are taught. The times in ms are our estimate.",
-  "A pulse wave with moving width beside the saws gives the older, hollower type. Mix it in at 20 to 40 %, by our estimate."
+  "Estimate: the times in ms.",
+  "A pulse wave with moving width beside the saws gives the older, hollower type. Mix it in at 20 to 40 % (estimate)."
  ],
  "related": [
   "unison-supersaw-lead",

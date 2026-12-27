@@ -73,8 +73,8 @@
   },
   {
    "name": "Granular: length of a grain",
-   "sweet": "80 to 300 ms for pads, 10 to 40 ms for texture",
-   "range": "3 ms to 1 s",
+   "sweet": "100 to 400 ms for pads, 10 to 60 ms for texture",
+   "range": "3 ms to 1.5 s",
    "below": "buzz",
    "above": "the original is heard",
    "moves": "see granular",

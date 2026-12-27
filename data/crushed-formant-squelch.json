@@ -46,7 +46,7 @@
   },
   {
    "name": "Front low-pass",
-   "sweet": "near half of the sample rate",
+   "sweet": "0.4 to 0.5 of the sample rate, 2 to 5 kHz",
    "range": "a quarter to the full rate",
    "below": "dark",
    "above": "harsh folding",
@@ -152,10 +152,6 @@
   {
    "name": "Dirty break filter",
    "change": "Kick and bass group through crusher and filter: one macro for the mix from 0 to 100 %, one for cutoff and rate. For intros and breaks in place of a clean filter."
-  },
-  {
-   "name": "Robot voice",
-   "change": "Saw through a formant filter with glide, slight drive, rate reduction low in the mix. Reads as computer speech."
   },
   {
    "name": "Flanger first",

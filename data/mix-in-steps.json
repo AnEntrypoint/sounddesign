@@ -3,7 +3,7 @@
  "title": "A mix in fixed steps",
  "section": "mix",
  "summary": "One order for the whole mix, from tidy routing to the last fader, with pauses for the ear in it. Each step is finished and then left alone.",
- "choose": "Use it when arrangement and sounds are done and you keep turning in circles. While you still write, make each sound fit at once, see produce-to-mix. If the mix is mainly a question of level, levels-and-loudness is enough.",
+ "choose": "Use it when arrangement and sounds are done and you keep turning in circles. While you still write, make each sound fit at once, see register-choice. If the mix is mainly a question of level, levels-and-loudness is enough.",
  "why": "Each step changes what the next one reacts to. A compressor answers to the loudest thing it is fed, so lows and ringing tones have to go first. Width changes level, so it comes before the final faders. The ear adapts within minutes, fastest at high volume, so a mix without pauses is judged against itself.",
  "steps": [
   "Tidy up: go through the mixer from left to right and see that every channel ends in its right group. Name and colour.",
@@ -48,7 +48,7 @@
   },
   {
    "name": "Channels with an EQ",
-   "sweet": "nearly all",
+   "sweet": "90 % and more",
    "range": "half to all",
    "below": "leftovers pile up",
    "above": "EQ out of habit on sounds that fit",
@@ -57,12 +57,12 @@
   },
   {
    "name": "Channels with a compressor",
-   "sweet": "only where you hear a need",
-   "range": "0 to a third of all channels",
+   "sweet": "0 to 10 % with synths, up to a third with recordings",
+   "range": "0 to half of the channels",
    "below": "wandering levels stay",
    "above": "flat, tired mix",
-   "moves": "far fewer with synths than with recordings. The share is our estimate",
-   "basis": "several"
+   "moves": "only where you hear a level wander",
+   "basis": "estimate"
   },
   {
    "name": "Saved versions",
@@ -75,8 +75,8 @@
   },
   {
    "name": "Listening level while you decide",
-   "sweet": "that of a talk",
-   "range": "60 to 80 dB at the seat",
+   "sweet": "70 to 75 dB at the seat, the level of a talk",
+   "range": "60 to 85 dB",
    "below": "lows seem missing",
    "above": "the ear tires within minutes",
    "moves": "",
@@ -84,7 +84,7 @@
   },
   {
    "name": "Second listen",
-   "sweet": "the next day",
+   "sweet": "the next day, after 12 to 24 hours",
    "range": "a few hours to a week",
    "below": "you hear what you remember",
    "above": "interest is gone",
@@ -137,16 +137,16 @@
   },
   {
    "name": "Levels first",
-   "change": "For a quick mix the opposite order also works: faders alone for the first ten minutes, then EQ only where a fader does not solve it. Good for a rough version, less exact for the final one. The minutes are our estimate."
+   "change": "For a quick mix the opposite order also works: faders alone for the first ten minutes, then EQ only where a fader does not solve it. Good for a rough version, less exact for the final one. Estimate: the minutes."
   },
   {
    "name": "Written while mixing",
-   "change": "If every sound was chosen for its place, steps three to seven shrink to small corrections. See produce-to-mix."
+   "change": "If every sound was chosen for its place, steps three to seven shrink to small corrections. See register-choice."
   }
  ],
  "notes": [
   "This is method and not inspiration. Keep creative ideas for another session and write them down.",
-  "Different orders are taught. Clean first and level last suits a finished arrangement. Level first suits a sketch and tells you which sounds need no EQ at all.",
+  "More than one order works. Clean first and level last suits a finished arrangement. Level first suits a sketch and tells you which sounds need no EQ at all.",
   "Sounds that differ only in their echo can share a group and one EQ.",
   "Keep a stored spectrum of a finished track open as a pointer, see reference-listening.",
   "The last stages on the whole track are another job: mix-from-stems and mix-bus-and-mastering."
@@ -157,7 +157,7 @@
   "compression-and-transients",
   "stereo-width",
   "mix-from-stems",
-  "produce-to-mix",
+  "register-choice",
   "judging-by-ear",
   "finishing",
   "project-organisation",

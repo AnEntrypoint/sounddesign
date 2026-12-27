@@ -1,0 +1,124 @@
+{
+ "slug": "habits-and-goals",
+ "title": "Habits, goals and releasing",
+ "section": "work",
+ "summary": "What keeps a maker of sounds going over years: a fixed rhythm of small sessions, jobs small enough to finish, and getting the work to listeners.",
+ "choose": "Read it when sessions come rarely, start with searching or end without a result. For a single track that does not get done take finishing, for lack of an idea ideas-and-working-modes.",
+ "why": "Drive fades while you look for a place to start, and it grows with each thing that is done. A fixed time, a prepared room and a small job take the search away. Skill comes from many short passes more than from few long ones.",
+ "steps": [
+  "Fix a day and an output, for example a track a month or ten sounds each Friday, and hold it for some months also when nothing seems to come of it.",
+  "Work 30 to 60 minutes a day, before phone, news and mail. Compare a week of mornings with a week of evenings and give the better hour to the hardest job.",
+  "Write one goal for the week and two or three for the day. Not \"finish the track\" but kick and bass today, percussion tomorrow, then the lead.",
+  "Nothing moves: promise five minutes. Mostly 30 to 60 follow.",
+  "Use dull hours and spare 10 or 20 minutes for sorting samples, naming presets, giving them their usual controls and removing what you never use. Then the good hour holds no housekeeping.",
+  "Keep paper or a recorder by the bed and in the pocket. Write down a stray thought where it comes.",
+  "Release on the day you set, note what you would do otherwise, start the next."
+ ],
+ "settings": [
+  {
+   "name": "Daily session",
+   "sweet": "30 to 60 minutes",
+   "range": "5 minutes to 3 hours",
+   "below": "no idea unfolds, but still better than none",
+   "above": "tired ears, and the next day is skipped",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Goals written down",
+   "sweet": "1 for the week, 2 to 3 for the day",
+   "range": "1 to 5 for the day",
+   "below": "no thing to tick off",
+   "above": "most stay open and that weighs",
+   "moves": "each should fit into 1 to 2 hours",
+   "basis": "once"
+  },
+  {
+   "name": "Promise when nothing moves",
+   "sweet": "5 minutes",
+   "range": "2 to 15 minutes",
+   "below": "you have not even opened the project",
+   "above": "the promise itself puts you off",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Fixed output",
+   "sweet": "1 track a month or 1 small set of sounds a week",
+   "range": "1 a week to 1 in 3 months",
+   "below": "no rhythm",
+   "above": "quality or health gives way",
+   "moves": "the amount matters less than keeping it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time before you judge a habit",
+   "sweet": "3 months",
+   "range": "1 to 12 months",
+   "below": "no result can show yet",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You know at the start of a session what the first act is.",
+  "At the end of the week at least one thing is ticked off.",
+  "New pieces come out at the pace you set."
+ ],
+ "faults": [
+  {
+   "hear": "The evening goes by with searching and tidying",
+   "cause": "Preparing and making share the same hour",
+   "fix": "Tidy in the dull hours only, put the material of the day into one folder before"
+  },
+  {
+   "hear": "Weeks without a session",
+   "cause": "The job is too large to begin",
+   "fix": "Five minutes, one small goal"
+  },
+  {
+   "hear": "Many styles, few listeners, thin work",
+   "cause": "Serving every niche",
+   "fix": "Stay with one corner for a year and go deeper"
+  },
+  {
+   "hear": "Finished tracks stay in a drawer",
+   "cause": "Fear of theft or of judgement",
+   "fix": "Release them. A dated public release is itself a proof of who made it"
+  },
+  {
+   "hear": "Nobody answers when you send a track",
+   "cause": "The same message pasted to many",
+   "fix": "Write to one person by name, listen to their music first and wait for an answer before you send a link. Or ask in public who likes exactly this style and send it to those who reply"
+  }
+ ],
+ "notes": [
+  "Keep proof that a work is yours: project files, own presets, dated prints, a recording of a session. Automatic matching also flags music made from scratch, and such papers decide a dispute. This is experience and no legal advice.",
+  "Time per track differs from hours to months between people. Compare ways of working and not hours.",
+  "When finished music is everywhere the joy in building sounds and instruments is what stays. Protect that part of the work.",
+  "Sleep, food and an hour without a screen are part of the method."
+ ],
+ "related": [
+  "finishing",
+  "ideas-and-working-modes",
+  "project-organisation",
+  "collaboration",
+  "ear-training",
+  "commit-to-audio"
+ ],
+ "terms": [
+  "motivation",
+  "discipline",
+  "routine",
+  "goals",
+  "creative block",
+  "consistency",
+  "career",
+  "promotion",
+  "release",
+  "feedback",
+  "copyright claim",
+  "productivity"
+ ]
+}

@@ -81,11 +81,11 @@
   },
   {
    "name": "Phase modulation amount against frequency modulation",
-   "sweet": "several times higher for the same change",
+   "sweet": "3 to 5 times higher for the same change",
    "range": "2 to 10 times",
    "below": "dull",
    "above": "folded noise",
-   "moves": "PD and PM stay usable up to high settings",
+   "moves": "phase types stay usable up to high settings. The factor is an estimate",
    "basis": "once"
   },
   {
@@ -171,10 +171,6 @@
    "change": "The carrier's output bends its own modulator. Gnarly basses from two sines. A subtle comb behind it gives them life."
   },
   {
-   "name": "FM by an effect",
-   "change": "A phaser moved once per cycle of the note, see phaser-filters."
-  },
-  {
    "name": "Sampled source",
    "change": "An external sound can be the carrier or the modulator. Keep the amount very low, 1 to 10 %, or only noise remains. One table can do two jobs: a silent glitch table that moves the phase of the voice AND, by a small amount, the cutoff of its filter ties tone and filter together and gives grit. With a slow attack on the depth and a reverb it is a pad."
   },
@@ -188,11 +184,11 @@
   },
   {
    "name": "FM on finished audio",
-   "change": "A frequency shifter whose shift is moved at audio rate makes FM out of a drum loop or any print. If the LFO ends at 100 Hz draw four cycles into its shape, and it reaches 400 Hz. To follow the keys: 27.5 Hz times four drawn cycles is 110 Hz, an A, and the note raises it by one octave for 12 keys. Depth 50 to 500 Hz by our estimate. The same source works on a cutoff or a phase."
+   "change": "A frequency shifter whose shift is moved at audio rate makes FM out of a drum loop or any print. If the LFO ends at 100 Hz draw four cycles into its shape, and it reaches 400 Hz. To follow the keys: 27.5 Hz times four drawn cycles is 110 Hz, an A, and the note raises it by one octave for 12 keys. Depth 50 to 500 Hz (estimate). The same source works on a cutoff or a phase."
   },
   {
    "name": "Loop of a voice as modulator",
-   "change": "A sine is heard, its phase moved by a silent sampler with a sung or spoken take, tuned down by some semitones. The whole take is chaos. A short loop inside it, 5 to 60 ms by our estimate, is a steady tone that sounds grown and not built. Move the loop and it is another instrument."
+   "change": "A sine is heard, its phase moved by a silent sampler with a sung or spoken take, tuned down by some semitones. The whole take is chaos. A short loop inside it, 5 to 60 ms (estimate), is a steady tone that sounds grown and not built. Move the loop and it is another instrument."
   }
  ],
  "notes": [
@@ -228,7 +224,8 @@
   "random-fm-line",
   "phase-distortion-and-warps",
   "bells-and-mallets",
-  "phaser-filters"
+  "phaser-filters",
+  "fm-pluck"
  ],
  "terms": [
   "frequency modulation",

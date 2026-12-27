@@ -9,13 +9,13 @@
   "Take a sine with a small fold as carrier. Take a second sine 12 to 24 semitones lower, own output off, to push its phase. Push 30 to 80 %, or true FM of only 5 to 20 %.",
   "Leave the start phase random, so that hits differ slightly.",
   "Chorus at low mix, 15 to 25 %, before everything else.",
-  "18 dB filter with resonance behind it. Try low-pass first, then switch it to high-pass: the tail then lives in the highs and does not muddy.",
-  "Distortion with a diode curve, then a second distortion of another kind.",
-  "Behind both place the filter that is swept. In front of the distortion the sweep gets dirty.",
+  "18 dB filter at 300 Hz to 1.5 kHz with 30 to 50 % resonance behind it (estimates). Try low-pass first, then switch it to high-pass: the tail then lives in the highs and does not muddy.",
+  "Distortion with a diode curve, 12 to 24 dB, then a second distortion of another kind, 6 to 12 dB, each turned down after it.",
+  "Behind both place the filter that is swept, 400 Hz to 4 kHz (estimate). In front of the distortion the sweep gets dirty.",
   "Put fold, phase push and the last filter on one macro, each with its own limits.",
   "Move that macro by velocity, and give the notes random velocities. This is as varied as true chance, but it repeats and can be edited.",
   "Shorten decay and sustain until it is a pluck of 80 to 200 ms, with some long notes.",
-  "Write a static line on the root with one or two foreign notes. Delay dotted eighth, both sides equal, and a little reverb.",
+  "Write a static line on the root with one or two foreign notes. Delay dotted eighth, both sides equal, and a little reverb. Delay feedback 35 to 55 %, reverb only above 1.5 to 3 kHz.",
   "Render a pass without delay and reverb, mute the bad notes, put the effects back."
  ],
  "settings": [
@@ -174,7 +174,7 @@
   },
   {
    "name": "Retriggers in place of a sweep",
-   "change": "One voice. Oscillator one is moved by a sine an octave below, about 80 % FM, the sine itself bent by a phaser-like warp at about 75 %. A harsher warp gives a screaming relative. No filter sweep: a spectral, comb-like filter stands still as a colour, narrow, balance a little over the middle. Level: sustain 0, decay 40 to 120 ms, a little release, and a row of steps opens the decay by about a third on some notes. Light distortion at low mix, reverb and compression, and only THEN a retriggerer at 1/16, fully wet, locked to the envelope: 2, 2, 1, 1, 2 repeats per step. Behind it echo, reverb, EQ. Copy the bass pattern and move some notes onto the kick, where the bass is silent. The rhythm of the repeats does the work of a sweep, like a machine that jerks. Decay in ms is our estimate."
+   "change": "One voice. Oscillator one is moved by a sine an octave below, about 80 % FM, the sine itself bent by a phaser-like warp at about 75 %. A harsher warp gives a screaming relative. No filter sweep: a spectral, comb-like filter stands still as a colour, narrow, balance a little over the middle. Level: sustain 0, decay 40 to 120 ms, a little release, and a row of steps opens the decay by about a third on some notes. Light distortion at low mix, reverb and compression, and only THEN a retriggerer at 1/16, fully wet, locked to the envelope: 2, 2, 1, 1, 2 repeats per step. Behind it echo, reverb, EQ. Copy the bass pattern and move some notes onto the kick, where the bass is silent. The rhythm of the repeats does the work of a sweep, like a machine that jerks. Estimate: decay in ms."
   },
   {
    "name": "Random table talker",
@@ -190,7 +190,7 @@
   },
   {
    "name": "Basic FM hit",
-   "change": "Oscillator A is heard, oscillator B is a sine at level 0, one octave down, and modulates A: depth 20 to 50 %, swept by hand until it speaks. Band-pass on A with a little drive and resonance, 20 to 40 %. An envelope on the cutoff with a short attack of 5 to 30 ms and a slightly lowered sustain gives a wash. Set cutoff and depth together by ear. Play it an octave lower than you think. Dotted eighth ping-pong echo. A band-pass sweep passes the whole spectrum from both sides, so FM gets grittier than with a low-pass. The numbers are our estimate. Record single hits over kick and bass, print, change the patch, print again: a set of related hits."
+   "change": "Oscillator A is heard, oscillator B is a sine at level 0, one octave down, and modulates A: depth 20 to 50 %, swept by hand until it speaks. Band-pass on A with a little drive and resonance, 20 to 40 %. An envelope on the cutoff with a short attack of 5 to 30 ms and a slightly lowered sustain gives a wash. Set cutoff and depth together by ear. Play it an octave lower than you think. Dotted eighth ping-pong echo. A band-pass sweep passes the whole spectrum from both sides, so FM gets grittier than with a low-pass. Estimate: all numbers. Record single hits over kick and bass, print, change the patch, print again: a set of related hits."
   },
   {
    "name": "Staircase through a rich table",
@@ -201,7 +201,6 @@
   "For the rhythm: record with quantise at 1/16, one key, double taps without thinking, and clean it up afterwards. That is less even than plain sixteenths and suits the changing colour.",
   "Tune the synth so that C plays the root, then write in C.",
   "Record dry and wet at the same time when chance is on. The pass will not come back.",
-  "An envelope of the level behind the distortion keeps the dirt even on every note. In front of it the tone gets cleaner as the note dies.",
   "A lead of stepped vowels from a recorded phrase is a close relative. See the speech tables in wavetables.",
   "A retrigger behind reverb and distortion cuts their tails too, so the repeats are hard. In front of them the tails blur it.",
   "With one good source, step through different still filter shapes: each gives a relative for a question and an answer.",

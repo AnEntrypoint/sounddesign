@@ -7,10 +7,10 @@
  "why": "Root, fifth and octave stand at 2 to 3 to 4. Their overtones and the new tones that a distortion makes from them fall on one common row, whose root lies an octave below the lowest note. So the drive gets thick and stays a note. A third puts many more tones between them, and the result is mud.",
  "steps": [
   "One plain saw, one key at a time. Several unison voices at full level, stacked at 0, +7 and +12 semitones. Detune range at 0, start phase fixed.",
-  "Low-pass of 24 dB, resonance low. Its envelope: attack 0, decay 100 to 250 ms, sustain 0 to 20 %. That is the pick.",
+  "Low-pass of 24 dB, base 300 to 600 Hz, resonance 0 to 15 %. Its envelope: attack 0, decay 100 to 250 ms, sustain 0 to 20 %, depth 3 octaves (base and depth are estimates). That is the pick.",
   "Level envelope: attack 0, decay 300 ms to 1 s, release 30 to 80 ms.",
   "High-pass at about 100 Hz, so that the drive is not fed with lows.",
-  "Overdrive of the pedal type, drive high, then move its bias until the tone gets brutal. If you have only soft types, set two or three mild ones in a row.",
+  "Overdrive of the pedal type, 20 to 35 dB, then move its bias by 15 to 35 % until the tone gets brutal. If you have only soft types, set two or three of 8 to 12 dB in a row.",
   "Low-pass at 5 to 7 kHz or a speaker simulation behind the drive against the fizz.",
   "Write a riff with one finger: root, a few scale notes, rests, some notes cut very short. Only then echo and a small room."
  ],

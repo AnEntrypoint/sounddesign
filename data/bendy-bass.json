@@ -40,13 +40,13 @@
    "range": "30 to 400 ms",
    "below": "a step",
    "above": "never arrives",
-   "moves": "number of notes in a row, tempo. Set again after each change of the pattern. The ends are our estimate",
+   "moves": "number of notes in a row, tempo. Set again after each change of the pattern",
    "basis": "once"
   },
   {
    "name": "Womp sweep",
    "sweet": "24 semitones, over within the first quarter of the note",
-   "range": "12 to 24 semitones (estimate)",
+   "range": "12 to 24 semitones",
    "below": "mild",
    "above": "loses the root",
    "moves": "",
@@ -64,7 +64,7 @@
   {
    "name": "Reverb pre-delay on a womp",
    "sweet": "equal to the attack, about 100 ms",
-   "range": "50 to 150 ms (estimate)",
+   "range": "50 to 150 ms",
    "below": "the tail blurs the opening",
    "above": "an echo",
    "moves": "attack time",
@@ -158,16 +158,12 @@
    "change": "Resonance starts about 35 % higher and falls back in about 180 ms, with a pitch bend of 15 to 60 ms."
   },
   {
-   "name": "Fall into rhythm",
-   "change": "Bend a detuned saw stack down by up to 75 semitones. Its beating turns into separate clicks. See reese-and-wobble."
-  },
-  {
    "name": "Per-note bends",
    "change": "Draw a different small bend for each held note, up on one and down on the next."
   },
   {
    "name": "Glide drop for a break",
-   "change": "Kick, bass and perhaps percussion stop for one beat, later for two. A copy of the track's own bass fills the gap. Only one oscillator, the second makes a held note sound like a lead. Filter envelope off, cutoff still and low enough that mostly lows pass, 150 to 400 Hz by our estimate. Ducker off, level held. One voice, glide about 175 ms, two overlapped notes: from the octave or the fifth down to the root. Longer runs in the minor scale. Bypass the groove tools on the copy and do not delete them. Render three or more and try them at different phrase ends."
+   "change": "Kick, bass and perhaps percussion stop for one beat, later for two. A copy of the track's own bass fills the gap. Only one oscillator, the second makes a held note sound like a lead. Filter envelope off, cutoff still and low enough that mostly lows pass, 150 to 400 Hz (estimate). Ducker off, level held. One voice, glide about 175 ms, two overlapped notes: from the octave or the fifth down to the root. Longer runs in the minor scale. Bypass the groove tools on the copy and do not delete them. Render three or more and try them at different phrase ends."
   },
   {
    "name": "Synced dive",
@@ -175,7 +171,7 @@
   },
   {
    "name": "Foghorn",
-   "change": "A wave between sine and saw with a squeezing phase warp that moves. Long level envelope, 0.6 to 2 s, a clear fall of pitch at the start, 5 to 12 semitones in 60 to 200 ms. One low-pass in the voice and another behind it, both moving. Much distortion and compression, then echo and reverb. Without the effects it is only a long drum machine bass, with them a brass horn: for slow, tribal places and breaks. The numbers are our estimate."
+   "change": "A wave between sine and saw with a squeezing phase warp that moves. Long level envelope, 0.6 to 2 s, a clear fall of pitch at the start, 5 to 12 semitones in 60 to 200 ms. One low-pass in the voice and another behind it, both moving. Much distortion and compression, then echo and reverb. Without the effects it is only a long drum machine bass, with them a brass horn: for slow, tribal places and breaks. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -191,7 +187,8 @@
   "call-and-response",
   "tension-and-release",
   "drops",
-  "lfo-shapes"
+  "lfo-shapes",
+  "reese-and-wobble"
  ],
  "terms": [
   "pitch bend bass",

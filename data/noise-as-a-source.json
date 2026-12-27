@@ -27,7 +27,7 @@
   {
    "name": "Filter for pings and zaps",
    "sweet": "band-pass, 24 dB per octave",
-   "range": "12 to 48 dB (est.)",
+   "range": "12 to 48 dB",
    "below": "hiss covers the pitch",
    "above": "whistle without air",
    "moves": "",
@@ -45,7 +45,7 @@
   {
    "name": "Random step rate",
    "sweet": "1/16 of a bar",
-   "range": "1/8 to 1/32 (est.)",
+   "range": "1/8 to 1/32",
    "below": "reads as separate events",
    "above": "reads as a rough stream",
    "moves": "tempo",
@@ -63,7 +63,7 @@
   {
    "name": "Slow sweep over random steps",
    "sweet": "one bar, downward",
-   "range": "1/2 to 4 bars (est.)",
+   "range": "1/2 to 4 bars",
    "below": "not heard as a direction",
    "above": "gets lost",
    "moves": "reduce the random depth so that it shows",
@@ -177,7 +177,7 @@
   },
   {
    "name": "Noise into a note-tuned echo",
-   "change": "Any short noise pluck into an echo in free time, 1 to 20 ms, both sides moved EQUALLY by the note: one clear string tone. Unequal sides are wide, spacey and less clear. Let the note also raise the feedback and lower the mix, so high notes ring longer without taking over. Times are our estimate. See string-models."
+   "change": "Any short noise pluck into an echo in free time, 1 to 20 ms, both sides moved EQUALLY by the note: one clear string tone. Unequal sides are wide, spacey and less clear. Let the note also raise the feedback and lower the mix, so high notes ring longer without taking over. Estimate: times. See string-models."
   },
   {
    "name": "Slow noise twists pitch and filter",

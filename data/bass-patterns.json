@@ -30,7 +30,7 @@
   {
    "name": "First note of the three, half roll",
    "sweet": "nearly silent, 12 dB or more down",
-   "range": "silent to 6 dB down (estimate)",
+   "range": "silent to 6 dB down",
    "below": "turns into a gallop",
    "above": "kick tail and bass add up",
    "moves": "short kick tails allow more",
@@ -39,7 +39,7 @@
   {
    "name": "Offbeat note length",
    "sweet": "1/8",
-   "range": "1/16 to 3/16 (estimate)",
+   "range": "1/16 to 3/16",
    "below": "only a tick",
    "above": "runs into the next kick",
    "moves": "tempo",
@@ -51,7 +51,7 @@
    "range": "-2 to +2 semitones, plus octaves",
    "below": "static, which may be right",
    "above": "the root is lost",
-   "moves": "scale of the track. With only ONE changed note in a beat +2, +3 and +7 are taught too",
+   "moves": "scale of the track. With only ONE changed note in a beat +2, +3 and +7 work too",
    "basis": "several"
   },
   {
@@ -66,7 +66,7 @@
   {
    "name": "Bars before a variation",
    "sweet": "4 bars",
-   "range": "2 to 8 bars (estimate)",
+   "range": "2 to 8 bars",
    "below": "restless",
    "above": "loops audibly",
    "moves": "",
@@ -183,7 +183,7 @@
   },
   {
    "name": "Offbeat to roll without a fade",
-   "change": "Copy the offbeat pattern and fill the gaps with the notes of the roll. Their strength climbs over 4 to 8 bars, by our estimate, from nearly nothing to full. No audio fade and no second track."
+   "change": "Copy the offbeat pattern and fill the gaps with the notes of the roll. Their strength climbs over 4 to 8 bars (estimate), from nearly nothing to full. No audio fade and no second track."
   },
   {
    "name": "Kick and bass from one ring",

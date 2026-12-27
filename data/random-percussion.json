@@ -1,0 +1,192 @@
+{
+ "slug": "random-percussion",
+ "title": "Percussion by chance: kits and loops from random hits",
+ "section": "drums",
+ "summary": "Many unlike one-shots or slices made into one kit by a common envelope, then played by chance, printed and cut. The machine offers, the ear keeps.",
+ "choose": "For glitchy top loops, techno layers and fills nobody would program. For a groove with a plan take percussion-loops and drum-programming, for one tuned hit synth-percussion, for a played break breakbeats. Kick, snare and hats that carry the beat stay regular.",
+ "why": "Unrelated samples differ mostly in their tails. Cut to the first 30 to 90 ms only the fronts are left, and equal length makes them a family. Chance gives details no hand would write, and repeating one good bar turns them into a pattern that can be learned.",
+ "steps": [
+  "Load 8 to 16 short one-shots with hard fronts, or a drum loop cut at every hit, one per key.",
+  "Give ALL of them the same envelope: attack 0, sustain 0, decay 30 to 90 ms, fade-out of 5 to 10 ms.",
+  "Bring them to equal level within 3 dB, high-pass the kit at 250 Hz.",
+  "Play sixteenths. A held random value picks the sample, a second one the pitch, 2 to 5 semitones, a third the pan, 20 to 40 %.",
+  "Open only 40 to 60 % of the steps by chance, and give 10 to 20 % of the hits a retrigger at 1/32 or 1/64.",
+  "Clipper of 2 to 4 dB, then one short echo or room for all.",
+  "Record 3 to 5 minutes of the output alone. Loop the best 1 or 2 bars.",
+  "Lay it 6 to 10 dB under the regular drums and duck it in quarters by 2 to 4 dB."
+ ],
+ "settings": [
+  {
+   "name": "Common decay",
+   "sweet": "30 to 90 ms",
+   "range": "10 to 200 ms",
+   "below": "clicks",
+   "above": "the samples keep their own character and fall apart as a kit",
+   "moves": "shorter at high tempo and with retriggers",
+   "basis": "estimate"
+  },
+  {
+   "name": "Samples in the kit",
+   "sweet": "8 to 16",
+   "range": "4 to 88",
+   "below": "heard as a loop at once",
+   "above": "no family",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Steps that sound",
+   "sweet": "40 to 60 %",
+   "range": "15 to 90 %",
+   "below": "no groove",
+   "above": "a carpet",
+   "moves": "less when the hats run in sixteenths",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random pitch of a slice",
+   "sweet": "2 to 5 semitones",
+   "range": "0 to 12 semitones",
+   "below": "same hit again",
+   "above": "toys",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hits with a retrigger",
+   "sweet": "10 to 20 %",
+   "range": "0 to 50 %",
+   "below": "plain",
+   "above": "a zip without a beat",
+   "moves": "needs very short samples",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of the pattern grid",
+   "sweet": "32 steps",
+   "range": "16 to 64 steps",
+   "below": "repeats too soon",
+   "above": "nothing to learn",
+   "moves": "layers of 11, 13 or 15 steps drift against it",
+   "basis": "once"
+  },
+  {
+   "name": "Printed for one good bar",
+   "sweet": "3 to 5 minutes",
+   "range": "1 to 15 minutes",
+   "below": "few choices",
+   "above": "tired ears",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The loop has one or two details you wait for after three rounds.",
+  "Every hit seems to come from the same box.",
+  "The kick and the snare are as clear as without it."
+ ],
+ "faults": [
+  {
+   "hear": "A pile of samples",
+   "cause": "tails of different length",
+   "fix": "One short envelope for all, then one compressor or clipper"
+  },
+  {
+   "hear": "Never becomes a groove",
+   "cause": "chance runs on for ever",
+   "fix": "Print, choose one bar, repeat it"
+  },
+  {
+   "hear": "Out of key",
+   "cause": "hits with a clear pitch",
+   "fix": "Noisy sources only, or a tuned resonator on the root at 20 to 40 % wet"
+  },
+  {
+   "hear": "Retriggers are only wash",
+   "cause": "full hats and long hits",
+   "fix": "Cut every sample to its front"
+  },
+  {
+   "hear": "False or missing hits when parts are fired by a detector",
+   "cause": "trigger on level",
+   "fix": "Detect attacks and not level, a gate in front"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sliced glitch pattern",
+   "change": "A row of random blips, one per beat, printed. A stutter looper whose speed follows a drawn, randomised curve runs over it, eight versions, another one in each bar. Print again, cut at every beat, spread the slices over keys. Then write a repeated rhythm, mute some notes, move others up or down: that swaps the slice, not the pitch. A resonator puts it in key."
+  },
+  {
+   "name": "Four groups of samples",
+   "change": "About 16 mixed one-shots, acoustic and digital, in four groups, by chance. Each group has its own place left or right, 20 to 60 %, for example one left and three right or two and two, and its own high-pass: 150, 300, 600 and 1200 Hz. Each group gets one colour: saturation, distortion, compression or a frequency shift. Hardly any echo or reverb inside. One compressor over the sum, 2 to 4 dB, attack 10 to 30 ms. Hits go into the gaps of kick, hat and snare. Then find the steps where nothing plays at all and fill them with ONE quiet sample, attack softened to 5 to 15 ms, 12 to 18 dB down. Follow a hit always with one from another group, so the sound jumps like a player with many drums. Estimate: all numbers."
+  },
+  {
+   "name": "A whole library on the keys",
+   "change": "Load up to 88 random one-shots, one for each key, of which 5 to 6 octaves are useful. All of them get the SAME envelope: attack 0, sustain 0, decay 30 to 90 ms, so only the front of each is left. That one envelope makes unrelated samples a kit. Play them by an arpeggiator in random order over many held keys, or by a random row of up to 64 steps with swing and a part of the steps taken out. For a version in key send the result as the voice into a vocoder with a tuned synth side. Estimate: the ms."
+  },
+  {
+   "name": "Eight random hits, one family",
+   "change": "Eight half-random percussion samples. Give each a chain that suits it, distortion, a random multi-effect or a very short echo, and print. Cut each very short, 30 to 120 ms, and pitch it until the source is no longer recognised. A band-pass per hit, each in a range of its own, a high-pass for claps and snares. No low-pass, since then nothing would be left. Each hit has another place, answers on opposite sides. On the group: lows cut, light compression, a volume duck in quarters, slight rate reduction with the highs lifted behind it, a very quiet filtered ping-pong echo with little feedback. Own window and own place: eight sounds, no mud. Estimate: the ms."
+  },
+  {
+   "name": "Stuttering loop from one shot",
+   "change": "Any one-shot in a sampler: a kick, a click, even a choir. Endless loop over a small part, loop end just past the point where a repeat would be heard, so plain hits play normally. A random value per note, one way only, shortens the loop: some hits become rolls, some short tones. Decay 60 to 200 ms, curved, opened and closed by a drawn one-bar shape that runs with the bar and does not restart on each note. Strength to sustain: weak notes are dry ticks, strong ones ring. 16 steps on one note, most strengths low, a few raised, some muted. A band-pass on a parallel lane, mixed below the dry sound. If all turns tonal, take a longer sample. Swap the sample and you have a related loop. Estimate: times."
+  },
+  {
+   "name": "Ticks with retriggers",
+   "change": "A set of one-shots with a strong high front, mostly hats. Cut the end of EVERY sample until only the front is left, with a short fade-out: a retriggered tick is a buzz or a zip, a retriggered full hat is wash. 32 steps in place of 16, each layer with its own length, so the layers drift. Random steps, retriggers, pitch, level, pan and density, with a lowest and a highest number of filled steps set before you roll. Kick and snare stay regular."
+  },
+  {
+   "name": "Ear candy without a key",
+   "change": "A chosen set of short, noisy sounds with hard fronts and no pitch, in a pattern that renews itself all the time. Clipper, multi-effect, clipper. It fits every key. The choice of sounds is the work, the order is left to chance."
+  },
+  {
+   "name": "Slices in random order",
+   "change": "A drum loop, normalised and cut at every hit, one slice per key. Sixteenths with random pitch over four octaves: the order is chance. A held random value at 1/16 on the pitch of the slices, 2 to 5 semitones (estimate). Low cut just above 250 Hz, a dark echo with some noise and wobble. Print a while, keep the best bars as fills."
+  },
+  {
+   "name": "Slices on rings",
+   "change": "A drum loop cut into slices, one per key. Several layers of 16 steps, each with another slice and its hits spread evenly, one of them shifted by 5 steps. Then give the layers odd lengths, 11, 13 or 15 (estimate). Accents apart: of 3 hits one is accented, with a base and an accent strength."
+  },
+  {
+   "name": "Loop rebuilt from its attacks",
+   "change": "Detect each attack of a drum loop and fire new parts from it. A trimmed, filtered click in place of the old front or on top of it. A sine at the root as an 808-type tail with a length of its own. A burst of noise as a clap. Around them a transient shaper, multiband compression up and down, reverb, a clipper. One order that worked: click, sub, clipper, then clap and reverb, at the end compression, low cut, a softer top and a mix with the dry loop. A transient shaper in front of the sub changes how it reacts."
+  },
+  {
+   "name": "Top loop without samples",
+   "change": "Hats and snares from a synth voice each, its level opened by a drawn pattern LFO. One control moves the PHASE of several of these patterns in steps of a sixteenth: the hits land in other places and the loop is a new one, or a fill. Back to 0 for the plain groove."
+  }
+ ],
+ "notes": [
+  "Working with a random kit: make 4 bars, print, roll again, print again, and choose at the end. Lock the keys that are good and roll only the others, or change one hit for another of its own kind, clap for clap. The groove then varies and is not lost.",
+  "Sort samples by effect: send all hits through one chain, keep those that gain, and move the others to the next track with another chain. Print and hide the sources.",
+  "Copy a hit and move its start point: with a tight envelope each copy is a new sound of the same family, good for fills. A long envelope gives the trick away.",
+  "Detecting attacks keeps up with fast repeats, where a trigger on level misses some. A gate in front stops false hits. If the bass changes its note the fired sub has to follow.",
+  "In a loop played by a synth step the pitch with a stepped LFO in time with the track. The speed follows the pitch, and the glitches lock to the beat. Good for the bars before a change.",
+  "To play a loop at its own tempo on every key switch key tracking off and fix the pitch at the note where it runs at original speed: 440 Hz if that note is A4. Two loops behind a random switch give changing drums.",
+  "Save the routing of four groups as an empty rack and swap the samples."
+ ],
+ "related": [
+  "percussion-loops",
+  "synth-percussion",
+  "sliced-fills",
+  "probability-and-sequencers",
+  "breakbeats",
+  "sequencer-logic",
+  "hi-hats-and-noise",
+  "resonators-as-effects",
+  "drum-rolls-and-fills"
+ ],
+ "terms": [
+  "glitch drums",
+  "random kit",
+  "glitch percussion",
+  "top loop generator",
+  "retrigger",
+  "one-shot kit",
+  "sample roulette",
+  "glitch loop",
+  "chance drums"
+ ]
+}

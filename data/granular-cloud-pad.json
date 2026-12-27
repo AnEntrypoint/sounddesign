@@ -18,7 +18,7 @@
  "settings": [
   {
    "name": "Grain length, tonal",
-   "sweet": "120 to 400 ms",
+   "sweet": "100 to 400 ms",
    "range": "40 to 1500 ms",
    "below": "buzz or loss of pitch",
    "above": "single notes of the source are heard",
@@ -27,8 +27,8 @@
   },
   {
    "name": "Grain length, textural",
-   "sweet": "15 to 60 ms",
-   "range": "4 to 120 ms",
+   "sweet": "10 to 60 ms",
+   "range": "3 to 120 ms",
    "below": "clicks",
    "above": "becomes a second tonal layer",
    "basis": "estimate",
@@ -41,7 +41,7 @@
    "below": "flutter",
    "above": "a blur without detail",
    "basis": "once",
-   "moves": "1 to 10 is taught, rarely more; the start at 5 for a smooth pad is ours. Grains of under 60 ms want more"
+   "moves": "rarely more than 10. Grains of under 60 ms want more"
   },
   {
    "name": "Start point spread",
@@ -68,7 +68,7 @@
    "below": "fine, a little plainer",
    "above": "attacks lose all direction",
    "basis": "once",
-   "moves": "the first is taught, the second is our estimate"
+   "moves": "the calm value is an estimate"
   },
   {
    "name": "Attack",
@@ -147,12 +147,12 @@
    "change": "Granular for the texture, the same file as a single-cycle loop for chords, and granular into a long convolution reverb: three pads from one file."
   },
   {
-   "name": "Pad from one piano or flute note",
-   "change": "One clean note, tuned, looped forward over a chosen part. 5 to 10 grains, long, with a smooth or triangular window, loop edges cross-faded. Start point random over most of the file, pan, length and level random too, direction by chance. Random pitch only a few cents. Play it one or two octaves lower than recorded: deep, but without the slowed-down sound of a plain sampler. A little impulse reverb."
+   "name": "Pad or drone from a piano or flute",
+   "change": "One clean note, tuned, looped forward over a chosen part. 5 to 10 grains, long, with a smooth or triangular window, loop edges cross-faded. Start point random over most of the file, pan, length and level random too, direction by chance. Random pitch only a few cents. Play it one or two octaves lower than recorded: deep, but without the slowed-down sound of a plain sampler. A little impulse reverb. The bare version: a recorded flute phrase, only one grain at a time per voice, 200 to 600 ms long, place set by hand, a little random offset, length and pan. Played far below what a flute can reach it is a drone that keeps the flutter of the breath, with one voice and legato it is a line. "
   },
   {
    "name": "Frozen piano",
-   "change": "Your own soft piano loop, the read point stopped in its first seconds. Clearly more than one grain at a time, long grains, a little wander so that each reads another place, window centred. Attack 0.5 to 2 s and release 2 to 5 s. Velocity or chance moves the place per note: soft is early, hard is late. The times are our estimate."
+   "change": "Your own soft piano loop, the read point stopped in its first seconds. Clearly more than one grain at a time, long grains, a little wander so that each reads another place, window centred. Attack 0.5 to 2 s and release 2 to 5 s. Velocity or chance moves the place per note: soft is early, hard is late. Estimate: the times."
   },
   {
    "name": "Pad from your own printed bed",
@@ -164,15 +164,15 @@
   },
   {
    "name": "Cloud from a wavetable oscillator",
-   "change": "One piano note at C2 loaded as a wavetable, frame length from its pitch, plain crossfade between frames. Stop the ramp that would play it and let a slow random value move the position. 5 to 9 voices by our estimate, detune near 0, but the spread of the table position up: each voice reads another moment of the note, like grains side by side, in tune and without chorus beating. A quick LFO over a small part of the position gives chopped, glitching pieces."
+   "change": "One piano note at C2 loaded as a wavetable, frame length from its pitch, plain crossfade between frames. Stop the ramp that would play it and let a slow random value move the position. 5 to 9 voices (estimate), detune near 0, but the spread of the table position up: each voice reads another moment of the note, like grains side by side, in tune and without chorus beating. A quick LFO over a small part of the position gives chopped, glitching pieces."
   },
   {
    "name": "Chords as a scan line",
-   "change": "Print a loop of 4 to 8 chords with strings, for example in harmonic major. Load it into a granular player and hold the position by hand. Pieces of 150 to 400 ms, a little random start of 20 to 80 ms, random direction and random pan for each piece. Attack 300 ms to 1 s, release 1 to 3 s, reverb. The position control picks another chord while you hold one key: the harmony moves with one knob. Stop inside a chord and not on a change. The numbers are our estimate."
+   "change": "Print a loop of 4 to 8 chords with strings, for example in harmonic major. Load it into a granular player and hold the position by hand. Pieces of 150 to 400 ms, a little random start of 20 to 80 ms, random direction and random pan for each piece. Attack 300 ms to 1 s, release 1 to 3 s, reverb. The position control picks another chord while you hold one key: the harmony moves with one knob. Stop inside a chord and not on a change. Estimate: all numbers."
   },
   {
    "name": "Arpeggio into atmosphere",
-   "change": "A plain arpeggio or lead, dry. First a granular block with an extra layer one octave up and a gentle low-pass at 4 to 8 kHz, then a very large reverb of 8 s and more, one overall mix. Turn a filter IN FRONT of all this by hand: the notes swell and sink inside the room like a crescendo, and the tail never cuts off hard. The numbers are our estimate."
+   "change": "A plain arpeggio or lead, dry. First a granular block with an extra layer one octave up and a gentle low-pass at 4 to 8 kHz, then a very large reverb of 8 s and more, one overall mix. Turn a filter IN FRONT of all this by hand: the notes swell and sink inside the room like a crescendo, and the tail never cuts off hard. Estimate: all numbers."
   }
  ],
  "notes": [

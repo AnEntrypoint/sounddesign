@@ -12,7 +12,7 @@
   "Move this control with a drawn pattern of one bar in blocks of 1/16 to 1/4.",
   "Add a stepped random at 1/8 or 1/4 on the same control and a crossfade between pattern and chance.",
   "Let the low end pass beside the chain, below about 150 Hz.",
-  "Put a limiter behind it.",
+  "Put a limiter behind it, ceiling at the peak of the dry loop.",
   "Set everything fully wet first, then turn the overall mix down, or open it only for a bar.",
   "Record several passes, cut the good moments, switch the chain off."
  ],
@@ -68,7 +68,7 @@
    "range": "1/32 to 1/4",
    "below": "a pitched buzz below 1/32",
    "above": "a plain echo of the bar",
-   "moves": "1/4 down to 1/32 was shown",
+   "moves": "1/4 down to 1/32 in one sweep of the control",
    "basis": "estimate"
   },
   {
@@ -142,7 +142,7 @@
   },
   {
    "name": "Chance of a treatment per note",
-   "change": "For a line in place of a loop. One random value per note opens a repeater on part of the notes, a second zone of it opens an echo on others, another random sets the echo time. Most notes stay dry. The taught example treated about 80 % of the notes, which is a solo effect. 15 to 30 % suits a line in the mix, by our estimate."
+   "change": "For a line in place of a loop. One random value per note opens a repeater on part of the notes, a second zone of it opens an echo on others, another random sets the echo time. Most notes stay dry. Treating about 80 % of the notes is a solo effect. 15 to 30 % suits a line in the mix (estimate)."
   },
   {
    "name": "Repeat on one band",
@@ -167,6 +167,10 @@
   {
    "name": "Three chains on one phrase, then slices",
    "change": "Three chains, for example driven filter, glitch, echo with reverb, behind one switch. Draw which one is open piece by piece over a loop of 1 to 2 bars. Try several orders live, print the best. Then cut the print: bent repeats, or slices of 1/8 on keys as a new instrument."
+  },
+  {
+   "name": "Stutters under one filter",
+   "change": "Print the source first. Loop or stutter effects on 8 to 10 slots of a step sequencer for effects, each with another repeat time, order by chance. Over ALL steps one double filter with a drawn, slower cutoff curve of 1 to 4 bars. The stutters change quickly and the filter holds them together. Estimate: curve length."
   }
  ],
  "notes": [
@@ -184,7 +188,8 @@
   "As long as effects only play along nothing is lost, so try orders first. When one works print it, switch the source off and go on in the audio.",
   "One sound with a new effect every bar or half bar is the answering line known from psychedelic music. Eight effects in a selector do it on one channel, without eight copies.",
   "In a row of glitch effects only time and pitch must take the whole signal. Give filter, drive and crusher one band each, 300 Hz and up for example: the loop keeps its low end and is still mangled.",
-  "One effect of each family is enough, chosen by the job: a step-sequenced multi-effect for glitches and breaks, a grain or spectral one for ambient textures, a resonant filter that behaves like an object when the filter itself shall ring, a plain filter with many shapes for the rest, a cloudy reverb to set once and leave."
+  "One effect of each family is enough, chosen by the job: a step-sequenced multi-effect for glitches and breaks, a grain or spectral one for ambient textures, a resonant filter that behaves like an object when the filter itself shall ring, a plain filter with many shapes for the rest, a cloudy reverb to set once and leave.",
+  "Take a rack of blocks when you know the chain you want, and a step-sequenced effect with ready patterns when you want to wreck a sound and be surprised."
  ],
  "related": [
   "sliced-fills",

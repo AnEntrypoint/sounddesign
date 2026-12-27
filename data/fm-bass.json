@@ -7,7 +7,7 @@
  "why": "The modulator adds side tones above and below the carrier. With a whole-number ratio they all fall on harmonics of the note. A short burst of modulation is bright for a moment and then leaves a clean sine: a hit with solid weight under it.",
  "steps": [
   "Carrier: sine on the root. Modulator: sine at ratio 1 or 2, its own output silent. Both restart on each note.",
-  "Modulation envelope: attack 0, decay 30 to 80 ms, sustain 0 to 10 %, steep curve. Depth until the start sounds like wood.",
+  "Modulation envelope: attack 0, decay 30 to 80 ms, sustain 0 to 10 %, steep curve. Depth index 2 to 4 at the peak, until the start sounds like wood.",
   "Level envelope: attack 0, decay 150 to 300 ms, sustain 0 for a donk, 60 % for a held bass.",
   "Pitch envelope: a tiny blip up at the start, 1 to 3 semitones, 10 to 20 ms.",
   "Let velocity open the modulation depth and the pitch blip.",
@@ -134,23 +134,23 @@
   },
   {
    "name": "Sliding dirty mids",
-   "change": "Sine with 2 to 4 voices, FM depth moved slowly, one voice, 80 to 200 ms glide, heavy drive, top slightly cut. A clean sine sub passes the effects. For breakbeat and slower styles. The numbers are our estimate."
+   "change": "Sine with 2 to 4 voices, FM depth moved slowly, one voice, 80 to 200 ms glide, heavy drive, top slightly cut. A clean sine sub passes the effects. For breakbeat and slower styles. Estimate: all numbers."
   },
   {
    "name": "Metal donk",
-   "change": "An additive wave into an FM stage whose modulator stands one step higher in ratio than for a round tone, 2 or 3 by our estimate. Then a decay per partial, short at the top. Order counts: FM first and decay behind it keeps the metal to the end of a clean pluck, and that is the donk. Decay first makes the FM die with the note, a dull tail."
+   "change": "An additive wave into an FM stage whose modulator stands one step higher in ratio than for a round tone, 2 or 3 (estimate). Then a decay per partial, short at the top. Order counts: FM first and decay behind it keeps the metal to the end of a clean pluck, and that is the donk. Decay first makes the FM die with the note, a dull tail."
   },
   {
    "name": "Ugly modulator",
-   "change": "A sine as carrier. The modulator is a hand-drawn, irregular wave: two or three such drawings with a morph between them. Ratio in octaves, the modulator one octave up to begin with. Phases of the partials reset. The number of partials serves as a low-pass, fewer for a darker bass, 16 to 40 by our estimate. Soft clip in the oscillator, then a chorus with speed and depth near zero for a little tail, then a waveshaper and a filter that moves. The rougher the drawing, the more texture: the quickest way to a growl."
+   "change": "A sine as carrier. The modulator is a hand-drawn, irregular wave: two or three such drawings with a morph between them. Ratio in octaves, the modulator one octave up to begin with. Phases of the partials reset. The number of partials serves as a low-pass, fewer for a darker bass, 16 to 40 (estimate). Soft clip in the oscillator, then a chorus with speed and depth near zero for a little tail, then a waveshaper and a filter that moves. The rougher the drawing, the more texture: the quickest way to a growl."
   },
   {
    "name": "Squelch from falling ratios",
-   "change": "Play an FM lead two octaves lower and raise the ratio of every operator to 4 or 8 to make up for it. Now the ratios have room to travel down. Sweep them through whole and broken values by an envelope or by hand: the squelch is in the way between the whole numbers. 100 to 500 ms per sweep is our estimate."
+   "change": "Play an FM lead two octaves lower and raise the ratio of every operator to 4 or 8 to make up for it. Now the ratios have room to travel down. Sweep them through whole and broken values by an envelope or by hand: the squelch is in the way between the whole numbers. Estimate: 100 to 500 ms per sweep."
   },
   {
    "name": "Hit that melts into a saw",
-   "change": "One pitch, two layers. Layer one: a sine with phase modulation or folding, opened by a snappy envelope of 40 to 120 ms. Layer two: a saw through a low-pass, and the SAME envelope turned over moves its cutoff. While the hit falls the saw opens. It is heard as one sound that changes. Ducked by the kick. The ms are our estimate."
+   "change": "One pitch, two layers. Layer one: a sine with phase modulation or folding, opened by a snappy envelope of 40 to 120 ms. Layer two: a saw through a low-pass, and the SAME envelope turned over moves its cutoff. While the hit falls the saw opens. It is heard as one sound that changes. Ducked by the kick. Estimate: the ms."
   },
   {
    "name": "Clean floor and wild voice from one oscillator",
@@ -158,7 +158,7 @@
   },
   {
    "name": "One note in five steps, techno",
-   "change": "One oscillator with a tone control of the FM or folding kind, one note, no filter. A short pulse envelope, decay 60 to 200 ms, its length moved by a random value and by the steps. A row of FIVE steps on the tone against the straight kick, one step muted. A bit of reverb, ducking. A single note becomes a rolling offbeat groove, at 4 or 3 steps it is ordinary. With grit: a second oscillator modulates the first, its depth moved by a looping rise and fall envelope as a slow wave. Print the hits and the bass notes apart by muting steps, then treat each alone. The ms are our estimate."
+   "change": "One oscillator with a tone control of the FM or folding kind, one note, no filter. A short pulse envelope, decay 60 to 200 ms, its length moved by a random value and by the steps. A row of FIVE steps on the tone against the straight kick, one step muted. A bit of reverb, ducking. A single note becomes a rolling offbeat groove, at 4 or 3 steps it is ordinary. With grit: a second oscillator modulates the first, its depth moved by a looping rise and fall envelope as a slow wave. Print the hits and the bass notes apart by muting steps, then treat each alone. Estimate: the ms."
   }
  ],
  "notes": [

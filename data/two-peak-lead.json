@@ -1,0 +1,133 @@
+{
+ "slug": "two-peak-lead",
+ "title": "Lead with two wandering peaks",
+ "section": "leads",
+ "summary": "One saw through two resonant filters whose peaks move apart, cross and meet. Between a voice and an acid line, and no known vowel.",
+ "choose": "For flowing psychedelic leads and long call and answer phrases. For the classic line with one peak take acid-lead, for clear vowels formants-and-vowels, for a new fixed colour on each note robotic-lead.",
+ "why": "The ear reads two strong peaks as a mouth. In speech they move in known pairs. Two independent slow movements give pairs no mouth makes, so it seems to speak a foreign language.",
+ "steps": [
+  "One saw, one voice, legato, 40 to 100 ms glide, notes between 80 and 250 Hz.",
+  "Two filters of 12 dB side by side or in a row: a high-pass and a band-pass, both with 60 to 80 % resonance.",
+  "Rest places: 400 Hz for the high-pass, 1.2 kHz for the band-pass (estimate).",
+  "Each cutoff gets its OWN slow smooth chaos, 0.1 to 0.5 Hz, 1 to 2 octaves deep (estimate). Never one source for both.",
+  "Level: attack 2 ms, sustain full, release 50 ms.",
+  "Diode-type distortion behind both, 12 to 20 dB, output down by as much.",
+  "Low cut at 250 Hz, a dip of 2 to 3 dB at 3 kHz.",
+  "Outside the synth: widener at 115 %, ping-pong at dotted 1/8 with 45 to 60 % feedback, lows and highs cut, then a reverb of 2 to 3 s at 15 % (estimates).",
+  "Play a phrase of 3 to 6 notes, let it echo for one to three bars, then answer with a slightly changed one."
+ ],
+ "settings": [
+  {
+   "name": "Resonance of both",
+   "sweet": "60 to 80 %",
+   "range": "45 to 95 %",
+   "below": "no vowel",
+   "above": "two whistles",
+   "moves": "drive adds to it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speed of the two movements",
+   "sweet": "0.1 to 0.5 Hz, unequal",
+   "range": "0.03 to 3 Hz",
+   "below": "static",
+   "above": "chatter",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Travel of each peak",
+   "sweet": "1 to 2 octaves",
+   "range": "0.5 to 4 octaves",
+   "below": "one vowel",
+   "above": "peaks lose each other",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random steps on two peaks",
+   "sweet": "1/16 on one, 1/8 or dotted 1/8 on the other",
+   "range": "1/32 to 1/4",
+   "below": "flutter",
+   "above": "too slow for a rhythm",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Drive behind them",
+   "sweet": "12 to 20 dB",
+   "range": "3 to 30 dB",
+   "below": "polite",
+   "above": "the peaks are flattened",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share of the time that notes sound",
+   "sweet": "30 to 50 %",
+   "range": "15 to 80 %",
+   "below": "lost",
+   "above": "echoes have no room",
+   "moves": "its echoes are part of the line",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The peaks cross now and then and it sounds like a syllable.",
+  "Holding one note is enough for a bar.",
+  "Echo and dry line never cover each other."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like one vowel",
+   "cause": "both peaks follow one source",
+   "fix": "Two sources with other rates"
+  },
+  {
+   "hear": "Peak hurts between 2 and 4 kHz",
+   "cause": "resonance and drive add up",
+   "fix": "10 to 15 % less resonance, or limit the travel at 2 kHz"
+  },
+  {
+   "hear": "Clouded",
+   "cause": "sixteenths right through",
+   "fix": "Fewer notes, let the echo fill"
+  },
+  {
+   "hear": "Edits cut the tail",
+   "cause": "echo printed with the lead",
+   "fix": "Keep delay and reverb outside the synth"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Stepped vowels",
+   "change": "Same patch, both sources on synced sample and hold: one at 1/16, the other at 1/8, later dotted 1/8. Held notes become rhythm and the vowel order keeps shifting."
+  },
+  {
+   "name": "Main lead with a peak at each end",
+   "change": "One saw or pulse, two octaves down. Two resonant filters: a low-pass of 24 dB with about 30 % resonance and a high-pass of 24 dB with about 50 %. The peak of the high-pass is the second voice. Level: sustain 0, decay 300 to 600 ms. A second envelope on the low-pass, strong, about 70 % of the depth, decay about two thirds of the level decay, sustain about 10 %. Then record a long sweep of the low-pass by hand and correct it afterwards. Tube drive about half, mix about half, compression with the output raised for a loud, overdriven tone, an old-style ensemble chorus at 40 % mix, a small reverb at 15 %, low cut at 250 Hz. Outside: widener at 115 to 120 %, echo, a second reverb at about 20 %. Get the grit inside the sound before you mix. Estimate: the decay times in ms."
+  },
+  {
+   "name": "New vowel on each note",
+   "change": "One saw, one voice, legato, glide 40 to 100 ms. A hand-drawn, symmetric waveshaper FIRST, so the filter has many partials to cut. Then a filter whose curve morphs through drawn shapes: low-pass, band-pass, vowels. Two separate smoothed random sources: one on the shape, set to the middle so that it goes both ways, one on the cutoff. The notes repeat, the mouth never does. Behind it a limiter with driven input and lowered ceiling, echo and a little reverb. Estimate: the glide."
+  }
+ ],
+ "related": [
+  "acid-lead",
+  "formants-and-vowels",
+  "stacked-filters",
+  "robotic-lead",
+  "call-and-response",
+  "distortion-chains"
+ ],
+ "terms": [
+  "two peaks",
+  "talking lead",
+  "alien voice lead",
+  "vowel lead",
+  "psychedelic lead",
+  "dual filter lead",
+  "wandering filter"
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "slug": "printed-bass",
+ "title": "Bass from printed notes",
+ "section": "bass",
+ "summary": "The finished bass voice recorded note by note and played from a sampler. Every hit has the same start and tail, and the computer has nothing to work out.",
+ "choose": "When a bass uses phase smear, heavy drive or several bands and must be equal on every hit, or when two or three good basses shall serve many tracks. While the tone still changes keep the synth. How to print in general stands in resampling-and-freezing.",
+ "why": "A live voice restarts its phase, filters and envelopes on each note, and small differences there are heard as weak hits. A file starts the same way each time. The envelope of the sampler then shapes only length and level, so a long body and a clean end are possible together.",
+ "steps": [
+  "Finish the voice: phase in order, transient and band shaping done. Switch off ducking and any EQ tuned to one note, leave the overall EQ on, no heavy EQ before the print.",
+  "Write one note per beat in semitone steps over two octaves from A1 or D, with gaps so that tails end. Channel at unity, peaks at -6 to -1 dB.",
+  "Print. Print once more with the filter 20 to 30 % more open and a longer decay: the hard layer.",
+  "Effects delay the print a little. Slide the whole file once so that the first attack sits just behind the grid line, and only then cut on every beat.",
+  "Set each start on the zero crossing just before the first jump. Drop each slice on its own key, EVERY semitone its own file.",
+  "One voice, retrigger, no time stretch.",
+  "Two decays in the sampler: a slow one for the body, about one sixteenth, and a fast one of 10 to 20 ms for the end. Strength to level at zero.",
+  "Put ducking and the EQ for this kick back on the channel, check phase and timing again."
+ ],
+ "settings": [
+  {
+   "name": "Notes printed",
+   "sweet": "every semitone over 2 octaves",
+   "range": "3 to 36 notes",
+   "below": "stretched notes change length, speed and tone",
+   "above": "work for nothing",
+   "moves": "an octave up a sample lasts half as long and the punch is gone",
+   "basis": "several"
+  },
+  {
+   "name": "Layers by strength",
+   "sweet": "2: normal, and more open with a longer decay",
+   "range": "1 to 3",
+   "below": "no accents",
+   "above": "jumps",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Peak of the print",
+   "sweet": "-6 to -1 dB",
+   "range": "-12 to 0 dB",
+   "below": "noise with old plug-in drive",
+   "above": "clipped fronts",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "End decay in the sampler",
+   "sweet": "10 to 20 ms",
+   "range": "5 to 40 ms",
+   "below": "click",
+   "above": "lies under the next note",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of a printed note",
+   "sweet": "1/4 at the tempo of the track",
+   "range": "1/8 to 1 bar",
+   "below": "no body for longer notes",
+   "above": "large files",
+   "moves": "longer for sliding or held lines",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Ten hits on one note lie exactly on each other.",
+  "Neighbouring notes have the same length and tone.",
+  "The fit with the kick holds for the whole track."
+ ],
+ "faults": [
+  {
+   "hear": "Notes get shorter and thinner upward",
+   "cause": "one file stretched over several keys",
+   "fix": "One file per semitone"
+  },
+  {
+   "hear": "Hits come late",
+   "cause": "the print was not moved back",
+   "fix": "Slide the whole file before cutting"
+  },
+  {
+   "hear": "Click at each start",
+   "cause": "cut away from the crossing",
+   "fix": "Zero crossing just before the first jump, fade of 0.2 to 1 ms"
+  },
+  {
+   "hear": "Weak against the kick in the new track",
+   "cause": "EQ and duck of the old track are printed in",
+   "fix": "Print without them"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One cycle of a recorded bass",
+   "change": "A recorded bass note in a sampler that loops exactly one cycle, root set right, read place standing still. The key can then go up or down an octave and the punch keeps its speed. New movement: a drawn curve per note on filter or tone, and a second one, 1/16 long and exactly zero at its end, on the level. The sampler's own sustain is fully up, so that only the drawn curves shape the note."
+  },
+  {
+   "name": "Free-running oscillator",
+   "change": "A free-running oscillator starts each note at another phase. Record several single notes, choose the one with the best start, often a little after the beginning of the wave, cut it there and trigger only that one."
+  },
+  {
+   "name": "Kick on the same keyboard",
+   "change": "Bass in the low octaves and several kicks in the high ones: one line of notes plays both. Separate outputs for each."
+  }
+ ],
+ "notes": [
+  "Two or three such basses serve many tracks. Name them by key, tempo and character.",
+  "A bass note played as a sample changes its envelope with the pitch: an octave up lasts half as long, and the fine punch is gone. Play it from the synth, from one sample per key, or as one cycle with new envelopes."
+ ],
+ "related": [
+  "rolling-psytrance-bass",
+  "resampling-and-freezing",
+  "multisampling",
+  "bass-phase-and-click",
+  "kick-and-bass-fit",
+  "commit-to-audio",
+  "voices-and-summing"
+ ],
+ "terms": [
+  "sampled bass",
+  "resampled bass",
+  "bass sampler",
+  "print the bass",
+  "bass one shots",
+  "bounce bass",
+  "bass multisample"
+ ]
+}

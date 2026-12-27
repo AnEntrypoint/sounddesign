@@ -133,16 +133,12 @@
    "change": "With a loop in slices mute the first beats and keep, for example, just the last beat of the bar, or rearrange single hits. No stretching is needed when the slices follow the grid."
   },
   {
-   "name": "One-shot as lead and as texture",
-   "change": "One synth hit in a sampler, transposed to the key. Print it twice: ordinary playback for a lead, grain mode for a wild effect layer over it. See one-sample-many-sounds."
-  },
-  {
    "name": "Another style",
-   "change": "The method holds at any tempo. For house and techno two loops are enough, high-passed at 200 to 400 Hz over your own kick and bass. The Hz are our estimate."
+   "change": "The method holds at any tempo. For house and techno two loops are enough, high-passed at 200 to 400 Hz over your own kick and bass. Estimate: the Hz."
   }
  ],
  "notes": [
-  "Loose timing belongs to hip-hop, but the ear decides. In one case nearly all bass hits had to go to the grid and one early hit gave the feel.",
+  "Loose timing belongs to hip-hop, but the ear decides. Often nearly all bass hits go to the grid and one early hit gives the feel.",
   "Finding is quick once key and tempo stand. Before that every sound seems wrong.",
   "Found sounds save time and are building blocks, not results.",
   "Look at the licence of a sample before you release it."

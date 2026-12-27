@@ -13,7 +13,7 @@
   "Random B: the same at 0.1 to 0.5 Hz, added on top. This is the slow sweep.",
   "Restore width by letting the right side shift against the left.",
   "Hit accent: let the drum trigger a short envelope of 40 to 150 ms that pushes the shift upward by a small amount.",
-  "Put one short random delay before the shifter and one after it, each at about 50 % mix. The first leaves a metallic tail, the shifter then makes it flow.",
+  "Put one short random delay before the shifter and one after it, 5 to 25 ms, 30 to 60 % feedback, each at about 50 % mix. The first leaves a metallic tail, the shifter then makes it flow.",
   "Low cut the end, lift a high shelf by 2 to 4 dB.",
   "Put wobble, sweep, accent and shift on four controls and record several minutes by hand."
  ],
@@ -165,7 +165,7 @@
   },
   {
    "name": "Shifter that feeds itself",
-   "change": "A finished beat into a frequency shifter with feedback and, in the feedback path, another small effect. A drawn LFO and a follower on the hits move the shift. Low cut and high cut stand INSIDE the loop only. To keep the punch let the follower move the dry and wet balance too, one way, by about 29 %, its attack slowed to 15 to 40 ms by our estimate: the hits pass dry and the liquid part fills in behind them. Or put a compressor behind it that brings the fronts back."
+   "change": "A finished beat into a frequency shifter with feedback and, in the feedback path, another small effect. A drawn LFO and a follower on the hits move the shift. Low cut and high cut stand INSIDE the loop only. To keep the punch let the follower move the dry and wet balance too, one way, by about 29 %, its attack slowed to 15 to 40 ms (estimate): the hits pass dry and the liquid part fills in behind them. Or put a compressor behind it that brings the fronts back."
   }
  ],
  "notes": [

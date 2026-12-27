@@ -22,7 +22,7 @@
    "range": "2 to 12 kHz",
    "below": "sounds like a snare",
    "above": "only air, lost on small speakers",
-   "moves": "lower for old-school. For a rolling layer from closed hat samples a low cut at about 1 kHz or a little more is taught",
+   "moves": "lower for old-school. For a rolling layer from closed hat samples cut at about 1 kHz or a little more",
    "basis": "estimate"
   },
   {
@@ -99,7 +99,7 @@
   },
   {
    "name": "Lateness of every second sixteenth",
-   "sweet": "from about 10 ms upward in tiny steps",
+   "sweet": "10 to 20 ms, found in tiny steps",
    "range": "3 to 35 ms",
    "below": "straight",
    "above": "sounds late",
@@ -175,11 +175,11 @@
   },
   {
    "name": "One noise voice, length per step",
-   "change": "Modular or not: white noise, no filter needed, into a level stage with an EXPONENTIAL response, opened by an envelope with a gate per step. A second row of the sequencer sets the release of the envelope for each step: 20 to 60 ms is a closed hat, 150 to 300 ms an open one. Switch the response first and set the times after it, since the same time sounds shorter. The ms are our estimate."
+   "change": "Modular or not: white noise, no filter needed, into a level stage with an EXPONENTIAL response, opened by an envelope with a gate per step. A second row of the sequencer sets the release of the envelope for each step: 20 to 60 ms is a closed hat, 150 to 300 ms an open one. Switch the response first and set the times after it, since the same time sounds shorter. Estimate: the ms."
   },
   {
    "name": "Chance prints, loop repeats",
-   "change": "Six or so different closed hats on neighbouring keys. Hold all keys and let an arpeggiator in random order play one of them on each sixteenth. Weak samples stand out at once: swap them. High-pass, and a very light duck from the kick, 1 to 3 dB, only so that the level breathes. Print some bars, look for the best 1, 2 or 4 and loop these. Endless chance never becomes a groove. The rate and dB are our estimate."
+   "change": "Six or so different closed hats on neighbouring keys. Hold all keys and let an arpeggiator in random order play one of them on each sixteenth. Weak samples stand out at once: swap them. High-pass, and a very light duck from the kick, 1 to 3 dB, only so that the level breathes. Print some bars, look for the best 1, 2 or 4 and loop these. Endless chance never becomes a groove. Estimate: the rate and dB."
   },
   {
    "name": "Whole set from one cymbal",
@@ -195,7 +195,7 @@
   },
   {
    "name": "Noise ticks into a bending echo",
-   "change": "Sharp noise tilted to the highs, decay 10 to 40 ms by our estimate, no sustain, straight sixteenths. An echo whose TIME is moved: long times scatter the ticks, a few ms turn them into a tuned metal ring."
+   "change": "Sharp noise tilted to the highs, decay 10 to 40 ms (estimate), no sustain, straight sixteenths. An echo whose TIME is moved: long times scatter the ticks, a few ms turn them into a tuned metal ring."
   },
   {
    "name": "Rolling pair",
@@ -207,14 +207,14 @@
   "White noise on the offbeat, percussive envelope and nothing else is a complete techno hat.",
   "The kick may be exact on every hit. The hats may not.",
   "With constant sixteenths, move the length and not the level. That makes accents and lets the hats breathe.",
-  "Four lanes, one for each sixteenth of the beat, let every step have its own decay, effect and lateness.",
   "Good hat samples are short, clean and like white noise. Resonant, rattling or lo-fi ones cannot be repaired.",
   "The same gates on a tuned oscillator give a synth part with the same groove. Fade between noise and synth with one control.",
   "Mute the first hat of each bar when kick and bass land there together. The hit gets a bigger boom.",
-  "A short open hat with a ROUNDED fade, 60 to 150 ms by our estimate, sits better between fast bass notes than one that is cut off straight.",
+  "A short open hat with a ROUNDED fade, 60 to 150 ms (estimate), sits better between fast bass notes than one that is cut off straight.",
   "For very short hits a fade on the audio clip is cleaner and more exact than the envelope of a sampler.",
   "A groove from straight sixteenths, by accents on every third note and a weak hand: drum-programming.",
-  "In a full mix an open hat can lose everything below about 3.5 kHz with a steep cut. Taught once. A hat that has to carry body keeps more."
+  "In a full mix an open hat can lose everything below about 3.5 kHz with a steep cut. A hat that has to carry body keeps more.",
+  "A hat loop without groove: a small level movement in time, 1 to 4 dB (estimate), with another curve than the duck of the bass. It should vary the hats and not pump."
  ],
  "related": [
   "noise-as-a-source",

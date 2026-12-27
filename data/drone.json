@@ -8,9 +8,9 @@
  "steps": [
   "Fix the note on the root. If the source has no clear pitch, find its strongest low peak on a spectrum and tune that.",
   "Choose a source with inner life: slow FM of a pad wave, a bowed resonator, a stretched recording or a tube-like sample tuned down an octave.",
-  "Move one resonant peak slowly through the overtones: Q 4 to 10, 300 to 1500 Hz, 0.05 to 0.3 Hz.",
+  "Move one resonant peak slowly through the overtones: Q 4 to 10, 300 to 1500 Hz, 0.05 to 0.3 Hz. 12 to 18 dB of peak (estimate).",
   "Add a second copy, stretched or detuned differently, 3 to 8 cents away, starting elsewhere.",
-  "Keep everything below 120 Hz mono and simple, move only what is above.",
+  "Keep everything below 120 Hz mono and simple, move only what is above. Whole drone at -24 to -18 dB under the full mix.",
   "Place scrapes and single events on top at irregular distances of 5 to 20 s."
  ],
  "settings": [
@@ -53,7 +53,7 @@
   {
    "name": "Stretch of a recording",
    "sweet": "8 to 30 times",
-   "range": "3 to 100 times",
+   "range": "2 to 200 times",
    "below": "events are still rhythmic",
    "above": "grey",
    "basis": "estimate",
@@ -118,10 +118,6 @@
    "change": "Low bowed-string takes, gaps faded, effects printed, then two stretchers at different ratios and start points at once. Print again and play it low from a granular player."
   },
   {
-   "name": "Uneven wheel",
-   "change": "A crank wheel on two strings turned on purpose unevenly, so the friction grips and slips: a creaking folk drone."
-  },
-  {
    "name": "Pulsing drone",
    "change": "One mono voice, two to three octaves down, plucked by a filter envelope from an even step pattern. A held key keeps it pulsing under any chord."
   },
@@ -135,11 +131,11 @@
   },
   {
    "name": "Recording tuned by a resonator",
-   "change": "An untuned recording in a granular player, pieces of 80 to 300 ms. A comb or low-pass with very high Q, set by name to a note of the track, F3 is about 175 Hz. Then grains or a smear, then reverb. How much dry sound you mix in decides between horror and harmony. A very low saw works as a source too. Grain length is our estimate."
+   "change": "An untuned recording in a granular player, pieces of 80 to 300 ms. A comb or low-pass with very high Q, set by name to a note of the track, F3 is about 175 Hz. Then grains or a smear, then reverb. How much dry sound you mix in decides between horror and harmony. A very low saw works as a source too. Estimate: grain length."
   },
   {
    "name": "Two sides, one ring",
-   "change": "The same resonator with left and right tuned slightly apart, 3 to 15 cents: wide, with a slow beating like unison. Far apart it gives two notes, for example root and fifth. The cents are our estimate."
+   "change": "The same resonator with left and right tuned slightly apart, 3 to 15 cents: wide, with a slow beating like unison. Far apart it gives two notes, for example root and fifth. Estimate: the cents."
   },
   {
    "name": "Drone with its own rhythm",
@@ -147,7 +143,7 @@
   },
   {
    "name": "Dust through resonators",
-   "change": "A recording of random clicks sent through a bank of resonators, then used as grain source. Large grains of 200 to 500 ms give the drone, small ones pulses. Random start point, some grains reversed, random pan. Play it lower than recorded, high-pass at 80 to 150 Hz because pitching down piles up lows, and a natural room for size. With small grains the random start writes a sequence. The numbers are our estimate."
+   "change": "A recording of random clicks sent through a bank of resonators, then used as grain source. Large grains of 200 to 500 ms give the drone, small ones pulses. Random start point, some grains reversed, random pan. Play it lower than recorded, high-pass at 80 to 150 Hz because pitching down piles up lows, and a natural room for size. With small grains the random start writes a sequence. Estimate: all numbers."
   },
   {
    "name": "One tone without end",
@@ -167,11 +163,11 @@
   },
   {
    "name": "Intro floor that falls into the drop",
-   "change": "Two detuned saws or a dark FM tone on the root at C2, 65 Hz, low-pass at 200 to 500 Hz, held through the whole intro. It is the ONE part of the intro that owns the lows while kick and bass are silent. In the last half to one bar its pitch bends down by 5 to 12 semitones and it fades: the bottom is cleared for the drop. The note, the hold and the fall are taught, wave, filter and bend are our estimate."
+   "change": "Two detuned saws or a dark FM tone on the root at C2, 65 Hz, low-pass at 200 to 500 Hz, held through the whole intro. It is the ONE part of the intro that owns the lows while kick and bass are silent. In the last half to one bar its pitch bends down by 5 to 12 semitones and it fades: the bottom is cleared for the drop. Estimate: wave, filter and bend."
   },
   {
    "name": "Drone that follows the tune",
-   "change": "One voice with a moving tone, split in two. Way one: its own filter, then an echo: the melody. Way two: a low-pass closed far, 200 to 500 Hz by our estimate, then a very long reverb: a low drone. Hold a minor chord and let an arpeggiator pick its notes at random, a stepped row moves the tone. The drone always goes where the tune goes, and one sequence sounds like many layers. Move the chord a fourth up for a second part."
+   "change": "One voice with a moving tone, split in two. Way one: its own filter, then an echo: the melody. Way two: a low-pass closed far, 200 to 500 Hz (estimate), then a very long reverb: a low drone. Hold a minor chord and let an arpeggiator pick its notes at random, a stepped row moves the tone. The drone always goes where the tune goes, and one sequence sounds like many layers. Move the chord a fourth up for a second part."
   }
  ],
  "notes": [
@@ -189,7 +185,9 @@
   "wave-switching",
   "multi-tap-echo",
   "frozen-partial-textures",
-  "modal-and-microtonal-lines"
+  "modal-and-microtonal-lines",
+  "layered-pad",
+  "free-time-ambient"
  ],
  "terms": [
   "root note",

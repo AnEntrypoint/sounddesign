@@ -55,8 +55,8 @@
   },
   {
    "name": "Ring of the high partials",
-   "sweet": "a fifth to a half of the low ones",
-   "range": "a tenth to equal",
+   "sweet": "20 to 50 % of the low ones",
+   "range": "10 to 100 %",
    "below": "dull",
    "above": "glass or metal",
    "moves": "",
@@ -175,10 +175,6 @@
    "change": "Any loop or granular player strikes the bank. A plain sine beside it with longer release makes it cleaner."
   },
   {
-   "name": "Glossy strike",
-   "change": "A comb in parallel with a very short ring."
-  },
-  {
    "name": "Woody ping by one filter",
    "change": "An oscillator for the fundamental, one resonant filter tuned above it whose resonance is opened by an envelope, then a second odd resonator in series. See synth-percussion."
   },
@@ -188,7 +184,7 @@
   },
   {
    "name": "Marimba and bowl from one burst",
-   "change": "Noise with a level envelope of 5 to 20 ms, sustain 0. Behind it a bank with the partial map of a real instrument, and a blend between two maps, metal bowl and marimba. Note strength lengthens the ring and lowers the damping, so hard hits sing longer. Uneven strengths in the pattern. The burst is our estimate."
+   "change": "Noise with a level envelope of 5 to 20 ms, sustain 0. Behind it a bank with the partial map of a real instrument, and a blend between two maps, metal bowl and marimba. Note strength lengthens the ring and lowers the damping, so hard hits sing longer. Uneven strengths in the pattern. Estimate: the burst."
   },
   {
    "name": "Two drawn bodies",
@@ -200,11 +196,11 @@
   },
   {
    "name": "Bowed chord",
-   "change": "The same bank without the strike, fed by steady friction noise: attack 100 to 400 ms, body as long as the key, a longer release on the level. Velocity to density of partials and brightness, so each note of a chord differs. Low register for depth. Shimmer first, then echo and reverb. Strike and friction together give two colours in one note. The ms are our estimate."
+   "change": "The same bank without the strike, fed by steady friction noise: attack 100 to 400 ms, body as long as the key, a longer release on the level. Velocity to density of partials and brightness, so each note of a chord differs. Low register for depth. Shimmer first, then echo and reverb. Strike and friction together give two colours in one note. Estimate: the ms."
   },
   {
    "name": "Twanging ruler or electric piano bar",
-   "change": "Change the string or bank to a stiff metal bar, partials near 1, 2.76, 5.4. One strike, long ring of the lowest partial, the upper ones short. Add a small dip in pitch in the first 100 ms for a ruler on a table edge, or a plain sine at the note for an electric piano. Low and dry it is a horror prop. The numbers are our estimate."
+   "change": "Change the string or bank to a stiff metal bar, partials near 1, 2.76, 5.4. One strike, long ring of the lowest partial, the upper ones short. Add a small dip in pitch in the first 100 ms for a ruler on a table edge, or a plain sine at the note for an electric piano. Low and dry it is a horror prop. Estimate: all numbers."
   },
   {
    "name": "Struck and droned plate",
@@ -212,7 +208,7 @@
   },
   {
    "name": "Noise pluck with chance in the material",
-   "change": "White noise with a short pluck envelope, 5 to 40 ms by our estimate, into a bank of many narrow peaks set to the partials of a real material, bank fully wet. The note moves the lowest peak. Strength goes to the damping and to a blend from metal to wood. Now play uneven or random strengths: each hit is another object. A slow, smoothed row of steps on the choice of material does the same over a phrase."
+   "change": "White noise with a short pluck envelope, 5 to 40 ms (estimate), into a bank of many narrow peaks set to the partials of a real material, bank fully wet. The note moves the lowest peak. Strength goes to the damping and to a blend from metal to wood. Now play uneven or random strengths: each hit is another object. A slow, smoothed row of steps on the choice of material does the same over a phrase."
   },
   {
    "name": "Lead out of noise bursts",
@@ -231,7 +227,8 @@
   "Inharmonicity is a playing control. Sent from strength, harder notes get more metallic. Sent from the keyboard, the whole range drifts to wild bell pitches. Balance each tone control between strength and key.",
   "Mix striker and body separately. Striker alone is a dry click, body alone a reverberant texture. Most of the colour of real things lies in how several resonators are tuned, weighted and coupled, and little in the strike.",
   "A slow change between two materials we know, metal into wood, is stranger than a fully abstract sound. Nobody has heard it, and both ends are believed at once.",
-  "To thin such a sound take partials away at the top or the bottom and leave the cutoff alone, since it sets the pitch."
+  "To thin such a sound take partials away at the top or the bottom and leave the cutoff alone, since it sets the pitch.",
+  "A physical model is not natural by its name. Most are banks of tuned resonances, which can sound as digital as any table. Judge the sound and not the label."
  ],
  "related": [
   "bells-and-mallets",
@@ -241,7 +238,8 @@
   "band-pass-ringing",
   "synth-percussion",
   "resonators-as-effects",
-  "additive-synthesis"
+  "additive-synthesis",
+  "chord-resonator"
  ],
  "terms": [
   "modal synthesis",

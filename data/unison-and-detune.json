@@ -47,7 +47,7 @@
   {
    "name": "Outer detune, lead",
    "sweet": "10 to 20 cents",
-   "range": "4 to 45 cents",
+   "range": "3 to 45 cents",
    "below": "flat, phasey",
    "above": "out of tune",
    "moves": "less in low registers and before drive",
@@ -244,7 +244,7 @@
   "A chorus with frozen rate gives a similar static thickness with less loss of attack, see modulation-effects.",
   "Hyper-wide stacks are poor main leads in a dense track. They read as background.",
   "On a sine unison is no thickness but a rhythm: two sines a little apart swell and fade. Detune sets the speed, voices and spread the shape. See the sine stack in evolving-pad.",
-  "Little detune is close to one hard saw and pierces, much detune is broad and soft. Two layers with different detune do both jobs. The narrow one may be the louder, for a lead that cuts, or the quieter, as an edge on a wide stack. Both are taught.",
+  "Little detune is close to one hard saw and pierces, much detune is broad and soft. Two layers with different detune do both jobs. The narrow one may be the louder, for a lead that cuts, or the quieter, as an edge on a wide stack.",
   "Any value per voice can be fanned out: table position, warp, filter, FM depth. Detune 0 for a bass, 12 to 24 semitones for effects.",
   "A wide fan of FM depth, or detuned FM voices, is noise at once, so keep one voice for a fast FM melody. A narrow fan over three voices with a plain sine as modulator and next to no detune stays tonal and suits pads and held leads.",
   "For a weak attack that must stay wide lay a quiet click on the start of each note, 2 to 10 ms, in place of less detune. See kick-click-and-punch.",

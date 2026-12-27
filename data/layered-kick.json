@@ -1,0 +1,152 @@
+{
+ "slug": "layered-kick",
+ "title": "Kick from layers",
+ "section": "drums",
+ "summary": "Body, punch and click as separate sources, each with its own moment. More ways to shape than one sine, and more ways to go wrong.",
+ "choose": "When one sine with a click is too plain, or when the parts of several drums are good and none as a whole. Begin with kick-synthesis, which is quicker and easier to fit to a bass. For the click alone see kick-click-and-punch, for repairs kick-processing.",
+ "why": "Two low layers that sound at the same moment add up or cancel. If each layer owns a stretch of time, the click the first 10 ms, the punch the next 40, the body the rest, they never fight and each can be tuned and driven alone.",
+ "steps": [
+  "Body: a sine resting on the root, 43 to 55 Hz. Level attack 25 to 30 ms, decay 150 to 200 ms, sustain near 0, release 10 ms.",
+  "Punch: a sine one octave higher, attack 0, decay 30 to 60 ms, sustain 0.",
+  "One short pitch envelope with a bent curve and sustain 0 for both: 30 to 40 semitones on the body, 40 to 50 on the punch, decay 30 to 60 ms (estimate).",
+  "Click: the first 5 to 10 ms of a sampled kick or stick, pitch fixed, 6 to 12 dB under the body.",
+  "Listen to each once alone, then balance with levels and envelopes only.",
+  "Separate: high-pass the punch at 80 to 100 Hz and the click at 1 kHz, take the highs off the body above 300 Hz (Hz are estimates).",
+  "Slow compressor attack of 20 to 30 ms on the body, a fast one of 1 ms on the punch, 3 to 6 dB of distortion on the click. Then one volume curve over the sum: that is the outline of the kick.",
+  "Print one hit, cut the tail to the first bass note, check it on a scope beside a kick you trust."
+ ],
+ "settings": [
+  {
+   "name": "Attack of the body",
+   "sweet": "25 to 30 ms under a punch layer",
+   "range": "10 to 50 ms",
+   "below": "messy and clipping at the start",
+   "above": "soft in the middle",
+   "moves": "1 to 4 ms when only a click goes first",
+   "basis": "several"
+  },
+  {
+   "name": "Decay of the punch",
+   "sweet": "30 to 60 ms",
+   "range": "15 to 100 ms",
+   "below": "a second click",
+   "above": "lies over the body",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Depth of the pitch envelope",
+   "sweet": "30 to 40 semitones on the body, 40 to 50 on the punch",
+   "range": "24 to 72 semitones",
+   "below": "a tom",
+   "above": "a laser",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Level of the click",
+   "sweet": "6 to 12 dB under the body",
+   "range": "0 to 24 dB under",
+   "below": "not heard on small speakers",
+   "above": "uses the headroom",
+   "moves": "style: less for goa and dark",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hum layer beside a pure sweep, attack",
+   "sweet": "10 to 30 ms",
+   "range": "5 to 50 ms",
+   "below": "adds to the sweep",
+   "above": "a hole",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Offset between layers",
+   "sweet": "0 to 2 ms, turned until the front is round",
+   "range": "0 to 10 ms",
+   "below": "no harm at this end",
+   "above": "two hits",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "On the scope the layers read as one falling wave.",
+  "Muting a layer takes one quality away and not half of the level.",
+  "The peak of the sum is less than 2 dB above the body alone."
+ ],
+ "faults": [
+  {
+   "hear": "Soft in the middle",
+   "cause": "the body fades in too late",
+   "fix": "Body attack 5 ms shorter"
+  },
+  {
+   "hear": "Messy and clipping at the start",
+   "cause": "body and punch are loud together",
+   "fix": "Body attack longer, decay of the punch shorter"
+  },
+  {
+   "hear": "Hollow lows",
+   "cause": "two layers share the lows with opposite phase",
+   "fix": "High-pass all but one, or flip the polarity of one"
+  },
+  {
+   "hear": "Click and body are two sounds",
+   "cause": "a gap of more than 5 ms or a click with a pitch of its own",
+   "fix": "Slide it, let its fall end on the pitch of the body"
+  },
+  {
+   "hear": "Changes with every hit",
+   "cause": "free phases",
+   "fix": "Restart all oscillators, print one hit"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two-part kick",
+   "change": "A separate click that has nothing to do with the sine, a small gap in level, then a body with a wide sweep that starts scooped so that it does not fight the click."
+  },
+  {
+   "name": "Three recordings in a row",
+   "change": "Click from one drum, body from another, long tail from a third, joined in time. See kick-click-and-punch."
+  },
+  {
+   "name": "Sweep and hum",
+   "change": "Layer one is only the falling sweep: a large bend, a short curved level that dips quickly. Layer two is the same oscillator standing still on the root, for example A at 55 Hz, with an attack of 10 to 30 ms, so it rises while the sweep falls, then a decay of 100 to 250 ms. One trigger for both. Tune only the still layer to the track, set the sweep by ear. It is cleaner than transposing the whole kick. Estimate: the ms."
+  },
+  {
+   "name": "Two voices, tail drawn to a reference",
+   "change": "Voice one is only the click: a sine with a very fast bend, 3 to 10 ms. Voice two is punch and body. Shape both roughly, then tune them against each other while both sound. One drawn volume curve over the sum gives the tail the outline of a kick you trust. Compressor, where attack and release matter most, then a second gentle one for an even, bubble-like tail. EQ last, see kick-processing. Trim the end against the bass. Order: click, body, tuning, curve, compression, EQ, low lift, print, trim. Estimate: the ms."
+  },
+  {
+   "name": "One looped cycle in a sampler",
+   "change": "A sampler with a single period of a sine, looped, is a full kick synth. Level to 1/16. Pitch envelope on the same grid, resting on its note after about half of the kick, which is near 50 ms at 140 BPM. A scoop in the level half way. A low-pass with its own envelope closes just before the boomy part: a filter used as an EQ for one stretch of time. Tune the cycle to C, then transpose to the key."
+  }
+ ],
+ "notes": [
+  "A layer judged alone misleads: the click by itself sounds wrong. Build it by the look of the first cycle and judge when all layers play.",
+  "Two layers loud at the same moment add up or cancel in the lows. Adjust the decay of the first and the attack of the second together.",
+  "Change only the top layer, a sample or a synth click, and one low layer gives many kicks.",
+  "Two oscillators: the click cut loose from the keys and set once by ear in Hz, the body following the keys. Put the start phase of BOTH on one control to line the kick up with the bass."
+ ],
+ "related": [
+  "kick-synthesis",
+  "kick-click-and-punch",
+  "kick-processing",
+  "kick-tail-and-tuning",
+  "kick-and-bass-fit",
+  "compression-and-transients"
+ ],
+ "terms": [
+  "kick layers",
+  "layer a kick",
+  "punch layer",
+  "sub layer",
+  "three layer kick",
+  "click layer",
+  "body and punch",
+  "stack kicks"
+ ]
+}

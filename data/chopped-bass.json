@@ -32,7 +32,7 @@
    "range": "1/16 to 1 beat",
    "below": "a stutter, notes are lost",
    "above": "plain layers in turn",
-   "moves": "tempo. The ends are our estimate",
+   "moves": "tempo",
    "basis": "once"
   },
   {
@@ -50,7 +50,7 @@
    "range": "once a bar to once in 4 bars",
    "below": "no home, only fragments",
    "above": "it is the bass line and the chops are extras",
-   "moves": "the ends are our estimate",
+   "moves": "",
    "basis": "once"
   },
   {
@@ -162,7 +162,7 @@
  "notes": [
   "Slow the drums and not the notes: a line that was played at half tempo sits wider when it is brought back to speed.",
   "Once cut, everything fits on one or two audio tracks, which makes the mix easy.",
-  "The method is taught in one lesson. Rows marked estimate, the build of the anchor and the low cut with a separate sub are our own judgement."
+  "Estimate: the build of the anchor and the low cut with a separate sub."
  ],
  "related": [
   "growl-bass",

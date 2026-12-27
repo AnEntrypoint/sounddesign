@@ -127,6 +127,10 @@
   {
    "name": "One effect, three bands",
    "change": "Lows, mids and highs each into a copy of the same distortion with other settings, mildest in the lows. Any effect becomes a multiband effect. Fine on synths and drums, watch the turn on basses."
+  },
+  {
+   "name": "Smear from two resting multiband units",
+   "change": "One saw on low F, low-pass 24 dB, a very fast cutoff envelope of 30 to 60 ms that is the whole character, no drift. Behind it two three-band compressors that compress next to nothing. Only their splits work. Start at 100 Hz and 2.5 kHz in both, then move the corners of one against the other until the plain bass comes alive. Estimate: all numbers."
   }
  ],
  "notes": [

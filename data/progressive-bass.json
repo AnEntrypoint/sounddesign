@@ -9,11 +9,11 @@
   "Write the line first with any plain sound: offbeats, or a note on every other step with each second one much longer.",
   "One oscillator, one voice, start phase fixed at 0. A saw for grip. For warmth a square, not the ideal digital one but a softer, uneven one taken from an analog-type table.",
   "Low-pass of 12 dB, ladder type, resonance 0 to 5 %.",
-  "Saw: two envelopes on the cutoff, a narrow one of 15 to 40 ms for the pluck and a wide one of 150 to 400 ms for the body. Lowest cutoff just above the root, 99 Hz was used.",
+  "Saw: two envelopes on the cutoff, a narrow one of 15 to 40 ms over 1 octave for the pluck and a wide one of 150 to 400 ms over 2 octaves for the body (depths are estimates). Lowest cutoff just above the root, about 100 Hz.",
   "Square: one filter envelope with about 1 s of decay and a small amount, so it is long and wide. Level sustained.",
   "Legato on, glide 130 ms. Overlap only the notes that shall slide.",
   "Soft clip hard but only partly mixed: about 80 % drive, 40 % wet.",
-  "Duck from the kick in quarters. It must be on, also for the droning versions.",
+  "Duck from the kick in quarters. It must be on, also for the droning versions. 6 to 12 dB, back before the offbeat (estimate).",
   "EQ: a low cut near 20 Hz, perhaps one small dip."
  ],
  "settings": [
@@ -59,7 +59,7 @@
    "range": "60 to 200 ms",
    "below": "no slide heard",
    "above": "notes never reach their pitch",
-   "moves": "tempo and distance. The ends are our estimate",
+   "moves": "tempo and distance",
    "basis": "once"
   },
   {
@@ -86,7 +86,7 @@
    "range": "-40 to 0 %",
    "below": "high notes too dull",
    "above": "high notes bring extra highs",
-   "moves": "slightly negative is taught, the numbers are our estimate",
+   "moves": "Estimate: all numbers",
    "basis": "once"
   },
   {
@@ -175,7 +175,8 @@
   "glide-and-legato",
   "bass-filter-envelope",
   "sidechain-and-pumping",
-  "echo-melody-lead"
+  "echo-melody-lead",
+  "synthwave-bass"
  ],
  "terms": [
   "progressive bass",

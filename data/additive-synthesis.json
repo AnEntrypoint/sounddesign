@@ -125,7 +125,7 @@
  "variants": [
   {
    "name": "Squelchy pluck without a filter",
-   "change": "A drawn wave, and a second curve as a map: across is the partial, up is its decay time. Start with a fall from 600 ms to 40 ms and draw one or two humps in the middle. Partials under a hump ring on, and that is the squelch. No filter, no envelope, no movement needed. The ms are our estimate."
+   "change": "A drawn wave, and a second curve as a map: across is the partial, up is its decay time. Start with a fall from 600 ms to 40 ms and draw one or two humps in the middle. Partials under a hump ring on, and that is the squelch. No filter, no envelope, no movement needed. Estimate: the ms."
   },
   {
    "name": "Vowel from two frames",
@@ -137,11 +137,11 @@
   },
   {
    "name": "Ripples through the spectrum",
-   "change": "The same bank. One looping envelope or LFO for each partial, 0.1 to 1 Hz, its start shifted a little from partial to partial, depth drawn per band, a little random. The same movement also changes the distance in the room. Very long reverb behind. A pattern without notes. The rate is our estimate."
+   "change": "The same bank. One looping envelope or LFO for each partial, 0.1 to 1 Hz, its start shifted a little from partial to partial, depth drawn per band, a little random. The same movement also changes the distance in the room. Very long reverb behind. A pattern without notes. Estimate: the rate."
   },
   {
    "name": "Scraped metal bass",
-   "change": "A bowed or scraped piece of metal analysed with its right root. Use only the levels over time and leave the pitch data out: the harmonics then lie on the key. Add 5 to 15 % noise data for the mids. A waveshaper behind it, no filter. The outline of a wild sound on harmonics that are in tune. The percent is our estimate."
+   "change": "A bowed or scraped piece of metal analysed with its right root. Use only the levels over time and leave the pitch data out: the harmonics then lie on the key. Add 5 to 15 % noise data for the mids. A waveshaper behind it, no filter. The outline of a wild sound on harmonics that are in tune. Estimate: the percent."
   },
   {
    "name": "Scraped metal scenery",
@@ -149,7 +149,7 @@
   },
   {
    "name": "Pad out of moving partials",
-   "change": "16 partials, a silent modulator an octave below that follows the keys, a little FM. Up to four slow LFOs with different rates, 0.03 to 0.3 Hz by our estimate, each on the LEVEL of one partial: the tone never stands still and no filter moves. Under it two plain oscillators slightly apart, so that they beat. No unison on the partials themselves, it turns to mud. Pan each upper partial to another place and keep the lowest in the centre: wide, and still whole in mono. Echo and reverb."
+   "change": "16 partials, a silent modulator an octave below that follows the keys, a little FM. Up to four slow LFOs with different rates, 0.03 to 0.3 Hz (estimate), each on the LEVEL of one partial: the tone never stands still and no filter moves. Under it two plain oscillators slightly apart, so that they beat. No unison on the partials themselves, it turns to mud. Pan each upper partial to another place and keep the lowest in the centre: wide, and still whole in mono. Echo and reverb."
   }
  ],
  "notes": [
@@ -174,7 +174,8 @@
   "wavetables",
   "formants-and-vowels",
   "choir-and-vocal-pad",
-  "recreating-a-sound"
+  "recreating-a-sound",
+  "drawn-wavetables"
  ],
  "terms": [
   "partials",

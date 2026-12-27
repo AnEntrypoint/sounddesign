@@ -63,8 +63,8 @@
   },
   {
    "name": "Reduction, mix or master",
-   "sweet": "0.5 to 2 dB",
-   "range": "0 to 3 dB",
+   "sweet": "1 to 3 dB on the tips, 0.5 to 1.5 dB as glue",
+   "range": "0 to 6 dB",
    "below": "no effect",
    "above": "pumps with every kick",
    "moves": "less if the groups are compressed already",
@@ -135,7 +135,7 @@
   },
   {
    "name": "Set the glue by its groove",
-   "change": "On a kick and bass group: threshold low, ratio high, gain up until the pump is obvious. Turn attack and release until the PUMP grooves with the pattern. Only then lower the ratio and raise the threshold to 1 to 2 dB of reduction, by our estimate."
+   "change": "On a kick and bass group: threshold low, ratio high, gain up until the pump is obvious. Turn attack and release until the PUMP grooves with the pattern. Only then lower the ratio and raise the threshold to 1 to 2 dB of reduction (estimate)."
   }
  ],
  "notes": [
@@ -152,7 +152,6 @@
   "sidechain-trigger",
   "mix-bus-and-mastering",
   "group-clipping",
-  "master-in-stages",
   "ear-training",
   "judging-by-ear"
  ],
@@ -163,7 +162,7 @@
   "optical",
   "vari-mu",
   "tube compressor",
-  "1176 style",
+  "fast drum compressor",
   "glue compressor",
   "which compressor",
   "character",

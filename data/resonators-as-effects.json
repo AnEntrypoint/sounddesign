@@ -81,11 +81,11 @@
   },
   {
    "name": "Scale snap, amount",
-   "sweet": "near full, just below for a natural tone",
+   "sweet": "95 to 100 %, 80 to 90 % for a natural tone",
    "range": "50 to 100 %",
    "below": "atonal",
    "above": "robotic",
-   "moves": "spectral, all partials moved",
+   "moves": "all partials are moved. The percent are an estimate",
    "basis": "once"
   },
   {
@@ -137,10 +137,6 @@
  ],
  "variants": [
   {
-   "name": "Chord out of noise",
-   "change": "White noise, plucked by a falling volume shape, through a moving resonant band-pass, then a resonator on a minor seventh chord. No pitched oscillator. Shimmer reverb, or a delay for dub techno."
-  },
-  {
    "name": "Voice noises in key",
    "change": "Clicks, pops and nonsense syllables into a resonator on the root, first try the second octave, then an octave lower. Tame its highs. They then belong to the track."
   },
@@ -177,48 +173,12 @@
    "change": "Record the ring of one hit and use it as a wave or a pad."
   },
   {
-   "name": "Low saw through a chord",
-   "change": "One saw so low that single cycles are heard as a beat, 10 to 30 Hz. A bank of tuned filters on a minor triad, for example F, A flat, C with the root in octave 3. Few octaves are dark, many are bright. The bank has its own attack and release. An LFO on the PITCH of the saw is heard as change of rhythm and texture, since the bank makes the harmony. For ambient pads and colourful basses. The Hz are our estimate."
-  },
-  {
-   "name": "Glitter over the held chord",
-   "change": "The same bank, and an arpeggiator that steps through its notes on top of the held chord, tempo lock off for uneven sparkle. Multiband compression behind raises the small hits."
-  },
-  {
-   "name": "Bells from grains",
-   "change": "Any file in a looping granular player into the bank, then a lot of very long reverb. Hundreds of small strikes ring the chord."
-  },
-  {
-   "name": "Moved partials",
-   "change": "Shift the spacing of the bank: a strong stretch is like a formant shift, a small shift like unison, add slow drift. An LFO on both, its shape rounded from square to nearly sine. Low cut, high cut, a wide dip in the mids."
-  },
-  {
-   "name": "Lead dissolved into a rhythmic chord",
-   "change": "A melodic lead into a granular effect, fully wet. One LFO moves number and size of the grains, its depth turned down until no grain is so long that the rhythm blurs. Then a string-type resonator tuned to the key or its scale, damping sets the ring. Echo and reverb. The grains turn the tune into a rhythm, the resonator turns the rhythm into a chord."
-  },
-  {
    "name": "Single grains snapped to a scale",
-   "change": "A grain cloud with its rate turned down until single grains are heard, 4 to 10 a second by our estimate. Level, a boost somewhere in the mids, then a spectral snap to a minor pentatonic scale with high purity and its synthetic part low, level again, reverb. Any key now gives notes of the scale. The boost in front chooses which notes win. An LFO on the grain rate gives the breath."
-  },
-  {
-   "name": "Chord held on ringing band-passes",
-   "change": "No oscillator. A bongo loop or other hits go into EVERY voice of a polyphonic synth. In each voice one band-pass, resonance at maximum, key tracking 100 %. Set its cutoff to the exact pitch of the key you hold: 261.6 Hz for middle C, 440 Hz for A, or all chords are sour. 36 dB per octave rings nearly as a pure sine, 12 dB keeps more of the source. Pressure moves the resonance from a little lower to full. High-pass against lows. One comb and a shimmer BEHIND the sum. Transpose the chord until the source feeds it best."
-  },
-  {
-   "name": "Partials played as notes",
-   "change": "The same synth, but the notes are no chord: each is a partial of an imagined body, with a level, a place and a life of its own. Octaves and fifths sound musical, uneven distances like metal or glass. Source: a loop in grains locked to the tempo, its read point moved by steps, so accents change under the same notes. Some partials 100 % to one side, some 50 %, low ones in the middle: wide without chorus and safe in mono. A chance of about 70 % for each note on a repeated stack gives always the same object and never the same hit. Shimmer behind, and a short reverser of a quarter for a watery touch."
+   "change": "A grain cloud with its rate turned down until single grains are heard, 4 to 10 a second (estimate). Level, a boost somewhere in the mids, then a spectral snap to a minor pentatonic scale with high purity and its synthetic part low, level again, reverb. Any key now gives notes of the scale. The boost in front chooses which notes win. An LFO on the grain rate gives the breath."
   },
   {
    "name": "Drum that changes material",
-   "change": "A tabla or another hand drum loop through a bank with the partials of metal, wood and glass, the blend between them moving slowly or per hit. One drum in changing materials. 30 to 60 % wet and one turn in 1 to 4 bars are our estimate."
-  },
-  {
-   "name": "Chord from narrow note bands",
-   "change": "No resonator needed. For each note of the chord one EQ that first removes everything (a low shelf fully down, 48 dB per octave) and then lets very narrow bands through at the note and its octaves, for A at 55, 110, 220, 440 and 880 Hz, 96 dB per octave, highest Q. Three of these side by side are a triad, for example C, D sharp and G. A tabla or percussion loop then plays the chord in its own rhythm. The bands ring, so put two transient shapers in a row behind it: attack up, sustain and pump fully down. A level follower on the loop draws a new filter value on each hit. Reversed pieces on the mids and reverb on the highs are optional. A fourth note, here G sharp, comes in only now and then by a slow movement: the chord lives and does not change."
-  },
-  {
-   "name": "Wild pitch held in a chord",
-   "change": "One saw whose pitch is moved wildly, into the same fixed note bands. Whatever the pitch does, only partials that meet an open band are heard. Chaos that stays in key, for glitch leads and textures."
+   "change": "A tabla or another hand drum loop through a bank with the partials of metal, wood and glass, the blend between them moving slowly or per hit. One drum in changing materials. Estimate: 30 to 60 % wet and one turn in 1 to 4 bars."
   },
   {
    "name": "Attack into a note, tail into a pad",
@@ -238,11 +198,11 @@
   },
   {
    "name": "Hand drum as a melody",
-   "change": "Dry djembe hits in a sparse pattern into a resonator tuned to the root of the track, F for example: get near by the note, then fine by ear. Ring 200 to 600 ms, 40 to 70 % mix. Behind it a high-pass at 200 Hz or a band-pass, then an echo at dotted 1/8. Move the hits apart and let the echo fill: the drum reads as a synth line. The numbers are our estimate. A resonator belongs to the track only at its root."
+   "change": "Dry djembe hits in a sparse pattern into a resonator tuned to the root of the track, F for example: get near by the note, then fine by ear. Ring 200 to 600 ms, 40 to 70 % mix. Behind it a high-pass at 200 Hz or a band-pass, then an echo at dotted 1/8. Move the hits apart and let the echo fill: the drum reads as a synth line. Estimate: all numbers. A resonator belongs to the track only at its root."
   },
   {
    "name": "Speech into a bed",
-   "change": "A speech sample into a tuned resonator, 60 to 100 % wet by our estimate, its pitch moved by an LFO or a slow random: an atmosphere that is nearly a pad. A new key and another LFO shape make a new sound of the same sample."
+   "change": "A speech sample into a tuned resonator, 60 to 100 % wet (estimate), its pitch moved by an LFO or a slow random: an atmosphere that is nearly a pad. A new key and another LFO shape make a new sound of the same sample."
   }
  ],
  "notes": [
@@ -251,18 +211,15 @@
   "Put a comb with some movement behind a static FM tone, very low in the mix, and it lives.",
   "Echo and reverb after a resonator can be louder than usual, since everything is in key.",
   "Order for pads: smear, resonate, filter, space. Reverb in front hides attacks and feeds the resonator evenly. The voice version stands in comb-pad.",
-  "What strikes a resonator well: slow rows of pulses, grains, hits. Each impulse is a new stroke. A high steady tone gives little. High Q sings, low Q only colours.",
   "Resonators and combs pile up in the mids. Cut a wide dip there or tilt the sound darker BEFORE more reverb.",
-  "Drive the notes of the bank from the chord part of the track, and noise or drums follow the harmony.",
   "Notes foreign to the key are tension for a breakdown.",
   "Filters that make the pitch must sit inside the voice. A comb, a drive or a reverb that only adds colour stands once behind the sum: one clear colour and less load.",
   "Machines and building noise are good input too. A saw 48 semitones or more under the keys is a row of clicks, and each one rings the bank.",
-  "Narrow and steep means long ringing and blurred hits. Restore the attack behind it for drums, leave the ring for pads. Inputs with many frequencies work best, a pure tone between two bands nearly vanishes.",
-  "Build one tuned set of bands and make the other eleven notes with one common offset. A chord is then a choice of three blocks. Many steep bands cost much computing power, so print.",
-  "When a note signal drives the tuning, the root of the tracking must be the resonator's own note in some octave, and depth must equal range: 120 semitones are 100 %, 60 are 50 %, 30 are 25 %. Check with a tuner.",
-  "Look at the note of kick and bass first. It is the reference for every resonator, comb and tuned drum."
+  "Look at the note of kick and bass first. It is the reference for every resonator, comb and tuned drum.",
+  "What strikes well: rows of pulses, grains, hits. High Q sings, low Q only colours. A whole chord from one source: chord-resonator."
  ],
  "related": [
+  "chord-resonator",
   "comb-filters",
   "modal-resonators",
   "percussion-loops",
@@ -275,7 +232,6 @@
  ],
  "terms": [
   "comb filter effect",
-  "chord resonator",
   "tuned reverb",
   "ring",
   "pitch snap",

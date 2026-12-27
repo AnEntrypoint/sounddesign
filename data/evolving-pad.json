@@ -10,11 +10,11 @@
   "If the source is a pulse, give every unison voice its own pulse width, spread from the narrow to the wide side of 50 %, and move the whole spread slowly.",
   "Add two quiet sines on the 2nd and 3rd harmonic. Give the 3rd two voices, 4 to 8 cents apart, so it beats across left and right.",
   "Set amp attack and release to 2.5 to 4 s.",
-  "Add a 12 dB low-pass with half key tracking and open it with an envelope of its own, as slow as the amp or slower.",
+  "Add a 12 dB low-pass with half key tracking, 300 to 600 Hz at rest, and open it to 1.5 to 3 kHz with an envelope of its own, as slow as the amp or slower (Hz are estimates).",
   "Assign three slow movements: table position or pulse width at 0.05 Hz, sine levels at 0.03 Hz, cutoff at 0.08 Hz. Use chaos or smooth random where the synth has it, a sine where not.",
   "Fade the movement in over 1 to 3 s, so the note starts calm.",
   "Voice the chord over 2 to 3 octaves: root, root an octave up, then third and second or fifth close together above.",
-  "Send to delay and a large reverb, with lows cut at 150 to 250 Hz in front of the reverb."
+  "Send to delay and a reverb of 5 to 10 s, 30 to 50 % mix, with lows cut at 150 to 250 Hz in front of the reverb."
  ],
  "settings": [
   {
@@ -37,8 +37,8 @@
   },
   {
    "name": "Movement rate",
-   "sweet": "0.03 to 0.15 Hz",
-   "range": "0.01 to 0.5 Hz",
+   "sweet": "0.03 to 0.2 Hz",
+   "range": "0.005 to 0.5 Hz",
    "below": "seems still",
    "above": "reads as vibrato or wobble",
    "basis": "estimate",
@@ -167,48 +167,24 @@
    "change": "Put a short decay, 150 to 400 ms, on the cutoff and nothing else: same source, other role."
   },
   {
-   "name": "Four layers by band",
-   "change": "Four different soft sounds on the same notes: one very deep and low, one high and noisy, two that only fill the middle. Start with the two extremes, listen to the pair, then add only what is missing between them. None is large alone, the sum is full. One channel and one set of effects make them one instrument."
-  },
-  {
-   "name": "Beating sine stack",
-   "change": "Three to five units, each a sine with 3 to 7 voices of its own, on different octaves or harmonics, detune 2 to 8 cents and spread a little different in each. The same settings on all would swell together. A little audio-rate phase modulation from one unit into another. Three free LFOs of 0.03 to 0.15 Hz with tiny depth, crossed: LFO one on the detune of unit A and the spread of unit B, and so on. Units split over two lanes, each with a ping-pong echo and reverb at slightly other settings, both into one lane with a low cut and a shared reverb. One voice with glide, so that notes melt. No filter. If a low oscillator only serves to move the others, keep it and cut its lows in the EQ. Voices, cents and rates are our estimate."
-  },
-  {
-   "name": "Reese below, pure tones on top",
-   "change": "A big atmosphere built by band. Low: a detuned reese, two saws 10 to 25 cents apart, low-pass at 200 to 400 Hz. Mids: related reese layers, high-passed at 250 Hz. Top: something quite different, for example sine tones that wander in pan, one turn in 4 to 12 s. A moving filter only on the top layer. The slow beating below and the pure moving tones above are the contrast. Listen to the top alone with its filter open and judge its movement. The numbers are our estimate."
-  },
-  {
    "name": "Drawn table with random drift",
-   "change": "A table of a few drawn cycles, a sine first, then two or three of your own. 9 unison voices spread wide, random pitch drift for each voice, 3 to 10 cents. A clean sine beside it at the note or an octave up, which holds the pitch where the table loses it. Slow LFO on the position, moderate depth, another on the low-pass. Reverb. The drift hides the hollow comb sound that complex waves get in unison. The cents are our estimate."
+   "change": "A table of a few drawn cycles, a sine first, then two or three of your own. 9 unison voices spread wide, random pitch drift for each voice, 3 to 10 cents. A clean sine beside it at the note or an octave up, which holds the pitch where the table loses it. Slow LFO on the position, moderate depth, another on the low-pass. Reverb. The drift hides the hollow comb sound that complex waves get in unison. Estimate: the cents."
   },
   {
    "name": "Big supersaw pad with hidden slides",
-   "change": "One detuned saw stack, side voices up. Low-pass set low, key tracking on, so that each chord note has its own opening. Attack and release of the level near the maximum, 3 to 6 s. The filter envelope rises a little faster than the level and sinks to a lower sustain while the note holds: it opens, then slowly closes. A trace of LFO on pitch, a second slow one on the cutoff. Glide in poly mode, a little SHORTER than the attack, so that the slides hide in the fade-in. Move the top note of the chord. Chorus, echo, several long soft reverbs. You feel movement and hear no slide. The seconds are our estimate."
-  },
-  {
-   "name": "One voice slides over the chord",
-   "change": "Load the same pad twice and split the keys just above the chord, near F3. Below: the chord, several voices. Above: one voice, legato, long glide of 300 ms to 1 s, or an octave higher. The chord stands and one singing line of the same tone moves over it. The glide time is our estimate."
+   "change": "One detuned saw stack, side voices up. Low-pass set low, key tracking on, so that each chord note has its own opening. Attack and release of the level near the maximum, 3 to 6 s. The filter envelope rises a little faster than the level and sinks to a lower sustain while the note holds: it opens, then slowly closes. A trace of LFO on pitch, a second slow one on the cutoff. Glide in poly mode, a little SHORTER than the attack, so that the slides hide in the fade-in. Move the top note of the chord. Chorus, echo, several long soft reverbs. You feel movement and hear no slide. Estimate: the seconds."
   },
   {
    "name": "Deep pad from partials",
-   "change": "32 to 64 partials, the levels of the upper ones drifting slowly. Two hand controls stay on the spectrum while you play, one for brightness, one for the place of a hump. A granular effect behind it, then one or two very large reverbs. The dry sound alone is not finished, and that is right here. The numbers are our estimate."
-  },
-  {
-   "name": "One chord, three rooms",
-   "change": "Play one large chord through some pad sounds and print them. Give one print a long echo, one a large reverb, and reverse a third. They glue at once, since all hold the same notes, and each can enter in another place."
+   "change": "32 to 64 partials, the levels of the upper ones drifting slowly. Two hand controls stay on the spectrum while you play, one for brightness, one for the place of a hump. A granular effect behind it, then one or two very large reverbs. The dry sound alone is not finished, and that is right here. Estimate: all numbers."
   },
   {
    "name": "Chord that rises for ever",
-   "change": "Unison voices tuned in octaves so that the set can climb without end: as one voice fades out at the top another fades in at the bottom. Detune at 0, only the common centre moves, slowly and over a small range, one round in 10 to 40 s by our estimate. With detune at 0 the climb passes through harmonics and does not smear. Reverb or shimmer, then a very light unison on the finished sound for width. For film-like tension."
-  },
-  {
-   "name": "Stack of printed instruments",
-   "change": "A brass stab and two to four other instruments, each played on the same root and printed with its movement. One sampler for each. Smooth randoms, quick enough to tremble, move the start and the loop length of every layer, slower ones the level of groups, so that pairs of layers swing in and out. Attack and release 1 to 4 s by our estimate. In a chord every note runs through the samples at another speed, which gives a grainy, moving orchestra."
+   "change": "Unison voices tuned in octaves so that the set can climb without end: as one voice fades out at the top another fades in at the bottom. Detune at 0, only the common centre moves, slowly and over a small range, one round in 10 to 40 s (estimate). With detune at 0 the climb passes through harmonics and does not smear. Reverb or shimmer, then a very light unison on the finished sound for width. For film-like tension."
   },
   {
    "name": "One envelope, two jobs",
-   "change": "A soft pad on a synth with one envelope. The level follows the plain gate, the envelope opens the cutoff slowly, 0.8 to 2.5 s by our estimate, so loudness seems to rise with brightness. An LFO on pitch that fades in is a vibrato late in the note. The gate ends at once with the key, so tie the notes or let a reverb close them. Low cut, duck in time with the kick, and only then echo and reverb."
+   "change": "A soft pad on a synth with one envelope. The level follows the plain gate, the envelope opens the cutoff slowly, 0.8 to 2.5 s (estimate), so loudness seems to rise with brightness. An LFO on pitch that fades in is a vibrato late in the note. The gate ends at once with the key, so tie the notes or let a reverb close them. Low cut, duck in time with the kick, and only then echo and reverb."
   },
   {
    "name": "Folded saw, read later on one side",
@@ -220,7 +196,7 @@
   },
   {
    "name": "Chord scored note by note",
-   "change": "Three or four saw voices, 2 detuned copies each, plus a sine sub, low-pass. Every note of the chord gets its own curves, written together with the notes and not afterwards. High note: starts at a low cutoff, 300 to 600 Hz, and opens over 1 to 3 s. Another note closes at the same time. Detune: 12 to 25 cents on the low notes, reese-like, 2 to 6 on the high ones, and rising toward the END of a note for a brass-like swell. Sub: up on the one note that is the root, down on all others, so the low end stays one voice and can be handed over. Vibrato 4 to 6 Hz faded in late, at another speed on each note. Then scale all curves down by a quarter. Echo, octave-up shimmer and reverb. Which curves go where is taught, the numbers are our estimate. How to route it stands in voices-and-summing."
+   "change": "Three or four saw voices, 2 detuned copies each, plus a sine sub, low-pass. Every note of the chord gets its own curves, written together with the notes and not afterwards. High note: starts at a low cutoff, 300 to 600 Hz, and opens over 1 to 3 s. Another note closes at the same time. Detune: 12 to 25 cents on the low notes, reese-like, 2 to 6 on the high ones, and rising toward the END of a note for a brass-like swell. Sub: up on the one note that is the root, down on all others, so the low end stays one voice and can be handed over. Vibrato 4 to 6 Hz faded in late, at another speed on each note. Then scale all curves down by a quarter. Echo, octave-up shimmer and reverb. Estimate: all numbers. How to route it stands in voices-and-summing."
   }
  ],
  "notes": [
@@ -230,12 +206,12 @@
   "Placing the chord wide, with the tight interval at the top, makes it bigger than more unison does.",
   "Browsing pads: switch off their own effects first, so you hear the bare sound.",
   "Low cut before the last common reverb, not behind it.",
-  "Save each stage you like before you go on. The first good version is easily lost under the second.",
   "Give level and cutoff two separate envelopes. With a shared one the brightness follows the loudness exactly, and the pad does not breathe.",
   "A pad that lost its power with the low cut: leave more of the lows in and duck them on each kick. It keeps its weight, and the kick is free.",
-  "A pad that seems a little too dry gains air and grain from a granular layer an octave up, mixed low, in FRONT of its reverb."
+  "Several plain sounds as one large pad: layered-pad."
  ],
  "related": [
+  "layered-pad",
   "filter-table-pad",
   "staggered-voice-pad",
   "granular-cloud-pad",
@@ -243,12 +219,7 @@
   "drone",
   "reverb-choices",
   "lfo-shapes",
-  "wavetables",
-  "additive-synthesis",
-  "multi-tap-echo",
-  "multisampling",
   "shimmer-reverb",
-  "voices-and-summing",
   "frozen-partial-textures"
  ],
  "terms": [
@@ -258,7 +229,6 @@
   "moving pad",
   "swell",
   "ambient",
-  "layered pad",
   "sine pad",
   "beating",
   "shepard tone",

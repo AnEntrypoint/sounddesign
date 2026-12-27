@@ -163,14 +163,6 @@
    "change": "One riff on three string instruments, left, right and centre, each with own random velocity and timing."
   },
   {
-   "name": "Snare that never stops",
-   "change": "Echo just over self-hold plus spring, printed, tail cut by hand."
-  },
-  {
-   "name": "Gong instead of crash",
-   "change": "Gongs and small tuned cymbals with a wide string chord on beat 1 of a part."
-  },
-  {
    "name": "Mouth loop",
    "change": "Clicks and nonsense syllables with a resonator on the root. See vocal-glitch."
   },
@@ -209,7 +201,8 @@
   "melody-and-scale",
   "techno-structure",
   "generative-patches",
-  "snare-processing"
+  "snare-processing",
+  "impacts"
  ],
  "terms": [
   "dub",

@@ -22,7 +22,7 @@
    "range": "80 to 200 Hz",
    "below": "low end wanders",
    "above": "low synths get narrow",
-   "moves": "far higher on percussion, 1 to 3 kHz by our estimate: air on top, no phasey mids",
+   "moves": "far higher on percussion, 1 to 3 kHz (estimate): air on top, no phasey mids",
    "basis": "several"
   },
   {
@@ -72,7 +72,7 @@
   },
   {
    "name": "Level of each half in the split",
-   "sweet": "-10 dB each, then by ear",
+   "sweet": "-10 dB each",
    "range": "-14 to -6 dB",
    "below": "quiet",
    "above": "clips the sum",
@@ -103,7 +103,7 @@
    "range": "1 to 35 ms",
    "below": "comb tone",
    "above": "echo",
-   "moves": "very short on claps and thin one-voice effect leads, a different time for each layer. The times are our estimate. The 35 ms are taught for a doubled part",
+   "moves": "very short on claps and thin one-voice effect leads, a different time for each layer. All but the 35 ms is estimate",
    "basis": "once"
   },
   {
@@ -172,10 +172,6 @@
    "change": "FM waves, vowel tables and formants split well. A drawn cycle with one large triangle and a row of small ones gives an FM flavour that spreads far."
   },
   {
-   "name": "Two different tables",
-   "change": "Odd partials of one wave, even partials of another. They melt into one new tone. Try pairs by ear. Move both table positions together, or you lose the match."
-  },
-  {
    "name": "Panning in opposite ways",
    "change": "Two layers hard left and right, one slow LFO moves both pans in opposite directions. They swap places and the balance never tips."
   },
@@ -204,18 +200,6 @@
    "change": "For a thin single voice with wild movement, and for claps: copy one side and delay it by 5 to 25 ms. It turns wide and fat. Under about 1 ms it only shifts the place, over 30 ms it is an echo. Check in mono, since the sum gets a comb colour. It is the one time effect that may be printed before cutting."
   },
   {
-   "name": "Low cut by middle and side",
-   "change": "For a background layer: cut the lows of the middle far up, 300 to 500 Hz, and those of the sides less, 150 to 250 Hz. The layer seems wider and leaves the centre to kick, bass and lead. Then check the mids; if they are still crowded, cut both. Keep the cut of the sides above 120 Hz, so that the rule for mono lows holds. The method is taught, the numbers are our estimate."
-  },
-  {
-   "name": "Driven middle, wet sides",
-   "change": "For a drum loop. Two lanes, one only middle, one only sides. Middle: EQ first, boomy lows down and snare mids up, then distortion, since the EQ decides what is driven. Sides: reverb, then chorus. The level of the loop turns this reverb down by 6 to 12 dB, by our estimate, so the hits stay dry and the space opens between them. Even a small share of the whole gives depth and excitement."
-  },
-  {
-   "name": "Hit in the middle, pad at the sides",
-   "change": "A punchy stereo synth line in two lanes, one only middle, one only sides. Sides: transient shaper with the attack down, an EQ that takes out the plucky range, gain back up, reverb. Middle: more attack, less sustain. The same line is a hit and a pad at once, and kick, snare and hats get room. First check with all effects off that both lanes together equal the original."
-  },
-  {
    "name": "Opens left, closes right",
    "change": "One lead voice, low-pass moved by a sine LFO whose phase on the right side is half a turn behind the left. Width by movement: the voice stays single. A smaller offset is calmer. The two LFO speeds may also differ a little. Echo behind it."
   },
@@ -229,23 +213,15 @@
   },
   {
    "name": "Widener from two dispersers",
-   "change": "What a mono widener does: a copy hard left and one hard right, each through its own all-pass chain. First one very high, 8 to 14 kHz by our estimate, amount nearly full, no squeeze, then one stage at the lowest frequency. Tune the right chain slightly off the left one. Blend with the dry sound: about 41 % wet equals the full setting of such a tool. For more add a few stages. Each frequency then leans to one side, peaks on the left where the right has dips. Kick and bass stay out of it."
+   "change": "What a mono widener does: a copy hard left and one hard right, each through its own all-pass chain. First one very high, 8 to 14 kHz (estimate), amount nearly full, no squeeze, then one stage at the lowest frequency. Tune the right chain slightly off the left one. Blend with the dry sound: about 41 % wet equals the full setting of such a tool. For more add a few stages. Each frequency then leans to one side, peaks on the left where the right has dips. Kick and bass stay out of it."
   },
   {
    "name": "Width as an event",
-   "change": "In a break draw one pattern from a narrow field to fully open over 4 to 8 bars while its partner drops out. The same notes grow deeper and stranger. The bars are our estimate."
-  },
-  {
-   "name": "Two fields that lean",
-   "change": "Two wide synths: width of both reduced to about 70 % by our estimate, one field moved right, the other left, each still going about 25 % over the centre. More space than two full widths on top of each other. See produce-to-mix."
+   "change": "In a break draw one pattern from a narrow field to fully open over 4 to 8 bars while its partner drops out. The same notes grow deeper and stranger. Estimate: the bars."
   },
   {
    "name": "Doubled mono part",
    "change": "Print the part twice, one hard left, one hard right, one of them late by a few ms up to 35 ms. For sampled guitars, which are often fully mono and sound unreal for it, and for one-voice synths where no chorus movement is wanted. Better still: play or render it twice with small differences. A plain late copy can comb in mono, so check."
-  },
-  {
-   "name": "Narrow or widen only one range",
-   "change": "A width knob flattens the whole sound, also the highs that were narrow already. Take an EQ band on the SIDE signal and lower just the range that is too wide, often the mids of a lead. The other way round for side sounds: lower the MIDDLE in their mids, or lift the sides in the highs. 1 to 4 dB by our estimate, a first try is usually too strong. Then a little overall width, if still needed."
   }
  ],
  "notes": [
@@ -258,10 +234,6 @@
   "Several wideners at small amounts, a unison effect, a chorus and a short stereo delay at 15 to 25 % each, add width without smearing. One at full does smear.",
   "Unison is filler. Use it where little else plays. With many parts keep each to one voice, or they clash at the sides.",
   "Echo taps: move only some and leave the others still. Still sides with a moving centre keep the source clear and give width. See multi-tap-echo.",
-  "Any effect with separate left and right controls also works on middle and sides: turn left and right into middle and sides in front of it and back behind it. Two compressors or two distortions then do two different jobs.",
-  "Distorting the sides of drums mainly lifts the room and blurs the loop. Drive the middle.",
-  "Width per band keeps the lows narrow while mids or highs open. Good on a group of sounds, doubtful on a master.",
-  "In a frequency split leave each lane fully wet, since dry signal mixed back in spoils the split. With middle and sides a partial mix is fine.",
   "Give each side its own copy of a filter and related movements, sine left and cosine right, not the same one. Or one filter with an offset between the sides. An offset between middle and sides keeps the centre steady and moves only the edges.",
   "The first half of a widener's control only blends. Above it the phase turn itself grows, and it begins to sound unnatural.",
   "With a widener on the whole bass the low notes wander between the sides as the line moves, like a piano heard from its stool. Let it work above 125 Hz only.",
@@ -269,27 +241,24 @@
   "A display of width per frequency shows trouble in the lows at a glance.",
   "A new sound with echo or reverb can bring side signal into the lows although it seems fine. A high-pass on that channel cures it.",
   "Two pad-like layers: one with high width and little middle, the other with more middle and slightly less width. Small steps are enough, since they no longer stand in the same place.",
-  "If only one range is too narrow or too wide treat only this band on the group.",
   "Parts in the same range can also be parted by place: main lead in the centre, squelches and acid answers at the sides.",
   "Rank the parts by width and do not widen all: kick, sub and bass mono, lead in between, atmospheres widest.",
   "Widen what is wide and deep by nature and yet stands narrow in the track, or a percussive effect. Judge alone, then in the track.",
   "Test each widener in mono. A good one gives the dry sound back unchanged: it adds the same signal to one side and takes it from the other, so it cancels in the sum. Others leave holes.",
   "A slow pan by an LFO on a synth gives quick depth, as if several synths played. Not on kick, sub and bass.",
-  "Sounds that are panned hard already need no middle and side treatment."
+  "Middle and sides with treatments of their own: middle-and-sides."
  ],
  "related": [
+  "middle-and-sides",
   "wide-lead",
   "unison-and-detune",
   "bass-processing",
-  "lead-layering",
   "modulation-effects",
-  "eq-and-masking",
   "reverb-choices",
   "frequency-shifting",
   "band-splits-and-phase",
-  "produce-to-mix",
-  "orbiting-mix",
-  "mix-in-steps"
+  "register-choice",
+  "orbiting-mix"
  ],
  "terms": [
   "width",

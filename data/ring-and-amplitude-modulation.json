@@ -72,7 +72,7 @@
   {
    "name": "Frequency shift, drum tuning",
    "sweet": "5 to 40 Hz",
-   "range": "-100 to +100 Hz",
+   "range": "up to 100 Hz either way",
    "below": "slow phasing",
    "above": "metal",
    "moves": "ratios of the partials change",
@@ -80,11 +80,11 @@
   },
   {
    "name": "Random movement of a frequency shift",
-   "sweet": "two smooth randoms, one fast and one slow, opposite in left and right",
-   "range": "a few hertz to some hundred",
+   "sweet": "two smooth randoms, 3 to 8 Hz and 0.1 to 0.5 Hz, together 100 to 400 Hz wide, opposite in left and right",
+   "range": "5 to 800 Hz wide",
    "below": "chorus",
    "above": "chaos",
-   "moves": "strong lows distort, lower them first",
+   "moves": "strong lows distort, lower them first. The Hz are an estimate, see liquid-drums",
    "basis": "once"
   },
   {
@@ -102,7 +102,7 @@
    "range": "24 to 48 semitones below, 5 to 60 %",
    "below": "nothing heard",
    "above": "the tone falls apart",
-   "moves": "raise its pitch and the tremble becomes sidebands with more bite. The pitch is taught, the depth is our estimate",
+   "moves": "raise its pitch and the tremble becomes sidebands with more bite. Estimate: the depth",
    "basis": "once"
   }
  ],
@@ -173,7 +173,7 @@
   },
   {
    "name": "Mono lead made wide",
-   "change": "A saw lead multiplied by a simple wave that follows the keys, a colour near a filter, then a resonant filter. The phase of the multiplier differs a little between left and right, 5 to 30 degrees: stereo from one voice. Only a little, or the middle is lost. The degrees are our estimate."
+   "change": "A saw lead multiplied by a simple wave that follows the keys, a colour near a filter, then a resonant filter. The phase of the multiplier differs a little between left and right, 5 to 30 degrees: stereo from one voice. Only a little, or the middle is lost. Estimate: the degrees."
   }
  ],
  "notes": [

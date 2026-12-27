@@ -6,13 +6,13 @@
  "choose": "Choose it for psytech, minimal and slow psychedelic grooves, about 90 to 130 BPM, one long note per beat. Not for fast full-on, where a note is too short to open.",
  "why": "When low harmonics arrive first and high ones later, the ear hears an opening filter, but each band keeps its phase. The level dips under the kick by itself, since every band has its own volume curve. The groove sits in the few milliseconds between the bands.",
  "steps": [
-  "Split one saw by harmonics: sub (1), body (2 and 3), odd harmonics from 5 up, even harmonics from 4 up. Same pitch, all start phases fixed.",
+  "Split one saw by harmonics: sub (1), body (2 and 3), odd harmonics from 5 up, even harmonics from 4 up. Same pitch, all start phases fixed. Tempo 90 to 130 BPM.",
   "Give each band its own drawn level curve, free running, one quarter note long. No ordinary envelope.",
-  "Sub: opens about a quarter into the beat or a little earlier, closes late.",
-  "Body: comes in a bit more slowly.",
-  "Two top bands: later still, own curve, only a bit of buzz.",
+  "Sub: opens at 20 to 25 % of the beat, closes at about 95 %.",
+  "Body: 20 to 40 ms after the sub, level like the sub.",
+  "Two top bands: 50 to 120 ms after the sub, own curve, 12 to 18 dB under the body.",
   "Turn the start phase of the sub until the kick's tail and the sub look like one unbroken sine.",
-  "Top bands: a dirty low-pass with little resonance, its cutoff moved by one more curve of the same length. Then a very short room and a low cut after it.",
+  "Top bands: a driven low-pass at 400 Hz to 2 kHz, resonance 5 to 15 %, its cutoff moved by one octave by one more curve of the same length (Hz are estimates). Then a room of 0.2 to 0.4 s at 10 to 20 % and a low cut at 150 Hz after it.",
   "Body: soft clipping of 3 to 6 dB. Sub: nothing.",
   "Pan odd harmonics to one side and even ones to the other with one control.",
   "Hold long notes, one per beat, starting on the kick, with small bends up and down inside single notes."
@@ -21,7 +21,7 @@
   {
    "name": "Curve length",
    "sweet": "1/4",
-   "range": "1/8 to 1/2 (estimate)",
+   "range": "1/8 to 1/2",
    "below": "a tremolo",
    "above": "no pulse",
    "moves": "tempo",
@@ -110,7 +110,7 @@
   },
   {
    "name": "One-saw version: volume curve",
-   "sweet": "full after a third of the cycle, then slightly down",
+   "sweet": "full after a third of the cycle, then 2 to 3 dB down",
    "range": "25 to 50 %",
    "below": "meets the kick",
    "above": "limps",
@@ -183,7 +183,7 @@
   },
   {
    "name": "One saw, stumbling",
-   "change": "One saw an octave down, phase randomness 0 %, harmonics 3 and 4 raised by 2 to 4 dB for a grind in the low mids. Low-pass of 24 dB, cutoff low, a little pluck from an envelope, one voice, legato, short glide. Then light compression, an all-pass smear on the low mids at 30 %, saturation on the high mids, low cut at 20 Hz, a dip in the mids, ducking last. Some notes exactly on the kick, every second one slightly beside it (15 to 40 ms by our estimate), a slide at the end of the bar."
+   "change": "One saw an octave down, phase randomness 0 %, harmonics 3 and 4 raised by 2 to 4 dB for a grind in the low mids. Low-pass of 24 dB, cutoff low, a little pluck from an envelope, one voice, legato, short glide. Then light compression, an all-pass smear on the low mids at 30 %, saturation on the high mids, low cut at 20 Hz, a dip in the mids, ducking last. Some notes exactly on the kick, every second one slightly beside it (15 to 40 ms, estimate), a slide at the end of the bar."
   },
   {
    "name": "Organic, mid-heavy pluck",

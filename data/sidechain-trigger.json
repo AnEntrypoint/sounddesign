@@ -27,7 +27,7 @@
   },
   {
    "name": "Look-ahead or early trigger",
-   "sweet": "about 2.7 ms in the case taught",
+   "sweet": "about 2.7 ms",
    "range": "1 to 6 ms",
    "below": "a faint tick or lisp at the kick",
    "above": "a hole in front of the beat",
@@ -54,11 +54,11 @@
   },
   {
    "name": "Range of the ducker",
-   "sweet": "up to twice the level of the trigger for full silence",
-   "range": "6 dB to silence",
+   "sweet": "6 to 12 dB for pads, up to 60 dB for silence",
+   "range": "3 dB to silence",
    "below": "kick stays covered",
    "above": "drastic, a hole",
-   "moves": "then turn back until it stops being an effect",
+   "moves": "on some tools silence needs a range of twice the level of the trigger. The dB are an estimate",
    "basis": "once"
   },
   {

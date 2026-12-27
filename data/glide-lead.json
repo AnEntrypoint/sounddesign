@@ -8,12 +8,12 @@
  "steps": [
   "Use two saw oscillators with 7 to 8 voices each. Spread one wide and one narrow. Set the narrow one slightly louder as the main one.",
   "Offset the wide one by 3 to 8 cents so the pair beats.",
-  "Drive them into a distortion with moderate gain. Put a high-pass after it with moderate resonance. Its cutoff is the main control.",
-  "Set one voice, legato on, glide 80 to 200 ms. Tie the notes that shall slide.",
+  "Drive them into a distortion of 6 to 12 dB. Put a 24 dB high-pass after it with 30 to 50 % resonance. Its cutoff, 150 Hz to 1.5 kHz, is the main control (numbers are estimates).",
+  "Set one voice, legato on, glide 80 to 200 ms. Tie the notes that shall slide. Level: attack 5 to 20 ms, sustain full, release 150 to 300 ms (estimate).",
   "Add a one-shot pitch curve that rises into the note: start 2 to 7 semitones low and arrive within 30 to 80 ms. Round its first milliseconds.",
   "Write long notes on a few scale steps, for example 5, 6, 3, 2, with rests between the phrases.",
-  "Cut a little between 2 and 3 kHz.",
-  "Add a ping-pong delay with high feedback and more than 50 % mix, so the tails fill the rests.",
+  "Cut 2 to 4 dB between 2 and 3 kHz.",
+  "Add a dotted eighth or quarter ping-pong delay with 60 to 75 % feedback (estimate) and 50 to 65 % mix, so the tails fill the rests. Its lows cut at 300 Hz.",
   "Draw a slow downward or upward sweep of the high-pass over each phrase."
  ],
  "settings": [
@@ -68,7 +68,7 @@
    "range": "1.5 to 4 kHz, 0 to 6 dB",
    "below": "shouts",
    "above": "veiled",
-   "moves": "the band is taught, the amount is our estimate",
+   "moves": "Estimate: the amount",
    "basis": "once"
   },
   {
@@ -162,27 +162,25 @@
   },
   {
    "name": "Plain table lead",
-   "change": "One lead-type wavetable, 1 voice, legato, glide 50 to 120 ms. Low-pass with an envelope on the cutoff, plus a small random value per note, 2 to 5 semitones, so no two notes match. Distortion behind it. The numbers are our estimate."
+   "change": "One lead-type wavetable, 1 voice, legato, glide 50 to 120 ms. Low-pass with an envelope on the cutoff, plus a small random value per note, 2 to 5 semitones, so no two notes match. Distortion behind it. Estimate: all numbers."
   },
   {
    "name": "Theremin line on the wheel",
-   "change": "A plain tone without a pluck, attack 60 to 200 ms so that notes swell in. Pitch wheel +1 and -2 semitones, a very small vibrato on the second wheel, 5 to 6 Hz and 5 to 20 cents. Slide from note to note with the wheel and always stop at an end or at rest: the way is free, the ends are in the scale. The range is taught, the other numbers are our estimate."
+   "change": "A plain tone without a pluck, attack 60 to 200 ms so that notes swell in. Pitch wheel +1 and -2 semitones, a very small vibrato on the second wheel, 5 to 6 Hz and 5 to 20 cents. Slide from note to note with the wheel and always stop at an end or at rest: the way is free, the ends are in the scale. Estimate: the other numbers."
   },
   {
    "name": "Three saws that arrive one after another",
-   "change": "Three oscillators, all on saw, since a different wave makes one voice stick out. Each has a slightly different glide time, for example 60, 80 and 110 ms by our estimate. In the slide they spread, at rest they close up. A light LFO on the cutoff that fades in, a low high-pass with some resonance, distortion, echo, plate reverb. A square an octave below is an option."
+   "change": "Three oscillators, all on saw, since a different wave makes one voice stick out. Each has a slightly different glide time, for example 60, 80 and 110 ms (estimate). In the slide they spread, at rest they close up. A light LFO on the cutoff that fades in, a low high-pass with some resonance, distortion, echo, plate reverb. A square an octave below is an option."
   },
   {
    "name": "Eastern trill lead",
-   "change": "One saw or narrow pulse, one voice, legato, glide 20 to 50 ms, short and snappy. Low-pass with 30 to 50 % resonance whose cutoff takes a small random value of 3 to 8 semitones on each note, light drive, dotted echo, a small reverb. Notes: minor with raised seventh. Overlap them, wiggle fast between two notes a semitone apart, B and C, D and D sharp, G and G sharp in C, and return to the root in between. Play several takes and keep the best ones. Voice, glide, random cutoff and notes are taught, the numbers are our estimate. See modal-and-microtonal-lines."
+   "change": "One saw or narrow pulse, one voice, legato, glide 20 to 50 ms, short and snappy. Low-pass with 30 to 50 % resonance whose cutoff takes a small random value of 3 to 8 semitones on each note, light drive, dotted echo, a small reverb. Notes: minor with raised seventh. Overlap them, wiggle fast between two notes a semitone apart, B and C, D and D sharp, G and G sharp in C, and return to the root in between. Play several takes and keep the best ones. Estimate: all numbers. See modal-and-microtonal-lines."
   }
  ],
  "notes": [
   "As an extra layer it works best with more delay than feels right alone.",
   "A curve that ramps up into the note was preferred to one that falls into it.",
-  "Reverb or chorus in front of a distortion is normally avoided. In small amounts it makes the drive thicker and stranger. Follow it with a high-pass, since the low mud is amplified too.",
   "Use the two detuned oscillators when the sound must stay in the middle and survive heavy drive. Use the two stacks when it may be wide and lie further back.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
   "Chords with a glide per voice: every voice slides from its old note to its new one, some up and some down. That sounds richer than one pair of oscillators that glides as a block. A dotted eighth echo and reverb are enough behind it. A synth without it is imitated with one mono track for each chord note."
  ],
  "related": [

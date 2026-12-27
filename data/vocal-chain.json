@@ -22,7 +22,7 @@
    "range": "20 to 400 ms",
    "below": "starts to sound robotic",
    "above": "does nothing",
-   "moves": "only the direction is taught, the ms are our estimate",
+   "moves": "Estimate: the ms",
    "basis": "estimate"
   },
   {
@@ -138,7 +138,7 @@
  "variants": [
   {
    "name": "One voice into a small choir",
-   "change": "Three to six tuned copies: third, fifth, octave below and above, each at another place, 10 to 25 ms apart, 5 to 10 cents off, 9 to 15 dB under the lead. Wide and thick as if sung several times. The numbers are our estimate."
+   "change": "Three to six tuned copies: third, fifth, octave below and above, each at another place, 10 to 25 ms apart, 5 to 10 cents off, 9 to 15 dB under the lead. Wide and thick as if sung several times. Estimate: all numbers."
   },
   {
    "name": "Robot voice",
@@ -156,7 +156,7 @@
  "notes": [
   "Suggested settings from an analysing assistant are a start. Match the loudness, then decide.",
   "Order inside the chain matters more than the single tools.",
-  "Two compressors with 3 dB each are less audible than one with 6 dB. This is our estimate from general practice.",
+  "Two compressors with 3 dB each are less audible than one with 6 dB. Estimate: this from general practice.",
   "Recording it well saves half of the chain: recording-and-latency."
  ],
  "related": [

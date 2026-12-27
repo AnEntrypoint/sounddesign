@@ -41,7 +41,7 @@
    "range": "10 to 80 %",
    "below": "too clean",
    "above": "brutal, no longer calm",
-   "moves": "taught as turned well down, without a number",
+   "moves": "well below half",
    "basis": "estimate"
   },
   {
@@ -50,7 +50,7 @@
    "range": "500 Hz to 6 kHz",
    "below": "only a thump, lost on small speakers",
    "above": "the click fights with pad and crackle",
-   "moves": "a lot of the highs goes, that much is taught",
+   "moves": "much of the highs goes",
    "basis": "estimate"
   },
   {
@@ -86,7 +86,7 @@
    "range": "3 to 15 dB",
    "below": "chords jump out",
    "above": "pumps by itself, noise rises",
-   "moves": "taught as quite heavy",
+   "moves": "quite heavy on purpose",
    "basis": "estimate"
   },
   {
@@ -158,7 +158,7 @@
   },
   {
    "name": "With hats after all",
-   "change": "A dull shaker or a soft, late hat, 10 to 30 ms behind the grid and far down, after eight or sixteen bars. The late place and the ms are our estimate."
+   "change": "A dull shaker or a soft, late hat, 10 to 30 ms behind the grid and far down, after eight or sixteen bars. Estimate: the late place and the ms."
   },
   {
    "name": "Slow part of a psychedelic set",

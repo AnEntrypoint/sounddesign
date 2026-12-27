@@ -6,7 +6,7 @@
  "choose": "Use it when a lead wanders or clashes, or when a static part must lead into chords. If timbre already moves on every note, stay on one pitch: the ear takes the colour changes as melody. Use more notes when the sound is plain.",
  "why": "A drone or bass on one note makes each other note a certain distance from home. The flat second, one semitone above home, pulls hardest and gives the dark, eastern colour. The fifth and octave rest. A line works when most of its notes rest and a few pull.",
  "steps": [
-  "Fix the root by the bass: the key in which its lowest note lies between 40 and 55 Hz.",
+  "Fix the root by the bass: the key in which its lowest note lies between 40 and 55 Hz, see key-and-root.",
   "Pick one scale: natural minor for neutral, Phrygian for dark, harmonic minor for spice, minor pentatonic when chance chooses the notes.",
   "Write in one key you know, such as C, and transpose the track by semitones.",
   "Write the rhythm first, on the root only.",
@@ -106,15 +106,6 @@
    "above": "no memory",
    "moves": "",
    "basis": "once"
-  },
-  {
-   "name": "Reference at another tuning",
-   "sweet": "0 cents",
-   "range": "-32 to +10 cents",
-   "below": "copied notes sound flat",
-   "above": "copied notes sound sharp",
-   "moves": "432 against 440 Hz is 32 cents",
-   "basis": "estimate"
   }
  ],
  "right": [
@@ -134,11 +125,6 @@
    "fix": "Lead on root or fifth at these moments"
   },
   {
-   "hear": "Copied part never fits the reference",
-   "cause": "The reference is tuned lower or higher",
-   "fix": "Compare a long note with a tuner before you doubt the notes"
-  },
-  {
    "hear": "No direction",
    "cause": "All notes are equal",
    "fix": "One goal note per phrase, reached at its end"
@@ -156,28 +142,8 @@
  ],
  "variants": [
   {
-   "name": "Two chord world",
-   "change": "Phrygian on G: G A flat B flat C D E flat F. Chords on its steps: Gm, A flat, B flat, Cm, D diminished, E flat, Fm. All can be tried over a G drone. The mood comes from the step Gm to A flat. Small triads high up in several inversions give many parts from the same two chords."
-  },
-  {
-   "name": "Linking chord",
-   "change": "A static part into a progression: name the scale, list its chords, try each one between the parts on a plain piano until one leads. Then share its notes among the synths."
-  },
-  {
-   "name": "Darker triad",
-   "change": "Move the top note of the minor triad down an octave. Same notes, more weight."
-  },
-  {
-   "name": "Bend through a scale",
-   "change": "Pitch bend into a quantiser: a held root jumps through scale steps like a guitar. Or hold a note and flick to the note above. See quantised-slide-lead."
-  },
-  {
    "name": "Borrow the bass",
    "change": "No idea for a lead? Copy the bass part up an octave or more. It locks at once. Then change notes. It works the other way too: give the bass the notes of the lead, and both build the same momentum. Move some notes to the kick, since the bass leaves that place free."
-  },
-  {
-   "name": "Random with a fence",
-   "change": "A riff generator over 32 steps with a reduced Phrygian scale. Re-roll until a phrase appears, then freeze and edit."
   },
   {
    "name": "Theme by phrasing",
@@ -204,32 +170,8 @@
    "change": "Chords that change key need a bass that follows, and a moving bass sounds uplifting. A bass on one root sounds more psychedelic. To have both, change key only in the break, where no bass plays. The steady bass hits harder when it returns."
   },
   {
-   "name": "One note moves the chord",
-   "change": "A minor triad runs as an arpeggio, for example C, D sharp, G. In the third or fourth round only its fifth goes up a semitone, G to G sharp. The shape stays and the harmony moves."
-  },
-  {
-   "name": "New voicing for the break",
-   "change": "The same chord notes, some of them moved to other octaves. A break version without leaving the harmony."
-  },
-  {
-   "name": "Chord from a cluster",
-   "change": "One key makes all twelve semitones above it. Remove the notes that are not in the scale, or move each to the nearest third or fifth of it: automatic chords. Order: make the notes, snap to the scale of C, transpose to the key of the track at the end."
-  },
-  {
    "name": "One changed note for the main line",
    "change": "Bass, chords and stabs stay on the root in plain minor. Only the main lead gets one note changed, a half tone from the root: in C either D becomes C sharp, or A sharp becomes B. A line that comes to the root from above takes the first, one that comes from below or uses the seventh takes the second. Write it in plain minor, copy the clip, change the note in the copy and compare. It sticks out of the mix without more level. Always resolve it on the root."
-  },
-  {
-   "name": "Tune that turns into another",
-   "change": "Draw three loose pitch shapes, one at the start, one in the middle and one at the end of a table of LFO shapes, and let them crossfade. An LFO reads the shape forwards and backwards. Scale stairs come last and force each value into the key. One control moves through the table: every place between two tunes is a new and related tune."
-  },
-  {
-   "name": "Two sets of three notes",
-   "change": "Allow only two or three picked notes, then after some bars another two or three. In a scale snap the sets C, G, G sharp and D, D sharp, G are two chords. A random value, a slow LFO or loose knobs in front may be moved at any time: only the figure changes and never the harmony. Easier than choosing a full scale."
-  },
-  {
-   "name": "Find the root with a bare saw",
-   "change": "Loop a short piece of the track, load a plain saw and step through all twelve notes. In a wrong key its many partials rub and it sounds driven. One note clicks in at once, that is the root. A second one that sounds good as well is mostly the fifth. The octave does not matter. If it stays unclear take a shorter loop or a part with less going on."
   },
   {
    "name": "One root for everything first",
@@ -249,65 +191,41 @@
   }
  ],
  "notes": [
-  "A sound with inharmonic partials has no fixed key. Keep it short or snap it.",
   "Octaves are always right for effects.",
   "With glide, the notes' overlaps are part of the melody. See glide-and-legato.",
-  "Try the root and also the fifth for a kick's tail. The fifth is sometimes better.",
-  "Learning keys can wait: play in one scale and move the channel.",
-  "Learn the shapes of C minor and C Phrygian, write there and transpose the track.",
   "One note can be the whole melody if the filter has a new value on each hit. There is no wrong note then.",
-  "The scale matters more for a running arp than for effects. The arp carries the key, a zap passes before the ear can name its note.",
   "Two on the root, two higher, two on the root, two higher still, up to the octave, then a run down: tension from a plain pattern. See goa-arp.",
   "A sequencer with equal steps and few options brings a good pattern faster than an open piano roll. Scroll to an octave where you see no note names and enter by feel. Record each good loop as notes before you go on.",
   "Show a long line in steps over 16 bars: three notes, four, three again, then all of it. The listener half knows the end, so it feels right.",
   "Echoes of notes from one scale overlap to chords. One foreign note clashes in the tail.",
-  "The chord part can also feed its own arpeggio: its notes in 1/16 or 1/32 over a few octaves, with echo, printed.",
-  "Write in C and shift the whole player or channel, +7 for G. Transposing clip by clip ends in mistakes.",
   "Let the keys choose where a sequence STARTS, restart on, while the pitch stays. Jamming then gives phrases that are always in key. Start on the next quarter for loose playing, on the next bar or two for a safe stage.",
   "Colour the notes by name and show the notes of the scale: from far off you see how often root and third return, and wrong notes stand out.",
   "Playing keys that transpose a running pattern of three notes works as an arpeggiator.",
   "One change of mode in a section is enough, after a harmonically plain part, and then back. Much harmony draws attention from the rhythm. Changes far from the root are hardly noticed over a bass on one note.",
-  "Sort basses and rhythmic synths by root note, they must share a key. Noise and glitch sounds go anywhere.",
   "A pattern written in one key and moved by the held key can follow the chords of the track. See sequencer-logic.",
-  "Open voicing: raise the third of a minor triad by an octave, C, G, D sharp above. Three notes then sound wide and clear, and the movement of each one can be heard.",
-  "How melodic is one number: with little pitch depth in front of the scale stairs a line uses few notes and stays rhythm, with more depth it reaches more and higher notes over the same groove. A good single control for a build.",
-  "Choose the scale after the melody. If the snap is a block of its own a line in the wrong mode is repaired by loading other stairs, and its movement stays.",
-  "Tuning files for other temperaments shift each note away from the usual twelve steps. Check any other instrument in the track against them.",
-  "Choose the key with the ear: write the theme as one long note with kick and bass on C, then transpose theme and bass together, start at A and go down, until all of it speaks. Print only when the key is fixed. That is the advantage of synths over samples.",
-  "In minor the fifth stands 7 semitones above the root and the sixth 8. The number of a scale step is not its number of semitones.",
-  "A round of four bass roots can carry the harmony of a whole track. An arpeggio that stays on one chord above it is correct, one that moves with the roots is stronger.",
   "One motif gives a full lead: copy a bar over the whole round, shift each copy to the root of its bar, put single parts an octave up at the end of a phrase, or start the figure on another step of the scale. Correct the notes that left the scale. No two bars alike, but small changes are enough.",
-  "Unknown scale? Move all roots until the first one is C, compare with the scales you know, work there and move everything back.",
-  "A chance or LFO melody with only two to four notes open sounds like a riff or a chord and is hardly ever wrong.",
   "Write a tune as numbers: loop a row of steps and change the semitone of each until it works. It needs little theory.",
-  "Usual roots for full-on at 145 to 150 BPM: G, A, F, D and E.",
-  "A chord on each key and a name on it: progressions are then written as single notes. Store the set and transpose it. Begin with minor triads and versions with one note moved up.",
   "Notes first and rhythm second gives tunes, rhythm first and notes second gives driving, acid-like lines.",
-  "A line on root and octaves goes to any other track by moving it as a whole: D sharp to F is +2. The rhythm may still need small changes.",
-  "Transpose on the track or channel and leave the written part readable in the key you know. Snap random pitch to a scale, or keep it for drums and effects.",
   "Whole chords, voices and pace of changes: chords-and-voicing. What makes a line stay in mind: hooks.",
   "If the last note of a phrase is the bass note the line comes home and hits together with the bass. For the full effect do not use the root earlier in the phrase. Good for repeating themes. For open tension end elsewhere.",
   "Minor is the default of dark club music, by one guess four tracks in five.",
   "One-note lines with elaborate sounds are less remembered than a small theme. Have both: the theme ties the track together, the sound design holds those who listen for it.",
-  "Snap the keys to the scale and you can record a long line without fear and choose afterwards. Find the notes with a plain piano or string sound and give them to the synth later."
+  "Snap the keys to the scale and you can record a long line without fear and choose afterwards. Find the notes with a plain piano or string sound and give them to the synth later.",
+  "Acoustic instruments over a trance groove: borrow the instrument and not its harmony. Single hits and short phrases sit well on a still key, many chord and mode changes break the trance.",
+  "The scale matters more for a running arp than for effects: a zap passes before the ear can name its note. Snap random pitch to a scale, or keep it for drums and effects.",
+  "Key and root: key-and-root. Lines from chance: random-melodies."
  ],
  "related": [
-  "quantised-slide-lead",
-  "bass-patterns",
+  "key-and-root",
+  "random-melodies",
+  "chords-and-voicing",
   "tension-and-release",
   "call-and-response",
-  "glide-and-legato",
-  "polyrhythm-and-swing",
-  "psydub-structure",
-  "drone",
   "echo-melody-lead",
   "goa-arp",
   "modal-and-microtonal-lines",
-  "register-choice",
   "tuning-recordings",
-  "chords-and-voicing",
-  "hooks",
-  "energy-map"
+  "hooks"
  ],
  "terms": [
   "key",

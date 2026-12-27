@@ -123,7 +123,7 @@
   },
   {
    "name": "Worst channel only",
-   "change": "A clipper on the one uneven channel, 3 to 6 dB by our estimate, and none on the group. Enough for a small mix."
+   "change": "A clipper on the one uneven channel, 3 to 6 dB (estimate), and none on the group. Enough for a small mix."
   }
  ],
  "notes": [
@@ -136,7 +136,6 @@
   "saturation-and-clipping",
   "levels-and-loudness",
   "mix-bus-and-mastering",
-  "master-in-stages",
   "compression-and-transients",
   "snare-processing",
   "sidechain-and-pumping"

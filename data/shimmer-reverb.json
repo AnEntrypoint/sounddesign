@@ -64,7 +64,7 @@
   },
   {
    "name": "Random position and share of reversed grains",
-   "sweet": "a little: 10 to 30 %",
+   "sweet": "10 to 30 %",
    "range": "0 to 60 %",
    "below": "metallic ring",
    "above": "the chord loses its beginning",
@@ -86,7 +86,7 @@
    "range": "1/16 to 1/4",
    "below": "thickens only",
    "above": "a separate echo",
-   "moves": "tempo. ping-pong with low feedback was taught as well",
+   "moves": "tempo. ping-pong with low feedback works too",
    "basis": "several"
   },
   {
@@ -143,11 +143,11 @@
   },
   {
    "name": "Growing shimmer",
-   "change": "Feed a part of the master reverb, 10 to 40 % by our estimate, back to the +12 path. Each round climbs another octave. Low-pass in the loop and a limiter behind it."
+   "change": "Feed a part of the master reverb, 10 to 40 % (estimate), back to the +12 path. Each round climbs another octave. Low-pass in the loop and a limiter behind it."
   },
   {
    "name": "Ready-made unit",
-   "change": "A single shimmer reverb does the same with fewer choices. Send level low, 10 to 25 % by our estimate, since every pass adds an octave."
+   "change": "A single shimmer reverb does the same with fewer choices. Send level low, 10 to 25 % (estimate), since every pass adds an octave."
   },
   {
    "name": "Rough ghosts of the octaves",
@@ -172,6 +172,9 @@
   "shimmer",
   "octave reverb",
   "pitch-shifted reverb",
-  "crystal reverb"
+  "crystal reverb",
+  "octave up reverb",
+  "rising reverb",
+  "angelic reverb"
  ]
 }

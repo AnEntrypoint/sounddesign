@@ -7,11 +7,11 @@
  "why": "After a loud event the ear expects a decay. A fall over one to four bars gives it a large one that masks missing instruments. If the wobble inside it slows down, the picture is that of something heavy coming to rest.",
  "steps": [
   "Noise only, one voice, held or one-shot.",
-  "Band-pass of 24 dB per octave, resonance 40 to 70 %, some drive.",
+  "Band-pass of 24 dB per octave, resonance 40 to 70 %, 3 to 9 dB of drive (estimate). Wobble depth at the start 24 semitones.",
   "A one-shot ramp takes the cutoff from about 10 kHz to 150 Hz over 1 to 2 bars, steep first.",
   "A faster repeating wobble on the same cutoff, in Hz and not in beats, about 12 Hz at the start.",
   "Let the same ramp slow the wobble down to about 1 Hz, and reduce its depth to a third, not to zero.",
-  "Low cut at 100 to 150 Hz after the synth, then a large reverb and a delay for the splash.",
+  "Low cut at 100 to 150 Hz after the synth, then a large reverb and a delay for the splash. 4 to 8 s at 30 to 50 %, dotted 1/8 at 20 % (delay is an estimate).",
   "Start it exactly on the downbeat, with the level full at once.",
   "Print it, then fade the last quarter so that nobody hears an end."
  ],
@@ -153,6 +153,10 @@
   {
    "name": "Dive into clicks",
    "change": "A detuned saw stack bent down by up to 75 semitones: the beating turns into separate clicks that can become the next rhythm. See reese-and-wobble."
+  },
+  {
+   "name": "Whole intro in one held note",
+   "change": "The root of the track, held once. Three layers start together: an open hit with a large hall, noise that falls from 10 kHz to 300 Hz over 4 to 8 bars, and a flute-like or synth tone on the root under a low-pass that closes from 6 kHz to 400 Hz in the same time. Level full at once, then 12 to 18 dB down over the length, so that it thins out until the beat enters. Estimate: layers and numbers."
   }
  ],
  "notes": [

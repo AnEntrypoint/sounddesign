@@ -134,11 +134,11 @@
  "variants": [
   {
    "name": "Tone that dissolves",
-   "change": "One soft sine, notes 1 to 2 bars long. Four curves morphed by one control over 8 bars, feedback 40 to 60 %, LFO at 0.1 Hz moving the curve both ways. The single partials move out of the note and come back elsewhere. The numbers beside the band times are our estimate."
+   "change": "One soft sine, notes 1 to 2 bars long. Four curves morphed by one control over 8 bars, feedback 40 to 60 %, LFO at 0.1 Hz moving the curve both ways. The single partials move out of the note and come back elsewhere. Estimate: the numbers beside the band times."
   },
   {
    "name": "Drum loop with tones in it",
-   "change": "Percussive window. Top bands at a few ms with feedback 50 to 75 % ring like plucked metal. Bands under 1 kHz on 1/8 and 1/8 dotted carry a second rhythm. Mix 20 to 40 %. The numbers are our estimate."
+   "change": "Percussive window. Top bands at a few ms with feedback 50 to 75 % ring like plucked metal. Bands under 1 kHz on 1/8 and 1/8 dotted carry a second rhythm. Mix 20 to 40 %. Estimate: all numbers."
   },
   {
    "name": "Struck and plucked colours",
@@ -151,7 +151,6 @@
  ],
  "notes": [
   "Set the wild version first and turn one amount back: every place on that way is a usable effect.",
-  "Two sizes of dice are useful: a small one for nuances of a patch you like, a large one for a new idea.",
   "Cut lows and highs in the tail, and it steps back like any good echo."
  ],
  "related": [
@@ -161,7 +160,8 @@
   "spectral-filtering",
   "frozen-partial-textures",
   "all-pass-dispersion",
-  "resonators-as-effects"
+  "resonators-as-effects",
+  "echo-effects"
  ],
  "terms": [
   "spectral echo",

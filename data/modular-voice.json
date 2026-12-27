@@ -65,8 +65,8 @@
   },
   {
    "name": "Interface input for hardware",
-   "sweet": "gain fully down at first",
-   "range": "up to -12 dB peaks",
+   "sweet": "peaks at -12 dB, begin with the gain fully down",
+   "range": "-20 to -6 dB",
    "below": "noise",
    "above": "overdriven input",
    "moves": "modular signals are far louder than line level",
@@ -143,6 +143,18 @@
   {
    "name": "Two jobs for one movement",
    "change": "The same LFO to two targets, one of them turned over, is a gesture. Two LFOs are weather."
+  },
+  {
+   "name": "Low-pass gate voice that plays itself",
+   "change": "One oscillator, sine first, saw or square once a filter is in. A looping envelope of 2 to 6 s, cut down to a range of about one octave, goes into a scale snap: that is the tune. The snap sends a trigger each time it picks a new note, and this trigger opens a low-pass gate, so pitch and hit are always together. Gate time of a few ms gives short plucks of 50 to 150 ms, 100 ms and more gives full notes. A second, faster looping envelope of 0.5 to 2 s is started by the first and added to it: the melody nearly repeats. One very slow random curve of 0.01 to 0.05 Hz changes both times and moves the transpose input of the snap. Cutoff takes another slow curve, 2 to 5 semitones. Reverb behind it. Chance only on slow things. Estimate: the numbers other than the short gate."
+  },
+  {
+   "name": "More layers from the same oscillator",
+   "change": "A second waveform of the same oscillator 12 to 18 dB lower as background, and its square through another low-pass gate into an echo whose time and feedback drift by chance. Three layers, one tuning, nothing can be out of tune. Estimate: levels."
+  },
+  {
+   "name": "Two oscillators, modulation in place of a filter",
+   "change": "One pitch signal to both. The sine of the first goes into the frequency input of the second, which should run through zero, or the pitch bends. Ratio 1:1 or 2:1, depth by an envelope of 100 to 400 ms, or by a slow random value for a tone that never stands still. Estimate: all numbers, more in fm-ratios-and-operators."
   }
  ],
  "notes": [
@@ -154,7 +166,12 @@
   "A knob on a level control in front of several depths takes the whole patch from still to eventful.",
   "Moving two or three knobs at once shows faster how settings act on each other than one cable after the other.",
   "Put an octave shift and an arpeggiator, normally off, in front of every hardware voice. No oscillator has to be retuned, and a dull clip of one flat note becomes a pattern at once.",
-  "Give each voice one role, for example a melodic wavetable voice, a rhythmic FM voice, short FM hits, a vocal type sound, each with a filter of its own. The FM voice needs none, since folding and modulation give enough range. Keep partners close, so a cable can be moved, and common sources such as the LFO within easy reach."
+  "Give each voice one role, for example a melodic wavetable voice, a rhythmic FM voice, short FM hits, a vocal type sound, each with a filter of its own. The FM voice needs none, since folding and modulation give enough range. Keep partners close, so a cable can be moved, and common sources such as the LFO within easy reach.",
+  "Two schools: start with a rich wave and take away with a filter, or start with a sine and add overtones by modulation and folding. The first suits keys and ordinary notes, the second other kinds of gates and sequences. A simplification, but two good starting points.",
+  "A module has no fixed role. A mixer can be a row of voltages, a filter a sound source. Ask what it does to a voltage and not what it is called.",
+  "Learn comparator, slew, rectifier and the like in one many-in-one module first and buy single ones for what you keep using. Let analog oscillators warm up, 15 to 30 minutes (estimate), before you tune.",
+  "On a modular: split clock and pitch once at the start, so each later module gets them without unplugging. A passive split is fine for gates. A pitch voltage drops with each passive split and goes out of tune, so use a buffered one.",
+  "A stereo cable carries two mono signals, pitch left and gate right, split at its end. Not for stereo sources."
  ],
  "related": [
   "sequencer-logic",
@@ -178,6 +195,10 @@
   "clock",
   "tuning",
   "scope",
-  "first patch"
+  "first patch",
+  "low-pass gate",
+  "west coast",
+  "east coast",
+  "generative"
  ]
 }

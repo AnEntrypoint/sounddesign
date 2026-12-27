@@ -8,7 +8,7 @@
  "steps": [
   "Write what the track is about in one line: place, mood, one unforgettable element.",
   "Collect: bring in all layers you may need, unsorted, for one or two sessions.",
-  "Choose the next day: keep what serves the line, delete or park the rest.",
+  "Choose the next day: keep what serves the line. Rate each part, very good, nearly, only fairly good, and take out the third kind even if it works. Hours spent on a part are no reason to keep it.",
   "Print parts with chance, feedback or heavy load.",
   "Set levels before EQ: kick -12 dB peak, bass -13, percussion below -12, then the lead.",
   "Lay out the sections in blocks of 8 and 16 bars. Copy the full groove over all of them, then take away.",
@@ -96,7 +96,7 @@
    "range": "4 to 32 bars",
    "below": "more layers will not help",
    "above": "no harm at this end",
-   "moves": "what is left when all detail is gone carries the track. The bars are our estimate",
+   "moves": "what is left when all detail is gone carries the track. Estimate: the bars",
    "basis": "estimate"
   }
  ],
@@ -173,6 +173,14 @@
   {
    "name": "Sketch in two minutes",
    "change": "Load a ready kick, bass and percussion loop in the right key and put your melody on top at once. The idea stays fresh and you hear whether it fits. Swap the ready parts for your own afterwards."
+  },
+  {
+   "name": "Best parts into an empty project",
+   "change": "Stuck in a full project: copy only the strongest tracks, often kick, bass and percussion, into a fresh one and write new parts on them. Bring the new parts back as the second section, or go on with the new project and drop the old one."
+  },
+  {
+   "name": "List of unfinished tracks",
+   "change": "One table with key and mode, tempo, file, percent done, what is good and what is missing. It shows which two projects of equal key and tempo can become one, a good bass here and a good lead there, and which job fits half an hour today. Without it you open twenty files and the drive is gone."
   }
  ],
  "notes": [
@@ -186,7 +194,7 @@
   "Small order saves time: name inputs once after the instrument, learn the search command before many shortcuts, and look for the second page of settings in effects you own before you want a new one.",
   "Making sounds and making tracks are two jobs. In sound sessions leave out the beat and the sequence, press record as soon as something is good. On another day turn the takes into tables, grain sources, sliced kits and effect chains for all later tracks. Building everything for one project breaks down as soon as several run at once.",
   "Main leads carry melody or movement, small twinkles only lead into the next bar. Keep them in separate groups, and sweeps of kick and bass on channels of their own.",
-  "More switched-off tracks than active ones is normal. Keep old versions muted inside their group. The job of a sound often shows late: if it does not stand out it is background, if it does it is a lead. Work on phase only when something sounds wrong.",
+  "More switched-off tracks than active ones is normal. Switch off and hide instead of deleting: no load, not in sight, easy to bring back, so hard cuts cost nothing. The job of a sound often shows late: if it does not stand out it is background, if it does it is a lead. Work on phase only when something sounds wrong.",
   "A tool earns its place by how fast it gets you there. That something else could do it too is often true and beside the point. Quick gestures, a curve in one stroke, count when many sounds must be made. If you rarely need the function, use what you have.",
   "Put a mark at 3 to 4 minutes and write the fullest section there. What comes before it is made by taking away, and there is time enough for a build.",
   "A plain pad or lead comes faster from a small synth with fixed wiring. A large modular one pays for sounds that nothing else makes.",
@@ -198,25 +206,21 @@
   "Before you want one more oscillator or filter look for the functions of the synth you never opened. A filter and a drive can always be added from outside.",
   "Near the end loop the piece for a long time and write down only what sticks out. Take away or mend, add nothing.",
   "A sensible order for a dance track: idea and hook, kick and bass, percussion, stabs and atmosphere, arrangement and effects, lead, transitions, refinement, mix.",
-  "Go through every channel once before the end and look for boosts from the writing phase that nobody needs any more.",
-  "Plain older styles come back because listeners have had enough of overproduced tracks. Groove first, production tricks after."
+  "Plain older styles come back because listeners have had enough of overproduced tracks. Groove first, production tricks after.",
+  "Everything is in place and the track still feels bare: listen through once, mark the empty places, then make small one-off effects for those places only. A break without a voice can be carried by a synth sound in its place. See zaps and transitions."
  ],
  "related": [
   "judging-by-ear",
   "resampling-and-freezing",
   "levels-and-loudness",
-  "variation-over-bars",
   "reference-listening",
   "collaboration",
-  "drops",
   "project-organisation",
   "ideas-and-working-modes",
   "mix-bus-and-mastering",
-  "track-structure",
   "mix-from-stems",
   "commit-to-audio",
-  "mix-in-steps",
-  "linked-parts"
+  "habits-and-goals"
  ],
  "terms": [
   "complete a track",
@@ -226,6 +230,8 @@
   "deadline",
   "loop to song",
   "done",
-  "organise"
+  "organise",
+  "unfinished projects",
+  "stuck"
  ]
 }

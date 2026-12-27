@@ -12,9 +12,9 @@
   "Put a synced gate after the synth. Start with 16 steps of 1/16 and open 8 to 10 of them.",
   "Round the edges: attack 2 to 5 ms, close 10 to 30 ms.",
   "Keep the depth at 80 to 100 %, or mix some ungated sound below it.",
-  "Put a slow filter movement of 4 to 8 bars before the gate.",
-  "After the gate add an EQ that removes the clicks in the lows, then delay and reverb.",
-  "Duck it a little with the kick."
+  "Put a slow filter movement of 4 to 8 bars before the gate. From 800 Hz to 6 kHz and back (estimate).",
+  "After the gate add an EQ that removes the clicks in the lows, then a dotted eighth delay at 20 to 30 % mix and a reverb of 1.5 to 3 s at 15 to 25 % (estimates).",
+  "Duck it by 2 to 5 dB with the kick."
  ],
  "settings": [
   {
@@ -59,7 +59,7 @@
    "range": "40 to 100 %",
    "below": "pad with a shimmer",
    "above": "hard cuts",
-   "moves": "a mix below 100 % is taught for leads",
+   "moves": "leads want less than 100 %",
    "basis": "estimate"
   },
   {
@@ -136,7 +136,7 @@
   },
   {
    "name": "Supersaw chords, gated and plucked",
-   "change": "One saw with 5 to 7 voices. A free LFO of about 0.4 Hz moves the detune, 5 to 20 cents. Driven ladder low-pass, cutoff low, 300 to 800 Hz, opened by a falling ramp at 1/16. A second, rounder shape goes to the same cutoff, and a smooth random value, new each 2/16 and one way only, changes the depth of one of them, so the pluck differs from step to step. Level attack 50 to 200 ms and release 200 to 500 ms before the gate, like strings. Gate on 32 steps, blocks of three open steps against short ones. Echo, then a washy reverb with its filters open. Two rhythms on one chord: the gate in level, the filter in tone. Old uplifting full-on. Cents, Hz and ms are our estimate."
+   "change": "One saw with 5 to 7 voices. A free LFO of about 0.4 Hz moves the detune, 5 to 20 cents. Driven ladder low-pass, cutoff low, 300 to 800 Hz, opened by a falling ramp at 1/16. A second, rounder shape goes to the same cutoff, and a smooth random value, new each 2/16 and one way only, changes the depth of one of them, so the pluck differs from step to step. Level attack 50 to 200 ms and release 200 to 500 ms before the gate, like strings. Gate on 32 steps, blocks of three open steps against short ones. Echo, then a washy reverb with its filters open. Two rhythms on one chord: the gate in level, the filter in tone. Old uplifting full-on. Estimate: cents, Hz and ms."
   },
   {
    "name": "Gate by grain length",
@@ -145,7 +145,6 @@
  ],
  "notes": [
   "Swelling only once per beat is pumping, not gating. Combine both only when the kick pattern is even.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
   "A chord that changes key needs a bass that follows, and that sounds uplifting. Over a bass on one root keep the key change for the break. See melody-and-scale.",
   "Many gates start with a soft attack. For a percussive result take it down to just above a click, 0 to 2 ms on material without lows, and mix tied steps with short ones.",
   "Move the depth of a gate from 0 to full and the chop grows out of the held note. Switching it on is abrupt.",

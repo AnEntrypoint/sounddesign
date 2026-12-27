@@ -45,7 +45,7 @@
   {
    "name": "Pad attack and release",
    "sweet": "3 to 4 s",
-   "range": "1 to 8 s (est.)",
+   "range": "1 to 8 s",
    "below": "the block smear is heard as a dull attack",
    "above": "chords run into each other",
    "moves": "tempo and chord length",
@@ -54,7 +54,7 @@
   {
    "name": "Removing harmonic 1",
    "sweet": "cut harmonic 1 exactly, nothing else",
-   "range": "harmonics 1 to 3 (est.)",
+   "range": "harmonics 1 to 3",
    "below": "the clash with kick or sub stays",
    "above": "the note becomes thin and seems to jump an octave up",
    "moves": "only where another layer supplies the low end",
@@ -63,7 +63,7 @@
   {
    "name": "Removing the low harmonics of a very low saw",
    "sweet": "everything under about harmonic 20",
-   "range": "harmonic 10 to 40 (est.)",
+   "range": "harmonic 10 to 40",
    "below": "rumble when a band-pass closes",
    "above": "only thin ticks are left",
    "moves": "the lower the note, the more harmonics go",
@@ -81,7 +81,7 @@
   {
    "name": "Scale snapping, purity",
    "sweet": "close to 100 %",
-   "range": "70 to 100 % (est.)",
+   "range": "70 to 100 %",
    "below": "out of tune partials remain",
    "above": "watery holes between notes at the threshold end",
    "moves": "noisy sources need more",
@@ -161,12 +161,8 @@
    "change": "Keep the lowest four partials steady, move the pitch of all partials above them by a little random noise and let that group enter later. It reads as breath over a reed."
   },
   {
-   "name": "Listening to what a tamer removes",
-   "change": "Put a dynamic resonance tamer on a layer and use only what it takes out as a new layer. The plucky resonance is isolated. Give the other layer the same settings, so that a gap waits for it. Do this before delay and reverb."
-  },
-  {
    "name": "Bubbling spectral echo",
-   "change": "An echo that works on each frequency band by itself. Time free of the tempo, 60 to 400 ms, moved by a slow smooth random of 0.1 to 0.5 Hz: pitched bubbles. Blur spreads the bands into a strange room. A freeze control holds the tail or only some bands. A small analysis size makes it coarse. Feedback 40 to 70 %. The numbers are our estimate."
+   "change": "An echo that works on each frequency band by itself. Time free of the tempo, 60 to 400 ms, moved by a slow smooth random of 0.1 to 0.5 Hz: pitched bubbles. Blur spreads the bands into a strange room. A freeze control holds the tail or only some bands. A small analysis size makes it coarse. Feedback 40 to 70 %. Estimate: all numbers."
   },
   {
    "name": "Denoiser with the wrong target",
@@ -182,7 +178,7 @@
   },
   {
    "name": "Falling partials from moving slices",
-   "change": "A saw chord. First a chorus and a little reverb, so there are more partials and a smear to work on. Then a splitter that deals the spectrum into many repeating slices over four outputs, of which only one or two are heard. A very slow LFO, 0.03 to 0.2 Hz by our estimate, changes the NUMBER of slices: they get narrower and more numerous and walk over the partials of the saw. It is heard as falling, almost arpeggiated notes and not as a phaser. A slow random on the synth's own low-pass, more reverb and a multiband compressor behind it. Pads and chords suit best, leads too. Put the speed of the LFO on a control."
+   "change": "A saw chord. First a chorus and a little reverb, so there are more partials and a smear to work on. Then a splitter that deals the spectrum into many repeating slices over four outputs, of which only one or two are heard. A very slow LFO, 0.03 to 0.2 Hz (estimate), changes the NUMBER of slices: they get narrower and more numerous and walk over the partials of the saw. It is heard as falling, almost arpeggiated notes and not as a phaser. A slow random on the synth's own low-pass, more reverb and a multiband compressor behind it. Pads and chords suit best, leads too. Put the speed of the LFO on a control."
   },
   {
    "name": "Two splitters in a row",
@@ -230,7 +226,8 @@
   "resampling-and-freezing",
   "stereo-width",
   "additive-synthesis",
-  "spectral-delay"
+  "spectral-delay",
+  "lead-layering"
  ],
  "terms": [
   "spectral",

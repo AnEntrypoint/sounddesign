@@ -1,0 +1,178 @@
+{
+ "slug": "drawn-wavetables",
+ "title": "Wavetables drawn and shaped by hand",
+ "section": "synthesis",
+ "summary": "Two to four key frames drawn or processed in the table editor and filled in between. One position control then replaces a filter sweep, a fold or an FM depth, always in key and without phase shift.",
+ "choose": "When a movement shall follow the keys exactly, or when the real filter has to stay free. To print a patch or a recording into a table take wavetables, for speech speech-tables. If a warp control on a plain saw already does it no table is needed.",
+ "why": "A table editor works on one cycle at a time, so a filter, a fold or a phase smear drawn into it belongs to the note and not to fixed frequencies. The oscillator only fades between finished waves, which costs little and is the same at each note.",
+ "steps": [
+  "Begin with one saw or sine cycle in the first frame and the same one in the last.",
+  "Give both end frames their final sound: a low band-pass in the first and a high one in the last, a phase smear of opposite sign, or 1 and 8 repeats of the cycle.",
+  "Listen to both ends. They are the limits of the later sweep, so both have to sound good.",
+  "Let the tool fill the frames between. 8 to 16 clearly different frames are enough, 256 for a filter sweep.",
+  "Processes over the whole table go in this order: window that brings both ends of the cycle to zero, band-pass, fold, low-pass against the fizz.",
+  "Bring all frames to equal loudness, line up the phase of the fundamentals, remove offset.",
+  "Go through the table slowly on a LOW note and mark dead or quiet places. Change the order of the frames or lift these few with a little drive.",
+  "Play it: position by a new random value per note, by an envelope of 60 to 500 ms, or by an LFO of 1 to 4 bars."
+ ],
+ "settings": [
+  {
+   "name": "Key frames drawn by hand",
+   "sweet": "2 to 4",
+   "range": "2 to 16",
+   "below": "no movement",
+   "above": "unrelated colours",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Frames for a smooth travel",
+   "sweet": "about 10",
+   "range": "2 to 256",
+   "below": "a jump",
+   "above": "tiny changes nobody hears, or restlessness",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Repeats of the wave inside one frame",
+   "sweet": "whole numbers, up to 8 in the last frame",
+   "range": "1 to 32",
+   "below": "1 is the plain tone, nothing opens",
+   "above": "thin and shrill, the note is lost",
+   "moves": "at 7.5 repeats the ends of the cycle do not meet: a buzz at the seam",
+   "basis": "once"
+  },
+  {
+   "name": "Band-pass in the frames, travel",
+   "sweet": "from harmonic 2 to 4 up to harmonic 16 to 32",
+   "range": "harmonic 1 to 64",
+   "below": "dull",
+   "above": "fizz, aliasing in high notes",
+   "moves": "register",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fold on top, frequency",
+   "sweet": "0.5 in the first to 1.5 in the last frame",
+   "range": "0 to 3",
+   "below": "nothing happens",
+   "above": "hiss",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Steps of a cycle drawn as a row of values",
+   "sweet": "16 to 64",
+   "range": "8 to 256",
+   "below": "a rough, organ-like buzz",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The sweep has no dead place and no jump in level.",
+  "The table sounds right over three octaves.",
+  "With the position still ten notes are identical."
+ ],
+ "faults": [
+  {
+   "hear": "A dead spot with few overtones between two frames",
+   "cause": "neighbours cancel half way",
+   "fix": "Change their order or take one out"
+  },
+  {
+   "hear": "Jumps in level are heard before the jumps in tone",
+   "cause": "quiet frames",
+   "fix": "Lift only these with a little drive inside the frame"
+  },
+  {
+   "hear": "Low end vanishes in layers",
+   "cause": "fundamentals of the frames stand at different phases",
+   "fix": "Align the phase of the fundamentals and remove offset"
+  },
+  {
+   "hear": "Buzz at the seam of the cycle",
+   "cause": "its ends do not meet, for example at 7.5 repeats",
+   "fix": "Whole numbers, or a soft window at the ends"
+  },
+  {
+   "hear": "Duller after the last process",
+   "cause": "one smoothing or morph too many",
+   "fix": "Go back one version. More processes do not make it better"
+  },
+  {
+   "hear": "Clips although partials were removed",
+   "cause": "what is left still adds up",
+   "fix": "Keep the peaks of every frame below full scale"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Squelch stored in the table",
+   "change": "Draw two to four frames, such as a straight saw, a zigzag saw and an uneven one, joined by a plain waveform blend. Then work on the whole table in this order: a window that presses both ends of the cycle to zero, a band-pass whose cutoff goes up and comes down again across the table, wider in the middle so that it rings less there, a wave folder with a changing amount, last a low-pass that takes the fizz of the folder away. A new random position on each note gives another wet vowel each time. An ordinary low-pass and effects behind it, both still free."
+  },
+  {
+   "name": "Band-pass sweep in the frames, fold on top",
+   "change": "The same saw in the first and the last of 256 frames. First frame through a low band-pass, last one through a high one, with a steeper slope than the filter of the synth has. Fill in between, raise the level, then a sine fold whose frequency goes from 0.5 to 1.5 over the frames. A random value moves the position, a gate cuts it, an echo behind. One control replaces filter and drive, always in key, and the real filter is free."
+  },
+  {
+   "name": "Sine that counts up",
+   "change": "First frame one sine cycle, last frame the same cycle 8 times, everything between filled in by the tool. Moving the position climbs through the harmonics: a sweep without a filter and without its phase shift. As a silent modulator it is a bright one. For a lead or a squelch."
+  },
+  {
+   "name": "Filter sweep drawn into the table",
+   "change": "A complex FM type cycle. On the first and on the last key frame set another phase shift, another filter, low, band, high or comb, and another warp or fold, in this order. An LFO on the position moves all of them at once, for example from distorted to pure. Try drive in front of the comb too. Vertical warp makes a sine squarer without a hard clip, horizontal warp sounds like FM, folding adds overtones, limiting the slope sounds stepped."
+  },
+  {
+   "name": "Dispersion that turns over",
+   "change": "A drawn table of a few key frames, joined by plain or spectral crossfade. The phase smear is negative in the first frame and positive in the last, so a move through the table wobbles. A band-pass sweep can be drawn over the table as well, its gain lower where the resonance gets sharp. The real filter stays free. Cut the lowest one or two harmonics if a sine plays them."
+  },
+  {
+   "name": "FM only in the simple half",
+   "change": "A table that goes sine, triangle, square, saw. Write sine FM into the first part only, modulator at the same pitch, 1.0, or an octave down, 0.5, and let it fade out before the square. On sine and triangle FM gives clear new tones, on square and saw soon only noise. Where the table jumps to the saw put a plain crossfade over that stretch. A comb written over all of it last. The position then goes from an FM tone to a bright plain wave. Random position, gate with a varied pattern."
+  },
+  {
+   "name": "Drawn in a row of steps",
+   "change": "A row of values, both ways, joined smoothly and read by a ramp at the frequency of the note, is one drawn cycle. 16 to 64 steps (estimate), more are finer. Draw two or four very different ones, all read by the SAME ramp, and cross-fade: they can never go out of step. Give each stacked voice another place in the morph: thick and wide without detune."
+  },
+  {
+   "name": "Sine to one rich frame",
+   "change": "Frame A a sine, frame B the single best frame of a rich table. A plain crossfade of level often works best, and an LFO moves it. Soft clip. If the synth has clusters, raise only groups of partials about certain octaves, and use only the settings that stay in tune. A low-pass or a drawn vowel curve behind it. A full bass with a sine at rest."
+  }
+ ],
+ "notes": [
+  "A mild correction, such as less third and fourth harmonic or more fundamental, is best drawn into the wave. It follows every note, which no fixed EQ does.",
+  "Drawn harmonics are cleaner than saturated ones, and don't depend on level. If the third and fourth harmonic are already raised in the wave, turn the saturator's mix down, or the mids get too thick.",
+  "Before you build a table load a saw or square and move one warp control. That is often enough. Inside a table you can give the warp another value on each key frame, for example none, much, none: a phase wobble that comes back to its start.",
+  "A window at the ends of the cycle makes any wild drawing loop without a click. A soft window rounds, a hard square one is brighter, a rippled one adds a colour of its own.",
+  "Turning the phase of ALL partials only slides the wave. Turning every second one, or only the odd ones, changes the outline and the headroom while the spectrum stays the same. Use it for fine tuning and not as a movement.",
+  "A drawn saw with more of its area above the zero line is the punchier one. Such a wave has an offset, so check its headroom and its start.",
+  "Keep an unbaked copy of the drawing in a spare oscillator and save that version with its chain of steps. A printed table can not be taken apart again.",
+  "Small clicks while an editor recalculates mostly vanish once the table is written. Judge the finished one.",
+  "Two extreme single cycles drawn by hand, one jagged and one wavy, with a morph between them and a hand-drawn LFO on the position are already a table that nobody else has.",
+  "Test phase alignment on LOW notes. High up the options sound alike, low down they clearly differ.",
+  "How to draw a cycle partial by partial: additive-synthesis."
+ ],
+ "related": [
+  "wavetables",
+  "additive-synthesis",
+  "speech-tables",
+  "phase-distortion-and-warps",
+  "waveshaping-and-folding",
+  "filter-squelch",
+  "all-pass-dispersion",
+  "oscillator-phase"
+ ],
+ "terms": [
+  "draw a wavetable",
+  "wavetable editor",
+  "key frames",
+  "single cycle",
+  "harmonic sweep",
+  "baked filter",
+  "custom waveform",
+  "morph"
+ ]
+}

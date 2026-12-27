@@ -1,0 +1,147 @@
+{
+ "slug": "middle-and-sides",
+ "title": "Treating middle and sides apart",
+ "section": "mix",
+ "summary": "A stereo sound split into what both sides share and what differs, each with an EQ, compressor, drive or room of its own. One line can be a dry hit in the middle and a pad at the edges.",
+ "choose": "When a layer crowds kick, bass and lead, when a drum loop needs dirt and space at once, or when only one range is too wide. For which sound belongs where see stereo-width, for making a mono sound wide wide-lead. Sounds that are panned hard already gain nothing.",
+ "why": "The middle is left plus right, the sides are left minus right. A change on the sides alone vanishes in mono, a change on the middle alone moves the focus. So the sides can carry room, width and air without covering the centre where kick, bass and voice stand.",
+ "steps": [
+  "Turn left and right into middle and sides: a tool with the mode built in, or two lanes, one only middle, one only sides.",
+  "With nothing else in the lanes check that both together equal the original.",
+  "Sides: low cut at 150 to 250 Hz, 12 to 24 dB per octave. Below 120 Hz nothing may stay there.",
+  "Background layer: low cut of the MIDDLE higher, 300 to 500 Hz, so that the centre is free.",
+  "Middle: drive, attack, dry front. Sides: attack 3 to 6 dB down, plucky range out, gain back up, reverb at 30 to 60 % wet (estimates).",
+  "Let the level of the hit turn the sides down by 6 to 12 dB, release 100 to 250 ms (estimate), so that the room opens between the hits.",
+  "Set the balance, sides 0 to 3 dB up at most, then press mono: tone and rhythm must stay."
+ ],
+ "settings": [
+  {
+   "name": "Low cut of the sides",
+   "sweet": "150 to 250 Hz",
+   "range": "120 to 500 Hz",
+   "below": "lows vanish in mono",
+   "above": "thin edges",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut of the middle, background layer",
+   "sweet": "300 to 500 Hz",
+   "range": "100 to 800 Hz",
+   "below": "covers bass and lead",
+   "above": "a hole in mono",
+   "moves": "never on kick, bass or lead",
+   "basis": "once"
+  },
+  {
+   "name": "EQ lift or cut on one of the two",
+   "sweet": "1 to 4 dB",
+   "range": "up to 6 dB",
+   "below": "not heard",
+   "above": "the picture tears",
+   "moves": "a first try is usually too strong",
+   "basis": "estimate"
+  },
+  {
+   "name": "Duck of the wet sides by the hits",
+   "sweet": "6 to 12 dB",
+   "range": "3 dB to silence",
+   "below": "blurs the hits",
+   "above": "pumps",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the sides against before",
+   "sweet": "0 to +3 dB",
+   "range": "-6 to +6 dB",
+   "below": "narrow",
+   "above": "weak in mono",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Harder pressing of the sides by a compressor",
+   "sweet": "ratio 1.5 to 2 times that of the middle",
+   "range": "equal to 3 times",
+   "below": "no harm at this end",
+   "above": "the middle seems weak",
+   "moves": "see mix-bus-and-mastering",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Muting the sides leaves a complete, dry part.",
+  "In mono only the room gets smaller.",
+  "Kick, snare and voice are clearer than before at the same level."
+ ],
+ "faults": [
+  {
+   "hear": "Colour changes though all effects are off",
+   "cause": "the split does not add up again",
+   "fix": "Same delay in both lanes, no filters in the split"
+  },
+  {
+   "hear": "Loop gets blurred and roomy",
+   "cause": "the sides were distorted",
+   "fix": "Drive the middle, leave the sides clean"
+  },
+  {
+   "hear": "Lows wander",
+   "cause": "low end left in the sides",
+   "fix": "Low cut on the sides at 120 Hz or higher"
+  },
+  {
+   "hear": "Part disappears in mono",
+   "cause": "its main range was moved to the sides",
+   "fix": "Bring 3 dB of it back to the middle"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Low cut by middle and side",
+   "change": "For a background layer: cut the lows of the middle far up, 300 to 500 Hz, and those of the sides less, 150 to 250 Hz. The layer seems wider and leaves the centre to kick, bass and lead. Then check the mids; if they are still crowded, cut both. Keep the cut of the sides above 120 Hz, so that the rule for mono lows holds. Estimate: all numbers."
+  },
+  {
+   "name": "Driven middle, wet sides",
+   "change": "For a drum loop. Two lanes, one only middle, one only sides. Middle: EQ first, boomy lows down and snare mids up, then distortion, since the EQ decides what is driven. Sides: reverb, then chorus. The level of the loop turns this reverb down by 6 to 12 dB (estimate), so the hits stay dry and the space opens between them. Even a small share of the whole gives depth and excitement."
+  },
+  {
+   "name": "Hit in the middle, pad at the sides",
+   "change": "A punchy stereo synth line in two lanes, one only middle, one only sides. Sides: transient shaper with the attack down, an EQ that takes out the plucky range, gain back up, reverb. Middle: more attack, less sustain. The same line is a hit and a pad at once, and kick, snare and hats get room. First check with all effects off that both lanes together equal the original."
+  },
+  {
+   "name": "Narrow or widen only one range",
+   "change": "A width knob flattens the whole sound, also the highs that were narrow already. Take an EQ band on the SIDE signal and lower just the range that is too wide, often the mids of a lead. The other way round for side sounds: lower the MIDDLE in their mids, or lift the sides in the highs. 1 to 4 dB (estimate), a first try is usually too strong. Then a little overall width, if still needed."
+  },
+  {
+   "name": "Compressor on middle and sides of a mix",
+   "change": "Middle: soft knee, little compression, since low end, kick and percussion stand there. Sides: higher ratio, so the stereo field comes forward. Compare at equal loudness and in mono, where louder sides vanish."
+  }
+ ],
+ "notes": [
+  "Any effect with separate left and right controls also works on middle and sides: turn left and right into middle and sides in front of it and back behind it. Two compressors or two distortions then do two different jobs.",
+  "In a frequency split leave each lane fully wet, since dry signal mixed back in spoils the split. With middle and sides a partial mix is fine.",
+  "If only one range is too narrow or too wide treat only this band on the group.",
+  "Width per band keeps the lows narrow while mids or highs open. Good on a group of sounds, doubtful on a master.",
+  "A sound that is panned hard already needs no middle and side treatment."
+ ],
+ "related": [
+  "stereo-width",
+  "wide-lead",
+  "eq-and-masking",
+  "mix-bus-and-mastering",
+  "compression-and-transients",
+  "reverb-choices",
+  "percussion-loops"
+ ],
+ "terms": [
+  "mid side",
+  "m/s",
+  "mid side eq",
+  "side channel",
+  "centre and sides",
+  "mid side compression",
+  "ms processing"
+ ]
+}

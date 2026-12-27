@@ -31,7 +31,7 @@
    "range": "40 to 120 % of the note",
    "below": "a tick",
    "above": "the next note starts bright and blurred",
-   "moves": "note length. Measure the first three quarters of the note in ms and start there; 107 ms was the taught example",
+   "moves": "note length. Measure the first three quarters of the note in ms and start there, 107 ms for example",
    "basis": "several"
   },
   {
@@ -49,13 +49,13 @@
    "range": "0 to 60 %",
    "below": "very dry",
    "above": "a buzz without shape",
-   "moves": "20 % is the taught start, 15 % is tighter with more punch. Up to 30 % for a rounder, longer note, higher still for offbeat notes",
+   "moves": "start at 20 %, 15 % is tighter with more punch. Up to 30 % for a rounder, longer note, higher still for offbeat notes",
    "basis": "once"
   },
   {
    "name": "Key tracking",
    "sweet": "100 %",
-   "range": "50 to 100 % (estimate)",
+   "range": "50 to 100 %",
    "below": "high notes turn dull",
    "above": "above 100 % high notes get sharp",
    "moves": "",
@@ -63,11 +63,11 @@
   },
   {
    "name": "Base cutoff",
-   "sweet": "at the note's fundamental",
-   "range": "-12 to +24 semitones from it (estimate)",
+   "sweet": "at the note's fundamental, 80 to 90 Hz for a rolling bass an octave up, about 100 Hz for long notes",
+   "range": "-12 to +24 semitones from it",
    "below": "the fundamental itself is filtered away",
    "above": "always buzzing",
-   "moves": "80 to 90 Hz was used for a rolling bass, just at the note, so that the sweep never quite arrives there. For long notes just above the fundamental, 99 Hz was used, or the tail goes silent",
+   "moves": "just at the note the sweep never quite arrives there. For long notes stay just above the fundamental, or the tail goes silent",
    "basis": "several"
   },
   {
@@ -91,7 +91,7 @@
   {
    "name": "Smoothing of drawn curves",
    "sweet": "0",
-   "range": "0 to 2 ms (estimate)",
+   "range": "0 to 2 ms",
    "below": "no harm at this end",
    "above": "the hit is rounded off",
    "moves": "",
@@ -166,7 +166,7 @@
   }
  ],
  "notes": [
-  "Low-pass slope for psytrance bass: 18 dB sits between 12 dB, which can leave buzz, and 24 dB, which closes too fast. 12 dB with resonance 0 was also taught as the cleanest after a comparison of all slopes, so step through them on the loop.",
+  "Low-pass slope for psytrance bass: 18 dB sits between 12 dB, which can leave buzz, and 24 dB, which closes too fast. In some synths 12 dB with resonance 0 is the cleanest, so step through the slopes on the loop.",
   "Several layers must go through one filter per voice with one envelope. Two separate envelopes don't always restart at the same instant.",
   "In our own instrument, opening times of 1 to 20 ms read as a pluck and 0.2 to 2 s as a pad. A resonance that falls over 50 to 300 ms reads as a twang.",
   "An envelope with four stages mostly lets you bend the fall. A one-shot LFO has as many points as you want: a fat, curved hit and a clean end in one curve. Take the envelope for a quick start and the drawn curve when hit and tail need different shapes.",

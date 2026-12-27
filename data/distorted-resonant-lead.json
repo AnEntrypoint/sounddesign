@@ -7,13 +7,13 @@
  "why": "The filter ring is a sine that does not belong to the note. Note and ring meet in the distortion and make sum and difference tones. Another cutoff gives other differences, so the cutoff picks the clash. Simple waves leave the distortion something ordered to work on. Rich waves come out as noise.",
  "steps": [
   "Mix a saw and a square. Bring in a second saw one octave up late, for whine. Route all into the filter.",
-  "Use a 12 dB band-pass. Raise the resonance until you hear a high steady whistle.",
-  "Set one voice, legato, glide always on and very short, 10 to 40 ms. Each note then swoops into pitch with a small whoop.",
-  "Put three different distortions in series, for example diode with the drive nearly full, tube, and a pedal type. Turn the output of each down.",
+  "Use a 12 dB band-pass at 700 Hz to 3 kHz. Raise the resonance until you hear a high steady whistle, 90 to 95 % on most synths.",
+  "Set one voice, legato, glide always on and very short, 10 to 40 ms. Each note then swoops into pitch with a small whoop. Level: attack 0 to 2 ms, sustain full, release 20 to 50 ms (estimate).",
+  "Put three different distortions in series, for example diode with the drive nearly full, tube, and a pedal type, 12 to 30 dB each. Turn the output of each down by about as much.",
   "Pull the oscillator levels to zero and raise them slowly. The level into the filter changes how the resonance behaves. An equal mix is rarely best.",
-  "Only now set velocity to cutoff and write a fixed velocity pattern. Before the drive is in place you cannot judge it.",
-  "Add a faint ping-pong delay. Cut the lows and some top, then lift the presence band a little.",
-  "Add a small, damped, barely heard reverb. Put a compressor last with 5 to 15 ms attack to push the starts forward."
+  "Only now set velocity to cutoff, 1 to 2 octaves (estimate), and write a fixed velocity pattern. Before the drive is in place you cannot judge it.",
+  "Add a faint ping-pong delay, dotted 1/8 at 10 to 15 % mix. Cut the lows at 250 Hz and the top at 8 to 10 kHz, then lift 3 to 5 kHz by 1 to 2 dB (estimates).",
+  "Add a small, damped, barely heard reverb, 0.3 to 0.8 s at 5 to 10 %. Put a compressor last with 5 to 15 ms attack to push the starts forward."
  ],
  "settings": [
   {
@@ -27,11 +27,11 @@
   },
   {
    "name": "Resonance",
-   "sweet": "just into whistling",
+   "sweet": "just into whistling, 90 to 95 % on most synths",
    "range": "70 to 100 %",
    "below": "fuzz without character",
    "above": "only the whistle remains",
-   "moves": "oscillator level: hotter input damps the ring",
+   "moves": "oscillator level: hotter input damps the ring. The percent are an estimate",
    "basis": "once"
   },
   {
@@ -90,11 +90,11 @@
   },
   {
    "name": "Delay for the stepped version",
-   "sweet": "dotted eighth, strong",
+   "sweet": "dotted eighth, 25 to 35 % mix, 40 to 55 % feedback",
    "range": "eighth to dotted quarter",
    "below": "cluttered",
    "above": "loses the beat",
-   "moves": "",
+   "moves": "the time is well founded, the percent are an estimate",
    "basis": "once"
   }
  ],
@@ -147,8 +147,7 @@
  "notes": [
   "A cutoff pattern that repeats sounds intentional. True chance sounds like an effect. Choose by role.",
   "General recipe for older lead styles: one plain wave, a ringing filter, as much distortion of different kinds as fits, and expression by cutoff.",
-  "Write the pattern at one pitch and transpose the instrument to the key.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+  "Write the pattern at one pitch and transpose the instrument to the key."
  ],
  "related": [
   "acid-lead",

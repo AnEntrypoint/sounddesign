@@ -12,7 +12,7 @@
   "Take harmonic 1 out of the odd copy if the sound goes below 200 Hz. Put it back as a plain sine in the middle.",
   "Pan the first left and the second right, both on one control: 0 is mono, 10 % is subtle, 50 to 100 % full.",
   "Whatever moves the wave position or warp must move both copies alike.",
-  "Filter, envelope and drive: one filter for both, the same settings on each side. Drive each side alone, not the sum.",
+  "Filter, envelope and drive: one filter for both, the same settings on each side, for example a low-pass of 24 dB at 2 to 6 kHz with 20 to 40 % resonance and an envelope of 1 to 2 octaves, 200 to 400 ms. Drive each side alone by 6 to 12 dB, not the sum (numbers are estimates).",
   "Check in mono: level and tone must stay."
  ],
  "settings": [
@@ -27,7 +27,7 @@
   },
   {
    "name": "Level of each half",
-   "sweet": "-10 dB, then by ear",
+   "sweet": "-10 dB each",
    "range": "-14 to -6 dB",
    "below": "weaker than the single wave",
    "above": "too loud against the single wave",
@@ -172,7 +172,8 @@
   "wavetables",
   "lead-layering",
   "growl-bass",
-  "oscillator-phase"
+  "oscillator-phase",
+  "middle-and-sides"
  ],
  "terms": [
   "stereo lead",

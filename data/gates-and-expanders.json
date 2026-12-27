@@ -22,7 +22,7 @@
    "range": "1 to 10 dB above it",
    "below": "noise opens it",
    "above": "quiet word ends disappear",
-   "moves": "the way is taught, the dB are our estimate",
+   "moves": "Estimate: the dB",
    "basis": "estimate"
   },
   {
@@ -129,7 +129,7 @@
  "variants": [
   {
    "name": "Huge stab with a reverb that stops",
-   "change": "A saw stack, 5 to 9 voices, 15 to 30 cents of detune, a short chord. Behind it a large reverb, 3 to 6 s, 40 to 70 % wet, then the gate, then a filter. Threshold so that the stab with its first room passes and the long tail is cut. The filter stands BEHIND the gate, so that cutoff moves do not change the level at which it works. The reverb gives size and tone, the gate takes its length, so it is very big and leaves the mix free. In bare sections let more tail through. The order is taught, all numbers are our estimate."
+   "change": "A saw stack, 5 to 9 voices, 15 to 30 cents of detune, a short chord. Behind it a large reverb, 3 to 6 s, 40 to 70 % wet, then the gate, then a filter. Threshold so that the stab with its first room passes and the long tail is cut. The filter stands BEHIND the gate, so that cutoff moves do not change the level at which it works. The reverb gives size and tone, the gate takes its length, so it is very big and leaves the mix free. In bare sections let more tail through. Estimate: all numbers."
   },
   {
    "name": "Tail sucked away",
@@ -137,11 +137,11 @@
   },
   {
    "name": "Speech for psytrance",
-   "change": "Speech sample: gate first, then extreme drive, 20 to 35 dB, hard compression, maybe a band-pass at 400 Hz to 4 kHz. The gate keeps music and room between the words from becoming as loud as the words. The dB and Hz are our estimate."
+   "change": "Speech sample: gate first, then extreme drive, 20 to 35 dB, hard compression, maybe a band-pass at 400 Hz to 4 kHz. The gate keeps music and room between the words from becoming as loud as the words. Estimate: the dB and Hz."
   },
   {
    "name": "Shorter room, stronger hit",
-   "change": "An expander on a drum or a drum loop: threshold just under the hits, range 6 to 10 dB, release 60 to 150 ms. Hits stand out and the room steps back. The numbers are our estimate."
+   "change": "An expander on a drum or a drum loop: threshold just under the hits, range 6 to 10 dB, release 60 to 150 ms. Hits stand out and the room steps back. Estimate: all numbers."
   },
   {
    "name": "Gate opened by another sound",

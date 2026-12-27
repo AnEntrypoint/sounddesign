@@ -67,7 +67,7 @@
    "range": "half a bar to one bar",
    "below": "the restart is not felt",
    "above": "the groove stops",
-   "moves": "few or no notes there are taught",
+   "moves": "few or no notes",
    "basis": "once"
   },
   {
@@ -124,7 +124,7 @@
  "variants": [
   {
    "name": "Slide across the kick",
-   "change": "Glide on, notes overlapped. A high note, 5 to 12 semitones up, starts where the kick is and slides down. The ducking hides the middle of the slide, and the ear hears its start and its arrival. The interval is our estimate."
+   "change": "Glide on, notes overlapped. A high note, 5 to 12 semitones up, starts where the kick is and slides down. The ducking hides the middle of the slide, and the ear hears its start and its arrival. Estimate: the interval."
   },
   {
    "name": "Two copies",
@@ -132,15 +132,15 @@
   },
   {
    "name": "Boomier kick for it",
-   "change": "A kick with a strong click says psytrance, a boom with a soft top says techno. A multiband transient shaper turns one into the other: lows (under 150 Hz) longer and stronger, highs (over 2 kHz) with a softer attack. The bands are our estimate."
+   "change": "A kick with a strong click says psytrance, a boom with a soft top says techno. A multiband transient shaper turns one into the other: lows (under 150 Hz) longer and stronger, highs (over 2 kHz) with a softer attack. Estimate: the bands."
   },
   {
    "name": "Slow attack in place of a ducker",
-   "change": "A sine on one note, D sharp at 125 BPM in the taught case, highs cut. The attack is raised until each hit fades in behind the kick: 30 to 120 ms by our estimate. The kick gets its room without any ducking curve. Simple and even. For notes that cross the kick, or a push that differs from beat to beat, take the drawn curve."
+   "change": "A sine on one note, for example D sharp at 125 BPM, highs cut. The attack is raised until each hit fades in behind the kick: 30 to 120 ms (estimate). The kick gets its room without any ducking curve. Simple and even. For notes that cross the kick, or a push that differs from beat to beat, take the drawn curve."
   },
   {
    "name": "Plucky mid layer over the sub",
-   "change": "The other way to techno bass, for when kick and sub alone leave the mids bare. An unusual wavetable on the SAME note as the sub in a rhythm of its own with swing, low-pass with a short envelope, 60 to 150 ms, tight level. Compressor, a very small short reverb of 0.2 to 0.5 s, a widener at a low setting, a top cut mixed in part. Low cut at 120 to 200 Hz. The sub has its highs out, this layer its lows, both in one group ducked by the kick. Weight below, rhythm above. The numbers are our estimate."
+   "change": "The other way to techno bass, for when kick and sub alone leave the mids bare. An unusual wavetable on the SAME note as the sub in a rhythm of its own with swing, low-pass with a short envelope, 60 to 150 ms, tight level. Compressor, a very small short reverb of 0.2 to 0.5 s, a widener at a low setting, a top cut mixed in part. Low cut at 120 to 200 Hz. The sub has its highs out, this layer its lows, both in one group ducked by the kick. Weight below, rhythm above. Estimate: all numbers."
   }
  ],
  "notes": [

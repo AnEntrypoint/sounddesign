@@ -10,7 +10,7 @@
   "If energy is missing, thin the last bar: bass out, then percussion, one gap before the beat.",
   "If a warning is missing, pick one or two of the track's sounds as section enders and use them at every end, in the same place.",
   "If the colours differ too much, send both parts through one strong effect. Close it over 4 beats, cut at the darkest point, open it on the new part.",
-  "If the keys differ, put one linking chord between them. See melody-and-scale.",
+  "If the keys differ, put one linking chord between them. See chords-and-voicing.",
   "Print the effect as audio, cut on the beat, fade 5 to 20 ms.",
   "Leave the first beat of the new part dry.",
   "Compare with the bare cut at equal loudness. If the cut wins, keep the cut."
@@ -181,7 +181,7 @@
   },
   {
    "name": "Pitch glitch from tiny slices",
-   "change": "For the last beats before a drop. Take the tail of a rendered lead, keep every second sixteenth and cut each to a different tiny length, 3 to 25 ms by our estimate. Repeat each slice end to end until its gap is full. A slice of 5 ms repeated is a tone of 200 Hz, so the lengths make the pitches. Off the grid is fine here. Swap the order by ear and set the last block to 1/64 on the grid, so that the groove locks before the drop. Equal lengths sound static. No take can be repeated exactly, so aim for the type."
+   "change": "For the last beats before a drop. Take the tail of a rendered lead, keep every second sixteenth and cut each to a different tiny length, 3 to 25 ms (estimate). Repeat each slice end to end until its gap is full. A slice of 5 ms repeated is a tone of 200 Hz, so the lengths make the pitches. Off the grid is fine here. Swap the order by ear and set the last block to 1/64 on the grid, so that the groove locks before the drop. Equal lengths sound static. No take can be repeated exactly, so aim for the type."
   },
   {
    "name": "Caught wash",
@@ -189,11 +189,11 @@
   },
   {
    "name": "Drums through a heavy space",
-   "change": "The drum loop through a granular and reverb chain for the last 1 to 2 bars, then back to dry on the drop. Strong contrast for no writing. The length is our estimate."
+   "change": "The drum loop through a granular and reverb chain for the last 1 to 2 bars, then back to dry on the drop. Strong contrast for no writing. Estimate: the length."
   },
   {
    "name": "Drawn tape stop",
-   "change": "Draw the playback speed over a buffer: a flat line is normal, a ramp down to zero is a tape stop, a ramp up a start. Bend only the last slot of the bar, 1/4 to 1/2 a bar by our estimate, so that the groove stays. A curve that falls slowly first and then fast sounds like a real machine."
+   "change": "Draw the playback speed over a buffer: a flat line is normal, a ramp down to zero is a tape stop, a ramp up a start. Bend only the last slot of the bar, 1/4 to 1/2 a bar (estimate), so that the groove stays. A curve that falls slowly first and then fast sounds like a real machine."
   },
   {
    "name": "Lead that takes over a slowing gate",
@@ -225,11 +225,7 @@
   },
   {
    "name": "One knob from filter to space",
-   "change": "On a group: a high-pass that rises, 30 Hz to 1 kHz, and with the same knob a reverb that opens, for synths also an echo whose feedback grows. The thinner the sound the more echo. It covers the hole that the lows leave and is more alive than a bare filter. The ends are our estimate, keep the feedback under 85 %."
-  },
-  {
-   "name": "Band-pass from busy to bare",
-   "change": "To land in kick and bass alone: percussion out, a band-pass over kick and bass swept from low to high, bass stays in, the lead carries the momentum. Cut the lead on the drop and leave its echo. See build-ups."
+   "change": "On a group: a high-pass that rises, 30 Hz to 1 kHz, and with the same knob a reverb that opens, for synths also an echo whose feedback grows. The thinner the sound the more echo. It covers the hole that the lows leave and is more alive than a bare filter. Estimate: the ends, keep the feedback under 85 %."
   }
  ],
  "notes": [
@@ -243,22 +239,19 @@
   "One single hit of a harsh signature lead right at the break is stronger than a line of it.",
   "Before you add a pad for the background raise reverb and feedback on a lead that is already there at the end of its part. The atmosphere then belongs to the track.",
   "A pull into the drop made from your own bass or kick: reverse-and-swell.",
-  "Reverb on the lows is normally wrong. As a short gesture in builds and breaks it is good, if the one control that brings it also takes it away at once on the drop."
+  "Reverb on the lows is normally wrong. As a short gesture in builds and breaks it is good, if the one control that brings it also takes it away at once on the drop.",
+  "For a transition: much distortion, a high-pass that opens inwards, slow panning through the bar, printed. Repeat one slice on the beat and let the last bit ring on."
  ],
  "related": [
   "risers",
   "reverse-and-swell",
   "impacts",
-  "bit-and-rate-reduction",
   "tension-and-release",
   "variation-over-bars",
   "drum-rolls-and-fills",
   "delay-throws",
-  "goa-arp",
-  "sync-lead",
   "sliced-fills",
   "pre-drop",
-  "reverb-as-instrument",
   "build-ups"
  ],
  "terms": [

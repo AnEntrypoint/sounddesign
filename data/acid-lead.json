@@ -2,18 +2,18 @@
  "slug": "acid-lead",
  "title": "Acid lead",
  "section": "leads",
- "summary": "A sliding saw through a resonant filter whose peak is the real melody. Covers the classic low-pass line and a freer line with two wandering peaks.",
- "choose": "Choose it for lines that talk and squirm over a steady beat, in the mids or as a mid layer over a sine sub. For a wilder, broken tone take the distorted resonant lead. For single wet accents take the filter squelch. If the part must carry harmony, acid is too narrow: use a stab or a supersaw.",
- "why": "A saw holds every harmonic, so a moving resonant peak lights them one after another and the ear follows the peak. Slides carry the peak along between notes. Distortion after the filter turns the peak into new harmonics that follow its movement. Two peaks that move apart behave like a mouth that says no known vowel.",
+ "summary": "A sliding saw through a resonant filter whose peak is the real melody.",
+ "choose": "Choose it for lines that talk and squirm over a steady beat, in the mids or as a mid layer over a sine sub. For a wilder, broken tone take the distorted resonant lead. For two peaks that wander apart two-peak-lead. For single wet accents take the filter squelch. If the part must carry harmony, acid is too narrow: use a stab or a supersaw.",
+ "why": "A saw holds every harmonic, so a moving resonant peak lights them one after another and the ear follows the peak. Slides carry the peak along between notes. Distortion after the filter turns the peak into new harmonics that follow its movement.",
  "steps": [
   "Use one saw, one voice, legato. A little sub square is allowed when no other bass plays.",
   "Use a resonant low-pass, 18 to 24 dB. Set the cutoff low, about 200 to 500 Hz, and the resonance just below whistling.",
-  "Let an envelope with zero sustain open it by 2 to 4 octaves.",
+  "Let an envelope with attack 0 and sustain 0 open it by 2 to 4 octaves, decay 120 to 200 ms for a tight line, about 340 ms for a singing one. Level: attack 0 to 2 ms, sustain 60 to 100 %, release 10 to 30 ms (estimate).",
   "Overlap the notes that shall slide, leave a gap before the others. Accent some notes with more envelope depth and level.",
   "Add a slow cutoff movement over one bar or more, or play the cutoff and resonance by hand.",
-  "Chorus lightly, then distort after the filter, then EQ. A phaser and a second EQ in the same chain are fine.",
-  "Add a dotted eighth delay with moderate feedback. Prefer it to reverb, which clouds the slides.",
-  "If a sine sub plays the lows, cut the acid below 120 to 200 Hz and place it on the accents of the sub line."
+  "Chorus lightly, 10 to 20 % mix, then distort by 6 to 18 dB after the filter, then EQ with a soft dip at 3 kHz. A phaser and a second EQ in the same chain are fine.",
+  "Add a dotted eighth delay with 30 to 45 % feedback at 15 to 30 % mix. Prefer it to reverb, which clouds the slides.",
+  "Low cut at about 250 Hz when a bass plays, 150 Hz over a bare sine sub, in front of echo and reverb. Place the notes on the accents of the sub line."
  ],
  "settings": [
   {
@@ -49,7 +49,7 @@
    "range": "40 ms to 1 s",
    "below": "ticks",
    "above": "steps blend",
-   "moves": "at 145 BPM a sixteenth is 103 ms. 340 ms is taught, the short times are our estimate",
+   "moves": "at 145 BPM a sixteenth is 103 ms. The short times are estimates",
    "basis": "once"
   },
   {
@@ -67,7 +67,7 @@
    "range": "20 to 220 ms",
    "below": "reads as a new note",
    "above": "line smears",
-   "moves": "tempo, distance, and how long the tied note lasts: a bend of more than 100 ms needs a tied note longer than a sixteenth. 110 and 160 ms are taught, the short times are our estimate",
+   "moves": "tempo, distance, and how long the tied note lasts: a bend of more than 100 ms needs a tied note longer than a sixteenth. The short times are estimates",
    "basis": "several"
   },
   {
@@ -94,17 +94,8 @@
    "range": "sixteenth to dotted quarter, up to 65 %",
    "below": "dry",
    "above": "covers the slides",
-   "moves": "time is taught in several lessons, also dotted 1/4 for a sparse bent line. The feedback is our estimate",
+   "moves": "dotted 1/4 for a sparse bent line. The feedback is an estimate",
    "basis": "several"
-  },
-  {
-   "name": "Random steps on two peaks",
-   "sweet": "1/16 on one, 1/8 or dotted 1/8 on the other",
-   "range": "1/32 to 1/4",
-   "below": "flutter",
-   "above": "too slow for a rhythm",
-   "moves": "",
-   "basis": "once"
   },
   {
    "name": "Low cut when a bass plays",
@@ -117,7 +108,7 @@
   },
   {
    "name": "Second envelope for accents",
-   "sweet": "half the length of the first, 5 to 10 % on cutoff, 15 to 20 % on resonance, a little on drive",
+   "sweet": "half the length of the first, 5 to 10 % on cutoff, 15 to 20 % on resonance, 5 % on drive",
    "range": "a tenth to two thirds of the length",
    "below": "no bite",
    "above": "sharp, shouts",
@@ -130,7 +121,7 @@
    "range": "2 to 4.5 kHz, 0 to 5 dB",
    "below": "it stings at every peak",
    "above": "a deep cut takes the character with the bite",
-   "moves": "the place and the shape are taught, the dB are our estimate",
+   "moves": "Estimate: the dB",
    "basis": "once"
   }
  ],
@@ -162,11 +153,6 @@
    "fix": "replace it with a filtered delay"
   },
   {
-   "hear": "Two peaks sound like one vowel",
-   "cause": "both follow one source",
-   "fix": "use two sources with different rates"
-  },
-  {
    "hear": "Slides are not heard",
    "cause": "The note has died before it arrives",
    "fix": "More sustain, or link glide and sustain on one control"
@@ -179,20 +165,8 @@
  ],
  "variants": [
   {
-   "name": "Two wandering peaks",
-   "change": "Feed one saw into a high-pass and a band-pass, 12 dB each, both resonant, cutoffs separate. Move each with its own slow smooth chaos. They cross, part and meet, unlike a formant filter. Follow with a hot diode distortion, output down, a widener, a filtered dotted ping-pong delay with raised feedback, and reverb. Play a short phrase, let it echo for some bars, then answer with a slightly changed one."
-  },
-  {
-   "name": "Stepped vowels",
-   "change": "Same patch, both sources on synced sample and hold: one at 1/16, the other at 1/8, later dotted 1/8. Held notes become rhythm and the vowel order keeps shifting."
-  },
-  {
    "name": "Plucked acid note",
    "change": "Give cutoff and resonance each their own short pluck envelope. Draw a stepped pitch curve over 12 semitones. Slope one step and it reads as a slide within a single note."
-  },
-  {
-   "name": "Acid over a sub",
-   "change": "Write the sine sub first. Put the acid only on the accents of its off-kick notes and filter its lows out."
   },
   {
    "name": "Two saws",
@@ -219,90 +193,49 @@
    "change": "A low-pass with resonance far up and a step pattern on the cutoff, the depth set separately for two layers. The melody comes from the steps, not only from the notes. As single hits it is a bass line."
   },
   {
-   "name": "Goa acid with gates taken away",
-   "change": "The classic bass-line machine, 16 sixteenths all on at first. Mostly root, a few notes on every third step or so: in C minor for example G, two times D sharp, A sharp, G. Then random octaves, accents and slides. Only then switch single steps off while kick and bass play. The notes stay, the rhythm changes, and the line seems to evolve. Shorten the loop over the track, for example to six steps. Low cut at 150 to 250 Hz, a ping-pong echo with only one or two repeats. Plain settings are enough: accents and slides make the acid."
-  },
-  {
    "name": "Two low filters, accent on one control",
-   "change": "One saw, plus a quieter square from the sub into the same filters. Filter one: low-pass 18 dB, very high resonance, drive up. Filter two behind it for the slow sweep, resonance about 25 %, some drive. Envelope one: decay about 340 ms, sustain 0, about 20 % on cutoff and 20 % on resonance. Envelope two, the accent: half as long with a curve of its own, 5 to 10 % on cutoff one, 10 % on cutoff two, 15 to 20 % on resonance, a little on the drive. Strength of the notes to cutoff about 20 %. Control one moves both cutoffs, each from its own start point. Control two scales all accent amounts. One voice, legato, about 160 ms glide. High shelf slightly up, then a soft clip. Low cut at 250 Hz or higher, a brick-wall limiter that only touches the loud part of the sweep, a dotted eighth echo with its lows cut, low mix, then reverb. The depth numbers are percent of one synth, so set them by ear. The type of filter two was not told: a low-pass of 12 dB is our choice."
+   "change": "One saw, plus a quieter square from the sub into the same filters. Filter one: low-pass 18 dB, very high resonance, drive up. Filter two behind it for the slow sweep, resonance about 25 %, some drive. Envelope one: decay about 340 ms, sustain 0, about 20 % on cutoff and 20 % on resonance. Envelope two, the accent: half as long with a curve of its own, 5 to 10 % on cutoff one, 10 % on cutoff two, 15 to 20 % on resonance, a little on the drive. Strength of the notes to cutoff about 20 %. Control one moves both cutoffs, each from its own start point. Control two scales all accent amounts. One voice, legato, about 160 ms glide. High shelf slightly up, then a soft clip. Low cut at 250 Hz or higher, a brick-wall limiter that only touches the loud part of the sweep, a dotted eighth echo with its lows cut, low mix, then reverb. The depth numbers are percent of one synth, so set them by ear. Filter two: a low-pass of 12 dB (estimate)."
   },
   {
    "name": "Bendy band-pass line",
-   "change": "One saw, one voice. Band-pass 24 dB, resonance only about 5 %, drive about 25 %, cutoff low at rest, 300 to 600 Hz by our estimate, and moved by one control with fixed ends through the phrase. Legato, glide about 110 ms, chosen notes overlapped. Then a high-pass with a small bump at its corner, Q about half, straight into a rectifier type distortion at full drive and 70 % mix. Three small wideners: 25 % each of a unison effect and a stereo delay effect, 15 % chorus with unequal delay times. Multiband compression with its mix turned back until the top stops biting. Dotted quarter ping-pong echo, band-filtered, a plate at low mix. Low cut at 250 Hz. More resonance makes it chunkier and more acid. More unison voices make a wider layer."
-  },
-  {
-   "name": "Main lead with a peak at each end",
-   "change": "One saw or pulse, two octaves down. Two resonant filters: a low-pass of 24 dB with about 30 % resonance and a high-pass of 24 dB with about 50 %. The peak of the high-pass is the second voice. Level: sustain 0, decay 300 to 600 ms. A second envelope on the low-pass, strong, about 70 % of the depth, decay about two thirds of the level decay, sustain about 10 %. Then record a long sweep of the low-pass by hand and correct it afterwards. Tube drive about half, mix about half, compression with the output raised for a loud, overdriven tone, an old-style ensemble chorus at 40 % mix, a small reverb at 15 %, low cut at 250 Hz. Outside: widener at 115 to 120 %, echo, a second reverb at about 20 %. Get the grit inside the sound before you mix. The percents are taught, the decay times in ms are our estimate."
+   "change": "One saw, one voice. Band-pass 24 dB, resonance only about 5 %, drive about 25 %, cutoff low at rest, 300 to 600 Hz (estimate), and moved by one control with fixed ends through the phrase. Legato, glide about 110 ms, chosen notes overlapped. Then a high-pass with a small bump at its corner, Q about half, straight into a rectifier type distortion at full drive and 70 % mix. Three small wideners: 25 % each of a unison effect and a stereo delay effect, 15 % chorus with unequal delay times. Multiband compression with its mix turned back until the top stops biting. Dotted quarter ping-pong echo, band-filtered, a plate at low mix. Low cut at 250 Hz. More resonance makes it chunkier and more acid. More unison voices make a wider layer."
   },
   {
    "name": "Wave of the old box",
-   "change": "Before the filter bend the raw wave: a plain saw plus a sine at the same pitch, its phase a little shifted. The sum turns the straight ramp into the rounded, uneven one of the original, and filter and drive then react like it. Do the same for the square. Start with the sine 12 dB under the saw and 30 to 60 degrees, and turn both until the scope shows the bow. The numbers are our estimate."
-  },
-  {
-   "name": "Pattern does the work",
-   "change": "A plain patch. Short notes on the root with some high ones. Take out some second notes, make the note before longer and bend its pitch inside the note to the next tone, on a curved path. High notes need not return to the root, the fifth is a good end. Lower all notes except the accents a little, with strength to level and cutoff. A small pan per note. Open the filter by hand over the loop."
-  },
-  {
-   "name": "New vowel on each note",
-   "change": "One saw, one voice, legato, glide 40 to 100 ms. A hand-drawn, symmetric waveshaper FIRST, so the filter has many partials to cut. Then a filter whose curve morphs through drawn shapes: low-pass, band-pass, vowels. Two separate smoothed random sources: one on the shape, set to the middle so that it goes both ways, one on the cutoff. The notes repeat, the mouth never does. Behind it a limiter with driven input and lowered ceiling, echo and a little reverb. The glide is our estimate."
-  },
-  {
-   "name": "Fast octave switch",
-   "change": "A bass-line machine pattern whose octave control is moved very quickly while the notes play, up and back in steps of 1/16 to 1/32 by our estimate: plinky, bubbling jumps. The old machines did not have it. The filter stays still while you do it."
+   "change": "Before the filter bend the raw wave: a plain saw plus a sine at the same pitch, its phase a little shifted. The sum turns the straight ramp into the rounded, uneven one of the original, and filter and drive then react like it. Do the same for the square. Start with the sine 12 dB under the saw and 30 to 60 degrees, and turn both until the scope shows the bow. Estimate: all numbers."
   },
   {
    "name": "Squeaky square",
    "change": "One square, one voice. Low-pass of the old bass-line type with the resonance at or near its maximum: the squeak is only there with high resonance. Short envelope, a longer tail only on accents. Cutoff swept by hand over the phrase. A drive that suits the sound, then a low cut and the soft dip at about 3 kHz, then echo, a little reverb, limiter, ducking from the kick. Work on the two rows of slides and accents before you touch the filter. The saw is calmer and better for a bass line, the square also serves a progressive bass."
   },
   {
-   "name": "Phrygian line in two passes",
-   "change": "A full clip of sixteenths on the root. Pass one: by chance some notes go up 1 semitone and some down 2, the rest stays: root, flat second, flat seventh. Pass two: by chance some go up 12, some up 24. Random strengths in place of accents. Mute about half of the notes by chance. Every new roll is a usable line. The semitone gives the tension, the octave the energy."
-  },
-  {
    "name": "Lows out, then a pedal",
-   "change": "The drive of the synth switched off. A low cut whose corner you raise until the boom in the drive is gone, 120 to 250 Hz by our estimate, then an overdrive of the green pedal kind with only drive and tone. Or a saturator with a low cut of its own, driven hard. The lows never reach the drive: the line is clear, cuts in the mids, is heard at a lower fader and leaves room for others. A tone control behind the drive does not do the same."
-  },
-  {
-   "name": "Accents before pitches",
-   "change": "Tap the accents of the bar on ONE note. Fill between them with softer notes an octave lower that lead into the accents. Only then change pitches, two or three of them. The line drives from the start, since its rhythm stood before its tune."
+   "change": "The drive of the synth switched off. A low cut whose corner you raise until the boom in the drive is gone, 120 to 250 Hz (estimate), then an mid-heavy pedal overdrive with only drive and tone. Or a saturator with a low cut of its own, driven hard. The lows never reach the drive: the line is clear, cuts in the mids, is heard at a lower fader and leaves room for others. A tone control behind the drive does not do the same."
   }
  ],
  "notes": [
-  "Do not fill every sixteenth in the wandering version. Its echoes are part of the line.",
-  "In the two peak version keep delay and reverb outside the synth, so printed audio can be cut before the effects.",
   "Two things in the notes make a line acid: velocities that differ and some notes that overlap. Without them the best filter sounds plain.",
   "A slide needs sustain. If the amp is a very short pluck the note is gone before the pitch arrives, so raise sustain and glide together.",
   "The fast velocity-driven envelope is the accent. Because it is separate, the slow decay can be turned live from tight to open and every hit keeps its front.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
-  "Count the hits in place of placing them by eye: one, two, change, one, two, three, change. Groups of three, now and then two or four, run across the bar.",
-  "An accent of the old machine is on or off. It is louder and has another decay. Between them is nothing.",
-  "Record the notes once with ALL gates on. You can take notes out later, but not put them back.",
   "Echo with one or two repeats is width. Long feedback is atmosphere and covers the groove. Decide which one you want.",
   "For a long sweep the character of the filter matters more than the oscillators. One saw is enough.",
   "A limiter behind the resonance belongs to the sound: it holds the level while the filter opens.",
   "Two ways make an acid sound win: very close to the original with little modulation, or strong movement of its own while the resonant slide stays audible. If modulation hides that slide it is no longer acid.",
   "Compare acid patches with the same note pattern, or you judge the melody.",
-  "For a small link of two bars a plain version is enough: saw, resonant low-pass, distortion, reverb, echo. It then stays away until the next change.",
-  "What we take for acid is less the wave than how the notes are joined. Few notes, few octaves, accent and slide: inside these limits you nearly always end up right. A free piano roll soon leaves the style.",
-  "For generated patterns set the scale, the number of notes and the share of accents and slides first. Then make two related patterns and switch between them. Minor Phrygian suits.",
-  "Accents that change slowly: fire them from two rhythms, the clock and an evenly spread pattern. A random value changes how fast an accent builds up or fades, but renew it only on steps WITHOUT an accent. The line then shifts from bar to bar and does not jump.",
-  "A patch in which LFOs play the line has a second job: switch most of them off and write the tune as notes.",
-  "For a line whose bite follows each note see the drive with an envelope in distortion-chains, for the crushed, half vocal old version see bit-and-rate-reduction."
+  "For a line whose bite follows each note see the drive with an envelope in distortion-chains, for the crushed, half vocal old version see bit-and-rate-reduction.",
+  "How to write the notes, accents and slides: acid-patterns."
  ],
  "related": [
+  "two-peak-lead",
+  "acid-patterns",
   "distorted-resonant-lead",
   "filter-squelch",
   "acid-bass",
   "glide-and-legato",
-  "resonance",
   "delay-throws",
   "filters-and-key-tracking",
   "macros-and-playable-range",
-  "stereo-width",
-  "reverb-choices",
-  "step-command-arp",
-  "sync-lead",
-  "dynamic-eq"
+  "step-command-arp"
  ],
  "terms": [
   "303",
@@ -311,10 +244,8 @@
   "slide",
   "accent",
   "resonant low-pass",
-  "two peaks",
   "bass-line machine",
   "diode ladder",
-  "acid gate pattern",
   "accent and slide"
  ]
 }

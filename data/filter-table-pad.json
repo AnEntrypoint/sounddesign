@@ -11,8 +11,8 @@
   "Load a table with rippled, dispersed or comb-like frames as the gain curve over the bands: frame is time, table column is band.",
   "Give the frame position a slow LFO at 0.03 to 0.1 Hz and 30 to 60 % of the table.",
   "Set amp attack and release to 3 to 4 s.",
-  "Fill the bottom with a plain sine on the note, or with a unison saw behind a low-pass at 300 to 800 Hz. The spectral layer goes round that low-pass.",
-  "Finish with one simple reverb."
+  "Fill the bottom with a plain sine on the note, or with a unison saw behind a low-pass at 300 to 800 Hz. The spectral layer goes round that low-pass. 6 to 12 dB under it (estimate).",
+  "Finish with one simple reverb, 4 to 8 s at 25 to 40 % (estimate), and a low cut at 120 to 200 Hz if a bass plays."
  ],
  "settings": [
   {

@@ -19,7 +19,7 @@
  "settings": [
   {
    "name": "Shift for width, opposite on both sides",
-   "sweet": "a very small part of a 10 Hz range, about 0.3 to 3 Hz",
+   "sweet": "0.3 to 3 Hz",
    "range": "0.05 to 10 Hz",
    "below": "no width, only a slow drift",
    "above": "out of tune, sides rattle",
@@ -37,8 +37,8 @@
   },
   {
    "name": "Shift to tune a drum",
-   "sweet": "what brings the body to the next root or fifth, mostly 5 to 40 Hz",
-   "range": "up to about 80 Hz either way",
+   "sweet": "5 to 40 Hz, until the body meets the next root or fifth",
+   "range": "up to 100 Hz either way",
    "below": "the clash stays",
    "above": "body and front fall apart",
    "moves": "larger for high drums",
@@ -138,7 +138,7 @@
   },
   {
    "name": "Pad into a riser",
-   "change": "A held pad, the shift moved by a drawn rise with some random on top, 0 to 300 Hz over 4 to 8 bars by our estimate. The pad leaves the harmony on the way up, so end it at the change."
+   "change": "A held pad, the shift moved by a drawn rise with some random on top, 0 to 300 Hz over 4 to 8 bars (estimate). The pad leaves the harmony on the way up, so end it at the change."
   },
   {
    "name": "Two octaves of a drum set",
@@ -159,7 +159,7 @@
  ],
  "notes": [
   "In hertz, not in semitones: 6 Hz are a semitone at 100 Hz and a twentieth of a semitone at 2 kHz.",
-  "The width and tremolo ranges were taught as the range of the control, 10 and 20 Hz. The exact values inside them are our reading.",
+  "For width and tremolo the useful range of the control ends at 10 and 20 Hz. Estimate: the exact values inside it.",
   "A range of up to 50 Hz is already a clear effect on full material, and 500 Hz either way is wide.",
   "Tune drums before the group compressor and the EQ, since the boom moves with them."
  ],

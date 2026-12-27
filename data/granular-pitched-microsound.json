@@ -179,7 +179,7 @@
   },
   {
    "name": "Grain FM lead",
-   "change": "The same source, its frequency moved by a sine that follows the keys, 5 to 30 % by our estimate, or a clip or spectral warp on the grains. It needs no further effect."
+   "change": "The same source, its frequency moved by a sine that follows the keys, 5 to 30 % (estimate), or a clip or spectral warp on the grains. It needs no further effect."
   },
   {
    "name": "Vocal squelch from two pitches",
@@ -195,7 +195,7 @@
   "A kick's transient is a good grain, since it holds everything from the lows to the air in a few milliseconds.",
   "Cut a recording at a zero crossing, denoise it, and normalise before you make loops of milliseconds. Every flaw repeats a hundred times a second.",
   "A repeater set to the frequency of a note does the same with speech. See vocal-glitch.",
-  "Hard start or short fades? For croaks and click trains the hard start is the sound. For vowels and smooth leads 0.3 to 1 ms of fade at each end, by our estimate, keeps the buzz away.",
+  "Hard start or short fades? For croaks and click trains the hard start is the sound. For vowels and smooth leads 0.3 to 1 ms of fade at each end (estimate), keeps the buzz away.",
   "Follow the keys with the repeat rate and not with the speed of the sample: pitch and formant are then two separate controls, and any noise can play in tune."
  ],
  "related": [

@@ -29,7 +29,7 @@
    "range": "25 to 220 ms",
    "below": "steps, not slides",
    "above": "the target is reached when the note is over",
-   "moves": "tempo. On notes of one sixteenth stay under two thirds of it, about 70 ms at 145 BPM. Longer glides need a tied note of two sixteenths or more. 110 and 160 ms are taught, the short ones are our estimate",
+   "moves": "tempo. On notes of one sixteenth stay under two thirds of it, about 70 ms at 145 BPM. Longer glides need a tied note of two sixteenths or more. The short ones are estimates",
    "basis": "several"
   },
   {
@@ -92,7 +92,7 @@
    "range": "100 to 400 ms",
    "below": "a step",
    "above": "the root is never reached",
-   "moves": "slower or faster after every change of the pattern: with more notes in a row it sounds rushed or does not arrive. The ends are our estimate",
+   "moves": "slower or faster after every change of the pattern: with more notes in a row it sounds rushed or does not arrive",
    "basis": "once"
   },
   {
@@ -186,7 +186,6 @@
   "The raised seventh in the scale above gives the bent lines their eastern colour. Locking the scale to the key of the track needs care when the patch is transposed.",
   "Rapidly trilling to the note just above a held one gives a lively bent phrase without any slide.",
   "On a flute or voice let the noisy blow sound only when a new phrase begins, not on tied notes. A curved glide sounds more like a player than a straight one.",
-  "In dub the gaps make the groove as much as the slides do.",
   "Dragging the bend by a whole tone or less on a big swelling chord makes it stranger and more cinematic.",
   "On an additive or physical model, glide needs smooth retuning of the whole model, which some engines cannot do. Test it before writing the line.",
   "If overlaps give chords instead of slides, the voice count is not 1.",

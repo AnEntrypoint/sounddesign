@@ -8,7 +8,7 @@
  "steps": [
   "Start with a clean sine as the fundamental, amp attack 0, decay to a low level, release 1 to 3 s.",
   "Add an FM pair: sine carrier with a sine modulator at an odd ratio, for example 1 to 3.5 or 1 to 7.1. Look at a spectrum: one low tone, a wide gap, then a loose group of partials, none under the fundamental.",
-  "Give the FM amount its own envelope: sustain 0, decay 30 to 150 ms for wood, 200 to 800 ms for metal, with a strongly curved fall.",
+  "Give the FM amount its own envelope: sustain 0, decay 30 to 150 ms for wood, 200 to 800 ms for metal, with a strongly curved fall. Index at the hit 1.5 to 4.",
   "Scale that envelope by velocity with a curved response, so soft notes stay nearly pure.",
   "Set the level of each upper partial group to its own short decay.",
   "For wood lower the upper group, add 2 to 5 ms attack and a low-pass of 2 to 4 kHz.",
@@ -137,16 +137,12 @@
    "change": "An inharmonic bar model receives its strikes from an envelope follower on a granular texture. More pressure lets more grains strike. A plain high sine pluck makes the attack clean; shimmer and a pitch-shift delay make it magic."
   },
   {
-   "name": "Opening gong",
-   "change": "Several gongs layered into one hit, very long reverb, small tuned cymbals or crotales with less reverb. Use it where a crash would stand."
-  },
-  {
    "name": "Hand pan as a pluck",
    "change": "One recorded hit, split into strike and tone. The strike is closed after 20 to 80 ms, so the room is gone. The tone is rebuilt from sines, follows the keys and keeps its natural tail, its purity set between clangy and clean. Artificial reverb of 1.5 to 3 s. For chill-out melodies."
   },
   {
    "name": "Sine mallet",
-   "change": "One plain sine. Attack 0, decay 40 to 120 ms, sustain under 10 %, release 1 to 3 s, C4 to C6: a soft marimba or thumb piano. The times are our estimate."
+   "change": "One plain sine. Attack 0, decay 40 to 120 ms, sustain under 10 %, release 1 to 3 s, C4 to C6: a soft marimba or thumb piano. Estimate: the times."
   },
   {
    "name": "Gamelan-like metal",
@@ -154,26 +150,26 @@
   },
   {
    "name": "Water bowl",
-   "change": "A metal bowl with a little water, struck. Then tilt it: the moving water bends the pitch. Hold it through a rubber glove, since bare skin on the rim damps it. Play the take reversed, or as a loop that runs forward and backward. For a pad cut the strike off, 50 to 150 ms by our estimate, and give the ringing body an attack and a release. Reverb. Any resonant object without its strike is a pad."
+   "change": "A metal bowl with a little water, struck. Then tilt it: the moving water bends the pitch. Hold it through a rubber glove, since bare skin on the rim damps it. Play the take reversed, or as a loop that runs forward and backward. For a pad cut the strike off, 50 to 150 ms (estimate), and give the ringing body an attack and a release. Reverb. Any resonant object without its strike is a pad."
   },
   {
    "name": "Glossy metal pluck",
-   "change": "A sine or simple wave, phase modulated by a second one whose ratio is a high whole number, 7 to 14 by our estimate, locked to the pitch of the first. Level: decay 200 to 500 ms, little sustain. A much tighter envelope, 20 to 60 ms, on the modulation, a third small one on pitch or level of the modulator at the start. A slow random value of 0.2 to 1 Hz detunes the modulator in Hz and fades in only after the strike: exact at the front, alive in the tail. Velocity to the modulation and to the level. Ping-pong echo at dotted 1/8, reverb. The times are our estimate."
+   "change": "A sine or simple wave, phase modulated by a second one whose ratio is a high whole number, 7 to 14 (estimate), locked to the pitch of the first. Level: decay 200 to 500 ms, little sustain. A much tighter envelope, 20 to 60 ms, on the modulation, a third small one on pitch or level of the modulator at the start. A slow random value of 0.2 to 1 Hz detunes the modulator in Hz and fades in only after the strike: exact at the front, alive in the tail. Velocity to the modulation and to the level. Ping-pong echo at dotted 1/8, reverb. Estimate: the times."
   },
   {
    "name": "Mallet from partials",
-   "change": "8 to 24 drawn partials, slightly out of whole multiples, 0.3 to 2 %, high ones short. Only one effect: a long, diffuse reverb close to a dense echo. The numbers are our estimate."
+   "change": "8 to 24 drawn partials, slightly out of whole multiples, 0.3 to 2 %, high ones short. Only one effect: a long, diffuse reverb close to a dense echo. Estimate: all numbers."
   },
   {
    "name": "Metal pluck under pressure",
-   "change": "One heard sine. Two silent oscillators move its phase, both at ratios that are no whole numbers. Two separate envelopes of different length: a short one of 20 to 60 ms is the strike, a long one of 300 to 900 ms the body. Some release on the level. Strength sets level and FM depth, and pressure adds to the same amount, so a note can swell after its hit. Bend the response curve: with a straight one soft notes were too strong and loud ones too weak. The ms are our estimate."
+   "change": "One heard sine. Two silent oscillators move its phase, both at ratios that are no whole numbers. Two separate envelopes of different length: a short one of 20 to 60 ms is the strike, a long one of 300 to 900 ms the body. Some release on the level. Strength sets level and FM depth, and pressure adds to the same amount, so a note can swell after its hit. Bend the response curve: with a straight one soft notes were too strong and loud ones too weak. Estimate: the ms."
   }
  ],
  "notes": [
   "Velocity belongs mostly on the level of the upper group and on exciter brightness, only a little on decay. The fundamental stays strong when played softly.",
   "Doubling a resonator in series makes it ring longer. It is worth it only for the low partials.",
   "Bouncing a tuned metal recording an octave lower changes a tongue drum into a hand pan.",
-  "Struck tuned stones, as in a stone xylophone, are a rare tuned colour: a dry high knock with a short note, between wood and glass. Rebuild it with a bar model, ring 100 to 400 ms by our estimate.",
+  "Struck tuned stones, as in a stone xylophone, are a rare tuned colour: a dry high knock with a short note, between wood and glass. Rebuild it with a bar model, ring 100 to 400 ms (estimate).",
   "A bell whose pitch slides is impossible in nature, since the body would have to change its size. The ear feels it as magic. A slow bend of single notes on a struck tone is a psychedelic effect of its own."
  ],
  "related": [
@@ -183,7 +179,9 @@
   "plucked-strings",
   "synth-percussion",
   "velocity-and-ghost-notes",
-  "multisampling"
+  "multisampling",
+  "impacts",
+  "fm-pluck"
  ],
  "terms": [
   "chime",

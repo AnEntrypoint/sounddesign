@@ -7,7 +7,7 @@
  "why": "A loop that returns as much as it takes keeps ringing at the frequencies that fit into its length: one cycle is one trip through the delay. At 100 % feedback it holds, above it grows until something limits it. So time sets pitch, feedback sets life, and whatever stands in the loop acts again on every trip.",
  "steps": [
   "Put a delay fully wet on a track, time in ms and not in beats, 5 to 50 ms for tones, 100 to 400 ms for clouds.",
-  "Put a limiter behind it and turn your monitors down before anything else.",
+  "Put a limiter behind it, ceiling -6 dB, and turn your monitors down before anything else.",
   "Feed it one short sound: a hat tick is enough. After that it feeds itself.",
   "Map three controls: time, feedback, and difference between left and right.",
   "Raise feedback until it sings, about 95 to 102 %. Sweep the time for pitch, lower the feedback to mute it.",
@@ -137,10 +137,6 @@
    "change": "Feedback, gentle EQ, spectral pitch snap to a minor pentatonic, EQ again, reverb. The random tones become melody. A one-voice tuner is the cheap way."
   },
   {
-   "name": "Dub hit",
-   "change": "One snare into a tape-like echo just over self-hold plus a spring. It builds up into distortion and never stops. Print it, cut the tail where you want it. See snare-processing."
-  },
-  {
    "name": "Frozen chorus",
    "change": "A chorus with rate 0 and feedback up: each voice is a small fixed resonator, a dirty digital little room. A natural reverb behind it for size."
   },
@@ -187,7 +183,8 @@
   "saturation-and-clipping",
   "resampling-and-freezing",
   "multi-tap-echo",
-  "reverb-as-instrument"
+  "reverb-as-instrument",
+  "snare-processing"
  ],
  "terms": [
   "self oscillation",

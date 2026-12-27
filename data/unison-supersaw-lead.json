@@ -9,10 +9,10 @@
   "Take a saw with 7 voices, or 5 for fast notes. Use an odd number.",
   "Detune the outer voices 10 to 20 cents. Spread them in stereo by 60 to 90 %, middle voice in the centre.",
   "Leave the start phase random.",
-  "Set the amp attack 0 to 5 ms and lower decay and sustain a little, so the start cuts through.",
-  "Add a high-pass at 150 to 300 Hz. For the goa form raise it, add resonance, and sweep it slowly with a synced sine.",
-  "Add a slow phaser, then a delay with different times left, centre and right, for example 2, 3 and 4 steps, each filtered.",
-  "Cut lows, then use a limiter that evens out the sweep.",
+  "Amp attack 0 to 5 ms, decay about 300 ms to a sustain of 60 to 75 %, release 100 to 250 ms, so the start cuts through (decay to release are estimates).",
+  "Add a high-pass at 150 to 300 Hz. For the goa form raise it to 2 kHz and more, 30 to 55 % resonance, and sweep it with a sine of 4 to 8 bars.",
+  "Add a slow phaser of 0.05 to 0.2 Hz, then a delay with different times left, centre and right, for example 2, 3 and 4 steps, 30 to 45 % feedback at 20 to 30 % mix, each filtered (estimates).",
+  "Cut lows at 150 to 250 Hz, then a limiter of 3 to 8 dB that evens out the sweep.",
   "Before a new part raise the delay feedback for a moment and sweep the high-pass."
  ],
  "settings": [
@@ -22,7 +22,7 @@
    "range": "3 to 16",
    "below": "thin",
    "above": "a cloud without attack",
-   "moves": "7 to 8 taught for gliding leads. Use odd numbers",
+   "moves": "7 to 8 for gliding leads. Use odd numbers",
    "basis": "estimate"
   },
   {
@@ -140,28 +140,24 @@
    "change": "Same stack with 150 to 300 ms decay and no sustain."
   },
   {
-   "name": "Old hardware",
-   "change": "Small fixed offsets per voice in pan, tuning, phase, envelope times and cutoff. Add a little drift."
-  },
-  {
    "name": "Colour table",
    "change": "Resample a sweep between square and saw to one table and choose the mix by position."
   },
   {
    "name": "Offset chord hits",
-   "change": "Plain detuned saws, 5 to 7 voices, 10 to 20 cents, for glitch hop and other mid-tempo styles where a mellow chord sound is too soft. Find the progression by trying chords, then push single hits off the bar line, a sixteenth or an eighth early or late, for the groove. Decay 200 to 600 ms. The same chord notes also give an arpeggio in 1/16 or 1/32 over two or three octaves with an echo for size, printed to audio. Voices, cents and ms are our estimate."
+   "change": "Plain detuned saws, 5 to 7 voices, 10 to 20 cents, for glitch hop and other mid-tempo styles where a mellow chord sound is too soft. Find the progression by trying chords, then push single hits off the bar line, a sixteenth or an eighth early or late, for the groove. Decay 200 to 600 ms. The same chord notes also give an arpeggio in 1/16 or 1/32 over two or three octaves with an echo for size, printed to audio. Estimate: voices, cents and ms."
   },
   {
    "name": "Goa saw with a 14 step gate",
-   "change": "Oscillator one: a supersaw with the side voices up. Oscillator two: a plain saw an octave higher, mixed in for the top. High-pass of 24 dB, 400 Hz to 1.5 kHz, with raised resonance: thin, whining, cutting, with room below. A low-pass is warmer, a band-pass works too. Slow LFO on the cutoff, its rate raised by hand into a transition. One voice, legato, 30 to 60 ms glide, short release. Slow rich chorus, mild distortion with its input turned down, a gate row of 14 steps against 16 at 60 to 80 % mix, a quiet echo. Leave sweeps for the arrangement to a second filter behind the synth. Hz, ms and mix are our estimate."
+   "change": "Oscillator one: a supersaw with the side voices up. Oscillator two: a plain saw an octave higher, mixed in for the top. High-pass of 24 dB, 400 Hz to 1.5 kHz, with raised resonance: thin, whining, cutting, with room below. A low-pass is warmer, a band-pass works too. Slow LFO on the cutoff, its rate raised by hand into a transition. One voice, legato, 30 to 60 ms glide, short release. Slow rich chorus, mild distortion with its input turned down, a gate row of 14 steps against 16 at 60 to 80 % mix, a quiet echo. Leave sweeps for the arrangement to a second filter behind the synth. Estimate: Hz, ms and mix."
   },
   {
    "name": "Two layer pluck",
-   "change": "Layer A: a supersaw, wide detune. Layer B: a second one with its side voices up and very little detune, brittle and cutting, 3 to 6 dB lower, an octave up. The same low-pass with an envelope on both, decay 150 to 300 ms, sustain down but not to zero. Attack up by a hair against the click, release a little longer. Velocity opens both cutoffs, its range narrowed. One control moves both cutoffs for sweeps. Chorus, treble up, a little saturation. For late nineties trance. The times and dB are our estimate."
+   "change": "Layer A: a supersaw, wide detune. Layer B: a second one with its side voices up and very little detune, brittle and cutting, 3 to 6 dB lower, an octave up. The same low-pass with an envelope on both, decay 150 to 300 ms, sustain down but not to zero. Attack up by a hair against the click, release a little longer. Velocity opens both cutoffs, its range narrowed. One control moves both cutoffs for sweeps. Chorus, treble up, a little saturation. For late nineties trance. Estimate: the times and dB."
   },
   {
    "name": "Sharp full-on arpeggio",
-   "change": "For the melodic full-on of the 2000s. Saws with a little unison, 3 to 5 voices and 6 to 12 cents. A short, sharp pluck, decay 80 to 160 ms. Then much distortion, compression, a phaser, reverb. Straight sixteenths in a minor key: a repeated note, every second one an accent that carries the tune, the figure moving with the bass roots. For the answer copy it, add a second oscillator, make it less plucky, open the filter at its start and work it harder. The numbers are our estimate."
+   "change": "For the melodic full-on of the 2000s. Saws with a little unison, 3 to 5 voices and 6 to 12 cents. A short, sharp pluck, decay 80 to 160 ms. Then much distortion, compression, a phaser, reverb. Straight sixteenths in a minor key: a repeated note, every second one an accent that carries the tune, the figure moving with the bass roots. For the answer copy it, add a second oscillator, make it less plucky, open the filter at its start and work it harder. Estimate: all numbers."
   },
   {
    "name": "Night lead, stack into stacked drives",
@@ -172,7 +168,6 @@
   "Turn down feedback and any extra modulation of a ready super saw before you judge the filter.",
   "Filter models differ a lot in level. Match the level before you compare them.",
   "A plain saw lead with much reverb, very quiet, once per phrase, is a good far accent.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
   "Gain in front of a distortion changes the tone, gain behind it the loudness. If the lead is too quiet, raise it behind."
  ],
  "related": [

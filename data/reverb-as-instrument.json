@@ -7,10 +7,10 @@
  "why": "A reverb is a crowd of short delays with feedback. If they stand still and close it rings like metal, if they are smeared it is a cloud, if nothing leaves the loop it is a pad. Moving any of its values while sound is inside bends that sound. A follower on the input can open or close all this in time with the hit.",
  "steps": [
   "Use a rich, very short source: one square wave with a pluck of 20 to 80 ms, almost a tick when dry. A sine gives the room little to work on.",
-  "Cut the lows IN FRONT of the reverb, so the sub never reaches the room.",
-  "Decay, size and distance far up.",
-  "Let a level follower on the dry pluck push the wet level down while the note sounds and let it come back in the gaps.",
-  "Move pre-delay and size a little and slowly. The room seems unstable.",
+  "Cut the lows at 250 to 400 Hz IN FRONT of the reverb, so the sub never reaches the room.",
+  "Decay 6 to 15 s, size and distance at 70 to 100 % (estimate), 100 % wet in a lane beside the dry pluck.",
+  "Let a level follower on the dry pluck push the wet level down by 8 to 15 dB while the note sounds and let it come back in the gaps, release 150 to 400 ms (estimate).",
+  "Move pre-delay and size by 2 to 8 % at 0.05 to 0.3 Hz. The room seems unstable.",
   "For anything risky, such as output fed back to input, let the follower open it only while the hit sounds.",
   "Clear the buffer after big changes, or wait, before you record.",
   "Print long takes. Reverse, cut, keep the best."
@@ -72,7 +72,7 @@
   },
   {
    "name": "Follower-driven rise",
-   "sweet": "back to zero before the next hit",
+   "sweet": "back to zero before the next hit, 150 to 400 ms",
    "range": "0.1 to 1 s",
    "below": "a click",
    "above": "builds up from hit to hit",
@@ -123,7 +123,7 @@
   },
   {
    "name": "Freeze that grows into crushed noise",
-   "change": "Send any short sound into the reverb and press freeze just after its start: the tone stands as a pad. Behind it a band-pass with 60 to 80 % resonance whose cutoff takes random values on the sixteenth. Then a second filter whose cutoff is moved by an oscillator: begin at 0.5 Hz and raise it over 8 to 16 bars to 100 Hz and more, until it no longer moves but crushes. Echo and a second reverb at the end, then kick and bass enter. The order is taught, the numbers are our estimate. See filters-and-key-tracking."
+   "change": "Send any short sound into the reverb and press freeze just after its start: the tone stands as a pad. Behind it a band-pass with 60 to 80 % resonance whose cutoff takes random values on the sixteenth. Then a second filter whose cutoff is moved by an oscillator: begin at 0.5 Hz and raise it over 8 to 16 bars to 100 Hz and more, until it no longer moves but crushes. Echo and a second reverb at the end, then kick and bass enter. Estimate: all numbers. See filters-and-key-tracking."
   },
   {
    "name": "Swell in the key of the lead",

@@ -93,7 +93,7 @@
    "range": "20 to 75 %",
    "below": "a tint",
    "above": "low mids disappear",
-   "moves": "75 % is the taught stop for a swept lead. The scale differs between synths",
+   "moves": "stop a swept lead at 75 %. The scale differs between synths",
    "basis": "several"
   }
  ],
@@ -141,14 +141,6 @@
   {
    "name": "Sync with a window",
    "change": "Fade the slave to zero before each restart. The corner is gone and the tone sings like a formant, clean up to high notes."
-  },
-  {
-   "name": "Slow opening",
-   "change": "A ramp of 2 to 8 bars on the slave's pitch: a riser that never leaves the key."
-  },
-  {
-   "name": "Stepped",
-   "change": "Put the slave on 7, 12, 19 and 24 semitones, one per step. The overtones play a second line."
   },
   {
    "name": "Sync as a front",

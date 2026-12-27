@@ -122,7 +122,7 @@
   },
   {
    "name": "Strummed for an intro",
-   "change": "A piano sound, the notes of each chord one after the other like a hand over strings, 15 to 40 ms apart by our estimate, a dub-like echo at dotted 1/8 behind it. For a quick, technical track it fits better than long melodic strings. One example is in F minor."
+   "change": "A piano sound, the notes of each chord one after the other like a hand over strings, 15 to 40 ms apart (estimate), a dub-like echo at dotted 1/8 behind it. For a quick, technical track it fits better than long melodic strings. One example is in F minor."
   },
   {
    "name": "One root, several colours",
@@ -139,6 +139,30 @@
   {
    "name": "Finished row under a finished tune",
    "change": "Write the melody from one scale only until it holds. Then either build chords from the notes of that scale, or take a finished row in a key of the same kind and shift the melody to it: from C minor to B flat minor is 2 semitones down. Both work because the scale type is the same."
+  },
+  {
+   "name": "Darker triad",
+   "change": "Move the top note of the minor triad down an octave. Same notes, more weight."
+  },
+  {
+   "name": "New voicing for the break",
+   "change": "The same chord notes, some of them moved to other octaves. A break version without leaving the harmony."
+  },
+  {
+   "name": "Chord from a cluster",
+   "change": "One key makes all twelve semitones above it. Remove the notes that are not in the scale, or move each to the nearest third or fifth of it: automatic chords. Order: make the notes, snap to the scale of C, transpose to the key of the track at the end."
+  },
+  {
+   "name": "One note moves the chord",
+   "change": "A minor triad runs as an arpeggio, for example C, D sharp, G. In the third or fourth round only its fifth goes up a semitone, G to G sharp. The shape stays and the harmony moves."
+  },
+  {
+   "name": "Two chord world",
+   "change": "Phrygian on G: G A flat B flat C D E flat F. Chords on its steps: Gm, A flat, B flat, Cm, D diminished, E flat, Fm. All can be tried over a G drone. The mood comes from the step Gm to A flat. Small triads high up in several inversions give many parts from the same two chords."
+  },
+  {
+   "name": "Linking chord",
+   "change": "A static part into a progression: name the scale, list its chords, try each one between the parts on a plain piano until one leads. Then share its notes among the synths."
   }
  ],
  "notes": [
@@ -147,7 +171,11 @@
   "Notes outside the scale give tension when you know which one you break and where it goes.",
   "Being in the scale is not enough: some versions hold a note that rubs with the root. Play them while the track runs and keep those that fit.",
   "Without drums the harmony has to carry the interest: real chords in the pads of an ambient piece, not single notes.",
-  "For the pad of a break take the chords of the arpeggio you already have."
+  "For the pad of a break take the chords of the arpeggio you already have.",
+  "Open voicing: raise the third of a minor triad by an octave, C, G, D sharp above. Three notes then sound wide and clear, and the movement of each one can be heard.",
+  "A round of four bass roots can carry the harmony of a whole track. An arpeggio that stays on one chord above it is correct, one that moves with the roots is stronger.",
+  "A chord on each key and a name on it: progressions are then written as single notes. Store the set and transpose it. Begin with minor triads and versions with one note moved up.",
+  "The chord part can also feed its own arpeggio: its notes in 1/16 or 1/32 over a few octaves, with echo, printed."
  ],
  "related": [
   "melody-and-scale",
@@ -157,7 +185,8 @@
   "dark-chord-stab",
   "gated-chord-lead",
   "intros-and-breaks",
-  "modal-and-microtonal-lines"
+  "modal-and-microtonal-lines",
+  "key-and-root"
  ],
  "terms": [
   "progression",

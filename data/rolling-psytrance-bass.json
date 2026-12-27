@@ -14,7 +14,7 @@
   "Add envelope B (bite) to the same cutoff: attack 0 ms, decay about 15 ms, sustain 0, depth about 1.5 octaves, upward only.",
   "Shape the level with one tempo-synced curve exactly one sixteenth long: full at once, rounded body, zero at the end. Smoothing off. No release stage is needed.",
   "Write three equal sixteenths after each kick on the root. Leave the sixteenth of the kick empty.",
-  "Take the fundamental out of the first of the three notes, or lower that note, so that it does not meet the kick's tail.",
+  "Give the first of the three notes less sub, so that it does not meet the tail of the kick: take its fundamental out, or send velocity to the level of the sub ALONE and play that note at about half strength (estimate). The top of the bass stays the same on all three notes and the duck can be milder.",
   "Put kick and bass on one scope over a quarter note and check that no peak of the sum stands above the kick."
  ],
  "settings": [
@@ -24,13 +24,13 @@
    "range": "37 to 73 Hz, D to D",
    "below": "small speakers lose the line",
    "above": "no weight, reads as a low lead",
-   "moves": "key of the track. Three answers are taught: 40 to 50 Hz; E, F, F sharp or G, 41 to 49 Hz, as the safe keys with F or F sharp to start; and the middle of the octave from D to D, near A at 55 Hz. Lower than E many systems can not follow, higher the bottom loses power",
+   "moves": "key of the track. The safe keys are E, F, F sharp and G, 41 to 49 Hz. Start with F or F sharp. A at 55 Hz is the middle of the usable octave. Lower than E many systems can not follow, higher the bottom loses power",
    "basis": "several"
   },
   {
    "name": "Phase randomness",
    "sweet": "0 %",
-   "range": "0 to 3 % (estimate)",
+   "range": "0 to 3 %",
    "below": "no harm at this end",
    "above": "every note differs, some lose their punch or cancel against the kick",
    "moves": "",
@@ -42,13 +42,13 @@
    "range": "12 to 24 dB per octave",
    "below": "12 dB leaves a buzzing top",
    "above": "24 dB closes too fast, the note becomes a thud",
-   "moves": "a gentler slope wants a shorter decay. Two answers are taught: 18 dB, and 12 dB after trying every slope from 6 dB up. Loop the line and choose by ear",
+   "moves": "a gentler slope wants a shorter decay. Synths differ here: loop the line, step through the slopes and choose by ear",
    "basis": "several"
   },
   {
    "name": "Resonance",
    "sweet": "0 %",
-   "range": "0 to 15 % (estimate)",
+   "range": "0 to 15 %",
    "below": "no harm at this end",
    "above": "it whistles as it falls and draws attention away from the kick",
    "moves": "",
@@ -102,7 +102,7 @@
   {
    "name": "Level curve length",
    "sweet": "1/16, zero at its end",
-   "range": "80 to 100 % of 1/16 (estimate)",
+   "range": "80 to 100 % of 1/16",
    "below": "holes between the notes, a gallop feel",
    "above": "notes overlap and the tail lifts the next kick",
    "moves": "tempo-synced, so it holds at any BPM",
@@ -140,9 +140,9 @@
    "fix": "Draw the curve to zero at the end of the sixteenth, or shorten the note by the release time, 15 to 25 ms"
   },
   {
-   "hear": "Some notes are weaker or duller",
-   "cause": "Free or random phase, or voices stealing each other",
-   "fix": "Phase randomness 0 %, one voice, notes that end before the next begins"
+   "hear": "Some notes are weaker, duller or slightly distorted, often in a new patch",
+   "cause": "Hidden defaults: random start phase, often at 100 %, and a resonance of about 10 %",
+   "fix": "Set both to 0 before anything else"
   },
   {
    "hear": "The attack is missing though the filter is open",
@@ -160,21 +160,6 @@
    "fix": "Remove its fundamental instead of lowering its whole level"
   },
   {
-   "hear": "Big peak where the first note starts",
-   "cause": "Its low end adds to the kick's tail",
-   "fix": "See kick-and-bass-fit"
-  },
-  {
-   "hear": "Thin against the kick",
-   "cause": "Too much energy above 200 Hz or a high-pass on the bass",
-   "fix": "Remove the high-pass, lift the first harmonic in the wave by 1 to 3 dB"
-  },
-  {
-   "hear": "Hits are uneven or slightly distorted in a new patch",
-   "cause": "Hidden defaults: random start phase, often at 100 %, and a resonance of about 10 %",
-   "fix": "Set both to 0 before anything else"
-  },
-  {
    "hear": "A layer sounds raw and buzzy over the bass",
    "cause": "The second oscillator or the click does not go through the filter",
    "fix": "Route every source of the bass into the same filter"
@@ -189,10 +174,6 @@
   {
    "name": "Per-harmonic decay, no filter",
    "change": "Additive saw. Each harmonic gets its own decay: harmonics 1 and 2 about equally full, a steep curved fall for all higher ones. Sounds like a filter pluck, but without a filter's phase shift. A sharper curve is snappier. A phase-neutral low-pass takes the top off."
-  },
-  {
-   "name": "Three bands, no filter",
-   "change": "Sine for harmonic 1, a wave with harmonics 2 and 3 only, a saw from harmonic 4 up. Each band has its own sixteenth curve, the top one shortest. See bass-sub-and-harmonics."
   },
   {
    "name": "Dispersed wave",
@@ -212,19 +193,15 @@
   },
   {
    "name": "Copied envelope",
-   "change": "The simplest build. One saw, fixed phase, low-pass with resonance 0. Shape the level envelope: attack 0, decay 80 to 120 ms, sustain 20 to 50 %, release as short as it goes without a click. Copy it to the cutoff and only lower the sustain there. Both then move with the same timing. The numbers are our estimate."
-  },
-  {
-   "name": "Printed notes",
-   "change": "Print each note of the finished bass, two to three octaves from D upward, one sample per note, at a healthy level. Set each start on the zero crossing just before the first jump. Play them with the envelope of the sampler, two decays: a slow one for the body and a fast one for the end. That gives the long body and the clean end together, which a live envelope does not. Two or three such basses serve many tracks. Take every semitone. One sample stretched over several keys changes speed and tone. Two layers chosen by strength work well: normal, and a second set printed with the filter more open and a longer decay. Set strength to level at zero."
+   "change": "The simplest build. One saw, fixed phase, low-pass with resonance 0. Shape the level envelope: attack 0, decay 80 to 120 ms, sustain 20 to 50 %, release as short as it goes without a click. Copy it to the cutoff and only lower the sustain there. Both then move with the same timing. Estimate: all numbers."
   },
   {
    "name": "Foundation, one saw and one curve",
-   "change": "One saw, start phase fixed, 12 dB low-pass, resonance 0. A single curve on the cutoff, started again by each note: an envelope, or better a one-shot LFO drawn with a rounded, meaty start and a smooth tail that ends at the note. Depth 2.5 to 3.5 octaves, length one sixteenth, by our estimate. Nothing else until the curve is right. Zoom in, change the bend by small steps on the loop, before any other part plays: once a full arrangement lies on top you can not hear what the lows do."
+   "change": "One saw, start phase fixed, 12 dB low-pass, resonance 0. A single curve on the cutoff, started again by each note: an envelope, or better a one-shot LFO drawn with a rounded, meaty start and a smooth tail that ends at the note. Depth 2.5 to 3.5 octaves, length one sixteenth (estimate). Nothing else until the curve is right. Zoom in, change the bend by small steps on the loop, before any other part plays: once a full arrangement lies on top you can not hear what the lows do."
   },
   {
    "name": "Halo and kick click",
-   "change": "A second oscillator with 2 voices, detune 5 to 12 cents by our estimate, clearly quieter than the saw, 10 to 15 dB, for a little air round it. Sweep the detune first, then set the level. Too loud and it competes with the hit. A third source plays the front of a kick sample once per note, just loud enough to add bite and not be heard as a hit of its own. All three go through the SAME filter, so the click opens and closes with the bass. Step through several kick fronts and take the first that punches: the match depends on the bass."
+   "change": "A second oscillator with 2 voices, detune 5 to 12 cents (estimate), clearly quieter than the saw, 10 to 15 dB, for a little air round it. Sweep the detune first, then set the level. Too loud and it competes with the hit. A third source plays the front of a kick sample once per note, just loud enough to add bite and not be heard as a hit of its own. All three go through the SAME filter, so the click opens and closes with the bass. Step through several kick fronts and take the first that punches: the match depends on the bass."
   },
   {
    "name": "Smear inside the oscillator",
@@ -233,29 +210,24 @@
   {
    "name": "Several voices in place of one",
    "change": "Same patch with 2 or more voices, no glide, filter and its two decays INSIDE the voice, each note over before the next begins. Notes two and three then have the same click as note one. An all-pass smear in front of the filter must run per voice too. See voices-and-summing."
-  },
-  {
-   "name": "Smear from two resting multiband units",
-   "change": "One saw on low F, low-pass 24 dB, a very fast cutoff envelope of 30 to 60 ms that is the whole character, no drift. Behind it two three-band compressors that compress next to nothing. Only their splits work. Start at 100 Hz and 2.5 kHz in both, then move the corners of one against the other until the plain bass comes alive. The numbers are our estimate. Why it works: band-splits-and-phase."
   }
  ],
  "notes": [
-  "Two ways to close the note are taught. A normal envelope with about 20 ms release needs every note shortened by those 20 ms. A one-shot curve that ends at zero needs nothing and is the better choice where the synth has it.",
+  "Two ways to close the note. A normal envelope with about 20 ms release needs every note shortened by those 20 ms. A one-shot curve that ends at zero needs nothing and is the better choice where the synth has it.",
   "If the synth's own envelopes are loose, use an LFO in one-shot mode with smoothing 0 for level and filter.",
   "Check the true minimum of the attack control. Some synths start slightly above zero.",
   "Listeners new to the style take the line for a low arpeggio. It is a bass line and should be mixed as one.",
   "The per-harmonic decay also works on any ready bass wave in place of the saw. Turn its start phase again, since each wave fits the kick at another angle.",
   "Look at the tail with much gain: raise the level by 30 dB before the scope and lower it again behind it. Whatever is left of a note under the next one or under the kick disturbs the phase.",
-  "Order of work: voice with its phase in order, transient and band shaping, print some octaves, load them in the track, choose the notes, EQ against this kick, check phase and timing again. No heavy EQ before printing, since that depends on the track.",
   "To find the key of a reference, play your bass and move it until its lowest peak falls on theirs in the analyser.",
   "A square in place of the saw is rounder and more wooden.",
-  "One voice or several? One voice is right as long as every note truly ends before the next and the synth restarts cleanly. If the second note is softer than the first, take several.",
-  "Which way the saw runs matters on such short notes. See oscillator-phase.",
   "By style: more click and top for full-on and progressive, deeper with less click for dark, a square-like wave for slower rhythmic music.",
-  "What a synth needs for this bass: exact, fast envelopes. That comes first. A wave editor is a bonus and effects inside are handy. After that choose by the way of working you like.",
-  "Fast bass notes want an exact synth: every hit alike. Modelled drift, differences between voices and slow envelopes make it loose. Switch drift off or take another synth. On pads and leads the same drift is welcome."
+  "Fast bass notes want an exact synth: every hit alike. Modelled drift, differences between voices and slow envelopes make it loose. Switch drift off or take another synth. On pads and leads the same drift is welcome.",
+  "The same bass from a sampler, one file per note: printed-bass.",
+  "If the bass is thin against the kick, look for a high-pass on it first and remove it. Then lift the first harmonic in the wave by 1 to 3 dB. A big peak at the first note belongs to kick-and-bass-fit."
  ],
  "related": [
+  "printed-bass",
   "bass-filter-envelope",
   "bass-phase-and-click",
   "kick-and-bass-fit",

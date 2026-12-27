@@ -150,16 +150,8 @@
    "change": "Saw 48 semitones down, one long held note. Stepped random at 1/16 on pitch, another at 1/4 on the band-pass. Compressor, then a second 24 dB filter by hand to thin the top. Cut into quarter notes and spread sparsely."
   },
   {
-   "name": "One note, random mouth",
-   "change": "Saw, band-pass, one new cutoff per note, upward only. One pitch in 1/16, about 70 % of the notes removed by chance. Lows cut."
-  },
-  {
    "name": "Noise pings with a slope",
    "change": "Noise only, stepped random at 1/16 around a centre, plus a slow bipolar sweep of the centre over one bar, downward first. Keep the random range small enough that the sweep is heard."
-  },
-  {
-   "name": "Gated wet ticks",
-   "change": "Plain saw, moving band-pass, second filter with its own movement, level cut by a 1/16 gate with rounded ramps, several all-pass smearing stages, slight distortion, reverb."
   },
   {
    "name": "Tuned drum",
@@ -175,7 +167,7 @@
   },
   {
    "name": "Glossy raindrops",
-   "change": "A noise burst with a sharp front, 2 to 10 ms, into a vowel-like filter curve or a band-pass with high resonance. New random values on each note for shape, cutoff and decay, 30 to 250 ms. A slow LFO that does not restart carries the cutoff up and down over all of it, one turn in 2 to 8 bars. Echo and reverb. A row of single notes on ONE pitch is enough. A saw in place of the noise gives a firmer drop. The numbers are our estimate."
+   "change": "A noise burst with a sharp front, 2 to 10 ms, into a vowel-like filter curve or a band-pass with high resonance. New random values on each note for shape, cutoff and decay, 30 to 250 ms. A slow LFO that does not restart carries the cutoff up and down over all of it, one turn in 2 to 8 bars. Echo and reverb. A row of single notes on ONE pitch is enough. A saw in place of the noise gives a firmer drop. Estimate: all numbers."
   }
  ],
  "notes": [

@@ -12,7 +12,7 @@
   "Name it by its job, not by its mood.",
   "Collect sounds by use: kicks, hats, atmospheres, effects for bass, effects for leads. Own and foreign ones together.",
   "Whenever one disappoints in a track take it out at once. After a year only good ones are left.",
-  "Before a session drag the favourites of the day into one folder. During the session do not browse.",
+  "Keep two stores: everything, and a short one of 20 to 50 sounds that you use in nearly every project. Before a session drag the favourites of the day into one folder. During the session do not browse. A small set of your own also makes your tracks recognisable.",
   "Before you cut into a part park a full copy outside the arrangement. Cutting is then easy.",
   "Extend the template after each track with the one thing you missed."
  ],
@@ -55,7 +55,7 @@
   },
   {
    "name": "Placeholder riser or fall",
-   "sweet": "any, 8 to 16 bars",
+   "sweet": "any you have, 8 to 16 bars",
    "range": "4 to 32 bars",
    "below": "you hear a hole",
    "above": "you get used to it",
@@ -73,12 +73,12 @@
   },
   {
    "name": "Sessions before you judge a new program",
-   "sweet": "several",
+   "sweet": "5 to 10 sessions",
    "range": "3 sessions to a year",
    "below": "you only miss your old habits",
    "above": "none, some ways only show after months",
    "moves": "",
-   "basis": "several"
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -168,9 +168,10 @@
   "Let playback jump back to its start point on stop. For drums: play two bars, change, hear the same two bars again.",
   "Keep the editable originals muted at the start of the project and work with the joined copy.",
   "Write tempo, key and scale into the file names or a note in the project.",
-  "Find the key first: move kick and bass with ONE transpose control until they sit, then give the same value to all synths of the template.",
+  "Find the key first: move kick and bass with ONE transpose control until they sit, then give the same value to all synths of the template. Write every pattern on one root and leave the transposing to that value. It stays locked while you change sounds, so whatever you try is in key.",
   "One template per style, named after it. Fill it with placeholders that only mark a role: a sweep, an arpeggio, noise, a voice. Place it as the full main loop near minute two to three. Leave it unfinished, since parts that are too fixed stand in the way of variation, and renew it now and then.",
-  "Loading each instrument by hand makes many small breaks in the flow. That is the whole gain of a template."
+  "Loading each instrument by hand makes many small breaks in the flow. That is the whole gain of a template.",
+  "Never start from zero twice: keep one base patch for each synth and improve it a little whenever you use it. It saves the 10 to 20 minutes that a basic sound costs. Print drums and one-shots also when they do not fit this track."
  ],
  "related": [
   "preset-hygiene",
@@ -179,12 +180,10 @@
   "ideas-and-working-modes",
   "resampling-and-freezing",
   "collaboration",
-  "one-sample-many-sounds",
   "recording-and-latency",
   "audio-editing",
   "commit-to-audio",
-  "linked-parts",
-  "mix-in-steps"
+  "linked-parts"
  ],
  "terms": [
   "template",

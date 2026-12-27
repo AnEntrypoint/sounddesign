@@ -36,7 +36,7 @@
   },
   {
    "name": "Airy pad leaves",
-   "sweet": "a little before 50",
+   "sweet": "at 45 of 100",
    "range": "30 to 70",
    "below": "cold start",
    "above": "soft in the wrong place",
@@ -45,12 +45,12 @@
   },
   {
    "name": "Early big drums leave",
-   "sweet": "as the heaviest drums come in",
+   "sweet": "at 85 to 90 of 100, as the heaviest drums come in",
    "range": "a short overlap of 5 to 10",
    "below": "a hole",
    "above": "two drum kits, too much",
    "moves": "",
-   "basis": "once"
+   "basis": "estimate"
   },
   {
    "name": "Width of a fade on the scale",
@@ -115,11 +115,11 @@
  "variants": [
   {
    "name": "Gliding siren",
-   "change": "One saw, one voice, glide ALWAYS on, also between notes that do not touch: 150 to 400 ms. A few notes on the root and its octaves. The sliding alone makes the alarm. It lies over drums in the middle of the scale. The time is our estimate."
+   "change": "One saw, one voice, glide ALWAYS on, also between notes that do not touch: 150 to 400 ms. A few notes on the root and its octaves. The sliding alone makes the alarm. It lies over drums in the middle of the scale. Estimate: the time."
   },
   {
    "name": "Driven sine arpeggio",
-   "change": "A plain sine with a pluck of 100 to 250 ms, notes of the minor chord in 1/16. Distortion of 6 to 15 dB gives it the partials to be heard over drums. Echo after the drive. Pitch, pluck and distortion are taught, the numbers are our estimate."
+   "change": "A plain sine with a pluck of 100 to 250 ms, notes of the minor chord in 1/16. Distortion of 6 to 15 dB gives it the partials to be heard over drums. Echo after the drive. Estimate: all numbers."
   },
   {
    "name": "Spare combinations",

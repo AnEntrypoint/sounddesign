@@ -23,7 +23,7 @@
    "range": "35 to 65 Hz",
    "below": "only felt, not heard",
    "above": "no floor",
-   "moves": "the octave is taught, the Hz are our estimate",
+   "moves": "Estimate: the Hz",
    "basis": "once"
   },
   {
@@ -50,7 +50,7 @@
    "range": "1 to 12 cents",
    "below": "narrow",
    "above": "muddy and phasey",
-   "moves": "very slight is taught",
+   "moves": "keep it very slight",
    "basis": "estimate"
   },
   {

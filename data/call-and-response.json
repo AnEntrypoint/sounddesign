@@ -127,10 +127,6 @@
    "change": "Remove the bass under the first kick of every second bar and put one long note there that starts an octave up and slides down. Same patch, longer filter decay, some attack, glide. See bendy-bass."
   },
   {
-   "name": "Warp note",
-   "change": "The same bass without its click and with a slow envelope: a pluck, then a swelling wow. One single note answers the plucks. A second voice without a new sound."
-  },
-  {
    "name": "Two glide leads",
    "change": "One melody split into slides and wobbles, each with its own high-pass movement. The slides get more echo and a little more level."
   },
@@ -172,7 +168,7 @@
   },
   {
    "name": "Two running leads thinned out",
-   "change": "Both lines play through 32 bars and it is too much. Park a copy. Delete the last 16 bars, cut the rest on the grid and take out pieces so that holes of 3 to 4 sixteenths stay. Shift the pieces until the leads take turns. Now on the group: echo of 6 sixteenths, feedback raised to 50 to 65 % by our estimate. Its tail closes the holes and both read as one line with two voices. On the full line the same echo would be mush. The melodic lead may have echo and reverb, the FM one only reverb, so each stands in its own room."
+   "change": "Both lines play through 32 bars and it is too much. Park a copy. Delete the last 16 bars, cut the rest on the grid and take out pieces so that holes of 3 to 4 sixteenths stay. Shift the pieces until the leads take turns. Now on the group: echo of 6 sixteenths, feedback raised to 50 to 65 % (estimate). Its tail closes the holes and both read as one line with two voices. On the full line the same echo would be mush. The melodic lead may have echo and reverb, the FM one only reverb, so each stands in its own room."
   }
  ],
  "notes": [
@@ -194,7 +190,8 @@
   "variation-over-bars",
   "delay-throws",
   "chopped-bass",
-  "hooks"
+  "hooks",
+  "swampy-psytech-bass"
  ],
  "terms": [
   "question and answer",

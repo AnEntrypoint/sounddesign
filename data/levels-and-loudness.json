@@ -103,7 +103,7 @@
    "range": "0 to 6 dB",
    "below": "quiet",
    "above": "front of the kick lost",
-   "moves": "6 dB is still fairly clean with a good limiter. Rough styles take 6 to 10 dB as a sound, see the variants",
+   "moves": "6 dB is still fairly clean with a good limiter. Rough styles take 6 to 10 dB as a sound",
    "basis": "once"
   },
   {
@@ -180,17 +180,17 @@
   "A hidden layer can sit very low: a plain saw with a large reverb once in a phrase does its work 20 dB down.",
   "If dial positions change the loudness by more than 6 dB, cap the dial.",
   "The sweep of a resonant filter changes level by many dB. Even it out at the source.",
-  "Another taught start: kick peak -2 dB, bass about -12 dB, percussion lower. It is for writing without a limiter and only right when front and body of the kick are about equal. A kick with a click 10 dB over its body has its body at -12 dB with the same meter reading, and nobody hears it. The start with both near -12 dB is for a mix that keeps headroom and for a bass matched in phase.",
+  "Another start: kick peak -2 dB, bass about -12 dB, percussion lower. It is for writing without a limiter and only right when front and body of the kick are about equal. A kick with a click 10 dB over its body has its body at -12 dB with the same meter reading, and nobody hears it. The start with both near -12 dB is for a mix that keeps headroom and for a bass matched in phase.",
   "Cure peaks on the sound that makes them. A limiter on the sum that catches one hot click also pumps the bass and everything else.",
   "A light chain on the output while you write shows roughly how the track could sound and keeps the mood up. It is a reference and no master. Take it off before you mix.",
   "Two parallel copies of one signal add up: 6 dB for equal copies, about 3 dB to take off for a split in attack and tail, none for a split in middle and sides.",
   "Drive changes the tone, the output level changes the loudness: keep the two apart. Turn down behind every stage, or filter, echo and reverb behind it are hit too hot.",
-  "Sounds that never play together do not add up. Two leads that take turns can each be 2 to 3 dB louder than the same two at once, and the peak of the sum stays. The dB are our estimate.",
+  "Sounds that never play together do not add up. Two leads that take turns can each be 2 to 3 dB louder than the same two at once, and the peak of the sum stays. Estimate: the dB.",
   "Too much sub against a reference? First turn kick and bass down together, even by 0.1 dB, before you reach for an EQ. The ceiling and the last limiter: mix-bus-and-mastering.",
   "After level and tone check the sub in mono, then the correlation of mids and highs.",
   "Balance right but the peak too high? Link all group faders and pull them down at once. A limiter on the output hides the real peak, so read it in front of it.",
   "Start new channels low, so there is always room to go up. Only finished masters stay at their own level.",
-  "Level between stages does not matter in floating point, except for effects that copy analogue gear. They want an average of about -18 dBFS. See master-in-stages.",
+  "Level between stages does not matter in floating point, except for effects that copy analogue gear. They want an average of about -18 dBFS, see mix-bus-and-mastering. Bringing every print near 0 dB peak before its fader does not make it sound better either. It only makes the work easier, since synths come in loud, their prints soft and bought samples very loud.",
   "Clipping group by group, with one gain in front of all: group-clipping.",
   "The rule to keep the output empty comes from recording bands, where each element has to stay clean. In electronic music the loud bass and groove are part of the composition, so hearing something near the final loudness may guide decisions. Know the rule, then choose."
  ],
@@ -205,7 +205,6 @@
   "register-choice",
   "group-clipping",
   "mix-from-stems",
-  "master-in-stages",
   "mix-in-steps"
  ],
  "terms": [

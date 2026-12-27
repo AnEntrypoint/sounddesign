@@ -10,7 +10,7 @@
   "Low-pass the burst at 3 to 8 kHz.",
   "Send it into a comb filter with positive feedback and 100 % key tracking.",
   "Put a low-pass of 3 to 7 kHz inside the feedback path. This is the string's damping.",
-  "Set feedback for a ring of 1.5 to 4 s in the middle range.",
+  "Set feedback for a ring of 1.5 to 4 s in the middle range, 98 to 99.7 %.",
   "Hold a note and turn the comb's base tuning until a tuner reads it. The start position is often far too high.",
   "Set the amp release to 3 s or more, since the comb rings only as long as the voice lives.",
   "Route velocity to loop low-pass, exciter level and a little to feedback, with curved responses.",
@@ -92,7 +92,7 @@
   },
   {
    "name": "Random start of the noise",
-   "sweet": "whole sample",
+   "sweet": "over the whole sample, 1 s and more",
    "range": "at least 100 ms",
    "below": "machine-gun repeats",
    "above": "none",
@@ -180,19 +180,19 @@
   },
   {
    "name": "Overdriven guitar",
-   "change": "A string model struck by a recorded pick. Mix: mostly string, a little of the pick itself, a trace of white noise. Pick position by ear. Brightness at about 70 %, loop cutoff lowered so that upper harmonics die first, decay shortened to 1 to 3 s. Every string is a voice of its own: one voice, glide in proportion to the distance, a range of about two octaves, slightly other glide times. Vibrato on pitch, small, fading in after 300 to 600 ms, depth AND speed by key pressure. All strings into ONE chain: overdrive with input and drive at full and its output down, a second crunch at about 30 %, output down, then a speaker cabinet with a condenser microphone, plate reverb. The cabinet turns the fizz into a guitar. Seconds and ms are our estimate."
+   "change": "A string model struck by a recorded pick. Mix: mostly string, a little of the pick itself, a trace of white noise. Pick position by ear. Brightness at about 70 %, loop cutoff lowered so that upper harmonics die first, decay shortened to 1 to 3 s. Every string is a voice of its own: one voice, glide in proportion to the distance, a range of about two octaves, slightly other glide times. Vibrato on pitch, small, fading in after 300 to 600 ms, depth AND speed by key pressure. All strings into ONE chain: overdrive with input and drive at full and its output down, a second crunch at about 30 %, output down, then a speaker cabinet with a condenser microphone, plate reverb. The cabinet turns the fizz into a guitar. Estimate: seconds and ms."
   },
   {
    "name": "Real strike, synthetic body",
-   "change": "A struck model for the attack. Plain oscillators beside it, in front of the output and not into the model, each with a decay envelope of its own, or a second layer only as tail. Velocity to the depth of these envelopes, both ways, so the touch sets the balance between model and synth. Vibrato on the pitch of all layers with a delay of 200 to 500 ms and a rise: the pluck lands straight, the wobble comes after. The ms are our estimate."
+   "change": "A struck model for the attack. Plain oscillators beside it, in front of the output and not into the model, each with a decay envelope of its own, or a second layer only as tail. Velocity to the depth of these envelopes, both ways, so the touch sets the balance between model and synth. Vibrato on the pitch of all layers with a delay of 200 to 500 ms and a rise: the pluck lands straight, the wobble comes after. Estimate: the ms."
   },
   {
    "name": "Prepared string, buzz that follows the strength",
-   "change": "A string model with a pick, and a second string tuned by a ratio, an octave up or down. A loose object lies under the string or hangs on it: rubber is dull, metal is sharp, a heavier one hangs on longer. The important control is the GAP: the string must swing that far before it touches. Loud notes buzz, soft ones and the end of each note are clean. Feed a little energy back so the note sustains. Random strengths, strength also on brightness, bends per note. This gives the sitar family without a sitar. No such model: put a clip or fold INSIDE the loop of a tuned delay, its threshold 6 to 12 dB under the peak of a hard note. The buzz must fade before the note does. The dB are our estimate."
+   "change": "A string model with a pick, and a second string tuned by a ratio, an octave up or down. A loose object lies under the string or hangs on it: rubber is dull, metal is sharp, a heavier one hangs on longer. The important control is the GAP: the string must swing that far before it touches. Loud notes buzz, soft ones and the end of each note are clean. Feed a little energy back so the note sustains. Random strengths, strength also on brightness, bends per note. This gives the sitar family without a sitar. No such model: put a clip or fold INSIDE the loop of a tuned delay, its threshold 6 to 12 dB under the peak of a hard note. The buzz must fade before the note does. Estimate: the dB."
   },
   {
    "name": "Instrument that does the impossible",
-   "change": "A realistic sampled lute, harp or mallet, bend range 12 semitones both ways in the sampler AND in the notes. Draw a pitch curve for each single note of a chord: one slides up a third while another falls into the next chord, 100 to 400 ms, late in the note. The ear believes the instrument first and then hears what no player can do. Some libraries ignore bends for single notes, so test one note first. Range and curves per note are taught, the times are our estimate."
+   "change": "A realistic sampled lute, harp or mallet, bend range 12 semitones both ways in the sampler AND in the notes. Draw a pitch curve for each single note of a chord: one slides up a third while another falls into the next chord, 100 to 400 ms, late in the note. The ear believes the instrument first and then hears what no player can do. Some libraries ignore bends for single notes, so test one note first. Estimate: the times."
   }
  ],
  "notes": [

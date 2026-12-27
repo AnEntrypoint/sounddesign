@@ -1,0 +1,161 @@
+{
+ "slug": "lfo-as-sequencer",
+ "title": "LFO as a step sequencer",
+ "section": "synthesis",
+ "summary": "A drawn curve of steps and ramps that plays notes, gates or accents from one held key. Fast to draw, always in key when rows and depth match, and one pattern can feed many targets.",
+ "choose": "When a synth has no arpeggiator, when you look for a surprise, or when one pattern shall move several settings at once. If the bass already sets the rhythm write notes, they are exact and easy to compare. For the drift, wobble and siren see lfo-shapes, for rules and counters sequencer-logic.",
+ "why": "An LFO is a list of values read by a ramp in time with the song. If the grid has one row for each semitone of the depth, every flat step is a note. A step on the level is a gate, a sloped line is a slide exactly at that place.",
+ "steps": [
+  "Set the LFO to the length of the pattern, 1 or 2 bars, locked to the song, no restart by the notes. Smoothing 0.",
+  "Pitch: depth 12 or 24 semitones, TYPED and not set by eye, one way up from the held root. Give the grid the same number of rows, and 16 columns for a bar.",
+  "Prove tuning and speed with two or three steps. Then draw the line on rows 0, 3, 5, 7, 10, 12 for a safe minor set.",
+  "Turn one or two flat steps into ramps for slides. End each ramp on a scale row.",
+  "Second LFO on the level: 16 grid lines, begin from a flat line at zero, each hit a peak that falls to the next line. Rounding of about 3 ms.",
+  "Make its length differ, 12 steps against 16, and the pair repeats after 3 bars.",
+  "Hold ONE long root note. Filter band-pass or low-pass, resonance 30 to 60 % (estimate).",
+  "Copy the level pattern to cutoff and decay at small depth, 5 to 20 % each (estimate).",
+  "Change only the drawing for the next variation and keep speed, range and restart rule."
+ ],
+ "settings": [
+  {
+   "name": "Stepped LFO as a sequencer",
+   "sweet": "12 or 24 semitones of depth, the grid with the same number of rows",
+   "range": "12 to 36 semitones",
+   "below": "too few notes for a line",
+   "above": "rows get hard to hit",
+   "moves": "rows and depth must match, or every step is out of tune",
+   "basis": "several"
+  },
+  {
+   "name": "Columns",
+   "sweet": "16 in one bar",
+   "range": "8 to 64",
+   "below": "no line",
+   "above": "slow to draw",
+   "moves": "for longer shapes set the rate to the length of ONE step",
+   "basis": "several"
+  },
+  {
+   "name": "Minor rows",
+   "sweet": "0, 2, 3, 5, 7, 8, 10",
+   "range": "root and fifth only, to the full scale",
+   "below": "safe and plain",
+   "above": "a foreign row is heard at each round",
+   "moves": "only the held note decides the key",
+   "basis": "several"
+  },
+  {
+   "name": "Edge of a volume gate",
+   "sweet": "3 ms rounding, at most 6 % of a beat",
+   "range": "1 to 15 ms",
+   "below": "clicks on every step",
+   "above": "the gate turns into a tremolo",
+   "moves": "low notes need the longer edge",
+   "basis": "ours"
+  },
+  {
+   "name": "Gate length against pitch length",
+   "sweet": "12 against 16 steps",
+   "range": "any except 4, 8 and 16 against 16",
+   "below": "the pair repeats at once",
+   "above": "no pattern is felt",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Smoothing",
+   "sweet": "0 for steps, 20 to 60 ms for liquid slides",
+   "range": "0 to 150 ms",
+   "below": "no harm at this end",
+   "above": "never reaches the note",
+   "moves": "tempo",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A tuner shows a scale note on each flat step.",
+  "The held key alone changes the key of the whole line.",
+  "The pattern lands on beat one when you start the song anywhere."
+ ],
+ "faults": [
+  {
+   "hear": "Every step is a little out of tune",
+   "cause": "rows and depth do not match, or the depth counts both ways from the middle",
+   "fix": "Same number for both, one way up, typed"
+  },
+  {
+   "hear": "The line begins again with each note",
+   "cause": "restart by the note is on",
+   "fix": "Lock it to the song, or hold one long note"
+  },
+  {
+   "hear": "Clicks",
+   "cause": "square edges on the level",
+   "fix": "Round to 3 ms"
+  },
+  {
+   "hear": "A pitch or speed seems off by half",
+   "cause": "one way or both ways",
+   "fix": "One way keeps the base value as the lowest point, both ways moves the centre"
+  },
+  {
+   "hear": "A row of equal notes without groove",
+   "cause": "all gates equal",
+   "fix": "Take hits away, and move the decay by a second row"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Steps that loop",
+   "change": "Draw 16 flat steps at random values and let them repeat, instead of a true random. Good patterns can be kept. Raise smoothing part of the way through the phrase to turn steps into slides."
+  },
+  {
+   "name": "One pattern, several starting points",
+   "change": "Copy one stepped LFO and start each copy at another place, one for each target. The layers feel related and never do the same thing at once."
+  },
+  {
+   "name": "Read only a piece of a long curve",
+   "change": "LFO one stands still and holds four drawn shapes side by side, some with steps of 1/32, some with small ramps. LFO two, a plain ramp with its own speed, moves the phase of LFO one by exactly 0.25, so one quarter loops. A control adds 0, 0.25, 0.5 or 0.75 and picks the quarter. Smoothing 0 on both. One drawing with 4, 8 or 16 variations is an instrument. To the pitch and snapped to a scale it is an arpeggio, snapped to root and fifth with reverb a safe pad."
+  },
+  {
+   "name": "Pattern whose points move",
+   "change": "A held note, its level opened by a drawn row of evenly spread hits. Other slow LFOs move single points of this drawing: one sideways, which changes the length of a pulse, one up and down, which changes its strength. One more LFO bends another LFO. FM depth and further targets have LFOs of their own. The pattern stays and its details never come back. One control on the depth of it all, echo behind."
+  },
+  {
+   "name": "Two-dimensional path",
+   "change": "Draw a path in a plane, send its left-right value to one filter and its up-down value to another. Run it free at 1 bar, then 1/2 bar."
+  },
+  {
+   "name": "Octave juggling",
+   "change": "A pan sequence of several centre steps, then left, right, left, right, then centre again is heard as juggling; the same steps can also throw the octave of an FM modulator."
+  }
+ ],
+ "notes": [
+  "On a constant stream of sixteenths a stepped LFO on the decay makes better accents than one on the level: 1/4 long at first, then two bars.",
+  "One step pattern on many targets, each with a small depth: wave shape, decays, filter, effect. The parts move together and it sounds like a player. Another set of targets is another character.",
+  "A table of LFO shapes holds up to about 128 states. Step hard between them and it is a pattern selector for notes, gates or filters, morph and it is a slow change. One lane of automation then writes the variation of a whole track.",
+  "To play a gated patch like a normal instrument take away only the LFO connections, keep oscillators and effects, then raise the level that the LFO used to open.",
+  "Curves drawn with a pen on a tablet are more uneven than those made with a mouse. That unevenness is a quick cure for a movement that sounds mechanical. The same pen draws single cycles.",
+  "Lines built in this way with all values: goa-arp."
+ ],
+ "related": [
+  "lfo-shapes",
+  "lfos-on-lfos",
+  "goa-arp",
+  "sequencer-logic",
+  "modulation-routing",
+  "quantised-slide-lead",
+  "step-command-arp",
+  "gated-chord-lead"
+ ],
+ "terms": [
+  "step lfo",
+  "drawn lfo",
+  "lfo arpeggio",
+  "stepped lfo",
+  "pattern lfo",
+  "mseg",
+  "rhythm shape",
+  "lfo melody"
+ ]
+}

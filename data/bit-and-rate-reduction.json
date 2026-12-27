@@ -147,7 +147,7 @@
   },
   {
    "name": "Drum debris from a codec",
-   "change": "A running beat into a codec degrader, which imitates a file of very low bit rate, 8 to 32 kbit/s by our estimate, and is no rate reducer. BEHIND it a splitter that keeps only the tonal or only the percussive part. The watery errors of the codec are thus sorted into tones and ticks, and a drum loop is effect material. Print and cut."
+   "change": "A running beat into a codec degrader, which imitates a file of very low bit rate, 8 to 32 kbit/s (estimate), and is no rate reducer. BEHIND it a splitter that keeps only the tonal or only the percussive part. The watery errors of the codec are thus sorted into tones and ticks, and a drum loop is effect material. Print and cut."
   },
   {
    "name": "Crushed micro-buffer",

@@ -125,7 +125,7 @@
  "variants": [
   {
    "name": "Bridge over a large tempo jump",
-   "change": "For 140 to 85 BPM: send the running track into a synced, tape-type echo until its feedback is near self-hold, 90 to 98 % by our estimate. Take the track out, so only echoes sound. Now run a one-shot tempo ramp over 1 to 4 bars. The echoes bend down in pitch and are in time with the new tempo when you drop the next track in."
+   "change": "For 140 to 85 BPM: send the running track into a synced, tape-type echo until its feedback is near self-hold, 90 to 98 % (estimate). Take the track out, so only echoes sound. Now run a one-shot tempo ramp over 1 to 4 bars. The echoes bend down in pitch and are in time with the new tempo when you drop the next track in."
   },
   {
    "name": "Hybrid",

@@ -31,7 +31,7 @@
    "range": "0 to 1 bar",
    "below": "blurred",
    "above": "fault",
-   "moves": "slower and barer music carries more silence. The long one is taught, the short one is our estimate",
+   "moves": "slower and barer music carries more silence. The short one is an estimate",
    "basis": "once"
   },
   {
@@ -149,10 +149,6 @@
    "change": "Eight bars of offbeat or gallop bass, then the full roll."
   },
   {
-   "name": "Fake",
-   "change": "Everything points to beat 1, only the voice or a stab comes. The groove starts one or two bars later. Once per track."
-  },
-  {
    "name": "Early",
    "change": "The drop comes one bar before the eight-bar plan. The sounds that close a section must have been learned before."
   },
@@ -188,15 +184,11 @@
   "transitions",
   "kick-and-bass-fit",
   "impacts",
-  "levels-and-loudness",
   "intros-and-breaks",
   "call-and-response",
-  "tone-into-rhythm",
   "pre-drop",
-  "reverse-and-swell",
   "track-structure",
-  "build-ups",
-  "energy-map"
+  "build-ups"
  ],
  "terms": [
   "climax",

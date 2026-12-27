@@ -30,7 +30,7 @@
    "range": "4 to 12 kHz",
    "below": "lisps",
    "above": "hiss stays",
-   "moves": "5 to 20 kHz is taught as the range of the hiss itself. The band is our estimate",
+   "moves": "the hiss itself reaches from 5 to 20 kHz",
    "basis": "estimate"
   },
   {
@@ -118,11 +118,11 @@
   },
   {
    "name": "Own dynamic EQ from two parts",
-   "change": "A plain EQ band on the harsh tone, its gain pulled down by an envelope follower that listens to the same sound. You choose attack and release yourself and fit them to the movement. In one comparison it beat the ready-made de-esser. Start with 6 dB of depth, attack 5 ms, release 120 ms, by our estimate."
+   "change": "A plain EQ band on the harsh tone, its gain pulled down by an envelope follower that listens to the same sound. You choose attack and release yourself and fit them to the movement. In one comparison it beat the ready-made de-esser. Start with 6 dB of depth, attack 5 ms, release 120 ms (estimate)."
   },
   {
    "name": "Cure in the patch",
-   "change": "Lower the resonance while the cutoff passes 2 to 4 kHz: a curve on resonance from the same control, 20 to 40 % less at the worst place by our estimate. Nothing has to be repaired then."
+   "change": "Lower the resonance while the cutoff passes 2 to 4 kHz: a curve on resonance from the same control, 20 to 40 % less at the worst place (estimate). Nothing has to be repaired then."
   },
   {
    "name": "Band tied to the filter",

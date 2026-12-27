@@ -21,7 +21,7 @@
    "range": "10 to 250 ms",
    "below": "front is flattened",
    "above": "nothing happens",
-   "moves": "note length. 5 to 10 ms already lets the click through and lowers only the body, taught once",
+   "moves": "note length. 5 to 10 ms already lets the click through and lowers only the body",
    "basis": "estimate"
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "name": "Expander behind the effects",
-   "change": "For a gated line whose gaps are full of echo and reverb. An expander lowers what lies under its threshold in a curve and does not shut as a gate does: the notes stand apart again and the tail stays. Threshold just under the notes, ratio 1.5 to 3, 4 to 10 dB of reduction, release 80 to 200 ms. Light compression behind it, then ducking. The method is taught, the numbers are our estimate."
+   "change": "For a gated line whose gaps are full of echo and reverb. An expander lowers what lies under its threshold in a curve and does not shut as a gate does: the notes stand apart again and the tail stays. Threshold just under the notes, ratio 1.5 to 3, 4 to 10 dB of reduction, release 80 to 200 ms. Light compression behind it, then ducking. Estimate: all numbers."
   },
   {
    "name": "Gate that removes a click",
-   "change": "For a drum that falls together with a kick. Raise the threshold until only the click passes. Lengthen the attack of the gate until that click is gone, 3 to 15 ms by our estimate. Then lower the threshold until the body and tail are back. Hearing the click alone first makes the setting easy. The hit now starts late: render it, cut the empty front off, fade in over 1 to 2 ms and set it on the grid. See snare-processing."
+   "change": "For a drum that falls together with a kick. Raise the threshold until only the click passes. Lengthen the attack of the gate until that click is gone, 3 to 15 ms (estimate). Then lower the threshold until the body and tail are back. Hearing the click alone first makes the setting easy. The hit now starts late: render it, cut the empty front off, fade in over 1 to 2 ms and set it on the grid. See snare-processing."
   },
   {
    "name": "Attack in one lane, tail in the other",
@@ -181,15 +181,15 @@
   },
   {
    "name": "Clip first, give the hit back",
-   "change": "For snares and loops: transient shaper with the attack far up, 6 to 12 dB, then a clipper that cuts this attack off, then an expander that makes everything over a threshold louder, 3 to 6 dB, then a second clipper as a guard. The dirt of clipping with the dynamics kept. The speed of the first shaper changes the snare most. The order is taught, the dB are our estimate."
+   "change": "For snares and loops: transient shaper with the attack far up, 6 to 12 dB, then a clipper that cuts this attack off, then an expander that makes everything over a threshold louder, 3 to 6 dB, then a second clipper as a guard. The dirt of clipping with the dynamics kept. The speed of the first shaper changes the snare most. Estimate: the dB."
   },
   {
    "name": "Recorded kit on one bus",
-   "change": "For hard rock-like drums: compression in many bands with the aggressive character, ratio 3 to 5, attack 10 to 30 ms, 4 to 8 dB of reduction by our estimate, then threshold and ratio by ear. Aim: kick and snare with a clearer front, toms that no longer differ wildly in level."
+   "change": "For hard rock-like drums: compression in many bands with the aggressive character, ratio 3 to 5, attack 10 to 30 ms, 4 to 8 dB of reduction (estimate), then threshold and ratio by ear. Aim: kick and snare with a clearer front, toms that no longer differ wildly in level."
   },
   {
    "name": "Hidden groove in a drum loop",
-   "change": "Several bands, compression from above AND from below, on hand drums or a loop. The lift from below brings up room and ghost hits that were hardly heard, and each loud hit pushes them down again: a new pump appears. Overdo it, turn the release until the background breathes in tempo, choose the band where that sounds best, then lower threshold and ratio and keep a part of the pumped room. 20 to 40 % of the full effect by our estimate."
+   "change": "Several bands, compression from above AND from below, on hand drums or a loop. The lift from below brings up room and ghost hits that were hardly heard, and each loud hit pushes them down again: a new pump appears. Overdo it, turn the release until the background breathes in tempo, choose the band where that sounds best, then lower threshold and ratio and keep a part of the pumped room. 20 to 40 % of the full effect (estimate)."
   },
   {
    "name": "Long filter rise held level",
@@ -201,11 +201,11 @@
   },
   {
    "name": "Driven copy under the drums",
-   "change": "Send the percussion group to a return, before the fader so that it can be heard alone. On it a distortion, then a tube-type compressor whose input is pushed hard, attack and release until it moves with the groove, last an EQ that takes harsh highs off. Turn the return down and blend it in, -20 to -10 dB under the group by our estimate. It fills bare parts and keeps the drums in place when the main parts enter. Better than a mix knob, since the wet part has its own EQ. Give hats less: they snap too hard through a drive. Too much gives an ugly clicky front. The same with a reverb return into the same group."
+   "change": "Send the percussion group to a return, before the fader so that it can be heard alone. On it a distortion, then a tube-type compressor whose input is pushed hard, attack and release until it moves with the groove, last an EQ that takes harsh highs off. Turn the return down and blend it in, -20 to -10 dB under the group (estimate). It fills bare parts and keeps the drums in place when the main parts enter. Better than a mix knob, since the wet part has its own EQ. Give hats less: they snap too hard through a drive. Too much gives an ugly clicky front. The same with a reverb return into the same group."
   },
   {
    "name": "Synth group with one front",
-   "change": "Light compression over several synths, 1 to 4 dB by our estimate, gives them a similar attack and they fit better. If the mix has little movement already leave it out."
+   "change": "Light compression over several synths, 1 to 4 dB (estimate), gives them a similar attack and they fit better. If the mix has little movement already leave it out."
   }
  ],
  "notes": [
@@ -238,25 +238,20 @@
   "levels-and-loudness",
   "sidechain-and-pumping",
   "kick-click-and-punch",
-  "envelopes",
   "saturation-and-clipping",
   "snare-processing",
-  "bit-and-rate-reduction",
   "sidechain-trigger",
   "mix-bus-and-mastering",
   "compressor-types",
   "group-clipping",
-  "gates-and-expanders",
-  "repair-eq",
-  "dynamic-eq",
-  "mix-in-steps"
+  "gates-and-expanders"
  ],
  "terms": [
   "compressor",
   "limiter",
   "transient shaper",
   "multiband",
-  "ott",
+  "upward compression",
   "punch",
   "attack release",
   "glue",

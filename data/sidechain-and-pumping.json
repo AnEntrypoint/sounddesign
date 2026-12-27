@@ -30,7 +30,7 @@
    "range": "-12 dB to silence",
    "below": "peaks add up",
    "above": "no harm at this end, the kick covers it",
-   "moves": "less if the first note has no fundamental. a hard, exactly drawn 1/4 shape from silence to full, all sixteenths equal; freehand curves are for organic music",
+   "moves": "less if the first note has no fundamental. A drawn 1/4 shape from silence to full, all sixteenths equal. Freehand curves are for organic music",
    "basis": "once"
   },
   {
@@ -44,7 +44,7 @@
   },
   {
    "name": "Time to full level, bass",
-   "sweet": "before the second sixteenth",
+   "sweet": "90 to 105 ms at 145 BPM, before the second sixteenth",
    "range": "60 to 200 ms at 145 BPM",
    "below": "clash with the tail",
    "above": "gallop, thin bass",
@@ -161,27 +161,27 @@
   },
   {
    "name": "Duck the effect, not the note",
-   "change": "An envelope follower on the dry sound turns down the wet lane, echo and reverb together, by 6 to 15 dB, attack 2 to 10 ms, release 150 to 400 ms. The tail steps back while a note plays and swells in the gaps. Large rooms without mud, right for acid and other busy lines. The numbers are our estimate."
+   "change": "An envelope follower on the dry sound turns down the wet lane, echo and reverb together, by 6 to 15 dB, attack 2 to 10 ms, release 150 to 400 ms. The tail steps back while a note plays and swells in the gaps. Large rooms without mud, right for acid and other busy lines. Estimate: all numbers."
   },
   {
    "name": "Pump drawn inside the patch",
-   "change": "The oscillator level is at zero and a drawn duck shape of a quarter opens it, locked to the song and not restarted by the notes, smoothing just above zero. A second, more open shape on the same level: one control fades from the first to the second."
+   "change": "The oscillator level is at zero and a drawn duck shape of a quarter opens it, locked to the song and not restarted by the notes, smoothing just above zero. A second, more open shape on the same level: one control fades from the first to the second. Store the depth with each patch, since every bass wants another one, and give it a switch: off when a duck on the channel does the job, or the sound is ducked twice."
   },
   {
    "name": "Pump at the output of a squeezed compressor",
-   "change": "Compress a sound with its reverb hard, 10 dB and more, then duck the make-up gain with a drawn curve once per beat. The room rises in each gap. For techno pads and stabs. The dB are our estimate."
+   "change": "Compress a sound with its reverb hard, 10 dB and more, then duck the make-up gain with a drawn curve once per beat. The room rises in each gap. For techno pads and stabs. Estimate: the dB."
   },
   {
    "name": "Tops ducked too",
-   "change": "A volume shape in quarters on the percussion group, 20 to 50 % deep by our estimate: a light pump, and the transient of the kick stays free."
+   "change": "A volume shape in quarters on the percussion group, 20 to 50 % deep (estimate): a light pump, and the transient of the kick stays free."
   },
   {
    "name": "Two loops that answer",
-   "change": "The level of loop A moves volume, stretch or pitch of loop B, and the level of B does the same to A. A rhythm nobody programmed. Limit the depth, 10 to 40 % by our estimate, and stretch in one direction only."
+   "change": "The level of loop A moves volume, stretch or pitch of loop B, and the level of B does the same to A. A rhythm nobody programmed. Limit the depth, 10 to 40 % (estimate), and stretch in one direction only."
   },
   {
    "name": "Row of duck shapes on one knob",
-   "change": "Two end shapes of 1/4 in a table: in one the gap is already open for the FIRST bass note after the kick, in the other that note is fully cut. All steps between are interpolated, and one knob scans from a full roll to a gallop. Volume goes to the full depth. Look at kick and bass on one scope and stop where they fit. Two traps: a stray peak at the very end of the shape, cured by a last point at the same value as the first, and a rounded beginning from the interpolation, cured by a phase shift of one degree. A second, much softer duck, 1 to 3 dB by our estimate, goes on all backgrounds: reverbs, extra percussion, effects, back synths. In a loud master the kick is clearly freer."
+   "change": "Two end shapes of 1/4 in a table: in one the gap is already open for the FIRST bass note after the kick, in the other that note is fully cut. All steps between are interpolated, and one knob scans from a full roll to a gallop. Volume goes to the full depth. Look at kick and bass on one scope and stop where they fit. Two traps: a stray peak at the very end of the shape, cured by a last point at the same value as the first, and a rounded beginning from the interpolation, cured by a phase shift of one degree. A second, much softer duck, 1 to 3 dB (estimate), goes on all backgrounds: reverbs, extra percussion, effects, back synths. In a loud master the kick is clearly freer."
   },
   {
    "name": "Drawn duck fired by the drums",
@@ -193,19 +193,19 @@
   },
   {
    "name": "High-pass pushed by the kick",
-   "change": "A follower on the kick raises the cutoff of a high-pass on a drone or pad, from 30 Hz to 200 to 400 Hz by our estimate. Only the low end leaves for the kick, the top stays and no pumping is heard. Check the direction first, it is easily turned round."
+   "change": "A follower on the kick raises the cutoff of a high-pass on a drone or pad, from 30 Hz to 200 to 400 Hz (estimate). Only the low end leaves for the kick, the top stays and no pumping is heard. Check the direction first, it is easily turned round."
   },
   {
    "name": "High-pass as the duck",
-   "change": "In place of the volume a high-pass of 12 dB with low resonance, restarted on each quarter: its cutoff jumps up with the kick and sweeps down again. The lows make room, mids and highs play on. Up to about 150 to 250 Hz by our estimate. For basses whose upper part shall never stop."
+   "change": "In place of the volume a high-pass of 12 dB with low resonance, restarted on each quarter: its cutoff jumps up with the kick and sweeps down again. The lows make room, mids and highs play on. Up to about 150 to 250 Hz (estimate). For basses whose upper part shall never stop."
   },
   {
    "name": "Knock kept, sub ducked",
-   "change": "Give the duck of a bass an attack that lets the low-mid knock at the start of the note through: 5 to 20 ms by our estimate. Or split the bass and duck ONLY the low band: the sub leaves room for the kick, the upper bass stays."
+   "change": "Give the duck of a bass an attack that lets the low-mid knock at the start of the note through: 5 to 20 ms (estimate). Or split the bass and duck ONLY the low band: the sub leaves room for the kick, the upper bass stays."
   },
   {
    "name": "Another sound turns the EQ",
-   "change": "One sound drives the gain of an equaliser on another: it lowers its mids, or lifts only its sides, while the first one plays. 2 to 4 dB by our estimate. More exact than a volume duck."
+   "change": "One sound drives the gain of an equaliser on another: it lowers its mids, or lifts only its sides, while the first one plays. 2 to 4 dB (estimate). More exact than a volume duck."
   },
   {
    "name": "Single bands, different masters",
@@ -226,7 +226,7 @@
   "A bass that slides or is held for a beat needs the ducker off, or the slide is chopped. See bendy-bass.",
   "A long tail under a busy part: duck it at each kick, or cut the print at each kick and give every piece a short fade-in. The second way pumps in time by itself.",
   "Turn a plain decay upside down on a level and you have the duck without a compressor or a follower.",
-  "Echo and reverb stand behind the duck, or need a duck of their own.",
+  "Where the duck stands: after echo and reverb the tails breathe too, right for pads, atmospheres and creative rooms. Before the reverb when the room shall only sound natural, since a room that pumps is unreal. A rolling bass has neither behind it.",
   "A drawn duck has two separate values that a compressor ties together: how long it is silent and how fast it comes back. A short, thin kick can still have a slow fade-in of the bass behind it, which gives the middle and last note more weight. Small on small speakers, clear on a big system.",
   "Straight styles want a nearly square duck: shut during the kick, quickly open, corners only so round that nothing clicks. In effect you set the volume of the first bass note. A long curve pumps and softens a straight groove, right only where it shall pump.",
   "Any device that draws the same curve on the gain gives the same result. Take the one that is quickest to edit, and if you set the same thing in each project build it once with one knob.",

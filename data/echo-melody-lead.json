@@ -8,11 +8,11 @@
  "steps": [
   "Write a short motif in the scale and spread it over 16 bars: first three notes, then four, then three again, then the whole line.",
   "Oscillator one: a square one octave up, clearly the louder one.",
-  "Oscillator two: a saw or triangle at the note, 3 unison voices, little detune, start phase fixed, 8 to 12 dB lower.",
-  "Low-pass at 1.5 to 4 kHz with a little more resonance than usual, then a gentle resonant high-pass at 150 to 300 Hz.",
+  "Oscillator two: a saw or triangle at the note, 3 unison voices, 5 to 8 cents of detune (estimate), start phase fixed, 8 to 12 dB lower.",
+  "Low-pass at 1.5 to 4 kHz with 15 to 30 % resonance, then a gentle resonant high-pass at 150 to 300 Hz. Level: attack 2 ms, decay 300 to 600 ms, sustain 40 to 60 %, release 200 ms (estimates).",
   "Hard shaper at about 60 % drive and 60 % wet. It makes most of the tone.",
-  "Some chorus and reverb, light compression, EQ.",
-  "Echo at 1/4 with many repeats, coloured feedback, the right side shifted by about a quarter of a step, mix turned down until the notes lead.",
+  "Chorus at 20 % mix, reverb of 1.5 to 3 s at 15 %, compression of 2 to 3 dB, EQ (estimates).",
+  "Echo at 1/4 with 55 to 75 % feedback, coloured, the right side shifted by about a quarter of a step, mix turned down until the notes lead, 25 to 35 %.",
   "Last a brick-wall limiter. Lower its threshold until note and echo are nearly equally loud, then go back 1 to 2 dB."
  ],
  "settings": [
@@ -31,7 +31,7 @@
    "range": "40 to 85 %",
    "below": "holes",
    "above": "a cloud",
-   "moves": "high is taught, the numbers are our estimate",
+   "moves": "Estimate: all numbers",
    "basis": "estimate"
   },
   {
@@ -129,7 +129,7 @@
  "variants": [
   {
    "name": "Reversed way in",
-   "change": "Only the first note of the melody, echo off, through a reverb of 6 to 12 s with a bright tail, printed, reversed, and placed so that it ends at the first note. It is always in tune with what it leads to. The seconds are our estimate."
+   "change": "Only the first note of the melody, echo off, through a reverb of 6 to 12 s with a bright tail, printed, reversed, and placed so that it ends at the first note. It is always in tune with what it leads to. Estimate: the seconds."
   },
   {
    "name": "Print and thin",
@@ -137,7 +137,7 @@
   },
   {
    "name": "Phrase with an endless echo for a break",
-   "change": "A complex lead, a short phrase looped, the second pass slightly changed. Echo at dotted 1/4, ping-pong, 65 to 85 % feedback by our estimate, filter and echo level automated. Print it, so that you can cut the echo clean at the break, restart the phrase or chop it."
+   "change": "A complex lead, a short phrase looped, the second pass slightly changed. Echo at dotted 1/4, ping-pong, 65 to 85 % feedback (estimate), filter and echo level automated. Print it, so that you can cut the echo clean at the break, restart the phrase or chop it."
   }
  ],
  "notes": [
@@ -156,6 +156,8 @@
   "dreamy lead",
   "progressive melody",
   "quarter delay",
-  "spacious lead"
+  "spacious lead",
+  "ambient lead",
+  "delay lead"
  ]
 }

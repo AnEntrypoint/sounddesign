@@ -66,7 +66,7 @@
   {
    "name": "Resonance of the filter after it",
    "sweet": "15 to 20 %",
-   "range": "0 to 70 %",
+   "range": "5 to 50 %",
    "below": "plain cut",
    "above": "whistle, level jumps",
    "moves": "",
@@ -190,11 +190,11 @@
   },
   {
    "name": "Between two band-passes, with feedback",
-   "change": "Band-pass, shaper, second band-pass, and part of the result back to the input. It squeezes FM into a vocal band and keeps it snarling. Both centres 500 Hz to 2.5 kHz, moved together by a random value each 1/8. Raise the feedback from zero, with a limiter behind it. Some synths need a routing with feedback before that control does anything. The Hz values are our estimate."
+   "change": "Band-pass, shaper, second band-pass, and part of the result back to the input. It squeezes FM into a vocal band and keeps it snarling. Both centres 500 Hz to 2.5 kHz, moved together by a random value each 1/8. Raise the feedback from zero, with a limiter behind it. Some synths need a routing with feedback before that control does anything. Estimate: the Hz values."
   },
   {
    "name": "Dirt by bands",
-   "change": "Split into three bands, another distortion on each, the lowest one clean, echo and reverb behind it. Borders at about 150 Hz and 1.5 to 2.5 kHz. For acid leads. The borders are our estimate."
+   "change": "Split into three bands, another distortion on each, the lowest one clean, echo and reverb behind it. Borders at about 150 Hz and 1.5 to 2.5 kHz. For acid leads. Estimate: the borders."
   },
   {
    "name": "Speaker behind the drive",
@@ -202,7 +202,7 @@
   },
   {
    "name": "Only the dirt is filtered",
-   "change": "A distortion beside the clean sound, with a low and a high cut on the WET part only: dirt just above 1 kHz, or just at 100 to 500 Hz. Body and transient of the original stay. On a sine that glides upward the note is clean at one end and dirty at the other. A saw shows it badly, since it has partials in all bands. For basses and leads. The Hz are our estimate."
+   "change": "A distortion beside the clean sound, with a low and a high cut on the WET part only: dirt just above 1 kHz, or just at 100 to 500 Hz. Body and transient of the original stay. On a sine that glides upward the note is clean at one end and dirty at the other. A saw shows it badly, since it has partials in all bands. For basses and leads. Estimate: the Hz."
   },
   {
    "name": "One voice in, thickness behind",
@@ -222,7 +222,7 @@
   },
   {
    "name": "Drive with an envelope for each hit",
-   "change": "A low cut, then a phase distortion or another drive. A follower detects each note at the input and starts an envelope on the DRIVE: attack 0, decay 40 to 150 ms by our estimate. Each hit bites and its tail clears up. An LFO of one or two bars, or a slow rise, on the tone of the distortion. No further filter is needed. For plucky lines. A held pad gives the follower nothing to detect."
+   "change": "A low cut, then a phase distortion or another drive. A follower detects each note at the input and starts an envelope on the DRIVE: attack 0, decay 40 to 150 ms (estimate). Each hit bites and its tail clears up. An LFO of one or two bars, or a slow rise, on the tone of the distortion. No further filter is needed. For plucky lines. A held pad gives the follower nothing to detect."
   }
  ],
  "notes": [

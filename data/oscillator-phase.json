@@ -161,7 +161,7 @@
   },
   {
    "name": "Rising or falling saw",
-   "change": "On a held note both sound the same. On a staccato bass, where a note lasts only a few cycles, the direction is heard, and more so the faster the track. The saw that RISES from bottom to top, phase 0, restarted on each note, is taught as the punchier one: filtered down to the fundamental it shows a whole cycle at once, where the falling one first dips and needs about a cycle and a half. Change nothing but the direction and compare over the kick."
+   "change": "On a held note both sound the same. On a staccato bass, where a note lasts only a few cycles, the direction is heard, and more so the faster the track. The saw that RISES from bottom to top, phase 0, restarted on each note, is the punchier one: filtered down to the fundamental it shows a whole cycle at once, where the falling one first dips and needs about a cycle and a half. Change nothing but the direction and compare over the kick."
   }
  ],
  "notes": [
@@ -185,7 +185,8 @@
   "wavetables",
   "rolling-psytrance-bass",
   "voices-and-summing",
-  "time-alignment"
+  "time-alignment",
+  "drawn-wavetables"
  ],
  "terms": [
   "phase reset",

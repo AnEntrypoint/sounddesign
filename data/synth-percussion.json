@@ -63,7 +63,7 @@
   },
   {
    "name": "FM offset for a clang",
-   "sweet": "any offset that is not a multiple of 12 semitones, for example 6, 11 or 18",
+   "sweet": "6, 11 or 18 semitones, any that is no multiple of 12",
    "range": "1 to 40 semitones",
    "below": "organ like when harmonic",
    "above": "bright noise",
@@ -171,23 +171,23 @@
   },
   {
    "name": "Noise steered by random notes",
-   "change": "Only noise, slightly coloured. Hold one note name over several octaves, C2 to C7, and let a random arpeggiator with a range of 48 semitones choose. The pitch of the notes is never heard: they steer. Note to the cutoff of a resonant low-pass, strongly but not fully, 60 to 85 %. Note to resonance, a little. Note to decay, reversed: high notes are shorter, 200 ms at the bottom to 20 ms at the top. An own envelope adds a little to the cutoff: lower the note amount when you add it, or both hit the limit. A slow LFO on the decay over some bars. Ping-pong echo at dotted 1/8. No random source is needed. Percent and ms are our estimate."
+   "change": "Only noise, slightly coloured. Hold one note name over several octaves, C2 to C7, and let a random arpeggiator with a range of 48 semitones choose. The pitch of the notes is never heard: they steer. Note to the cutoff of a resonant low-pass, strongly but not fully, 60 to 85 %. Note to resonance, a little. Note to decay, reversed: high notes are shorter, 200 ms at the bottom to 20 ms at the top. An own envelope adds a little to the cutoff: lower the note amount when you add it, or both hit the limit. A slow LFO on the decay over some bars. Ping-pong echo at dotted 1/8. No random source is needed. Estimate: percent and ms."
   },
   {
    "name": "Tribal FM line",
-   "change": "Carrier: a square with rounded corners. Modulator: a sine that is not heard. An envelope at full amount on the FM depth, very short, 4 to 80 ms, sustain 0: the stick. A slower level envelope of 100 to 250 ms, sustain 0: the body. Band-pass of 24 dB, driven, its mix on a control. ONE step pattern of 16 steps, one bar long, moves everything a little: shape of the carrier, both decays, cutoff, depth and delay time of a chorus. The chorus with short times and more feedback rings like a skin struck at other places. The echo mix swells over two bars. Write running sixteenths on one note first, change the notes last: sparse, random or arpeggiated. Noise or a drum front on top if it lacks attack. It sounds like one player, since all moves with one pattern. How short the FM envelope was is unclear, so take the ms as our estimate."
+   "change": "Carrier: a square with rounded corners. Modulator: a sine that is not heard. An envelope at full amount on the FM depth, very short, 4 to 80 ms, sustain 0: the stick. A slower level envelope of 100 to 250 ms, sustain 0: the body. Band-pass of 24 dB, driven, its mix on a control. ONE step pattern of 16 steps, one bar long, moves everything a little: shape of the carrier, both decays, cutoff, depth and delay time of a chorus. The chorus with short times and more feedback rings like a skin struck at other places. The echo mix swells over two bars. Write running sixteenths on one note first, change the notes last: sparse, random or arpeggiated. Noise or a drum front on top if it lacks attack. It sounds like one player, since all moves with one pattern. Estimate: the ms of the FM envelope."
   },
   {
    "name": "Bongo with a new pitch on each hit",
-   "change": "One single bongo or conga hit, one-shot, played by the synth. A random value for each note moves its pitch BOTH ways, 2 to 7 semitones; upward only sounds one-sided. High-pass of 6 dB combined with a flanger, or a high-pass and a flanger behind it. Strength goes to three places: decay (soft 40 ms, hard 200 ms), cutoff and resonance or flanger feedback. Tap the line while kick and bass run, quantise to sixteenths, then shape the groove in the row of strengths alone. Set the chance first and then step through samples, since some take pitching better. Low cut. Print several takes dry and put a dotted eighth ping-pong echo on the audio. Semitones and ms are our estimate."
+   "change": "One single bongo or conga hit, one-shot, played by the synth. A random value for each note moves its pitch BOTH ways, 2 to 7 semitones; upward only sounds one-sided. High-pass of 6 dB combined with a flanger, or a high-pass and a flanger behind it. Strength goes to three places: decay (soft 40 ms, hard 200 ms), cutoff and resonance or flanger feedback. Tap the line while kick and bass run, quantise to sixteenths, then shape the groove in the row of strengths alone. Set the chance first and then step through samples, since some take pitching better. Low cut. Print several takes dry and put a dotted eighth ping-pong echo on the audio. Estimate: semitones and ms."
   },
   {
    "name": "Digital blip",
-   "change": "A wavetable from noisy or spectral material with a wet, odd colour. Pitch envelope at full depth on the coarse pitch, sustain 0, decay 10 to 40 ms. Level also sustain 0, 50 to 150 ms. A short odd attack sample on top, restarted by each note. A compressor behind it makes one hit of noise and tone. The falling pitch makes it a drum, the table only gives the colour. The ms are our estimate."
+   "change": "A wavetable from noisy or spectral material with a wet, odd colour. Pitch envelope at full depth on the coarse pitch, sustain 0, decay 10 to 40 ms. Level also sustain 0, 50 to 150 ms. A short odd attack sample on top, restarted by each note. A compressor behind it makes one hit of noise and tone. The falling pitch makes it a drum, the table only gives the colour. Estimate: the ms."
   },
   {
    "name": "Metal from a very short echo",
-   "change": "The digital blip, or any dry hit, into an echo with sync off, both sides linked, time 2 to 12 ms, feedback 70 to 95 %, never 100 %. It rings like a tuned pipe: 5 ms is 200 Hz. The time sets the note, the feedback the length. The numbers are our estimate."
+   "change": "The digital blip, or any dry hit, into an echo with sync off, both sides linked, time 2 to 12 ms, feedback 70 to 95 %, never 100 %. It rings like a tuned pipe: 5 ms is 200 Hz. The time sets the note, the feedback the length. Estimate: all numbers."
   },
   {
    "name": "Batch of random FM hits",
@@ -195,11 +195,11 @@
   },
   {
    "name": "Struck filter at the edge",
-   "change": "White noise only, level attack 0, sustain 0, decay about 1 ms: just a click. It goes into a filter that can move between low, band and high-pass, resonance parked just BELOW the point where it rings by itself. A second very fast envelope, 10 to 60 ms, pushes the resonance just over that point on each hit and lets it fall back. One row of steps on the cutoff is the tuning of the drum, base cutoff low so that there is room upward. A second row on the filter type is its tone: band-pass is round and bassy, high-pass lets the click through. Move both rows on by one with each note, not by the clock, or draw them by chance per note. One long note is cut by hits spread evenly over 16 steps. A resonator and an echo behind it, a limiter last. The 1 ms is taught, the resonance time is our estimate."
+   "change": "White noise only, level attack 0, sustain 0, decay about 1 ms: just a click. It goes into a filter that can move between low, band and high-pass, resonance parked just BELOW the point where it rings by itself. A second very fast envelope, 10 to 60 ms, pushes the resonance just over that point on each hit and lets it fall back. One row of steps on the cutoff is the tuning of the drum, base cutoff low so that there is room upward. A second row on the filter type is its tone: band-pass is round and bassy, high-pass lets the click through. Move both rows on by one with each note, not by the clock, or draw them by chance per note. One long note is cut by hits spread evenly over 16 steps. A resonator and an echo behind it, a limiter last. Estimate: the resonance time."
   },
   {
    "name": "Drum from one sine that feeds itself",
-   "change": "A sine that moves its own phase: full depth is noise, none is a pure sine. One envelope from full to none in 5 to 40 ms gives the noise front and the sine body in one move. Level decay 80 to 250 ms. The way is taught, the ms are our estimate."
+   "change": "A sine that moves its own phase: full depth is noise, none is a pure sine. One envelope from full to none in 5 to 40 ms gives the noise front and the sine body in one move. Level decay 80 to 250 ms. Estimate: the ms."
   },
   {
    "name": "Four samples in turn",
@@ -223,7 +223,7 @@
   },
   {
    "name": "Hits with a new pitch and length each time",
-   "change": "A one-shot sample played as a tonal voice, half synth, half effect. Three random sources that step at the SAME synced rate, 1/16 by our estimate, with different values: one on pitch, 3 to 7 semitones both ways, one on decay, one on sustain, the last two one way only so that they only add. Every hit gets a pitch and a length of its own and stays in rhythm. Few random notes in a step row, then transpose to the key and try the octaves. Try free pitch against semitones by ear. Record the result as notes, chop it and spread it between the other synths. The method is taught, the numbers are our estimate."
+   "change": "A one-shot sample played as a tonal voice, half synth, half effect. Three random sources that step at the SAME synced rate, 1/16 (estimate), with different values: one on pitch, 3 to 7 semitones both ways, one on decay, one on sustain, the last two one way only so that they only add. Every hit gets a pitch and a length of its own and stays in rhythm. Few random notes in a step row, then transpose to the key and try the octaves. Try free pitch against semitones by ear. Record the result as notes, chop it and spread it between the other synths. Estimate: all numbers."
   }
  ],
  "notes": [

@@ -75,7 +75,7 @@
   {
    "name": "Latency of the interface",
    "sweet": "under 10 ms",
-   "range": "2 to 20 ms",
+   "range": "2 to 15 ms",
    "below": "no harm at this end",
    "above": "you play late",
    "moves": "move recordings to the grid by eye",
@@ -146,10 +146,6 @@
    "change": "Only the last played note bends while the others ring."
   },
   {
-   "name": "One key, one chord",
-   "change": "Pressure moves minor to minor seventh to minor ninth and stops there."
-  },
-  {
    "name": "Speed and phase together",
    "change": "One control changes phase and speed of the LFO: each place is another figure. Slow randoms can move the control when your hands are busy."
   },
@@ -189,7 +185,9 @@
   "Movement that people can see, such as rolls on a pad that lights up, works even on those who do not know what it controls.",
   "Groups of four on the controller in one fixed order: volume, amount of glitch, filter, each for kick and bass, percussion, synths and effects. What has a knob in hardware needs none on the controller.",
   "The basic patch stays the same for each set, the random sources are left unplugged and patched in on stage. No set is like another and it still works. Send the pitch of the melody to a spare output, so that other voices can be tuned to it.",
-  "Let a finished track or loop run while you patch or improvise. If you get stuck there is still music. Any synth will do, a sequencer and random sources add most of the variety."
+  "Let a finished track or loop run while you patch or improvise. If you get stuck there is still music. Any synth will do, a sequencer and random sources add most of the variety.",
+  "Endless stepped knobs do not give a smooth full sweep by hand. For talking sounds draw the curve as automation, off the grid, and let the hardware follow.",
+  "Choose live gear by the way you already work. Who builds everything in the computer needs a box that plays and mangles finished clips at once. If you get no sound within minutes it does not fit your habits."
  ],
  "related": [
   "macros-and-playable-range",
@@ -202,7 +200,8 @@
   "live-set-from-stems",
   "playing-parts-in",
   "dj-mixing",
-  "intensity-layers"
+  "intensity-layers",
+  "streaming-a-set"
  ],
  "terms": [
   "jam",

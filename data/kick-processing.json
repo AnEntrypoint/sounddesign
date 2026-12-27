@@ -49,7 +49,7 @@
    "range": "up to 35 Hz, 12 dB per octave",
    "below": "no harm at this end",
    "above": "weight and phase change, the body gets visibly shorter",
-   "moves": "about 35 Hz is taught too, when a low lift follows it. With a root under 45 Hz stay at 25 Hz or lower",
+   "moves": "about 35 Hz when a low lift follows it. With a root under 45 Hz stay at 25 Hz or lower",
    "basis": "several"
   },
   {
@@ -72,12 +72,12 @@
   },
   {
    "name": "Peak level in the mix",
-   "sweet": "-12 to -8 dBFS while you build, loudest single part",
+   "sweet": "-12 dBFS, loudest single part",
    "range": "-14 to -6 dBFS",
    "below": "rest gets too loud",
    "above": "no headroom",
-   "moves": "",
-   "basis": "estimate"
+   "moves": "the rest is built down from it, see levels-and-loudness",
+   "basis": "several"
   },
   {
    "name": "Peak of the front above the body",
@@ -153,11 +153,11 @@
   },
   {
    "name": "Compressor on layers",
-   "change": "On the body a slow attack, 20 to 40 ms, so that front and ring come out. On the punch a fast one, 0.1 to 3 ms, to hold the whole hit. A transient shaper after it: a little attack, a little sustain. A compressor over the whole kick: slow the attack until the first peak passes, then the front stands out against the tail. The order is taught, the ms are our estimate."
+   "change": "On the body a slow attack, 20 to 40 ms, so that front and ring come out. On the punch a fast one, 0.1 to 3 ms, to hold the whole hit. A transient shaper after it: a little attack, a little sustain. A compressor over the whole kick: slow the attack until the first peak passes, then the front stands out against the tail. Estimate: the ms."
   },
   {
    "name": "EQ points of a psytrance kick",
-   "change": "Bite: a lift of 1 to 3 dB at 2.5 to 3 kHz, 2.7 kHz was used. Rumble: low cut at about 35 Hz, before any lift. Weight: a passive-type EQ that lifts and lowers the same band at 20 to 30 Hz at once, wide, other bands off: a hump with a dip above it. Compare with a reference curve and not by absolute numbers. The amount in dB is our estimate."
+   "change": "Bite: a lift of 1 to 3 dB at 2.5 to 3 kHz, 2.7 kHz was used. Rumble: low cut at about 35 Hz, before any lift. Weight: a passive-type EQ that lifts and lowers the same band at 20 to 30 Hz at once, wide, other bands off: a hump with a dip above it. Compare with a reference curve and not by absolute numbers. Estimate: the amount in dB."
   },
   {
    "name": "Clip the front down to the body",

@@ -83,7 +83,7 @@
   {
    "name": "Final width",
    "sweet": "0 % (mono)",
-   "range": "0 to 15 % (estimate)",
+   "range": "0 to 15 %",
    "below": "no harm at this end",
    "above": "unsteady in a big room",
    "moves": "",
@@ -145,7 +145,7 @@
   },
   {
    "name": "Gliding sine for psydub",
-   "change": "One pure sine, one voice, glide 80 to 250 ms, long low notes that overlap, nothing else. No filter, no drive. Write the line one octave higher, where small speakers show the pitch, then drop it into place. The glide time is our estimate."
+   "change": "One pure sine, one voice, glide 80 to 250 ms, long low notes that overlap, nothing else. No filter, no drive. Write the line one octave higher, where small speakers show the pitch, then drop it into place. Estimate: the glide time."
   }
  ],
  "notes": [

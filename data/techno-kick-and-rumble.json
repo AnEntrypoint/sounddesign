@@ -6,7 +6,7 @@
  "choose": "For techno, minimal and warehouse styles, and for psytrance sections without a rolling bass. Not for a rolling sixteenth bass: the rumble fills exactly the space those notes need. Take kick-synthesis and rolling-psytrance-bass there.",
  "why": "A rumble is the kick itself, spread in time and ducked by the next kick. As it comes from the same tones it cannot be out of key. The duck makes the gap that gives the beat its push.",
  "steps": [
-  "Make a dry kick: sine falling to the root, length about one sixteenth, or a filter that whistles by itself with a fast fall of its cutoff.",
+  "Make a dry kick: sine falling to the root, length about one sixteenth, or a filter that whistles by itself with a fast fall of its cutoff. Pitch: 300 to 800 Hz falling to 43 to 55 Hz in 40 to 80 ms (estimate).",
   "Copy it to a second channel. Send the copy into a reverb of 1.5 to 4 s, fully wet, with little width.",
   "Low-pass the reverb at 100 to 250 Hz with 12 to 24 dB per octave. Cut below 30 Hz.",
   "Drive it by 3 to 9 dB, then low-pass again if it buzzes.",
@@ -72,7 +72,7 @@
   },
   {
    "name": "Resonance of a filter kick",
-   "sweet": "just past the point where it whistles by itself",
+   "sweet": "just past the point where it whistles by itself, 95 to 100 %",
    "range": "90 % of that point to full",
    "below": "no body",
    "above": "level jumps, hard to control",
@@ -167,7 +167,7 @@
   },
   {
    "name": "The room answers on the offbeat",
-   "change": "A kick in the style of an old drum machine on each quarter, untouched in lane one. Lane two: some lows cut, reverb fully wet, then a gain that is closed and opened by an envelope with a slow attack of 40 to 120 ms, triggered by the kick. If one gain stage does not close fully, put two in a row. Then the delay of 2/16 with feedback 0, a little second reverb, a low cut, and a compressor ducked by the dry kick. Both lanes into one dynamics stage that brings them closer in level, then a transient shaper: its sustain sets how much of the whoosh stays. The attack time is our estimate."
+   "change": "A kick in the style of an old drum machine on each quarter, untouched in lane one. Lane two: some lows cut, reverb fully wet, then a gain that is closed and opened by an envelope with a slow attack of 40 to 120 ms, triggered by the kick. If one gain stage does not close fully, put two in a row. Then the delay of 2/16 with feedback 0, a little second reverb, a low cut, and a compressor ducked by the dry kick. Both lanes into one dynamics stage that brings them closer in level, then a transient shaper: its sustain sets how much of the whoosh stays. Estimate: the attack time."
   },
   {
    "name": "Kick of an old drum machine, rebuilt",

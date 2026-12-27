@@ -9,13 +9,13 @@
   "Feed it something with many partials: a held saw, a chord, a dry arpeggio. A single note is enough for a drone.",
   "Mix fully wet. The effect is the instrument now, the source only its raw material.",
   "Freeze or infinite length: the note may stop, the tones go on.",
-  "Set the rate at which new tones are made very low, until single sparks fall.",
-  "Set how many sound at once, then the length of each.",
+  "Set the rate at which new tones are made very low, 1 to 6 per second, until single sparks fall.",
+  "Set how many sound at once, 8 to 24, then the length of each, 0.5 to 3 s.",
   "Turn the envelope round for tones that swell in and stop.",
-  "Add a copy of some tones an octave up.",
+  "Add a copy of 10 to 30 % of the tones an octave up.",
   "Limit the range in which tones are made: above 500 Hz over a busy mix.",
-  "Raise the level, since single tones are far quieter than their source.",
-  "Behind it an ordinary echo and a large, slowly moving reverb.",
+  "Raise the level by 6 to 15 dB, since single tones are far quieter than their source.",
+  "Behind it an ordinary echo, dotted 1/8 at 20 to 30 % mix, and a slowly moving reverb of 8 to 15 s (estimates).",
   "Turn the controls slowly while you record 5 to 10 minutes. Cut out the good parts."
  ],
  "settings": [
@@ -141,7 +141,7 @@
  "variants": [
   {
    "name": "Endless bed from one saw note",
-   "change": "Start patch, one saw, one note on the root in octave 2 or 3, held once. Length endless. Rate 2 to 10 a second, 12 to 24 tones, tones fade in over 0.5 to 2 s, 20 % octave copies. Then a very large moving reverb of 10 s and more. Stop the synth and only move rate, number and fade. The numbers are our estimate, the order is taught."
+   "change": "Start patch, one saw, one note on the root in octave 2 or 3, held once. Length endless. Rate 2 to 10 a second, 12 to 24 tones, tones fade in over 0.5 to 2 s, 20 % octave copies. Then a very large moving reverb of 10 s and more. Stop the synth and only move rate, number and fade. Estimate: all numbers."
   },
   {
    "name": "Sparks from an arpeggio",
@@ -149,11 +149,15 @@
   },
   {
    "name": "Sparks on a bouncing ball",
-   "change": "Let NOTES fire each spark, their strength is its level. Cut one long note into 12 to 24 slices whose spacing grows like a ball rolling out, then a mirrored copy that speeds up again. A large modulated echo and reverb behind. A gesture of one or two bars for transitions. The number of slices is our estimate."
+   "change": "Let NOTES fire each spark, their strength is its level. Cut one long note into 12 to 24 slices whose spacing grows like a ball rolling out, then a mirrored copy that speeds up again. A large modulated echo and reverb behind. A gesture of one or two bars for transitions. Estimate: the number of slices."
   },
   {
    "name": "On top of a dry pad",
    "change": "30 to 50 % mix with tones in the upper octave: the pad gains air and grain and keeps its chord."
+  },
+  {
+   "name": "Pad resynthesised from a pad",
+   "change": "A sample of a digital pad played by a spectral oscillator: the read point nearly still, 1 to 5 % slow drift, attack 200 to 800 ms, release 2 to 4 s, no legato, 4 to 8 voices so that chords and tails overlap, reverb behind it. Estimate: all numbers. Electronic sources mostly suit the spectral way and acoustic ones the grains of granular-cloud-pad, but try both."
   }
  ],
  "notes": [

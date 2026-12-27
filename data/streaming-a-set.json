@@ -1,0 +1,95 @@
+{
+ "slug": "streaming-a-set",
+ "title": "Streaming a set",
+ "section": "work",
+ "summary": "Sending a live or mixed set over the net with sound that people stay for.",
+ "choose": "For a set played to listeners online. For the set itself see live-performance and dj-mixing, for levels into an interface recording-and-latency.",
+ "why": "Listeners forgive a mediocre picture and not poor sound. A microphone in the room adds the room and its noise, a line from the mixer carries the mix as it is.",
+ "steps": [
+  "Take a line from the second or record output of the mixer into a LINE input of the interface. Never the microphone of a phone in the room.",
+  "No line input on the interface: turn the output of the mixer down first and leave the gain of the microphone input at its lowest. Better a small device with a real line input.",
+  "Send the music at 48 kHz stereo, peaks at -6 to -3 dBFS, a limiter at -1 dB last.",
+  "Encode the picture on a second computer if you have one, an old laptop will do, and join the two by an audio line. The music machine then has no dropouts.",
+  "Show hands and instruments and not only a screen.",
+  "Record 5 minutes privately, listen back on headphones, check that sound and hands are together. Then go public."
+ ],
+ "settings": [
+  {
+   "name": "Peak into the stream",
+   "sweet": "-6 to -3 dBFS",
+   "range": "-12 to -1 dBFS",
+   "below": "quieter than what people heard before",
+   "above": "clips in the encoder",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Audio bit rate",
+   "sweet": "256 to 320 kbit/s",
+   "range": "160 to 320 kbit/s",
+   "below": "hats turn to water",
+   "above": "no gain on most services",
+   "moves": "what the service allows",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gain on a microphone input used for line",
+   "sweet": "lowest, with the source turned down 10 to 20 dB",
+   "range": "0 to 10 dB of gain",
+   "below": "no harm at this end",
+   "above": "distorted for the whole set",
+   "moves": "small recorders add 10 to 20 dB of their own",
+   "basis": "once"
+  },
+  {
+   "name": "Load of the music computer",
+   "sweet": "under 60 %",
+   "range": "up to 80 %",
+   "below": "no harm at this end",
+   "above": "crackle",
+   "moves": "video encoding is the heavy part",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The private test sounds like the mixer's own headphones.",
+  "The set runs an hour without a crackle."
+ ],
+ "faults": [
+  {
+   "hear": "Boxy, distant sound with voices of the room",
+   "cause": "Phone or camera microphone",
+   "fix": "Line from the mixer"
+  },
+  {
+   "hear": "Steady distortion though the meters look fine",
+   "cause": "Line signal through a microphone preamp",
+   "fix": "Turn the source down, use the line input, listen at the recorder's own headphones"
+  },
+  {
+   "hear": "Dropouts whenever the picture moves",
+   "cause": "One computer does both jobs",
+   "fix": "Second computer, or a smaller picture"
+  },
+  {
+   "hear": "Hands and beat apart",
+   "cause": "Picture and sound have different delays",
+   "fix": "Clap once in view, set the audio delay in the stream program until they meet, often 50 to 200 ms (estimate)"
+  }
+ ],
+ "related": [
+  "live-performance",
+  "dj-mixing",
+  "recording-and-latency",
+  "levels-and-loudness"
+ ],
+ "terms": [
+  "livestream",
+  "broadcast",
+  "online set",
+  "line in",
+  "encoder",
+  "bitrate",
+  "stream"
+ ]
+}

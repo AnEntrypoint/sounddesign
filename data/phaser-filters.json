@@ -27,7 +27,7 @@
   {
    "name": "Feedback, slow colour",
    "sweet": "20 to 50 %",
-   "range": "0 to 70 %",
+   "range": "0 to 85 %",
    "below": "thin swish",
    "above": "nasal all the time",
    "moves": "",
@@ -161,13 +161,12 @@
   },
   {
    "name": "Standing notch bank",
-   "change": "Several phasers in a row with depth 0, so none of them moves, and as many stages as they have. Two controls for all of them together: centre and spread. A simple FM tone of sine and triangle in front, or a bare saw. It is a playable notch filter, and each copy makes it more brutal. 2 to 4 copies are our estimate."
+   "change": "Several phasers in a row with depth 0, so none of them moves, and as many stages as they have. Two controls for all of them together: centre and spread. A simple FM tone of sine and triangle in front, or a bare saw. It is a playable notch filter, and each copy makes it more brutal. Estimate: 2 to 4 copies."
   }
  ],
  "notes": [
   "Any effect works as a synthesis method once an oscillator that follows the key moves its main control. Its own LFO usually ends at a few hertz, so stop it and drive it from outside.",
   "More stages mean more notches: 4 for a wide swish, 8 to 12 for speech and water, 17 to 20 with feedback for grit and metal.",
-  "In our own instrument each side of a phaser has notches of its own, because equal ones gave low stabs no width.",
   "A phaser that stands still, with no offset between the sides, is a filter with several notches and one centre. Give the centre a new random value per note, and each pluck has another hollow colour. Chorus and flanger do the same.",
   "Which source? A plain low saw shows a comb, a phaser or a vowel filter best, because it holds every region and nothing else distracts: right for a drone that is played by the filter. A finished, filtered or very complex sound shows them least. A denser source, FM or a driven tone, is for a phaser that stands still as a colour.",
   "Outside a certain zone the sweep does almost nothing. Set the two ends of the control to that zone."

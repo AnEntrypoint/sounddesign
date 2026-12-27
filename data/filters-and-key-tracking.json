@@ -23,7 +23,7 @@
    "range": "12 to 24 dB per octave",
    "below": "buzz stays on top",
    "above": "thud, closes too fast",
-   "moves": "gentler slope wants shorter decay. 12 dB is taught too, as the cleanest by ear",
+   "moves": "gentler slope wants shorter decay. In some synths 12 dB is the cleanest, compare by ear",
    "basis": "once"
   },
   {
@@ -55,11 +55,11 @@
   },
   {
    "name": "High-pass of a lead in the track",
-   "sweet": "about 170 Hz",
-   "range": "120 to 300 Hz",
+   "sweet": "about 170 Hz with a light bass, about 250 Hz over a full psytrance bass",
+   "range": "120 to 350 Hz",
    "below": "crowds the bass",
    "above": "thin, has lost its lower harmonics",
-   "moves": "set it with kick and bass playing, 266 Hz was once too much",
+   "moves": "set it with kick and bass playing. Too high and the warmth goes with the lower harmonics. See eq-and-masking",
    "basis": "once"
   },
   {
@@ -142,10 +142,6 @@
    "change": "Saw or FM into a resonant 24 to 36 dB high-pass. Sweeping it upward thins the note to a wet hiss, downward fills it. The usual filter for psychedelic leads and squelches."
   },
   {
-   "name": "High-pass and band-pass together",
-   "change": "One saw, two resonant 12 dB filters with separate cutoffs. Two peaks that move apart, cross and meet. See formants-and-vowels."
-  },
-  {
    "name": "One source, several filters",
    "change": "Copy one oscillator to two or three paths, each with its own filter, envelope and rhythm: one plucked, one with a soft attack, one gated. Cheaper than several synths, and it stays one family."
   },
@@ -178,40 +174,8 @@
    "change": "One saw, low-pass, level stage. One gate starts two envelopes, one for the level and one for the cutoff, a slow LFO adds to the cutoff, a quiet echo behind it. A complete psytrance lead, and a base for all others."
   },
   {
-   "name": "Two equal filters in a row or side by side",
-   "change": "Two band-passes in a row leave only what both let through: narrow and sharp. Side by side both peaks stay whole: a clear vowel. When you copy a filter check that the second one is fed by the clean source and not by the first."
-  },
-  {
    "name": "Free LFO from wobble to tone",
-   "change": "One saw, one voice, glide 40 to 120 ms. A resonant filter with saturation inside its resonance, the cutoff moved by a sine LFO that does not follow the keys. Start at 3 to 6 Hz and speed it up by hand: past about 20 Hz the wobble is no longer movement but a new, screaming wave. Useful up to some kHz, near 20 kHz it is only noise. A second slow LFO morphs the filter type from low-pass through band-pass to high-pass. High oversampling is smooth, low oversampling adds bright digital side tones, so it is a colour control here. From acid to industrial. Glide and first rate are our estimate."
-  },
-  {
-   "name": "Own filter from an EQ curve",
-   "change": "Draw a curve with a steep cut at both ends and two peaks with a dip between them. One control shifts the whole curve in semitones. A second one raises both peaks: that is the resonance. Let the peaks move a little against each other, so they pinch or cross, and lower their gain through a curve where they meet, since they add up there. Saturation behind it. This gives a filter that no model has."
-  },
-  {
-   "name": "Three peaks that travel apart",
-   "change": "A saw into a boosting EQ with three raised peaks, start at about 500, 1500 and 2500 Hz. ONE control moves all three, each along its own drawn curve, one of them mostly against the others. Three more controls: all up or down, together or apart, and an offset between left and right. A complex, speaking sweep for neuro and psytrance leads and basses. Q 4 to 10 and 9 to 15 dB of lift are our estimate. For a clear vowel take band-passes side by side, see formants-and-vowels."
-  },
-  {
-   "name": "Low-pass and high-pass side by side",
-   "change": "A saw into both at the same time leaves a dip between them, a home-made notch. One control sweeps both cutoffs: a movement like a phaser. In a row the same pair is a band-pass. Send a sine sub straight to the output, past the filters, chorus, echo, reverb and drive on the saw, so that the bottom stays dry and mono."
-  },
-  {
-   "name": "Second filter beside its own input",
-   "change": "A second filter behind the first, a resonant band-pass, mixed only in part with what comes into it. The body stays and a second moving peak stands on top. Fully wet it gets thin."
-  },
-  {
-   "name": "Stack of equal low-passes",
-   "change": "A saw through two to four equal low-passes in a row, one control for all cutoffs, one for all resonances. Slopes and peaks multiply: a crisp, gritty point. So keep the resonance of each low, 10 to 30 % by our estimate, and cut the lows behind the stack, since they pile up. Set the cutoffs a little apart for more grit."
-  },
-  {
-   "name": "Low-pass with a bump that travels",
-   "change": "An EQ as the filter: a low-pass point and a bell in the mids, both moved by one control. The lift of the bell RISES with its frequency, so it does not swell the lows. A second, wide bell is moved through a multiplier, up to ten times faster, and overtakes the cutoff. For leads and basses."
-  },
-  {
-   "name": "Wild filter, then a tame one",
-   "change": "A plain saw into a non-linear filter with feedback, one that howls and jumps. Do not sweep it. Park it at a spot where the saw has become something new, distorted, crushed or ring-like, small moves only. A well-behaved filter behind it does the musical sweep. The wild one is part of the oscillator."
+   "change": "One saw, one voice, glide 40 to 120 ms. A resonant filter with saturation inside its resonance, the cutoff moved by a sine LFO that does not follow the keys. Start at 3 to 6 Hz and speed it up by hand: past about 20 Hz the wobble is no longer movement but a new, screaming wave. Useful up to some kHz, near 20 kHz it is only noise. A second slow LFO morphs the filter type from low-pass through band-pass to high-pass. High oversampling is smooth, low oversampling adds bright digital side tones, so it is a colour control here. From acid to industrial. Estimate: glide and first rate."
   }
  ],
  "notes": [
@@ -227,23 +191,18 @@
   "Two sorts of drive in filters: hard and cutting as in old bass-line machines, or a soft saturation. Compare them while the cutoff moves fast, on a held note they sound nearly the same. With the cutoff fully open such a filter is a plain drive stage.",
   "Poles and slopes: 1 pole is 6 dB per octave, 2 are 12, 3 are 18, 4 are 24, 6 are 36. Characters come from stacking simple types: a peak filter that follows the cutoff makes a bump, and a curve on its gain lets the bump appear only in the middle of the sweep.",
   "To test a filter turn the resonance to the maximum and sweep. Many models get thin or dirty, a good one gets more musical. That one may be driven hard in a lead.",
-  "Band-passes in a row leave almost nothing, side by side each adds its band. Boosting peaks may stand in a row, because they let the rest through.",
-  "A small offset of all filter points between left and right widens a synth without detune or delay. Keep the lows equal on both sides and check in mono.",
   "With drive and resonance low most filter types are nearly equal. Raise both first, match the loudness, and compare types only then.",
   "Dirty filter for character where the source is thin, clean filter to cut lows and tails and for all that must not change. Often both, dirty first and clean after.",
   "With full key tracking set the cutoff in semitones: you see at once whether it sits on root or octave, 0, 12, 24. Hertz only to copy another patch.",
   "Which type for what: ladder for classic leads and basses, diode for acid, formant for throats, comb for resonators, phaser type for a phaser you play by hand.",
   "A drawn LFO shape on the cutoff at several hundred Hz, up to about 1 kHz, with a little resonance grinds. The shape decides the texture.",
   "Test filters with one long low saw: it holds all partials, so you hear all a filter can do. Feed it FM or finished sounds afterwards.",
-  "The slope is a tone control. Steep filters cut cleanly and make peak and sweep pointed, gentle ones sound open. Several gentle ones in a row are the way between.",
-  "A slope that can be turned without steps between 6 and 24 dB is a tone control of its own. Move it by a slow source beside the cutoff.",
   "A resonance moved by chance or by the keys now and then bites far too hard. A clipper INSIDE the resonance path holds it: the peak then sounds like drive and not like a boosted sine. Without one put a limiter behind the filter and turn down before you test.",
   "Give the cutoff two inputs, an envelope and something else such as strength, chance or an LFO, and one way to turn the envelope over. Most dance patches need just that.",
-  "A saw under a swept low-pass is worn out. Other things to sweep: the levels of the partials, drawn filter shapes, notches, two peaks.",
-  "A dull filter in the synth is no reason to change the synth: leave it open and move EQ bands behind it. Two humps are the quick way to a psychedelic lead.",
-  "No band-pass? Low-pass and high-pass at nearly the same point, both moved by one source. Move one of them a little extra and the width of the band breathes. Check that the modulation reaches both."
+  "The slope is a tone control, and several filters can stand under one: stacked-filters."
  ],
  "related": [
+  "stacked-filters",
   "resonance",
   "band-pass-ringing",
   "comb-filters",

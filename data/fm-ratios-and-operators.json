@@ -185,10 +185,10 @@
   "Whole numbers as intervals: 1 is the note, 2 the octave, 3 octave and fifth, 4 two octaves, 5 two octaves and a major third. Any whole number belongs to the note, so try them quickly by ear. Others give bells and clang.",
   "Lock the modulator to the pitch of the CARRIER and not to the key. When glide, pitch envelope or a sequence moves the carrier, the colour then stays the same.",
   "An offset in Hz on top of a locked ratio gives the same slow beating on every note. An offset in cents beats faster higher up.",
-  "Let any drift fade in 100 to 500 ms after the attack (our estimate). The ear reads the pitch from the first moment.",
+  "Let any drift fade in 100 to 500 ms after the attack (estimate). The ear reads the pitch from the first moment.",
   "Two operators have a limit. For sparkle and complex noise on top add a third, or give the modulator a richer wave.",
   "When the carrier has no clear pitch, a drum loop for example, the modulator decides what note is heard. Tune it to the root of the track.",
-  "Leave modulator and carrier a hair apart, 1 to 5 cents by our estimate, and the timbre keeps shifting slowly as on old analog machines. For drones and leads, not for a bass that must be equal on each hit."
+  "Leave modulator and carrier a hair apart, 1 to 5 cents (estimate), and the timbre keeps shifting slowly as on old analog machines. For drones and leads, not for a bass that must be equal on each hit."
  ],
  "related": [
   "fm-basics",

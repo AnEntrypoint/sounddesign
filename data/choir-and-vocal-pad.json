@@ -144,7 +144,7 @@
   },
   {
    "name": "Gated choir",
-   "change": "Two sampled sung vowels, a low one such as ooh at C4 and a higher one such as ah at A4, both on the same notes, one voice, legato, glide about 120 ms, a slow line of chord tones. High-pass each at 150 to 300 Hz. Path one: an ensemble of detuned moving copies, light chorus, a lot of reverb, EQ. Path two: a formant filter whose two axes follow two random values, new every quarter, lows and highs cut, another reverb, ping-pong echo. A slow LFO of one bar pans both paths in opposite ways, about 35 %. THEN a gate of 32 steps with an attack of 0 to 2 ms, some steps tied, its decay and sustain moved a little by chance. Behind the gate only a hint of echo and reverb. Since the room comes before the gate, each slice is full to its edges and stops dead, like a chopped old record. Low cut and gate attack in numbers are our estimate."
+   "change": "Two sampled sung vowels, a low one such as ooh at C4 and a higher one such as ah at A4, both on the same notes, one voice, legato, glide about 120 ms, a slow line of chord tones. High-pass each at 150 to 300 Hz. Path one: an ensemble of detuned moving copies, light chorus, a lot of reverb, EQ. Path two: a formant filter whose two axes follow two random values, new every quarter, lows and highs cut, another reverb, ping-pong echo. A slow LFO of one bar pans both paths in opposite ways, about 35 %. THEN a gate of 32 steps with an attack of 0 to 2 ms, some steps tied, its decay and sustain moved a little by chance. Behind the gate only a hint of echo and reverb. Since the room comes before the gate, each slice is full to its edges and stops dead, like a chopped old record. Estimate: low cut and gate attack in numbers."
   },
   {
    "name": "Gated choir from one sample",
@@ -160,7 +160,7 @@
   },
   {
    "name": "Two singers out of one chant",
-   "change": "One chant, tuned to the track. A copy a fifth higher, C to G, each note checked against the scale, or an octave higher. Shift the FORMANT of the copy, even note by note: up is rounder and nearer to a sine, down is a larger throat, 2 to 5 semitones by our estimate. Rounded glides between single notes. Echo and reverb on both together if the sample was dry. It reads as different people. See tuning-recordings."
+   "change": "One chant, tuned to the track. A copy a fifth higher, C to G, each note checked against the scale, or an octave higher. Shift the FORMANT of the copy, even note by note: up is rounder and nearer to a sine, down is a larger throat, 2 to 5 semitones (estimate). Rounded glides between single notes. Echo and reverb on both together if the sample was dry. It reads as different people. See tuning-recordings."
   }
  ],
  "notes": [
@@ -178,7 +178,8 @@
   "gated-chord-lead",
   "reverb-choices",
   "shimmer-reverb",
-  "tuning-recordings"
+  "tuning-recordings",
+  "layered-pad"
  ],
  "terms": [
   "choir",

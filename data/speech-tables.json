@@ -1,0 +1,173 @@
+{
+ "slug": "speech-tables",
+ "title": "Speech and voices in a wavetable",
+ "section": "synthesis",
+ "summary": "A spoken or sung recording cut into single cycles and read by one position control. The word keeps its vowels, the key sets the pitch, and a ramp, steps or chance decide how it speaks.",
+ "choose": "For robot words, talking leads and rows of vowels that must be in key. If every word shall be understood take vocoder-and-talkbox, for stutters and frozen syllables vocal-glitch, for vowels without a recording formants-and-vowels. How a table is printed and played in general stands in wavetables.",
+ "why": "A vowel is a fixed spectrum that repeats at the pitch of the voice. Cut into cycles, the spectrum stays and the pitch goes. Read at the speed of the note each cycle becomes a tone again, and the way through the frames is the speech. Consonants are noise and have no cycle, so they turn into short buzzes and clicks.",
+ "steps": [
+  "Record or synthesise a phrase of 1 to 3 s, clear and even. Cut the silence, fade both ends by 2 to 5 ms, print.",
+  "Load it as a table with an analysis window of 1024 samples. For a source with one steady pitch take the method that averages the pitch.",
+  "Join the frames by spectral morph. Bring the loudest frame of the WHOLE table to full level and keep the other relations.",
+  "One voice, legato, played one to two octaves under the speaking pitch.",
+  "A ramp on the position that rises ONCE per note, 0.5 to 1.5 s for a word, one bar for a slow one. Turn it down until the words can be understood.",
+  "High-pass at 200 to 300 Hz behind it, since speech frames played low carry a huge low end. Drive of 3 to 6 dB if it is dull (estimate).",
+  "Dotted eighth echo at 35 to 50 % feedback (estimate), then a short reverb.",
+  "For rhythm in place of words level every frame for itself and let a row of drawn steps at 1/16 to 1/8 jump the position."
+ ],
+ "settings": [
+  {
+   "name": "Analysis window for speech",
+   "sweet": "1024 samples",
+   "range": "512 to 2048",
+   "below": "rough, low voices break",
+   "above": "consonants blur",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Ramp for one word",
+   "sweet": "0.5 to 1.5 s, or one bar",
+   "range": "0.3 to 8 s",
+   "below": "chatter",
+   "above": "single frames are heard as steps",
+   "moves": "length of the word",
+   "basis": "estimate"
+  },
+  {
+   "name": "Frames for one word",
+   "sweet": "32 to 64",
+   "range": "16 to 256",
+   "below": "syllables step",
+   "above": "no harm at this end",
+   "moves": "a table holds a limited number, 128 for example, so give each word its own table",
+   "basis": "estimate"
+  },
+  {
+   "name": "Step clock for a row of vowels",
+   "sweet": "1/16 to 1/8",
+   "range": "1/32 to 1/4",
+   "below": "a buzz",
+   "above": "no speech rhythm",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Register of a table made from audio",
+   "sweet": "two octaves under the usual place",
+   "range": "1 to 3 octaves down",
+   "below": "thin and shrill, aliasing",
+   "above": "muddy, single cycles are heard",
+   "moves": "more partials fall into the audible band, less false tones",
+   "basis": "once"
+  },
+  {
+   "name": "High-pass behind it",
+   "sweet": "200 to 300 Hz",
+   "range": "120 to 500 Hz",
+   "below": "boom under the bass",
+   "above": "a telephone",
+   "moves": "register",
+   "basis": "once"
+  },
+  {
+   "name": "Share of the table in use for a steady lead",
+   "sweet": "5 to 15 %, one vowel",
+   "range": "1 to 40 %",
+   "below": "a still tone",
+   "above": "loud and quiet frames in turn",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Words come at the speed you set, whatever key you press.",
+  "The loud vowels do not jump out of the row.",
+  "An octave down it is a larger robot and not a slower voice."
+ ],
+ "faults": [
+  {
+   "hear": "Voice loses its character, consonants shout",
+   "cause": "every frame was brought to full level",
+   "fix": "Level the table as a whole. Equal frames only for steps and random jumps"
+  },
+  {
+   "hear": "Audible steps inside a word",
+   "cause": "a whole sentence in one table, or played very low and slow",
+   "fix": "One table per word, switched by one ramp, see modulation-routing"
+  },
+  {
+   "hear": "The same tone all the way through",
+   "cause": "the window lies on one vowel",
+   "fix": "Move it to a place with a real change, between two vowels"
+  },
+  {
+   "hear": "Vowels are smeared into a pad",
+   "cause": "morph over the whole table",
+   "fix": "No extra morph, plain crossfade between neighbours"
+  },
+  {
+   "hear": "Low voices break up",
+   "cause": "analysis window too short",
+   "fix": "2048 samples"
+  },
+  {
+   "hear": "Each note says the same syllable",
+   "cause": "the ramp restarts at every note",
+   "fix": "Let it run on under the notes"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Stepped vowels",
+   "change": "The same speech table, but every frame levelled for itself, so all are equally loud. A row of drawn steps, or a random value, jumps the position on the grid: 1/16 to 1/8 (estimate). Each step is another vowel, and the row is a rhythm. Set the steps while kick and bass play. A filter that moves with the steps, a high-pass at 200 to 300 Hz, since speech frames played low carry a huge low end, then echo. Drawn steps let you choose which vowel falls on which beat."
+  },
+  {
+   "name": "Typed word",
+   "change": "Some synths speak a typed word into a table: position is then the playhead of the word. A ramp of ONE bar that rises once per note says it at normal speed. Bend or lower the ramp and parts are stretched, repeated or left out. One to two octaves down, a formant filter behind it for more vowel. Clear words are not the aim, speech tools do that better: scan it in another order or rhythm, for example as hits that echo the vocal of the track."
+  },
+  {
+   "name": "Voice as a lead or a robot",
+   "change": "A vocal sample as a table, the used part narrowed to a short, even stretch, so that a sweep passes only a few overtones at nearly equal level. One voice, legato, position moved, effects behind: a singing lead. For a robot growl add FM from a silent oscillator with a harmonic row, whose pitch sets the speed of the wobble, and a skew that borrows harmonics from other frames. The pitch stays steady in both, so they can play a tune."
+  },
+  {
+   "name": "Which sound and which place",
+   "change": "Several vocal samples on all keys, each with its own root, read as single cycles or as frozen grains. A random value held per note chooses the sample, a smooth random walks through it, only to about half its length, since most files are silent after that. A table with two axes, for vocal clusters and odd arps."
+  },
+  {
+   "name": "Speech on a grid",
+   "change": "A spoken phrase cut into 64 frames, laid out as 8 by 8. With a short table a smaller grid scans more finely. An LFO moves along one side, a held random value at 1/16 along the other: neighbouring syllables glide and lines jump. An octave down, a filter, a dotted eighth echo with feedback. Estimate: the clock of the random value."
+  },
+  {
+   "name": "Talking table under two drawn curves",
+   "change": "A short stretch of a sung take, only where there is voice, frames aligned in phase and each brought to the same level. NO morph over the whole table, it takes the vowels away. Drive, then a filter. Two drawn LFOs that do not restart, first one bar, then two bars long: one on the position, one on the cutoff. A single held note turns into a phrase."
+  }
+ ],
+ "notes": [
+  "For a table take a small, EVEN part of a sample, for example one vowel. A whole word runs through loud and quiet frames.",
+  "For a spoken word used as a line let the ramp run on under the notes and not restart with each. Every note then says another part of the word. Move the end of the ramp in front of an ugly last part.",
+  "A speech table has three uses: a ramp plays the voice, drawn steps jump in rhythm, one still frame is a plain lead tone. Several leads out of one voice belong together at once.",
+  "If the frame length fits the recorded pitch the position is a playhead: forwards, backwards, slower, frozen or in snippets, and the pitch stands apart from it.",
+  "An octave up or down changes the size of the robot, a formant control changes the speaker. For more vowel put a formant filter behind the table."
+ ],
+ "related": [
+  "wavetables",
+  "vocal-glitch",
+  "vocoder-and-talkbox",
+  "formants-and-vowels",
+  "pre-drop",
+  "modulation-routing",
+  "additive-synthesis",
+  "drawn-wavetables"
+ ],
+ "terms": [
+  "talking synth",
+  "robot voice",
+  "speech wavetable",
+  "vocal wavetable",
+  "word in a synth",
+  "vowel table",
+  "singing lead",
+  "text to speech"
+ ]
+}

@@ -10,11 +10,11 @@
   "Use a minor triad and move its top note an octave down. Same notes, darker.",
   "Oscillator 1: saw, one to three voices, the main tone.",
   "Oscillator 2: one octave up, 12 to 20 dB lower, 8 or more voices, little detune. A cloud, not a supersaw.",
-  "Oscillator 3: sine two octaves up, a few cents off by ear, some voices, very low. Add a little noise.",
+  "Oscillator 3: sine two octaves up, 3 to 10 cents off, 3 voices, 20 dB lower. Add noise at about -24 dB (levels are estimates).",
   "Send everything through a 24 dB high-pass at 250 to 500 Hz, resonance almost zero.",
   "Level envelope: attack 1 to 3 ms, delay 3 to 10 ms, decay 60 to 120 ms to about -25 dB, then release 300 to 800 ms. The small delay puts the hit just behind the kick.",
-  "Multiband compression at low mix lifts noise and tail. Then a small reverb as a hint.",
-  "Outside: a compressor with slow attack, 30 ms or more, driven by its input. The front passes, the body dips, the tail returns. Then EQ out lows and some mids."
+  "Multiband compression at 15 to 30 % mix lifts noise and tail. Then a reverb of 0.8 to 1.5 s at 10 % as a hint (estimate).",
+  "Outside: a compressor with slow attack, 30 to 100 ms, ratio 4, release 100 to 200 ms, 4 to 8 dB (ratio to dB are estimates). The front passes, the body dips, the tail returns. Then EQ out lows and 2 to 3 dB of mids."
  ],
  "settings": [
   {

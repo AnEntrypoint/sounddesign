@@ -7,13 +7,13 @@
  "why": "A comb filter repeats its input after one period of the note and feeds it back, so any short burst rings at the comb pitch. The burst only decides which overtones start loud. That separates tone from tuning: the exciter may be random, the comb keeps the key.",
  "steps": [
   "Use any oscillator. Its wave hardly matters. Let an envelope open its level: attack 0 to 1 ms, decay 5 to 20 ms, sustain 0. Velocity scales the amount.",
-  "Send it only into a resonant filter with two or more peaks, a formant type or a band-pass.",
-  "Send that into a comb with high positive feedback. Let the comb follow the keys at 100 %.",
+  "Send it only into a resonant filter with two or more peaks, a formant type or a band-pass, 500 Hz to 3 kHz, resonance 50 to 70 % (estimates).",
+  "Send that into a comb with 96 to 98.5 % positive feedback and a low-pass of 3 to 7 kHz in its loop. Let the comb follow the keys at 100 %.",
   "Tune the comb: hold an A and move the comb frequency until a tuner reads 220 Hz or an octave of it.",
   "Give the amp envelope a release of 0.5 to 2 s, or the comb is cut off.",
   "Set three separate random values that renew only at each note: formant position, first filter cutoff around the middle, and oscillator pitch upward.",
   "Let velocity also raise the comb feedback, so some notes ring longer.",
-  "Compress with a limiting ratio to catch wild plucks, then add delay.",
+  "Compress with a ratio of 10:1 and more, 3 to 8 dB on the wild plucks, then add a dotted eighth delay at 20 to 30 % mix (estimates).",
   "Write one root note with uneven rhythm. Make the variation with velocities."
  ],
  "settings": [
@@ -148,10 +148,6 @@
    "change": "A percussion loop is the exciter. A dynamics processor keeps the peaks and pushes down everything between them, even if that sounds wrong alone. Then a tuned resonator that follows the notes at 100 %, its base note set to an A in any octave, or it is out of tune with the keys. Saw-like feedback clicks more, square-like is hollow. Velocity to the ring time: low values short and dry, a few high ones ring open. A second compressor for ringing peaks, then several band-passes in parallel for a vowel-like tone. Copy the notes of the bass an octave or two higher: it locks at once."
   },
   {
-   "name": "Speech as the exciter",
-   "change": "A spoken phrase into a reverb that smears it to a stream, then a frequency shifter, then the tuned resonator with played notes. Shift up is thin and resonant, down is dark, and the pitch stays. Speech has no beat: warp the words to the grid first, or move the result."
-  },
-  {
    "name": "No oscillator at all",
    "change": "Resonance at the top, key tracking 100 %, cutoff typed in as the pitch of the played note, 261.63 Hz for C4. The filter is now a sine with a natural pluck. An arpeggio at 1/16, then a little noise, saw or pulse INTO the filter as texture, and reverb. The cutoff on a held random value at 1/16 in place of the keys gives forest birds."
   }
@@ -161,8 +157,7 @@
   "Put the random sources on sample and hold with no running rate, triggered by the note. A running random source would bend the ring.",
   "Clean the exciter first. All that lies between the peaks becomes a constant hum.",
   "Changing the exciter with pitch, filter or shift is free modulation: it can't go out of key, since the comb makes the note.",
-  "Start with all velocities low and lift single notes.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+  "Start with all velocities low and lift single notes."
  ],
  "related": [
   "comb-filters",
@@ -170,7 +165,8 @@
   "plucked-strings",
   "acid-lead",
   "rubber-squelch",
-  "resonators-as-effects"
+  "resonators-as-effects",
+  "vocoder-and-talkbox"
  ],
  "terms": [
   "comb",

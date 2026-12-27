@@ -31,7 +31,7 @@
    "range": "1 to 12 kHz",
    "below": "boxy knock",
    "above": "thin tick, clashes with hats",
-   "moves": "style: darker in techno, brighter in full-on. The bite is taught, the rest is our estimate",
+   "moves": "style: darker in techno, brighter in full-on. All but the bite at 2.5 to 3 kHz is estimate",
    "basis": "once"
   },
   {
@@ -166,7 +166,7 @@
   },
   {
    "name": "Click that survives retuning",
-   "change": "When a synth kick is tuned down its click goes with it and gets dull, tuned up it gets sharp. Give the punch a second short pitch envelope of its own on top of the main one, 12 to 24 semitones in 3 to 8 ms by our estimate, and correct it AFTER the tuning: more after going down, less after going up. One more control for the colour of the snap. Then an EQ dip where the snap bites and a compressor that holds the boom and lifts the front, and print."
+   "change": "When a synth kick is tuned down its click goes with it and gets dull, tuned up it gets sharp. Give the punch a second short pitch envelope of its own on top of the main one, 12 to 24 semitones in 3 to 8 ms (estimate), and correct it AFTER the tuning: more after going down, less after going up. One more control for the colour of the snap. Then an EQ dip where the snap bites and a compressor that holds the boom and lifts the front, and print."
   }
  ],
  "notes": [
@@ -175,7 +175,7 @@
   "The bass can take over a little of the click: a rise of 1 to 2 dB in the bass near the main tone of the click makes both read as one body.",
   "Give each layer one job: front, body, or sub and tail. Trim and equalise it for that job, then process the group as one. Layers without a job mask each other.",
   "The figures for the click hold for a separate click layer. Measured on the finished kick the front may stand 0 to 4 dB above the body, since it is so short. It is the body that carries.",
-  "Two layered kicks that sit on the grid and still sound hollow or doubled: their bodies are out of phase. Shift one by 1 to 10 ms, by our estimate, until the knock is gone.",
+  "Two layered kicks that sit on the grid and still sound hollow or doubled: their bodies are out of phase. Shift one by 1 to 10 ms (estimate), until the knock is gone.",
   "Punch lives at 1 to 5 kHz. If 6 to 8 kHz sticks out the kick is sharp and not punchy: a wide dip of about 2 dB there, on the kick alone. The little at 8 to 11 kHz in the table is for bright full-on kicks and stays below the bite. The hats need that place."
  ],
  "related": [
@@ -184,7 +184,8 @@
   "kick-processing",
   "compression-and-transients",
   "kick-and-bass-fit",
-  "saturation-and-clipping"
+  "saturation-and-clipping",
+  "layered-kick"
  ],
  "terms": [
   "transient",

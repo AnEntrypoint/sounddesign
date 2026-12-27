@@ -58,7 +58,7 @@
    "range": "5 to 100 cents",
    "below": "a chorus",
    "above": "plainly wrong",
-   "moves": "about 50 cents still grooved in one track",
+   "moves": "about 50 cents still grooves",
    "basis": "estimate"
   },
   {
@@ -123,10 +123,6 @@
  ],
  "variants": [
   {
-   "name": "Bass to one note",
-   "change": "Cut the pattern to one single note repeated on the offbeat, taken from the same bass, and take out some stabs. Energy goes up because the groove got simpler. No riser needed."
-  },
-  {
    "name": "Early change",
    "change": "Let the listener learn which sounds close a section, always in the same bar. Then play them one bar early: the change is accepted although it is off the eight-bar plan. Thin out before it."
   },
@@ -145,10 +141,6 @@
   {
    "name": "Voicing",
    "change": "The same minor triad with its top note an octave lower is darker. Use the dark one before and the normal one after."
-  },
-  {
-   "name": "Slow bends",
-   "change": "Upward note bends over whole bars in a pad. Short bends only sound hurried."
   },
   {
    "name": "Half key",
@@ -180,7 +172,7 @@
   },
   {
    "name": "Pad that slides into the wrong note",
-   "change": "A simple held pad on the root, tied, a long glide up to the minor sixth near the end of the phrase, 0.5 to 2 s by our estimate, its filter opened slowly by hand and its filter envelope off. Print, cut just before the new bar and leave a short silence."
+   "change": "A simple held pad on the root, tied, a long glide up to the minor sixth near the end of the phrase, 0.5 to 2 s (estimate), its filter opened slowly by hand and its filter envelope off. Print, cut just before the new bar and leave a short silence."
   }
  ],
  "notes": [
@@ -194,26 +186,19 @@
   "Once a chord round has come back to its root several times the ear expects it. Change its last chords there and the next part gets a push.",
   "Further ways to the same rub: a stack whose detune opens, random notes at the end of the bar that snap back, a frequency shifter, a reverb whose size moves, extra stabs that fade into the holes of a gate pattern.",
   "To say this is the top let a line or a harmony rise. Sweeps and risers only support it. See the string figure in trailer-score.",
-  "Add the notes of a chord one bar after the other, root, third, fifth: a rise without a new instrument. A run of scale steps in the last bar does the work of a riser with notes, see orchestral-writing.",
-  "Contrast of kinds counts as much as of level: a soft, musical part with chords in front makes a hard technical bass part heavier."
+  "Add the notes of a chord one bar after the other, root, third, fifth: a rise without a new instrument. A run of scale steps in the last bar does the work of a riser with notes, see orchestral-writing."
  ],
  "related": [
   "drops",
   "risers",
   "transitions",
-  "polyrhythm-and-swing",
-  "melody-and-scale",
   "variation-over-bars",
   "psydub-structure",
   "techno-structure",
-  "bendy-bass",
-  "frequency-shifting",
   "pre-drop",
-  "trailer-score",
   "chords-and-voicing",
-  "orchestral-writing",
   "build-ups",
-  "energy-map"
+  "track-structure"
  ],
  "terms": [
   "build",

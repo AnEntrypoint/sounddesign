@@ -22,7 +22,7 @@
    "range": "80 Hz to 1 kHz",
    "below": "mud under the bass",
    "above": "thin",
-   "moves": "225 to 250 Hz is taught for psytrance, 100 Hz for techno without a mid bass. Higher for wide or distorted sounds. Start at 250 to 300 Hz, lower if a growl is wanted, raise it until power goes and take it back a little. Up to 1 kHz on sweet mid and high synths is taught too. Steeper when lows still get through",
+   "moves": "225 to 250 Hz for psytrance, 100 Hz for techno without a mid bass. Higher for wide or distorted sounds. Start at 250 to 300 Hz, lower if a growl is wanted, raise it until power goes and take it back a little. Up to 1 kHz on sweet mid and high synths is right too. Steeper when lows still get through",
    "basis": "several"
   },
   {
@@ -71,12 +71,12 @@
    "basis": "several"
   },
   {
-   "name": "Band of highest alert",
+   "name": "Band that calls for attention",
    "sweet": "keep 1 to 3 kHz for one sound",
    "range": "1 to 5 kHz",
    "below": "lead gets no attention",
    "above": "everyone shouts",
-   "moves": "",
+   "moves": "the wider zone of 2 to 6 kHz tires the ear when several sounds fill it",
    "basis": "once"
   },
   {
@@ -166,7 +166,7 @@
   },
   {
    "name": "Lift and cut at the same low place",
-   "change": "On a passive style EQ raise and lower the same low frequency with a wide band, its tube stage off. That makes a hump with a dip above it. It gives back weight and warmth to a thin bass. It is easily too much: 1 to 3 dB, and move the low cut to balance it. The amount is our estimate."
+   "change": "On a passive style EQ raise and lower the same low frequency with a wide band, its tube stage off. That makes a hump with a dip above it. It gives back weight and warmth to a thin bass. It is easily too much: 1 to 3 dB, and move the low cut to balance it. Estimate: the amount."
   },
   {
    "name": "Band that ducks itself",
@@ -182,7 +182,7 @@
   },
   {
    "name": "Listen below only",
-   "change": "A steep low-pass at 120 to 150 Hz on the output for a moment: you hear exactly what goes on below. Everything that rumbles there beside kick and bass gets a low cut. Then take the filter off. The Hz are our estimate."
+   "change": "A steep low-pass at 120 to 150 Hz on the output for a moment: you hear exactly what goes on below. Everything that rumbles there beside kick and bass gets a low cut. Then take the filter off. Estimate: the Hz."
   }
  ],
  "notes": [
@@ -215,16 +215,12 @@
  ],
  "related": [
   "levels-and-loudness",
-  "stereo-width",
-  "lead-layering",
   "bass-processing",
   "sidechain-and-pumping",
   "reverb-choices",
   "register-choice",
   "mix-bus-and-mastering",
   "band-splits-and-phase",
-  "produce-to-mix",
-  "mix-from-stems",
   "repair-eq",
   "dynamic-eq",
   "mix-in-steps"

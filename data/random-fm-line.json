@@ -6,14 +6,14 @@
  "choose": "Choose it for moving lines without harmony, for fills, and as a mine for one-shots. It stays in key by itself because the pitch never moves. For a line people hum, take the FM lead with written notes. For long flowing motion take the forest FM sequence.",
  "why": "With constant pitch the ear follows the strongest partial. A new filter position or FM depth moves that partial, so a phrase appears. Values stored per note repeat with the pattern, which makes them a riff. Values drawn afresh on every pass never settle, which makes them a texture. A mix of both reads as playing.",
  "steps": [
-  "Use a sine carrier. Modulate its phase with a harmonic rich wave tuned 12 or 24 semitones down, its own output off. Phase modulation stays milder under random values than strong frequency modulation.",
-  "Add a 24 dB band-pass with medium resonance. Make up the lost level after it.",
+  "Use a sine carrier. Modulate its phase with a harmonic rich wave tuned 12 or 24 semitones down, its own output off. Phase modulation stays milder under random values than strong frequency modulation. Depth 30 to 60 % at rest (estimate).",
+  "Add a 24 dB band-pass at 800 Hz to 2 kHz with 30 to 50 % resonance (estimate). Make up the lost level after it.",
   "Set the amp decay to exactly one sixteenth. Lower the sustain and let velocity raise it with a steep curve, so some steps are plucks and some are held.",
   "Write one root note on every sixteenth. Tune the synth to the key, not the notes.",
   "Give each note three free values: cutoff, FM depth with a little bend of the modulator wave, and pan. Randomise them around a centre you choose.",
   "Narrow the spread until most steps sit in one region. Then widen it on three or four chosen notes only.",
   "Shorten the notes a little and add 5 to 20 ms release, so jumps between values do not click.",
-  "Keep the source dry and free of distortion. Put a limiter for the uneven peaks and then a ping-pong delay on the channel.",
+  "Keep the source dry and free of distortion. Put a limiter for the uneven peaks and then a ping-pong delay on the channel. Dotted 1/8, 35 to 50 % feedback, 20 to 30 % mix (estimate).",
   "Record several minutes, cut the best bars and only then distort or filter them."
  ],
  "settings": [
@@ -146,14 +146,6 @@
    "change": "Cut one long FM note with a note repeater and draw one slow sweep of cutoff or pan across it. Speed the repeats up and vary the velocities."
   },
   {
-   "name": "Build-up from three steps",
-   "change": "Randomise a cell of three steps and loop it. Lower its centre a little at every repeat. Copy the passage and lower it again, then reverse it to climb back. Widen the spread over time."
-  },
-  {
-   "name": "Random velocity instead of random modulation",
-   "change": "Send velocity to one control that moves the tone. Roll velocities until the riff is good. It is as varied as true chance, but it repeats and can be edited."
-  },
-  {
    "name": "Metallic sixteenths",
    "change": "Modulator: a saw without its first two harmonics, two octaves down, so that it is more a row of clicks than a tone, with hard sync that repeats this texture several times in each cycle. Carrier: a plain wave an octave down. A new random value per note goes to the sync amount of the MODULATOR, its range small enough that all hits belong to one family. Level decay 40 to 100 ms, sustain 0. Sixteenths on one note right through. Flanger with one cycle over 8 bars and little feedback, then echo. Each hit is another metal on the same pitch, and the flanger gives the row a direction. Eighths or a broken pattern draw other values."
   },
@@ -175,7 +167,7 @@
   },
   {
    "name": "Zap line with a new depth on each hit",
-   "change": "A plain oscillator on a low C as reference, transposed to the root of the track, a second one modulates it. Turn the base depth down and add a new random value on each key or each step to the FM depth or to the tone control. Short decay, 60 to 200 ms by our estimate, synced ping-pong echo of the dark analog kind."
+   "change": "A plain oscillator on a low C as reference, transposed to the root of the track, a second one modulates it. Turn the base depth down and add a new random value on each key or each step to the FM depth or to the tone control. Short decay, 60 to 200 ms (estimate), synced ping-pong echo of the dark analog kind."
   },
   {
    "name": "Two-state ratio",
@@ -186,7 +178,6 @@
   "Three moves shape a set of random values: spread sets how far apart they are, scale widens or narrows them, and the mean shifts them all while the shape stays.",
   "Long legato notes with a drawn curve in the cutoff lane are a good contrast to sixteenths. Playing a copy at double length gives a slower relative.",
   "Mix fixed and random notes in one pattern. All random soon becomes wallpaper.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
   "When a random value picks one of four sources, send all of them through one filter with one pluck envelope. Each note then has another source and all have the same articulation.",
   "A random value into loudness gives uneven accents. The same value through ten stairs, some at 0 and some at full, gives notes and rests at equal strength: each raised stair is 10 %.",
   "Keep chorus and unison low on a fast random line. One voice cuts better and every step can be read.",

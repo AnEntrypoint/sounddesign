@@ -18,12 +18,12 @@
  "settings": [
   {
    "name": "Fade at the start of a cut",
-   "sweet": "0.5 to 2 ms",
+   "sweet": "0.2 to 2 ms",
    "range": "0 to 5 ms",
    "below": "a tick if the cut is not at zero",
    "above": "front gets soft",
-   "moves": "",
-   "basis": "estimate"
+   "moves": "low tones need the longer end. One sample still clicks, ten samples, 0.2 ms, cured clicking hits",
+   "basis": "once"
   },
   {
    "name": "Fade at the end of a slice",
@@ -72,7 +72,7 @@
   },
   {
    "name": "Shared peak of sliced hits",
-   "sweet": "-6 dBFS, then by ear",
+   "sweet": "-6 dBFS",
    "range": "-12 to -3 dBFS",
    "below": "too soft",
    "above": "too loud among the other parts",

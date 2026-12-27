@@ -10,7 +10,8 @@
   "Modulate a sine carrier with a sine that does not follow the keys. Sweep that modulator smoothly from 0 Hz to 60 to 90 Hz.",
   "Bend the curve of the sweep so it feels even. Let the same control raise the FM depth, so it gets wilder on the way up.",
   "Draw the control over the bars: mostly a steady tone, now and then a fall into slow wobble.",
-  "Put a gate at 1/16 with a short attack after it. Follow it with a gate at 1/32 with a longer drawn pattern and a roll at the end.",
+  "A phaser behind it: 6 to 12 notches (estimate), feedback 30 to 60 %, 0.05 to 0.2 Hz, 50 % mix.",
+  "Put a gate at 1/16 after it, attack 1 to 4 ms, open for 50 to 70 % of the step. Follow it with a gate at 1/32 with a longer drawn pattern and a roll at the end.",
   "Make the two pattern lengths uneven, for example 16 and 12 steps.",
   "Pan with an offset slow movement, or with a new random place at each gate hit.",
   "After the gates add delay, a pitch shifting reverb, a little width, gentle compression and EQ. Cut the low clicks of the gate."
@@ -67,7 +68,7 @@
    "range": "40 to 100 %",
    "below": "reads as tremolo",
    "above": "hard cut, needs delay after it",
-   "moves": "100 % is taught for a riff cut from a held tone",
+   "moves": "100 % for a riff cut from a held tone",
    "basis": "once"
   },
   {
@@ -139,7 +140,7 @@
   },
   {
    "name": "Pitch against filter, free under a gate",
-   "change": "One saw, one held note. One slow sine LFO, free, 0.1 to 0.6 Hz and not locked to the song, moves the pitch by 5 to 24 semitones and, INVERTED, the cutoff of a driven resonant band-pass: pitch up, filter down. A gate pattern in tempo cuts it. Free sweep under a strict gate never gives the same tone twice and stays in rhythm. Both locked is static, both free is loose. Find the squelch by the centre of the cutoff, then its depth. Print it twice, dry and with echo, cut both at the same places and take a dry piece, a wet piece in turn: the space opens and closes. The Hz and semitones are our estimate."
+   "change": "One saw, one held note. One slow sine LFO, free, 0.1 to 0.6 Hz and not locked to the song, moves the pitch by 5 to 24 semitones and, INVERTED, the cutoff of a driven resonant band-pass: pitch up, filter down. A gate pattern in tempo cuts it. Free sweep under a strict gate never gives the same tone twice and stays in rhythm. Both locked is static, both free is loose. Find the squelch by the centre of the cutoff, then its depth. Print it twice, dry and with echo, cut both at the same places and take a dry piece, a wet piece in turn: the space opens and closes. Estimate: the Hz and semitones."
   },
   {
    "name": "Random FM colour under changing gates",
@@ -147,7 +148,7 @@
   },
   {
    "name": "Gate row with uneven pulses",
-   "change": "Level at zero, opened by one bar of 8 equal pulses with a steep falling curve, no smoothing. Make the third, the sixth and the last longer by a bump, and split the last one in two for a roll of 1/32. Eight equal pulses sound like a machine gun. If the front clicks round it by 1 to 3 ms. The ms are our estimate."
+   "change": "Level at zero, opened by one bar of 8 equal pulses with a steep falling curve, no smoothing. Make the third, the sixth and the last longer by a bump, and split the last one in two for a roll of 1/32. Eight equal pulses sound like a machine gun. If the front clicks round it by 1 to 3 ms. Estimate: the ms."
   },
   {
    "name": "Two gate patterns, one fade",
@@ -155,7 +156,7 @@
   },
   {
    "name": "Many-stage phaser, 13 steps",
-   "change": "One plain saw an octave down, one long low note, lows cut by an EQ. Phaser with 17 to 20 poles and high feedback, 70 to 90 % by our estimate: it turns into a metallic, resonant filter you can play. Limit its lowest and highest frequency to the zone where it bites and move it by hand or a drawn curve, not by its LFO. Behind it a gate of 13 steps against the bar: the accents shift at each round until you reset it. A whole goa riff from one note."
+   "change": "One plain saw an octave down, one long low note, lows cut by an EQ. Phaser with 17 to 20 poles and high feedback, 70 to 90 % (estimate): it turns into a metallic, resonant filter you can play. Limit its lowest and highest frequency to the zone where it bites and move it by hand or a drawn curve, not by its LFO. Behind it a gate of 13 steps against the bar: the accents shift at each round until you reset it. A whole goa riff from one note."
   },
   {
    "name": "Flanged saw drone",
@@ -167,7 +168,6 @@
   "Vary the drawn movement at every use. A copied sweep is recognised at once.",
   "Layer the free version with the in tune version for a full line.",
   "When you capture a sweep to a table, move only one thing. Afterwards use a smaller part of it, which gives finer steps through the good zone.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
   "Any still sound becomes a riff under an exact gate. Save the pattern once and feed other held sounds through it.",
   "Put the gate depth on a control to calm the rhythm, and one more control that switches all effects off. Record while you turn them, dry first, and cut out the parts that are too wild.",
   "When you like the tone and not the pattern step through a folder of gate shapes while the track plays, and through melody shapes in the same way. After a few tries it is another sound, and the first good choice is often the best.",

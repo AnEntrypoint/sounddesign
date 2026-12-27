@@ -28,7 +28,7 @@
   {
    "name": "Fold drive",
    "sweet": "9 to 20 dB",
-   "range": "6 to 30 dB (est.)",
+   "range": "6 to 30 dB",
    "below": "only a slight hollow tone",
    "above": "bell noise and aliasing",
    "moves": "less for loud or bright input",
@@ -37,7 +37,7 @@
   {
    "name": "Fold mix",
    "sweet": "about 25 %",
-   "range": "10 to 100 % (est.)",
+   "range": "10 to 100 %",
    "below": "the fold is not heard",
    "above": "the note loses its body",
    "moves": "full mix for sirens and effects",
@@ -46,7 +46,7 @@
   {
    "name": "Stages in series",
    "sweet": "2 or 3 different curves",
-   "range": "1 to 4 (est.)",
+   "range": "1 to 4",
    "below": "one curve has to do too much",
    "above": "hiss, no dynamics",
    "moves": "",
@@ -55,7 +55,7 @@
   {
    "name": "One harmonic added to a sine before soft clip",
    "sweet": "0 to 70 % of the full level, sine at full",
-   "range": "0 to 100 % (est.)",
+   "range": "0 to 100 %",
    "below": "plain sine",
    "above": "the harmonic takes over as the note",
    "moves": "pick a harmonic between 3 and 12",
@@ -81,11 +81,11 @@
   },
   {
    "name": "Clip point to even out octaves",
-   "sweet": "just above the level of the low notes",
-   "range": "0 to 6 dB above them (est.)",
+   "sweet": "1 to 2 dB above the peak of the low notes",
+   "range": "0 to 6 dB above them",
    "below": "the low notes crackle too",
    "above": "the high notes stay louder",
-   "moves": "",
+   "moves": "The dB are an estimate",
    "basis": "once"
   },
   {
@@ -99,11 +99,11 @@
   },
   {
    "name": "Bias",
-   "sweet": "until upper and lower peaks are equal",
-   "range": "up to a third of full scale (est.)",
+   "sweet": "5 to 15 %, until upper and lower peaks are equal",
+   "range": "0 to 33 % of full scale",
    "below": "lopsided wave, the limiter works on one side",
    "above": "even harmonics and a thump at each note",
-   "moves": "always follow it with a low cut at 20 to 30 Hz",
+   "moves": "always follow it with a low cut at 20 to 30 Hz. The percent are an estimate",
    "basis": "once"
   }
  ],
@@ -153,10 +153,6 @@
   {
    "name": "Folded sine lead",
    "change": "Sine with a little fold, its phase pushed by a sine one octave or more lower, then a diode curve and a second distortion. Two controls, fold and phase push, cover most tones."
-  },
-  {
-   "name": "Megaphone",
-   "change": "Sine with a pitch sweep, fold with 9 dB drive, then a high-pass whose cutoff follows the same sweep."
   },
   {
    "name": "Slow chorus first",

@@ -157,10 +157,6 @@
    "change": "Move the peak of the exciter curve from the far left to the middle, lower it a little and slow the curve. Or cross-fade two curves in opposite directions. A bent response has a place halfway with a light pluck taken over by a bow. Velocity can drive it: soft and hard notes in one chord differ."
   },
   {
-   "name": "Mallet, pluck, bow",
-   "change": "Three exciters in this order on one cross-fade: a short sine-like tone, a noise burst, sustained noise. Neighbours blend naturally."
-  },
-  {
    "name": "Woodwind",
    "change": "Minus feedback, bow setting, low register, deeper noise, more reverb and less delay. Other loop types change the instrument completely."
   },
@@ -177,10 +173,6 @@
    "change": "Five voices spread over exciter, body, decay and attack instead of tuning."
   },
   {
-   "name": "Spring inside the patch",
-   "change": "All-pass filter and all-pass delay in series, the whole doubled with slightly other times."
-  },
-  {
    "name": "Body by tracked EQ",
    "change": "Several bands that follow the note, boosting and cutting overtones, two settings morphed from hollow to plucky. Parallel is better than in series."
   },
@@ -190,15 +182,15 @@
   },
   {
    "name": "String stab with random gates",
-   "change": "A string model on one note, the root of the bass. A clocked random gate generator fires an envelope on the level; one control shifts how many hits fall and where. The DECAY of that envelope takes a new random value on the same clock, 40 to 400 ms: the notes open and close. A smooth random, clocked too, moves the filter behind the string, 300 Hz to 4 kHz. Compression and distortion after the level. Alone it sounds like chance, over kick and bass it grooves. The numbers are our estimate."
+   "change": "A string model on one note, the root of the bass. A clocked random gate generator fires an envelope on the level; one control shifts how many hits fall and where. The DECAY of that envelope takes a new random value on the same clock, 40 to 400 ms: the notes open and close. A smooth random, clocked too, moves the filter behind the string, 300 Hz to 4 kHz. Compression and distortion after the level. Alone it sounds like chance, over kick and bass it grooves. Estimate: all numbers."
   },
   {
    "name": "String in an even rhythm, drive first",
-   "change": "The same string into a distortion, THEN the filter, then the level. Hits spread evenly by rule over 16 steps, 5 or 7 of them, open the level directly: more order than random gates. Random values on the tone of the string and on the cutoff. Compression last. Drive in front of the filter gives grit that can still be darkened. The number of hits is our estimate."
+   "change": "The same string into a distortion, THEN the filter, then the level. Hits spread evenly by rule over 16 steps, 5 or 7 of them, open the level directly: more order than random gates. Random values on the tone of the string and on the cutoff. Compression last. Drive in front of the filter gives grit that can still be darkened. Estimate: the number of hits."
   },
   {
    "name": "Long plastic tube",
-   "change": "The same strike into a tube model in place of a string, open or closed at the end, no brightness control, ring 200 to 600 ms by our estimate, arpeggiator on it. Closed is hollow and an octave lower."
+   "change": "The same strike into a tube model in place of a string, open or closed at the end, no brightness control, ring 200 to 600 ms (estimate), arpeggiator on it. Closed is hollow and an octave lower."
   },
   {
    "name": "Halo of tuned strings",

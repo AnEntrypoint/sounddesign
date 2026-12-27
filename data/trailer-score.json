@@ -131,7 +131,7 @@
  "variants": [
   {
    "name": "Synthetic low hit on the accents",
-   "change": "Sine on the root, F, fast pitch fall of 12 to 24 semitones in 30 to 60 ms, level decay 300 to 700 ms, 3 to 8 dB of saturation. Copy the low line, delete its soft notes and transpose: the hit doubles only the strong ones. No sampled kick, so it stays in a machine world. Only the sine, the root and the copied accents are taught, the rest is our estimate."
+   "change": "Sine on the root, F, fast pitch fall of 12 to 24 semitones in 30 to 60 ms, level decay 300 to 700 ms, 3 to 8 dB of saturation. Copy the low line, delete its soft notes and transpose: the hit doubles only the strong ones. No sampled kick, so it stays in a machine world. Estimate: the rest."
   },
   {
    "name": "Big drums in three layers",
@@ -154,7 +154,7 @@
   "Placing a found sample becomes easy with markers: which part does it suit?",
   "Record rolls at half speed and squeeze them back, see playing-parts-in.",
   "Keep accidents that sound good.",
-  "Different channels for hits and accents mean different EQ too: hits want weight at 50 to 120 Hz, accents attack at 2 to 5 kHz (our estimate).",
+  "Different channels for hits and accents mean different EQ too: hits want weight at 50 to 120 Hz, accents attack at 2 to 5 kHz (estimate).",
   "How to write the single parts so that players could play them: orchestral-writing."
  ],
  "related": [

@@ -45,7 +45,7 @@
   {
    "name": "Sweeps and drawn paths",
    "sweet": "1/2 bar for a shot, 1 bar for a slow opening",
-   "range": "1/4 to 8 bars (ends estimated)",
+   "range": "1/4 to 8 bars",
    "below": "a wobble",
    "above": "a build-up, better drawn as automation",
    "moves": "note length: the curve should end with the note",
@@ -81,20 +81,11 @@
   {
    "name": "Edge of a volume gate",
    "sweet": "3 ms rounding, at most 6 % of a beat",
-   "range": "1 to 15 ms (ends estimated)",
+   "range": "1 to 15 ms",
    "below": "clicks on every step",
    "above": "the gate turns into a tremolo",
    "moves": "low notes need the longer edge",
    "basis": "ours"
-  },
-  {
-   "name": "Stepped LFO as a sequencer",
-   "sweet": "12 or 24 semitones of depth, the grid with the same number of rows",
-   "range": "12 to 36 semitones",
-   "below": "too few notes for a line",
-   "above": "rows get hard to hit",
-   "moves": "rows and depth must match, or every step is out of tune",
-   "basis": "several"
   }
  ],
  "right": [
@@ -136,28 +127,12 @@
  ],
  "variants": [
   {
-   "name": "Wobble that never repeats",
-   "change": "LFO 2 moves the rate of LFO 1, and LFO 1 starts at a random point on each note. Set LFO 1 to 2 to 6 Hz and LFO 2 to 0.1 to 0.3 Hz with half the depth."
-  },
-  {
-   "name": "Siren",
-   "change": "LFO 1 free in Hz on pitch, both ways. LFO 2, a drawn curve, on the speed of LFO 1. Let both touch a tone parameter as well."
-  },
-  {
    "name": "Falling zaps",
    "change": "A fast LFO on a band-pass cutoff, and a one-shot falling ramp that lowers the centre and slows the fast LFO at the same time. Keep some depth at the end of the ramp."
   },
   {
    "name": "Bow",
    "change": "A fast rising ramp followed by an irregular zigzag on the level of noise into a tuned resonator. Fade the depth in after the note begins, add a little random to the rate, make the zigzag shallower if it flutters."
-  },
-  {
-   "name": "Steps that loop",
-   "change": "Draw 16 flat steps at random values and let them repeat, instead of a true random. Good patterns can be kept. Raise smoothing part of the way through the phrase to turn steps into slides."
-  },
-  {
-   "name": "Two-dimensional path",
-   "change": "Draw a path in a plane, send its left-right value to one filter and its up-down value to another. Run it free at 1 bar, then 1/2 bar."
   },
   {
    "name": "Swap of two layers",
@@ -168,105 +143,40 @@
    "change": "Let the LFO follow the keys and run at audio rate, smoothing 0. Whatever it moves, a filter, a phaser centre, a level, now produces partials in tune with the note."
   },
   {
-   "name": "One pattern, several starting points",
-   "change": "Copy one stepped LFO and start each copy at another place, one for each target. The layers feel related and never do the same thing at once."
-  },
-  {
    "name": "Ramp over the whole bar",
    "change": "A falling ramp with rounded ends, one bar long, on the filters of a bass or lead. Turn restart by notes off, or every note begins it again and the arc is never heard."
-  },
-  {
-   "name": "One-way ramp for sweeps",
-   "change": "Change a cyclic LFO to one single ramp and send it to several filters at once: any squelch patch becomes a sweep."
   },
   {
    "name": "Two amplifiers, one inverted",
    "change": "Split a signal to two level stages, left and right, one LFO to both, inverted for one: an autopan. The same trick crossfades any two sounds or two envelopes."
   },
   {
-   "name": "Chance from three plain LFOs",
-   "change": "A square LFO on a quarter grid moves the targets, a second LFO its depth, and a third, one turn in about four bars, the speed of the second. It sounds random and stays on the grid. See random-per-note."
-  },
-  {
    "name": "Filter and noise in one move",
    "change": "One drawn curve of two bars on a high-pass cutoff and on the level of a noise layer together. One large gesture in place of two small ones."
-  },
-  {
-   "name": "Curves as frames",
-   "change": "Draw 3 to 10 curves, steps, odd bends, a sine, and let a second, slow source morph from one to the next. Each curve keeps its rhythm, the whole never repeats exactly."
-  },
-  {
-   "name": "A synth as control source",
-   "change": "An oscillator that puts out a constant level, its volume moved by an LFO or a random source. A second synth reads this signal as modulation. Any curve of one tool can then drive any other. All effects off, since an EQ removes a constant level. Mute the way to the speakers first: a constant level can damage them. The same signal on a scope shows what a modulator really does."
-  },
-  {
-   "name": "Shape as the thing that changes",
-   "change": "A simple wave whose pitch is moved by an LFO. Do not touch its speed or depth: change its SHAPE live. Saw up is a riser, saw down a laser, sine a siren, triangle a wobble. Speed on a second control. Jumps between shapes sound like edits, morphs are smooth. Best on pitch and on a band-pass or low-pass. One sound then holds its own call and answer. As FM: a second, silent oscillator without key tracking as the LFO. If it does not go low enough transpose the patch by -48 semitones and the heard oscillator by +48."
-  },
-  {
-   "name": "Four shapes, one selector",
-   "change": "Four LFOs with one common speed. The depth of each goes through a step curve on ONE control, which is 1 only in its quarter: 0 to 25 %, 25 to 50 % and so on. All four add up to one sum, and that sum goes to filter, pitch and the rest. Smoothing low."
-  },
-  {
-   "name": "Read only a piece of a long curve",
-   "change": "LFO one stands still and holds four drawn shapes side by side, some with steps of 1/32, some with small ramps. LFO two, a plain ramp with its own speed, moves the phase of LFO one by exactly 0.25, so one quarter loops. A control adds 0, 0.25, 0.5 or 0.75 and picks the quarter. Smoothing 0 on both. One drawing with 4, 8 or 16 variations is an instrument. To the pitch and snapped to a scale it is an arpeggio, snapped to root and fifth with reverb a safe pad."
-  },
-  {
-   "name": "Plucks that speed up and slow down",
-   "change": "Square wave, its pulse width moved by an LFO. A falling ramp LFO closes the cutoff, so each round is a pluck. A second LFO moves the SPEED of this ramp: the plucks bunch up and spread out. At the end of each round a pulse restarts the pulse width LFO, so all plucks begin with the same tone, moves a note row on by one and lets the scale snap take the new note. Simple version: a sine LFO into a threshold, each crossing fires an envelope."
-  },
-  {
-   "name": "Pattern whose points move",
-   "change": "A held note, its level opened by a drawn row of evenly spread hits. Other slow LFOs move single points of this drawing: one sideways, which changes the length of a pulse, one up and down, which changes its strength. One more LFO bends another LFO. FM depth and further targets have LFOs of their own. The pattern stays and its details never come back. One control on the depth of it all, echo behind."
-  },
-  {
-   "name": "LFO that moves its own phase",
-   "change": "A sine or saw whose pitch is moved by an LFO, and the output of this LFO goes back into its own phase. Move its speed as well. A gritty digital texture like FM, but not in tune with the note. Print it and play the print as a sample, then it follows the keys."
   }
  ],
  "notes": [
   "A strict arpeggio under a filter LFO that floats free of the tempo gives a bubbling line that drifts between nearly in time and out of time. A change of the wobble speed can mark the transition.",
   "Ducking under a kick works better with nearly straight steps at 1/4 than with a round curve: a curve eats the transient of the next bass note and swells its body. Let each step rise just before its note and slant the edge slightly against clicks.",
-  "One control on both phase and rate of an LFO gives a different movement at each position. It is good for recording variations by hand.",
   "Repeated noise plucks: a falling ramp on noise level. Its rate alone makes the groove, and a random source on that rate makes it unpredictable.",
-  "A pan sequence of several centre steps, then left, right, left, right, then centre again is heard as juggling; the same steps can also throw the octave of an FM modulator.",
   "Movement of about 1 s on pitch and level together, so small that it is barely audible, gives a copied acoustic tone its life. Let strength set its depth.",
   "When a slow LFO is so slow that it almost stands (0.001 Hz) it serves as a random starting place for each phrase.",
-  "On a constant stream of sixteenths a stepped LFO on the decay makes better accents than one on the level: 1/4 long at first, then two bars.",
-  "Use an LFO as a sequencer when you look for surprises. When the rhythm is already set by the bass write notes, they are exact and easy to compare.",
   "For a movement that shall repeat each bar one slow LFO is enough. Drawn automation tempts into detail that hides the groove.",
-  "With one row for each semitone you can draw a melody without listening: natural minor stands at 0, 2, 3, 5, 7, 8 and 10. Only the held note decides the key.",
-  "A sloped line in place of a flat step is a glide exactly there. Steep is a zap, shallow a lazy slide. End it on a scale note.",
   "A curve that runs once over 4 or 8 bars can replace five automation lanes: level, cutoff, pitch, effect speed, effect feedback. See risers.",
-  "Speed as a target: a second LFO or a step on the RATE of the first gives phrases from one voice. Two controlling LFOs need the same length and restart, so copy one and do not draw it twice. Allow triplet and dotted values, or run free, for finer steps.",
-  "Clicks at a change of rate come from a phase lock that throws the LFO back to its place in the bar. Switch that lock off for this use.",
-  "One way or both ways: one way keeps the base value as the lowest point, both ways moves the centre. Look here first when a pitch or speed seems off.",
-  "One step pattern on many targets, each with a small depth: wave shape, decays, filter, effect. The parts move together and it sounds like a player. Another set of targets is another character.",
-  "Type the depth of a pitch move in semitones, 12 or 24, and never set it by eye. The scale of a modulation list is often wider than you think.",
-  "A stepped LFO on pitch is an arpeggiator for a synth that has none. Prove tuning and speed with two or three steps, then draw denser shapes. Keep them: they are a library of patterns for every patch.",
-  "Draw a complex shape of many steps and set the rate to the length of ONE step, not of the whole: movements become fast and exact, and the LFO is an envelope with as many stages as you like.",
-  "Look at the shape and at the list of what moves what. By ear alone it is hard to tell which source is doing it. Draw complex shapes with a mouse and play the finished patch with knobs.",
   "A slow wavetable or a long drawn curve is an LFO with a richer life than a sine. See the arp from three curves in generative-patches.",
   "Restart by the note or not? With a restart every note is the same, right for phrases that must repeat. Without it the pattern drifts against the notes and the loop never quite comes back, right for evolving leads.",
   "One shape has five uses: once, for ever, as long as the key is held, forwards and back, or once forwards and then backwards. Another good mode plays the whole shape once and then loops only its last part.",
-  "When speed, loop range and restart rule are right leave them alone and exchange only the drawn shape. Many usable variations come fast.",
-  "A late and uneven movement: let the depth arrive after a delay, 2.6 s was one value, and modulate the smoothing of the LFO too. Legato decides whether an overlapped note starts it again.",
   "Smooth bent curves whose drawing changes a little at each round sound more organic than plain LFOs.",
-  "A table of LFO shapes holds up to about 128 states. Step hard between them and it is a pattern selector for notes, gates or filters, morph and it is a slow change. One lane of automation then writes the variation of a whole track.",
-  "On a selector for movements keep the first quarter of the way still, so that the filter also has a calm position.",
-  "One LFO for all targets or one for each? One reads as a single gesture and suits a groove. On a long held patch the ear has it after two rounds: there give level, FM and filter a shape and a speed of their own, and let one of them alter another.",
-  "Reuse a movement in place of a new one: slowed, bent, turned over, folded at zero, held in steps or slewed. Related movements sound like one gesture.",
-  "Change speeds in whole ratios of the clock, half, two, three, four times, and not freely. The part rushes and drags and always lands on the grid.",
   "Take a finished patch and redraw only the curves between its modulators and targets. It turns into a relative, and you need not understand the rest of it. Good for ambient and self-playing parts.",
-  "To play a gated patch like a normal instrument take away only the LFO connections, keep oscillators and effects, then raise the level that the LFO used to open.",
-  "Draw a rhythm as a shape: 16 grid lines, begin from a flat line at zero, each hit a peak that falls to the next line. One bar long. Free or very fast rates make no sense for this.",
   "Envelope first, LFO second: on a repeated pluck give the target a clear envelope and add a free LFO of clearly smaller depth. Each hit differs a little and it stays a pluck.",
-  "Curves drawn with a pen on a tablet are more uneven than those made with a mouse. That unevenness is a quick cure for a movement that sounds mechanical. The same pen draws single cycles.",
   "Build the depth of one source from another in a mixer: envelope plus LFO, or step row plus LFO, into one target. The two levels are the two depths, on one spot to play.",
-  "Keep an untouched copy of a wandering LFO as a second, calm output. The less the second LFO moves it, the steadier it is. On the position of a wavetable lead it is half random and never hectic.",
-  "LFO, envelope or automation? An LFO goes round by itself, an envelope once per note, automation is one drawn move over bars. For the key change the notes and not the oscillator, whole octaves are safe in both."
+  "LFO, envelope or automation? An LFO goes round by itself, an envelope once per note, automation is one drawn move over bars. For the key change the notes and not the oscillator, whole octaves are safe in both.",
+  "One way or both ways: one way keeps the base value as the lowest point, both ways moves the centre. Look here first when a pitch or speed seems off.",
+  "Move the rate itself for life: lfos-on-lfos. Draw notes and gates: lfo-as-sequencer."
  ],
  "related": [
+  "lfo-as-sequencer",
+  "lfos-on-lfos",
   "envelopes",
   "random-per-note",
   "macros-and-playable-range",
@@ -274,8 +184,6 @@
   "sidechain-and-pumping",
   "phaser-filters",
   "ring-and-amplitude-modulation",
-  "bendy-bass",
-  "high-pass-pluck-lead",
   "modulation-routing"
  ],
  "terms": [

@@ -11,10 +11,10 @@
   "Snap the transpose to a scale. Harmonic minor, steps 0 2 3 5 7 8 11, gives the typical colour.",
   "Lock the scale to the key of the track, not to the held note. Check it again after any transposing.",
   "Add glide until the steps melt but are still separate, 30 to 70 ms.",
-  "Use a band-pass with fairly high resonance and some drive. Place the base low enough that the peak reaches the highs only on big bends.",
-  "Let the bend open the cutoff a little. Put the cutoff on a second hand control as well.",
-  "Add a small slow random movement on the cutoff, so held notes stay alive.",
-  "Effects in order: soft clipping, phaser, dotted ping-pong delay, reverb.",
+  "Use a band-pass with 60 to 80 % resonance and 3 to 9 dB of drive. Place its rest at about 600 Hz, so that the peak reaches the highs only on big bends.",
+  "Let the bend open the cutoff by 1 to 2 octaves (estimate). Put the cutoff on a second hand control as well.",
+  "Add a small slow random movement on the cutoff, 1 to 9 semitones at 0.3 to 2 Hz, so held notes stay alive.",
+  "Effects in order: soft clipping of 3 to 9 dB, phaser, dotted ping-pong delay at 25 to 35 % mix, reverb of 1.5 to 3 s at 15 % (estimate).",
   "Hold the root and move the bend control in gestures. Record long, then cut."
  ],
  "settings": [
@@ -87,7 +87,7 @@
    "range": "eighth to dotted quarter",
    "below": "bare",
    "above": "phrases overlap",
-   "moves": "the time is taught, the mix is our estimate",
+   "moves": "Estimate: the mix",
    "basis": "once"
   }
  ],
@@ -139,12 +139,15 @@
   {
    "name": "Snapped effects",
    "change": "Send any wild pitch source, such as a singing feedback or a voice, through a pitch corrector set to a pentatonic scale. The source stays wild, the notes fit."
+  },
+  {
+   "name": "Every step a new note",
+   "change": "In place of a bend each scale step that the wheel crosses starts a new note. It works whatever the bend range of the synth, and a random velocity per note, 5 to 20 % of the cutoff travel (estimate), gives each note another tone. The attacks come very fast, so it suits patches without a click at the front. For patches with a strong attack take the real bend, which does not start again, with the same range in sender and synth, for example 24 and 24."
   }
  ],
  "notes": [
   "If the synth has no quantiser for a control, record the bend as notes and quantise those.",
   "The order matters: control, quantiser, then glide. With the glide first the steps turn hard again.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
   "The drawn relative of this lead is a stepped LFO whose rows are semitones, with a few steps turned into ramps. See goa-arp and lfo-shapes.",
   "Any wild LFO on the pitch is a melody once it is snapped. Fewer notes allowed, root and fifth, for beds, the full scale for leads."
  ],
@@ -163,6 +166,8 @@
   "psydub lead",
   "riff",
   "trill",
-  "quantize"
+  "quantize",
+  "pitch wheel",
+  "bend wheel"
  ]
 }

@@ -45,15 +45,6 @@
    "basis": "estimate"
   },
   {
-   "name": "Pitch rise, loop riser",
-   "sweet": "36 to 60 semitones",
-   "range": "24 to 72 semitones",
-   "below": "only a faster loop",
-   "above": "inaudible at the end",
-   "moves": "a one-beat loop at 140 BPM turns into a tone after about 4 octaves",
-   "basis": "estimate"
-  },
-  {
    "name": "Curve",
    "sweet": "last quarter does half the climb",
    "range": "straight to very steep",
@@ -88,24 +79,6 @@
    "above": "energy drops",
    "moves": "for the long gap the synths stop too. Longer in slow music",
    "basis": "once"
-  },
-  {
-   "name": "Attack of a loop sample",
-   "sweet": "0 ms",
-   "range": "0 to 1 ms",
-   "below": "no harm at this end",
-   "above": "the kick in the loop loses its front",
-   "moves": "",
-   "basis": "once"
-  },
-  {
-   "name": "Envelope attack for an 8 bar pitch climb",
-   "sweet": "12 to 14 s",
-   "range": "the phrase length, 85 to 110 % of it",
-   "below": "it reaches the top early and stands",
-   "above": "the top is never reached, which avoids digital breakup",
-   "moves": "8 bars last 1920 / BPM s, 13.2 s at 145 BPM",
-   "basis": "once"
   }
  ],
  "right": [
@@ -131,11 +104,6 @@
    "fix": "Move the climb into the last quarter"
   },
   {
-   "hear": "Clicks in a fast loop riser",
-   "cause": "Loop ends overlap or do not meet at zero",
-   "fix": "Attack 0, release shorter than the loop, both ends on a zero crossing"
-  },
-  {
    "hear": "Harsh at the top",
    "cause": "Resonance and level rise together above 5 kHz",
    "fix": "Reduce resonance towards the top, low-pass at 10 kHz"
@@ -152,14 +120,6 @@
   }
  ],
  "variants": [
-  {
-   "name": "Loop into tone",
-   "change": "Render one beat of the drop, one kick and three bass notes, loop it in a sampler where speed and pitch are tied, and hold the note of the original tempo. One control raises the pitch until the repeats fuse into a tone that goes on climbing, and brings chorus depth and mix in from dry."
-  },
-  {
-   "name": "Two directions",
-   "change": "The same patch with a percussion loop and with a short render of the coming lead, each with own EQ. One may rise while the other falls. Use the lead's tone, not its whole pattern: a hint, not a spoiler."
-  },
   {
    "name": "Laser upward",
    "change": "Noise, band-pass, fast wobble on the cutoff. A reversed ramp raises cutoff and wobble rate together."
@@ -181,10 +141,6 @@
    "change": "A delay near full feedback with a pitch shifter inside its loop. Each repeat is a small step higher. See feedback-sound-design."
   },
   {
-   "name": "Foil and paper",
-   "change": "A rustling recording. One control raises the pitch and shortens the loop at the same time, so it starts to stutter and buzz as it climbs. Run it backwards for a fall."
-  },
-  {
    "name": "Bass octave sweep",
    "change": "One held root in the lowest octave of a warm synth, a plain slow cutoff sweep, lows cut afterwards, much reverb. Print and raise the level first. Any filter model will do."
   },
@@ -197,40 +153,20 @@
    "change": "A saw with distortion whose filter opens over one bar. A filter after both distortions keeps the top cleaner, a filter between them is rougher."
   },
   {
-   "name": "Machine start-up",
-   "change": "A humming motor recording whose pitch climbs to a middle point and stays there."
-  },
-  {
    "name": "Falling cells upward",
    "change": "Loop a three-step random cell, move its average with each repeat, widen its range, then play the row in reverse to climb back."
-  },
-  {
-   "name": "Kick into a tone",
-   "change": "A short loop of the kicks of the track at double time, cut exactly to tempo or it drifts, played endlessly by one long note, attack 0. One rising curve over 8 bars, one way only, runs once: it raises speed and pitch together until the beat is a buzz, opens a high-pass with a little resonance and adds some reverb, long, large, low-cut. Stop the pitch a little short of its maximum, at about 90 %, since the last part gets ugly. Another build of the same idea: the single kick looped in a sampler, a pitch envelope with an attack of nearly 14 s for 8 bars, no fade in and no effects."
-  },
-  {
-   "name": "Beyond hearing",
-   "change": "The same loop with a frequency shift, up to about half of its range, on top of the rise in pitch, through a high-pass of 24 dB, over 8 bars. The shift adds range and metal. Let it peak a bar before the drop, fall, and then leave silence."
   },
   {
    "name": "Noise on one master curve",
    "change": "White noise, one long note, high-pass with a little resonance. Draw ONE curve over 8 bars, or 4, that runs once: a rise and a fall. Send it to the level, a little to the cutoff, to the speed of a flanger or phaser (faster on the way up, slower on the way down) and to its feedback, up to 90 to 98 % and never 100 %. If wanted also to the pitch of the noise. Flanger or phaser, not both. Then echo and reverb. All tension moves together, and one change of the shape changes everything. The note must start on the bar, or the sweep stands beside it."
   },
   {
-   "name": "Slice of the lead into a tone",
-   "change": "Print a metallic lead, take one steady slice, loop it without end in a sampler. Pitch envelope at full depth with an attack as long as the phrase, about 12 s for 8 bars, a little bent. The slice repeats ever faster until the rhythm is a tone. Near the top it breaks up digitally: keep that, or make the attack longer than the note, or lower the depth. Fade it in, since the loop starts abruptly. Echo, reverb."
-  },
-  {
    "name": "Melody that speeds up",
-   "change": "A simple riff whose playback speed is free, in ms and not in steps. Raise it slowly through the build, from sixteenths to three or four times that rate by our estimate, until the drop. Common in psytrance. Random order of the notes on each sixteenth is a variation."
+   "change": "A simple riff whose playback speed is free, in ms and not in steps. Raise it slowly through the build, from sixteenths to three or four times that rate (estimate), until the drop. Common in psytrance. Random order of the notes on each sixteenth is a variation."
   },
   {
    "name": "Growl as a riser stab",
-   "change": "Take the growl of the track. Slow its LFO down to one single rise over 1 to 2 bars, high-pass at 300 to 600 Hz so that only the crunchy top stays, large reverb. The bass patch has become a fill in the same family of tone. The numbers are our estimate."
-  },
-  {
-   "name": "Kick and lead slice in one loop",
-   "change": "Print a kick together with a short slice of the lead as one file. Loop it and raise its playback speed: it begins as chops in sixteenths and ends as a riser. Make versions with a filter and with echo. Lay a kick in a long reverb and a normal noise riser beside it."
+   "change": "Take the growl of the track. Slow its LFO down to one single rise over 1 to 2 bars, high-pass at 300 to 600 Hz so that only the crunchy top stays, large reverb. The bass patch has become a fill in the same family of tone. Estimate: all numbers."
   },
   {
    "name": "Squelch as long as a bar",
@@ -242,19 +178,14 @@
   },
   {
    "name": "Stack that opens into dissonance",
-   "change": "A held chord with unison whose detune or spread grows toward the end of the phrase, from about 5 to 50 cents and more by our estimate, with reverb. The tune is gone at the last beat, and the first beat of the new part puts it right."
+   "change": "A held chord with unison whose detune or spread grows toward the end of the phrase, from about 5 to 50 cents and more (estimate), with reverb. The tune is gone at the last beat, and the first beat of the new part puts it right."
   },
   {
    "name": "Freeze into crushed noise",
    "change": "A short sound caught by a reverb freeze becomes a pad, a random resonant band-pass plays on it, and a filter moved by an oscillator climbs from slow movement to audio rate. See reverb-as-instrument."
-  },
-  {
-   "name": "Kick roll sped up until it is a tone",
-   "change": "About 16 or more repeats of the kick printed as one long clip. A curved pitch rise of 16 semitones over the clip WITHOUT time correction, so that pitch and speed go up together. Print, and do the same again, 3 or 4 times: each pass is shorter and faster until single hits fuse into a pitch. Start with far more kicks than you need, for the clip shrinks. End it shortly before the drop and lay it over a pad. Check the range of the pitch control first: with 1 semitone nothing happens. By our count three full passes end up to 48 semitones up."
   }
  ],
  "notes": [
-  "Clean kick and bass is the best base for a loop riser. Drums and synths are better as layers of their own.",
   "A sweep with a slowing or quickening LFO gives a riser and a downlifter from the same patch: only the direction of one control changes.",
   "A reversed pad or delay tail is the riser with the least work. See reverse-and-swell.",
   "In our own instrument a movement that needs 5 to 7 s to reach its full depth reads as a build, 0.5 to 2 s as a swell.",
@@ -266,22 +197,20 @@
   "A tone that seems to rise for ever holds tension for as long as you want. Print it and draw the swell by level, since its pitch leads nowhere.",
   "A held pad through a frequency shifter that is moved by a drawn curve or by chance is a riser too. See frequency-shifting.",
   "Judge a riser from its real start. Begin playback inside its long note and it is silent, or its sweep starts anew and never reaches the end. Or print it.",
-  "Two or three stock noise risers in new combinations keep you from hearing the same one again."
+  "Two or three stock noise risers in new combinations keep you from hearing the same one again.",
+  "A beat or a slice of the track sped up into a tone: loop-riser."
  ],
  "related": [
+  "loop-riser",
   "downlifters-and-sweeps",
   "reverse-and-swell",
   "transitions",
   "tension-and-release",
   "drops",
-  "feedback-sound-design",
   "drum-rolls-and-fills",
-  "macros-and-playable-range",
-  "modulation-effects",
-  "tone-into-rhythm",
-  "pre-drop",
   "reverb-as-instrument",
-  "build-ups"
+  "build-ups",
+  "game-sounds"
  ],
  "terms": [
   "uplifter",
@@ -291,7 +220,6 @@
   "tension",
   "buildup",
   "swoosh",
-  "whoosh",
-  "loop riser"
+  "whoosh"
  ]
 }

@@ -110,7 +110,7 @@
   },
   {
    "name": "Atmosphere in key",
-   "change": "Choose background recordings in the key or one semitone away, shift by that one step, set them 15 to 25 dB under the lead by our estimate. One that grows can serve as a riser."
+   "change": "Choose background recordings in the key or one semitone away, shift by that one step, set them 15 to 25 dB under the lead (estimate). One that grows can serve as a riser."
   },
   {
    "name": "Resonator on an untuned source",
@@ -130,7 +130,7 @@
   "When a sample folder has the root at the start of each name this page is needed less often, see preset-hygiene.",
   "Snapping to a scale keeps the contour of a melody and removes its wrong notes. Check the long notes by ear all the same.",
   "Hard steps between moved notes sound cut. A short rounded rise or fall between them makes the edit natural.",
-  "Snap to pitch fully when the key moves, less for a single note. The wobble inside a note stays, 0 to 30 % straightened by our estimate, all of it only for a robot.",
+  "Snap to pitch fully when the key moves, less for a single note. The wobble inside a note stays, 0 to 30 % straightened (estimate), all of it only for a robot.",
   "If a shifted phrase still does not fit, loop the track and move the phrase from a keyboard until it sits. Quicker than calculating."
  ],
  "related": [

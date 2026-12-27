@@ -186,11 +186,11 @@
   },
   {
    "name": "Trace of the lead",
-   "change": "A short piece of a sound that enters later: its own echo off, printed, cut into single hits, most of them deleted. Strong low-pass at 500 Hz to 1.5 kHz, a large reverb that covers the direct sound. When the real sound comes in the ear knows its tone and it is still new. The Hz are our estimate."
+   "change": "A short piece of a sound that enters later: its own echo off, printed, cut into single hits, most of them deleted. Strong low-pass at 500 Hz to 1.5 kHz, a large reverb that covers the direct sound. When the real sound comes in the ear knows its tone and it is still new. Estimate: the Hz."
   },
   {
    "name": "Two controls for the opening filter",
-   "change": "High-pass on kick and bass: one automation for the cutoff, 300 to 600 Hz falling to 30 Hz by our estimate, one for dry and wet. The second one fades the filter out cleanly before the drop, so no trace of it colours the first kick."
+   "change": "High-pass on kick and bass: one automation for the cutoff, 300 to 600 Hz falling to 30 Hz (estimate), one for dry and wet. The second one fades the filter out cleanly before the drop, so no trace of it colours the first kick."
   },
   {
    "name": "Theme from one family",
@@ -216,26 +216,19 @@
   "Chord sequences belong here: full in intro and break, only the root chord once the bass plays. See chords-and-voicing.",
   "For a DJ the opening adds one thing at a time over raw kick and bass. If all enter together two main parts are mixed over each other. See track-structure.",
   "Strange, spacious effect sounds suit intro and break. Take them out when momentum builds.",
-  "A bass line can be taught early: run its groove through a high-pass that sweeps slowly down in the build, then drop into the plain one-note bass. When the full line comes it is known. See energy-map."
+  "A bass line can be taught early: run its groove through a high-pass that sweeps slowly down in the build, then drop into the plain one-note bass. When the full line comes it is known. See track-structure."
  ],
  "related": [
   "drops",
   "drone",
   "atmosphere-from-a-recording",
-  "vocal-glitch",
   "transitions",
-  "impacts",
   "tension-and-release",
-  "generative-patches",
   "drum-rolls-and-fills",
   "pre-drop",
-  "tuning-recordings",
-  "live-set-from-stems",
   "chords-and-voicing",
   "track-structure",
-  "energy-map",
-  "build-ups",
-  "tape-colour"
+  "build-ups"
  ],
  "terms": [
   "breakdown",

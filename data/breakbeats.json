@@ -13,7 +13,7 @@
   "Change little: double a kick, repeat the second beat, copy three steps to another place.",
   "Make four phrases of one or two bars and order them, instead of one long random pattern.",
   "Add one macro that shortens a loop inside the slice for stutters.",
-  "Lower hits that jump out one by one, then a limiter for density.",
+  "Lower hits that jump out one by one, then a limiter for density. 3 to 6 dB.",
   "High-pass at 80 to 150 Hz if another kick or a bass runs along."
  ],
  "settings": [
@@ -154,15 +154,15 @@
   },
   {
    "name": "Beat from single hits",
-   "change": "No recorded break. Tempo about 126 BPM. Choose the drums first and go back and forth until they move alone. Two copies of one kick sample: a dry short one for all kicks and one with a printed reverb tail only on the FIRST beat of each bar. Balance them, since reverb lowers the direct hit. Shorten that tail so that it is over before the snare. On each snare lies a copy of the kick with a low-pass at 100 to 150 Hz: a punch from the same family. Low cut on the drum group without the kick. Swing on the sixteenths, 54 to 60 %, the same for hats and arpeggio. The Hz and swing are our estimate."
+   "change": "No recorded break. Tempo about 126 BPM. Choose the drums first and go back and forth until they move alone. Two copies of one kick sample: a dry short one for all kicks and one with a printed reverb tail only on the FIRST beat of each bar. Balance them, since reverb lowers the direct hit. Shorten that tail so that it is over before the snare. On each snare lies a copy of the kick with a low-pass at 100 to 150 Hz: a punch from the same family. Low cut on the drum group without the kick. Swing on the sixteenths, 54 to 60 %, the same for hats and arpeggio. Estimate: the Hz and swing."
   },
   {
    "name": "Dirty sine for it",
-   "change": "A sine with a few voices, moved by FM, much glide, heavy distortion, some highs off, and beside it a clean sub straight to the output, since a driven sine loses its lowest tone. It answers a plainer retro bass. FM depth 10 to 40 %, glide 80 to 200 ms, by our estimate. See fm-bass."
+   "change": "A sine with a few voices, moved by FM, much glide, heavy distortion, some highs off, and beside it a clean sub straight to the output, since a driven sine loses its lowest tone. It answers a plainer retro bass. FM depth 10 to 40 %, glide 80 to 200 ms (estimate). See fm-bass."
   },
   {
    "name": "Own speed for the snares",
-   "change": "Slow the whole break down by 10 to 30 %, so that the kicks gain weight. A value per slice then raises the speed for the snares only: they keep their high, snappy pitch. One amp envelope over all slices. Kick and snare are tuned apart though they come from one file. For breakbeat and breakcore. The percent are our estimate."
+   "change": "Slow the whole break down by 10 to 30 %, so that the kicks gain weight. A value per slice then raises the speed for the snares only: they keep their high, snappy pitch. One amp envelope over all slices. Kick and snare are tuned apart though they come from one file. For breakbeat and breakcore. Estimate: the percent."
   },
   {
    "name": "Ratchets from held notes",
@@ -170,7 +170,7 @@
   },
   {
    "name": "Own metal pitch for each slice",
-   "change": "An echo behind the sampler, some feedback and mix. A value per slice moves its time within a small range of 1 to 15 ms, so each slice rings on another note. Works best with fast slices. A wide range of times sounds like dub echoes in place of metal. The ms are our estimate."
+   "change": "An echo behind the sampler, some feedback and mix. A value per slice moves its time within a small range of 1 to 15 ms, so each slice rings on another note. Works best with fast slices. A wide range of times sounds like dub echoes in place of metal. Estimate: the ms."
   },
   {
    "name": "Random comb hits by send",
@@ -182,7 +182,7 @@
   },
   {
    "name": "Ghosts and hat glitches by step orders",
-   "change": "Copy the main snare to weak steps, 10 to 18 dB quieter by our estimate, each with another level, cut off after a half or a third of a step, a few with a fast repeat. Hats: random hits of many samples on ONE channel, so each cuts the last, all short, some with repeats of different speed. A repeat every half step reads as a stutter, every few ms as a tone. The levels decide: ghosts only work when they are just right."
+   "change": "Copy the main snare to weak steps, 10 to 18 dB quieter (estimate), each with another level, cut off after a half or a third of a step, a few with a fast repeat. Hats: random hits of many samples on ONE channel, so each cuts the last, all short, some with repeats of different speed. A repeat every half step reads as a stutter, every few ms as a tone. The levels decide: ghosts only work when they are just right."
   }
  ],
  "notes": [
@@ -207,11 +207,12 @@
   "fm-bass",
   "sliced-fills",
   "step-command-arp",
-  "beat-from-loops"
+  "beat-from-loops",
+  "granular-loops"
  ],
  "terms": [
   "break",
-  "amen",
+  "old break",
   "jungle",
   "slicing",
   "chopped break",

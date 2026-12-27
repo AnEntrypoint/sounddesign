@@ -11,9 +11,9 @@
   "High-pass at 100 to 180 Hz, so that kick and bass keep their place.",
   "Lift or lower one body band at 150 to 250 Hz and one snap band at 2 to 5 kHz. Not more.",
   "If the ring of a resonant skin stays, cut that single tone, or shorten the tail.",
-  "Compress only to change the shape: slow attack for more snap, fast attack and no make-up gain to hold a wild peak down.",
-  "Place it in a room by a send: short room for the groove, plate or spring for a feature hit.",
-  "For a dub hit: throw it into a tape-like echo with feedback just past the point where it holds itself, let it build into distortion, print it and cut the end where you want it."
+  "Compress only to change the shape. For snap: attack 10 to 30 ms, ratio 3 to 4, release 80 to 150 ms, 3 to 6 dB. To hold a wild peak: attack under 1 ms, 2 to 5 dB, no make-up gain (ratio and release are estimates).",
+  "Place it in a room by a send: short room for the groove, plate or spring for a feature hit. Room 0.3 to 0.8 s at -18 to -10 dB.",
+  "For a dub hit: throw it into a tape-like echo with feedback just past the point where it holds itself, let it build into distortion, print it and cut the end where you want it. Time dotted 1/8 or 1/4, feedback 100 to 105 %, limiter behind it."
  ],
  "settings": [
   {
@@ -22,13 +22,13 @@
    "range": "60 to 400 Hz",
    "below": "mud with the kick",
    "above": "no size",
-   "moves": "higher in dense mixes. The 250 Hz are taught, the full version is our estimate",
+   "moves": "higher in dense mixes. The value for a full snare is an estimate",
    "basis": "once"
   },
   {
    "name": "Shift for tuning",
    "sweet": "up to 40 Hz up or down",
-   "range": "up to 120 Hz",
+   "range": "up to 100 Hz either way",
    "below": "no harm at this end",
    "above": "hollow, metallic",
    "moves": "body pitch",
@@ -168,7 +168,7 @@
   },
   {
    "name": "Dirt under the drums",
-   "change": "Send drums to a bus: cut the lows, distort hard by 15 to 30 dB, then a rhythmic gate that cuts the dirty tails, back into the drum group. Main snare at full send, second snare less, closed hats a hint, open hat none. The front stays clean, and the send is the amount of dirt for each drum. The levels are our estimate."
+   "change": "Send drums to a bus: cut the lows, distort hard by 15 to 30 dB, then a rhythmic gate that cuts the dirty tails, back into the drum group. Main snare at full send, second snare less, closed hats a hint, open hat none. The front stays clean, and the send is the amount of dirt for each drum. Estimate: the levels."
   },
   {
    "name": "Pick-up from the same snare",
@@ -176,7 +176,7 @@
   },
   {
    "name": "Body on the kick, whole snare beside it",
-   "change": "Two versions of one noisy, slap-like sample. On the beats where the kick plays: no click, only noise and tail. A slow gate takes the first milliseconds away, all lows are cut, the front is trimmed and faded in, see compression-and-transients. The kick is the front of this snare. On the offbeats between the kicks: the untouched sample with its own click, one slightly left and one slightly right, or one to one side, 10 to 30 % by our estimate. Works for every sound that hits together with the kick."
+   "change": "Two versions of one noisy, slap-like sample. On the beats where the kick plays: no click, only noise and tail. A slow gate takes the first milliseconds away, all lows are cut, the front is trimmed and faded in, see compression-and-transients. The kick is the front of this snare. On the offbeats between the kicks: the untouched sample with its own click, one slightly left and one slightly right, or one to one side, 10 to 30 % (estimate). Works for every sound that hits together with the kick."
   },
   {
    "name": "Snare on a kick, safe for the limiter",

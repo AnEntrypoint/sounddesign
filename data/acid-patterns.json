@@ -1,0 +1,158 @@
+{
+ "slug": "acid-patterns",
+ "title": "Writing an acid line",
+ "section": "music",
+ "summary": "Notes, accents and slides of an acid line. They decide more than the filter: few pitches, uneven strengths, some tied notes and rests that move.",
+ "choose": "When a resonant patch is ready and the line still sounds like a machine demo. For the sound take acid-lead or acid-bass. For a flowing arpeggio goa-arp, for one-note lines whose tone changes random-per-note.",
+ "why": "What is heard as acid is less the wave than how the notes are joined. An accent is brighter, louder and shorter or longer than its neighbours, a tied note slides without a new attack, and both fall against the straight sixteenths of the drums.",
+ "steps": [
+  "One bar of 16 sixteenths, all gates ON, all on the root. Notes can be taken out later but not put back.",
+  "Accents first: 3 to 5 of 16, in groups of three with now and then two or four, so that they run across the bar. Strength 110 to 127, all others 60 to 90.",
+  "Pitches next: two to four different ones, for example root, flat second and flat seventh, or root, minor third and fifth. Change the notes on every third step or so.",
+  "Octaves: put 2 to 4 notes up by 12, one by 24.",
+  "Slides: tie 2 to 4 notes to the next one, overlap 10 to 30 ms. The tied note lasts two sixteenths when the slide takes more than 70 ms.",
+  "Only now take gates away while kick and bass play: 3 to 6 rests. The notes stay, the rhythm changes.",
+  "Copy it. In the copy move two accents and one octave: that is the answer.",
+  "Over the track shorten the loop to 6 or 12 steps for a drift, then go back to 16."
+ ],
+ "settings": [
+  {
+   "name": "Accents",
+   "sweet": "3 to 5 of 16",
+   "range": "1 to 8",
+   "below": "flat",
+   "above": "nothing stands out",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slides",
+   "sweet": "2 to 4 of 16",
+   "range": "0 to 8",
+   "below": "a sequence",
+   "above": "a siren",
+   "moves": "see glide-and-legato for the time",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rests",
+   "sweet": "3 to 6 of 16",
+   "range": "0 to 9",
+   "below": "no breath",
+   "above": "single hits",
+   "moves": "more over a rolling bass",
+   "basis": "estimate"
+  },
+  {
+   "name": "Different pitches without octaves",
+   "sweet": "2 to 4",
+   "range": "1 to 6",
+   "below": "the filter must carry all",
+   "above": "it becomes a melody",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Chance in a generated line",
+   "sweet": "30 % of the notes up 1 semitone, 30 % down 2, then 20 % up 12 and 10 % up 24",
+   "range": "10 to 60 % each",
+   "below": "only the root",
+   "above": "no home note",
+   "moves": "mute about half of the notes afterwards",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop length",
+   "sweet": "16 steps",
+   "range": "5 to 32",
+   "below": "rushes",
+   "above": "no longer learned",
+   "moves": "6 or 12 for a drift against the bar",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "On a dull plain saw the line still drives.",
+  "You can clap the accents after two rounds.",
+  "Every new slide is heard as one note that moves."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like a demo of a machine",
+   "cause": "even notes, no slides, no accents",
+   "fix": "Steps two and five"
+  },
+  {
+   "hear": "The slide is missing",
+   "cause": "the note has died before the next pitch",
+   "fix": "More sustain, a longer tied note, sustain and glide on one control"
+  },
+  {
+   "hear": "It turned into a tune",
+   "cause": "too many pitches and a free piano roll",
+   "fix": "Back to three pitches and octaves"
+  },
+  {
+   "hear": "The accent is only loud",
+   "cause": "strength moves the level alone",
+   "fix": "Send it to cutoff and resonance too, see acid-lead"
+  },
+  {
+   "hear": "Fights the bass",
+   "cause": "accents fall on the first bass note of each beat",
+   "fix": "Move them to the last sixteenth or onto the offbeat"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Goa acid with gates taken away",
+   "change": "The classic bass-line machine, 16 sixteenths all on at first. Mostly root, a few notes on every third step or so: in C minor for example G, two times D sharp, A sharp, G. Then random octaves, accents and slides. Only then switch single steps off while kick and bass play. The notes stay, the rhythm changes, and the line seems to evolve. Shorten the loop over the track, for example to six steps. Low cut at 150 to 250 Hz, a ping-pong echo with only one or two repeats. Plain settings are enough: accents and slides make the acid."
+  },
+  {
+   "name": "Accents before pitches",
+   "change": "Tap the accents of the bar on ONE note. Fill between them with softer notes an octave lower that lead into the accents. Only then change pitches, two or three of them. The line drives from the start, since its rhythm stood before its tune."
+  },
+  {
+   "name": "Pattern does the work",
+   "change": "A plain patch. Short notes on the root with some high ones. Take out some second notes, make the note before longer and bend its pitch inside the note to the next tone, on a curved path. High notes need not return to the root, the fifth is a good end. Lower all notes except the accents a little, with strength to level and cutoff. A small pan per note. Open the filter by hand over the loop."
+  },
+  {
+   "name": "Phrygian line in two passes",
+   "change": "A full clip of sixteenths on the root. Pass one: by chance some notes go up 1 semitone and some down 2, the rest stays: root, flat second, flat seventh. Pass two: by chance some go up 12, some up 24. Random strengths in place of accents. Mute about half of the notes by chance. Every new roll is a usable line. The semitone gives the tension, the octave the energy."
+  },
+  {
+   "name": "Fast octave switch",
+   "change": "A bass-line machine pattern whose octave control is moved very quickly while the notes play, up and back in steps of 1/16 to 1/32 (estimate): plinky, bubbling jumps. The old machines did not have it. The filter stays still while you do it."
+  },
+  {
+   "name": "Acid over a sub",
+   "change": "Write the sine sub first. Put the acid only on the accents of its off-kick notes and filter its lows out."
+  }
+ ],
+ "notes": [
+  "An accent of the old machine is on or off. It is louder and has another decay. Between them is nothing.",
+  "For generated patterns set the scale, the number of notes and the share of accents and slides first. Then make two related patterns and switch between them. Minor Phrygian suits.",
+  "Accents that change slowly: fire them from two rhythms, the clock and an evenly spread pattern. A random value changes how fast an accent builds up or fades, but renew it only on steps WITHOUT an accent. The line then shifts from bar to bar and does not jump.",
+  "A patch in which LFOs play the line has a second job: switch most of them off and write the tune as notes.",
+  "For a small link of two bars a plain version is enough: saw, resonant low-pass, distortion, reverb, echo. It then stays away until the next change."
+ ],
+ "related": [
+  "acid-lead",
+  "acid-bass",
+  "glide-and-legato",
+  "step-command-arp",
+  "melody-and-scale",
+  "probability-and-sequencers",
+  "goa-arp",
+  "velocity-and-ghost-notes"
+ ],
+ "terms": [
+  "303 pattern",
+  "acid sequence",
+  "accent and slide",
+  "acid riff",
+  "gate pattern",
+  "sixteenth line",
+  "acid programming"
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "slug": "random-melodies",
+ "title": "Melodies from chance, always in key",
+ "section": "music",
+ "summary": "A random or looping value, forced onto a few allowed notes and fired by a gate with a rhythm of its own. One held key writes endless lines, and the good ones are printed.",
+ "choose": "To find riffs you would not write, for side lines, ambient and acid. Not for the hook itself once it is found. Which notes sound at all stands in probability-and-sequencers, counters and rules in sequencer-logic.",
+ "why": "The ear holds on to the rhythm and to the home note. If both stay fixed the pitches between may be chance, and with only two to five allowed notes nearly every order sounds like a riff or a chord.",
+ "steps": [
+  "One oscillator, one voice, tuned to the root of the bass. Hold one long note.",
+  "Random value, stepped, a new one on each 1/16 or on each gate.",
+  "Scale snap BEHIND it. Allow root, minor third and fifth first, later the flat second or the seventh.",
+  "Set the range in front of the snap to one octave, later two. The depth on the pitch must equal the range of the stairs.",
+  "A gate row with a fixed rhythm opens the level: 7 to 10 of 16 steps, decay 80 to 200 ms (estimate).",
+  "Better than free chance: a loop of 8 or 16 steps that renews each step with a chance of 20 to 60 % while you search.",
+  "The line is good: set the chance to 0, or to 5 % so that it does not get dull.",
+  "Record the notes and not only the sound, 3 to 5 minutes. Keep the best two bars and correct single steps."
+ ],
+ "settings": [
+  {
+   "name": "Allowed notes",
+   "sweet": "2 to 5",
+   "range": "1 to 7",
+   "below": "only octaves, always safe",
+   "above": "wanders without a home",
+   "moves": "fewer for beds, more for leads",
+   "basis": "several"
+  },
+  {
+   "name": "Range before the snap",
+   "sweet": "1 to 2 octaves",
+   "range": "a fifth to 4 octaves",
+   "below": "a rhythm on one note",
+   "above": "jumps without a line",
+   "moves": "one control for a build: more range, same groove",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chance that a step is renewed",
+   "sweet": "20 to 60 % while searching, 0 to 5 % when found",
+   "range": "0 to 100 %",
+   "below": "a loop",
+   "above": "never repeats, no phrase",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop length",
+   "sweet": "8 or 16 steps",
+   "range": "3 to 32",
+   "below": "stutter",
+   "above": "nobody hears the repeat",
+   "moves": "odd lengths drift",
+   "basis": "several"
+  },
+  {
+   "name": "Weight of root and flat second",
+   "sweet": "80 to 100 %, all others 5 to 20 %",
+   "range": "any",
+   "below": "no centre",
+   "above": "two-note trill",
+   "moves": "for acid and Phrygian lines",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Stop it anywhere and the note fits the bass.",
+  "The rhythm can be tapped after two rounds although the notes change.",
+  "The printed line survives on a plain piano sound."
+ ],
+ "faults": [
+  {
+   "hear": "Wrong notes",
+   "cause": "the snap stands in front of the modulation",
+   "fix": "Always snap last, then glide"
+  },
+  {
+   "hear": "Notes are missing or out of the scale",
+   "cause": "depth and range of the stairs differ",
+   "fix": "Same number of semitones for both"
+  },
+  {
+   "hear": "Wanders",
+   "cause": "all notes equally likely",
+   "fix": "Fewer notes, or weights"
+  },
+  {
+   "hear": "The best phrase is gone",
+   "cause": "no memory and no recording",
+   "fix": "Record notes from the start, use a loop that can be locked"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two sets of three notes",
+   "change": "Allow only two or three picked notes, then after some bars another two or three. In a scale snap the sets C, G, G sharp and D, D sharp, G are two chords. A random value, a slow LFO or loose knobs in front may be moved at any time: only the figure changes and never the harmony. Easier than choosing a full scale."
+  },
+  {
+   "name": "Tune that turns into another",
+   "change": "Draw three loose pitch shapes, one at the start, one in the middle and one at the end of a table of LFO shapes, and let them crossfade. An LFO reads the shape forwards and backwards. Scale stairs come last and force each value into the key. One control moves through the table: every place between two tunes is a new and related tune."
+  },
+  {
+   "name": "Random with a fence",
+   "change": "A riff generator over 32 steps with a reduced Phrygian scale. Re-roll until a phrase appears, then freeze and edit."
+  },
+  {
+   "name": "Loop that can be locked",
+   "change": "A random generator with a memory: it repeats a loop of set length, 8 or 16 steps, and renews each step with a set chance. Raise the chance to search, 20 to 60 %, put it at 0 when the line is good. Plain sample and hold has no memory and can not do this. Add a little of it to the locked loop, or the line gets dull. Estimate: all numbers."
+  },
+  {
+   "name": "Weighted scale",
+   "change": "Give each note of the scale a chance of its own. Phrygian with the root and the flat second very likely, 80 to 100 %, the others at 5 to 20 % (estimate): an acid line with a centre and a style. All notes equally likely only wander. Listen to it on a plain sine first, then on the acid patch."
+  },
+  {
+   "name": "One held note, free melody",
+   "change": "A random source into a staircase whose steps are the notes of a Phrygian scale, or better only of a few chosen ones, over 48 semitones. The depth of the pitch modulation must equal the range of the stairs, here 48. A rhythm gate with a fixed pattern behind it. A triangle LFO in place of the random gives an arpeggio up and down."
+  },
+  {
+   "name": "Random line through a soft gate",
+   "change": "Two generators. One writes the pitch: stepped, in time, with a memory so that it partly repeats, behind a note mask that at first lets only octaves through, then a few more notes. The other writes on and off. Send that on and off not to a level but to a soft gate in which level and cutoff close TOGETHER: it sounds struck and not switched, and its fall time, 60 to 400 ms (estimate), is the main tone control. A third random value, held, on the brightness of the gate. A tape-type echo whose time moves. When the tune is good and the rhythm not, renew only the second generator."
+  },
+  {
+   "name": "Full row, then dice",
+   "change": "Fill the bar with sixteenths on one pitch. Then random strengths, random mutes, random notes of the scale, random jumps of one or two octaves, one dice after the other. Roll until a phrase works, then edit by hand. For kick and bass the same row gives one step for the kick and three for the bass."
+  },
+  {
+   "name": "Table steps",
+   "change": "A pitch table through a scale quantiser and a tone table with another length, both moved one step per note."
+  },
+  {
+   "name": "Order as played",
+   "change": "An arpeggiator set to the order in which the keys were pressed: the order of your fingers is the melody. Set to random, one held chord writes endless lines in key."
+  }
+ ],
+ "notes": [
+  "How melodic is one number: with little pitch depth in front of the scale stairs a line uses few notes and stays rhythm, with more depth it reaches more and higher notes over the same groove. A good single control for a build.",
+  "Choose the scale after the melody. If the snap is a block of its own a line in the wrong mode is repaired by loading other stairs, and its movement stays.",
+  "A chance or LFO melody with only two to four notes open sounds like a riff or a chord and is hardly ever wrong.",
+  "Fixed gate with free melody already has a hook: the gate repeats, the notes do not, and the ear holds on to the rhythm.",
+  "Allow only the ROOT in the scale snap and any random pitch lands on an octave of the played note. Add the minor third and the fifth, and one held note writes a line that stays in the chord and moves with the key. Always snap behind the modulation and not in front of it.",
+  "Three controls describe a random melody: SPREAD, how far notes jump, 0 is one note; BIAS, more low or more high ones; STEPS, from gliding through free to snapped to ever fewer notes. Tune the oscillator to the root of the bass first, then open the spread slowly.",
+  "In place of a full scale allow only the few notes you like. The result is still chance and nearly always fits.",
+  "Random for a groove needs a wide range and big jumps. A source that repeats small patterns or stays in a narrow, high range kills the groove."
+ ],
+ "related": [
+  "probability-and-sequencers",
+  "melody-and-scale",
+  "sequencer-logic",
+  "random-per-note",
+  "acid-patterns",
+  "modulation-routing",
+  "generative-patches",
+  "forest-bubble-line",
+  "free-time-ambient"
+ ],
+ "terms": [
+  "random melody",
+  "generative melody",
+  "turing machine",
+  "scale quantiser",
+  "random notes in key",
+  "riff generator",
+  "sample and hold melody",
+  "arpeggiator random"
+ ]
+}

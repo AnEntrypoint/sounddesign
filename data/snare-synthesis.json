@@ -12,7 +12,7 @@
   "Wash: a reverb tail or white noise, high-passed at 300 to 800 Hz. Skip its pre-delay with the start offset and give it 5 to 15 ms attack, so that it has no snap of its own.",
   "Flavour: wire rattle, noise or a foley hit. Mostly in the attack, a little in the body, nothing in the tail.",
   "High-pass every layer except the sine.",
-  "Send all of it through one distortion. With the sine kept low, mainly the noise is driven.",
+  "Send all of it through one distortion. With the sine kept low, mainly the noise is driven. 3 to 9 dB.",
   "Check that only the wash still sounds after 120 ms, then set the length to the groove."
  ],
  "settings": [
@@ -103,7 +103,7 @@
    "range": "2 dB to silence, up to 80 ms",
    "below": "plain burst",
    "above": "flam",
-   "moves": "the dip is taught, its size is our estimate",
+   "moves": "Estimate: its size",
    "basis": "estimate"
   },
   {
@@ -181,7 +181,7 @@
   },
   {
    "name": "Tone that turns into noise, one FM voice",
-   "change": "A chain of five sines, each moving the phase of the next, only the last one heard. Up to three modulators it still sounds like a robot, with the fourth it is noise. Turn the start phases until the peaks are even. An envelope on the depth of the last modulation: 0 at the hit, full after 3 to 10 ms, so the hit starts as a pure tone. Pitch envelope 12 to 24 semitones, 10 to 20 ms. Level decay 80 to 200 ms. The depth envelope needs a longer release than the level, or the sine comes back at the end. High-pass with some resonance as an artificial ring. Distortion right behind the voice to even the peaks, mono, then a small damped reverb of 0.3 to 0.6 s. Tone and noise are one oscillator, so their phase and balance always fit, and it plays melodies. Times are our estimate."
+   "change": "A chain of five sines, each moving the phase of the next, only the last one heard. Up to three modulators it still sounds like a robot, with the fourth it is noise. Turn the start phases until the peaks are even. An envelope on the depth of the last modulation: 0 at the hit, full after 3 to 10 ms, so the hit starts as a pure tone. Pitch envelope 12 to 24 semitones, 10 to 20 ms. Level decay 80 to 200 ms. The depth envelope needs a longer release than the level, or the sine comes back at the end. High-pass with some resonance as an artificial ring. Distortion right behind the voice to even the peaks, mono, then a small damped reverb of 0.3 to 0.6 s. Tone and noise are one oscillator, so their phase and balance always fit, and it plays melodies. Estimate: times."
   },
   {
    "name": "The same with two oscillators",
@@ -189,15 +189,15 @@
   },
   {
    "name": "Kick under the snare",
-   "change": "A copy of the kick sample with a low-pass at 100 to 150 Hz on each snare, 3 to 8 dB down. Weight from the same family of sound, and it does not double the real kick, since its top is gone. Used in breaks and glitch hop. The numbers are our estimate."
+   "change": "A copy of the kick sample with a low-pass at 100 to 150 Hz on each snare, 3 to 8 dB down. Weight from the same family of sound, and it does not double the real kick, since its top is gone. Used in breaks and glitch hop. Estimate: all numbers."
   },
   {
    "name": "Three jobs, three snares",
-   "change": "One tight punchy hip-hop snare, one open, clacky one with room, and the low-passed kick copy. An optical type compressor over the drum group, slow and gentle, 2 to 4 dB by our estimate, makes them tight."
+   "change": "One tight punchy hip-hop snare, one open, clacky one with room, and the low-passed kick copy. An optical type compressor over the drum group, slow and gentle, 2 to 4 dB (estimate), makes them tight."
   },
   {
    "name": "Tiny snare",
-   "change": "A very small short snare, 30 to 80 ms by our estimate, or simply a hat on beats 2 and 4. A huge snare fills the space and makes a heavy straight kick clumsy. The small one leaves the kick its room and the beat grooves. Try it before you build a big stack."
+   "change": "A very small short snare, 30 to 80 ms (estimate), or simply a hat on beats 2 and 4. A huge snare fills the space and makes a heavy straight kick clumsy. The small one leaves the kick its room and the beat grooves. Try it before you build a big stack."
   },
   {
    "name": "Stack by jobs",

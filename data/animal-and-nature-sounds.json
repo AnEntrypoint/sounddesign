@@ -162,11 +162,11 @@
   },
   {
    "name": "Bird: slow sweep, then trill",
-   "change": "One sine. LFO 1, a sine that restarts on each note, moves the pitch by 5 to 12 semitones, about one turn in a half note: its first rise is the sweep up. LFO 2 draws the level: two pulses per turn, edges rounded over 10 to 30 ms, since a bird blows air. LFO 3 is a copy of LFO 2 with its first pulse removed, same length, one way only: it speeds LFO 1 up at the second pulse, to 12 to 25 turns a second. The slow sweep becomes a fast trill. If the trill sounds robotic raise the smoothing of LFO 1: it rounds the fast turns and hardly touches the slow one. Echo and reverb. The semitones, ms and trill speed are our estimate."
+   "change": "One sine. LFO 1, a sine that restarts on each note, moves the pitch by 5 to 12 semitones, about one turn in a half note: its first rise is the sweep up. LFO 2 draws the level: two pulses per turn, edges rounded over 10 to 30 ms, since a bird blows air. LFO 3 is a copy of LFO 2 with its first pulse removed, same length, one way only: it speeds LFO 1 up at the second pulse, to 12 to 25 turns a second. The slow sweep becomes a fast trill. If the trill sounds robotic raise the smoothing of LFO 1: it rounds the fast turns and hardly touches the slow one. Echo and reverb. Estimate: the semitones, ms and trill speed."
   },
   {
    "name": "Bird: random chirps",
-   "change": "A sine in a high octave, 1.5 to 5 kHz, soft attack of 5 to 20 ms and a little release, curved. An LFO on pitch, one way only, very small depth. Two random values with a clock at 1/8, one for the SPEED of that LFO and one for its DEPTH. They step together but are not related, so each chirp is new. A quarter clock was too slow. Large reverb, a detune effect and chorus make several birds of it. The register is our estimate."
+   "change": "A sine in a high octave, 1.5 to 5 kHz, soft attack of 5 to 20 ms and a little release, curved. An LFO on pitch, one way only, very small depth. Two random values with a clock at 1/8, one for the SPEED of that LFO and one for its DEPTH. They step together but are not related, so each chirp is new. A quarter clock was too slow. Large reverb, a detune effect and chorus make several birds of it. Estimate: the register."
   }
  ],
  "notes": [

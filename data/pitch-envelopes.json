@@ -113,7 +113,7 @@
    "range": "30 to 180 ms",
    "below": "a click",
    "above": "a laser",
-   "moves": "depth 7 to 24 semitones by our estimate, see pitch-kick-lead",
+   "moves": "depth 7 to 24 semitones (estimate), see pitch-kick-lead",
    "basis": "once"
   }
  ],
@@ -164,14 +164,6 @@
    "change": "Low register. Pitch falls 12 to 24 semitones, over quickly. The filter opens more slowly with its own attack. Reverb with about 100 ms pre-delay."
   },
   {
-   "name": "Off-key squiggle",
-   "change": "A freely drawn curve that runs above and below the note and does not stop on the octave. Beside shots that are in key it breaks the feeling of a loop."
-  },
-  {
-   "name": "Drop of water",
-   "change": "Sine whose pitch curves upward faster and faster, one way only, rounded at the end. A random value per note sets the speed, so each drop has another size. Distortion, then reverb."
-  },
-  {
    "name": "Octave sequence in one LFO",
    "change": "Range 24 semitones, only three places: bottom, middle, top. Slopes between the steps give the slide. One held note plays the whole phrase and stays in key."
   },
@@ -201,7 +193,7 @@
   },
   {
    "name": "Run of chord notes at both ends",
-   "change": "An envelope on the pitch over 12 to 24 semitones, snapped to the notes of a minor chord. The attack is then a run up through the chord, the release a run down. The release of the level must be long enough to hear it. The slope sets how the run speeds up. A slew behind the snap makes slides, a held value steps. Any player gets flourishes that fit. The range is our estimate."
+   "change": "An envelope on the pitch over 12 to 24 semitones, snapped to the notes of a minor chord. The attack is then a run up through the chord, the release a run down. The release of the level must be long enough to hear it. The slope sets how the run speeds up. A slew behind the snap makes slides, a held value steps. Any player gets flourishes that fit. Estimate: the range."
   }
  ],
  "notes": [

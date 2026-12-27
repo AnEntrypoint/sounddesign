@@ -1,0 +1,156 @@
+{
+ "slug": "lfos-on-lfos",
+ "title": "LFOs that move each other",
+ "section": "synthesis",
+ "summary": "A second LFO on the speed, depth, phase or shape of the first. A held note gets phrases, rushes and drags and never quite repeats, without any random source.",
+ "choose": "For long held notes, ambient, glitch textures and leads that should live by themselves. For a groove one LFO on all targets is clearer, it reads as a single gesture. If the ear shall learn the pattern take lfo-as-sequencer.",
+ "why": "One regular movement is learned in two rounds. When its speed or depth is moved by another one of unequal length the sum takes many rounds to come back. All parts are still smooth and locked, so it sounds played and not random.",
+ "steps": [
+  "LFO one on the target: a sine or falling ramp, 2 to 6 Hz, or 1/8 in time.",
+  "LFO two on the SPEED of LFO one: 0.1 to 0.3 Hz, depth up to half of the speed.",
+  "In time with the song let it change only in whole ratios: half, two, three, four times.",
+  "Switch off the phase lock of LFO one, or each change of speed clicks.",
+  "LFO three on the DEPTH of LFO one, one turn in 2 to 4 bars.",
+  "Give level, FM and filter their own copy when the note is held for bars. Use the same one for all when it shall groove.",
+  "One control on the depth of LFO two. At 0 the movement is regular.",
+  "Record 3 minutes, keep the best bars."
+ ],
+ "settings": [
+  {
+   "name": "Speed of the second LFO",
+   "sweet": "0.1 to 0.3 Hz",
+   "range": "0.01 to 2 Hz",
+   "below": "seems constant",
+   "above": "jitter",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Depth on the speed",
+   "sweet": "30 to 50 %",
+   "range": "5 to 100 %",
+   "below": "machine-like again",
+   "above": "stops or buzzes at the ends",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speed ratios in time",
+   "sweet": "1/2, 1, 2, 3, 4",
+   "range": "1/4 to 8 times",
+   "below": "slow motion",
+   "above": "a buzz",
+   "moves": "triplet and dotted values for finer steps",
+   "basis": "several"
+  },
+  {
+   "name": "Depth of an LFO on its own phase",
+   "sweet": "10 to 40 %",
+   "range": "0 to 100 %",
+   "below": "plain vibrato",
+   "above": "noise",
+   "moves": "print it, it does not follow the keys",
+   "basis": "estimate"
+  },
+  {
+   "name": "LFOs in one patch",
+   "sweet": "2 to 3",
+   "range": "1 to 6",
+   "below": "learned at once",
+   "above": "nobody can steer it",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can hum the gesture but not predict it.",
+  "One control brings it to rest.",
+  "In time with the song it always lands on the grid again."
+ ],
+ "faults": [
+  {
+   "hear": "Clicks at a change of speed",
+   "cause": "a phase lock throws the LFO back to its place in the bar",
+   "fix": "Lock off for this use"
+  },
+  {
+   "hear": "Two controlling LFOs drift apart",
+   "cause": "other length or restart rule",
+   "fix": "Copy one, do not draw it twice"
+  },
+  {
+   "hear": "Gravel",
+   "cause": "second LFO too fast or too deep",
+   "fix": "Under 0.3 Hz, depth 30 %"
+  },
+  {
+   "hear": "Nobody can tell what moves what",
+   "cause": "shapes judged by ear alone",
+   "fix": "Look at the list of connections, mute them one by one"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Wobble that never repeats",
+   "change": "LFO 2 moves the rate of LFO 1, and LFO 1 starts at a random point on each note. Set LFO 1 to 2 to 6 Hz and LFO 2 to 0.1 to 0.3 Hz with half the depth."
+  },
+  {
+   "name": "Siren",
+   "change": "LFO 1 free in Hz on pitch, both ways. LFO 2, a drawn curve, on the speed of LFO 1. Let both touch a tone parameter as well."
+  },
+  {
+   "name": "Chance from three plain LFOs",
+   "change": "A square LFO on a quarter grid moves the targets, a second LFO its depth, and a third, one turn in about four bars, the speed of the second. It sounds random and stays on the grid. See random-per-note."
+  },
+  {
+   "name": "Curves as frames",
+   "change": "Draw 3 to 10 curves, steps, odd bends, a sine, and let a second, slow source morph from one to the next. Each curve keeps its rhythm, the whole never repeats exactly."
+  },
+  {
+   "name": "Shape as the thing that changes",
+   "change": "A simple wave whose pitch is moved by an LFO. Do not touch its speed or depth: change its SHAPE live. Saw up is a riser, saw down a laser, sine a siren, triangle a wobble. Speed on a second control. Jumps between shapes sound like edits, morphs are smooth. Best on pitch and on a band-pass or low-pass. One sound then holds its own call and answer. As FM: a second, silent oscillator without key tracking as the LFO. If it does not go low enough transpose the patch by -48 semitones and the heard oscillator by +48."
+  },
+  {
+   "name": "Four shapes, one selector",
+   "change": "Four LFOs with one common speed. The depth of each goes through a step curve on ONE control, which is 1 only in its quarter: 0 to 25 %, 25 to 50 % and so on. All four add up to one sum, and that sum goes to filter, pitch and the rest. Smoothing low."
+  },
+  {
+   "name": "Plucks that speed up and slow down",
+   "change": "Square wave, its pulse width moved by an LFO. A falling ramp LFO closes the cutoff, so each round is a pluck. A second LFO moves the SPEED of this ramp: the plucks bunch up and spread out. At the end of each round a pulse restarts the pulse width LFO, so all plucks begin with the same tone, moves a note row on by one and lets the scale snap take the new note. Simple version: a sine LFO into a threshold, each crossing fires an envelope."
+  },
+  {
+   "name": "LFO that moves its own phase",
+   "change": "A sine or saw whose pitch is moved by an LFO, and the output of this LFO goes back into its own phase. Move its speed as well. A gritty digital texture like FM, but not in tune with the note. Print it and play the print as a sample, then it follows the keys."
+  },
+  {
+   "name": "A synth as control source",
+   "change": "An oscillator that puts out a constant level, its volume moved by an LFO or a random source. A second synth reads this signal as modulation. Any curve of one tool can then drive any other. All effects off, since an EQ removes a constant level. Mute the way to the speakers first: a constant level can damage them. The same signal on a scope shows what a modulator really does."
+  }
+ ],
+ "notes": [
+  "One control on both phase and rate of an LFO gives a different movement at each position. It is good for recording variations by hand.",
+  "A late and uneven movement: let the depth arrive after a delay, 2.6 s was one value, and modulate the smoothing of the LFO too. Legato decides whether an overlapped note starts it again.",
+  "On a selector for movements keep the first quarter of the way still, so that the filter also has a calm position.",
+  "One LFO for all targets or one for each? One reads as a single gesture and suits a groove. On a long held patch the ear has it after two rounds: there give level, FM and filter a shape and a speed of their own, and let one of them alter another.",
+  "Reuse a movement in place of a new one: slowed, bent, turned over, folded at zero, held in steps or slewed. Related movements sound like one gesture.",
+  "Keep an untouched copy of a wandering LFO as a second, calm output. The less the second LFO moves it, the steadier it is. On the position of a wavetable lead it is half random and never hectic."
+ ],
+ "related": [
+  "lfo-shapes",
+  "lfo-as-sequencer",
+  "modulation-routing",
+  "random-per-note",
+  "generative-patches",
+  "macros-and-playable-range",
+  "evolving-pad"
+ ],
+ "terms": [
+  "cross modulation",
+  "lfo rate modulation",
+  "chaos",
+  "evolving modulation",
+  "nested lfo",
+  "meta modulation",
+  "organic movement"
+ ]
+}

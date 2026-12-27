@@ -9,8 +9,8 @@
   "Prepare the source: remove noise, low-cut the rumble, cut out silence, normalise, find its pitch and set the root key.",
   "For chords use a source that holds only root, octaves and an occasional fifth, then no chord clashes.",
   "Freeze the play position: the head stands still and only a hand or a modulator moves it.",
-  "Set the length: 80 to 300 ms for a wash, 10 to 40 ms for a stutter or a texture.",
-  "Set 4 to 8 overlapping pieces for a pad, 1 or 2 for a stutter.",
+  "Set the length: 100 to 400 ms for a wash, 10 to 60 ms for a stutter or a texture.",
+  "Set 5 to 10 overlapping pieces for a pad, 1 or 2 for a stutter.",
   "Add small random values for position, pan, level and pitch. Let some pieces play backwards.",
   "Give each voice its own smooth random on position, so chord notes read different places.",
   "Shape it with amp attack and release, then add a long reverb or a dotted delay."
@@ -18,8 +18,8 @@
  "settings": [
   {
    "name": "Piece length, pad",
-   "sweet": "80 to 300 ms",
-   "range": "40 ms to 1 s",
+   "sweet": "100 to 400 ms",
+   "range": "40 ms to 1.5 s",
    "below": "rough, pitch gets unclear",
    "above": "the source is recognised as a loop",
    "moves": "longer for low sources",
@@ -27,8 +27,8 @@
   },
   {
    "name": "Piece length, texture or stutter",
-   "sweet": "10 to 40 ms",
-   "range": "3 to 80 ms",
+   "sweet": "10 to 60 ms",
+   "range": "3 to 120 ms",
    "below": "a buzz with its own pitch",
    "above": "a slow echo",
    "moves": "shorter for percussive layers",
@@ -36,8 +36,8 @@
   },
   {
    "name": "Overlap",
-   "sweet": "4 to 8 at once for a pad, 1 to 2 for a stutter",
-   "range": "1 to 64",
+   "sweet": "5 to 10 at once for a pad, 1 to 2 for a stutter",
+   "range": "1 to 60",
    "below": "gaps, tremolo",
    "above": "blurred, costly",
    "moves": "shorter pieces need more",
@@ -81,7 +81,7 @@
   },
   {
    "name": "Window",
-   "sweet": "smooth for pads; fast start and long decay for plucks",
+   "sweet": "bell shape for pads, 1 ms rise and long fall for plucks",
    "range": "any",
    "below": "clicks (square)",
    "above": "tremolo (too peaked)",
@@ -91,7 +91,7 @@
   {
    "name": "Rhythmic use: length and density",
    "sweet": "both in time with the tempo",
-   "range": "1/8 to 1/32 (est.)",
+   "range": "1/8 to 1/32",
    "below": "slow pulses",
    "above": "fuses to a tone",
    "moves": "leave one layer free of the tempo",
@@ -109,7 +109,7 @@
   {
    "name": "Low cut of a tuned drum source",
    "sweet": "about 300 Hz steep, 400 Hz gentle",
-   "range": "below its lowest note (est.)",
+   "range": "below its lowest note",
    "below": "boom adds up over the overlap",
    "above": "the root is lost",
    "moves": "the note of the instrument",
@@ -171,10 +171,6 @@
    "change": "Render all synths of the track, stretch one copy, smear one through a cloud reverb, and load the results in three players. Position near the middle, random pan and level, long pieces."
   },
   {
-   "name": "Random chop player",
-   "change": "Random position per note over a tuned loop, pieces at 1/8. Any simple rhythm becomes a new riff in each pass. Record minutes, keep seconds."
-  },
-  {
    "name": "Pieces as hammers",
    "change": "Send textured pieces into a tuned comb or resonator bank. Each piece strikes a note: half pad, half percussion. A strummed chord lets the notes enter one by one."
   },
@@ -188,7 +184,7 @@
   },
   {
    "name": "Pitch corrected cloud",
-   "change": "Some players find the root for each moment of a melody. Grains from anywhere are then shifted to the played chord: a melody as source, a chord without wrong notes as result. Low-pass at 2 to 5 kHz takes the bell strike away, reverb behind. Unpitched noise gives the analysis nothing to hold on to. The Hz are our estimate."
+   "change": "Some players find the root for each moment of a melody. Grains from anywhere are then shifted to the played chord: a melody as source, a chord without wrong notes as result. Low-pass at 2 to 5 kHz takes the bell strike away, reverb behind. Unpitched noise gives the analysis nothing to hold on to. Estimate: the Hz."
   },
   {
    "name": "Slices as rooms",
@@ -199,40 +195,12 @@
    "change": "For live scenery. Layer one a real recording such as rain or leaves, layer two a pitched, restless one. Size and repeat rate of the grains on one two-way control. The read point still, or moved by a sine or a smoothed random. Each new grain jumps to another octave and another note of a minor or harmonic minor scale: any recording becomes an arpeggio in key. A second two-way control closes the filter while the reverb grows, so the sound walks away. Bring either layer in under a synth part by hand."
   },
   {
-   "name": "Held note, new melody",
-   "change": "The source is itself a sequence or a riff in key. Hold one note, random position: other steps of it are played, and a new melody comes out by itself. Shimmer suits deep sources with many harmonics, see shimmer-reverb."
-  },
-  {
-   "name": "Loop mangler",
-   "change": "Any source, grain rate locked to 1/16. A drawn stepped LFO on the position is the order of the slices: draw another shape and you have another loop. Good sources are a long take of a wobbling FM line or a row of quite different hits. One held root note plays the whole layer. More LFOs on size, pitch and pan."
-  },
-  {
    "name": "Cutting window",
    "change": "A noisy file of chopped voice. Window with a hard start and falling end, all random spread OFF: each grain repeats the same, and you get a clear, cutting buzz with rhythm. The same file with a soft window and spread on place and pan is a wide pad. Echo and a very long reverb for both. A hard window together with spread is messy."
   },
   {
    "name": "From single plucks to a cloud on one control",
-   "change": "One piano sample. Pitch of the grains locked to octaves of the note over several octaves, order random, up or down as in an arpeggiator. ONE control raises length and number of grains together: at the bottom one grain at a time, percussive, at the top many long ones, a pad, and no hole in between. Position at random per grain, a little random level, much random pan, 25 to 50 % of the grains backwards. A little shimmer, echo and reverb. Later change only the source: a melodic phrase, a loop, or a glittering high sample for a sparkling bed. In a loop the octave grains run at double and half speed, so melody and cross rhythm come by themselves. 30 to 400 ms and 1 to 12 grains for the two ends are our estimate."
-  },
-  {
-   "name": "One-shot loop that never repeats",
-   "change": "Print a loop with one hit on every eighth, 32 hits, all sounds in one key. One grain at a time, grain rate 1/8, the distance of the hits. Grain window with its peak at the very front. Read position from a ramp as long as the loop, 16 beats, through 32 stairs, the last just under 100 %, so each grain begins exactly on a hit. Draw another 32-step shape and the hits have another order. A second curve of the same length gates the level, for example gaps 1, 2, 1, 2. Random pan and now and then a backward hit. For the chance version two random values at 1/8: one through a hard step to the level, whose edge sets the odds, one through the stairs to the position. One control fades from drawn to random, one halves every time value and shortens the grain with it."
-  },
-  {
-   "name": "Bouncing grains",
-   "change": "Tie the repeat rate to the grain length, so shorter grains repeat faster. An envelope or LFO on the length then speeds up and slows down like a dropped ball. In the last few ms the repeats turn into a tone. For rhythm lock the rate to the tempo in place of this, then length no longer changes the speed."
-  },
-  {
-   "name": "Beat in octave steps",
-   "change": "A drum loop in grains. A random curve that only acts by chance in each round moves the grain pitch, snapped to OCTAVES: the mangled beat then feels like half and double speed and stays rhythmic. Print a long stretch and keep the best half bars for a drop."
-  },
-  {
-   "name": "Loop length as the thing you play",
-   "change": "Record a few moments of the patch in low quality. Turn the loop length by hand: from a phrase to retriggers to a buzz of grains. A second control mixes live sound and loop. Echo or a grain effect behind it."
-  },
-  {
-   "name": "One note, stutter and climb",
-   "change": "A sung or spoken take, one long held note, many read points, forwards or backwards. A slow sine moves pitch, place and length of the grains, random values on place and length make the stutter; the slower the sine, the slower the wander. A separate LFO on the pitch, its shape turned into a rising ramp and its rate raised by hand, climbs again and again: a build out of a voice. Length 20 to 80 ms, ramp 1/4 to 2 bars, by our estimate."
+   "change": "One piano sample. Pitch of the grains locked to octaves of the note over several octaves, order random, up or down as in an arpeggiator. ONE control raises length and number of grains together: at the bottom one grain at a time, percussive, at the top many long ones, a pad, and no hole in between. Position at random per grain, a little random level, much random pan, 25 to 50 % of the grains backwards. A little shimmer, echo and reverb. Later change only the source: a melodic phrase, a loop, or a glittering high sample for a sparkling bed. In a loop the octave grains run at double and half speed, so melody and cross rhythm come by themselves. Estimate: 30 to 400 ms and 1 to 12 grains for the two ends."
   }
  ],
  "notes": [
@@ -247,14 +215,12 @@
   "No material for a background? Print parts of the track and play them in grains. They fit in key and colour at once.",
   "To find ambiences hold one key, walk slowly through the position and record. A long file with change inside is worth more than a short clean one.",
   "Another cure for noisy files without one key: let an analysis find the moments that have a clear pitch, cut out only those and put each on its own key. It works for speech, chops and loops. Atonal material gives nothing, so take another file. After moving a region check it against a reference tone.",
-  "Length of a loop in beats: count the kicks a straight four would have in it. 16 kicks are 16 beats or 4 bars, and that is the length of the modulator. If hits are skipped the file is longer than you thought, so trim it to exact bars.",
   "Free random pitch is rarely musical. Lock it to octaves and you can play melodies in any key, or to a chord when you hold one note.",
-  "Once length, wander and movement work, lock them and go through the library: every file is a new instrument.",
-  "Size against spacing: grains longer than their distance are smooth and like a reverb, shorter ones are separate clicks and stutters.",
   "As an insert effect behind a synth you hear the grains while you design. Load a print into a granular player only if you want to play it with keys.",
-  "Grain pitch by material: only the root for speech, fifths or a scale for musical parts, octaves for beats."
+  "Grains in time with the beat: granular-loops."
  ],
  "related": [
+  "granular-loops",
   "granular-cloud-pad",
   "granular-pitched-microsound",
   "vocal-glitch",

@@ -3,14 +3,14 @@
  "title": "Impacts",
  "section": "fx",
  "summary": "One large event on the first beat of a part: a low thump, a wide crash, a chord in a hall, a gong. It says that something has begun.",
- "choose": "Choose an impact at section starts and in breaks. One in 16 bars is usually enough, and in a running groove the crash alone is better than a boom, because the low end is taken. For small accents take zaps.",
+ "choose": "Choose an impact at section starts and in breaks. One in 16 bars is the most, and far fewer is better for a long form, see the notes. In a running groove a crash alone is better than a boom, because the low end is taken. For small accents take zaps.",
  "why": "Size is judged from three things: how low it goes, how long it rings and how much later the room answers. So an impact needs a clear front, a low body and a long, filtered tail. If all three are loud it is only loud, since each hides the other.",
  "steps": [
   "Take one source for each job: front (0 to 30 ms), body (30 to 400 ms), tail (up to several seconds).",
   "Body: any kick, or a sine falling from 120 to 40 Hz in 200 ms, tuned to the root or fifth.",
   "Front: a click, a metal hit or a cut drum, high-passed at 1 kHz, 6 to 10 dB under the body.",
   "Tail: send the body to three reverbs side by side, small, medium and large, for example 0.6, 2 and 8 s.",
-  "Behind the reverbs cut what has built up: a wide dip at 150 to 400 Hz, highs down from 4 kHz.",
+  "Behind the reverbs cut what has built up: a wide dip of 3 to 6 dB at 150 to 400 Hz, lows under 120 to 200 Hz out, highs down from 4 kHz (dB are an estimate).",
   "Print the sum as one file. Cut its start so that nothing stands before the hit.",
   "Take kick and bass out for its first beat, or duck the tail from them.",
   "Fade the tail so that it is gone before the next change."
@@ -22,7 +22,7 @@
    "range": "30 to 90 Hz",
    "below": "not heard, only eats level",
    "above": "a drum and not an event",
-   "moves": "root of the bass, or the fifth. Tuning to the root is taught, the Hz are our estimate",
+   "moves": "root of the bass, or the fifth. Estimate: the Hz",
    "basis": "estimate"
   },
   {
@@ -129,7 +129,7 @@
  "variants": [
   {
    "name": "Kick in a hall",
-   "change": "One hit of your own kick with a long reverb, kept as the hit of the break. It fits, because it is from the track. Cut the tail of the printed kick short, low-pass it at 200 to 800 Hz IN FRONT of the reverb with no drive, so that the click never excites the room. Then an impulse response of a church, hall or large open space, 70 to 100 % wet, 3 to 8 s. You hear the room as the hit. Hz, mix and time are our estimate."
+   "change": "One hit of your own kick with a long reverb, kept as the hit of the break. It fits, because it is from the track. Cut the tail of the printed kick short, low-pass it at 200 to 800 Hz IN FRONT of the reverb with no drive, so that the click never excites the room. Then an impulse response of a church, hall or large open space, 70 to 100 % wet, 3 to 8 s. You hear the room as the hit. Estimate: Hz, mix and time."
   },
   {
    "name": "Chord in a hall",
@@ -161,7 +161,7 @@
   },
   {
    "name": "Tuned impact from a synth",
-   "change": "One kick layer: a sine with a pitch bend of 12 to 36 semitones in 50 to 150 ms, decay 200 to 600 ms, ending on the root of the bass. A resonant filter or distortion for tone, few highs from the start, a click only if wanted. The same large impulse reverb. Tone, click and pitch are all yours. The numbers are our estimate."
+   "change": "One kick layer: a sine with a pitch bend of 12 to 36 semitones in 50 to 150 ms, decay 200 to 600 ms, ending on the root of the bass. A resonant filter or distortion for tone, few highs from the start, a click only if wanted. The same large impulse reverb. Tone, click and pitch are all yours. Estimate: all numbers."
   },
   {
    "name": "Crash from a snare",
@@ -169,7 +169,7 @@
   },
   {
    "name": "Clap in a hall",
-   "change": "A clap is full of noise and so has the whole range. A very large reverb printed into it, 4 to 8 s by our estimate, low cut at 150 Hz: a splash for the start of a section."
+   "change": "A clap is full of noise and so has the whole range. A very large reverb printed into it, 4 to 8 s (estimate), low cut at 150 Hz: a splash for the start of a section."
   }
  ],
  "notes": [
@@ -179,7 +179,8 @@
   "What is cut in front of a reverb never excites it. A cut behind it only dulls the whole.",
   "An impulse response can be stretched or shortened without changing the tone as much as a size control does, and any audio file can serve as one. Use the sample rate and channel format your reverb expects.",
   "A break that starts too suddenly after bare kick and bass needs a hit with a tail on its first beat. Use the same one in the intro and again later, and the track has a sign of its own.",
-  "For a rhythm of large cinematic drums in place of one hit see the stacked trailer drum in physical-drums."
+  "For a rhythm of large cinematic drums in place of one hit see the stacked trailer drum in physical-drums.",
+  "Each crash says \"bar one\". At every section start it makes people count and hear the loop. Four or five in a whole track, even 100 bars apart, and they stop counting and the track feels wider. Use one only where something large changes, else a softer sign: a snare or kick with a long reverb. A drop without a crash can hit harder. Do not stack a crash on a kick with a large room."
  ],
  "related": [
   "transitions",
@@ -199,6 +200,8 @@
   "gong",
   "thump",
   "section marker",
-  "cinematic hit"
+  "cinematic hit",
+  "one marker",
+  "crash cymbal"
  ]
 }

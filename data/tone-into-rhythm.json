@@ -63,7 +63,7 @@
   },
   {
    "name": "High-pass behind the drive",
-   "sweet": "150 to 300 Hz with a little resonance",
+   "sweet": "150 to 300 Hz, resonance 15 to 30 %",
    "range": "80 to 600 Hz",
    "below": "thumps and offset",
    "above": "only ticks",

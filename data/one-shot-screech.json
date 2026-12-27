@@ -149,10 +149,6 @@
    "change": "High-pass with a band-pass peak in one filter, both moved: more like a throat."
   },
   {
-   "name": "Hand-swept scream",
-   "change": "Hold notes and turn the cutoff by hand. Record long, cut the best half bars. See distorted-resonant-lead."
-  },
-  {
    "name": "Off-key",
    "change": "A pitch curve that runs above and below the note and lands on no octave, one soft clip, lows cut in front of it. See filter-squelch."
   },
@@ -170,7 +166,7 @@
   },
   {
    "name": "Three sines, no effects",
-   "change": "A chain of three sines, each moving the phase of the next. The third is what adds the noisy, sparkling tones round the ring: two sines give only a plain ring. If there are only two operators give the modulator a slightly richer wave than a sine. Depth on a one-shot curve that falls in 100 to 400 ms, one step per octave for the ratios to begin with. The numbers are our estimate."
+   "change": "A chain of three sines, each moving the phase of the next. The third is what adds the noisy, sparkling tones round the ring: two sines give only a plain ring. If there are only two operators give the modulator a slightly richer wave than a sine. Depth on a one-shot curve that falls in 100 to 400 ms, one step per octave for the ratios to begin with. Estimate: all numbers."
   }
  ],
  "notes": [

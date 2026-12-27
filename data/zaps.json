@@ -179,20 +179,12 @@
    "change": "A multi-model oscillator: random picks kick, noise, FM or pluck on every sixteenth, another random the pitch, an LFO with changing speed the tone. Record minutes and cut the best. Also good for fills."
   },
   {
-   "name": "Gated wet chirps",
-   "change": "Saw, two moving filters, level cut in sixteenths with rounded ramps, then several all-pass smearers, light distortion, reverb. Redraw the filter curves for rising, falling, slow and quick versions."
-  },
-  {
-   "name": "Womp",
-   "change": "Low register, two octaves of pitch sweep only at the start, a slower filter of its own, and a reverb that waits about 100 ms, the length of the attack."
-  },
-  {
    "name": "Alien noises played by hand",
-   "change": "One saw, sub oscillator at zero, one long held note. Resonant low-pass, its envelope off. An LFO on the cutoff, first a sine, then sample and hold. Behind it a dark analog-type echo, then reverb. Put six to eight values on controls and play them together: cutoff, resonance, modulation depth, LFO rate, echo feedback, echo TIME. Turning the time bends the pitch of the repeats. Random filter steps feed the echo, and the echo is then bent: that is the sound. Free rate gives chatter, a clock at 1/8 gives a rhythm. Try both in one take while kick and bass run. Record long and keep the best moments, mistakes too. Start: cutoff 300 Hz to 3 kHz, resonance 60 to 85 %, feedback 50 to 90 %, times 30 to 400 ms, all by our estimate."
+   "change": "One saw, sub oscillator at zero, one long held note. Resonant low-pass, its envelope off. An LFO on the cutoff, first a sine, then sample and hold. Behind it a dark analog-type echo, then reverb. Put six to eight values on controls and play them together: cutoff, resonance, modulation depth, LFO rate, echo feedback, echo TIME. Turning the time bends the pitch of the repeats. Random filter steps feed the echo, and the echo is then bent: that is the sound. Free rate gives chatter, a clock at 1/8 gives a rhythm. Try both in one take while kick and bass run. Record long and keep the best moments, mistakes too. Start: cutoff 300 Hz to 3 kHz, resonance 60 to 85 %, feedback 50 to 90 %, times 30 to 400 ms, all (estimate)."
   },
   {
    "name": "Filter alone, no oscillator",
-   "change": "All oscillators off, resonance up until the filter rings by itself, an envelope on the cutoff: 24 to 60 semitones down in 60 to 200 ms. A very clean zap with no beating and no rest of a saw under it. With a saw running below you hear its body and wobble as well. The same with the cutoff low is a kick, see kick-synthesis. The numbers are our estimate."
+   "change": "All oscillators off, resonance up until the filter rings by itself, an envelope on the cutoff: 24 to 60 semitones down in 60 to 200 ms. A very clean zap with no beating and no rest of a saw under it. With a saw running below you hear its body and wobble as well. The same with the cutoff low is a kick, see kick-synthesis. Estimate: all numbers."
   },
   {
    "name": "Robot chatter",
@@ -208,11 +200,19 @@
   },
   {
    "name": "Random grain",
-   "change": "A noise or sample player with its pitch at the bottom of the range, a random value per note only upward from there. A band-pass whose cutoff takes another, unrelated random. Decay 40 to 150 ms by our estimate. A row of notes gives a row of grains, none alike."
+   "change": "A noise or sample player with its pitch at the bottom of the range, a random value per note only upward from there. A band-pass whose cutoff takes another, unrelated random. Decay 40 to 150 ms (estimate). A row of notes gives a row of grains, none alike."
   },
   {
    "name": "Laser that follows another sound",
-   "change": "Any rhythmic audio, a synth, speech or a drum loop, into a resonant filter whose cutoff is pushed by the loudness of that same input. Resonance 60 to 85 %, travel 2 to 4 octaves, attack 1 to 20 ms, release 60 to 150 ms by our estimate. Mix it with the dry sound: a laser-like layer lies over the original and has its rhythm."
+   "change": "Any rhythmic audio, a synth, speech or a drum loop, into a resonant filter whose cutoff is pushed by the loudness of that same input. Resonance 60 to 85 %, travel 2 to 4 octaves, attack 1 to 20 ms, release 60 to 150 ms (estimate). Mix it with the dry sound: a laser-like layer lies over the original and has its rhythm."
+  },
+  {
+   "name": "Row of tuned one-shots from one patch",
+   "change": "Play a row of single FM-type hits on notes of the key, one every half note, each with a changed setting. Print, bring the peak near 0 dB, cut every half note, one hit per key of a sampler, each with its own filter, pan and level. First make the sounds, on another day place them. Single hits work better than sequences here."
+  },
+  {
+   "name": "Falling wobble squelch",
+   "change": "One saw on the root of the track. A sine LFO on the pitch in free Hz, 8 to 40 Hz: below about 20 Hz it is a wobble, above it a tone like FM. Depth 5 to 24 semitones. A one-shot ramp pulls the pitch down by up to 60 semitones in 300 to 800 ms, but only after 30 to 80 ms on the clear note: without that start it is only noise. The same ramp slows the wobble to 2 to 5 Hz, so that pitch and wobble sink together. A resonant low-pass, 50 to 75 %, takes the same LFO on its cutoff. Then a short modulated delay as a comb tuned to the note, and another reverb for each hit. Wobble speed and filter on two controls give a family of hits. Estimate: the other numbers."
   }
  ],
  "notes": [
@@ -232,7 +232,7 @@
   "delay-throws",
   "psytrance-grid",
   "frequency-shift-lead",
-  "live-performance"
+  "bendy-bass"
  ],
  "terms": [
   "laser",
@@ -248,6 +248,8 @@
   "womp",
   "pitch dive",
   "alien noise",
-  "echo time bend"
+  "echo time bend",
+  "squelch one-shot",
+  "laser squelch"
  ]
 }

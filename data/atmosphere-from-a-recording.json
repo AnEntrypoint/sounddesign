@@ -23,7 +23,7 @@
    "below": "rhythm of the source is heard",
    "above": "a single grey tone",
    "basis": "estimate",
-   "moves": "less for noisy sources. 2 times is taught as enough for a bare synth loop"
+   "moves": "less for noisy sources. 2 times is enough for a bare synth loop"
   },
   {
    "name": "Reverb time for a one-hit bed",
@@ -156,11 +156,11 @@
   },
   {
    "name": "Frozen moment of the own synths",
-   "change": "Send the whole synth group of the track into a granular or spectral texture effect, feedback up, its reverb up. Press freeze: it holds and repeats the piece it has just caught. Now move its controls for some minutes and record. The best part mostly comes late, so drop the first minutes. Behind it: a low cut that is high on the middle and lower on the sides, for example 400 and 200 Hz, an extra dip in the mids on both, and ducking in quarters below full depth, 3 to 8 dB. Lay it over the track, cut it every 8 bars and mute blocks as a test. Fade it out slowly after a drop, bring it back while the energy builds. The Hz and dB are our estimate."
+   "change": "Send the whole synth group of the track into a granular or spectral texture effect, feedback up, its reverb up. Press freeze: it holds and repeats the piece it has just caught. Now move its controls for some minutes and record. The best part mostly comes late, so drop the first minutes. Behind it: a low cut that is high on the middle and lower on the sides, for example 400 and 200 Hz, an extra dip in the mids on both, and ducking in quarters below full depth, 3 to 8 dB. Lay it over the track, cut it every 8 bars and mute blocks as a test. Fade it out slowly after a drop, bring it back while the energy builds. Estimate: the Hz and dB."
   },
   {
    "name": "Melody out of a held loop",
-   "change": "A guitar loop or a steady pad runs through a buffer that is cut into steps. Some steps are swapped, some reversed. Over it a drawn pitch curve in semitones: a flat step is a note of the scale, a ramp is a slide. Steps of 1/8 to 1/4 over one or two bars, by our estimate. Filter, reverb and slow movement behind the cutter bind it. The held sound sings a new tune."
+   "change": "A guitar loop or a steady pad runs through a buffer that is cut into steps. Some steps are swapped, some reversed. Over it a drawn pitch curve in semitones: a flat step is a note of the scale, a ramp is a slide. Steps of 1/8 to 1/4 over one or two bars (estimate). Filter, reverb and slow movement behind the cutter bind it. The held sound sings a new tune."
   },
   {
    "name": "Metal three octaves down",
@@ -214,7 +214,7 @@
  "terms": [
   "field recording",
   "foley",
-  "paulstretch",
+  "spectral stretch",
   "soundscape",
   "ambience",
   "found sound",

@@ -159,7 +159,7 @@
   },
   {
    "name": "Noise through a note and a wave shape",
-   "change": "No oscillator, only noise. First a comb or resonator with 100 % key tracking and a ring of 100 to 400 ms: it gives the pitch. Behind it a filter whose curve is the row of overtone levels of a recorded instrument, read from a table and also following the keys: it gives the wave shape. Slow attack of 30 to 100 ms for a pan pipe, 0 ms for a marimba, a brassy frame for a horn. Moving the frame changes the player, another table the instrument. Lower the fundamental in the curve and only the breathy overtones stay. The ms are our estimate."
+   "change": "No oscillator, only noise. First a comb or resonator with 100 % key tracking and a ring of 100 to 400 ms: it gives the pitch. Behind it a filter whose curve is the row of overtone levels of a recorded instrument, read from a table and also following the keys: it gives the wave shape. Slow attack of 30 to 100 ms for a pan pipe, 0 ms for a marimba, a brassy frame for a horn. Moving the frame changes the player, another table the instrument. Lower the fundamental in the curve and only the breathy overtones stay. Estimate: the ms."
   },
   {
    "name": "Stabs and swells on the wheel",

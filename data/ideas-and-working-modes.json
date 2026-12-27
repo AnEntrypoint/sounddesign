@@ -13,7 +13,7 @@
   "Or begin from a shape: play with any source and effects, and ask afterwards whether it is a kick, a snare or a lead.",
   "Make a copy before each variation. The first version is often the best one.",
   "Test a line in a loop of 2 to 4 bars against the track and not alone.",
-  "When notes stand try several sounds on them. The same notes change a lot.",
+  "When notes stand try several sounds on them, and several rhythms on each sound. A line that is weak on a held lead can be right on a pluck, and a rich lead may want only a simple rhythm.",
   "Stop, and judge on another day."
  ],
  "settings": [
@@ -119,10 +119,6 @@
    "change": "Solve a standard job with the allowed instruments: run up the piano, or reverse one long note."
   },
   {
-   "name": "Notes first or rhythm first",
-   "change": "Notes first, then rhythm: melodic lines. Rhythm first on one note, then pitches: driving, acid-like lines. Stuck in one, try the other."
-  },
-  {
    "name": "Your own sketch as a bought loop",
    "change": "Write a small theme with acoustic sounds, group it, duck the group and drop drums and bass under it. Unlike a loop from a shop its notes can still change. Leave drums out of the layers, so that you can transpose."
   },
@@ -148,11 +144,12 @@
   "Learning any instrument helps, keys and drums most: you decide faster and know more kinds of solutions.",
   "Compare whole chord rows with each other and not only single chords.",
   "The lack of a picture can help: a processor with a bare face makes you decide by ear.",
-  "For music on commission read the brief two or three times and ask before you start, see trailer-score.",
   "Keep the phone out of the studio. A tool that runs on it brings its distractions along. A separate device with real buttons does not.",
   "Join each technique you learn with an idea of your own at once, or use it in another place. Then the result is yours and you keep what you learned.",
   "What makes one idea stay in mind: hooks.",
-  "Try an unfamiliar tool or starting point regularly. Some of these ways become habits you keep."
+  "Try an unfamiliar tool or starting point regularly. Some of these ways become habits you keep.",
+  "Unusual sounds laid over a ready-made kit vanish in the drop, and the track could be anybody's. Make bass, plucks and atmosphere OUT of them and it has a face. Decide which you want: power from a template or character from the source.",
+  "One limit gives a signature. An instrument with a single strong structure is recognised at once, a synth that can do everything makes that harder. The old acid and goa sound rests on two simple mono synths that nearly everybody had."
  ],
  "related": [
   "finishing",

@@ -1,0 +1,165 @@
+{
+ "slug": "granular-loops",
+ "title": "Rhythms from grains",
+ "section": "fx",
+ "summary": "A loop or a row of hits read in pieces that are locked to the tempo. The order, speed and pitch of the pieces change while the beat stands.",
+ "choose": "For mangled beats, new riffs out of old takes, builds out of a voice and fills that stay in time. For pads and still clouds take granular-cloud-pad, for slices on keys sliced-fills, for effects on a finished channel sequenced-effects.",
+ "why": "If each grain begins on a hit and the grains come as fast as the hits, a granular player is a sequencer whose notes are places in a file. The position says WHICH hit, the rate says WHEN, and the pitch of a grain is free of both.",
+ "steps": [
+  "Print a loop with one hit on every eighth or sixteenth, 2 or 4 bars, all sounds in one key. Trim it to exact bars.",
+  "Grain rate locked to the distance of the hits, 1/8 or 1/16. ONE grain at a time.",
+  "Window with its peak at the very front, 1 ms rise, long fall. Length equal to the distance of the hits.",
+  "Read position from a ramp as long as the loop, through as many stairs as there are hits, the last just under 100 %. It now plays the loop unchanged.",
+  "Draw another stepped shape for the position: the hits have another order.",
+  "A second pattern of the same length closes the level on 30 to 50 % of the steps (estimate).",
+  "Pitch of the grains only in octaves, by chance on 10 to 20 % of the steps. Random pan 20 to 40 %, some grains backwards.",
+  "Print 3 minutes, keep the best half bars, put echo and reverb on the print."
+ ],
+ "settings": [
+  {
+   "name": "Grain rate",
+   "sweet": "1/8 or 1/16, the distance of the hits",
+   "range": "1/32 to 1/4",
+   "below": "hits are cut in half",
+   "above": "doubles",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Grains at once",
+   "sweet": "1",
+   "range": "1 to 2",
+   "below": "gaps",
+   "above": "flams",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Rise of the window",
+   "sweet": "1 ms",
+   "range": "0.5 to 5 ms",
+   "below": "clicks",
+   "above": "soft fronts",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stairs on the position",
+   "sweet": "one for each hit, 16 or 32",
+   "range": "8 to 64",
+   "below": "long pieces",
+   "above": "grains start between hits",
+   "moves": "last stair just under 100 %",
+   "basis": "once"
+  },
+  {
+   "name": "Random pitch",
+   "sweet": "octaves only",
+   "range": "octaves and fifths",
+   "below": "no harm at this end",
+   "above": "toys",
+   "moves": "only the root for speech, a scale for musical parts",
+   "basis": "several"
+  },
+  {
+   "name": "Share of closed steps",
+   "sweet": "30 to 50 %",
+   "range": "0 to 80 %",
+   "below": "a carpet",
+   "above": "single hits",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Without any change on the position it sounds like the loop itself.",
+  "Each new drawing is a new pattern on the same beat.",
+  "Kick and bass beside it lose nothing."
+ ],
+ "faults": [
+  {
+   "hear": "Fronts are missing",
+   "cause": "grains begin between the hits",
+   "fix": "Stairs equal to the number of hits, loop trimmed to exact bars"
+  },
+  {
+   "hear": "The pattern drifts",
+   "cause": "the length of the modulator is not that of the loop",
+   "fix": "Count the kicks a straight four would have in it: 16 kicks are 4 bars"
+  },
+  {
+   "hear": "Out of key",
+   "cause": "free random pitch",
+   "fix": "Octaves only"
+  },
+  {
+   "hear": "Flams",
+   "cause": "two grains overlap",
+   "fix": "One grain, or shorter length"
+  },
+  {
+   "hear": "Buzz in the last part of a fall",
+   "cause": "repeats faster than about 20 a second",
+   "fix": "Stop there, or use it as the way into a tone"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One-shot loop that never repeats",
+   "change": "Print a loop with one hit on every eighth, 32 hits, all sounds in one key. One grain at a time, grain rate 1/8, the distance of the hits. Grain window with its peak at the very front. Read position from a ramp as long as the loop, 16 beats, through 32 stairs, the last just under 100 %, so each grain begins exactly on a hit. Draw another 32-step shape and the hits have another order. A second curve of the same length gates the level, for example gaps 1, 2, 1, 2. Random pan and now and then a backward hit. For the chance version two random values at 1/8: one through a hard step to the level, whose edge sets the odds, one through the stairs to the position. One control fades from drawn to random, one halves every time value and shortens the grain with it."
+  },
+  {
+   "name": "Loop mangler",
+   "change": "Any source, grain rate locked to 1/16. A drawn stepped LFO on the position is the order of the slices: draw another shape and you have another loop. Good sources are a long take of a wobbling FM line or a row of quite different hits. One held root note plays the whole layer. More LFOs on size, pitch and pan."
+  },
+  {
+   "name": "Random chop player",
+   "change": "Random position per note over a tuned loop, pieces at 1/8. Any simple rhythm becomes a new riff in each pass. Record minutes, keep seconds."
+  },
+  {
+   "name": "Beat in octave steps",
+   "change": "A drum loop in grains. A random curve that only acts by chance in each round moves the grain pitch, snapped to OCTAVES: the mangled beat then feels like half and double speed and stays rhythmic. Print a long stretch and keep the best half bars for a drop."
+  },
+  {
+   "name": "Bouncing grains",
+   "change": "Tie the repeat rate to the grain length, so shorter grains repeat faster. An envelope or LFO on the length then speeds up and slows down like a dropped ball. In the last few ms the repeats turn into a tone. For rhythm lock the rate to the tempo in place of this, then length no longer changes the speed."
+  },
+  {
+   "name": "Loop length as the thing you play",
+   "change": "Record a few moments of the patch in low quality. Turn the loop length by hand: from a phrase to retriggers to a buzz of grains. A second control mixes live sound and loop. Echo or a grain effect behind it."
+  },
+  {
+   "name": "One note, stutter and climb",
+   "change": "A sung or spoken take, one long held note, many read points, forwards or backwards. A slow sine moves pitch, place and length of the grains, random values on place and length make the stutter; the slower the sine, the slower the wander. A separate LFO on the pitch, its shape turned into a rising ramp and its rate raised by hand, climbs again and again: a build out of a voice. Length 20 to 80 ms, ramp 1/4 to 2 bars (estimate)."
+  },
+  {
+   "name": "Held note, new melody",
+   "change": "The source is itself a sequence or a riff in key. Hold one note, random position: other steps of it are played, and a new melody comes out by itself. Shimmer suits deep sources with many harmonics, see shimmer-reverb."
+  }
+ ],
+ "notes": [
+  "Grain pitch by material: only the root for speech, fifths or a scale for musical parts, octaves for beats.",
+  "Size against spacing: grains longer than their distance are smooth and like a reverb, shorter ones are separate clicks and stutters.",
+  "Once length, wander and movement work, lock them and go through the library: every file is a new instrument."
+ ],
+ "related": [
+  "granular",
+  "sliced-fills",
+  "sequenced-effects",
+  "random-percussion",
+  "breakbeats",
+  "granular-pitched-microsound",
+  "vocal-glitch",
+  "modulation-routing"
+ ],
+ "terms": [
+  "granular beat",
+  "tempo synced grains",
+  "loop mangling",
+  "stutter",
+  "grain sequencer",
+  "granular sequencing",
+  "beat slicer",
+  "glitch loop"
+ ]
+}

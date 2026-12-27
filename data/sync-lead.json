@@ -8,7 +8,7 @@
  "steps": [
   "Set a master saw or square at the note. Its output may stay off.",
   "Set a slave saw, synced to the master, 7 to 12 semitones above it.",
-  "Send a one-shot envelope to the slave pitch: depth 12 to 24 semitones, attack 0 to 5 ms, decay 200 to 500 ms, sustain 20 to 40 %.",
+  "Send a one-shot envelope to the slave pitch: depth 12 to 24 semitones, attack 0 to 5 ms, decay 200 to 500 ms, sustain 20 to 40 %. Level: attack 0 to 3 ms, sustain 70 to 100 %, release 50 to 120 ms (estimate).",
   "Mix the plain master in at 20 to 40 % if the note is thin.",
   "Close a 12 dB low-pass at 5 to 8 kHz to round the corner. Follow the keys by about half.",
   "Let velocity set the depth of the sweep.",
@@ -154,21 +154,20 @@
   },
   {
    "name": "Gated lead with a firm bottom",
-   "change": "Three voices on the same note. One: a synced saw, sync just over half, one control on the amount that stops at about 75 % and is drawn through the phrase. Two: a plain sine at the note, which gives back the mids that sync takes away. Three: a square one octave down, straight to the output past filter and effects. The first two go through a high-pass used as an EQ, 150 to 300 Hz by our estimate, then a hard clip at about 60 % drive, then light compression. Behind it: a notch on the ringing tone, once near 1050 Hz but different in each patch, a filtered dotted echo at low mix, reverb, widener, an expander that opens the gaps again, light compression, ducking in quarters, and a last EQ with a low cut at about 200 Hz, a dip in the mids and a little less top. Notes: one rhythm with clear gaps, transposed as a whole, for example by a fifth. Wild on top, solid below."
+   "change": "Three voices on the same note. One: a synced saw, sync just over half, one control on the amount that stops at about 75 % and is drawn through the phrase. Two: a plain sine at the note, which gives back the mids that sync takes away. Three: a square one octave down, straight to the output past filter and effects. The first two go through a high-pass used as an EQ, 150 to 300 Hz (estimate), then a hard clip at about 60 % drive, then light compression. Behind it: a notch on the ringing tone, once near 1050 Hz but different in each patch, a filtered dotted echo at low mix, reverb, widener, an expander that opens the gaps again, light compression, ducking in quarters, and a last EQ with a low cut at about 200 Hz, a dip in the mids and a little less top. Notes: one rhythm with clear gaps, transposed as a whole, for example by a fifth. Wild on top, solid below."
   },
   {
    "name": "Washed background of the lead",
-   "change": "A copy with fewer notes and no sync movement, the same chain, but echo mix, echo feedback and reverb mix far up: 50 to 80 % by our estimate. It always fits, since it has the tone of the lead."
+   "change": "A copy with fewer notes and no sync movement, the same chain, but echo mix, echo feedback and reverb mix far up: 50 to 80 % (estimate). It always fits, since it has the tone of the lead."
   },
   {
    "name": "Gliding sync lead with a wandering band",
-   "change": "Saw with a sync shape at about half its travel. A second plain saw three octaves lower, mixed in 10 to 15 dB down, since sync thins the bottom. Low-pass and high-pass close together make the band: 1.5 kHz and 600 Hz. One smooth random of 0.2 to 1 Hz moves both by one to two octaves, a looping second envelope moves the high-pass a little more, so the width breathes. One voice, legato, glide 60 to 120 ms, only on tied notes. Saturation of 3 to 6 dB, reverb, ping-pong at dotted 1/8. The build is taught, the numbers are our estimate."
+   "change": "Saw with a sync shape at about half its travel. A second plain saw three octaves lower, mixed in 10 to 15 dB down, since sync thins the bottom. Low-pass and high-pass close together make the band: 1.5 kHz and 600 Hz. One smooth random of 0.2 to 1 Hz moves both by one to two octaves, a looping second envelope moves the high-pass a little more, so the width breathes. One voice, legato, glide 60 to 120 ms, only on tied notes. Saturation of 3 to 6 dB, reverb, ping-pong at dotted 1/8. Estimate: all numbers."
   }
  ],
  "notes": [
   "Fade the synced layer in over a build and leave the plain layers as they are. The part turns wild without a new note.",
-  "Look for the ring before the effects and cut it there, or echo and reverb multiply it. Use a second EQ behind the drive, because that fills the mids again.",
-  "The taught values are the sync amounts, the clip drive and the low cut. All other rows are our own judgement unless marked otherwise."
+  "Look for the ring before the effects and cut it there, or echo and reverb multiply it. Use a second EQ behind the drive, because that fills the mids again."
  ],
  "related": [
   "hard-sync",

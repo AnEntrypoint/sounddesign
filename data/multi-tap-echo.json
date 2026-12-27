@@ -151,11 +151,11 @@
   },
   {
    "name": "Cloud without grains",
-   "change": "Taps in ms, pushed together and bent to one side, so that each gap is shorter than the last, 40 down to 5 ms. Fade in and out over the row, no pitch, a trace of tape wobble. A melody turns into a haze. The ms are our estimate."
+   "change": "Taps in ms, pushed together and bent to one side, so that each gap is shorter than the last, 40 down to 5 ms. Fade in and out over the row, no pitch, a trace of tape wobble. A melody turns into a haze. Estimate: the ms."
   },
   {
    "name": "Tape loop with eight heads",
-   "change": "Eight heads spread evenly over a loop of 4 to 12 s that feeds back as a whole. Each head has its own place, pan, pitch and mute. A simple pattern with a soft attack, notes by chance, later a dry piano. Slow tiny wobble on all, or only on the middle heads. Each round adds another layer of wobble, so the repeats drift away from the source. Loop length is our estimate."
+   "change": "Eight heads spread evenly over a loop of 4 to 12 s that feeds back as a whole. Each head has its own place, pan, pitch and mute. A simple pattern with a soft attack, notes by chance, later a dry piano. Slow tiny wobble on all, or only on the middle heads. Each round adds another layer of wobble, so the repeats drift away from the source. Estimate: loop length."
   },
   {
    "name": "Rhythm by muted heads",
@@ -163,7 +163,7 @@
   },
   {
    "name": "Echoes through tuned pipes",
-   "change": "Send two or three of the eight taps through a pipe-like resonator, tuned by the pitch of the tap to root, fifth or octave. Ring short, 100 to 400 ms by our estimate. The echo changes between plain and pitched. Low-pass, then a long soft reverb."
+   "change": "Send two or three of the eight taps through a pipe-like resonator, tuned by the pitch of the tap to root, fifth or octave. Ring short, 100 to 400 ms (estimate). The echo changes between plain and pitched. Low-pass, then a long soft reverb."
   },
   {
    "name": "Texture that runs by itself",
@@ -175,7 +175,7 @@
   },
   {
    "name": "Pluck that grows into a room",
-   "change": "One pluck or lead hit. Each repeat of the echo is split into several taps: one tap is one pluck, three are three plucks in the same time. Many taps, 8 to 16, short delay time, level of the taps rising to the next repeat, so every echo swells. During the hit move diffusion from none to deep: the dry pluck ends as a large reverb hit. Low cut at 300 Hz and high cut at 6 kHz on the tail, taps on centre, right, left, a slow LFO of 0.1 to 0.3 Hz on their offset. Feedback very low for a rhythmic accent, high for the extreme. The numbers are our estimate."
+   "change": "One pluck or lead hit. Each repeat of the echo is split into several taps: one tap is one pluck, three are three plucks in the same time. Many taps, 8 to 16, short delay time, level of the taps rising to the next repeat, so every echo swells. During the hit move diffusion from none to deep: the dry pluck ends as a large reverb hit. Low cut at 300 Hz and high cut at 6 kHz on the tail, taps on centre, right, left, a slow LFO of 0.1 to 0.3 Hz on their offset. Feedback very low for a rhythmic accent, high for the extreme. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -192,7 +192,8 @@
   "generative-patches",
   "echo-melody-lead",
   "resonators-as-effects",
-  "spectral-delay"
+  "spectral-delay",
+  "echo-effects"
  ],
  "terms": [
   "tape loop",

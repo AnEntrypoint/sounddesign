@@ -10,7 +10,7 @@
   "Hold the level curve open and turn the start phase while you watch the first cycle. Look for a start at zero that goes straight into the first big movement.",
   "If the attack disappears, start 5 to 15 degrees earlier so that the envelope is open when the jump comes.",
   "For a dispersed wave: play one long note with filter movement and ducking switched off.",
-  "Send it through a chain of 5 to 7 all-pass stages centred between 400 and 500 Hz, key tracked, with a little drive.",
+  "Send it through a chain of 5 to 7 all-pass stages centred between 400 and 500 Hz, key tracked, with a little drive. Resonance of the stages about 18 %, drive 1 to 3 dB.",
   "Look at one cycle. You want fast ripples first, then one slow, sine-like wave, balanced above and below zero.",
   "Record the note, cut exactly one cycle from a steady part, normalise it, and load it as a single-cycle wave.",
   "Shift the start of this cycle until the first ripple begins at the note's start.",
@@ -20,7 +20,7 @@
   {
    "name": "Phase randomness",
    "sweet": "0 %",
-   "range": "0 to 3 % (estimate)",
+   "range": "0 to 3 %",
    "below": "no harm at this end",
    "above": "hits differ in level and punch",
    "moves": "",
@@ -29,7 +29,7 @@
   {
    "name": "Start phase",
    "sweet": "0 degrees of an upward ramp for click and pluck, about 180 degrees for a fuller body",
-   "range": "0 or 180, 15 degrees either way (estimate)",
+   "range": "0 or 180, up to 30 degrees early",
    "below": "no harm at this end",
    "above": "starting away from a zero crossing gives a hard click or loses the hit",
    "moves": "the wave. Turn it by ear and scope, then keep it fixed",
@@ -56,7 +56,7 @@
   {
    "name": "All-pass resonance",
    "sweet": "18 %",
-   "range": "5 to 40 % (estimate)",
+   "range": "5 to 40 %",
    "below": "gentle smear",
    "above": "rings as a tone",
    "moves": "",
@@ -64,7 +64,7 @@
   },
   {
    "name": "Drive into the all-pass",
-   "sweet": "a little, 1 to 3 dB",
+   "sweet": "1 to 3 dB",
    "range": "0 to 6 dB",
    "below": "no harm at this end",
    "above": "new harmonics, no longer a clean saw",
@@ -90,12 +90,12 @@
    "basis": "ours"
   },
   {
-   "name": "Delay on the bass channel to line it up with the kick",
-   "sweet": "a few samples, up to one half cycle, 10 ms",
-   "range": "0 to 25 ms, 35 at most",
+   "name": "Delay to line the bass up with the kick",
+   "sweet": "0.5 to 5 ms",
+   "range": "0 to 10 ms, 25 ms at the very most",
    "below": "no harm at this end",
    "above": "the bass is heard as late",
-   "moves": "the start of the note stays as it is, only its place moves",
+   "moves": "see time-alignment",
    "basis": "once"
   }
  ],
@@ -171,11 +171,11 @@
   },
   {
    "name": "Click from a kick sample",
-   "change": "The front of a kick, one-shot, restarted by each note, 5 to 20 ms, through the same filter as the saw and well below it. It belongs to the bass and does not lie on top. The ms are our estimate. See rolling-psytrance-bass."
+   "change": "The front of a kick, one-shot, restarted by each note, 5 to 20 ms, through the same filter as the saw and well below it. It belongs to the bass and does not lie on top. Estimate: the ms. See rolling-psytrance-bass."
   }
  ],
  "notes": [
-  "Two centres are taught, about 450 Hz and the note itself. The first gives a tight bite, the second a rounder chunk. Try both against the kick.",
+  "Two centres work, about 450 Hz and the note itself. The first gives a tight bite, the second a rounder chunk. Try both against the kick.",
   "With key tracking on, the smear follows the note while you render at several pitches. In the frozen wave it follows by itself.",
   "Wave warps such as bend or squeeze on the frozen wave move the balance between mids and highs. That is a free tone control.",
   "Print colour and saturation as part of the sound, before the wave is frozen, rather than as mix processing afterwards.",

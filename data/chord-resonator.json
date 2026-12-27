@@ -1,0 +1,173 @@
+{
+ "slug": "chord-resonator",
+ "title": "Chord out of noise, loops and grains",
+ "section": "space",
+ "summary": "A bank of tuned bands holds a chord, and anything with a rhythm rings it: noise bursts, a hand drum loop, grains, a very low saw. No oscillator plays the chord.",
+ "choose": "For pads with a pulse, dub techno chords, ambient beds and glitch textures that must be in key. To give one sound a tuned body take resonators-as-effects, for a playable string or bell modal-resonators, for a plain chord stab dub-chords.",
+ "why": "A narrow band-pass answers each hit with its own tone. Three to five of them on chord notes turn every impulse into that chord, so the source gives only rhythm and grain and can never be out of key.",
+ "steps": [
+  "Source: a dry hand drum loop, noise bursts of 5 to 30 ms, or grains at 8 to 16 a second. Many frequencies, short strokes.",
+  "Low cut the source at 100 to 250 Hz.",
+  "Bank: 3 to 5 bands or resonators on root, minor third, fifth and octave, root in octave 2 or 3. In a synth: one band-pass per voice, 100 % key tracking, resonance near its maximum, cutoff EXACTLY at the note, 261.6 Hz for middle C.",
+  "Ring of 0.5 to 2 s for a pad, 100 to 400 ms for a pattern. 24 to 36 dB per octave for a pure tone, 12 dB to keep some of the source.",
+  "60 to 100 % wet. Limiter of 3 to 6 dB, since single hits meet a band by chance.",
+  "Low-pass in the loop or behind it at 2 to 6 kHz, a wide dip of 3 dB at 300 to 600 Hz (estimate).",
+  "Movement: a slow filter or a changed source, never the tuning. Change the chord by the held notes.",
+  "Dotted eighth echo, then a large reverb. Print and cut."
+ ],
+ "settings": [
+  {
+   "name": "Notes in the bank",
+   "sweet": "3 to 5",
+   "range": "1 to 8",
+   "below": "one tone",
+   "above": "a cluster",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Register of the root",
+   "sweet": "octave 2 to 3, 65 to 250 Hz",
+   "range": "40 to 500 Hz",
+   "below": "boom",
+   "above": "glass",
+   "moves": "few octaves are dark, many are bright",
+   "basis": "several"
+  },
+  {
+   "name": "Ring",
+   "sweet": "0.5 to 2 s pad, 100 to 400 ms pattern",
+   "range": "40 ms to 8 s",
+   "below": "ticks",
+   "above": "hits blur into one",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rate of the strokes",
+   "sweet": "4 to 16 a second",
+   "range": "1 to 40 a second",
+   "below": "single bells",
+   "above": "a steady buzz",
+   "moves": "a saw as striker runs at 10 to 30 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wet share",
+   "sweet": "60 to 100 %",
+   "range": "30 to 100 %",
+   "below": "a drum loop with a tint",
+   "above": "no front",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Steepness of note bands",
+   "sweet": "24 to 36 dB per octave",
+   "range": "12 to 96 dB per octave",
+   "below": "source leaks through",
+   "above": "rings for ever, blurred hits, heavy load",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Another source gives another rhythm and the same chord.",
+  "A tuner on the tail reads the notes you set.",
+  "It still sounds like a chord when the source is a snare."
+ ],
+ "faults": [
+  {
+   "hear": "All chords are sour",
+   "cause": "cutoff not exactly at the key that is held",
+   "fix": "Set 261.6 Hz for middle C or 440 Hz for A, tracking 100 %"
+  },
+  {
+   "hear": "Only some notes ring",
+   "cause": "the source has nothing at that pitch",
+   "fix": "Noise under it, or a boost on that range in front"
+  },
+  {
+   "hear": "A blur",
+   "cause": "ring longer than the distance of the strokes",
+   "fix": "Shorter ring for patterns, attack restored behind it"
+  },
+  {
+   "hear": "Boxy",
+   "cause": "bands pile up in the mids",
+   "fix": "Wide dip there BEFORE the reverb"
+  },
+  {
+   "hear": "Tuning drifts when notes drive it",
+   "cause": "depth and range differ",
+   "fix": "120 semitones are 100 %, 60 are 50 %"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Chord out of noise",
+   "change": "White noise, plucked by a falling volume shape, through a moving resonant band-pass, then a resonator on a minor seventh chord. No pitched oscillator. Shimmer reverb, or a delay for dub techno."
+  },
+  {
+   "name": "Low saw through a chord",
+   "change": "One saw so low that single cycles are heard as a beat, 10 to 30 Hz. A bank of tuned filters on a minor triad, for example F, A flat, C with the root in octave 3. Few octaves are dark, many are bright. The bank has its own attack and release. An LFO on the PITCH of the saw is heard as change of rhythm and texture, since the bank makes the harmony. For ambient pads and colourful basses. Estimate: the Hz."
+  },
+  {
+   "name": "Glitter over the held chord",
+   "change": "The same bank, and an arpeggiator that steps through its notes on top of the held chord, tempo lock off for uneven sparkle. Multiband compression behind raises the small hits."
+  },
+  {
+   "name": "Bells from grains",
+   "change": "Any file in a looping granular player into the bank, then a lot of very long reverb. Hundreds of small strikes ring the chord."
+  },
+  {
+   "name": "Moved partials",
+   "change": "Shift the spacing of the bank: a strong stretch is like a formant shift, a small shift like unison, add slow drift. An LFO on both, its shape rounded from square to nearly sine. Low cut, high cut, a wide dip in the mids."
+  },
+  {
+   "name": "Lead dissolved into a rhythmic chord",
+   "change": "A melodic lead into a granular effect, fully wet. One LFO moves number and size of the grains, its depth turned down until no grain is so long that the rhythm blurs. Then a string-type resonator tuned to the key or its scale, damping sets the ring. Echo and reverb. The grains turn the tune into a rhythm, the resonator turns the rhythm into a chord."
+  },
+  {
+   "name": "Chord held on ringing band-passes",
+   "change": "No oscillator. A bongo loop or other hits go into EVERY voice of a polyphonic synth. In each voice one band-pass, resonance at maximum, key tracking 100 %. Set its cutoff to the exact pitch of the key you hold: 261.6 Hz for middle C, 440 Hz for A, or all chords are sour. 36 dB per octave rings nearly as a pure sine, 12 dB keeps more of the source. Pressure moves the resonance from a little lower to full. High-pass against lows. One comb and a shimmer BEHIND the sum. Transpose the chord until the source feeds it best."
+  },
+  {
+   "name": "Partials played as notes",
+   "change": "The same synth, but the notes are no chord: each is a partial of an imagined body, with a level, a place and a life of its own. Octaves and fifths sound musical, uneven distances like metal or glass. Source: a loop in grains locked to the tempo, its read point moved by steps, so accents change under the same notes. Some partials 100 % to one side, some 50 %, low ones in the middle: wide without chorus and safe in mono. A chance of about 70 % for each note on a repeated stack gives always the same object and never the same hit. Shimmer behind, and a short reverser of a quarter for a watery touch."
+  },
+  {
+   "name": "Chord from narrow note bands",
+   "change": "No resonator needed. For each note of the chord one EQ that first removes everything (a low shelf fully down, 48 dB per octave) and then lets very narrow bands through at the note and its octaves, for A at 55, 110, 220, 440 and 880 Hz, 96 dB per octave, highest Q. Three of these side by side are a triad, for example C, D sharp and G. A tabla or percussion loop then plays the chord in its own rhythm. The bands ring, so put two transient shapers in a row behind it: attack up, sustain and pump fully down. A level follower on the loop draws a new filter value on each hit. Reversed pieces on the mids and reverb on the highs are optional. A fourth note, here G sharp, comes in only now and then by a slow movement: the chord lives and does not change."
+  },
+  {
+   "name": "Wild pitch held in a chord",
+   "change": "One saw whose pitch is moved wildly, into the same fixed note bands. Whatever the pitch does, only partials that meet an open band are heard. Chaos that stays in key, for glitch leads and textures."
+  }
+ ],
+ "notes": [
+  "What strikes a resonator well: slow rows of pulses, grains, hits. Each impulse is a new stroke. A high steady tone gives little. High Q sings, low Q only colours.",
+  "Drive the notes of the bank from the chord part of the track, and noise or drums follow the harmony.",
+  "Narrow and steep means long ringing and blurred hits. Restore the attack behind it for drums, leave the ring for pads. Inputs with many frequencies work best, a pure tone between two bands nearly vanishes.",
+  "Build one tuned set of bands and make the other eleven notes with one common offset. A chord is then a choice of three blocks. Many steep bands cost much computing power, so print.",
+  "When a note signal drives the tuning, the root of the tracking must be the resonator's own note in some octave, and depth must equal range: 120 semitones are 100 %, 60 are 50 %, 30 are 25 %. Check with a tuner."
+ ],
+ "related": [
+  "resonators-as-effects",
+  "modal-resonators",
+  "comb-pad",
+  "dub-chords",
+  "band-pass-ringing",
+  "granular",
+  "spectral-filtering"
+ ],
+ "terms": [
+  "resonator chord",
+  "tuned noise",
+  "drum loop into chord",
+  "resonator bank",
+  "harmonic resonator",
+  "chord from percussion",
+  "pitched noise pad"
+ ]
+}

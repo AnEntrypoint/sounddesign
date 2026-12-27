@@ -212,7 +212,7 @@
   },
   {
    "name": "Lanes with their own clocks",
-   "change": "Several rows of modulation beside the notes, each with its own step rate, 1/16, 1/8, 1/4 and 1/2, and its own length. Some steps are written, some are chance. Rates alone meet again with the slowest row. Lengths of 5, 7 and 11 steps stretch it much further, by our estimate of the lengths."
+   "change": "Several rows of modulation beside the notes, each with its own step rate, 1/16, 1/8, 1/4 and 1/2, and its own length. Some steps are written, some are chance. Rates alone meet again with the slowest row. Lengths of 5, 7 and 11 steps stretch it much further (estimate) of the lengths."
   },
   {
    "name": "Loop that shrinks while it plays",
@@ -236,7 +236,6 @@
   }
  ],
  "notes": [
-  "Note length makes accents too. On constant sixteenths a moving decay lets hats breathe, enough for a techno loop from noise.",
   "Snare on 2 and 4 is the anchor that allows everything else to be crooked.",
   "One LFO copied with other phases is a slow, controlled kind of chance.",
   "Cut an eight-step sequencer to six steps for a rolling, triplet-like feel over a straight beat.",

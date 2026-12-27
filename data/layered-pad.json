@@ -1,0 +1,150 @@
+{
+ "slug": "layered-pad",
+ "title": "Pad from several layers",
+ "section": "space",
+ "summary": "Three to five plain sounds on the same notes, each with a band and a movement of its own. None is large alone, the sum is full.",
+ "choose": "When one patch, however wide, stays small: intros, breaks, film-like scenes. For a pad that must move under a full drop one voice is easier, see evolving-pad. For voices of one chord that differ staggered-voice-pad.",
+ "why": "The ear takes sounds that begin together, share the notes and stand in one room as one instrument. If each fills a band the others leave free, nothing covers anything and every band can move at its own speed.",
+ "steps": [
+  "Write the chord over 2 to 3 octaves. The same notes go to all layers.",
+  "Bottom: two saws 10 to 25 cents apart, low-pass at 200 to 400 Hz, mono below 120 Hz.",
+  "Top: something quite different, sines or a noisy, breathy sound, high-pass at 1 to 2 kHz, wandering in pan, one turn in 4 to 12 s.",
+  "Listen to the pair. Then add only what is missing between them: one or two layers, high-passed at 250 Hz, low-passed at 2 to 3 kHz.",
+  "All: attack 1 to 4 s, release 2 to 4 s, differing by up to a third, so that they do not swell as one block.",
+  "Levels: bottom 0 dB, middle -4 to -8 dB, top -10 to -16 dB (estimate).",
+  "One group: low cut at 100 to 150 Hz if a bass plays, one large reverb of 5 to 10 s at 30 to 50 %, one duck of 3 to 6 dB.",
+  "Mute each in turn. If you miss nothing, delete it."
+ ],
+ "settings": [
+  {
+   "name": "Layers",
+   "sweet": "3 to 4",
+   "range": "2 to 6",
+   "below": "one band is empty",
+   "above": "a grey wall",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Detune of the low pair",
+   "sweet": "10 to 25 cents",
+   "range": "5 to 40 cents",
+   "below": "still",
+   "above": "out of tune",
+   "moves": "less for low roots",
+   "basis": "estimate"
+  },
+  {
+   "name": "Border between low and mid layer",
+   "sweet": "250 to 400 Hz",
+   "range": "150 to 600 Hz",
+   "below": "thin",
+   "above": "mud",
+   "moves": "register of the chord",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the top layer",
+   "sweet": "-16 to -10 dB under the low one",
+   "range": "-24 to -6 dB",
+   "below": "dark",
+   "above": "hiss in front",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pan turn of the top",
+   "sweet": "one in 4 to 12 s",
+   "range": "2 to 40 s",
+   "below": "restless",
+   "above": "still",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack",
+   "sweet": "1 to 4 s",
+   "range": "0.2 to 8 s",
+   "below": "a stab",
+   "above": "late",
+   "moves": "pace of the chords",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Each layer alone is nearly boring.",
+  "Nobody can say how many sounds there are.",
+  "In mono the chord keeps its body."
+ ],
+ "faults": [
+  {
+   "hear": "Mud",
+   "cause": "two layers share 200 to 500 Hz",
+   "fix": "High-pass all but one at 250 to 400 Hz"
+  },
+  {
+   "hear": "Sounds like four presets",
+   "cause": "each has its own room and start",
+   "fix": "One shared reverb, attacks within a third of each other"
+  },
+  {
+   "hear": "Swells and sinks as a block",
+   "cause": "the same rates in every layer",
+   "fix": "Rates such as 0.05, 0.07 and 0.11 Hz"
+  },
+  {
+   "hear": "Lost its power with the low cut",
+   "cause": "too much of the bottom was removed",
+   "fix": "Leave more lows in and duck them on each kick"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Four layers by band",
+   "change": "Four different soft sounds on the same notes: one very deep and low, one high and noisy, two that only fill the middle. Start with the two extremes, listen to the pair, then add only what is missing between them. None is large alone, the sum is full. One channel and one set of effects make them one instrument."
+  },
+  {
+   "name": "Reese below, pure tones on top",
+   "change": "A big atmosphere built by band. Low: a detuned reese, two saws 10 to 25 cents apart, low-pass at 200 to 400 Hz. Mids: related reese layers, high-passed at 250 Hz. Top: something quite different, for example sine tones that wander in pan, one turn in 4 to 12 s. A moving filter only on the top layer. The slow beating below and the pure moving tones above are the contrast. Listen to the top alone with its filter open and judge its movement. Estimate: all numbers."
+  },
+  {
+   "name": "Beating sine stack",
+   "change": "Three to five units, each a sine with 3 to 7 voices of its own, on different octaves or harmonics, detune 2 to 8 cents and spread a little different in each. The same settings on all would swell together. A little audio-rate phase modulation from one unit into another. Three free LFOs of 0.03 to 0.15 Hz with tiny depth, crossed: LFO one on the detune of unit A and the spread of unit B, and so on. Units split over two lanes, each with a ping-pong echo and reverb at slightly other settings, both into one lane with a low cut and a shared reverb. One voice with glide, so that notes melt. No filter. If a low oscillator only serves to move the others, keep it and cut its lows in the EQ. Estimate: voices, cents and rates."
+  },
+  {
+   "name": "Stack of printed instruments",
+   "change": "A brass stab and two to four other instruments, each played on the same root and printed with its movement. One sampler for each. Smooth randoms, quick enough to tremble, move the start and the loop length of every layer, slower ones the level of groups, so that pairs of layers swing in and out. Attack and release 1 to 4 s (estimate). In a chord every note runs through the samples at another speed, which gives a grainy, moving orchestra."
+  },
+  {
+   "name": "One chord, three rooms",
+   "change": "Play one large chord through some pad sounds and print them. Give one print a long echo, one a large reverb, and reverse a third. They glue at once, since all hold the same notes, and each can enter in another place."
+  },
+  {
+   "name": "One voice slides over the chord",
+   "change": "Load the same pad twice and split the keys just above the chord, near F3. Below: the chord, several voices. Above: one voice, legato, long glide of 300 ms to 1 s, or an octave higher. The chord stands and one singing line of the same tone moves over it. Estimate: the glide time."
+  }
+ ],
+ "notes": [
+  "A pad that seems a little too dry gains air and grain from a granular layer an octave up, mixed low, in FRONT of its reverb.",
+  "Save each stage you like before you go on. The first good version is easily lost under the second."
+ ],
+ "related": [
+  "evolving-pad",
+  "lead-layering",
+  "staggered-voice-pad",
+  "reese-and-wobble",
+  "drone",
+  "choir-and-vocal-pad",
+  "register-choice"
+ ],
+ "terms": [
+  "pad stack",
+  "layered atmosphere",
+  "big pad",
+  "pad layers",
+  "cinematic pad",
+  "wall of pads",
+  "full pad",
+  "band split pad"
+ ]
+}

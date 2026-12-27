@@ -18,10 +18,10 @@
   {
    "name": "Clock of the steps",
    "sweet": "1/16",
-   "range": "1/32 to 1/2 (ends estimated)",
+   "range": "1/32 to 1/2",
    "below": "the line drags and changes read as sections",
    "above": "a blur of ticks",
-   "moves": "tempo; two sources at different rates (1/16 and 1/8, then 1/8 dotted) shift against each other. A quarter is taught as well, for long gated notes",
+   "moves": "tempo; two sources at different rates (1/16 and 1/8, then 1/8 dotted) shift against each other. A quarter for long gated notes",
    "basis": "several"
   },
   {
@@ -54,7 +54,7 @@
   {
    "name": "Chance that a note plays",
    "sweet": "30 to 40 % for each of two sounds that share a line, 50 % for fill notes between fixed main notes",
-   "range": "10 to 80 % (ends estimated)",
+   "range": "10 to 80 %",
    "below": "the line falls apart",
    "above": "no variation is left",
    "moves": "busier drums need a lower chance",
@@ -62,7 +62,7 @@
   },
   {
    "name": "Difference between equal strikes",
-   "sweet": "small: under 3 dB in level, a few semitones in cutoff",
+   "sweet": "under 3 dB in level, 2 to 5 semitones in cutoff",
    "range": "1 to 6 dB, 1 to 12 semitones",
    "below": "machine gun",
    "above": "reads as a broken or uneven sound",

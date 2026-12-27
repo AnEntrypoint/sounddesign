@@ -100,7 +100,7 @@
  "variants": [
   {
    "name": "Noise in rhythm",
-   "change": "One side a tone, the other noise, switches so slow that they are heard as pulses, 4 to 16 a second. A noise pattern locked to the oscillator. The rate is our estimate."
+   "change": "One side a tone, the other noise, switches so slow that they are heard as pulses, 4 to 16 a second. A noise pattern locked to the oscillator. Estimate: the rate."
   },
   {
    "name": "Glitch over a wobbling bass",
@@ -112,7 +112,7 @@
   },
   {
    "name": "Unison from one voice",
-   "change": "A gentle ring mode, the inner waves 3 to 10 cents apart, attack 0.5 to 2 s, release 1 to 3 s, a filter that follows. A mono voice that beats like a stack. The numbers are our estimate."
+   "change": "A gentle ring mode, the inner waves 3 to 10 cents apart, attack 0.5 to 2 s, release 1 to 3 s, a filter that follows. A mono voice that beats like a stack. Estimate: all numbers."
   },
   {
    "name": "Drone with a changing rhythm",

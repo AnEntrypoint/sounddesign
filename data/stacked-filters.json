@@ -1,0 +1,165 @@
+{
+ "slug": "stacked-filters",
+ "title": "Several filters as one",
+ "section": "synthesis",
+ "summary": "Filters in a row, side by side or drawn with an EQ, all moved by one control. Peaks that travel at different speeds, notches and shapes that no single model has.",
+ "choose": "When a saw under one swept low-pass sounds worn out: talking basses, psychedelic leads, wide synths. For a clear vowel take formants-and-vowels, for moving notches phaser-filters. If one filter does the job stay with it, see filters-and-key-tracking.",
+ "why": "In a row the gains multiply: slopes add up, two band-passes leave only what both let through. Side by side they add: every peak stays whole. When peaks move by different amounts the ear hears speech, with a fixed distance it hears one filter.",
+ "steps": [
+  "One saw, one voice, long low note: it holds all partials and shows what a filter does.",
+  "Decide the wiring. In a row for steep, narrow and crisp. Side by side for vowels and notches. Check that the second one is fed by the clean source and not by the first.",
+  "Set two or three peaks: 500, 1500 and 2500 Hz to begin with, Q 4 to 10, 9 to 15 dB of lift for EQ bands.",
+  "One control moves all of them, each through a curve and range of its own: one 2 octaves up, one 1 octave up, one half an octave DOWN.",
+  "Lower the gain where peaks cross, since they add up there.",
+  "A second control for all resonances, a third for an offset of 1 to 3 semitones between left and right, above 200 Hz only.",
+  "Saturation of 3 to 9 dB behind it, a low cut at 120 to 250 Hz, a limiter that takes 2 to 6 dB.",
+  "Move the first control by hand, by a stepped row, or by a new random value for each note."
+ ],
+ "settings": [
+  {
+   "name": "Filters or peaks",
+   "sweet": "2 to 3",
+   "range": "2 to 6",
+   "below": "an ordinary filter",
+   "above": "nobody can follow the peaks",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Resonance of each in a row",
+   "sweet": "10 to 30 %",
+   "range": "0 to 50 %",
+   "below": "only a steep slope",
+   "above": "peaks multiply and whistle",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Q of peaks side by side",
+   "sweet": "4 to 10",
+   "range": "2 to 20",
+   "below": "no vowel",
+   "above": "whistles",
+   "moves": "lower notes take less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference in travel between the peaks",
+   "sweet": "half to two octaves",
+   "range": "0 to 4 octaves",
+   "below": "heard as one filter",
+   "above": "they part for good",
+   "moves": "one of them may go the other way",
+   "basis": "estimate"
+  },
+  {
+   "name": "Offset between left and right",
+   "sweet": "1 to 3 semitones",
+   "range": "0 to 7 semitones",
+   "below": "mono",
+   "above": "two sounds",
+   "moves": "lows equal on both sides",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At rest it is a tone and in motion it speaks.",
+  "No place on the control whistles above the rest by more than 12 dB.",
+  "In mono the sweep is still there."
+ ],
+ "faults": [
+  {
+   "hear": "Almost no sound",
+   "cause": "band-passes in a row that do not overlap",
+   "fix": "Side by side, or peaks in place of band-passes"
+  },
+  {
+   "hear": "Lows pile up",
+   "cause": "several low-passes with resonance",
+   "fix": "Low cut behind the stack"
+  },
+  {
+   "hear": "Shouts at one place",
+   "cause": "two peaks meet",
+   "fix": "Lower their gain there by a curve"
+  },
+  {
+   "hear": "Thin when fully wet",
+   "cause": "a band-pass replaced the body",
+   "fix": "Mix it only in part with what goes into it"
+  },
+  {
+   "hear": "The two filters move alike",
+   "cause": "same source, same depth",
+   "fix": "Another range for each"
+  }
+ ],
+ "variants": [
+  {
+   "name": "High-pass and band-pass together",
+   "change": "One saw, two resonant 12 dB filters with separate cutoffs. Two peaks that move apart, cross and meet. See formants-and-vowels."
+  },
+  {
+   "name": "Two equal filters in a row or side by side",
+   "change": "Two band-passes in a row leave only what both let through: narrow and sharp. Side by side both peaks stay whole: a clear vowel. When you copy a filter check that the second one is fed by the clean source and not by the first."
+  },
+  {
+   "name": "Low-pass and high-pass side by side",
+   "change": "A saw into both at the same time leaves a dip between them, a home-made notch. One control sweeps both cutoffs: a movement like a phaser. In a row the same pair is a band-pass. Send a sine sub straight to the output, past the filters, chorus, echo, reverb and drive on the saw, so that the bottom stays dry and mono."
+  },
+  {
+   "name": "Second filter beside its own input",
+   "change": "A second filter behind the first, a resonant band-pass, mixed only in part with what comes into it. The body stays and a second moving peak stands on top. Fully wet it gets thin."
+  },
+  {
+   "name": "Stack of equal low-passes",
+   "change": "A saw through two to four equal low-passes in a row, one control for all cutoffs, one for all resonances. Slopes and peaks multiply: a crisp, gritty point. So keep the resonance of each low, 10 to 30 % (estimate), and cut the lows behind the stack, since they pile up. Set the cutoffs a little apart for more grit."
+  },
+  {
+   "name": "Three peaks that travel apart",
+   "change": "A saw into a boosting EQ with three raised peaks, start at about 500, 1500 and 2500 Hz. ONE control moves all three, each along its own drawn curve, one of them mostly against the others. Three more controls: all up or down, together or apart, and an offset between left and right. A complex, speaking sweep for neuro and psytrance leads and basses. Estimate: Q 4 to 10 and 9 to 15 dB of lift. For a clear vowel take band-passes side by side, see formants-and-vowels."
+  },
+  {
+   "name": "Own filter from an EQ curve",
+   "change": "Draw a curve with a steep cut at both ends and two peaks with a dip between them. One control shifts the whole curve in semitones. A second one raises both peaks: that is the resonance. Let the peaks move a little against each other, so they pinch or cross, and lower their gain through a curve where they meet, since they add up there. Saturation behind it. This gives a filter that no model has."
+  },
+  {
+   "name": "Low-pass with a bump that travels",
+   "change": "An EQ as the filter: a low-pass point and a bell in the mids, both moved by one control. The lift of the bell RISES with its frequency, so it does not swell the lows. A second, wide bell is moved through a multiplier, up to ten times faster, and overtakes the cutoff. For leads and basses."
+  },
+  {
+   "name": "Wild filter, then a tame one",
+   "change": "A plain saw into a non-linear filter with feedback, one that howls and jumps. Do not sweep it. Park it at a spot where the saw has become something new, distorted, crushed or ring-like, small moves only. A well-behaved filter behind it does the musical sweep. The wild one is part of the oscillator."
+  }
+ ],
+ "notes": [
+  "Band-passes in a row leave almost nothing, side by side each adds its band. Boosting peaks may stand in a row, because they let the rest through.",
+  "A small offset of all filter points between left and right widens a synth without detune or delay. Keep the lows equal on both sides and check in mono.",
+  "The slope is a tone control. Steep filters cut cleanly and make peak and sweep pointed, gentle ones sound open. Several gentle ones in a row are the way between.",
+  "A dull filter in the synth is no reason to change the synth: leave it open and move EQ bands behind it. Two humps are the quick way to a psychedelic lead.",
+  "No band-pass? Low-pass and high-pass at nearly the same point, both moved by one source. Move one of them a little extra and the width of the band breathes. Check that the modulation reaches both.",
+  "A saw under a swept low-pass is worn out. Other things to sweep: the levels of the partials, drawn filter shapes, notches, two peaks."
+ ],
+ "related": [
+  "filters-and-key-tracking",
+  "formants-and-vowels",
+  "resonance",
+  "phaser-filters",
+  "distortion-chains",
+  "rubber-squelch",
+  "growl-bass",
+  "eq-and-masking",
+  "two-peak-lead"
+ ],
+ "terms": [
+  "dual filter",
+  "parallel filters",
+  "serial filters",
+  "moving eq",
+  "notch sweep",
+  "talking filter",
+  "morphing filter",
+  "custom filter",
+  "multi peak"
+ ]
+}

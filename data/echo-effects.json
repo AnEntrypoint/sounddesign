@@ -1,0 +1,211 @@
+{
+ "slug": "echo-effects",
+ "title": "Echo as a sound: bent, broken and treated repeats",
+ "section": "fx",
+ "summary": "An echo that is played, bent or taken apart until the repeats are a sound of their own: tape bends, wandering tails, glitches, pads out of one word.",
+ "choose": "When a single hit, word or note shall turn into an event or a texture. For an echo that only supports a line take delay-throws. For a loop that sings by itself feedback-sound-design, for a row of taps multi-tap-echo, for one time per band spectral-delay.",
+ "why": "The delay line is a short tape. Moving its time reads that tape faster or slower, so the pitch of everything on it bends. What stands inside the loop is applied once more on each round, what stands behind it colours all repeats alike. So the same effect gives a changing tail in one place and a fixed colour in the other.",
+ "steps": [
+  "Print the source dry: one hit, one word or one short phrase, lows cut at 200 to 300 Hz.",
+  "Put a limiter at -6 dB last on the channel BEFORE you touch the feedback.",
+  "Echo 100 % wet in a lane or on a send of its own, the dry sound beside it.",
+  "Choose the time by the result: 100 to 400 ms in free ms for bends, 15 to 50 ms for flutter, a few ms for a tone, 3/16 or 1/4 for a rhythm.",
+  "Choose the time mode: repitch for bends that shall be heard, crossfade for changes that nobody shall notice.",
+  "Put ONE thing inside the loop: a filter from 200 Hz to 5 kHz, a shifter of 1 to 12 semitones, or saturation of 2 to 4 dB.",
+  "Feedback 60 to 85 %. Move time and feedback by hand, or let one slow random value of 0.1 to 0.5 Hz do it.",
+  "Record 3 to 5 minutes, one pass for the feedback, one for the time. Cut the best seconds, reverse some."
+ ],
+ "settings": [
+  {
+   "name": "Feedback while you play",
+   "sweet": "60 to 85 %, over 100 % for moments",
+   "range": "30 to 105 %",
+   "below": "single echoes",
+   "above": "runs away into the limiter",
+   "moves": "full sounds such as a whole groove distort above 50 %",
+   "basis": "estimate"
+  },
+  {
+   "name": "Travel of the time for bends",
+   "sweet": "10 to 50 % of the set time",
+   "range": "1 to 100 %",
+   "below": "a light waver",
+   "above": "a howl without a source",
+   "moves": "short times bend further",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speed of a random time",
+   "sweet": "0.1 to 0.5 Hz smooth, or a new value each 1/4",
+   "range": "0.03 to 8 Hz",
+   "below": "seems still",
+   "above": "gravel",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch step in the loop",
+   "sweet": "+12, +7 or 1 to 3 semitones",
+   "range": "5 cents to 12 semitones",
+   "below": "chorus",
+   "above": "gone after two repeats",
+   "moves": "the shifter's own delay sets the shortest time, about 23 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release of a follower that opens the tail",
+   "sweet": "300 ms to 1.5 s",
+   "range": "100 ms to 4 s",
+   "below": "chatters",
+   "above": "never closes",
+   "moves": "attack 1 to 10 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Effect placed only in the loop, amount",
+   "sweet": "10 to 20 %",
+   "range": "3 to 50 %",
+   "below": "no change over the tail",
+   "above": "mush after three repeats",
+   "moves": "each round adds up",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The tail tells something on its way and does not only fade.",
+  "With the treated lane muted the dry sound is whole.",
+  "Feedback and time return to rest in one move."
+ ],
+ "faults": [
+  {
+   "hear": "A sudden howl",
+   "cause": "the time moved while the feedback was near 100 %",
+   "fix": "Limiter last, feedback down before the time moves"
+  },
+  {
+   "hear": "Click or pitch jump when the time moves",
+   "cause": "tape-like repitching",
+   "fix": "Use it on purpose, or a mode that crossfades"
+  },
+  {
+   "hear": "Everything is a grey wash",
+   "cause": "several random sources at once",
+   "fix": "One source for time, difference of the sides and feedback together"
+  },
+  {
+   "hear": "A soft hum under the rest of the track",
+   "cause": "feedback near endless was left on",
+   "fix": "Automate it to zero, look at the meter of the return"
+  },
+  {
+   "hear": "The follower never closes the tail",
+   "cause": "a running line keeps it up",
+   "fix": "Print it and lay in the good places"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Speeding echo into a pad",
+   "change": "Echo as a send with much feedback. Its rate rises in one smooth curve, pitch bends with it. Its output goes to a large reverb whose send rises, until a pad is left. Record both returns apart."
+  },
+  {
+   "name": "Climbing repeats",
+   "change": "A pitch shifter or frequency shifter inside the loop: each repeat is a bit higher or lower. The shifter's own delay sets the shortest time, about 23 ms with a typical one."
+  },
+  {
+   "name": "Own echo for each hit",
+   "change": "Time takes a new random value whenever a hit passes a level gate, and the level of the hit pulls the time as well. Two echoes side by side with other random settings for a wider scatter."
+  },
+  {
+   "name": "Echo that bends by itself",
+   "change": "High sine blips into a stereo echo whose time takes random values: the repeats jump and bend in pitch. For spacey, free scenes."
+  },
+  {
+   "name": "Two sides, two treatments",
+   "change": "A stereo echo, fully wet, its overall mix is the amount. Left and right go to separate lanes, each made mono, panned to its side and sent through other effects, a shimmer behind both. ONE random source moves the time, the difference of the sides and how much each side feeds the other. With an echo that follows its time without clicks this sounds like grains. One control for all the chaos, one for the shimmer."
+  },
+  {
+   "name": "Tape-stop pieces from a loop",
+   "change": "A drum loop into an echo at 100 ms whose time is moved by up to 50 % by a drawn row over two bars. Flat steps jump in pitch, curves between them slide and brake like tape. Two or three of these side by side behind gates that open on different steps, one of them at 1/32. Print and cut."
+  },
+  {
+   "name": "Tail with a movement of its own",
+   "change": "For a chopped vocal or an acid line. The echo stands fully wet in a lane of its own, the dry sound beside it stays clean. In the lane a saturation and a filter. A follower on the dry input moves the cutoff, turned round, so that the filter opens while the tail fades. Attack 1 to 10 ms, RELEASE 300 ms to 1.5 s: the slow release is the sweep, fired again by every word. For separate words, chops and hits. On a running line the follower never falls: print it there and lay in the good places. Estimate: the times."
+  },
+  {
+   "name": "Pitch-warped tail",
+   "change": "The same lane with a frequency shifter, a delay time in free ms and a resonator on the root. The follower moves the shift AND the time, so the repeats bend. Watch the feedback, moving time makes it ring."
+  },
+  {
+   "name": "Wobbling tail",
+   "change": "Echo of 3/16, reverb, tuned resonator, frequency shifter, a band-pass moved by a fairly fast LFO, 4 to 8 Hz (estimate), a second echo on another time, 2/8 triplet, and a last reverb. All fully wet in one lane, one control for the amount."
+  },
+  {
+   "name": "Another space in each band",
+   "change": "A lead with a band-pass whose cutoff jumps by chance. Distortion, a high-pass straight behind it, then a split into bands. Top: reverb and ping-pong. Middle: a straight echo of 2/16, or a comb moved by an LFO. Lows dry. When the cutoff jumps the note lands in another band and so in another space. Set the borders where the sound really has energy, an empty band does nothing."
+  },
+  {
+   "name": "Reversed echo",
+   "change": "Chorus, then an echo that plays each repeat backwards, with feedback, then reverb. For pads and chords whose tails bend."
+  },
+  {
+   "name": "Pitch-shifting echo with shimmer",
+   "change": "Repeats that climb by an octave or fifth over a struck resonator. A bell turns into something unearthly."
+  },
+  {
+   "name": "Scattered echo",
+   "change": "Dotted 1/4 ping-pong with random offsets, behind a short clustered echo. Glitchy grain around organic plucks."
+  },
+  {
+   "name": "Wandering echoes",
+   "change": "Two stereo echoes in a row, each with other times left and right. A bit crusher on the first only. In the feedback path a filter with a little resonance, its cutoff moved very slightly by an LFO at 1/8: each repeat comes back different. For random, sparse sounds in the background."
+  },
+  {
+   "name": "Echoes that build chords",
+   "change": "Single notes with gaps between them. Ping-pong at 1/4 dotted, feedback higher, 50 to 65 % (estimate), only little saturation and some filter. The repeats overlap the next notes and become chords, a reverb BEHIND the echo melts them to a pad. The line has gaps, so the echo need not be as dirty as behind a running one."
+  },
+  {
+   "name": "Pad out of an echo send",
+   "change": "Send a short piece of any voice into a synced ping-pong, raise the feedback to 75 to 90 % (estimate), let it ring and mix it under other sources, a reverb behind it. Another texture each time. Keep it below the point where it builds up by itself."
+  },
+  {
+   "name": "Runaway voice",
+   "change": "A short spoken phrase, lows out, cut to its first part, printed. Echo in free ms and not in steps, mix 50 %, clean, feedback high. Behind it a hard limiter at -6 dB. First pass: record the feedback, slightly over 100 % and back before it explodes. Second pass: record the time for sweeps in pitch. The takes are a guide, redraw them, then print. In the full mix nobody hears a voice, only a synth effect."
+  },
+  {
+   "name": "Echo cut into stutters",
+   "change": "An echo whose repeats are chopped, 1/32 to 1/64 (estimate), gives a robotic glitch texture for experimental ambience. It does not replace an ordinary echo."
+  }
+ ],
+ "notes": [
+  "When the delay time moves, a repitch mode bends the pitch like tape, for movement you shall hear. A crossfade mode is soft and close to a reverb, for changes nobody shall notice.",
+  "An effect behind an echo changes all repeats alike. Inside the loop each repeat is changed once more than the one before. See feedback-sound-design.",
+  "The delay time is one control with three uses: hundreds of ms are a rhythm, 15 to 50 ms a flutter, a few ms a tone. A tuned resonator is a delay whose time is given as a note. Moving the time always bends the pitch.",
+  "Tape or clean? Small moves of the time of a tape-type echo bend the pitch and make a plain patch deep: a colour for single psychedelic sounds. A clean ping-pong for long echoes and for parts that must stay clear.",
+  "Phaser, chorus or a small reverb placed only IN the feedback path change the repeats and never the dry sound. Each pass adds up, so begin with 10 to 20 % (estimate).",
+  "Picture of an echo: a recorder with one record head, a playhead further on, and the output fed back. Moving the playhead changes the time and bends what is on the tape. Two playheads at different places, left and right, give an offset rhythm.",
+  "Echo and reverb beside the voice with their own send levels, moved a little by chance, give changing depth without automation."
+ ],
+ "related": [
+  "delay-throws",
+  "feedback-sound-design",
+  "multi-tap-echo",
+  "spectral-delay",
+  "frequency-shifting",
+  "reverb-as-instrument",
+  "sequenced-effects",
+  "tape-colour",
+  "zaps"
+ ],
+ "terms": [
+  "tape delay",
+  "pitch bending echo",
+  "glitch echo",
+  "modulated delay",
+  "delay freeze",
+  "warped echo",
+  "dub siren",
+  "wild delay",
+  "echo texture"
+ ]
+}

@@ -3,7 +3,7 @@
  "title": "The last mix from stems",
  "section": "mix",
  "summary": "The project is printed to seven or eight stems and mixed once more in an empty session, with all faults repaired before anything reaches the master.",
- "choose": "Use it when the arrangement is final and the project is heavy or confusing. If parts still change stay in the project. For stems that go on stage see live-set-from-stems, for the chain after this step master-in-stages.",
+ "choose": "Use it when the arrangement is final and the project is heavy or confusing. If parts still change stay in the project. For stems that go on stage see live-set-from-stems, for the chain after this step mix-bus-and-mastering.",
  "why": "With sixty channels each problem gets a small share of attention. With eight there is time for every one, and the computer is nearly idle, so heavy tools can be used. Printing also ends the search for sounds: what is left are levels, tone and dynamics.",
  "steps": [
   "Go through every channel once and look for boosts from the writing phase that nobody needs any more.",
@@ -28,21 +28,21 @@
    "basis": "once"
   },
   {
-   "name": "Dip where the ear is most alert",
-   "sweet": "2 to 6 kHz, a gentle hollow",
-   "range": "1 to 6 dB under a straight line",
+   "name": "Dip where the ear tires",
+   "sweet": "2 to 6 kHz, 1 to 3 dB under a straight line",
+   "range": "0 to 6 dB",
    "below": "sharp, tires quickly",
    "above": "dull",
-   "moves": "screams, cries and hard FM squelches live here. Finished dance music mostly has this dip",
+   "moves": "screams, cries and hard FM squelches live here. The presence of ONE lead at 1 to 3 kHz may stay, see eq-and-masking. The dB are an estimate",
    "basis": "once"
   },
   {
    "name": "Dip above kick and bass",
-   "sweet": "200 to 800 Hz, a gentle hollow",
-   "range": "1 to 6 dB",
+   "sweet": "200 to 800 Hz, 1 to 3 dB under a straight line",
+   "range": "0 to 6 dB",
    "below": "mud, no room for the bass",
    "above": "thin, no body",
-   "moves": "keep some mids",
+   "moves": "keep some mids. The dB are an estimate",
    "basis": "several"
   },
   {
@@ -65,17 +65,17 @@
   },
   {
    "name": "Computing load after printing",
-   "sweet": "a few percent",
+   "sweet": "2 to 10 %",
    "range": "up to 20 %",
    "below": "no harm at this end",
    "above": "something still runs live",
-   "moves": "about 80 % before, in one case",
-   "basis": "once"
+   "moves": "",
+   "basis": "estimate"
   },
   {
    "name": "Glue on kick and bass after the export",
-   "sweet": "1 to 2 dB",
-   "range": "0 to 4 dB",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 5 dB",
    "below": "two separate sounds",
    "above": "pump that nobody planned",
    "moves": "found by exaggerating first, see compressor-types",
@@ -126,11 +126,11 @@
   },
   {
    "name": "Find the tone that shouts",
-   "change": "Solo the sound, look for the area that stands out, sweep a narrow lift through it until one tone shouts, then cut exactly there by 2 to 6 dB, our estimate."
+   "change": "Solo the sound, look for the area that stands out, sweep a narrow lift through it until one tone shouts, then cut exactly there by 2 to 6 dB (estimate)."
   },
   {
    "name": "Cut only when it is too much",
-   "change": "A synth that dips too low now and then: a moving equaliser that acts from 200 to 500 Hz only, by our estimate, in place of a fixed cut that thins everything. On a snare with too much crunch in the upper mids it works too but softens the hit. A clipper after it gives the density back."
+   "change": "A synth that dips too low now and then: a moving equaliser that acts from 200 to 500 Hz only (estimate), in place of a fixed cut that thins everything. On a snare with too much crunch in the upper mids it works too but softens the hit. A clipper after it gives the density back."
   },
   {
    "name": "Kick that seems too clicky alone",
@@ -152,7 +152,7 @@
   "In a long list of files let the program render all stems in one queue, named before you start."
  ],
  "related": [
-  "master-in-stages",
+  "mix-bus-and-mastering",
   "group-clipping",
   "levels-and-loudness",
   "eq-and-masking",

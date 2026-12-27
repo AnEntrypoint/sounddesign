@@ -72,11 +72,11 @@
   },
   {
    "name": "Reverb on a psytrance lead",
-   "sweet": "barely heard, small, high damping",
+   "sweet": "5 to 10 % (estimate), small room, high damping",
    "range": "0 to 25 % mix",
    "below": "dry, may be right",
    "above": "blurs sixteenths",
-   "moves": "About 20 % is taught for a main lead, much more only while it is background",
+   "moves": "about 20 % for a main lead with space around it, much more only while it is background",
    "basis": "several"
   },
   {
@@ -199,7 +199,7 @@
   },
   {
    "name": "Only the top of the tail",
-   "change": "Low cut on the wet signal at 1.5 to 3 kHz, so just a bit of high tail is heard. Less digital, and the room for bass and kick stays free. The Hz are our estimate."
+   "change": "Low cut on the wet signal at 1.5 to 3 kHz, so just a bit of high tail is heard. Less digital, and the room for bass and kick stays free. Estimate: the Hz."
   },
   {
    "name": "Dirty first, clean behind",
@@ -207,11 +207,11 @@
   },
   {
    "name": "Plate for sounds in front",
-   "change": "A deep hall pushes a lead back. A small plate, pre-delay 0 to 10 ms, lows cut at 300 to 500 Hz, highs at 6 to 8 kHz, stays flat and near, so a main part can take 15 to 30 % of it. The type and the cuts are taught, the numbers are our estimate."
+   "change": "A deep hall pushes a lead back. A small plate, pre-delay 0 to 10 ms, lows cut at 300 to 500 Hz, highs at 6 to 8 kHz, stays flat and near, so a main part can take 15 to 30 % of it. Estimate: all numbers."
   },
   {
    "name": "Distance as an arrangement",
-   "change": "Draw the reverb mix of the lead: high in the break, where it stands far away, 40 to 60 % by our estimate, then slowly down to about 20 % as it takes the front."
+   "change": "Draw the reverb mix of the lead: high in the break, where it stands far away, 40 to 60 % (estimate), then slowly down to about 20 % as it takes the front."
   },
   {
    "name": "Three ducked sends",
@@ -223,7 +223,7 @@
   },
   {
    "name": "Reverb from choruses",
-   "change": "A plain delay as pre-delay, fully wet, feedback 0. Then a stack of 4 to 8 choruses with little movement, much delay level and a slightly different time in each: many short, uneven echoes are density, and little movement keeps the pitch still. Behind it a delay, fully wet, with feedback, blended by the mix of its LANE, so that only the tail repeats. A reverser here and there smooths it. One control for the mix of all choruses, one named size that moves this mix and the feedback together. The number of choruses is our estimate."
+   "change": "A plain delay as pre-delay, fully wet, feedback 0. Then a stack of 4 to 8 choruses with little movement, much delay level and a slightly different time in each: many short, uneven echoes are density, and little movement keeps the pitch still. Behind it a delay, fully wet, with feedback, blended by the mix of its LANE, so that only the tail repeats. A reverser here and there smooths it. One control for the mix of all choruses, one named size that moves this mix and the feedback together. Estimate: the number of choruses."
   },
   {
    "name": "Room inside the voice",
@@ -235,7 +235,7 @@
   },
   {
    "name": "Hall as air round a mono lead",
-   "change": "A send: first an EQ that takes the lows out, 300 to 600 Hz by our estimate, then the recorded space of a church, fully wet. Behind it a volume LFO at the rate of the kick, its shape rounded, no hard edge. Only the upper part of the lead gets a room, and the room steps back at every kick. The lead itself stays mono, dry and strong."
+   "change": "A send: first an EQ that takes the lows out, 300 to 600 Hz (estimate), then the recorded space of a church, fully wet. Behind it a volume LFO at the rate of the kick, its shape rounded, no hard edge. Only the upper part of the lead gets a room, and the room steps back at every kick. The lead itself stays mono, dry and strong."
   }
  ],
  "notes": [
@@ -266,8 +266,6 @@
   "stereo-width",
   "eq-and-masking",
   "reverse-and-swell",
-  "lead-layering",
-  "rave-stab",
   "impacts",
   "shimmer-reverb",
   "impulse-responses",

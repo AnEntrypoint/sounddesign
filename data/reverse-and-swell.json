@@ -156,10 +156,6 @@
    "change": "Bent echoes and ugly hits that don't work forwards are often right when reversed."
   },
   {
-   "name": "Brass swell",
-   "change": "One envelope of 500 to 1000 ms attack opens a low-pass, the pre-filters of two distortions and the resonance of a peak filter. Slight bends down of less than a whole tone make it stranger."
-  },
-  {
    "name": "Reversed impact",
    "change": "Print the low-passed kick with its large room, reverse it and cut off the kick itself at the end. A short fade out that ends slightly before the first beat. A backwards kick heard right in front of the first kick makes that kick weaker."
   },
@@ -181,11 +177,15 @@
   },
   {
    "name": "Reversed kick without its click",
-   "change": "Print the kick, reverse it. Cut the end off, that is the former click and fast sweep, at a zero crossing, 10 to 40 ms by our estimate, with a short fade so that it stops just before the beat. Cut further until only the sub is left if you like. Set it lower and draw its level: a steep curve sucks harder. The only front that is heard is that of the real first kick."
+   "change": "Print the kick, reverse it. Cut the end off, that is the former click and fast sweep, at a zero crossing, 10 to 40 ms (estimate), with a short fade so that it stops just before the beat. Cut further until only the sub is left if you like. Set it lower and draw its level: a steep curve sucks harder. The only front that is heard is that of the real first kick."
   },
   {
    "name": "Echo that sucks in and rings out",
-   "change": "One dry lead stab. Reverse it, put a fast echo on it, 1/16 by our estimate, print, cut the silent start, reverse the result again: the repeats now grow TOWARD the hit. Join it to a normal version with a long dub echo: in and out in one gesture, right for a short break."
+   "change": "One dry lead stab. Reverse it, put a fast echo on it, 1/16 (estimate), print, cut the silent start, reverse the result again: the repeats now grow TOWARD the hit. Join it to a normal version with a long dub echo: in and out in one gesture, right for a short break."
+  },
+  {
+   "name": "Set of swells from delay times",
+   "change": "Print the same hit several times with other delay times, 1/16, 1/8, dotted 1/8 and 1/4 (estimate), feedback 50 to 70 %, and reverse each print. Every time gives another speed of the climb, and all belong together."
   }
  ],
  "notes": [
@@ -196,7 +196,7 @@
   "Printing and reversing by hand is final, so people use the same sample and room for ever. Keep the source and the reverb settings beside the print, or use a tool that keeps them live, and you try more.",
   "A long sweep between two phrases is mostly wrong. One beat with a steep curve fits there, the long one belongs before the break.",
   "A stock trick made in seconds sounds like one. The same gesture made from the bass, kick or lead of your track takes a few steps more and belongs to it.",
-  "One drum hit is source enough for a sweep: reverb fully wet, tail as long as the sweep shall be, 1 to 4 bars, print, reverse, end on the beat, low cut. The bars are our estimate."
+  "One drum hit is source enough for a sweep: reverb fully wet, tail as long as the sweep shall be, 1 to 4 bars, print, reverse, end on the beat, low cut. Estimate: the bars."
  ],
  "related": [
   "risers",

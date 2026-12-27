@@ -7,12 +7,12 @@
  "why": "One sine moving the phase of another gives sidebands around the carrier, spaced by the modulator frequency. Two sines are few enough partials that a folder or clipper makes ordered new ones instead of noise. A chorus before the distortion gives the distortion a slightly moving input, so even a short static note has a living tail. The resonant high-pass after it decides which part of that spectrum is loud, which the ear follows like a melody of its own.",
  "steps": [
   "Set a sine carrier. Add a sine modulator 24 semitones lower with its own output off. Use one voice, legato, with 5 to 20 ms of glide.",
-  "Raise the FM depth until the tone is clearly edgy but the pitch is still certain, about index 2 to 4.",
+  "Raise the FM depth until the tone is clearly edgy but the pitch is still certain, about index 2 to 4. Level: attack 0 to 2 ms, sustain 60 to 80 %, release 30 to 80 ms (estimate).",
   "Put a 24 dB high-pass right after the oscillators, cutoff about one to two octaves below the carrier, resonance about 80 %. It thins the lows before they reach the distortion.",
   "Add a chorus with a very slow rate, 0.05 to 0.3 Hz, at 20 to 40 % mix. Keep it before the distortion.",
   "Add a wavefolder with about 20 dB of drive but only 25 % mix, so the clean tone stays in charge.",
   "Add a second 24 dB high-pass after the folder with 15 to 20 % resonance. Put its cutoff on one control and cut the ends of its travel to the part where you still hear a change. Let the same control raise the resonance a little at the top.",
-  "Even out the sweep with a gentle compressor at low mix. Then add a small reverb and a dotted eighth ping-pong delay, both filtered and low.",
+  "Even out the sweep with a compressor at 20 to 30 % mix. Then a reverb of 0.5 to 1 s at 5 to 10 % and a dotted eighth ping-pong delay with 30 to 45 % feedback at 15 to 25 % mix, both with a low cut at 300 Hz (estimates).",
   "Write a few long main notes that always play. Between them put short notes that only play about half of the time. Leave gaps and let the delay fill them.",
   "Cut everything below 150 to 250 Hz and some low mids at the end."
  ],
@@ -160,36 +160,20 @@
    "change": "Step the octave of the modulator with a slow bipolar step pattern of half a bar to one bar, at low depth. The note stays and the tone jumps. Moving the modulator usually sounds better than moving the carrier. The same steps can pan: several centre steps, then left, right, left, right, then centre."
   },
   {
-   "name": "FM pluck with a filter",
-   "change": "Saw carrier, sine modulator one octave down. Amp sustain 0, decay sets the length. Give the low-pass its own envelope that is shorter than the amp decay, resonance low. Compress in one band at part mix and add slight distortion. Render a low and a high octave and several takes, since the phase differs, and keep the best."
-  },
-  {
-   "name": "Soft bell pluck",
-   "change": "Pure sine carrier, modulator about two octaves up. FM only in the first 10 to 60 ms, body stays a sine. Add a tiny upward pitch blip on the attack whose depth follows velocity. If you hear it as a blip, it is too much. Let velocity also leave a little constant FM on hard notes. Played low, the same patch is a hollow bass."
-  },
-  {
-   "name": "Chewy to round",
-   "change": "Feed the modulator with a wave that morphs between a sine and a squeezed sine. Send an envelope to FM depth and let velocity change the curve of that envelope, not its amount: soft notes click, hard notes are full. Follow with a comb, distortion, a high-pass against boxiness, and a filter that takes a new fixed cutoff from a list on each note."
-  },
-  {
    "name": "Grinding mono lead",
    "change": "Sine carrier, saw modulator, tuned to it in octaves by ear. Push the depth on purpose past the clear range, to the edge of noise, then stop before the pitch goes. Band-pass, shaper, band-pass with some feedback round them, see distortion-chains. A random value on each 1/8 moves both cutoffs. Mono, some glide. Sixteenths with uneven strengths. Echo of 1/8 on one side and dotted 1/4 on the other, feedback a little up. Low cut."
   },
   {
    "name": "Chain of weak modulators",
-   "change": "Carrier: a triangle. Sine A moves its phase at about 50 % of the control, sine B adds a little true frequency modulation, and A also moves the phase of B. All are tuned in octaves to the carrier: -24, -12, 0, +12 or +24. A fourth oscillator at -36 semitones moves the LEVEL of the carrier, 10 to 30 %: tremble and grain, and more bite when its pitch goes up. Behind it a filter with high resonance whose cutoff is moved by one of the modulators at audio rate: metal. For a clean cutting lead leave that out and take a plain filter. Now give a random value to ONE setting only, the amount of phase modulation, new for each note or beat. It runs from tame to harsh while the pitch stands. The 50 % and the octaves are taught, the other amounts are our estimate."
+   "change": "Carrier: a triangle. Sine A moves its phase at about 50 % of the control, sine B adds a little true frequency modulation, and A also moves the phase of B. All are tuned in octaves to the carrier: -24, -12, 0, +12 or +24. A fourth oscillator at -36 semitones moves the LEVEL of the carrier, 10 to 30 %: tremble and grain, and more bite when its pitch goes up. Behind it a filter with high resonance whose cutoff is moved by one of the modulators at audio rate: metal. For a clean cutting lead leave that out and take a plain filter. Now give a random value to ONE setting only, the amount of phase modulation, new for each note or beat. It runs from tame to harsh while the pitch stands. Estimate: the other amounts."
   },
   {
    "name": "Band-passed FM with a filler",
-   "change": "Layer one: a saw at -2 octaves, its phase moved at 75 to 80 % by a silent sine at -3 octaves, start phases fixed. Band-pass of 24 dB, a little resonance, drive about half, mix about 95 %: the 5 % that leaks gives a phaser-like colour in the sweep. Decay 60 to 150 ms, sustain down. Cutoff swept by hand and recorded. Compressor just over half wet to even the sweep, plate reverb at about 5 %, small, lows cut. Layer two fills the holes a moving band-pass leaves: a saw at -2 octaves with 9 voices and low detune, quiet, through a HIGH-pass at full mix with strong drive and rather high resonance. Its cutoff follows the same recorded move at about half the range. Hard clip about 70 %, reverb. Same notes for both, a fast gated line. Group: dip the low mids where both overlap, multiband distortion with a tube on the low mids, a harder type on the mids and an amp type on top, little echo, EQ again. The decay in ms is our estimate."
+   "change": "Layer one: a saw at -2 octaves, its phase moved at 75 to 80 % by a silent sine at -3 octaves, start phases fixed. Band-pass of 24 dB, a little resonance, drive about half, mix about 95 %: the 5 % that leaks gives a phaser-like colour in the sweep. Decay 60 to 150 ms, sustain down. Cutoff swept by hand and recorded. Compressor just over half wet to even the sweep, plate reverb at about 5 %, small, lows cut. Layer two fills the holes a moving band-pass leaves: a saw at -2 octaves with 9 voices and low detune, quiet, through a HIGH-pass at full mix with strong drive and rather high resonance. Its cutoff follows the same recorded move at about half the range. Hard clip about 70 %, reverb. Same notes for both, a fast gated line. Group: dip the low mids where both overlap, multiband distortion with a tube on the low mids, a harder type on the mids and an amp type on top, little echo, EQ again. Estimate: the decay in ms."
   },
   {
    "name": "Gritty mono line, ratio on the wheel",
-   "change": "Carrier modulated by a silent oscillator one octave down. The modulator is not a sine but a digital wavetable with more harmonics, its position may move, and a bending warp adds more grind. Start with filter and effects OFF and make the raw tone good: FM depth 20 to 60 %. Set the pitch bend range to 0 and send the wheel to the semitones of the MODULATOR, both ways, up to 12 or 24. The played note stays, the ratio moves, and it talks and growls. Never bend the carrier. Strictly one voice, since overlapping dense FM is mud. Add a filter only as one very slow opening over 16 bars and more: a constant riff becomes a break or a build. Mute other busy synths while you write it. FM depth, wheel range and bars are our estimate."
-  },
-  {
-   "name": "Pluck with a noise front and a late bloom",
-   "change": "Three sines. Two moves one, three moves two, both at about 40 % of the scale. One also moves itself, at full depth for a moment: very short decay, 3 to 10 ms, no sustain. That is the noise click. The depth of three has a slight attack of 10 to 40 ms and falls to a medium sustain, so the bright part swells in behind the click. No filter is needed for the movement, but a filter and an echo may follow. One held key through a note repeater with an evenly spread pattern. The depths are taught, the ms are our estimate."
+   "change": "Carrier modulated by a silent oscillator one octave down. The modulator is not a sine but a digital wavetable with more harmonics, its position may move, and a bending warp adds more grind. Start with filter and effects OFF and make the raw tone good: FM depth 20 to 60 %. Set the pitch bend range to 0 and send the wheel to the semitones of the MODULATOR, both ways, up to 12 or 24. The played note stays, the ratio moves, and it talks and growls. Never bend the carrier. Strictly one voice, since overlapping dense FM is mud. Add a filter only as one very slow opening over 16 bars and more: a constant riff becomes a break or a build. Mute other busy synths while you write it. Estimate: FM depth, wheel range and bars."
   },
   {
    "name": "Drum loop as the hand of the lead",
@@ -217,13 +201,12 @@
   "Kinds of FM: phase modulation as in classic digital synths is clean and controlled. Through-zero frequency modulation is grittier. Modified FM is much smoother. Take the smoothest one that still cuts.",
   "For a way into the drop, slow the rate of the modulation or turn its steps into ramps, record it, and use short cuts just before the line enters.",
   "Render the line dry, keep the delay on the audio channel, duplicate the synth, change one thing and render again. Four or five versions that share the notes keep a line alive over a whole track.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
   "Judge the raw oscillators first, with filter and effects off. A filter hides a dull source.",
-  "For a transition: much distortion, a high-pass that opens inwards, slow panning through the bar, printed. Repeat one slice on the beat and let the last bit ring on.",
   "A saw with two filters and drive speaks over the whole range and is right for a melody of many notes. FM patches sound best at a few pitches: use them for lines on one note and for effects.",
   "A drawn or odd filter shows itself only on a source dense in partials. Make the FM rich first, then cut."
  ],
  "related": [
+  "fm-pluck",
   "random-fm-line",
   "forest-fm-sequence",
   "robotic-lead",

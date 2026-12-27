@@ -41,7 +41,7 @@
    "range": "-12 to 0 dB at the end",
    "below": "not noticed",
    "above": "the step in speed is heard as a mistake",
-   "moves": "linear in time. The dB are our estimate",
+   "moves": "linear in time. Estimate: the dB",
    "basis": "estimate"
   },
   {
@@ -77,7 +77,7 @@
    "range": "1/24 to 1/64, 2 to 6 dB under",
    "below": "no lift",
    "above": "the first kick of the drop has no priority",
-   "moves": "with a fade-in. The dB are taught, the range is our estimate",
+   "moves": "with a fade-in. Estimate: the range",
    "basis": "once"
   },
   {
@@ -137,10 +137,6 @@
    "change": "Print kick, bass and percussion as one loop. A low-pass that closes brings the track down, a high-pass that rises thins it. In a row: low-pass down, echo, a short hole, echo again, then slowly back in to the drop."
   },
   {
-   "name": "Tom and hand drum break",
-   "change": "Toms on several tracks, bongos on the same rhythm and a percussion loop cut to that rhythm, taken from the lead that is about to enter. Pan by chance left and right. All in one group with drive in bands: lows out, low mids with tube colour and lifted, upper mids distorted for a trashy edge, a little reverb. The same fill can later lead into an ordinary section."
-  },
-  {
    "name": "Snare on every beat, no roll",
    "change": "Quarter notes on the snare for the whole build and only the filter moves. Older, calmer, good for goa and progressive."
   },
@@ -165,7 +161,8 @@
   "transitions",
   "intros-and-breaks",
   "sliced-fills",
-  "energy-map"
+  "track-structure",
+  "loop-riser"
  ],
  "terms": [
   "build",

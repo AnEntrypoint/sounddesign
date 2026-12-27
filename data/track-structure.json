@@ -2,17 +2,17 @@
  "slug": "track-structure",
  "title": "Structure of a whole track",
  "section": "music",
- "summary": "Sections, their lengths and their order: how a loop becomes six minutes that lead somewhere, and what room to leave for a DJ.",
+ "summary": "Sections, their lengths and their order: how a loop becomes seven minutes that lead somewhere, drawn first as empty blocks and then filled, with room for a DJ.",
  "choose": "Use it as soon as one good main part exists. For the change from one section to the next see transitions, for small movement inside a section variation-over-bars, for styles with one long arc techno-structure and psydub-structure.",
- "why": "Energy is felt as a difference. After a peak nothing seems to rise unless something was taken away first. The length of a section is a speed of its own: long ones feel slow, shorter ones feel faster, though the tempo stays the same.",
+ "why": "Energy is felt as a difference, and it is not one line. Low end, rhythm and melody each have their own, and a section works because one is low while another is high. After a peak nothing seems to rise unless something was taken away first. Real parts are heavy to move, so people stop trying other forms. Empty blocks weigh nothing.",
  "steps": [
-  "Put empty coloured blocks on the timeline: intro, bare kick and bass, percussion added, break, main part, break, last part.",
-  "Set a mark where the main part begins, near 3 minutes in psytrance, and fill THIS part first.",
-  "Work backwards from it. Copy its parts to the left and take pieces away.",
-  "Leave a long stretch of nearly raw kick and bass near the start, percussion after it, one layer at a time.",
+  "Make three empty tracks: low end, percussion, synths and effects. Lay blank blocks over about 7 minutes, strong colour for much energy, pale for little. 5 to 15 minutes are enough for this.",
+  "Copy the outline of a finished track of the style by ear, one row after the other. Then move, stretch and delete blocks until there are two or three clear hills with a valley between them, and at least one row is low in each section except the last big part.",
+  "Set a mark where the main part begins, near 3 minutes in psytrance, about bar 97, and fill THIS part first with your finished loop.",
+  "Work backwards from it. Copy its parts to the left and take elements out until each block fits its colour: open hat first, then synths.",
+  "Leave 16 to 32 bars of nearly raw kick and bass near the start, percussion after it, one layer at a time.",
   "Write a B section: the same synths, other or lower notes, some notes muted, sounds in turns where A had them together.",
-  "After each peak take something away before the next thing comes.",
-  "Shorten the sections toward the climax.",
+  "After each peak take something away before the next thing comes. Shorten the sections toward the climax.",
   "Build the last section from known material only: A and B together, then lead into it with a build of its own.",
   "Render, listen as a listener, save as a new version and go on."
  ],
@@ -28,7 +28,7 @@
   },
   {
    "name": "Start of the main part, psytrance",
-   "sweet": "about 3 minutes",
+   "sweet": "2:40 to 3:00, about bar 97",
    "range": "2 to 4 minutes",
    "below": "not earned",
    "above": "dancers have left",
@@ -79,6 +79,42 @@
    "above": "the floor thinks of a fault",
    "moves": "see pre-drop",
    "basis": "once"
+  },
+  {
+   "name": "Rows of the plan",
+   "sweet": "3: low end, percussion, synths and effects",
+   "range": "2 to 5",
+   "below": "one line hides everything",
+   "above": "a full arrangement again",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Steps of energy in one row",
+   "sweet": "4 colours",
+   "range": "3 to 6",
+   "below": "only on and off",
+   "above": "nobody can tell them apart",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Blocks of break and build before a drop",
+   "sweet": "1, or 2 with a calm pad part",
+   "range": "1 to 3 blocks of 8 to 16 bars",
+   "below": "no valley",
+   "above": "track stops",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of the whole track",
+   "sweet": "about 7 minutes in psytrance",
+   "range": "3 to 10 minutes",
+   "below": "no room for two hills",
+   "above": "one long middle",
+   "moves": "",
+   "basis": "once"
   }
  ],
  "right": [
@@ -95,12 +131,7 @@
   {
    "hear": "A new sound every four bars and no tension",
    "cause": "the habit of adding",
-   "fix": "Hold a section, build up fast, then stop for two beats"
-  },
-  {
-   "hear": "Kick, bass, percussion and hook all enter together",
-   "cause": "no opening",
-   "fix": "One after the other, raw stretch first"
+   "fix": "Hold a section, build up fast, then stop for two beats. Few sounds in many versions hold more interest: open, filtered, distant, chopped, reversed"
   },
   {
    "hear": "Last part comes too suddenly",
@@ -111,6 +142,21 @@
    "hear": "Nothing can be deleted",
    "cause": "too much work is in it",
    "fix": "Folder for removed parts, new version of the project, then cut freely"
+  },
+  {
+   "hear": "All rows rise and fall together",
+   "cause": "energy was drawn for the whole track",
+   "fix": "Draw each row alone"
+  },
+  {
+   "hear": "The big drop does nothing",
+   "cause": "synths, bass and drums were all full before it",
+   "fix": "Let the synths go nearly empty at the drop, the low end needs the room. They return over the next section"
+  },
+  {
+   "hear": "Section repeats the one before",
+   "cause": "it was copied",
+   "fix": "Mute some elements first, listen to what is left, then fill the hole with an effect"
   }
  ],
  "variants": [
@@ -125,13 +171,34 @@
   {
    "name": "Make too much, then remove",
    "change": "Pile up ideas freely for a session. The theme shows when you take away. Compare renders by ear, and keep what works and not what took long: an accident often beats the laboured part."
+  },
+  {
+   "name": "Bare drop, then a bigger one",
+   "change": "Build, build, drop to kick and bass alone for 16 to 32 bars (estimate), build slowly again, then a drop with synths and percussion. The first is heavy because it is bare, the second because the first was."
+  },
+  {
+   "name": "Break drawn",
+   "change": "Percussion pale, low end pale, synths rising above their level in the main part. Then the drop: low end and percussion strong, synths nearly blank, growing over the next blocks."
+  },
+  {
+   "name": "Lively bass kept for last",
+   "change": "Write the strongest, moving bass line first and save a copy. Then work backwards: hint at it in the break through a high-pass that slowly comes down, drop into the plain one-note bass with hats, and let bits of the lively line in as the track goes on. When it arrives in full the ear already knows it."
+  },
+  {
+   "name": "Theme, first plain and then dense",
+   "change": "The same theme sparse before the break and in its running version after it. The second part has more energy and is still recognised. See melody-and-scale."
   }
  ],
  "notes": [
   "Muted parts and all note data stay in a folder of their own until the track is out.",
   "Loops of 4, 8, 16 and 32 bars also keep a track open for DJs, who count in these units.",
   "A peak that arrives late feels earned. The same peak after one minute is only loud.",
-  "Draw it before you build it: energy-map. Repeats that change together: linked-parts."
+  "Carry something over each edge: a few hits and one synth run on into the break, and the arpeggio starts there with a long opening filter.",
+  "Great contrast is a tool: a soft, musical intro with chords makes a hard technical bass part heavier.",
+  "In the pads of a break use the chords of the arpeggio and filter them in and out. Leave a space just before the drop for one big lead that comes in slowly.",
+  "A notebook with one page of blocks per favourite track is a collection of forms.",
+  "The plan is a start. When the parts are in, the ear decides. Repeats that change together: linked-parts.",
+  "Kick, bass, percussion and hook never enter together at the start: one after the other, raw stretch first."
  ],
  "related": [
   "hooks",
@@ -141,10 +208,7 @@
   "variation-over-bars",
   "tension-and-release",
   "techno-structure",
-  "finishing",
-  "live-set-from-stems",
   "intensity-layers",
-  "energy-map",
   "linked-parts",
   "build-ups"
  ],
@@ -158,6 +222,11 @@
   "energy curve",
   "DJ friendly",
   "peak",
-  "breakdown"
+  "breakdown",
+  "energy map",
+  "arrangement plan",
+  "blank clips",
+  "structure plan",
+  "blocks"
  ]
 }

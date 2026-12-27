@@ -1,0 +1,144 @@
+{
+ "slug": "fm-pluck",
+ "title": "FM pluck and soft bell",
+ "section": "leads",
+ "summary": "A short tone whose brightness is all in the first 10 to 150 ms. Between a wooden tick, a saw-like stab and a soft bell, depending on ratio and decay.",
+ "choose": "For plucks that cut without a resonant filter, for grids and arpeggios. For long bells and bars take bells-and-mallets, for plucks with a string body resonant-pluck-lead, for held FM lines fm-lead.",
+ "why": "At the hit the modulation spreads energy over many partials, and as it dies only the carrier is left. That is how struck things behave: bright first, then dull. A whole ratio gives a tone like a saw or a string, a high one a bell.",
+ "steps": [
+  "Carrier: a sine for soft, a saw for a stab. Modulator: a sine, own output off, both restarted on each note.",
+  "Ratio: 1/2 (12 semitones down) for a saw-like stab, 4 (two octaves up) for a soft bell, 1 for wood.",
+  "FM envelope: attack 0, sustain 0, decay 10 to 60 ms for the bell, 50 to 110 ms for the stab, steep curve. Depth at the hit: index 1 to 2.5.",
+  "Level: attack 0 to 1 ms, decay 90 to 180 ms for a grid, 300 to 800 ms for a bell, sustain 0, release 20 to 60 ms.",
+  "Low-pass of 24 dB at 2 to 5 kHz, resonance 0 to 10 %, on an envelope of about 60 % of the level decay, so that it shuts before the note ends.",
+  "Velocity to the FM depth, 40 to 80 % of it, and 0 to 15 % constant depth on hard notes.",
+  "A pitch blip upward of 0.3 to 1 semitone in 5 to 15 ms, only for the bell. If you hear it as a blip it is too much.",
+  "One band of compression at 30 to 50 % mix, 2 to 4 dB of saturation, low cut at 200 to 250 Hz.",
+  "Dotted eighth echo at 15 to 25 % mix. Print a low and a high octave in several takes and keep the best."
+ ],
+ "settings": [
+  {
+   "name": "Ratio",
+   "sweet": "1/2 for a stab, 4 for a soft bell",
+   "range": "1/4 to 14",
+   "below": "growls",
+   "above": "glass needles",
+   "moves": "register",
+   "basis": "several"
+  },
+  {
+   "name": "Index at the hit",
+   "sweet": "1 to 2.5",
+   "range": "0.3 to 5",
+   "below": "a sine",
+   "above": "noise front",
+   "moves": "lower for high notes",
+   "basis": "several"
+  },
+  {
+   "name": "Decay of the modulation",
+   "sweet": "10 to 60 ms bell, 50 to 110 ms stab",
+   "range": "3 to 250 ms",
+   "below": "only a click",
+   "above": "no pluck any more",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Level decay",
+   "sweet": "90 to 180 ms in a grid, 300 to 800 ms for a bell",
+   "range": "40 ms to 2 s",
+   "below": "ticks",
+   "above": "covers the next note",
+   "moves": "tempo and density",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter decay against level decay",
+   "sweet": "about 60 %",
+   "range": "30 to 90 %",
+   "below": "dull",
+   "above": "no closing is heard",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Velocity to depth",
+   "sweet": "40 to 80 %",
+   "range": "0 to 100 %",
+   "below": "machine-like",
+   "above": "soft notes vanish in the mix",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Soft notes are nearly pure, hard ones have a front.",
+  "The end of the note is a sine or a dull saw, no metal is left.",
+  "At low volume you still hear the rhythm."
+ ],
+ "faults": [
+  {
+   "hear": "A clank that stays",
+   "cause": "sustain on the modulation above 0",
+   "fix": "Sustain 0, or under 10 %"
+  },
+  {
+   "hear": "Different front on every note",
+   "cause": "free phase",
+   "fix": "Restart both, or print several takes and choose"
+  },
+  {
+   "hear": "Thin in the track",
+   "cause": "too short for its register",
+   "fix": "30 to 60 ms more decay, or an octave down"
+  },
+  {
+   "hear": "Hurts on high keys",
+   "cause": "index the same over the keyboard",
+   "fix": "Lower the depth by 30 to 50 % per octave above C5 (estimate)"
+  },
+  {
+   "hear": "Boomy",
+   "cause": "sidebands under the note with a ratio below 1",
+   "fix": "Low cut at 250 Hz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "FM pluck with a filter",
+   "change": "Saw carrier, sine modulator one octave down. Amp sustain 0, decay sets the length. Give the low-pass its own envelope that is shorter than the amp decay, resonance low. Compress in one band at part mix and add slight distortion. Render a low and a high octave and several takes, since the phase differs, and keep the best."
+  },
+  {
+   "name": "Soft bell pluck",
+   "change": "Pure sine carrier, modulator about two octaves up. FM only in the first 10 to 60 ms, body stays a sine. Add a tiny upward pitch blip on the attack whose depth follows velocity. If you hear it as a blip, it is too much. Let velocity also leave a little constant FM on hard notes. Played low, the same patch is a hollow bass."
+  },
+  {
+   "name": "Pluck with a noise front and a late bloom",
+   "change": "Three sines. Two moves one, three moves two, both at about 40 % of the scale. One also moves itself, at full depth for a moment: very short decay, 3 to 10 ms, no sustain. That is the noise click. The depth of three has a slight attack of 10 to 40 ms and falls to a medium sustain, so the bright part swells in behind the click. No filter is needed for the movement, but a filter and an echo may follow. One held key through a note repeater with an evenly spread pattern. Estimate: the ms."
+  },
+  {
+   "name": "Chewy to round",
+   "change": "Feed the modulator with a wave that morphs between a sine and a squeezed sine. Send an envelope to FM depth and let velocity change the curve of that envelope, not its amount: soft notes click, hard notes are full. Follow with a comb, distortion, a high-pass against boxiness, and a filter that takes a new fixed cutoff from a list on each note."
+  }
+ ],
+ "related": [
+  "fm-lead",
+  "grid-synth-stabs",
+  "bells-and-mallets",
+  "fm-ratios-and-operators",
+  "resonant-pluck-lead",
+  "goa-arp",
+  "fm-basics"
+ ],
+ "terms": [
+  "fm pluck",
+  "fm stab",
+  "bell pluck",
+  "dx pluck",
+  "digital pluck",
+  "soft bell",
+  "electric piano tine",
+  "short fm"
+ ]
+}

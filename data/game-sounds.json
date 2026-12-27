@@ -176,7 +176,7 @@
   },
   {
    "name": "Spell from a knocked object",
-   "change": "One knock on a household object, recorded close. Loop a tiny part of it, 5 to 60 ms, and move start and end of the loop while it plays. An LFO on pitch, 3 to 8 Hz and a few semitones. Old sampler models, stretch and glitch modes add dirt. A granular echo, then a long reverb. A very short loop over a recording sounds like grains without a granular engine. The numbers are our estimate."
+   "change": "One knock on a household object, recorded close. Loop a tiny part of it, 5 to 60 ms, and move start and end of the loop while it plays. An LFO on pitch, 3 to 8 Hz and a few semitones. Old sampler models, stretch and glitch modes add dirt. A granular echo, then a long reverb. A very short loop over a recording sounds like grains without a granular engine. Estimate: all numbers."
   }
  ],
  "notes": [

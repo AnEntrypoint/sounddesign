@@ -29,16 +29,16 @@
   {
    "name": "Bass level against kick, peak",
    "sweet": "-1 dB",
-   "range": "-4 to 0 dB (estimate)",
+   "range": "-4 to 0 dB",
    "below": "the roll loses power",
    "above": "the kick no longer leads",
-   "moves": "the denser the pattern, the lower. With the kick at -12 dB the bass at -14 to -13 dB is a taught start. With several bass layers move all faders together, and measure the bass with the kick muted",
+   "moves": "the denser the pattern, the lower. With the kick at -12 dB the bass at -14 to -13 dB is a start. With several bass layers move all faders together, and measure the bass with the kick muted",
    "basis": "several"
   },
   {
    "name": "First note: fundamental",
-   "sweet": "removed",
-   "range": "removed to -12 dB (estimate)",
+   "sweet": "removed, or 12 dB down",
+   "range": "6 dB down to fully off",
    "below": "no harm at this end",
    "above": "adds to the tail",
    "moves": "a very short kick can leave it in",
@@ -47,7 +47,7 @@
   {
    "name": "Volume curve period",
    "sweet": "1/4, drawn as steps with straight lines",
-   "range": "1/8 to 1/2 (estimate)",
+   "range": "1/8 to 1/2",
    "below": "shapes only half of the pattern",
    "above": "the same shape is needed several times in one curve",
    "moves": "",
@@ -56,7 +56,7 @@
   {
    "name": "Slope of the step edges",
    "sweet": "1 to 3 ms",
-   "range": "0.5 to 8 ms",
+   "range": "0.5 to 10 ms",
    "below": "clicks",
    "above": "eats the transient, the body swells",
    "moves": "",
@@ -65,16 +65,16 @@
   {
    "name": "Second note level if you duck by level",
    "sweet": "25 % to hold the peak",
-   "range": "25 to 100 % (estimate)",
+   "range": "25 to 100 %",
    "below": "turns into an obvious gallop",
    "above": "no harm at this end",
-   "moves": "taught as the limit where ducking stops being useful",
+   "moves": "at this limit ducking stops being useful",
    "basis": "once"
   },
   {
    "name": "Boost at the kick's top peak",
    "sweet": "+1 to +2 dB, narrow, near 10 kHz",
-   "range": "5 to 12 kHz, up to +3 dB (estimate)",
+   "range": "5 to 12 kHz, up to +3 dB",
    "below": "no harm at this end",
    "above": "hiss",
    "moves": "where the kick's own top peak lies",
@@ -92,7 +92,7 @@
   {
    "name": "Low part of other sounds, ducked by the bass",
    "sweet": "band below 325 Hz",
-   "range": "150 to 400 Hz (estimate)",
+   "range": "120 to 500 Hz",
    "below": "mud stays",
    "above": "the part becomes thin",
    "moves": "",
@@ -130,11 +130,6 @@
    "hear": "Bass lost its floor after mixing",
    "cause": "A low cut on the bass",
    "fix": "At a 50 Hz root the cut lowers the note itself. Shorten decay and sustain instead"
-  },
-  {
-   "hear": "Smear before the hit",
-   "cause": "Linear-phase EQ on kick or bass",
-   "fix": "Use a normal EQ or none"
   },
   {
    "hear": "The bass change of note alters the tone",
@@ -186,7 +181,7 @@
   },
   {
    "name": "Room for a moved sub",
-   "change": "If the lowest tone of the bass was replaced by a sine at another pitch, look up its exact frequency and take that out of the kick: a narrow dip of 3 to 6 dB, or better a dip in the level curve at the moment the sweep passes it. Both keep their weight. The place is taught, the depth is our estimate."
+   "change": "If the lowest tone of the bass was replaced by a sine at another pitch, look up its exact frequency and take that out of the kick: a narrow dip of 3 to 6 dB, or better a dip in the level curve at the moment the sweep passes it. Both keep their weight. Estimate: the depth."
   },
   {
    "name": "Turn and delay together",
@@ -198,7 +193,7 @@
   },
   {
    "name": "Bass partials out of the kick",
-   "change": "Play the bass and find its first three strongest partials with an analyser. On the kick make very small, narrow cuts at the first two, 1 to 3 dB by our estimate: 77 and 165 Hz in one track, look for your own key. Cut the third only if it helps, in that kick it carried the punch and stayed. Afterwards the kick can go up a little, since the two no longer overlap. If you only turn it up the conflict grows with it."
+   "change": "Play the bass and find its first three strongest partials with an analyser. On the kick make very small, narrow cuts at the first two, 1 to 3 dB (estimate): 77 and 165 Hz for example, look for your own key. Cut the third only if it helps, often it carries the punch. Afterwards the kick can go up a little, since the two no longer overlap. If you only turn it up the conflict grows with it."
   },
   {
    "name": "Sub to the bass, punch to the kick",
@@ -225,11 +220,12 @@
   "Two rules about the phase of the bass, both right in their place. Changing the start phase IN the synth changes the click, so leave it alone. Turning the phase BEHIND the synth keeps the timing and most of the click. With samples it is the only way.",
   "Turn left and right by exactly the same values, or the low end falls apart. Read the correlation per frequency: near 1 is good, below the middle line the sides work against each other.",
   "On small speakers a poor join is hardly noticed, on a large system it is.",
-  "Loudness of the pair by average level: let the 50 to 60 Hz of the kick stand slightly above the bass, 1 to 2 dB by our estimate. Level with each other they turn into one dull rumble.",
+  "Loudness of the pair by average level: let the 50 to 60 Hz of the kick stand slightly above the bass, 1 to 2 dB (estimate). Level with each other they turn into one dull rumble.",
   "The narrow lift near 10 kHz in the table is on the BASS and small. It ties the bass to the click and does not brighten the kick, whose punch lies at 1 to 5 kHz.",
   "When kick and sub are right alone, fit together and groove, half of the production is done, and what goes on top matters far less. Settle these two before you write the sounds above them.",
   "If the first note is ducked by a volume curve round its end, or the return clicks.",
-  "The step by step of a tiny delay, with its range in samples: time-alignment."
+  "The step by step of a tiny delay, with its range in samples: time-alignment.",
+  "A linear-phase EQ on kick or bass smears in front of the hit. Use a normal EQ or none."
  ],
  "related": [
   "rolling-psytrance-bass",
@@ -240,8 +236,6 @@
   "levels-and-loudness",
   "sidechain-trigger",
   "band-splits-and-phase",
-  "audio-editing",
-  "dj-mixing",
   "time-alignment",
   "repair-eq"
  ],

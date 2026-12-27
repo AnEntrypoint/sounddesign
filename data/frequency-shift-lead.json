@@ -8,13 +8,13 @@
  "steps": [
   "Oscillator one: a plain wave, for example a saw, an octave down. A sample works too.",
   "Oscillator two, silent, an octave below the first. Let it modulate the phase of the first at about 78 % of the range.",
-  "A slow sine LFO to the pitch of oscillator one, running free, not restarted by the notes.",
-  "A slow random value to the speed of this LFO, one way only, so that it gets faster than the set speed and never slower.",
-  "A frequency shifter behind it, its shift moved by a random value every quarter note.",
-  "Write sixteenths right through with a few gaps.",
+  "A sine LFO of 2 to 5 Hz to the pitch of oscillator one, running free, not restarted by the notes. Depth 0 at rest, 5 to 12 semitones in the gesture.",
+  "A slow random value to the speed of this LFO, one way only, so that it gets up to three times faster than the set speed and never slower.",
+  "A frequency shifter behind it, 100 % wet, its shift moved by a random value every quarter note between 20 and 300 Hz.",
+  "Write sixteenths right through with a few gaps. Level: attack 0 to 2 ms, decay 80 to 150 ms, sustain 20 to 40 %, release 15 ms (estimate).",
   "Put shift depth, phase depth and wobble depth on three controls that begin at zero.",
   "Play: near zero for most of the bar, up at its end.",
-  "Copy one side with a delay of some milliseconds for width. No echo, no reverb yet.",
+  "Copy one side with a delay of 8 to 18 ms for width. No echo, no reverb yet.",
   "Record several bars up to a whole track. Cut out the best, mute weak pieces, loop, and only then add echo and reverb."
  ],
  "settings": [
@@ -83,7 +83,7 @@
   },
   {
    "name": "Share of the bar that is wild",
-   "sweet": "the last quarter",
+   "sweet": "the last quarter of the bar",
    "range": "1/8 bar to half",
    "below": "missed",
    "above": "no home to come back to",

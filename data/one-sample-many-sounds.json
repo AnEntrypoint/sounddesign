@@ -73,8 +73,8 @@
   },
   {
    "name": "Fades on cuts",
-   "sweet": "2 to 10 ms",
-   "range": "0.5 to 50 ms",
+   "sweet": "0.2 to 2 ms at a front, 5 to 20 ms at an end",
+   "range": "0 to 5 ms, 2 to 100 ms",
    "below": "clicks",
    "above": "attack lost",
    "moves": "",
@@ -133,32 +133,16 @@
    "change": "The same frog: a loop of one click is a croaking synth, a longer loop with a moving start is a pad. Try both directions before you look for another sample."
   },
   {
-   "name": "Noise into harmony",
-   "change": "Split a noisy file into single tones, blur, shift by some Hz, print, repeat stronger. After several rounds play it in a granular or single-cycle player."
-  },
-  {
    "name": "Your own track as source",
    "change": "Render the synth group or the kick and bass and make drone, riser and glitches of it."
-  },
-  {
-   "name": "Pad machine",
-   "change": "Print a bed from any pad synth and turn it into waves for sharper sounds."
   },
   {
    "name": "Synth effects on a loop",
    "change": "Load a loop in a synth's sample oscillator, attack 0, hold the note of the original speed: all its effects work on the loop. Write the tempo into the file name."
   },
   {
-   "name": "Kick and bass on one keyboard",
-   "change": "One multisample, bass in the low octaves, several kicks in the high ones, one line plays both. Hard left and right for separate outputs if needed."
-  },
-  {
    "name": "Vowel bank",
    "change": "A minute of vowels is a hook, a pad and a stab bank."
-  },
-  {
-   "name": "Tube",
-   "change": "A cardboard tube: octave down and a moving peak is a didgeridoo, high keys a pan flute. The longer the tube, the closer to the real one."
   },
   {
    "name": "Split into tone and noise",
@@ -195,6 +179,14 @@
   {
    "name": "One hit, two playback modes",
    "change": "A single synth hit in a sampler, transposed to the track. Print it twice: ordinary playback for a lead, a grain mode for a wild effect layer. Together they read as one sound."
+  },
+  {
+   "name": "Random session, then cuts",
+   "change": "Randomise many controls of a synth, play with it, record all the time, 10 to 30 minutes (estimate), and cut out the good moments as one-shots and textures. No plan is needed: the choice afterwards is the design."
+  },
+  {
+   "name": "Odd sound as the bass",
+   "change": "Pitch a synth hit or an acid-like lead 12 to 36 semitones down (estimate), one voice, and play the bass line with it. More of a face than a ready bass, but less weight: put a sine under it below 100 Hz, see bass-sub-and-harmonics."
   }
  ],
  "notes": [
@@ -206,7 +198,7 @@
   "Set loop points after the attack, where the sound is loud and steady, both ends at equal level, with a small fade. Check the root note of the file before you layer it.",
   "For the same sound over a whole keyboard, with soft and hard takes, see multisampling.",
   "What to make of a recording. Steady pitch, many overtones, short: a wavetable. Moving pitch or tone: grains. Clear hits: slices on keys. If it is choppy as grains, stretch it far first, print, then load it.",
-  "Slices in one sampler share one envelope and one modulation: quick, and they move together. A pad for each hit has its own settings, but every change is done by hand. Choose by whether the sounds shall move as one."
+  "Slices in one sampler share one envelope and one modulation: quick, and they move together. A pad for each hit has its own settings, but every change is done by hand. Choose by whether the sounds shall move as one. For pads and atmospheres take a sampler that blends several layers, for breaks one that cuts."
  ],
  "related": [
   "resampling-and-freezing",
@@ -215,11 +207,11 @@
   "croak-lead",
   "vocal-chop",
   "animal-and-nature-sounds",
-  "recreating-a-sound",
   "multisampling",
-  "additive-synthesis",
   "audio-editing",
-  "beat-from-loops"
+  "beat-from-loops",
+  "printed-bass",
+  "loop-riser"
  ],
  "terms": [
   "sampling",

@@ -163,10 +163,6 @@
    "change": "Decay of the slow envelope, amount of both envelopes, cutoff, and glide linked with sustain: four controls for an acid line. Short notes don't have to slide, sliding notes need sustain."
   },
   {
-   "name": "Pressure in halves",
-   "change": "The first half of the push is level, the second half brightness or noise. A gesture inside one key."
-  },
-  {
    "name": "Build-up",
    "change": "Pitch, effect depth and effect mix on one control, any length."
   },
@@ -200,11 +196,11 @@
   },
   {
    "name": "Switch between states",
-   "change": "Step-shaped curves make a control choose between 2 to 5 sounds: in each part of the way one source is at 100 % and the others at 0. A fade of 2 to 5 ms at the steps avoids clicks. Let the last point return to 0, or all sources sound together at the end. Slow automation gives sections, a random value gives glitches. The ms are our estimate."
+   "change": "Step-shaped curves make a control choose between 2 to 5 sounds: in each part of the way one source is at 100 % and the others at 0. A fade of 2 to 5 ms at the steps avoids clicks. Let the last point return to 0, or all sources sound together at the end. Slow automation gives sections, a random value gives glitches. Estimate: the ms."
   },
   {
    "name": "Two envelopes with a calm middle",
-   "change": "One control crossfades a falling and a rising pitch envelope, with a dead zone of about a third in the middle where neither acts. Chosen by chance the attacks of a lead change and it seems to speak. The third is our estimate."
+   "change": "One control crossfades a falling and a rising pitch envelope, with a dead zone of about a third in the middle where neither acts. Chosen by chance the attacks of a lead change and it seems to speak. Estimate: the third."
   },
   {
    "name": "Hidden pad in the second half",

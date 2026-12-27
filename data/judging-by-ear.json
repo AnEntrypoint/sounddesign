@@ -127,14 +127,9 @@
    "fix": "Decide after a break, cut highs last"
   },
   {
-   "hear": "Thin alone, so you add lows again",
+   "hear": "Thin or ugly alone, so you add lows or delete it",
    "cause": "Solo is the wrong frame",
-   "fix": "Judge it with the group, leave the low cut"
-  },
-  {
-   "hear": "Ugly alone, so you delete it",
-   "cause": "Same error the other way",
-   "fix": "Try it reversed, shortened and at one place of the bar first"
+   "fix": "Judge it with the group and leave the low cut. Try it reversed, shortened and at one place of the bar before you delete it"
   },
   {
    "hear": "Faders creep up",

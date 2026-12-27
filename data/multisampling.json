@@ -134,7 +134,7 @@
   },
   {
    "name": "Halo under a music box",
-   "change": "Record some held notes of a pluck itself, root and fifth over several octaves, about C0 to G4, with its reverb on, and normalise them. Stretch each extremely, 10 to 50 times, with a smearing stretcher until only a cloud of its partials is left. Load the cloud under the dry pluck on the same keys, loop it inside with a cross-fade. Attack 0.2 to 1 s, release 1 to 4 s, both with an adjustable bend. Two level controls, pluck and halo. The pad has the tuning and colour of the pluck, since it is the pluck. Stretch and times are our estimate."
+   "change": "Record some held notes of a pluck itself, root and fifth over several octaves, about C0 to G4, with its reverb on, and normalise them. Stretch each extremely, 10 to 50 times, with a smearing stretcher until only a cloud of its partials is left. Load the cloud under the dry pluck on the same keys, loop it inside with a cross-fade. Attack 0.2 to 1 s, release 1 to 4 s, both with an adjustable bend. Two level controls, pluck and halo. The pad has the tuning and colour of the pluck, since it is the pluck. Estimate: stretch and times."
   },
   {
    "name": "Other sound for hard hits",
@@ -146,7 +146,7 @@
   },
   {
    "name": "Real front, synthetic body",
-   "change": "The recording for the attack, a table or grains for body and tail. Fade the recording out over 50 to 200 ms, by our estimate."
+   "change": "The recording for the attack, a table or grains for body and tail. Fade the recording out over 50 to 200 ms (estimate)."
   },
   {
    "name": "Chords from a voice that has only one",
@@ -154,7 +154,7 @@
   },
   {
    "name": "Music box from one recording",
-   "change": "One recording of the whole tune. Remove the noise first, even out the level, then cut at the onsets. Delete double hits, clicks and bad takes, shorten silent ends, keep the full tails. Sort the pieces on 12 tracks, one for each note name, with a tuner, then by octave. Two or three takes of a note go to different strengths, the louder and brighter one to the high strengths, zones without overlap. Missing keys take the nearest note. Envelope attack and release open, so that the natural tail stays. Tone filter, chorus and a very large room behind. Several source notes, five in one example, sound more real than one that is stretched, since each has another resonance of the body. It works for all things with a fixed order or few pitches, such as a thumb piano."
+   "change": "One recording of the whole tune. Remove the noise first, even out the level, then cut at the onsets. Delete double hits, clicks and bad takes, shorten silent ends, keep the full tails. Sort the pieces on 12 tracks, one for each note name, with a tuner, then by octave. Two or three takes of a note go to different strengths, the louder and brighter one to the high strengths, zones without overlap. Missing keys take the nearest note. Envelope attack and release open, so that the natural tail stays. Tone filter, chorus and a very large room behind. Several source notes, five for example, sound more real than one that is stretched, since each has another resonance of the body. It works for all things with a fixed order or few pitches, such as a thumb piano."
   },
   {
    "name": "Five basses on one knob",

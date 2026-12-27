@@ -111,7 +111,7 @@
  "variants": [
   {
    "name": "Pad with separate life per note",
-   "change": "Saws, a chord. In each voice a low-pass moved by a slow LFO or random value that does not restart, so notes that begin at different times open at different moments. Ensemble and chorus per voice and not over the sum. Pressure on vibrato, one more gesture on the filter. Filter, vibrato and chorus of the voices add up to a wide sound, and a held chord works like a slow sequencer. 0.05 to 0.3 Hz is our estimate."
+   "change": "Saws, a chord. In each voice a low-pass moved by a slow LFO or random value that does not restart, so notes that begin at different times open at different moments. Ensemble and chorus per voice and not over the sum. Pressure on vibrato, one more gesture on the filter. Filter, vibrato and chorus of the voices add up to a wide sound, and a held chord works like a slow sequencer. Estimate: 0.05 to 0.3 Hz."
   },
   {
    "name": "A second oscillator slot as an effect",

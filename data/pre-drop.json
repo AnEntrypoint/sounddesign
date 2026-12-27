@@ -66,7 +66,7 @@
    "range": "1/8 to 1/2",
    "below": "fills the gap",
    "above": "rings into the drop",
-   "moves": "feedback 30 to 45 % by our estimate, cut at beat one",
+   "moves": "feedback 30 to 45 % (estimate), cut at beat one",
    "basis": "once"
   },
   {
@@ -114,7 +114,7 @@
  "variants": [
   {
    "name": "Speaking table",
-   "change": "One word of computer speech turned into a wavetable, tuned to the root. One held root note. An LFO runs ONCE through the position in the length of the word, about 0.3 to 1 s, as a straight ramp. The word is spoken in the key of the track, alone, before the drop. The time is our estimate. See wavetables."
+   "change": "One word of computer speech turned into a wavetable, tuned to the root. One held root note. An LFO runs ONCE through the position in the length of the word, about 0.3 to 1 s, as a straight ramp. The word is spoken in the key of the track, alone, before the drop. Estimate: the time. See wavetables."
   },
   {
    "name": "Lone flute",
@@ -140,7 +140,6 @@
  "notes": [
   "A drop in its regular place is only good. A drop that was promised and withheld is remembered.",
   "The gap also makes room: a roll that was too busy before may go back in once there is silence in front of it.",
-  "Build the whole passage a few bars early on the timeline where there is room, then move it with its group automation.",
   "Whatever pulls into the first beat has to be quieter, darker and without a front of its own, see the reversed bass and kick in reverse-and-swell."
  ],
  "related": [

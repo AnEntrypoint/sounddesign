@@ -126,12 +126,11 @@
   },
   {
    "name": "Without a tape effect",
-   "change": "Chorus with one voice and very low depth for the wobble, a soft clipper with 3 to 6 dB of drive, a shelf down at 12 kHz, a noise channel. Order: wobble, clipper, shelf. The numbers are our estimate."
+   "change": "Chorus with one voice and very low depth for the wobble, a soft clipper with 3 to 6 dB of drive, a shelf down at 12 kHz, a noise channel. Order: wobble, clipper, shelf. Estimate: all numbers."
   }
  ],
  "notes": [
   "How hot the signal goes in is the main control. All the others are small.",
-  "Lock all settings but two or three and roll only those. Such small differences are often what turns a static sound into a moving one.",
   "A crackle or a room recording does the same job as hiss. See atmosphere-from-a-recording.",
   "Average level counts for effects that copy old gear, about -18 dBFS. See levels-and-loudness."
  ],

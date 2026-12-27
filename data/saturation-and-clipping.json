@@ -36,7 +36,7 @@
   },
   {
    "name": "Hard clip as an effect, mix",
-   "sweet": "a little under 100 %",
+   "sweet": "85 to 95 %",
    "range": "20 to 100 %",
    "below": "weak",
    "above": "no attack left",
@@ -45,11 +45,11 @@
   },
   {
    "name": "Clip point for octave jumps",
-   "sweet": "just over the level of the low notes",
+   "sweet": "1 to 2 dB above the peak of the low notes",
    "range": "0 to 6 dB over it",
    "below": "dirty low notes",
    "above": "high notes stick out",
-   "moves": "",
+   "moves": "The dB are an estimate",
    "basis": "once"
   },
   {

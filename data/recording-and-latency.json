@@ -62,7 +62,7 @@
   },
   {
    "name": "Shift of an external synth",
-   "sweet": "measure once, then the same value",
+   "sweet": "measure once, mostly 5 to 15 ms, then always the same value",
    "range": "2 to 30 ms",
    "below": "no harm",
    "above": "drags behind the beat",
@@ -117,7 +117,7 @@
   },
   {
    "name": "One saw, one long hand",
-   "change": "A sequence of 16 steps on one saw. The cutoff is drawn as a control curve over 32 bars or more, or recorded by hand, echo and reverb behind. The slow curve is the whole arrangement. Length and effects are our estimate."
+   "change": "A sequence of 16 steps on one saw. The cutoff is drawn as a control curve over 32 bars or more, or recorded by hand, echo and reverb behind. The slow curve is the whole arrangement. Estimate: length and effects."
   },
   {
    "name": "Synth in time by delaying the rest",
@@ -127,7 +127,9 @@
  "notes": [
   "Power for a microphone only when the microphone needs it. Some sensitive types are harmed by it.",
   "Lows of high voices are mostly cut anyway, so do not choose a microphone for them. A metal pop shield keeps more top than foam. A little hiss of S and T is a job for a de-esser.",
-  "For work with the mouse and rendered sounds solid drivers count more than the lowest latency."
+  "For work with the mouse and rendered sounds solid drivers count more than the lowest latency.",
+  "Check that the input is set to line before you record a synth: through a microphone preamp a line signal comes in distorted. Record a few seconds and listen back first.",
+  "A pocket recorder beside the synths takes a finished patch in seconds, without starting the computer, and serves for field recordings as well."
  ],
  "related": [
   "playing-parts-in",

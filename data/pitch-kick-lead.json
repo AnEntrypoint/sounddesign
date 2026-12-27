@@ -42,7 +42,7 @@
    "range": "1 to 8 voices, 0 to 20 cents",
    "below": "narrow",
    "above": "blunt front",
-   "moves": "6 and low detune are taught, the cents are our estimate",
+   "moves": "Estimate: the cents",
    "basis": "once"
   },
   {
@@ -51,7 +51,7 @@
    "range": "18 to 36 dB, 100 Hz to 1 kHz",
    "below": "meets the bass",
    "above": "thin",
-   "moves": "the slope is taught, the Hz are our estimate",
+   "moves": "Estimate: the Hz",
    "basis": "once"
   },
   {
@@ -150,6 +150,8 @@
   "punchy lead",
   "pitch drop lead",
   "full-on lead",
-  "drum-like lead"
+  "drum-like lead",
+  "pitch envelope lead",
+  "snappy lead"
  ]
 }

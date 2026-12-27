@@ -85,7 +85,7 @@
    "range": "0 to 5 dB",
    "below": "no pulse",
    "above": "bass line loses its lead",
-   "moves": "dub: bass may be as loud as the kick",
+   "moves": "1 dB for a rolling bass, see kick-and-bass-fit. Dub: the bass may be as loud as the kick",
    "basis": "estimate"
   }
  ],
@@ -140,11 +140,11 @@
   },
   {
    "name": "Chesty middle",
-   "change": "For slow organic psytech. The usual sine sweep, but its level starts almost at zero and curves in over 10 to 25 ms. The high part of the sweep is hidden, the loudest point lies in the middle, 40 to 80 ms after the start. A round punch with hardly a click. The slow start is taught, the times are our estimate."
+   "change": "For slow organic psytech. The usual sine sweep, but its level starts almost at zero and curves in over 10 to 25 ms. The high part of the sweep is hidden, the loudest point lies in the middle, 40 to 80 ms after the start. A round punch with hardly a click. Estimate: the times."
   },
   {
    "name": "Chest and click, crossfaded",
-   "change": "Two layers of a sine with a pitch envelope, both tuned together. Chest: a SMALL pitch fall, about a fifth of the full bend range (8 to 16 semitones by our estimate), the curve bent far inward, level attack 3 to 8 ms, so that the click has its own place. Its decay shapes the thump: 150 to 300 ms. Click: the bend at 80 to 100 % of its range (40 semitones and more), very short, decay 5 to 20 ms. One crossfader between the two chooses boom or click. Four on the floor. Boomy, with a round goo in the low mids: the kick of classic goa. Bend amounts and layers are taught, semitones and ms are our estimate."
+   "change": "Two layers of a sine with a pitch envelope, both tuned together. Chest: a SMALL pitch fall, about a fifth of the full bend range (8 to 16 semitones, estimate), the curve bent far inward, level attack 3 to 8 ms, so that the click has its own place. Its decay shapes the thump: 150 to 300 ms. Click: the bend at 80 to 100 % of its range (40 semitones and more), very short, decay 5 to 20 ms. One crossfader between the two chooses boom or click. Four on the floor. Boomy, with a round goo in the low mids: the kick of classic goa. Estimate: semitones and ms."
   }
  ],
  "notes": [
@@ -162,7 +162,8 @@
   "psydub-structure",
   "dub-bass",
   "goa-arp",
-  "goa-bass"
+  "goa-bass",
+  "layered-kick"
  ],
  "terms": [
   "warm kick",

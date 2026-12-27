@@ -152,7 +152,7 @@
   },
   {
    "name": "Supersaw reese",
-   "change": "A supersaw two octaves down, no pitch envelope, low-pass of 12 dB with a low cutoff, treble down. One voice, legato, 40 to 100 ms glide, one long note. Ducked by the kick. It comes in too loud, so start 6 dB lower. Glide and level are our estimate."
+   "change": "A supersaw two octaves down, no pitch envelope, low-pass of 12 dB with a low cutoff, treble down. One voice, legato, 40 to 100 ms glide, one long note. Ducked by the kick. It comes in too loud, so start 6 dB lower. Estimate: glide and level."
   },
   {
    "name": "Physical reese",
@@ -168,7 +168,7 @@
   },
   {
    "name": "Dirty top without a fundamental",
-   "change": "Detuned saws whose first harmonic is taken out. A sine at the same pitch takes its place. Top lane: heavy distortion, then three to six notches in a row, each moved by its own random value. Sine lane: a very quiet noise mixed in, then light saturation, for a little movement. The top may be a mess, since pitch comes from below. The number of notches is our estimate."
+   "change": "Detuned saws whose first harmonic is taken out. A sine at the same pitch takes its place. Top lane: heavy distortion, then three to six notches in a row, each moved by its own random value. Sine lane: a very quiet noise mixed in, then light saturation, for a little movement. The top may be a mess, since pitch comes from below. Estimate: the number of notches."
   },
   {
    "name": "Row of speeds",
@@ -189,7 +189,8 @@
   "lfo-shapes",
   "techno-growl-lead",
   "distortion-chains",
-  "hoover"
+  "hoover",
+  "synthwave-bass"
  ],
  "terms": [
   "reese",

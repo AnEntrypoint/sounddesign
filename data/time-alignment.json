@@ -127,12 +127,8 @@
    "change": "Leave the start phase at zero, which gives a click-free start, and find the fit by the delay. Finer than turning the phase and without a click."
   },
   {
-   "name": "External synth",
-   "change": "Put the delay on the group of ALL software parts and not on the synth. Play the kick and a hardware sequence, watch both on a scope with a beat grid, start at a delay that is clearly too large, 2000 samples, and turn it down until the hits meet. Fine-tune on the sixteenths, then check without the kick."
-  },
-  {
    "name": "Drum layers",
-   "change": "The same with two kicks or a snare and a clap: first fronts together, then a shift of up to 0.5 ms until the sum is loudest. The number is our estimate."
+   "change": "The same with two kicks or a snare and a clap: first fronts together, then a shift of up to 0.5 ms until the sum is loudest. Estimate: the number."
   }
  ],
  "notes": [

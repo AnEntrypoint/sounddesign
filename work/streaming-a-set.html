@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Streaming a set | sounddesign</title>
+<meta name="description" content="Sending a live or mixed set over the net with sound that people stay for.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../index.html">sounddesign</a><nav><a href="../index.html#synthesis">Synthesis</a><a href="../index.html#bass">Bass</a><a href="../index.html#drums">Drums</a><a href="../index.html#leads">Leads and stabs</a><a href="../index.html#space">Pads and atmospheres</a><a href="../index.html#fx">Effects and one-shots</a><a href="../index.html#mix">Mixing and processing</a><a href="../index.html#music">Arrangement and rhythm</a><a href="../index.html#work">Ways of working</a></nav></header>
+<main>
+<p class="crumb"><a href="../index.html#work">Ways of working</a></p>
+<h1>Streaming a set</h1>
+<p class="lead">Sending a live or mixed set over the net with sound that people stay for.</p>
+<h2 id="choose">When to choose it</h2><p>For a set played to listeners online. For the set itself see <a href="../work/live-performance.html">Live performance and jamming</a> and <a href="../work/dj-mixing.html">Mixing finished tracks</a>, for levels into an interface <a href="../work/recording-and-latency.html">Recording and latency</a>.</p>
+<h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table><thead><tr><th>Setting</th><th>Sweet spot</th><th>Furthest usable</th><th>Too low</th><th>Too high</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>
+<tr><th scope="row">Peak into the stream</th><td class="sweet">-6 to -3 dBFS</td><td>-12 to -1 dBFS</td><td>quieter than what people heard before</td><td>clips in the encoder</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Audio bit rate</th><td class="sweet">256 to 320 kbit/s</td><td>160 to 320 kbit/s</td><td>hats turn to water</td><td>no gain on most services</td><td>what the service allows</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Gain on a microphone input used for line</th><td class="sweet">lowest, with the source turned down 10 to 20 dB</td><td>0 to 10 dB of gain</td><td>no harm at this end</td><td>distorted for the whole set</td><td>small recorders add 10 to 20 dB of their own</td><td><span class="b once" title="taught once">once</span></td></tr>
+<tr><th scope="row">Load of the music computer</th><td class="sweet">under 60 %</td><td>up to 80 %</td><td>no harm at this end</td><td>crackle</td><td>video encoding is the heavy part</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+</tbody></table></div>
+<h2 id="steps">Build it</h2><ol><li>Take a line from the second or record output of the mixer into a LINE input of the interface. Never the microphone of a phone in the room.</li><li>No line input on the interface: turn the output of the mixer down first and leave the gain of the microphone input at its lowest. Better a small device with a real line input.</li><li>Send the music at 48 kHz stereo, peaks at -6 to -3 dBFS, a limiter at -1 dB last.</li><li>Encode the picture on a second computer if you have one, an old laptop will do, and join the two by an audio line. The music machine then has no dropouts.</li><li>Show hands and instruments and not only a screen.</li><li>Record 5 minutes privately, listen back on headphones, check that sound and hands are together. Then go public.</li></ol><h2 id="why">Why it works</h2><p>Listeners forgive a mediocre picture and not poor sound. A microphone in the room adds the room and its noise, a line from the mixer carries the mix as it is.</p><h2 id="right">How to tell it is right</h2><ul><li>The private test sounds like the mixer&#x27;s own headphones.</li><li>The set runs an hour without a crackle.</li></ul>
+<h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>Boxy, distant sound with voices of the room</td><td>Phone or camera microphone</td><td>Line from the mixer</td></tr><tr><td>Steady distortion though the meters look fine</td><td>Line signal through a microphone preamp</td><td>Turn the source down, use the line input, listen at the recorder&#x27;s own headphones</td></tr><tr><td>Dropouts whenever the picture moves</td><td>One computer does both jobs</td><td>Second computer, or a smaller picture</td></tr><tr><td>Hands and beat apart</td><td>Picture and sound have different delays</td><td>Clap once in view, set the audio delay in the stream program until they meet, often 50 to 200 ms (estimate)</td></tr></tbody></table></div>
+<h2 id="related">Related</h2><p class="rel"><a href="../work/live-performance.html">Live performance and jamming</a> <a href="../work/dj-mixing.html">Mixing finished tracks</a> <a href="../work/recording-and-latency.html">Recording and latency</a> <a href="../mix/levels-and-loudness.html">Levels and loudness</a></p>
+<p class="raw"><a href="../data/streaming-a-set.json">This page as JSON</a></p>
+</main>
+<footer>A working reference for building sounds. Values are what we expect to hold; each one is marked with what it rests on.</footer>
+</body>
+</html>

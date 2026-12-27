@@ -11,9 +11,9 @@
   "Set feedback so that it rings 1.5 to 4 s, and put a low-pass of 2 to 6 kHz inside the feedback path.",
   "For a blown pad give the noise level an attack of 0.5 to 2 s with a curved rise. For a struck pad set grains of 10 to 60 ms with a fast window.",
   "Keep the voice alive with an amp release of 3 to 6 s, or the ringing is cut.",
-  "Put 3 to 5 key-tracked band-passes in parallel behind the comb as the body, and cross-fade two such sets slowly.",
+  "Put 3 to 5 key-tracked band-passes in parallel behind the comb as the body, and cross-fade two such sets slowly. For wood or metal at 1, 2.8, 5.4 and 8.9 times the note, Q 10 to 30, one turn of the cross-fade in 8 to 20 s (estimates).",
   "Play a chord with 30 to 80 ms between the notes so that they enter one after another.",
-  "Add a dotted ping-pong delay and a big reverb whose input is low-passed at 4 to 6 kHz."
+  "Add a dotted ping-pong delay and a big reverb whose input is low-passed at 4 to 6 kHz. Delay 30 to 50 % feedback at 20 % mix, reverb 6 to 12 s at 30 to 50 % (estimates)."
  ],
  "settings": [
   {
@@ -166,7 +166,7 @@
   },
   {
    "name": "Voice into a chord-like drone",
-   "change": "A looped spoken phrase, played from notes. In this order: a reverb of 3 to 6 s that smears the words, a resonator on the root in a low octave with raised intensity and decay, a low-pass at 2 to 5 kHz that moves slowly, echo and a second reverb. A clear low cut at 150 to 250 Hz, a narrow dip where it bites. With the reverb only at the end the words stay recognisable. It is wide enough without a widener. Any sample becomes a pad in key. The Hz and s are our estimate."
+   "change": "A looped spoken phrase, played from notes. In this order: a reverb of 3 to 6 s that smears the words, a resonator on the root in a low octave with raised intensity and decay, a low-pass at 2 to 5 kHz that moves slowly, echo and a second reverb. A clear low cut at 150 to 250 Hz, a narrow dip where it bites. With the reverb only at the end the words stay recognisable. It is wide enough without a widener. Any sample becomes a pad in key. Estimate: the Hz and s."
   }
  ],
  "notes": [
@@ -182,7 +182,8 @@
   "comb-filters",
   "modal-resonators",
   "resonators-as-effects",
-  "granular-cloud-pad"
+  "granular-cloud-pad",
+  "chord-resonator"
  ],
  "terms": [
   "resonator pad",

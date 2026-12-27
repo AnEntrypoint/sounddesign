@@ -18,7 +18,7 @@
   {
    "name": "Attack, bass and pluck",
    "sweet": "0 ms",
-   "range": "0 to 3 ms (end estimated)",
+   "range": "0 to 3 ms",
    "below": "cannot go lower; with a random start phase the step can click",
    "above": "the transient softens and the note sits behind the beat",
    "moves": "a start phase at a zero crossing allows a true 0",
@@ -27,7 +27,7 @@
   {
    "name": "Attack and release, pad",
    "sweet": "2.5 to 4 s",
-   "range": "0.2 to 8 s (ends estimated)",
+   "range": "0.2 to 8 s",
    "below": "the pad begins to read as a stab or an organ",
    "above": "the chord arrives after it is needed and chords blur into each other",
    "moves": "tempo and chord length; a slower chord change takes a longer attack",
@@ -54,7 +54,7 @@
   {
    "name": "Decay of a rolling 16th",
    "sweet": "exactly 1/16, reaching zero: 105 ms at 143 BPM",
-   "range": "60 to 100 % of a 16th (lower end estimated)",
+   "range": "60 to 100 % of a 16th",
    "below": "the roll turns into ticks with holes",
    "above": "notes overlap and their phases add or cancel",
    "moves": "tempo",
@@ -72,7 +72,7 @@
   {
    "name": "Decay, stab",
    "sweet": "100 to 500 ms",
-   "range": "50 ms to 1.2 s (ends estimated)",
+   "range": "50 ms to 1.2 s",
    "below": "a tick without a chord",
    "above": "it becomes a short pad and covers the next hit",
    "moves": "tempo and how much delay follows",
@@ -90,7 +90,7 @@
   {
    "name": "Swell on cutoff, drive and resonance",
    "sweet": "attack 0.5 to 1 s, sustain about 30 %, release 1.5 to 2 s like the level release",
-   "range": "0.2 to 3 s attack (ends estimated)",
+   "range": "0.2 to 3 s attack",
    "below": "reads as a hit",
    "above": "the peak falls after the note is let go",
    "moves": "note length: the peak belongs in the first half of the note",
@@ -102,7 +102,7 @@
    "range": "2 ms to 1 s",
    "below": "layers stack into one pointed peak",
    "above": "two separate sounds are heard",
-   "moves": "750 ms was the taught upper value for a flute tone",
+   "moves": "750 ms is the upper end for a flute tone",
    "basis": "estimate"
   }
  ],
@@ -114,9 +114,9 @@
  ],
  "faults": [
   {
-   "hear": "Click at the start of notes",
-   "cause": "the wave starts away from zero, or the attack is 0 with a random phase",
-   "fix": "fix the start phase at a zero crossing; if that is not possible use 1 to 3 ms of attack"
+   "hear": "Click or painful snap at the start of notes",
+   "cause": "the wave starts away from zero, the attack is 0 with a random phase, or a very steep drawn curve has no smoothing",
+   "fix": "Fix the start phase at a zero crossing. If that is not possible use 1 to 3 ms of attack, or raise the smoothing of the drawn curve by a hair"
   },
   {
    "hear": "Click at the end of notes",
@@ -144,11 +144,6 @@
    "fix": "shorten the notes a little and add a few ms of release"
   },
   {
-   "hear": "Drawn snap sounds painfully sharp",
-   "cause": "smoothing 0 on a very steep curve",
-   "fix": "raise the smoothing by a hair, or bend the first segment"
-  },
-  {
    "hear": "The start tone comes back at the end of a drum or pluck",
    "cause": "The envelope on FM depth or pitch ends before the level does",
    "fix": "A longer release or a hold on that envelope"
@@ -162,10 +157,6 @@
   {
    "name": "Per-partial decay",
    "change": "In an additive oscillator give every partial its own decay time: low ones long, high ones short, roughly a straight line or a steep curve after partial 2. It sounds like a filter closing, but phases stay fixed. A sharper curve is snappier."
-  },
-  {
-   "name": "Layered bands, each with its own curve",
-   "change": "Split a saw into harmonic 1, harmonics 2 and 3, and 4 upward. The top band gets the shortest curve, the low bands the longest. The staggered endings form a pluck with no filter at all. The same works as staggered openings for a slow pumping bass."
   },
   {
    "name": "Stab with a built-in room",
@@ -200,16 +191,13 @@
   "A tempo-synced one-shot LFO is an envelope with any number of points. Its smoothing or rounding control must be at 0 for a hard start. Several synths are more exact this way than with their standard envelopes; a default attack may stand slightly above true 0.",
   "Two ways to keep the last effect tidy: put a filter with a fast one-shot curve after chorus, distortion and delay, so the ring of the effects is gated too; or put the level curve on the oscillator so the reverb after it lives on.",
   "Inside one falling sweep, such as a kick, the level envelope works like an equaliser: a dip at a given moment removes the frequency the sweep passes at that moment.",
-  "For a kick with a detached click, let the level dip for a few ms after the click and then bring the body in.",
   "In our own work a one-voice sound that is struck again fades what was still sounding in 1 ms while the wave restarts; that is short enough to hide and long enough not to click. Edges of volume gates are rounded over about 3 ms.",
   "A drum sampler works better with an attack-triggered envelope with its own short decay than with an envelope follower, because the follower copies the tail of the drum.",
-  "If a synth's shortest attack is still audible, or it clicks at the end of a decay to zero, it is the wrong one for plucks. Use it for pads, or leave its level open and shape the sound with a separate level stage after the filter.",
   "Where the drive stands matters: a level stage behind the distortion keeps the dirt equal until the end of the note. In front of it the tone gets cleaner as the note fades, and noise stays up between notes.",
   "Pitch alone gives an endless tone that changes its notes. The rhythm comes from the gate, through an envelope, into the level. Build in this order and listen after each part.",
   "For percussive noise a level stage with an exponential response sounds more natural than a straight one. The decay seems shorter after the switch, so set the times again.",
   "A patch that is cut into rhythm by an LFO under one long note often has a slow attack. Played with separate sixteenths it needs attack 0 and no gate. Add the pumping as its own stage.",
   "A drawn gate and a slow attack above it work on two time scales: the gate cuts every step, an attack of about half a second softens the start of the phrase.",
-  "One hit with a start and an end: envelope. A motion that goes round under a held note: LFO. Decide before you turn a knob.",
   "Decay is a time, sustain is a height. A sustain of 50 % on a sweep from 200 to 100 Hz with 50 ms decay means: down to 150 Hz in 50 ms, and it stays there until the key is released. Release starts from whatever level is reached.",
   "If a change of the decay does nothing, it is longer than the note. Many synths start at 1 s, and a rolling bass note lasts 100 to 200 ms. Measure the note, start there, and then move in steps of a few ms: 100 against 150 ms is a big change on a bass.",
   "Articulation first, wave and effects after: the ear names a sound by its shape in time more than by its wave.",

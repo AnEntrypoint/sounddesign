@@ -10,7 +10,7 @@
   "Cut out silences and breath, level the pieces, set the root of the file if it has one.",
   "Play the file in a granular or slicing player. Lock the start of new pieces to the tempo, for example every second sixteenth. Start position fully random.",
   "Pitch each piece freely at random, then force everything to the scale of the track with a spectral pitch snap, or pick the notes by hand.",
-  "Before the snap: low cut at 200 Hz, dip the low mids, lift one mid band that holds the texture.",
+  "Before the snap: low cut at 200 Hz, 3 to 4 dB less at 250 to 500 Hz, 3 to 6 dB more in one band at 800 Hz to 2 kHz that holds the texture (estimates).",
   "After the snap: tame sharp resonances, low cut again, limiter.",
   "Hold one note, print several loops of 8 bars, keep the best.",
   "Load the best loop again and play it with a simple rhythm. Each note starts at another place.",
@@ -164,10 +164,6 @@
    "change": "Play the loop in order with 5 to 10 % random position and a small lift in pitch at the end of the pattern."
   },
   {
-   "name": "Climbing chop",
-   "change": "One syllable, repeats ever closer, gain fading in, pitch bending up, last one on the drop. See risers."
-  },
-  {
    "name": "Crystal pad",
    "change": "The same chops held long into a shimmer reverb. See choir-and-vocal-pad."
   },
@@ -189,7 +185,7 @@
   },
   {
    "name": "Endless chant that turns into triplets",
-   "change": "Cut one sustained vowel out of a chant and load it in a sampler: the natural onset plays once, then a loop runs inside the steady part with a cross-fade of 10 to 40 ms. Let the held note start under the end of the real phrase: attack 50 to 200 ms on the copy, a short fade out on the original, and nobody hears the join. Then a volume gate on a grid of 6 or 12 whose DEPTH goes from 0 to full over one or two bars: the endless note starts to chop. Phrase and gated note into one group: low cut, dark echo at 1/8 or 1/8 triplet, nearly a slap, then reverb. One note in the key of the bass. In the silence after a build it leads into a triplet drop. Place single ungated vowels sparsely in the section before, so the ear knows the voice. The ms are our estimate."
+   "change": "Cut one sustained vowel out of a chant and load it in a sampler: the natural onset plays once, then a loop runs inside the steady part with a cross-fade of 10 to 40 ms. Let the held note start under the end of the real phrase: attack 50 to 200 ms on the copy, a short fade out on the original, and nobody hears the join. Then a volume gate on a grid of 6 or 12 whose DEPTH goes from 0 to full over one or two bars: the endless note starts to chop. Phrase and gated note into one group: low cut, dark echo at 1/8 or 1/8 triplet, nearly a slap, then reverb. One note in the key of the bass. In the silence after a build it leads into a triplet drop. Place single ungated vowels sparsely in the section before, so the ear knows the voice. Estimate: the ms."
   },
   {
    "name": "Voice on the hits of a conga",
@@ -213,11 +209,9 @@
   "call-and-response",
   "one-sample-many-sounds",
   "breakbeats",
-  "polyrhythm-and-swing",
-  "gated-chord-lead",
   "tuning-recordings",
-  "hooks",
-  "vocal-chain"
+  "vocal-chain",
+  "risers"
  ],
  "terms": [
   "vocal hook",

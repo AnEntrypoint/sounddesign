@@ -177,15 +177,15 @@
   },
   {
    "name": "Saw for the note, FM for the grind",
-   "change": "Two full patches on the same notes. One: a plain saw into a hard clip. Two: one oscillator modulating another, index 2 to 5, some feedback, into a sine folder. Each has a high-pass of 150 to 300 Hz in front of its shaper and its own distortion of another type. Then one common chain of echo and reverb. Turn the levels down, since the sum clips. For long passages move a high-pass on the channel instead of a low-pass: the lead thins and fills again but stays bright. The numbers are our estimate."
+   "change": "Two full patches on the same notes. One: a plain saw into a hard clip. Two: one oscillator modulating another, index 2 to 5, some feedback, into a sine folder. Each has a high-pass of 150 to 300 Hz in front of its shaper and its own distortion of another type. Then one common chain of echo and reverb. Turn the levels down, since the sum clips. For long passages move a high-pass on the channel instead of a low-pass: the lead thins and fills again but stays bright. Estimate: all numbers."
   },
   {
    "name": "Noise tick for a drowned lead",
-   "change": "A synth that plays only slightly coloured noise with the notes of the lead: level from zero, attack 0 to 2 ms, decay 10 to 40 ms, sustain 0. EQ most lows out, 1 kHz and up. Into one group with the dry and the wet print of the lead, then a valve-type compressor with 3 to 6 dB of work, so that tick and lead become one attack. Turn it up until you hear it, then back a little. Zero attack is a sharp click, a tiny rise is softer. The numbers are our estimate. A last resort: on a lead that is already plucky it only makes peaks. Mute it in the emptier parts."
+   "change": "A synth that plays only slightly coloured noise with the notes of the lead: level from zero, attack 0 to 2 ms, decay 10 to 40 ms, sustain 0. EQ most lows out, 1 kHz and up. Into one group with the dry and the wet print of the lead, then a valve-type compressor with 3 to 6 dB of work, so that tick and lead become one attack. Turn it up until you hear it, then back a little. Zero attack is a sharp click, a tiny rise is softer. Estimate: all numbers. A last resort: on a lead that is already plucky it only makes peaks. Mute it in the emptier parts."
   },
   {
    "name": "Sparkle by arpeggio",
-   "change": "A saw arpeggio lies quietly on top of a held sound: one or two octaves up, sixteenths, 12 to 18 dB under it by our estimate. It gives the still sound a fine moving texture."
+   "change": "A saw arpeggio lies quietly on top of a held sound: one or two octaves up, sixteenths, 12 to 18 dB under it (estimate). It gives the still sound a fine moving texture."
   },
   {
    "name": "Morph through four leads",

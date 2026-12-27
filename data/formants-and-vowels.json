@@ -169,7 +169,7 @@
   },
   {
    "name": "Vocal peaks that part",
-   "change": "A saw through a high-pass and a band-pass, both resonant, each moved by its own slow chaos. They cross and part as no mouth can: between voice and lead. Diode distortion after it. See acid-lead."
+   "change": "A saw through a high-pass and a band-pass, both resonant, each moved by its own slow chaos. They cross and part as no mouth can: between voice and lead. Diode distortion after it. See two-peak-lead."
   },
   {
    "name": "Stack of band-passes",
@@ -177,7 +177,7 @@
   },
   {
    "name": "Vowel in the oscillator",
-   "change": "A formant or speech oscillator needs no filter. Distort it in front of the level stage, so each note has equal dirt, then close it with the envelope. Move the formant with a slow sine at small depth and the decay with a clocked random value."
+   "change": "A formant or speech oscillator needs no filter. Distort it in front of the level stage, so each note has equal dirt, then close it with the envelope. Move the formant with a slow sine at small depth and the decay with a clocked random value. For a throaty singing line use one voice, glide of 60 to 120 ms, notes between 100 and 400 Hz, and move all controls that shape the vowel, often two or three, at the same time by smooth drawn curves that ignore the grid, each over 30 to 70 % of its travel. A still setting is only a nasal organ. Estimate: glide, register and travel."
   },
   {
    "name": "Formant shift on a recording",
@@ -197,11 +197,11 @@
   },
   {
    "name": "Talking pluck from two band-passes",
-   "change": "One saw. Two band-passes with the same raised resonance, Q 8 to 15, their centres 5 to 9 semitones apart, linked, so that one control moves both and the gap stays. Side by side for a vowel, in a row for a sharper tone. Level: sustain 0, decay 80 to 200 ms. A new random value for each note moves both; set its range so that the lowest value does not boom, or cut the lows. Sixteenths on the root alone. Echo and quite much reverb, if only kick, bass and percussion play beside it. For psytrance, dub and chill-out. The numbers are our estimate."
+   "change": "One saw. Two band-passes with the same raised resonance, Q 8 to 15, their centres 5 to 9 semitones apart, linked, so that one control moves both and the gap stays. Side by side for a vowel, in a row for a sharper tone. Level: sustain 0, decay 80 to 200 ms. A new random value for each note moves both; set its range so that the lowest value does not boom, or cut the lows. Sixteenths on the root alone. Echo and quite much reverb, if only kick, bass and percussion play beside it. For psytrance, dub and chill-out. Estimate: all numbers."
   },
   {
    "name": "Three band-passes side by side",
-   "change": "A saw into three band-passes in parallel, Q 8 to 15, nothing dry, so that only the vowel bands are left. Start with the usual values of a formant chart for A, E and O, given in the steps and in the row of the third peak, then correct by ear while the note sounds. One control walks from vowel to vowel along a curve for each band. A random value drawn at note start and held gives each note a new syllable. Side by side is far more like a voice than three raised peaks on the full sound. More Q and gain makes it whistle. The method is taught, all frequencies come from general charts and count as our estimate, as does the Q."
+   "change": "A saw into three band-passes in parallel, Q 8 to 15, nothing dry, so that only the vowel bands are left. Start with the usual values of a formant chart for A, E and O, given in the steps and in the row of the third peak, then correct by ear while the note sounds. One control walks from vowel to vowel along a curve for each band. A random value drawn at note start and held gives each note a new syllable. Side by side is far more like a voice than three raised peaks on the full sound. More Q and gain makes it whistle. Estimate: the Q and all frequencies, which come from general charts."
   },
   {
    "name": "One note, random vowels",
@@ -229,7 +229,7 @@
   },
   {
    "name": "Narrowing pulse",
-   "change": "Draw ONE short pulse per cycle, the rest flat. Second frame: the same pulse squeezed to a third of its width. Moving between them raises a formant while the repeat rate, and so the pitch, stays. Move it by an envelope of 100 to 400 ms or a slow LFO. Low notes, 50 to 150 Hz, speak best. A plain table costs little, additive reading with many partials is needed only if spectral filters follow. The times are our estimate."
+   "change": "Draw ONE short pulse per cycle, the rest flat. Second frame: the same pulse squeezed to a third of its width. Moving between them raises a formant while the repeat rate, and so the pitch, stays. Move it by an envelope of 100 to 400 ms or a slow LFO. Low notes, 50 to 150 Hz, speak best. A plain table costs little, additive reading with many partials is needed only if spectral filters follow. Estimate: the times."
   }
  ],
  "notes": [
@@ -243,8 +243,8 @@
   "For a lead in the background: vowel filter with strength and a random value on the vowel, chorus, distortion, echo, and a lift in the low mids. A formant filter that lets only its middle band pass talks most clearly. Types that keep lows and highs sound more real and talk less.",
   "An echo that suits a vowel lead: a dotted eighth made of two taps, spread left and right, behind a light feedback or movement distortion.",
   "Moving formants needs a smooth source. On a stepped, grainy one it only sounds like a bit crusher.",
-  "A vowel filter with two axes: an LFO on each, with different speeds, 0.1 to 0.5 Hz and about one and a half times that by our estimate. The vowels then do not repeat. Behind it phaser or flanger and a gate.",
-  "Pitch and formant are two controls. Linked, a shifted voice stays itself. Unlinked, move the formant alone and the voice turns alien while the melody stays: up to about 3 semitones reads as another singer, 5 to 12 as a creature, by our estimate."
+  "A vowel filter with two axes: an LFO on each, with different speeds, 0.1 to 0.5 Hz and about one and a half times that (estimate). The vowels then do not repeat. Behind it phaser or flanger and a gate.",
+  "Pitch and formant are two controls. Linked, a shifted voice stays itself. Unlinked, move the formant alone and the voice turns alien while the melody stays: up to about 3 semitones reads as another singer, 5 to 12 as a creature (estimate)."
  ],
  "related": [
   "choir-and-vocal-pad",
@@ -253,7 +253,8 @@
   "resonance",
   "robotic-lead",
   "acid-lead",
-  "growl-bass"
+  "growl-bass",
+  "two-peak-lead"
  ],
  "terms": [
   "talking",
