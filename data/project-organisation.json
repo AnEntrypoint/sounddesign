@@ -24,7 +24,7 @@
    "below": "no overview",
    "above": "groups that hold one channel",
    "moves": "main leads apart from atmospheres are a common fifth",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Controls shown for a sound",
@@ -142,6 +142,18 @@
   {
    "name": "Small tools",
    "change": "If you never touch most controls of an effect, a version with three blocks and good defaults does the same job faster. Missing functions are often solved by routing round a simple tool. Save that routing."
+  },
+  {
+   "name": "Sleeping sounds in the template",
+   "change": "Favourite risers, basses and instruments stand in the template as switched-off tracks. Wake one, transpose it to the key, done. Quicker than searching samples, and it is in tune. Freezing whole tracks belongs to the mix, switching off to writing."
+  },
+  {
+   "name": "One project, one folder",
+   "change": "A new folder for every track, with all versions, recordings and samples inside. Copy each sample you drag in, also one you only try out. Otherwise a crash or a new computer leaves you with a project without its sounds. Unused files go later by exporting a trimmed copy, which is also the right form to send to somebody."
+  },
+  {
+   "name": "Window layouts on keys",
+   "change": "One for arranging, one for mixer, spectrum and levels, one for synth and spectrum, and one with kick, bass and the duck together, since these three are always set against each other."
   }
  ],
  "notes": [
@@ -151,7 +163,11 @@
   "No program is better as such. The one in which you finish more is yours.",
   "With one hour an evening each saved step counts double.",
   "Load only what you use. Terabytes that nobody opens cost time at every start.",
-  "Colour, name and order the same in all projects. See also finishing."
+  "Colour, name and order the same in all projects. See also finishing.",
+  "Look for daily tasks that take several clicks, render with effects, reverse, change the grid, change the layout, and give each a button with a plain name. The gain is less the seconds than that you keep thinking about the music.",
+  "Let playback jump back to its start point on stop. For drums: play two bars, change, hear the same two bars again.",
+  "Keep the editable originals muted at the start of the project and work with the joined copy.",
+  "Write tempo, key and scale into the file names or a note in the project."
  ],
  "related": [
   "preset-hygiene",
@@ -160,7 +176,9 @@
   "ideas-and-working-modes",
   "resampling-and-freezing",
   "collaboration",
-  "one-sample-many-sounds"
+  "one-sample-many-sounds",
+  "recording-and-latency",
+  "audio-editing"
  ],
  "terms": [
   "template",

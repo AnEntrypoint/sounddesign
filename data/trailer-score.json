@@ -154,7 +154,8 @@
   "Placing a found sample becomes easy with markers: which part does it suit?",
   "Record rolls at half speed and squeeze them back, see playing-parts-in.",
   "Keep accidents that sound good.",
-  "Different channels for hits and accents mean different EQ too: hits want weight at 50 to 120 Hz, accents attack at 2 to 5 kHz (our estimate)."
+  "Different channels for hits and accents mean different EQ too: hits want weight at 50 to 120 Hz, accents attack at 2 to 5 kHz (our estimate).",
+  "How to write the single parts so that players could play them: orchestral-writing."
  ],
  "related": [
   "adaptive-game-music",
@@ -164,7 +165,8 @@
   "tension-and-release",
   "risers",
   "playing-parts-in",
-  "collaboration"
+  "collaboration",
+  "orchestral-writing"
  ],
  "terms": [
   "cinematic",

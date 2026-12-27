@@ -212,7 +212,8 @@
   "The same gates on a tuned oscillator give a synth part with the same groove. Fade between noise and synth with one control.",
   "Mute the first hat of each bar when kick and bass land there together. The hit gets a bigger boom.",
   "A short open hat with a ROUNDED fade, 60 to 150 ms by our estimate, sits better between fast bass notes than one that is cut off straight.",
-  "For very short hits a fade on the audio clip is cleaner and more exact than the envelope of a sampler."
+  "For very short hits a fade on the audio clip is cleaner and more exact than the envelope of a sampler.",
+  "A groove from straight sixteenths, by accents on every third note and a weak hand: drum-programming."
  ],
  "related": [
   "noise-as-a-source",
@@ -221,7 +222,8 @@
   "synth-percussion",
   "velocity-and-ghost-notes",
   "psytrance-grid",
-  "probability-and-sequencers"
+  "probability-and-sequencers",
+  "drum-programming"
  ],
  "terms": [
   "hihat",

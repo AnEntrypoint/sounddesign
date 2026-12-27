@@ -1,0 +1,151 @@
+{
+ "slug": "chords-and-voicing",
+ "title": "Chords and voicing",
+ "section": "music",
+ "summary": "Which chords a minor key offers, how to spread them so that they sound large, and how fast they may change over electronic drums.",
+ "choose": "Use it for intros, breaks, pads and anything with a progression. While a bass stays on one root keep to the root chord, see melody-and-scale. For the sound of a stab see dark-chord-stab and gated-chord-lead.",
+ "why": "Notes that lie close together in a low register rub and blur. The same notes spread over several octaves each get a place, and the ear can follow every voice. A steady pace of changes becomes a rhythm of its own that the listener leans on, and a change off that pace is heard as a mistake.",
+ "steps": [
+  "Choose one key and build triads only from its notes: take a scale note, skip one, take the next, skip one.",
+  "In C minor this gives C minor, G minor and E flat major among others. Major chords inside a minor key are normal.",
+  "Find a row of two to four chords on a plain piano sound. Decide the order by ear.",
+  "Fix one pace: a change every half bar, every bar or every two bars.",
+  "Spread each chord: root low, the other notes one by one over the next two or three octaves, one note for each voice.",
+  "Lead each voice to the nearest note of the next chord.",
+  "Add passing notes between the chords in one voice only.",
+  "Give the full row to intro and break. When the bass comes in, reduce it to the root chord."
+ ],
+ "settings": [
+  {
+   "name": "Pace of the changes",
+   "sweet": "one chord per bar or per two bars",
+   "range": "1/2 to 4 bars",
+   "below": "hectic, pads never open",
+   "above": "static",
+   "moves": "keep it regular, tempo decides",
+   "basis": "once"
+  },
+  {
+   "name": "Chords in a row",
+   "sweet": "2 to 4",
+   "range": "1 to 8",
+   "below": "a drone, may be right",
+   "above": "nobody remembers it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spread of one chord",
+   "sweet": "2 to 3 octaves",
+   "range": "1 to 4 octaves",
+   "below": "one lump in the middle",
+   "above": "top and bottom have nothing to do with each other",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lowest interval",
+   "sweet": "an octave or a fifth below about 130 Hz",
+   "range": "no third below about 130 Hz",
+   "below": "no harm at this end",
+   "above": "growl and mud",
+   "moves": "C3 as the border",
+   "basis": "estimate"
+  },
+  {
+   "name": "Different voices",
+   "sweet": "3 to 4",
+   "range": "2 to 6",
+   "below": "no chord",
+   "above": "crowded",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Step of a voice between chords",
+   "sweet": "0 to 2 scale steps",
+   "range": "up to a fourth",
+   "below": "voice stands, good",
+   "above": "jumps are heard as a new part",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Each voice alone can be sung.",
+  "The change is expected and still welcome.",
+  "With the kick and bass added nothing gets muddy."
+ ],
+ "faults": [
+  {
+   "hear": "Chord small and thick",
+   "cause": "all notes within one hand on the piano",
+   "fix": "Open it over two or three octaves"
+  },
+  {
+   "hear": "Changes feel accidental",
+   "cause": "irregular distances",
+   "fix": "Set one pace, or make one exception on purpose"
+  },
+  {
+   "hear": "Chord sounds wrong in the key",
+   "cause": "its middle note is not in the scale",
+   "fix": "Move this note by a semitone: E flat minor becomes E flat major in C minor"
+  },
+  {
+   "hear": "Drive is gone in the drop",
+   "cause": "the full progression goes on over the bass",
+   "fix": "Root chord only, progression back in the break"
+  },
+  {
+   "hear": "Bass and chord collide when the line moves",
+   "cause": "voices cross into the low octave",
+   "fix": "Transpose the part, or let the bass play only the accents"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Growing chord",
+   "change": "The same progression four times. Bar one: one voice. Bar two: the third joins. Bar three: the fifth. Then octaves. A rise with no new instrument and no filter."
+  },
+  {
+   "name": "Two tunes that make the harmony",
+   "change": "Write an upper and a lower line together on a piano sound. While one moves the other holds. Each has to work alone and both are better together. Only then choose instruments, first from those already in the piece."
+  },
+  {
+   "name": "Chords from a melody",
+   "change": "No chords come to mind? Let a tool suggest a row that fits the notes of the lead. Take one or two away, move some onto the grid, change the order. The suggestion is a start and no result."
+  },
+  {
+   "name": "Melody over a chord",
+   "change": "Any note of the scale fits. Repeat a short figure with an odd length, 3 or 5 steps, over the row."
+  }
+ ],
+ "notes": [
+  "Major scale in steps: two, two, one, two, two, two, one semitones. Natural minor: two, one, two, two, one, two, two. The pattern is the same from every start note.",
+  "Major or minor names the distances inside the chord, not the mood of the piece.",
+  "Notes outside the scale give tension when you know which one you break and where it goes."
+ ],
+ "related": [
+  "melody-and-scale",
+  "tension-and-release",
+  "orchestral-writing",
+  "evolving-pad",
+  "dark-chord-stab",
+  "gated-chord-lead",
+  "intros-and-breaks",
+  "modal-and-microtonal-lines"
+ ],
+ "terms": [
+  "progression",
+  "triad",
+  "minor",
+  "major",
+  "voicing",
+  "open chord",
+  "harmonic rhythm",
+  "voice leading",
+  "inversion",
+  "harmony"
+ ]
+}

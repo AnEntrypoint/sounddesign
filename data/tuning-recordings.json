@@ -115,12 +115,23 @@
   {
    "name": "Resonator on an untuned source",
    "change": "If a recording has no clear pitch give it one: a resonator on the root, found by note and then tuned finely by ear."
+  },
+  {
+   "name": "Whole vocal from another track",
+   "change": "Separate the voice, traces of the instruments remain. Find the tempo by tapping, stretch it to the project. Find the note round which most phrases hover and shift everything so that THIS note becomes the root, C to F sharp for example, up or down by ear. That sounds more natural than forcing each note. Have the rights to use it."
+  },
+  {
+   "name": "Major voice in a minor track",
+   "change": "Choose the voice for its mood, even in the wrong key. Shift the phrase to the root of the track. Then lower only the notes that clash: from C major to C minor E becomes D sharp, B becomes A sharp, and A becomes G sharp where it occurs. By moving a few more notes the phrase gets a new end, and you have a second version."
   }
  ],
  "notes": [
   "Editing after the fact keeps the formants better than a live corrector.",
   "When a sample folder has the root at the start of each name this page is needed less often, see preset-hygiene.",
-  "Snapping to a scale keeps the contour of a melody and removes its wrong notes. Check the long notes by ear all the same."
+  "Snapping to a scale keeps the contour of a melody and removes its wrong notes. Check the long notes by ear all the same.",
+  "Hard steps between moved notes sound cut. A short rounded rise or fall between them makes the edit natural.",
+  "Snap to pitch fully when the key moves, less for a single note. The wobble inside a note stays, 0 to 30 % straightened by our estimate, all of it only for a robot.",
+  "If a shifted phrase still does not fit, loop the track and move the phrase from a keyboard until it sits. Quicker than calculating."
  ],
  "related": [
   "vocal-chop",
@@ -129,7 +140,8 @@
   "melody-and-scale",
   "resonators-as-effects",
   "atmosphere-from-a-recording",
-  "one-sample-many-sounds"
+  "one-sample-many-sounds",
+  "audio-editing"
  ],
  "terms": [
   "pitch correction",

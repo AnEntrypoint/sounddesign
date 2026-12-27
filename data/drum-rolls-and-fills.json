@@ -207,7 +207,9 @@
   "For a stutter from a printed loop, with a loop length for each slice, see sliced-fills.",
   "Rolls of unequal length: one gate starts the burst, a random value sets the number of hits, a regular kick runs below.",
   "Random fast repeats inside single steps of a kick, with changing density, pitch and level, make a fill. Keep them off the main pulse.",
-  "Before a drop play only the fill, without the beat under it, and mute the acoustic crashes. See pre-drop."
+  "Before a drop play only the fill, without the beat under it, and mute the acoustic crashes. See pre-drop.",
+  "Repeat the TRIGGER and not a slice of audio when a synth plays the part. It keeps running, so cutoff and decay can still be turned during the roll and the fill gets a shape.",
+  "A roll or fill with the body of a drummer: drum-programming."
  ],
  "related": [
   "breakbeats",
@@ -217,7 +219,8 @@
   "transitions",
   "delay-throws",
   "sliced-fills",
-  "pre-drop"
+  "pre-drop",
+  "drum-programming"
  ],
  "terms": [
   "snare roll",

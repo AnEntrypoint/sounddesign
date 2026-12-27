@@ -222,6 +222,10 @@
   {
    "name": "Filter in front of the echo",
    "change": "To fade a sequence out or in put the filter BEFORE the echo and not on the channel: the bright repeats still ring while the dry part is already closed."
+  },
+  {
+   "name": "One knob from filter to space",
+   "change": "On a group: a high-pass that rises, 30 Hz to 1 kHz, and with the same knob a reverb that opens, for synths also an echo whose feedback grows. The thinner the sound the more echo. It covers the hole that the lows leave and is more alive than a bare filter. The ends are our estimate, keep the feedback under 85 %."
   }
  ],
  "notes": [
@@ -233,7 +237,8 @@
   "Stuck in a loop that sounds good and leads nowhere? Build the way out first. Throw a transition on it and listen where it goes. Keep three kinds ready: one that does everything with a switch, simple ones to combine, and detailed ones with controls for filter in, filter out and the effect.",
   "One clean filter with a single control behind a finished FM sequence, swept in and out, is enough of a transition. The sequence itself stays as it is.",
   "One single hit of a harsh signature lead right at the break is stronger than a line of it.",
-  "Before you add a pad for the background raise reverb and feedback on a lead that is already there at the end of its part. The atmosphere then belongs to the track."
+  "Before you add a pad for the background raise reverb and feedback on a lead that is already there at the end of its part. The atmosphere then belongs to the track.",
+  "A pull into the drop made from your own bass or kick: reverse-and-swell."
  ],
  "related": [
   "risers",
@@ -247,7 +252,8 @@
   "goa-arp",
   "sync-lead",
   "sliced-fills",
-  "pre-drop"
+  "pre-drop",
+  "reverb-as-instrument"
  ],
  "terms": [
   "fill",

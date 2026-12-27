@@ -1,0 +1,155 @@
+{
+ "slug": "intensity-layers",
+ "title": "Intensity layers",
+ "section": "music",
+ "summary": "One loop written as about seven layers that can be faded in and out by a single value, for games, live sets and any part whose length nobody knows.",
+ "choose": "Take it when music has to follow danger, mood or a crowd and be ready to change at any moment. When notes themselves shall react see adaptive-game-music. With a fixed length write an arrangement: track-structure.",
+ "why": "All layers run all the time in step, and only their levels move. So the music can grow or shrink at any point without a cut. The listener reads density, register and drums as danger long before level.",
+ "steps": [
+  "Write the fullest version first, all layers together, one loop in one key.",
+  "Sort the layers by tension: pad or a few drums, a rhythm layer, a second drum layer that only adds drive, a siren, a choir or arpeggio, the bass, heavy drums with the loudest lead last.",
+  "Render every layer as a loop of its own, all of exactly the same length.",
+  "Set the end of the loop to the end of the file and the repeat to endless.",
+  "Give each layer a curve over one value from 0 to 100. Let the curves overlap.",
+  "Let early layers leave again when they are too much or too airy.",
+  "Mute and combine at random. Every combination has to work.",
+  "Sweep the value slowly from end to end and back and listen only to the changes."
+ ],
+ "settings": [
+  {
+   "name": "Layers",
+   "sweet": "7",
+   "range": "4 to 10",
+   "below": "steps are heard",
+   "above": "nobody notices one more",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Heaviest layer at full level",
+   "sweet": "at about 90 of 100",
+   "range": "80 to 100",
+   "below": "peak comes too early",
+   "above": "never reached",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Airy pad leaves",
+   "sweet": "a little before 50",
+   "range": "30 to 70",
+   "below": "cold start",
+   "above": "soft in the wrong place",
+   "moves": "energy is wanted then and not air",
+   "basis": "once"
+  },
+  {
+   "name": "Early big drums leave",
+   "sweet": "as the heaviest drums come in",
+   "range": "a short overlap of 5 to 10",
+   "below": "a hole",
+   "above": "two drum kits, too much",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Width of a fade on the scale",
+   "sweet": "10 to 20 of 100",
+   "range": "5 to 40",
+   "below": "a switch",
+   "above": "always half there",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Smoothing of the value",
+   "sweet": "0.5 to 2 s",
+   "range": "0.1 to 5 s",
+   "below": "jumps",
+   "above": "reacts late",
+   "moves": "quick upwards, slow downwards",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop length",
+   "sweet": "8 to 16 bars",
+   "range": "4 to 32 bars",
+   "below": "heard as a loop",
+   "above": "large files",
+   "moves": "the same for all layers",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At any place of the value it sounds like a finished piece.",
+  "Sweeping down is as convincing as sweeping up.",
+  "No click and no gap at the end of the loop after ten rounds."
+ ],
+ "faults": [
+  {
+   "hear": "A layer stops after one round, or there is a gap",
+   "cause": "loop end or repeat not set",
+   "fix": "End marker on the last sample, repeat endless"
+  },
+  {
+   "hear": "Top of the scale is a wall",
+   "cause": "layers are only added",
+   "fix": "Take earlier ones out as the heaviest come in"
+  },
+  {
+   "hear": "Two layers clash in one rare combination",
+   "cause": "only the planned order was tested",
+   "fix": "Random mutes while you write"
+  },
+  {
+   "hear": "Sounds do not suit the theme",
+   "cause": "first drafts were kept",
+   "fix": "Swap them now, same name and same length, only a new export"
+  },
+  {
+   "hear": "Level jumps with every step",
+   "cause": "layers were balanced alone",
+   "fix": "Balance them inside the full version"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Gliding siren",
+   "change": "One saw, one voice, glide ALWAYS on, also between notes that do not touch: 150 to 400 ms. A few notes on the root and its octaves. The sliding alone makes the alarm. It lies over drums in the middle of the scale. The time is our estimate."
+  },
+  {
+   "name": "Driven sine arpeggio",
+   "change": "A plain sine with a pluck of 100 to 250 ms, notes of the minor chord in 1/16. Distortion of 6 to 15 dB gives it the partials to be heard over drums. Echo after the drive. Pitch, pluck and distortion are taught, the numbers are our estimate."
+  },
+  {
+   "name": "Spare combinations",
+   "change": "Drums and pad alone can be the music of the ending screen or of a menu."
+  }
+ ],
+ "notes": [
+  "Get rough sounds through the whole chain into the finished product first, test there, and replace them afterwards.",
+  "In a live set the same idea is a row of stems with one fader for intensity. See live-set-from-stems.",
+  "More intensity can mean fewer layers with more weight."
+ ],
+ "related": [
+  "adaptive-game-music",
+  "track-structure",
+  "game-sounds",
+  "trailer-score",
+  "live-set-from-stems",
+  "tension-and-release",
+  "glide-and-legato"
+ ],
+ "terms": [
+  "interactive music",
+  "vertical layering",
+  "game audio",
+  "intensity",
+  "stems",
+  "dynamic music",
+  "middleware",
+  "alarm",
+  "siren",
+  "loop"
+ ]
+}

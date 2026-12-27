@@ -188,7 +188,10 @@
   "Put two parts as two curves in one analyser. Overlaps and gaps show at once, better than looking at one after the other.",
   "Where the harmonics of a note lie for a tracked notch or boost: 2nd at +12 semitones, 3rd at +19, 4th at +24, 8th at +36. Taking a harmonic out of the wave itself is cleaner. The notch is useful behind a distortion that brings it back, and it need not go to full depth.",
   "A moving filter with character is for sweeps, vowels and phase. Low cuts and corrections want a clean one that stands still. Do not let one tool do both.",
-  "Before any EQ check the octaves: register-choice. On whole mixes see mix-bus-and-mastering."
+  "Before any EQ check the octaves: register-choice. On whole mixes see mix-bus-and-mastering.",
+  "To bring a range forward cut a little just BELOW it. No level is spent.",
+  "A bell on the missing octave before a shelf: a shelf lifts everything above it too.",
+  "Wide sounds with much low end cover kick and bass even when they are quiet. Lower their lows, do not delete them. After each cut listen again: something that was hidden comes forward and needs its own correction."
  ],
  "related": [
   "levels-and-loudness",
@@ -199,7 +202,9 @@
   "reverb-choices",
   "register-choice",
   "mix-bus-and-mastering",
-  "band-splits-and-phase"
+  "band-splits-and-phase",
+  "produce-to-mix",
+  "mix-from-stems"
  ],
  "terms": [
   "equaliser",

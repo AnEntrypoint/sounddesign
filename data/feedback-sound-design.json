@@ -175,7 +175,8 @@
   "A frozen reverb should run without loss and without movement, else it slowly changes colour.",
   "Series, parallel, split by band, dry and wet, and feedback are five different instruments made of the same effects. Split low, mid and high with a chain each and you can wreck the top while the floor stands. A feedback line round a whole chain gives results no single effect has.",
   "A chain in a loop has a smallest delay of its own, about 20 ms. That length is also heard as a tone.",
-  "Coupled resonators and self-made loops need a button that empties them at once. Without it an endless ring can only be stopped by reloading the patch."
+  "Coupled resonators and self-made loops need a button that empties them at once. Without it an endless ring can only be stopped by reloading the patch.",
+  "A reverb whose output returns to its input rings like metal. Let a level follower open that return only while a hit sounds: reverb-as-instrument."
  ],
  "related": [
   "delay-throws",
@@ -185,7 +186,8 @@
   "transitions",
   "saturation-and-clipping",
   "resampling-and-freezing",
-  "multi-tap-echo"
+  "multi-tap-echo",
+  "reverb-as-instrument"
  ],
  "terms": [
   "self oscillation",

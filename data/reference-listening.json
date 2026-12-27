@@ -158,7 +158,9 @@
   "Ears adapt to bass above all. After an hour of too much sub a right mix seems thin, and from day to day bass seems louder or softer. A stored curve does not drift.",
   "The average spectrum of finished tracks shows where a problem may be. Mend it at the part that causes it. Look at it slowly, between the slowest setting and frozen, and use it as a pointer, not to let a matching EQ bend the sound.",
   "Music with vocals has fuller mids than instrumental club music, so compare within the style. Own tracks mastered by somebody good are ideal. A fine curve suits clean electronic mixes, a coarse one shows only the general tone.",
-  "A meter shows errors of 0.1 to 0.3 dB that no ear hears. Small steps matter on clean electronic low end, less elsewhere."
+  "A meter shows errors of 0.1 to 0.3 dB that no ear hears. Small steps matter on clean electronic low end, less elsewhere.",
+  "Lay two FROZEN averages over each other, yours and the trusted one, once for a part with only kick and bass and once for a full part. Moving curves can not be compared from memory. More in mix-from-stems.",
+  "Two hollows are normal in finished dance music: about 2 to 6 kHz, where the ear is most sensitive, and about 200 to 800 Hz, which leaves room for kick and bass."
  ],
  "related": [
   "recreating-a-sound",
@@ -169,7 +171,8 @@
   "what-makes-a-sound-good",
   "mix-bus-and-mastering",
   "ear-training",
-  "room-and-monitoring"
+  "room-and-monitoring",
+  "mix-from-stems"
  ],
  "terms": [
   "reference track",

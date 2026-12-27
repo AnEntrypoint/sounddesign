@@ -177,6 +177,10 @@
   {
    "name": "Body on the kick, whole snare beside it",
    "change": "Two versions of one noisy, slap-like sample. On the beats where the kick plays: no click, only noise and tail. A slow gate takes the first milliseconds away, all lows are cut, the front is trimmed and faded in, see compression-and-transients. The kick is the front of this snare. On the offbeats between the kicks: the untouched sample with its own click, one slightly left and one slightly right, or one to one side, 10 to 30 % by our estimate. Works for every sound that hits together with the kick."
+  },
+  {
+   "name": "Snare on a kick, safe for the limiter",
+   "change": "The snare always falls on a kick, so it needs no click of its own: fade it in a little, the kick supplies the front. Do not remove its low-mid hump, or its life goes, cut just beside it. Clip the snare or the percussion group with a soft curve. Then a volume shape of half a bar with a small dip exactly on the snare: about 3 dB less peak at almost the same loudness."
   }
  ],
  "notes": [
@@ -192,7 +196,8 @@
   "reverb-choices",
   "compression-and-transients",
   "drum-rolls-and-fills",
-  "eq-and-masking"
+  "eq-and-masking",
+  "group-clipping"
  ],
  "terms": [
   "snare mix",

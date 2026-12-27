@@ -180,6 +180,10 @@
   {
    "name": "Chord notes by chance",
    "change": "A held chord, an arpeggiator at 1/16 in random order, a low-pass with a short envelope. A held random value at 1/8 moves the cutoff low enough that some notes vanish. Order and brightness are both chance, so phrases seem to come and go. A very slow LFO in place of the random is the calm version."
+  },
+  {
+   "name": "Laser line on the root",
+   "change": "One saw, no detune, one voice. Low-pass, 40 to 60 % resonance, a filter envelope with no sustain and a decay of 60 to 150 ms: a short falling laser on every note. A synced LFO of 8 to 16 bars, NOT restarted by the notes, moves the same cutoff and also the DECAY, so the notes get longer as the filter opens. Turn both depths down when they share a target. Notes: only the root and its octave, a random rhythm over 2 bars. Ping-pong at dotted 1/8, lows cut, mix up to 40 %, feedback up to 70 %, a little reverb. It lies on top of a finished groove without a clash. The wiring, the notes and the echo are taught, filter and times are our estimate."
   }
  ],
  "notes": [

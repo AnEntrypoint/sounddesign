@@ -162,6 +162,10 @@
   {
    "name": "Silent oscillator as a staircase",
    "change": "For a synth without a scale snap and without an LFO that can stand still. A second oscillator, not heard, set to 0 Hz, its cycle drawn as the stairs of a scale, for minor steps of 2 1 2 2 1 2 2 semitones over 24 rows. It moves the pitch of the heard oscillator. Its PHASE is now the scale step: a hand, an LFO or a random value every 2/16 chooses the note. Depth 48 semitones, since the shape swings both ways. Trim the phase so that it ends exactly on the octave."
+  },
+  {
+   "name": "Curves inside single notes",
+   "change": "One controller to the depth of a vibrato, another one to the cutoff, with the base cutoff closed: no controller, no sound. Then draw curves INSIDE the notes: one opens slowly, the next gets a flourish of vibrato, a third just another filter position. A plain line begins to speak. Vibrato up to 30 cents by our estimate."
   }
  ],
  "notes": [

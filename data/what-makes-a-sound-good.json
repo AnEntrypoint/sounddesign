@@ -198,7 +198,8 @@
   "macros-and-playable-range",
   "eq-and-masking",
   "reference-listening",
-  "finishing"
+  "finishing",
+  "hooks"
  ],
  "terms": [
   "quality",

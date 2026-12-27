@@ -144,7 +144,12 @@
   "The same analyser in the same place in every project teaches your eye more than a better one that changes.",
   "Judge equipment after months of use. First impressions are about novelty, small faults only show in daily work.",
   "For travel the plain things count: direct monitoring, loopback, a spare port.",
-  "A correct setup that takes too many clicks is skipped. That is the real reason for a template."
+  "A correct setup that takes too many clicks is skipped. That is the real reason for a template.",
+  "One correction tool alone changed the level by 6.5 dB. On the master it falsifies every meter and is printed into the file.",
+  "Always at hand: a spectrum with the stored curve of a finished track, loudness and dynamics, the stereo field. Since they stay the same from project to project you learn what normal looks like.",
+  "Always mixing too bright? Turn the tweeters up, and you will add less. A hard room is not cured by that, absorbers do it.",
+  "Loudness, average level and dynamics meters disagree, since each averages in its own way. Compare them, mostly the lows against the rest, and never rely on one number.",
+  "Speakers on last and off first: an interface powered over USB can send a loud pop. See recording-and-latency."
  ],
  "related": [
   "judging-by-ear",
@@ -152,7 +157,8 @@
   "project-organisation",
   "levels-and-loudness",
   "mix-bus-and-mastering",
-  "ear-training"
+  "ear-training",
+  "recording-and-latency"
  ],
  "terms": [
   "monitoring",

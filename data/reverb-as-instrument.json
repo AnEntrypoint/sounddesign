@@ -1,0 +1,169 @@
+{
+ "slug": "reverb-as-instrument",
+ "title": "Reverb as an instrument",
+ "section": "fx",
+ "summary": "A reverb that is played, fed back, frozen or reversed makes tones, swells and builds of its own out of one short pluck.",
+ "choose": "Take it for transitions, scenes and one-shots. To place a sound in a room use reverb-choices. For effects that sing by themselves see feedback-sound-design, for an octave glow shimmer-reverb.",
+ "why": "A reverb is a crowd of short delays with feedback. If they stand still and close it rings like metal, if they are smeared it is a cloud, if nothing leaves the loop it is a pad. Moving any of its values while sound is inside bends that sound. A follower on the input can open or close all this in time with the hit.",
+ "steps": [
+  "Use a rich, very short source: one square wave with a pluck of 20 to 80 ms, almost a tick when dry. A sine gives the room little to work on.",
+  "Cut the lows IN FRONT of the reverb, so the sub never reaches the room.",
+  "Decay, size and distance far up.",
+  "Let a level follower on the dry pluck push the wet level down while the note sounds and let it come back in the gaps.",
+  "Move pre-delay and size a little and slowly. The room seems unstable.",
+  "For anything risky, such as output fed back to input, let the follower open it only while the hit sounds.",
+  "Clear the buffer after big changes, or wait, before you record.",
+  "Print long takes. Reverse, cut, keep the best."
+ ],
+ "settings": [
+  {
+   "name": "Pluck into the room",
+   "sweet": "20 to 80 ms",
+   "range": "5 to 200 ms",
+   "below": "the room gets no energy",
+   "above": "notes instead of a room",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut in front",
+   "sweet": "250 to 400 Hz",
+   "range": "120 Hz to 1 kHz",
+   "below": "sub fills the room",
+   "above": "only hiss answers",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay",
+   "sweet": "6 to 15 s",
+   "range": "3 s to endless",
+   "below": "an ordinary room",
+   "above": "next notes drown, duck harder",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ducking of the wet part",
+   "sweet": "8 to 15 dB",
+   "range": "3 dB to silence",
+   "below": "huge and in the way",
+   "above": "you hear a gate, may be wanted",
+   "moves": "attack 1 to 10 ms, release 150 to 400 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Movement of size and pre-delay",
+   "sweet": "2 to 8 % at 0.05 to 0.3 Hz",
+   "range": "0 to 100 %",
+   "below": "still",
+   "above": "pitch washes about",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Feedback of the whole effect",
+   "sweet": "up to about 90 % and only during the hit",
+   "range": "up to 100 % for moments",
+   "below": "dull",
+   "above": "runs away",
+   "moves": "with long decay and size never leave it high",
+   "basis": "estimate"
+  },
+  {
+   "name": "Follower-driven rise",
+   "sweet": "back to zero before the next hit",
+   "range": "0.1 to 1 s",
+   "below": "a click",
+   "above": "builds up from hit to hit",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The room seems huge and the kick and bass are as clear as with the effect off.",
+  "Letting go of every control brings back silence within a few seconds.",
+  "The print contains the note of the source and therefore fits the key."
+ ],
+ "faults": [
+  {
+   "hear": "Howl that grows",
+   "cause": "feedback open for too long",
+   "fix": "Let the follower open it, limiter behind"
+  },
+  {
+   "hear": "Pitch and level wobble in the recording",
+   "cause": "old sound in the buffer while values were moved",
+   "fix": "Clear the buffer or stand still for some seconds"
+  },
+  {
+   "hear": "A single tone tires",
+   "cause": "metal ring on one note",
+   "fix": "Play a melody or several short parts into it"
+  },
+  {
+   "hear": "You judge the wrong tail",
+   "cause": "echo and reverb of the synth are still on",
+   "fix": "Switch them off first"
+  },
+  {
+   "hear": "Swell starts too late",
+   "cause": "fully wet sound seems late",
+   "fix": "Move it 10 to 30 ms forward"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Big pluck that leaves room",
+   "change": "One square, tick-like pluck, lows cut in front, very long decay, wet level pulled down by a follower with an attack and release of its own: a gated room that you can shape. The tail hardly takes space."
+  },
+  {
+   "name": "Metal tone",
+   "change": "The output goes back to the input. The follower raises this feedback only while the pluck hits. It also moves the decay, or the size for a much stranger result. A stepped row with ramps changes the values in time. The ring sits at the resonances of the unit and not at your note, so use it as colour."
+  },
+  {
+   "name": "Freeze that grows into crushed noise",
+   "change": "Send any short sound into the reverb and press freeze just after its start: the tone stands as a pad. Behind it a band-pass with 60 to 80 % resonance whose cutoff takes random values on the sixteenth. Then a second filter whose cutoff is moved by an oscillator: begin at 0.5 Hz and raise it over 8 to 16 bars to 100 Hz and more, until it no longer moves but crushes. Echo and a second reverb at the end, then kick and bass enter. The order is taught, the numbers are our estimate. See filters-and-key-tracking."
+  },
+  {
+   "name": "Swell in the key of the lead",
+   "change": "Mute every second note of a lead phrase, so that the tail has room. Echo-reverb fully wet, print note and tail. Take the hit with the longest tail, cut it to 1 to 4 bars and reverse it: it ends on the note of the lead. Keep the unmuted version of the phrase."
+  },
+  {
+   "name": "Echo that dissolves into a cloud",
+   "change": "Start with a clean echo at 1/8 dotted, no smear, no modulation. Step one: move the taps off the even grid. Step two: smear each tap, density up. The places in between are the interesting ones. Moving the first step while sound is inside bends time and pitch. Automate along this line over 4 to 8 bars."
+  },
+  {
+   "name": "Pad from one lead hit",
+   "change": "One dry printed hit of the lead, slowed down and an octave lower, its filter left on when that is part of its character. Two or three reverbs in a row, a granular echo, all fully wet, and a volume pump in quarters. It carries the colour of the lead into the break. Play it a little early."
+  }
+ ],
+ "notes": [
+  "Build a room from an echo you understand and add scatter, smear and movement by ear. Then change only the algorithm and compare. That teaches more than running through presets.",
+  "Same settings, other algorithm: a single echo with high density, a double echo with long decay, repeats that grow slowly into a hall.",
+  "A square feeds a reverb better than a sine. Noise, tables and samples work as well."
+ ],
+ "related": [
+  "reverb-choices",
+  "feedback-sound-design",
+  "shimmer-reverb",
+  "risers",
+  "reverse-and-swell",
+  "delay-throws",
+  "frozen-partial-textures",
+  "resonators-as-effects",
+  "intros-and-breaks"
+ ],
+ "terms": [
+  "freeze",
+  "gated reverb",
+  "infinite reverb",
+  "ducked reverb",
+  "reversed reverb",
+  "metallic",
+  "diffusion",
+  "density",
+  "playing a reverb",
+  "reverb riser"
+ ]
+}

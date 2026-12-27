@@ -1,0 +1,208 @@
+{
+ "slug": "master-in-stages",
+ "title": "A master in stages",
+ "section": "mix",
+ "summary": "One complete way through a master, tone first and dynamics second, with levels that are set again at every stage.",
+ "choose": "Use it on your own finished mix, or to understand what a mastering engineer would do with it. If a single sound is wrong, go back to the mix: on the sum every move hits everything. The bus compressor, ceilings and reference curves stand in mix-bus-and-mastering, the work before it in mix-from-stems.",
+ "why": "On the whole track a move is heard in all parts at once, so moves must be wide and small. Tools that copy analogue gear are built for a certain level and change their tone when they are fed hotter. And a change in the lows moves the peaks a lot, so the level has to be checked again after it.",
+ "steps": [
+  "Go to the loudest part. Trim the input until the average reads 0 VU, with 0 VU set to -18 dBFS.",
+  "Split into middle and sides if you want to treat them apart. Look first where kick and hats stand.",
+  "Broad equaliser. Wide strokes, small amounts, each checked in several sections.",
+  "Compress only the lows, below 120 Hz, and leave everything above alone.",
+  "Trim the level again to the same 0 VU. After cuts in the lows it can have dropped by 1 to 2 dB.",
+  "Gentle glue, better in two light stages than in one. Its detector does not hear the sub.",
+  "Back to left and right, then the limiter. It ends up lifting by about 10 dB, a figure you learn to expect.",
+  "Go back and forth between tone and dynamics: warm compressors add a low bump, so send less low end in.",
+  "Lower the master to the level of the untreated mix and compare. If you would not notice a move, take it out.",
+  "Oversampling to the highest value for the final render. Dither once, at the export."
+ ],
+ "settings": [
+  {
+   "name": "Average level into each stage",
+   "sweet": "0 VU at -18 dBFS",
+   "range": "within 0.5 to 1 dB",
+   "below": "thin, modelled gear does nothing",
+   "above": "modelled gear distorts",
+   "moves": "measured in the loudest part",
+   "basis": "once"
+  },
+  {
+   "name": "Moves of the broad equaliser",
+   "sweet": "0.5 to 2 dB",
+   "range": "up to 3 dB",
+   "below": "inaudible",
+   "above": "the mix is wrong, go back",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Body",
+   "sweet": "a wide lift at about 400 Hz",
+   "range": "300 to 600 Hz",
+   "below": "cold",
+   "above": "boxy",
+   "moves": "only where the mix is thin there. Other mixes need a cut in this zone",
+   "basis": "once"
+  },
+  {
+   "name": "Air",
+   "sweet": "2 dB at the very top, 21 kHz",
+   "range": "up to 3 dB from 12 kHz",
+   "below": "no harm",
+   "above": "hiss and sharp hats",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Weight",
+   "sweet": "a lift at 40 Hz with a wide cut that leaves a dip at 160 to 200 Hz",
+   "range": "30 to 60 Hz, dip 120 to 250 Hz",
+   "below": "no floor",
+   "above": "boom",
+   "moves": "the key of the bass",
+   "basis": "once"
+  },
+  {
+   "name": "Upper border of the low-band compression",
+   "sweet": "120 Hz",
+   "range": "80 to 160 Hz",
+   "below": "misses the bass",
+   "above": "pulls the mids down",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut of the glue detector",
+   "sweet": "about 100 Hz",
+   "range": "60 to 200 Hz",
+   "below": "every kick pumps the mix",
+   "above": "deaf to the body of the kick",
+   "moves": "only in the detector, not in the sound",
+   "basis": "once"
+  },
+  {
+   "name": "Reduction by the glue",
+   "sweet": "0.5 to 1.5 dB in each of two stages",
+   "range": "0 to 3 dB in all",
+   "below": "no join",
+   "above": "the groove is thrown off",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction by the limiter",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 6 dB",
+   "below": "quiet",
+   "above": "front of the kick goes soft",
+   "moves": "up to about 6 dB stays fairly clean with a good limiter",
+   "basis": "once"
+  },
+  {
+   "name": "Loudness, psytrance",
+   "sweet": "about -8 LUFS",
+   "range": "-10 to -6 LUFS",
+   "below": "falls behind in a set",
+   "above": "tired and flat",
+   "moves": "for many ears -8 is loud already",
+   "basis": "several"
+  },
+  {
+   "name": "Dynamic range on a peak against average meter",
+   "sweet": "5 to 7 dB",
+   "range": "4 to 12 dB",
+   "below": "a brick",
+   "above": "seems quiet beside others",
+   "moves": "a mix before limiting had 8.5 to 10 dB, one master ended at 5.5 dB",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Before and after at the same loudness: the master is rounder and calmer and nobody can name one move.",
+  "The low end keeps kick and bass apart, with the kick a little in front.",
+  "A meter for loudness, one for average level and one for dynamics tell the same story, though in other numbers."
+ ],
+ "faults": [
+  {
+   "hear": "First kick after the limiter is soft",
+   "cause": "the limiter was shaped for loudness",
+   "fix": "Take back its transient setting, compare at matched level"
+  },
+  {
+   "hear": "Boxy after limiting",
+   "cause": "too much gain into it",
+   "fix": "Less gain, or a cut in the low mids of the mix"
+  },
+  {
+   "hear": "The whole mix breathes with the kick",
+   "cause": "the glue hears the sub",
+   "fix": "Low cut in the detector"
+  },
+  {
+   "hear": "Round low end becomes boom",
+   "cause": "lift by the equaliser plus the bump of a warm compressor",
+   "fix": "Lower the lows on the way in"
+  },
+  {
+   "hear": "One sound is loved, the rest suffers",
+   "cause": "a problem of the mix is treated on the sum",
+   "fix": "Mend it in its channel and master again"
+  },
+  {
+   "hear": "Notches seem to work and then fail",
+   "cause": "the notes move and the notch stands still",
+   "fix": "Wide and shallow moves only"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Low band lifted from below",
+   "change": "Split at 120 Hz. Peak detection, threshold ABOVE the peaks of the bass and BELOW those of the kick, so only the kick is held back, 1 to 2 dB by our estimate. Then raise the whole band by about as much. Tails of kick and bass gain body and length. The output gain of this band now works as a clean low shelf."
+  },
+  {
+   "name": "Sharp click of the kick",
+   "change": "The useful front lies at 1 to 5 kHz. If 6 to 8 kHz sticks out the kick is sharp and not punchy. In the mix: a wide dip of about 2 dB there on the kick alone. On a master the hats share this zone: a moving equaliser at 8 kHz on the middle channel is the second choice, and only if the hats stand at the sides."
+  },
+  {
+   "name": "Dynamic master for your own sets",
+   "change": "A flattened master is limited once more by the sound system and turns dull. Leave more range, raise it on stage to the same average loudness, and the kick hits harder. Tell the engineer, and have no odd loud surprises in the track. For tracks that others will play stay near the usual level."
+  },
+  {
+   "name": "Quick preview while writing",
+   "change": "One simple limiter with one knob on the output shows how the track will react to loudness. Fine settings belong to another day."
+  }
+ ],
+ "notes": [
+  "To bring a band forward cut a little just BELOW it. It costs no level.",
+  "A limiter is set right when you hardly hear it at matched level though it lifts by 10 to 12 dB. Compare several limiters at the same amount of reduction.",
+  "Oversampling reduces mirrored tones. The gain is small, a little larger under heavy limiting. While you work it only costs computing power.",
+  "Dither hides the rounding error of the last conversion. The program mostly does it at the export: leave the one in the limiter off then. A filter against DC offset is for waves that sit above or below the zero line, and else it stays off.",
+  "Tools with adjustable attack and release tempt you on a dense track. Small changes there throw off the groove.",
+  "Self mastering is above all listening: name what is wrong with the finished track and mend it in the mix. There is no recipe that hides it.",
+  "Half an hour to an hour of corrections in the mix saves the problems that pile up here. A mastering engineer can then add character in place of repairs."
+ ],
+ "related": [
+  "mix-bus-and-mastering",
+  "mix-from-stems",
+  "group-clipping",
+  "levels-and-loudness",
+  "compressor-types",
+  "reference-listening",
+  "judging-by-ear",
+  "band-splits-and-phase"
+ ],
+ "terms": [
+  "mastering chain",
+  "vu",
+  "minus 18",
+  "low band compression",
+  "limiter",
+  "dither",
+  "oversampling",
+  "dynamic range",
+  "loud master",
+  "self mastering",
+  "order of effects"
+ ]
+}

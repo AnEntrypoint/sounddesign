@@ -212,6 +212,14 @@
   {
    "name": "Widener from two dispersers",
    "change": "What a mono widener does: a copy hard left and one hard right, each through its own all-pass chain. First one very high, 8 to 14 kHz by our estimate, amount nearly full, no squeeze, then one stage at the lowest frequency. Tune the right chain slightly off the left one. Blend with the dry sound: about 41 % wet equals the full setting of such a tool. For more add a few stages. Each frequency then leans to one side, peaks on the left where the right has dips. Kick and bass stay out of it."
+  },
+  {
+   "name": "Width as an event",
+   "change": "In a break draw one pattern from a narrow field to fully open over 4 to 8 bars while its partner drops out. The same notes grow deeper and stranger. The bars are our estimate."
+  },
+  {
+   "name": "Two fields that lean",
+   "change": "Two wide synths: width of both reduced to about 70 % by our estimate, one field moved right, the other left, each still going about 25 % over the centre. More space than two full widths on top of each other. See produce-to-mix."
   }
  ],
  "notes": [
@@ -232,7 +240,10 @@
   "The first half of a widener's control only blends. Above it the phase turn itself grows, and it begins to sound unnatural.",
   "With a widener on the whole bass the low notes wander between the sides as the line moves, like a piano heard from its stool. Let it work above 125 Hz only.",
   "One-shot synth hits often hide much low end. They need the border as much as a bass. Wideners are made for mono sources, be sparing on stereo ones.",
-  "A display of width per frequency shows trouble in the lows at a glance."
+  "A display of width per frequency shows trouble in the lows at a glance.",
+  "A new sound with echo or reverb can bring side signal into the lows although it seems fine. A high-pass on that channel cures it.",
+  "Two pad-like layers: one with high width and little middle, the other with more middle and slightly less width. Small steps are enough, since they no longer stand in the same place.",
+  "If only one range is too narrow or too wide treat only this band on the group."
  ],
  "related": [
   "wide-lead",
@@ -243,7 +254,9 @@
   "eq-and-masking",
   "reverb-choices",
   "frequency-shifting",
-  "band-splits-and-phase"
+  "band-splits-and-phase",
+  "produce-to-mix",
+  "orbiting-mix"
  ],
  "terms": [
   "width",

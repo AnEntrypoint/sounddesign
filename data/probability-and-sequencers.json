@@ -229,6 +229,18 @@
   {
    "name": "Random line through a soft gate",
    "change": "Two generators. One writes the pitch: stepped, in time, with a memory so that it partly repeats, behind a note mask that at first lets only octaves through, then a few more notes. The other writes on and off. Send that on and off not to a level but to a soft gate in which level and cutoff close TOGETHER: it sounds struck and not switched, and its fall time, 60 to 400 ms by our estimate, is the main tone control. A third random value, held, on the brightness of the gate. A tape-type echo whose time moves. When the tune is good and the rhythm not, renew only the second generator."
+  },
+  {
+   "name": "Chance on paper",
+   "change": "The controlled form of chance: a row of 16 steps goes round four times, and for each note you decide in which rounds it plays. One in all four, one only in the first, one only in the last. It sounds like chance and stays composed. Fixed steps carry the groove, only the extra notes come and go."
+  },
+  {
+   "name": "Full row, then dice",
+   "change": "Fill the bar with sixteenths on one pitch. Then random strengths, random mutes, random notes of the scale, random jumps of one or two octaves, one dice after the other. Roll until a phrase works, then edit by hand. For kick and bass the same row gives one step for the kick and three for the bass."
+  },
+  {
+   "name": "Order as played",
+   "change": "An arpeggiator set to the order in which the keys were pressed: the order of your fingers is the melody. Set to random, one held chord writes endless lines in key."
   }
  ],
  "notes": [

@@ -182,7 +182,13 @@
   "Dry sound and reverb return on separate channels. Mute the dry part and its tail rings on, and the room itself can be switched like an event. Send the hats into the same room for a splash now and then. A mute each for kick, dry synth, hats and room turns one loop into a performance.",
   "If every row follows one clock change only the tempo: the same patch lands in another style.",
   "One much better new track exposes the older ones in a set. Bring them up to its level or drop them.",
-  "Playing your finished tracks as stems is another job: live-set-from-stems. Recording parts at half tempo: playing-parts-in."
+  "Playing your finished tracks as stems is another job: live-set-from-stems. Recording parts at half tempo: playing-parts-in.",
+  "The few most used settings of each instrument sit on the same knobs every time. Record the movement as automation of the setting and not as note data. Lock the knobs to one effect while the mouse edits another.",
+  "One key transposes ALL sequences at once, chosen by note name and not by an unlabelled voltage: a pattern in C minor goes to F minor and all stays together.",
+  "Main controller on its own power supply and with a plug that can not slip out. A mute button at the sequencer saves the search for the right volume knob.",
+  "Movement that people can see, such as rolls on a pad that lights up, works even on those who do not know what it controls.",
+  "Groups of four on the controller in one fixed order: volume, amount of glitch, filter, each for kick and bass, percussion, synths and effects. What has a knob in hardware needs none on the controller.",
+  "The basic patch stays the same for each set, the random sources are left unplugged and patched in on stage. No set is like another and it still works. Send the pitch of the melody to a spare output, so that other voices can be tuned to it."
  ],
  "related": [
   "macros-and-playable-range",
@@ -193,7 +199,9 @@
   "resampling-and-freezing",
   "preset-hygiene",
   "live-set-from-stems",
-  "playing-parts-in"
+  "playing-parts-in",
+  "dj-mixing",
+  "intensity-layers"
  ],
  "terms": [
   "jam",

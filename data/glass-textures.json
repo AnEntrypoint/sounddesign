@@ -134,7 +134,8 @@
   "spectral-filtering",
   "generative-patches",
   "reverb-choices",
-  "frozen-partial-textures"
+  "frozen-partial-textures",
+  "spectral-delay"
  ],
  "terms": [
   "crystal",

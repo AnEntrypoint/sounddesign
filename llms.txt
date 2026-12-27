@@ -75,6 +75,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Breakbeats](drums/breakbeats.html): A recorded drum phrase cut into pieces that can be played in a new order, stretched, repeated and swapped.
 - [Drum rolls and fills](drums/drum-rolls-and-fills.html): Dense repeats and short breaks in the pattern that tell the listener that something ends or begins.
 - [Physical drums](drums/physical-drums.html): Drums made like real ones: a short strike feeds a set of ringing tones that stand for skin, wood, metal or a tube.
+- [Drum patterns that sound played](drums/drum-programming.html): Accents, a strong and a weak hand, and the rule of two arms turn a straight row of sixteenths into a groove without any swing.
 - [FM lead](leads/fm-lead.html): A two operator FM tone turned into a lead by what follows it: a slow chorus, a folder or distortion, and a resonant high-pass that is played by hand. It cuts through a full mix with very little low end.
 - [Random FM line](leads/random-fm-line.html): One repeated root note where every step gets its own cutoff, FM depth, pan and length. The changes of tone are heard as a melody.
 - [Forest FM sequence](leads/forest-fm-sequence.html): A long held FM tone that changes its colour on every sixteenth. One random value moves several targets through different curves.
@@ -141,6 +142,8 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Sliced fills and beat repeats](fx/sliced-fills.html): A finished loop is cut into equal slices, and each slice gets its own place, loop length, filter or pan. Out comes a stutter or fill that is related to the part it came from.
 - [Sequenced effects and beat repeat](fx/sequenced-effects.html): A plain loop runs through a row of effects of which only one is open at each moment. A drawn pattern or chance chooses which. Beat repeat is the best known case and can be built from four plain delays.
 - [Tone into rhythm](fx/tone-into-rhythm.html): A lead note falls until its single waves are heard as separate hits, and lands as a groove on the grid. The wave shape of the tone is the pattern of the rhythm.
+- [A mix that circles the head](fx/orbiting-mix.html): Mids and highs of a whole track, or of one group, move slowly round the listener while the low end stands still in the middle.
+- [Reverb as an instrument](fx/reverb-as-instrument.html): A reverb that is played, fed back, frozen or reversed makes tones, swells and builds of its own out of one short pluck.
 - [Distortion chains](mix/distortion-chains.html): Several distortion stages in a row with filters and slow modulation between them. The order of the parts makes the sound more than any single stage.
 - [Bass processing](mix/bass-processing.html): What may be done to a bass after the oscillator, and what is better done inside it.
 - [EQ and masking](mix/eq-and-masking.html): Giving each sound a place in the spectrum so that all can be heard, with as few and as gentle cuts as possible.
@@ -161,6 +164,12 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Resonators as effects](mix/resonators-as-effects.html): Tuned combs, band-pass banks and chord resonators placed behind any sound, so that noise, drums, voices or random FM take on the key of the track.
 - [Multi-tap echo and tape loops](mix/multi-tap-echo.html): One loop of delay read at several places. The row of taps is a sequencer, a cloud or a slowly decaying tape loop, depending on how the taps are spaced and how much is fed back.
 - [Frequency shifting](mix/frequency-shifting.html): An effect that adds the same number of hertz to every partial. By tenths of a hertz it widens, by a few hertz it trembles, by tens it retunes a drum, by hundreds it turns anything into metal.
+- [Peak control group by group](mix/group-clipping.html): Many small clippers, one on each group of the mix, in place of one limiter that has to catch everything at the end.
+- [Compressor types](mix/compressor-types.html): Clean, VCA, FET, tube and optical compressors differ mainly in speed and in the colour they leave. Choose by the job and test by overdoing it.
+- [Delay per frequency band](mix/spectral-delay.html): An echo in which each band of the spectrum has its own time. A plain tone comes back in pieces that move, a drum loop gains tones and rhythm of its own.
+- [A master in stages](mix/master-in-stages.html): One complete way through a master, tone first and dynamics second, with levels that are set again at every stage.
+- [The last mix from stems](mix/mix-from-stems.html): The project is printed to seven or eight stems and mixed once more in an empty session, with all faults repaired before anything reaches the master.
+- [Sounds chosen for their place](mix/produce-to-mix.html): Each sound is picked or built for a free spot in height, width and distance, so that the rough mix is already close to the final one.
 - [The psytrance grid](music/psytrance-grid.html): The top layer of full-on psytrance: many short sounds that share one rhythm so tightly that they read as one talking machine.
 - [Tension and release](music/tension-and-release.html): Making the listener want something and then giving it. It works with notes, rhythm, spectrum, space and density, and mostly by leaving things out.
 - [Call and response](music/call-and-response.html): Two sounds or phrases that speak in turn. The first opens, the second answers, and the space between them is part of the music.
@@ -179,6 +188,11 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Trailer and action score](music/trailer-score.html): A slow, heavy pulse with fast figures inside it, big drums split by role, and a climax made of rising notes. For trailers, games and scenes with a given length.
 - [Sequencers from clocks, counters and logic](music/sequencer-logic.html): A sequencer is a counter that reads a list. Built from clocks, counters, lists and simple rules it writes beats and melodies that hold together even when chance changes them.
 - [Lo-fi beat](music/lo-fi-beat.html): A calm hip-hop beat from few, worn sounds: soft kick, dull snare, upright bass, chords from a pad, electric piano and a bed of vinyl crackle.
+- [Chords and voicing](music/chords-and-voicing.html): Which chords a minor key offers, how to spread them so that they sound large, and how fast they may change over electronic drums.
+- [Orchestral parts in electronic music](music/orchestral-writing.html): Strings, brass, choir and big drums written so that players could play them: single lines, accents that all share, and long notes that swell.
+- [Structure of a whole track](music/track-structure.html): Sections, their lengths and their order: how a loop becomes six minutes that lead somewhere, and what room to leave for a DJ.
+- [Hooks](music/hooks.html): The one part people remember: a clear melody, a clear rhythm or a clear sound, better two of the three.
+- [Intensity layers](music/intensity-layers.html): One loop written as about seven layers that can be faded in and out by a single value, for games, live sets and any part whose length nobody knows.
 - [What makes a sound good](work/what-makes-a-sound-good.html): A sound is good when it does one job in the music that no other does, has one thing nobody forgets, and answers the player. The rest can be measured.
 - [Ideas and working modes](work/ideas-and-working-modes.html): Ways to get an idea and to keep it alive: limits, one mode at a time, mood before groove, and your own old tracks as material.
 - [Judging by ear](work/judging-by-ear.html): How to decide whether a sound is right without fooling yourself: equal loudness, several places, fresh ears, and numbers for what ears miss.
@@ -195,3 +209,6 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [A set from your own stems](work/live-set-from-stems.html): Finished tracks cut into a few stems and loops, so that a set plays by itself and can be broken open at any moment.
 - [Playing parts in](work/playing-parts-in.html): Notes and movements played by hand and recorded, also by people who can not play fast: slow the tempo, record long, repair little.
 - [Collaboration](work/collaboration.html): Working on music with others, people or programs: what to send, how much to leave open, how to choose, and how to pass on sounds.
+- [Editing audio](work/audio-editing.html): Cutting, warping, fading and fitting printed sounds on the timeline: small rules that keep hits sharp and joins silent.
+- [Recording and latency](work/recording-and-latency.html): Getting voices, instruments and hardware synths into the computer at a clean level and in time.
+- [Mixing finished tracks](work/dj-mixing.html): Joining mastered tracks in a set: prepared entry points, lows that are never doubled, and levels that only go down.

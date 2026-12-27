@@ -129,7 +129,10 @@
   "A choice made here never has to be made in the mix: if each part owns a range, nothing has to win a band.",
   "Register first, stereo second. While all parts sit in one spot nobody hears where they stand in the picture.",
   "The octave is a tone control: down plus low cut is texture, up is light. Try it on a dull sound before you open its patch.",
-  "EQ on parts in the same octave is a fight against your own writing. It can help late, it is the wrong first step."
+  "EQ on parts in the same octave is a fight against your own writing. It can help late, it is the wrong first step.",
+  "A deep version that is lovely alone and adds nothing: the low range is full. The same notes an octave up are heard at once.",
+  "A pad that is too high or too bright moves by 12 semitones and not to another note. It still fits the root.",
+  "Choosing by height, width AND distance: produce-to-mix."
  ],
  "related": [
   "eq-and-masking",
@@ -138,7 +141,8 @@
   "stereo-width",
   "call-and-response",
   "goa-arp",
-  "melody-and-scale"
+  "melody-and-scale",
+  "produce-to-mix"
  ],
  "terms": [
   "octave",

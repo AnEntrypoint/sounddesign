@@ -1,0 +1,138 @@
+{
+ "slug": "orchestral-writing",
+ "title": "Orchestral parts in electronic music",
+ "section": "music",
+ "summary": "Strings, brass, choir and big drums written so that players could play them: single lines, accents that all share, and long notes that swell.",
+ "choose": "Take it when a part must live without modulation and heavy sound design: breaks, intros, scores. For the plan of a whole commissioned piece see trailer-score, for the chord itself chords-and-voicing.",
+ "why": "A synth part moves because a filter moves. A sampled orchestra has only notes, strength, level and the choice of instrument. A held sample stands still, and an accent that only one part plays is hardly noticed. So the life has to be written: who plays, how loud, when it swells.",
+ "steps": [
+  "Ask for every part: who could play this? Most instruments play one note at a time, a few play two.",
+  "Write the chord voice by voice and give each voice to one group.",
+  "Draw strengths for every note. Rising slopes, clear accents where you imagine a big drum.",
+  "Give the same accents to bass, low drums and short strings. Between them write shorter and softer notes.",
+  "Choose the most important moment of the phrase. Let all long notes swell to it and fall after it, by level AND brightness on the modulation wheel.",
+  "Move a few accents off the beat. The ear then wants the regular one back.",
+  "Check the registers. If the bass line leaves the good range of its instrument transpose the whole piece by one or two semitones.",
+  "Mix by placing: basses and drums far, violins near, spread from left to right."
+ ],
+ "settings": [
+  {
+   "name": "Strengths, accent against the rest",
+   "sweet": "110 to 127 against 50 to 80",
+   "range": "40 to 127",
+   "below": "a typewriter",
+   "above": "everything shouts",
+   "moves": "each repeat in a roll differs by 3 to 10",
+   "basis": "estimate"
+  },
+  {
+   "name": "Swell of a held note",
+   "sweet": "from 40 to 100 % of the wheel and back",
+   "range": "20 to 127 of 127",
+   "below": "an organ",
+   "above": "a siren",
+   "moves": "peak on the strongest beat of the phrase",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts in the bass range",
+   "sweet": "1 to 2",
+   "range": "up to 3 in unison",
+   "below": "no floor",
+   "above": "mud",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Triplet fills in 1/16",
+   "sweet": "one in 4 to 8 bars",
+   "range": "none to one in 2 bars",
+   "below": "strict, may be right",
+   "above": "the grid is gone",
+   "moves": "an accent and not a style",
+   "basis": "estimate"
+  },
+  {
+   "name": "Run into a new part",
+   "sweet": "the last bar, 1/16 or faster",
+   "range": "half a bar to 2 bars",
+   "below": "unnoticed",
+   "above": "a piece of its own",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Each line can be sung or blown in one breath.",
+  "With the drums muted you still nod on the accents.",
+  "The part goes somewhere: you could point to its most important moment."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like a keyboard with string sounds",
+   "cause": "close chords, equal strengths",
+   "fix": "Spread the voices, draw accents"
+  },
+  {
+   "hear": "Brass stands like an organ",
+   "cause": "no curve on level and brightness",
+   "fix": "Draw a swell for every long note"
+  },
+  {
+   "hear": "Accents too straight",
+   "cause": "they all sit on the beat",
+   "fix": "Shift some by a sixteenth or an eighth"
+  },
+  {
+   "hear": "Bass line loses its body in the middle of the tune",
+   "cause": "it leaves the good register",
+   "fix": "Move the piece, for example C to B flat, or let the bass only mark accents"
+  },
+  {
+   "hear": "Too many instruments",
+   "cause": "each idea brought a new one",
+   "fix": "Take one that is already playing"
+  }
+ ],
+ "variants": [
+  {
+   "name": "String run as a riser",
+   "change": "In the last bar a fast pattern of scale steps: up, up, up, one down, and the same again from the next note: 1 2 3 2, 2 3 4 3, 3 4 5 4. The harmony gets brighter before the change. Does the work of a riser with notes."
+  },
+  {
+   "name": "Motif and surprise",
+   "change": "A small move and a small rhythm, carried to other notes. For tension keep its direction, then at the place where all expect the change repeat the last piece or play it twice as fast, alter it slightly and resolve. Repeating only the last part of a four bar phrase already builds energy."
+  },
+  {
+   "name": "Dark or bright cast",
+   "change": "Strings and choir for dark, brass for bright. The same two lines change their mood with the cast."
+  }
+ ],
+ "notes": [
+  "Think of synth pads in the same way: a curve on level and brightness toward one goal per phrase.",
+  "Sixteenths with single short triplets or one roll break the grid just enough. Test each against the other parts."
+ ],
+ "related": [
+  "trailer-score",
+  "chords-and-voicing",
+  "melody-and-scale",
+  "velocity-and-ghost-notes",
+  "tension-and-release",
+  "physical-drums",
+  "bowed-and-blown-tones",
+  "multisampling"
+ ],
+ "terms": [
+  "strings",
+  "brass",
+  "choir",
+  "orchestra",
+  "articulation",
+  "expression",
+  "swell",
+  "mod wheel",
+  "accents",
+  "score",
+  "motif"
+ ]
+}

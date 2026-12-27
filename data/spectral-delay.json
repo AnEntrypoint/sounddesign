@@ -1,0 +1,176 @@
+{
+ "slug": "spectral-delay",
+ "title": "Delay per frequency band",
+ "section": "mix",
+ "summary": "An echo in which each band of the spectrum has its own time. A plain tone comes back in pieces that move, a drum loop gains tones and rhythm of its own.",
+ "choose": "Take it to turn a simple sound into a texture, or to keep the echo out of the low end. For an echo with a clear rhythm use delay-throws, for one read at several places multi-tap-echo. Without feedback, as a smear in front of a hit, it is described in glass-textures.",
+ "why": "The partials of one note normally arrive together, and that is why we hear one note. If each comes back at another moment the ear follows them one by one. Below roughly 30 ms the repeats fuse, so a band with a very short time and feedback becomes a pitch, one divided by the time.",
+ "steps": [
+  "Take a plain source: a sine or a simple soft synth. Rich sounds blur.",
+  "Set the mix at 100 % while you search, feedback at 0.",
+  "Give the lows one slow, simple time, or leave them dry.",
+  "Give the middle a dotted or triplet time and the top the shortest one.",
+  "Draw a second and a third version of this curve and put the change from one to the next on one control.",
+  "Raise the feedback slowly. Cut lows and highs inside the tail.",
+  "Let a slow round LFO move the curve a little up, down or sideways.",
+  "Put ALL modulation under one amount. Set the wild version first, then turn this amount back.",
+  "Print some minutes, keep the best, then set the mix."
+ ],
+ "settings": [
+  {
+   "name": "Lows, up to about 300 Hz",
+   "sweet": "1/8, or dry",
+   "range": "dry to 1/2",
+   "below": "no harm, dry is safe",
+   "above": "the low end smears",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low mids, 300 to 500 Hz",
+   "sweet": "1/2",
+   "range": "1/8 to 1 bar",
+   "below": "no spread",
+   "above": "loses the note",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Middle, from 500 Hz",
+   "sweet": "1/8, dotted or triplet too",
+   "range": "1/16 to 1/4",
+   "below": "joins the top",
+   "above": "falls behind",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Top",
+   "sweet": "1/64",
+   "range": "a few ms to 1/16",
+   "below": "ringing tone",
+   "above": "a separate echo of hiss",
+   "moves": "under about 1/64 with feedback it becomes a pitch",
+   "basis": "once"
+  },
+  {
+   "name": "Feedback",
+   "sweet": "30 to 60 %",
+   "range": "0 to 85 %",
+   "below": "one scatter, then silence",
+   "above": "piles up in the resonant bands",
+   "moves": "limiter behind it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rate of the LFO on the curve",
+   "sweet": "0.05 to 0.3 Hz",
+   "range": "0.01 to 4 Hz",
+   "below": "static",
+   "above": "glitches",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Common amount of modulation",
+   "sweet": "10 to 30 %",
+   "range": "0 to 100 %",
+   "below": "still",
+   "above": "at low values a tape-like wobble, further up chorus, at the top and fast: glitches",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Window for drums",
+   "sweet": "short, 10 to 25 ms",
+   "range": "5 to 50 ms",
+   "below": "grainy lows",
+   "above": "attacks get soft",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Window for pads",
+   "sweet": "long, 60 to 200 ms",
+   "range": "30 to 400 ms",
+   "below": "rough",
+   "above": "hits smear, good for clouds",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A held sine turns into movement and you can still name its note.",
+  "With drums the first front of each hit is as hard as before.",
+  "The low end is the same with the effect on and off."
+ ],
+ "faults": [
+  {
+   "hear": "Low end turns to soup",
+   "cause": "the same time for all bands",
+   "fix": "Lows dry or on one slow time"
+  },
+  {
+   "hear": "Drum attacks go soft",
+   "cause": "window for tones",
+   "fix": "The short or percussive setting"
+  },
+  {
+   "hear": "A whistle grows",
+   "cause": "a band with a very short time and feedback",
+   "fix": "Lower the feedback, or tune the time to the root"
+  },
+  {
+   "hear": "Random rolls end in silence or a shock",
+   "cause": "mix and output level were rolled too",
+   "fix": "Exclude both, limiter behind"
+  },
+  {
+   "hear": "Wild but useless",
+   "cause": "every movement at full depth",
+   "fix": "Turn the one common amount down to 10 to 30 %"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Tone that dissolves",
+   "change": "One soft sine, notes 1 to 2 bars long. Four curves morphed by one control over 8 bars, feedback 40 to 60 %, LFO at 0.1 Hz moving the curve both ways. The single partials move out of the note and come back elsewhere. The numbers beside the band times are our estimate."
+  },
+  {
+   "name": "Drum loop with tones in it",
+   "change": "Percussive window. Top bands at a few ms with feedback 50 to 75 % ring like plucked metal. Bands under 1 kHz on 1/8 and 1/8 dotted carry a second rhythm. Mix 20 to 40 %. The numbers are our estimate."
+  },
+  {
+   "name": "Struck and plucked colours",
+   "change": "All bands at very short times and feedback that also changes with the band: no echo any more but a body, like a string or a plate. See resonators-as-effects."
+  },
+  {
+   "name": "Tape wobble from the same patch",
+   "change": "The common amount at 3 to 10 %, mix 100 %, no feedback: only a slight unsteadiness."
+  }
+ ],
+ "notes": [
+  "Set the wild version first and turn one amount back: every place on that way is a usable effect.",
+  "Two sizes of dice are useful: a small one for nuances of a patch you like, a large one for a new idea.",
+  "Cut lows and highs in the tail, and it steps back like any good echo."
+ ],
+ "related": [
+  "delay-throws",
+  "multi-tap-echo",
+  "glass-textures",
+  "spectral-filtering",
+  "frozen-partial-textures",
+  "all-pass-dispersion",
+  "resonators-as-effects"
+ ],
+ "terms": [
+  "spectral echo",
+  "band delay",
+  "frequency dependent delay",
+  "fft delay",
+  "partials",
+  "smear",
+  "texture effect",
+  "percussive mode"
+ ]
+}

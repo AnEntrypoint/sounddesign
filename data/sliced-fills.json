@@ -175,6 +175,10 @@
   {
    "name": "Bent repeats of a phrase",
    "change": "Cut one note or a short phrase of a lead into about 12 to 16 repeats and bend their spacing, slow to fast or the other way. Begin on a strong transient. Turn the bend until the LAST repeat falls exactly on the grid, so it slots back into the groove. Fade each slice out over 3 to 10 ms. Then slice to single notes: shorter each, own pitch from the melody, own filter value, or a chance on each. Mirror the clip for the opposite gesture. Print, add a slight rise in volume of 3 to 6 dB, and a pitch slide if wanted. Fades and dB are our estimate."
+  },
+  {
+   "name": "Drawn playback time per bar",
+   "change": "A curve per bar for WHERE in the bar the player reads: a falling line slows down or runs back, steps repeat. On top of it one curve for pitch and one for formant. Roll the curves, keep the good ones as a bank of fills. Time and pitch have to act on the whole signal, every other effect in the row only on a band of its own."
   }
  ],
  "notes": [
@@ -195,7 +199,8 @@
   "resampling-and-freezing",
   "percussion-loops",
   "macros-and-playable-range",
-  "sequenced-effects"
+  "sequenced-effects",
+  "audio-editing"
  ],
  "terms": [
   "stutter",

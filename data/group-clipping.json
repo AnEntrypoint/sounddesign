@@ -1,0 +1,155 @@
+{
+ "slug": "group-clipping",
+ "title": "Peak control group by group",
+ "section": "mix",
+ "summary": "Many small clippers, one on each group of the mix, in place of one limiter that has to catch everything at the end.",
+ "choose": "Use it for loud, dense dance music in which single sounds keep poking out and the last limiter moves unsteadily. For music with wide dynamics, and for a mix that is still out of balance, leave it out: balance first, see levels-and-loudness. How a curve sounds stands in saturation-and-clipping.",
+ "why": "A limiter on the sum answers to whichever sound is highest at that moment. Now a snare turns the whole mix down, now a glitch. If each group has lost its own tips before they meet, the sum is an even block and the last limiter moves little and regularly. The reduction happens in either case. This way you decide where.",
+ "steps": [
+  "Sort the mix into groups: kick and bass, main drums, other percussion, main leads, other synths, effects. Feed them into a few main groups.",
+  "Put a clipper last on every group and every main group, and one on the output that serves as a meter.",
+  "Put one gain control in front of all of them that lifts all single channels together. It sets loudness and leaves the balance alone.",
+  "Start with hard clipping. Clip each group until you just hear it, then go back.",
+  "Touch kick and bass least. Take most from uneven percussion and side synths.",
+  "Raise the common gain until the clippers work, and listen for what breaks first. Repair that sound in its channel.",
+  "Listen for the kick on each snare hit. If it loses force there, clip, lower or duck the percussion group.",
+  "Render the old and the new version, match them by loudness and compare."
+ ],
+ "settings": [
+  {
+   "name": "Peak taken off the main snare and hats",
+   "sweet": "about 5 dB",
+   "range": "0 to 8 dB",
+   "below": "peaks still drive the limiter",
+   "above": "click and snap are gone",
+   "moves": "the more click, the more can go",
+   "basis": "once"
+  },
+  {
+   "name": "Peak taken off kick and bass",
+   "sweet": "0 to 2 dB",
+   "range": "0 to 4 dB",
+   "below": "no harm at this end",
+   "above": "the body squares off, the drive of the track is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak taken off extra percussion and side synths",
+   "sweet": "4 to 8 dB",
+   "range": "0 to 12 dB",
+   "below": "single hits jump out",
+   "above": "dull, flat bed",
+   "moves": "glitch material with uneven hits even gains by it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clippers one after another on one signal path",
+   "sweet": "2 to 3",
+   "range": "1 to 4",
+   "below": "one stage does all the work",
+   "above": "each stage adds a little fuzz",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loudness of the finished track, psytrance",
+   "sweet": "about -8 LUFS",
+   "range": "-10 to -6 LUFS",
+   "below": "quiet beside others in a set",
+   "above": "leads lose their clean edge",
+   "moves": "other styles lower",
+   "basis": "several"
+  },
+  {
+   "name": "Ceiling of the group clippers",
+   "sweet": "0 dBFS, or any fixed value your last chain expects",
+   "range": "-12 to 0 dBFS",
+   "below": "no harm in floating point",
+   "above": "the next stage clips a second time",
+   "moves": "a habit and not a law: only effects that model analogue gear react to it",
+   "basis": "once"
+  },
+  {
+   "name": "Percussion group when a soft curve is used",
+   "sweet": "peaks at about -6 dBFS before the clipper",
+   "range": "-10 to -4 dBFS",
+   "below": "curve does nothing",
+   "above": "all hits sound driven",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "At equal loudness the new version is calmer and the peaks are lower.",
+  "The last limiter shows small, even movement that follows kick and bass and nothing else.",
+  "Bypass one group clipper: nothing in the tone of that group changes, only the meter does."
+ ],
+ "faults": [
+  {
+   "hear": "Louder on the meter, leads turn rough",
+   "cause": "too much gain in front of the clippers",
+   "fix": "Back off by 1 to 2 dB. Stop before you hear it and do not chase a number"
+  },
+  {
+   "hear": "A fader changes the loudness but the sound stays squashed",
+   "cause": "it stands behind the clippers",
+   "fix": "Turn the common gain in FRONT of them"
+  },
+  {
+   "hear": "Kick is weak only on beats 2 and 4",
+   "cause": "snare and kick peaks together trigger the limiter",
+   "fix": "More clipping or less level on the snare, or duck it. See snare-processing"
+  },
+  {
+   "hear": "One group suffers as a whole",
+   "cause": "one hot channel in it",
+   "fix": "Clip that channel alone and leave the group"
+  },
+  {
+   "hear": "Balance falls apart when everything gets louder",
+   "cause": "groups hit their clippers at different levels",
+   "fix": "Match the thresholds to each group again after the balance stands"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Hard or soft",
+   "change": "Hard clipping keeps all under the line untouched: the start for clean peak control. Soft clipping bends the whole wave and is heard as saturation: take it where the hard cut is too obvious or where colour is welcome. Saturator, clipper, very fast limiter and compressor are one family with more or fewer harmonics."
+  },
+  {
+   "name": "Overdriven output as a fault finder",
+   "change": "Push the clipper or limiter on the output far too hard for a moment, output matched to input. What distorts first, covers others or steals from the kick is what the mix needs mended: too loud, too much mid, too uneven. In dance music kick and bass should be what triggers it most. Then set it back. A good sign: 6 to 7 dB of gain and more with little reduction on the meter."
+  },
+  {
+   "name": "Worst channel only",
+   "change": "A clipper on the one uneven channel, 3 to 6 dB by our estimate, and none on the group. Enough for a small mix."
+  }
+ ],
+ "notes": [
+  "A clipper on percussion keeps it lively and lets it stand louder at the same peak. It adds a little colour of its own.",
+  "A mix without this work has higher peaks and still sounds quieter, and it makes the last limiter work much harder.",
+  "The top of the wave becomes square as you go on. A look at the wave tells you how far you are.",
+  "Balance first, clip second, loudness last. A clipper does not repair a sound that is too loud."
+ ],
+ "related": [
+  "saturation-and-clipping",
+  "levels-and-loudness",
+  "mix-bus-and-mastering",
+  "master-in-stages",
+  "compression-and-transients",
+  "snare-processing",
+  "sidechain-and-pumping"
+ ],
+ "terms": [
+  "clipper",
+  "clip to zero",
+  "bus clipping",
+  "group clipper",
+  "loudness",
+  "peak control",
+  "headroom",
+  "limiter pumping",
+  "square wave master"
+ ]
+}

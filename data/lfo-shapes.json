@@ -262,7 +262,9 @@
   "Draw a rhythm as a shape: 16 grid lines, begin from a flat line at zero, each hit a peak that falls to the next line. One bar long. Free or very fast rates make no sense for this.",
   "Envelope first, LFO second: on a repeated pluck give the target a clear envelope and add a free LFO of clearly smaller depth. Each hit differs a little and it stays a pluck.",
   "Curves drawn with a pen on a tablet are more uneven than those made with a mouse. That unevenness is a quick cure for a movement that sounds mechanical. The same pen draws single cycles.",
-  "Build the depth of one source from another in a mixer: envelope plus LFO, or step row plus LFO, into one target. The two levels are the two depths, on one spot to play."
+  "Build the depth of one source from another in a mixer: envelope plus LFO, or step row plus LFO, into one target. The two levels are the two depths, on one spot to play.",
+  "Keep an untouched copy of a wandering LFO as a second, calm output. The less the second LFO moves it, the steadier it is. On the position of a wavetable lead it is half random and never hectic.",
+  "LFO, envelope or automation? An LFO goes round by itself, an envelope once per note, automation is one drawn move over bars. For the key change the notes and not the oscillator, whole octaves are safe in both."
  ],
  "related": [
   "envelopes",

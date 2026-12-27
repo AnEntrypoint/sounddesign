@@ -1,0 +1,131 @@
+{
+ "slug": "hooks",
+ "title": "Hooks",
+ "section": "music",
+ "summary": "The one part people remember: a clear melody, a clear rhythm or a clear sound, better two of the three.",
+ "choose": "Work on it before the arrangement. If several good parts compete for the ear decide here which one leads. For note choice see melody-and-scale, for what makes a tone stand out what-makes-a-sound-good.",
+ "why": "Memory holds what differs and what returns. A part that is only one of many riffs in the same range, with the same rhythm and a common sound, gives it nothing to hold. A rhythm that was heard before in another sound is recognised at once, and recognition feels like arrival.",
+ "steps": [
+  "Collect more ideas than you need. Do not judge while you collect.",
+  "Test each candidate with three questions: can I hum it, can I tap it, would I know its sound again?",
+  "Keep the one with two or three times yes.",
+  "Rebuild a weak sound with the same notes: sharper, or an octave lower, until it cuts through the full beat.",
+  "Take everything else down that speaks at the same moment.",
+  "Plant the rhythm early with percussion.",
+  "Let pieces appear before the main part: single stabs, a layer without the melody, a reversed or stretched print.",
+  "Play the hook and the sound that carried its rhythm together just before the drop."
+ ],
+ "settings": [
+  {
+   "name": "Qualities out of three: melody, rhythm, sound",
+   "sweet": "2",
+   "range": "1 to 3",
+   "below": "a background part",
+   "above": "none, three is best",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length",
+   "sweet": "1 to 2 bars",
+   "range": "2 beats to 4 bars",
+   "below": "a signal",
+   "above": "not remembered",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Different notes",
+   "sweet": "2 to 5",
+   "range": "1 to 7",
+   "below": "then rhythm and sound must carry it",
+   "above": "wanders",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sounds that speak at one moment",
+   "sweet": "1",
+   "range": "2 with a short overlap",
+   "below": "no harm at this end",
+   "above": "nobody leads",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Hints before the real entry",
+   "sweet": "2 to 4",
+   "range": "1 to 8",
+   "below": "new, and maybe foreign",
+   "above": "no news left",
+   "moves": "never the whole phrase",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Somebody who heard the track once can tap it the next day.",
+  "With the hook muted the section has no centre.",
+  "When it finally comes it is a reunion and not a surprise."
+ ],
+ "faults": [
+  {
+   "hear": "Hook is good alone and lost in the track",
+   "cause": "sound too soft or in a full octave",
+   "fix": "Same notes on a sharper sound, or move it an octave"
+  },
+  {
+   "hear": "Three hooks at once",
+   "cause": "layers pile up in place of taking turns",
+   "fix": "Juggle: one sound after the other, short overlaps only"
+  },
+  {
+   "hear": "Voice covers the percussion that shares its rhythm",
+   "cause": "both fill the same length",
+   "fix": "Shorten the tails of the drum and raise its attack, let the voice be the tail"
+  },
+  {
+   "hear": "You keep the part that took longest",
+   "cause": "effort is taken for value",
+   "fix": "Compare renders by ear a day later"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Voice on a drum rhythm",
+   "change": "A conga loop with random pitch plays alone for some bars. Then a chopped voice fades in on exactly the same hits. See vocal-chop."
+  },
+  {
+   "name": "Rhythm shared or rhythm divided",
+   "change": "Two ways that bind parts: both play the same rhythm in different sounds, or they take turns and never meet. Percussion can answer a busy synth in the same way."
+  },
+  {
+   "name": "Scenery from the hook",
+   "change": "Print one dry hit of it at full level. Its long reverb, its slowed copy and its reversed echo are the pads and sweeps of the breaks, and all of them point to it. See reverb-as-instrument."
+  }
+ ],
+ "notes": [
+  "A hook need not be a tune. One distinct sound in one distinct rhythm is enough on a single note.",
+  "If you follow a technique you learned somewhere, join it at once with an idea of your own or use it for another job. A copy is nobody's hook."
+ ],
+ "related": [
+  "track-structure",
+  "melody-and-scale",
+  "call-and-response",
+  "what-makes-a-sound-good",
+  "vocal-chop",
+  "intros-and-breaks",
+  "ideas-and-working-modes",
+  "variation-over-bars"
+ ],
+ "terms": [
+  "main theme",
+  "lead idea",
+  "catchy",
+  "motif",
+  "signature sound",
+  "riff",
+  "memorable",
+  "earworm",
+  "theme"
+ ]
+}

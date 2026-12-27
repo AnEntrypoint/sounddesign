@@ -125,7 +125,8 @@
   "Work on density before loudness: more and faster notes are tension, fewer and slower ones calm.",
   "The same list upwards and downwards already sounds like two parts.",
   "Changes in the first block reach all copies, so keep blocks small and with few inputs.",
-  "Any value may lead: speed, distance, direction of view, danger."
+  "Any value may lead: speed, distance, direction of view, danger.",
+  "Written loops that fade in and out by one value are the other way: intensity-layers."
  ],
  "related": [
   "game-sounds",
@@ -133,7 +134,8 @@
   "probability-and-sequencers",
   "melody-and-scale",
   "tension-and-release",
-  "trailer-score"
+  "trailer-score",
+  "intensity-layers"
  ],
  "terms": [
   "game audio",

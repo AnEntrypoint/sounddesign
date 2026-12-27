@@ -1,0 +1,159 @@
+{
+ "slug": "track-structure",
+ "title": "Structure of a whole track",
+ "section": "music",
+ "summary": "Sections, their lengths and their order: how a loop becomes six minutes that lead somewhere, and what room to leave for a DJ.",
+ "choose": "Use it as soon as one good main part exists. For the change from one section to the next see transitions, for small movement inside a section variation-over-bars, for styles with one long arc techno-structure and psydub-structure.",
+ "why": "Energy is felt as a difference. After a peak nothing seems to rise unless something was taken away first. The length of a section is a speed of its own: long ones feel slow, shorter ones feel faster, though the tempo stays the same.",
+ "steps": [
+  "Put empty coloured blocks on the timeline: intro, bare kick and bass, percussion added, break, main part, break, last part.",
+  "Set a mark where the main part begins, near 3 minutes in psytrance, and fill THIS part first.",
+  "Work backwards from it. Copy its parts to the left and take pieces away.",
+  "Leave a long stretch of nearly raw kick and bass near the start, percussion after it, one layer at a time.",
+  "Write a B section: the same synths, other or lower notes, some notes muted, sounds in turns where A had them together.",
+  "After each peak take something away before the next thing comes.",
+  "Shorten the sections toward the climax.",
+  "Build the last section from known material only: A and B together, then lead into it with a build of its own.",
+  "Render, listen as a listener, save as a new version and go on."
+ ],
+ "settings": [
+  {
+   "name": "Loop and section lengths",
+   "sweet": "4, 8, 16 or 32 bars",
+   "range": "2 to 64 bars",
+   "below": "no groove settles",
+   "above": "attention leaves",
+   "moves": "odd lengths only as a planned surprise",
+   "basis": "several"
+  },
+  {
+   "name": "Start of the main part, psytrance",
+   "sweet": "about 3 minutes",
+   "range": "2 to 4 minutes",
+   "below": "not earned",
+   "above": "dancers have left",
+   "moves": "a habit of the style and no rule",
+   "basis": "several"
+  },
+  {
+   "name": "Bare kick and bass near the start",
+   "sweet": "16 to 32 bars",
+   "range": "8 to 64 bars",
+   "below": "a DJ mixes two main parts over each other",
+   "above": "dull at home",
+   "moves": "matters less since loops can be set on the fly",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance of breaks near the peak, full-on",
+   "sweet": "about 8 bars",
+   "range": "8 to 32 bars",
+   "below": "stop and go",
+   "above": "flat",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Sections early, then late",
+   "sweet": "32 bars, later 16, later 8",
+   "range": "64 down to 4",
+   "below": "no weight",
+   "above": "no speed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change of layers",
+   "sweet": "every 8 bars, not every 4",
+   "range": "4 to 16 bars",
+   "below": "a layer show without dynamics",
+   "above": "static",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stop where a drop is expected",
+   "sweet": "2 beats",
+   "range": "1 beat to 1 bar",
+   "below": "missed",
+   "above": "the floor thinks of a fault",
+   "moves": "see pre-drop",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You can draw the energy of the track as one line, and it has at least one clear valley between two hills.",
+  "The final part contains nothing the listener has not heard before, and is still the strongest.",
+  "Another track can be mixed in at the start and at the end without two main parts meeting."
+ ],
+ "faults": [
+  {
+   "hear": "Peak in the middle and then only more layers",
+   "cause": "fear of taking something away",
+   "fix": "After a peak remove the open hat or filter the lead out, keep the rhythm, then bring in the next part"
+  },
+  {
+   "hear": "A new sound every four bars and no tension",
+   "cause": "the habit of adding",
+   "fix": "Hold a section, build up fast, then stop for two beats"
+  },
+  {
+   "hear": "Kick, bass, percussion and hook all enter together",
+   "cause": "no opening",
+   "fix": "One after the other, raw stretch first"
+  },
+  {
+   "hear": "Last part comes too suddenly",
+   "cause": "no build into it",
+   "fix": "Eight bars that lead there, see tension-and-release"
+  },
+  {
+   "hear": "Nothing can be deleted",
+   "cause": "too much work is in it",
+   "fix": "Folder for removed parts, new version of the project, then cut freely"
+  }
+ ],
+ "variants": [
+  {
+   "name": "A, B, A, B, A plus B",
+   "change": "For the last section give the melody to the sound that had the rhythm and the rhythm to the one that had the melody. Mute some sixteenths of each and fill these gaps with the other. Adjust strengths and filters."
+  },
+  {
+   "name": "Percussion thinned backwards",
+   "change": "Copy the full percussion into all earlier sections, then remove it part by part, trying each one on and off. The open hat goes first. The snare depends on how fast the section shall feel."
+  },
+  {
+   "name": "Make too much, then remove",
+   "change": "Pile up ideas freely for a session. The theme shows when you take away. Compare renders by ear, and keep what works and not what took long: an accident often beats the laboured part."
+  }
+ ],
+ "notes": [
+  "Muted parts and all note data stay in a folder of their own until the track is out.",
+  "Loops of 4, 8, 16 and 32 bars also keep a track open for DJs, who count in these units.",
+  "A peak that arrives late feels earned. The same peak after one minute is only loud."
+ ],
+ "related": [
+  "hooks",
+  "intros-and-breaks",
+  "drops",
+  "transitions",
+  "variation-over-bars",
+  "tension-and-release",
+  "techno-structure",
+  "finishing",
+  "live-set-from-stems",
+  "intensity-layers"
+ ],
+ "terms": [
+  "arrangement",
+  "song structure",
+  "sections",
+  "B section",
+  "timeline",
+  "from loop to track",
+  "energy curve",
+  "DJ friendly",
+  "peak",
+  "breakdown"
+ ]
+}

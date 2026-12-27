@@ -226,6 +226,18 @@
   {
    "name": "Two sets of three notes",
    "change": "Allow only two or three picked notes, then after some bars another two or three. In a scale snap the sets C, G, G sharp and D, D sharp, G are two chords. A random value, a slow LFO or loose knobs in front may be moved at any time: only the figure changes and never the harmony. Easier than choosing a full scale."
+  },
+  {
+   "name": "Find the root with a bare saw",
+   "change": "Loop a short piece of the track, load a plain saw and step through all twelve notes. In a wrong key its many partials rub and it sounds driven. One note clicks in at once, that is the root. A second one that sounds good as well is mostly the fifth. The octave does not matter. If it stays unclear take a shorter loop or a part with less going on."
+  },
+  {
+   "name": "One root for everything first",
+   "change": "Kick, bass and every held or repeated sound on the same root. Even a random gate on one note then sounds right. A part a fourth away can just about work and falls into place when it is moved to the root. Get the whole track working like this, and only then give one or two parts a melody. Atonal sounds are fine as long as there is a root to come back to."
+  },
+  {
+   "name": "Eastern colour in one place",
+   "change": "Minor with the second note one semitone lower. Play this note only right beside the root and nowhere else, and the colour is there at once."
   }
  ],
  "notes": [
@@ -262,7 +274,10 @@
   "Write a tune as numbers: loop a row of steps and change the semitone of each until it works. It needs little theory.",
   "Usual roots for full-on at 145 to 150 BPM: G, A, F, D and E.",
   "A chord on each key and a name on it: progressions are then written as single notes. Store the set and transpose it. Begin with minor triads and versions with one note moved up.",
-  "Notes first and rhythm second gives tunes, rhythm first and notes second gives driving, acid-like lines."
+  "Notes first and rhythm second gives tunes, rhythm first and notes second gives driving, acid-like lines.",
+  "A line on root and octaves goes to any other track by moving it as a whole: D sharp to F is +2. The rhythm may still need small changes.",
+  "Transpose on the track or channel and leave the written part readable in the key you know. Snap random pitch to a scale, or keep it for drums and effects.",
+  "Whole chords, voices and pace of changes: chords-and-voicing. What makes a line stay in mind: hooks."
  ],
  "related": [
   "quantised-slide-lead",
@@ -277,7 +292,9 @@
   "goa-arp",
   "modal-and-microtonal-lines",
   "register-choice",
-  "tuning-recordings"
+  "tuning-recordings",
+  "chords-and-voicing",
+  "hooks"
  ],
  "terms": [
   "key",

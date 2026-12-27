@@ -190,6 +190,10 @@
   {
    "name": "Endless chant that turns into triplets",
    "change": "Cut one sustained vowel out of a chant and load it in a sampler: the natural onset plays once, then a loop runs inside the steady part with a cross-fade of 10 to 40 ms. Let the held note start under the end of the real phrase: attack 50 to 200 ms on the copy, a short fade out on the original, and nobody hears the join. Then a volume gate on a grid of 6 or 12 whose DEPTH goes from 0 to full over one or two bars: the endless note starts to chop. Phrase and gated note into one group: low cut, dark echo at 1/8 or 1/8 triplet, nearly a slap, then reverb. One note in the key of the bass. In the silence after a build it leads into a triplet drop. Place single ungated vowels sparsely in the section before, so the ear knows the voice. The ms are our estimate."
+  },
+  {
+   "name": "Voice on the hits of a conga",
+   "change": "A speech sample cut to single syllables, quiet bits out, order shuffled until no word is left. Each slice starts on its consonant, tiny fade, short. Pitch snapped to one note and straightened. Lay them on sixteenths and mute until only the hits of a conga loop remain, one that has been heard alone before. Granular echo, big reverb, then a very long filter sweep over the track. If the voice covers the conga shorten the tails of the conga and raise its attack: the voice takes over the tail."
   }
  ],
  "notes": [
@@ -211,7 +215,8 @@
   "breakbeats",
   "polyrhythm-and-swing",
   "gated-chord-lead",
-  "tuning-recordings"
+  "tuning-recordings",
+  "hooks"
  ],
  "terms": [
   "vocal hook",

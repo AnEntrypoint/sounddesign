@@ -243,6 +243,10 @@
   {
    "name": "Stack that opens into dissonance",
    "change": "A held chord with unison whose detune or spread grows toward the end of the phrase, from about 5 to 50 cents and more by our estimate, with reverb. The tune is gone at the last beat, and the first beat of the new part puts it right."
+  },
+  {
+   "name": "Freeze into crushed noise",
+   "change": "A short sound caught by a reverb freeze becomes a pad, a random resonant band-pass plays on it, and a filter moved by an oscillator climbs from slow movement to audio rate. See reverb-as-instrument."
   }
  ],
  "notes": [
@@ -270,7 +274,8 @@
   "macros-and-playable-range",
   "modulation-effects",
   "tone-into-rhythm",
-  "pre-drop"
+  "pre-drop",
+  "reverb-as-instrument"
  ],
  "terms": [
   "uplifter",

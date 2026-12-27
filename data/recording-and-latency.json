@@ -1,0 +1,150 @@
+{
+ "slug": "recording-and-latency",
+ "title": "Recording and latency",
+ "section": "work",
+ "summary": "Getting voices, instruments and hardware synths into the computer at a clean level and in time.",
+ "choose": "Read it before the first take with a microphone or an external synth. For playing techniques see playing-parts-in, for the listening side room-and-monitoring.",
+ "why": "What is missing in a recording can only be raised together with its noise, and all processing that follows, compression, drive, lifts of the EQ, brings the noise up too. Time works the same way: every block of samples in the computer is a delay, and a synth that follows the clock answers one round later.",
+ "steps": [
+  "Switch on in this order: computer and interface, then speakers. Off in the reverse order.",
+  "Set the input gain with a real meter while the loudest passage is played. A red lamp only tells you that it is too late.",
+  "Choose the distance to the microphone for the tone, not for the level.",
+  "For playing choose a small buffer. For mixing and sound design by mouse choose the largest one.",
+  "Record the dry signal and, on a second track at the same time, the signal behind the effects.",
+  "Move late recordings to the grid by eye, all by the same amount.",
+  "Name the file with tempo, key and what it is."
+ ],
+ "settings": [
+  {
+   "name": "Peak at the input",
+   "sweet": "-12 to -6 dBFS",
+   "range": "-20 to -3 dBFS",
+   "below": "noise comes up later",
+   "above": "one loud note clips and is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Round trip while playing",
+   "sweet": "under 10 ms",
+   "range": "2 to 15 ms",
+   "below": "no harm at this end",
+   "above": "you play late",
+   "moves": "2.5 ms at 96 kHz is very good",
+   "basis": "estimate"
+  },
+  {
+   "name": "Buffer while playing",
+   "sweet": "64 to 128 samples",
+   "range": "32 to 256 samples",
+   "below": "crackles, load jumps, heavy reverbs fail",
+   "above": "late",
+   "moves": "an old computer or a full project needs more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Buffer while mixing",
+   "sweet": "2048 samples",
+   "range": "512 to 2048 samples",
+   "below": "heavy effects crackle",
+   "above": "no harm when nothing is played",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Distance to a microphone, voice",
+   "sweet": "15 to 25 cm",
+   "range": "5 to 60 cm",
+   "below": "lows grow, breath and pops",
+   "above": "thin, room comes in",
+   "moves": "close is intimate and dark, far is thin",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shift of an external synth",
+   "sweet": "measure once, then the same value",
+   "range": "2 to 30 ms",
+   "below": "no harm",
+   "above": "drags behind the beat",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A take put next to the click sits on it without a shift of its own.",
+  "With 20 dB more gain in a pause you hear room and not hiss.",
+  "Nothing in the loudest take touches the top of the meter."
+ ],
+ "faults": [
+  {
+   "hear": "Loud pop in the speakers when something starts",
+   "cause": "speakers were on before the interface, often with power over USB",
+   "fix": "Speakers last on and first off. A power strip with a switch helps"
+  },
+  {
+   "hear": "Hiss after compression and drive",
+   "cause": "noise of the microphone or too little gain",
+   "fix": "Choose a quieter source. For voices that will be processed hard low noise counts more than colour"
+  },
+  {
+   "hear": "Hole in the tone that EQ does not fill",
+   "cause": "the microphone has a dip there",
+   "fix": "Raising it raises the noise too. A small bump in the highs is the lesser evil, it is easy to turn down"
+  },
+  {
+   "hear": "Crackling",
+   "cause": "buffer too small for the effects",
+   "fix": "Larger buffer, or switch heavy effects off while you record"
+  },
+  {
+   "hear": "Hardware sequence drags",
+   "cause": "it follows the clock and answers one round later",
+   "fix": "Delay the rest of the project while recording, or shift the recording afterwards"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Hear the synth directly",
+   "change": "Listen to the synth at the interface and mute its channel in the computer. No latency at any buffer. Add the effects after the take."
+  },
+  {
+   "name": "Dry and wet in one pass",
+   "change": "The dry file keeps all options, the wet one keeps the accident. The wet one is a little late: shift it."
+  },
+  {
+   "name": "Synth driven by the computer",
+   "change": "Send notes from the computer in place of the synth's own sequencer when the line is longer than its 16 steps, runs in an odd length or will be transposed."
+  },
+  {
+   "name": "One saw, one long hand",
+   "change": "A sequence of 16 steps on one saw. The cutoff is drawn as a control curve over 32 bars or more, or recorded by hand, echo and reverb behind. The slow curve is the whole arrangement. Length and effects are our estimate."
+  }
+ ],
+ "notes": [
+  "Power for a microphone only when the microphone needs it. Some sensitive types are harmed by it.",
+  "Lows of high voices are mostly cut anyway, so do not choose a microphone for them. A metal pop shield keeps more top than foam. A little hiss of S and T is a job for a de-esser.",
+  "For work with the mouse and rendered sounds solid drivers count more than the lowest latency."
+ ],
+ "related": [
+  "playing-parts-in",
+  "room-and-monitoring",
+  "resampling-and-freezing",
+  "audio-editing",
+  "modular-voice",
+  "vocoder-and-talkbox",
+  "bowed-and-blown-tones"
+ ],
+ "terms": [
+  "microphone",
+  "gain",
+  "input level",
+  "buffer",
+  "latency",
+  "phantom power",
+  "proximity",
+  "noise floor",
+  "hardware synth",
+  "interface",
+  "sibilance"
+ ]
+}

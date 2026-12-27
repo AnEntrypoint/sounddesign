@@ -189,6 +189,14 @@
   {
    "name": "Curve on a printed bass",
    "change": "For audio or a synth without good envelopes. A volume curve of 1/16 that restarts with each note redraws the envelope, no compressor. Overdo the shape, then lower its mix until it is only a small accent. The same curve on a low-pass gives the filter envelope that is missing."
+  },
+  {
+   "name": "Wide top, untouched low",
+   "change": "Split at about 550 Hz. The low part gets nothing at all. The upper part is widened by a short delay on one side, 8 to 20 ms by our estimate. Turn the widened path down 1 to 2 dB, since it also seems louder and flatters the comparison. In mono the top gets a comb colour, so check."
+  },
+  {
+   "name": "Click by a balancing tool",
+   "change": "A tool with many bands that each pull toward a target level, on the bass alone, a little boost: it lifts the first moment of the highs and gives pluck and bite. Its amount is the level of the click. 10 to 40 % by our estimate. A bright transient shaper on the top band does the same."
   }
  ],
  "notes": [
@@ -207,7 +215,8 @@
   "Punch has a place. A bass can have it too far up in the mids. Look at the patch first and move it down, and process afterwards. At slow tempos there is more space, so each note has to carry more.",
   "Dip the third OR the fourth harmonic, one at a time, while the full pattern loops, and keep whichever suits the note. On a low root these lie at 110 to 220 Hz, below the 200 Hz limit given above. It works on a bass that stays on ONE root. When the notes change the dip hits another partial: then draw it into the wave.",
   "Multiband compression brings a bright click for progressive and full-on and lifts the top with it. Go back to the EQ and take a little top off again. The same after every stage you add.",
-  "High end: a shelf, gain and corner moved while the track plays, stop where it sounds best."
+  "High end: a shelf, gain and corner moved while the track plays, stop where it sounds best.",
+  "One partial of the bass can cover much of the track. Search 200 to 300 Hz with a narrow lift, 260 Hz in the case taught, and dip it by 2 to 4 dB, our estimate. Partial 3 is the fifth of the note and harmless, partial 5 is the major third and rubs in a minor track: test both on your root. In a mix with moving notes draw it into the wave."
  ],
  "related": [
   "bass-sub-and-harmonics",
@@ -217,7 +226,8 @@
   "saturation-and-clipping",
   "stereo-width",
   "dub-bass",
-  "impulse-responses"
+  "impulse-responses",
+  "compressor-types"
  ],
  "terms": [
   "bass eq",

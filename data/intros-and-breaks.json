@@ -212,7 +212,9 @@
   "Hint and do not show. If the full sound has been heard in the intro its real entry has no interest left.",
   "The same atmosphere recordings in intro AND breaks tie the calm parts together. In or next to the key, turned down. See tuning-recordings.",
   "For a DJ leave a stretch of plain kick before the part you want people to hear, and one at the end. See live-set-from-stems.",
-  "Open with something ominous, a sub impact for example, let slight pieces of the main ideas fade in and out under a voice, and bring the risers toward the drop."
+  "Open with something ominous, a sub impact for example, let slight pieces of the main ideas fade in and out under a voice, and bring the risers toward the drop.",
+  "Chord sequences belong here: full in intro and break, only the root chord once the bass plays. See chords-and-voicing.",
+  "For a DJ the opening adds one thing at a time over raw kick and bass. If all enter together two main parts are mixed over each other. See track-structure."
  ],
  "related": [
   "drops",
@@ -226,7 +228,9 @@
   "drum-rolls-and-fills",
   "pre-drop",
   "tuning-recordings",
-  "live-set-from-stems"
+  "live-set-from-stems",
+  "chords-and-voicing",
+  "track-structure"
  ],
  "terms": [
   "breakdown",

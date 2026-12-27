@@ -174,7 +174,9 @@
   "Two kicks can also be blended by their settings instead of by their sound. Crossfading audio gives two drums, moving the settings gives one drum between them.",
   "The bass can take over a little of the click: a rise of 1 to 2 dB in the bass near the main tone of the click makes both read as one body.",
   "Give each layer one job: front, body, or sub and tail. Trim and equalise it for that job, then process the group as one. Layers without a job mask each other.",
-  "The figures for the click hold for a separate click layer. Measured on the finished kick the front may stand 0 to 4 dB above the body, since it is so short. It is the body that carries."
+  "The figures for the click hold for a separate click layer. Measured on the finished kick the front may stand 0 to 4 dB above the body, since it is so short. It is the body that carries.",
+  "Two layered kicks that sit on the grid and still sound hollow or doubled: their bodies are out of phase. Shift one by 1 to 10 ms, by our estimate, until the knock is gone.",
+  "Punch lives at 1 to 5 kHz. If 6 to 8 kHz sticks out the kick is sharp and not punchy: a wide dip of about 2 dB there, on the kick alone. The little at 8 to 11 kHz in the table is for bright full-on kicks and stays below the bite. The hats need that place."
  ],
  "related": [
   "kick-synthesis",

@@ -168,6 +168,10 @@
   {
    "name": "Intro floor that falls into the drop",
    "change": "Two detuned saws or a dark FM tone on the root at C2, 65 Hz, low-pass at 200 to 500 Hz, held through the whole intro. It is the ONE part of the intro that owns the lows while kick and bass are silent. In the last half to one bar its pitch bends down by 5 to 12 semitones and it fades: the bottom is cleared for the drop. The note, the hold and the fall are taught, wave, filter and bend are our estimate."
+  },
+  {
+   "name": "Drone that follows the tune",
+   "change": "One voice with a moving tone, split in two. Way one: its own filter, then an echo: the melody. Way two: a low-pass closed far, 200 to 500 Hz by our estimate, then a very long reverb: a low drone. Hold a minor chord and let an arpeggiator pick its notes at random, a stepped row moves the tone. The drone always goes where the tune goes, and one sequence sounds like many layers. Move the chord a fourth up for a second part."
   }
  ],
  "notes": [

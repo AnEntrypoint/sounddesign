@@ -187,6 +187,14 @@
   {
    "name": "Room for a moved sub",
    "change": "If the lowest tone of the bass was replaced by a sine at another pitch, look up its exact frequency and take that out of the kick: a narrow dip of 3 to 6 dB, or better a dip in the level curve at the moment the sweep passes it. Both keep their weight. The place is taught, the depth is our estimate."
+  },
+  {
+   "name": "Turn and delay together",
+   "change": "When neither sound may change inside: a phase tool on the BASS channel, scope on kick plus bass. Where the kick fades into the first bass note the low wave has a kink. Turn the phase, up to 90 degrees either way and flipped by 180 for the other half, and add a small delay until the join looks like one smooth sine. Delay alone moves the groove and stayed a little muddy, phase alone was too drastic, a little of both was best."
+  },
+  {
+   "name": "Long bass notes against a kick",
+   "change": "In slower styles, where bass notes are not cut one by one: lay both waves over each other and move the start of the bass slightly back or forward until the lows roll on together. A kick runs through many pitches, so a perfect match does not exist. A short fade-in on the bass covers the rest."
   }
  ],
  "notes": [
@@ -205,7 +213,12 @@
   "Order on the scope: phase right but the bass still sounding when the kick starts? First shorten or move the notes, and only then use a little ducking for the rest of the overlap.",
   "With both parts printed as single clips the relation of their phases is the same on every beat.",
   "A long tuned kick tail and a bass that changes notes cancel on some notes and not on others. In the room you may miss it, on a big system you don't. If the fundamental of the bass never sounds together with the kick it can not happen, on any note, and no phase has to be aligned.",
-  "Cut the kick to end about halfway to the next one. To check mute first the kick and then the sub and look at the waves: one must fit into the gap of the other, and the upper part of the first bass note stays."
+  "Cut the kick to end about halfway to the next one. To check mute first the kick and then the sub and look at the waves: one must fit into the gap of the other, and the upper part of the first bass note stays.",
+  "Two rules about the phase of the bass, both right in their place. Changing the start phase IN the synth changes the click, so leave it alone. Turning the phase BEHIND the synth keeps the timing and most of the click. With samples it is the only way.",
+  "Turn left and right by exactly the same values, or the low end falls apart. Read the correlation per frequency: near 1 is good, below the middle line the sides work against each other.",
+  "On small speakers a poor join is hardly noticed, on a large system it is.",
+  "Loudness of the pair by average level: let the 50 to 60 Hz of the kick stand slightly above the bass, 1 to 2 dB by our estimate. Level with each other they turn into one dull rumble.",
+  "The narrow lift near 10 kHz in the table is on the BASS and small. It ties the bass to the click and does not brighten the kick, whose punch lies at 1 to 5 kHz."
  ],
  "related": [
   "rolling-psytrance-bass",
@@ -215,7 +228,9 @@
   "techno-kick-and-rumble",
   "levels-and-loudness",
   "sidechain-trigger",
-  "band-splits-and-phase"
+  "band-splits-and-phase",
+  "audio-editing",
+  "dj-mixing"
  ],
  "terms": [
   "low end",

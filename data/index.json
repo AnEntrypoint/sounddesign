@@ -1326,6 +1326,26 @@
    ]
   },
   {
+   "slug": "drum-programming",
+   "title": "Drum patterns that sound played",
+   "section": "drums",
+   "page": "drums/drum-programming.html",
+   "data": "data/drum-programming.json",
+   "summary": "Accents, a strong and a weak hand, and the rule of two arms turn a straight row of sixteenths into a groove without any swing.",
+   "terms": [
+    "drum pattern",
+    "accent",
+    "weak hand",
+    "sticking",
+    "ghost snare",
+    "human drums",
+    "syncopation",
+    "hat groove",
+    "drummer",
+    "realistic drums"
+   ]
+  },
+  {
    "slug": "fm-lead",
    "title": "FM lead",
    "section": "leads",
@@ -2533,6 +2553,45 @@
    ]
   },
   {
+   "slug": "orbiting-mix",
+   "title": "A mix that circles the head",
+   "section": "fx",
+   "page": "fx/orbiting-mix.html",
+   "data": "data/orbiting-mix.json",
+   "summary": "Mids and highs of a whole track, or of one group, move slowly round the listener while the low end stands still in the middle.",
+   "terms": [
+    "8d audio",
+    "auto pan",
+    "surround",
+    "headphones",
+    "rotating",
+    "circling",
+    "binaural feel",
+    "spatial",
+    "movement"
+   ]
+  },
+  {
+   "slug": "reverb-as-instrument",
+   "title": "Reverb as an instrument",
+   "section": "fx",
+   "page": "fx/reverb-as-instrument.html",
+   "data": "data/reverb-as-instrument.json",
+   "summary": "A reverb that is played, fed back, frozen or reversed makes tones, swells and builds of its own out of one short pluck.",
+   "terms": [
+    "freeze",
+    "gated reverb",
+    "infinite reverb",
+    "ducked reverb",
+    "reversed reverb",
+    "metallic",
+    "diffusion",
+    "density",
+    "playing a reverb",
+    "reverb riser"
+   ]
+  },
+  {
    "slug": "distortion-chains",
    "title": "Distortion chains",
    "section": "mix",
@@ -2914,6 +2973,125 @@
    ]
   },
   {
+   "slug": "group-clipping",
+   "title": "Peak control group by group",
+   "section": "mix",
+   "page": "mix/group-clipping.html",
+   "data": "data/group-clipping.json",
+   "summary": "Many small clippers, one on each group of the mix, in place of one limiter that has to catch everything at the end.",
+   "terms": [
+    "clipper",
+    "clip to zero",
+    "bus clipping",
+    "group clipper",
+    "loudness",
+    "peak control",
+    "headroom",
+    "limiter pumping",
+    "square wave master"
+   ]
+  },
+  {
+   "slug": "compressor-types",
+   "title": "Compressor types",
+   "section": "mix",
+   "page": "mix/compressor-types.html",
+   "data": "data/compressor-types.json",
+   "summary": "Clean, VCA, FET, tube and optical compressors differ mainly in speed and in the colour they leave. Choose by the job and test by overdoing it.",
+   "terms": [
+    "vca",
+    "fet",
+    "opto",
+    "optical",
+    "vari-mu",
+    "tube compressor",
+    "1176 style",
+    "glue compressor",
+    "which compressor",
+    "character",
+    "all buttons in"
+   ]
+  },
+  {
+   "slug": "spectral-delay",
+   "title": "Delay per frequency band",
+   "section": "mix",
+   "page": "mix/spectral-delay.html",
+   "data": "data/spectral-delay.json",
+   "summary": "An echo in which each band of the spectrum has its own time. A plain tone comes back in pieces that move, a drum loop gains tones and rhythm of its own.",
+   "terms": [
+    "spectral echo",
+    "band delay",
+    "frequency dependent delay",
+    "fft delay",
+    "partials",
+    "smear",
+    "texture effect",
+    "percussive mode"
+   ]
+  },
+  {
+   "slug": "master-in-stages",
+   "title": "A master in stages",
+   "section": "mix",
+   "page": "mix/master-in-stages.html",
+   "data": "data/master-in-stages.json",
+   "summary": "One complete way through a master, tone first and dynamics second, with levels that are set again at every stage.",
+   "terms": [
+    "mastering chain",
+    "vu",
+    "minus 18",
+    "low band compression",
+    "limiter",
+    "dither",
+    "oversampling",
+    "dynamic range",
+    "loud master",
+    "self mastering",
+    "order of effects"
+   ]
+  },
+  {
+   "slug": "mix-from-stems",
+   "title": "The last mix from stems",
+   "section": "mix",
+   "page": "mix/mix-from-stems.html",
+   "data": "data/mix-from-stems.json",
+   "summary": "The project is printed to seven or eight stems and mixed once more in an empty session, with all faults repaired before anything reaches the master.",
+   "terms": [
+    "stem mix",
+    "export stems",
+    "bounce",
+    "mix preparation",
+    "before mastering",
+    "mixdown",
+    "spectrum compare",
+    "masking",
+    "cpu load",
+    "low mids"
+   ]
+  },
+  {
+   "slug": "produce-to-mix",
+   "title": "Sounds chosen for their place",
+   "section": "mix",
+   "page": "mix/produce-to-mix.html",
+   "data": "data/produce-to-mix.json",
+   "summary": "Each sound is picked or built for a free spot in height, width and distance, so that the rough mix is already close to the final one.",
+   "terms": [
+    "mix while writing",
+    "sound selection",
+    "place in the mix",
+    "stage",
+    "depth",
+    "orchestra",
+    "free spot",
+    "analyser",
+    "choose sounds",
+    "arrangement mix"
+   ]
+  },
+  {
    "slug": "psytrance-grid",
    "title": "The psytrance grid",
    "section": "music",
@@ -3247,6 +3425,106 @@
    ]
   },
   {
+   "slug": "chords-and-voicing",
+   "title": "Chords and voicing",
+   "section": "music",
+   "page": "music/chords-and-voicing.html",
+   "data": "data/chords-and-voicing.json",
+   "summary": "Which chords a minor key offers, how to spread them so that they sound large, and how fast they may change over electronic drums.",
+   "terms": [
+    "progression",
+    "triad",
+    "minor",
+    "major",
+    "voicing",
+    "open chord",
+    "harmonic rhythm",
+    "voice leading",
+    "inversion",
+    "harmony"
+   ]
+  },
+  {
+   "slug": "orchestral-writing",
+   "title": "Orchestral parts in electronic music",
+   "section": "music",
+   "page": "music/orchestral-writing.html",
+   "data": "data/orchestral-writing.json",
+   "summary": "Strings, brass, choir and big drums written so that players could play them: single lines, accents that all share, and long notes that swell.",
+   "terms": [
+    "strings",
+    "brass",
+    "choir",
+    "orchestra",
+    "articulation",
+    "expression",
+    "swell",
+    "mod wheel",
+    "accents",
+    "score",
+    "motif"
+   ]
+  },
+  {
+   "slug": "track-structure",
+   "title": "Structure of a whole track",
+   "section": "music",
+   "page": "music/track-structure.html",
+   "data": "data/track-structure.json",
+   "summary": "Sections, their lengths and their order: how a loop becomes six minutes that lead somewhere, and what room to leave for a DJ.",
+   "terms": [
+    "arrangement",
+    "song structure",
+    "sections",
+    "B section",
+    "timeline",
+    "from loop to track",
+    "energy curve",
+    "DJ friendly",
+    "peak",
+    "breakdown"
+   ]
+  },
+  {
+   "slug": "hooks",
+   "title": "Hooks",
+   "section": "music",
+   "page": "music/hooks.html",
+   "data": "data/hooks.json",
+   "summary": "The one part people remember: a clear melody, a clear rhythm or a clear sound, better two of the three.",
+   "terms": [
+    "main theme",
+    "lead idea",
+    "catchy",
+    "motif",
+    "signature sound",
+    "riff",
+    "memorable",
+    "earworm",
+    "theme"
+   ]
+  },
+  {
+   "slug": "intensity-layers",
+   "title": "Intensity layers",
+   "section": "music",
+   "page": "music/intensity-layers.html",
+   "data": "data/intensity-layers.json",
+   "summary": "One loop written as about seven layers that can be faded in and out by a single value, for games, live sets and any part whose length nobody knows.",
+   "terms": [
+    "interactive music",
+    "vertical layering",
+    "game audio",
+    "intensity",
+    "stems",
+    "dynamic music",
+    "middleware",
+    "alarm",
+    "siren",
+    "loop"
+   ]
+  },
+  {
    "slug": "what-makes-a-sound-good",
    "title": "What makes a sound good",
    "section": "work",
@@ -3509,7 +3787,8 @@
     "performance template",
     "stage",
     "mixing tracks",
-    "bpm"
+    "bpm",
+    "launch rows"
    ]
   },
   {
@@ -3550,6 +3829,68 @@
     "co-write",
     "brief",
     "handover"
+   ]
+  },
+  {
+   "slug": "audio-editing",
+   "title": "Editing audio",
+   "section": "work",
+   "page": "work/audio-editing.html",
+   "data": "data/audio-editing.json",
+   "summary": "Cutting, warping, fading and fitting printed sounds on the timeline: small rules that keep hits sharp and joins silent.",
+   "terms": [
+    "cut",
+    "slice",
+    "warp",
+    "stretch",
+    "zero crossing",
+    "fade",
+    "quantise audio",
+    "clip gain",
+    "timing",
+    "crossfade",
+    "edit"
+   ]
+  },
+  {
+   "slug": "recording-and-latency",
+   "title": "Recording and latency",
+   "section": "work",
+   "page": "work/recording-and-latency.html",
+   "data": "data/recording-and-latency.json",
+   "summary": "Getting voices, instruments and hardware synths into the computer at a clean level and in time.",
+   "terms": [
+    "microphone",
+    "gain",
+    "input level",
+    "buffer",
+    "latency",
+    "phantom power",
+    "proximity",
+    "noise floor",
+    "hardware synth",
+    "interface",
+    "sibilance"
+   ]
+  },
+  {
+   "slug": "dj-mixing",
+   "title": "Mixing finished tracks",
+   "section": "work",
+   "page": "work/dj-mixing.html",
+   "data": "data/dj-mixing.json",
+   "summary": "Joining mastered tracks in a set: prepared entry points, lows that are never doubled, and levels that only go down.",
+   "terms": [
+    "dj",
+    "blend",
+    "eq mix",
+    "beatmatching",
+    "warp",
+    "cue points",
+    "bass swap",
+    "set preparation",
+    "repitch",
+    "crossfader"
    ]
   }
  ]

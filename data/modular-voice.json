@@ -152,7 +152,9 @@
   "For a first hardware set the filter can wait if you work with a computer, since it can be added there. Others put it first, because the filter is what you play.",
   "Old analog oscillators drift. A tuner or scope in the rack saves time.",
   "A knob on a level control in front of several depths takes the whole patch from still to eventful.",
-  "Moving two or three knobs at once shows faster how settings act on each other than one cable after the other."
+  "Moving two or three knobs at once shows faster how settings act on each other than one cable after the other.",
+  "Put an octave shift and an arpeggiator, normally off, in front of every hardware voice. No oscillator has to be retuned, and a dull clip of one flat note becomes a pattern at once.",
+  "Give each voice one role, for example a melodic wavetable voice, a rhythmic FM voice, short FM hits, a vocal type sound, each with a filter of its own. The FM voice needs none, since folding and modulation give enough range. Keep partners close, so a cable can be moved, and common sources such as the LFO within easy reach."
  ],
  "related": [
   "sequencer-logic",
@@ -161,7 +163,8 @@
   "envelopes",
   "filters-and-key-tracking",
   "probability-and-sequencers",
-  "live-performance"
+  "live-performance",
+  "recording-and-latency"
  ],
  "terms": [
   "modular",

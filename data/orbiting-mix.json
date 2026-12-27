@@ -1,0 +1,134 @@
+{
+ "slug": "orbiting-mix",
+ "title": "A mix that circles the head",
+ "section": "fx",
+ "summary": "Mids and highs of a whole track, or of one group, move slowly round the listener while the low end stands still in the middle.",
+ "choose": "For headphone versions, breaks and calm pieces. It is wrong for a club master: on speakers the circle becomes a slow pan. For one sound that moves see modulation-effects, for width without movement stereo-width.",
+ "why": "Two ears judge side by level and arrival, and distance by loudness and the share of room. A slow pan with a dip in level and more room at the far point is therefore heard as a circle. Low waves carry no direction. Moving them only turns their phase and thins the bass.",
+ "steps": [
+  "Split into three bands. Send everything below 250 Hz straight through, mono, dry, without any effect.",
+  "Put one slow round LFO on the pan of the mids and highs.",
+  "Copy it with the opposite sign to the other band or to a second pan stage, so that left and right mirror each other.",
+  "Add a stereo tool per band: middle lowered, sides raised, blended with the dry signal, so percussion still cuts through.",
+  "Set a short room on the FULL signal first until its size is right. Then move it into the mid and high bands and set the amount in each.",
+  "Let level fall by a few dB and room rise at the far point of the circle.",
+  "If it is too much blend dry signal back in, do not shorten the pan.",
+  "Check on speakers and in mono."
+ ],
+ "settings": [
+  {
+   "name": "Band that does not move",
+   "sweet": "below 250 Hz",
+   "range": "below 120 to 400 Hz",
+   "below": "low end loses phase and weight",
+   "above": "mids stand still, no circle",
+   "moves": "higher than the usual mono border of 120 Hz, since here whole parts travel",
+   "basis": "once"
+  },
+  {
+   "name": "Speed of the circle",
+   "sweet": "one turn in 8 to 16 s",
+   "range": "4 to 40 s",
+   "below": "not noticed",
+   "above": "dizzy",
+   "moves": "lock it to 4 or 8 bars",
+   "basis": "estimate"
+  },
+  {
+   "name": "Depth of the pan",
+   "sweet": "60 to 80 %",
+   "range": "30 to 100 %",
+   "below": "a sway",
+   "above": "one ear is empty, tiring",
+   "moves": "full depth was too drastic",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip in level at the far point",
+   "sweet": "2 to 4 dB",
+   "range": "0 to 6 dB",
+   "below": "left and right only",
+   "above": "the mix pumps",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Room",
+   "sweet": "0.3 to 0.6 s, 10 to 25 % at the far point",
+   "range": "0.2 to 1.2 s",
+   "below": "no front and back",
+   "above": "washes out",
+   "moves": "none in the lows, amounts apart for mids and highs",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dry share",
+   "sweet": "30 to 50 %",
+   "range": "0 to 70 %",
+   "below": "percussion loses its front",
+   "above": "no movement",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Eyes closed on headphones, the sound goes round and not only from side to side.",
+  "The bass has the same weight as in the original.",
+  "In mono the piece is still complete and only a little duller."
+ ],
+ "faults": [
+  {
+   "hear": "Bass gone or hollow",
+   "cause": "the whole mix was panned and put in a room",
+   "fix": "Split first, leave the lows alone"
+  },
+  {
+   "hear": "Seasick after a minute",
+   "cause": "too deep or too fast",
+   "fix": "Slower turn, more dry signal"
+  },
+  {
+   "hear": "Hits lose their edge",
+   "cause": "drums run through the room and the widener",
+   "fix": "Dry share up, or leave the drum group out"
+  },
+  {
+   "hear": "Works on headphones only",
+   "cause": "pan without any dip in level or room",
+   "fix": "Add both, then test on speakers"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One group in a break",
+   "change": "Circle only the pads or one arpeggio, over 4 bars, and come back to the middle on the beat before the drop."
+  },
+  {
+   "name": "Printed move",
+   "change": "Print one full circle, reverse it or cut it as a transition."
+  }
+ ],
+ "notes": [
+  "There is nothing beyond left and right plus near and far. No secret technique stands behind the names used for such versions.",
+  "Set an effect on everything until its size is right, split it into bands afterwards. That order works for many effects."
+ ],
+ "related": [
+  "modulation-effects",
+  "stereo-width",
+  "band-splits-and-phase",
+  "reverb-choices",
+  "transitions",
+  "atmosphere-from-a-recording"
+ ],
+ "terms": [
+  "8d audio",
+  "auto pan",
+  "surround",
+  "headphones",
+  "rotating",
+  "circling",
+  "binaural feel",
+  "spatial",
+  "movement"
+ ]
+}

@@ -6,7 +6,7 @@
  "choose": "Use reverb for distance, for glue between layers and for pads. For rhythm and clarity in fast lines take delay-throws. For sounds that others will place in a room, such as game sounds, print none at all.",
  "why": "The ear judges distance by the share of reflected sound and by the gap between the sound and its first reflection. A short gap and much reverb is far away. A sound with a dry front and a late reverb is near, in a large room.",
  "steps": [
-  "Set up one main room as a send, fully wet: 1.2 to 2.5 s, low cut 200 to 400 Hz, high cut 6 to 9 kHz.",
+  "Set up one main room as a send, fully wet: 1.2 to 2.5 s, low cut 200 to 400 Hz, high cut 6 to 9 kHz. The low cut stands IN FRONT of the reverb, so the sub never excites the room.",
   "Send all layers of one instrument to it. More send is farther, less is nearer.",
   "Give the middle layer less and the wide layer more.",
   "Pre-delay: 10 to 30 ms for near sounds, or as long as the attack of the sound.",
@@ -67,7 +67,7 @@
    "range": "100 Hz to 1 kHz",
    "below": "mud",
    "above": "thin",
-   "moves": "",
+   "moves": "in front of the reverb rather than only behind it",
    "basis": "estimate"
   },
   {
@@ -256,7 +256,8 @@
   "Compress the tail and open it with a gate that listens to another sound, a hat for example: the room then moves in the rhythm of that sound. A gate in front of the reverb is the opposite: tails fill the gaps.",
   "A send in front of the fader does not follow the fader: pull the dry sound down and only the room is left. For breaks, and to judge a room by itself.",
   "Trying presets on a send: lock the mix at 100 % wet first, or each preset changes the balance.",
-  "From chorus to reverb is one line. Diffusion a little open thickens like a chorus, wide open it is a room. Automate along this line in place of switching effects."
+  "From chorus to reverb is one line. Diffusion a little open thickens like a chorus, wide open it is a room. Automate along this line in place of switching effects.",
+  "Choosing by preset and turning only the size is the common habit. Building one from an echo teaches more: reverb-as-instrument."
  ],
  "related": [
   "delay-throws",
@@ -268,7 +269,8 @@
   "impacts",
   "shimmer-reverb",
   "impulse-responses",
-  "frozen-partial-textures"
+  "frozen-partial-textures",
+  "reverb-as-instrument"
  ],
  "terms": [
   "reverb",

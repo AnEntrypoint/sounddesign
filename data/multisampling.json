@@ -155,6 +155,10 @@
   {
    "name": "Music box from one recording",
    "change": "One recording of the whole tune. Remove the noise first, even out the level, then cut at the onsets. Delete double hits, clicks and bad takes, shorten silent ends, keep the full tails. Sort the pieces on 12 tracks, one for each note name, with a tuner, then by octave. Two or three takes of a note go to different strengths, the louder and brighter one to the high strengths, zones without overlap. Missing keys take the nearest note. Envelope attack and release open, so that the natural tail stays. Tone filter, chorus and a very large room behind. Several source notes, five in one example, sound more real than one that is stretched, since each has another resonance of the body. It works for all things with a fixed order or few pitches, such as a thumb piano."
+  },
+  {
+   "name": "Five basses on one knob",
+   "change": "Print each finished bass note by note, one file per key, no stretching over the neighbours, from C1 up. Stack the basses as layers in one sampler. One control value picks the layer: 0 to 30, 31 to 60, 61 to 90, 91 to 110, 111 to 127. Turn it while the TRACK plays and choose there. The old bass of a revived track often fits no more. Works for favourite leads as well."
   }
  ],
  "notes": [
@@ -173,14 +177,17 @@
   "Random or fixed order: chance tends to feel slightly more natural, a fixed order may become a loop you hear when the number of takes fits the rhythm. Try both on the real part.",
   "If a tool sorts by name put the take number at the FRONT of the file names: all takes of all notes can be dropped in at once and fall into layers. Then set the kind of choice for all layers together and give each its place in the order, take 2 is step 2. If it reads names, write root and loudness step into them, A4 and dyn2.",
   "Save the map in an open format with the files beside it. The instrument then loads in any synth with a multisample oscillator and can use its filters and envelopes.",
-  "Zones for two hands: a sub on the low keys, another set of oscillators or samples on the high ones. One instrument, two parts."
+  "Zones for two hands: a sub on the low keys, another set of oscillators or samples on the high ones. One instrument, two parts.",
+  "Before you choose between layers bring them to equal loudness, by the gain of the raw files, and to a similar tone, by a light EQ per layer toward one reference. If two seem equal decide another day.",
+  "Render at full level, name each file with note and state, raw or processed, trim the tiny silence at the start, since it makes a bass late. Then save the whole as a template."
  ],
  "related": [
   "one-sample-many-sounds",
   "velocity-and-ghost-notes",
   "bowed-and-blown-tones",
   "bells-and-mallets",
-  "resampling-and-freezing"
+  "resampling-and-freezing",
+  "audio-editing"
  ],
  "terms": [
   "sampler",

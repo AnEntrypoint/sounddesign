@@ -1,0 +1,167 @@
+{
+ "slug": "audio-editing",
+ "title": "Editing audio",
+ "section": "work",
+ "summary": "Cutting, warping, fading and fitting printed sounds on the timeline: small rules that keep hits sharp and joins silent.",
+ "choose": "Use it whenever a part is audio. While notes or tempo still change stay with the synth, see resampling-and-freezing. For what to do creatively with slices see sliced-fills, for loops as groove percussion-loops.",
+ "why": "Every hit is a short front and a tail. Stretching repeats or removes tiny pieces and smears just these fronts, cutting and moving leaves them alone. A cut in the middle of a wave is a jump, and a jump is a click.",
+ "steps": [
+  "Enter the true tempo of the file first. A wrong guess stretches it or changes its pitch.",
+  "Fit the loop as a whole: set its tempo so that start and end sit on the grid.",
+  "Only then move single hits, the snares first. The rest follows.",
+  "In straight, fast styles pull only the MAIN hits exactly onto the grid. Let the small ones keep their feel.",
+  "Cut at the fronts. Remove the scrap of the next hit at the end of each slice. No overlaps.",
+  "Start each piece where the wave crosses zero, fade out at the end.",
+  "Draw fades and levels on the clip itself and leave the channel fader to the mix.",
+  "Work on a copy. Keep several versions, change between them while the track plays, choose by ear."
+ ],
+ "settings": [
+  {
+   "name": "Fade at the start of a cut",
+   "sweet": "0.5 to 2 ms",
+   "range": "0 to 5 ms",
+   "below": "a tick if the cut is not at zero",
+   "above": "front gets soft",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fade at the end of a slice",
+   "sweet": "5 to 20 ms",
+   "range": "2 to 100 ms",
+   "below": "click",
+   "above": "hit is shortened",
+   "moves": "curves shape the groove",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change of tempo by stretching",
+   "sweet": "up to 5 %",
+   "range": "up to 10 % for drums, any for textures",
+   "below": "no harm",
+   "above": "fronts smear, phasey",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change of tempo by slicing",
+   "sweet": "up to 15 % faster",
+   "range": "from 5 % slower to 30 % faster",
+   "below": "gaps open when slowed",
+   "above": "slices get cut short",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change of tempo by repitching",
+   "sweet": "up to 3 %",
+   "range": "up to 6 %, one semitone",
+   "below": "no harm",
+   "above": "out of key",
+   "moves": "the cleanest of all, pitch moves along",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tail rendered with a part",
+   "sweet": "8 bars",
+   "range": "0 for dry short parts, 16 for long sounds",
+   "below": "echo is cut off",
+   "above": "empty files",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Shared peak of sliced hits",
+   "sweet": "-6 dBFS, then by ear",
+   "range": "-12 to -3 dBFS",
+   "below": "too soft",
+   "above": "too loud among the other parts",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Looped alone at full volume no edit can be heard.",
+  "The loop stays in time over 16 bars and has kept its feel.",
+  "You can go back to the untouched file at any time."
+ ],
+ "faults": [
+  {
+   "hear": "Click at a cut",
+   "cause": "the wave does not start at zero",
+   "fix": "Move the cut to a crossing, or a tiny fade. Drawing the first sample to zero is a makeshift and may still tick"
+  },
+  {
+   "hear": "Error grows toward the end of the loop",
+   "cause": "single hits were moved before the tempo was right",
+   "fix": "Undo, set the tempo of the whole, then the hits"
+  },
+  {
+   "hear": "Bass or hit is late",
+   "cause": "a small silence at the start of the rendered file",
+   "fix": "Trim to the first movement of the wave, then place it on the grid"
+  },
+  {
+   "hear": "Loop drags against a straight beat",
+   "cause": "too much swing for the style",
+   "fix": "Main hits on the grid. If the track swings, warp to the swung grid, the same on all channels"
+  },
+  {
+   "hear": "Printed effect hits make the timing uneven",
+   "cause": "effects delay the sound",
+   "fix": "Nudge each one back by eye and ear"
+  },
+  {
+   "hear": "Perfect patch rings a bit too long",
+   "cause": "you want to open it again",
+   "fix": "Leave it. Render, slice, draw fades with different curves: tighter groove, same tone"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Groove borrowed from a loop",
+   "change": "Take the offsets of a played loop as a timing pattern and lay it on closed hats or other parts, so all lean the same way. Wrong over a short bass that sits on every sixteenth: each offset is heard there."
+  },
+  {
+   "name": "One offending hit",
+   "change": "A hit in another meter was fine until the kick came in. Lay both waves over each other, find the one hit that falls just beside a kick, move only this one."
+  },
+  {
+   "name": "Fade past a kick",
+   "change": "A sample whose peak would meet the kick is faded in on the clip, so it opens behind it."
+  },
+  {
+   "name": "Hit that turns into its own reverse",
+   "change": "Copy a hit, reverse the copy, overlap both and cross-fade: the tail grows into the backwards swell. Try several curves. Loop it there or let it lead into the next beat. A hit that you do not like may be good backwards."
+  }
+ ],
+ "notes": [
+  "Stretching is quick and keeps the flow, slicing keeps every front natural. For percussion slice, for textures stretch.",
+  "Cutting at a crossing matters just as much for single cycles that become a wavetable.",
+  "Copy the project track and the file before an edit that can not be undone.",
+  "Name rendered notes with pitch and state, raw or processed."
+ ],
+ "related": [
+  "resampling-and-freezing",
+  "sliced-fills",
+  "percussion-loops",
+  "breakbeats",
+  "tuning-recordings",
+  "multisampling",
+  "kick-and-bass-fit",
+  "project-organisation"
+ ],
+ "terms": [
+  "cut",
+  "slice",
+  "warp",
+  "stretch",
+  "zero crossing",
+  "fade",
+  "quantise audio",
+  "clip gain",
+  "timing",
+  "crossfade",
+  "edit"
+ ]
+}

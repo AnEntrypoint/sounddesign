@@ -40,7 +40,7 @@
    "range": "10 to 75 %",
    "below": "one echo",
    "above": "wash",
-   "moves": "density",
+   "moves": "density. 70 % is taught as the upper end for a line over a full groove, with the mix at 40 % or less",
    "basis": "estimate"
   },
   {
@@ -267,6 +267,14 @@
   {
    "name": "Echoes that build chords",
    "change": "Single notes with gaps between them. Ping-pong at 1/4 dotted, feedback higher, 50 to 65 % by our estimate, only little saturation and some filter. The repeats overlap the next notes and become chords, a reverb BEHIND the echo melts them to a pad. The line has gaps, so the echo need not be as dirty as behind a running one."
+  },
+  {
+   "name": "Pad out of an echo send",
+   "change": "Send a short piece of any voice into a synced ping-pong, raise the feedback to 75 to 90 % by our estimate, let it ring and mix it under other sources, a reverb behind it. Another texture each time. Keep it below the point where it builds up by itself."
+  },
+  {
+   "name": "Wandering echoes",
+   "change": "Two stereo echoes in a row, each with other times left and right. A bit crusher on the first only. In the feedback path a filter with a little resonance, its cutoff moved very slightly by an LFO at 1/8: each repeat comes back different. For random, sparse sounds in the background."
   }
  ],
  "notes": [
@@ -295,7 +303,8 @@
   "Echo and reverb pile up lows. Turn the band below about 200 Hz down at the end of the chain, restore the level and compare with the dry sound.",
   "One mono lead with a well-chosen echo and one filtered room on a send can fill the space. Try that before you add layers.",
   "Send moments and not the channel: open the input of the echo for a slice of a long note or one hit of a break and leave its output on. Keep a quick way to kill the feedback.",
-  "Phaser, chorus or a small reverb placed only IN the feedback path change the repeats and never the dry sound. Each pass adds up, so begin with 10 to 20 % by our estimate."
+  "Phaser, chorus or a small reverb placed only IN the feedback path change the repeats and never the dry sound. Each pass adds up, so begin with 10 to 20 % by our estimate.",
+  "A different time for each band: spectral-delay."
  ],
  "related": [
   "reverb-choices",
@@ -308,7 +317,9 @@
   "echo-melody-lead",
   "multi-tap-echo",
   "sequenced-effects",
-  "frequency-shifting"
+  "frequency-shifting",
+  "spectral-delay",
+  "reverb-as-instrument"
  ],
  "terms": [
   "echo",

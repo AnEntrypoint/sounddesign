@@ -13,7 +13,7 @@
   "Pads, effects and returns last, each brought up from silence.",
   "Turn the volume down until only two things are heard. They should be the beat and the lead.",
   "Check in mono.",
-  "Clip peaks on single sounds by 1 to 3 dB. Only then put 2 to 4 dB of limiter on the sum."
+  "Clip peaks on single sounds by 1 to 3 dB. Only then put 1 to 3 dB of limiter on the sum."
  ],
  "settings": [
   {
@@ -99,12 +99,12 @@
   },
   {
    "name": "Limiter on the sum",
-   "sweet": "2 to 4 dB",
-   "range": "0 to 8 dB",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 6 dB",
    "below": "quiet",
-   "above": "front lost",
-   "moves": "style",
-   "basis": "estimate"
+   "above": "front of the kick lost",
+   "moves": "6 dB is still fairly clean with a good limiter. Rough styles take 6 to 10 dB as a sound, see the variants",
+   "basis": "once"
   },
   {
    "name": "Kick, bass and percussion together, peak",
@@ -183,7 +183,11 @@
   "Drive changes the tone, the output level changes the loudness: keep the two apart. Turn down behind every stage, or filter, echo and reverb behind it are hit too hot.",
   "Sounds that never play together do not add up. Two leads that take turns can each be 2 to 3 dB louder than the same two at once, and the peak of the sum stays. The dB are our estimate.",
   "Too much sub against a reference? First turn kick and bass down together, even by 0.1 dB, before you reach for an EQ. The ceiling and the last limiter: mix-bus-and-mastering.",
-  "After level and tone check the sub in mono, then the correlation of mids and highs."
+  "After level and tone check the sub in mono, then the correlation of mids and highs.",
+  "Balance right but the peak too high? Link all group faders and pull them down at once. A limiter on the output hides the real peak, so read it in front of it.",
+  "Start new channels low, so there is always room to go up. Only finished masters stay at their own level.",
+  "Level between stages does not matter in floating point, except for effects that copy analogue gear. They want an average of about -18 dBFS. See master-in-stages.",
+  "Clipping group by group, with one gain in front of all: group-clipping."
  ],
  "related": [
   "kick-and-bass-fit",
@@ -193,7 +197,10 @@
   "finishing",
   "judging-by-ear",
   "mix-bus-and-mastering",
-  "register-choice"
+  "register-choice",
+  "group-clipping",
+  "mix-from-stems",
+  "master-in-stages"
  ],
  "terms": [
   "gain staging",

@@ -229,7 +229,8 @@
   "phaser-filters",
   "resampling-and-freezing",
   "stereo-width",
-  "additive-synthesis"
+  "additive-synthesis",
+  "spectral-delay"
  ],
  "terms": [
   "spectral",

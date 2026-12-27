@@ -18,12 +18,12 @@
  "settings": [
   {
    "name": "Peaks clipped on drums",
-   "sweet": "1 to 3 dB",
-   "range": "0 to 6 dB",
+   "sweet": "1 to 3 dB on the kick, about 5 dB on the main snare and hats",
+   "range": "0 to 8 dB",
    "below": "no harm at this end",
    "above": "flat, fuzzy hits",
-   "moves": "",
-   "basis": "estimate"
+   "moves": "the shorter the peak the more may go. Uneven, glitchy percussion takes most",
+   "basis": "once"
   },
   {
    "name": "Colour on a bass or synth",
@@ -183,7 +183,8 @@
   "bass-processing",
   "compression-and-transients",
   "kick-processing",
-  "impulse-responses"
+  "impulse-responses",
+  "group-clipping"
  ],
  "terms": [
   "soft clip",

@@ -186,6 +186,10 @@
   {
    "name": "Recorded kit on one bus",
    "change": "For hard rock-like drums: compression in many bands with the aggressive character, ratio 3 to 5, attack 10 to 30 ms, 4 to 8 dB of reduction by our estimate, then threshold and ratio by ear. Aim: kick and snare with a clearer front, toms that no longer differ wildly in level."
+  },
+  {
+   "name": "Hidden groove in a drum loop",
+   "change": "Several bands, compression from above AND from below, on hand drums or a loop. The lift from below brings up room and ghost hits that were hardly heard, and each loud hit pushes them down again: a new pump appears. Overdo it, turn the release until the background breathes in tempo, choose the band where that sounds best, then lower threshold and ratio and keep a part of the pumped room. 20 to 40 % of the full effect by our estimate."
   }
  ],
  "notes": [
@@ -203,7 +207,10 @@
   "Repeats and pitch jumps from a stutter have uneven peaks. Put a little compression directly behind it.",
   "Low cut in the detector only: a loop with a deep hit then no longer ducks everything at that hit. The sub stays in the sound. See sidechain-trigger.",
   "A ceiling on the reduction lets you choose between a light touch and all out without touching the threshold.",
-  "A transient lift belongs on single sounds. On a full mix the first kick after a break jumps out and stray peaks trouble every later stage."
+  "A transient lift belongs on single sounds. On a full mix the first kick after a break jumps out and stray peaks trouble every later stage.",
+  "Order of the search: exaggerate, then attack, then release, then half the make-up gain, then ratio, then threshold. Release must end before the next hit.",
+  "One loud hit in a pattern is a wrong strength value. Correct the note and leave the compressor out.",
+  "Which type of compressor for which job: compressor-types."
  ],
  "related": [
   "levels-and-loudness",
@@ -214,7 +221,9 @@
   "snare-processing",
   "bit-and-rate-reduction",
   "sidechain-trigger",
-  "mix-bus-and-mastering"
+  "mix-bus-and-mastering",
+  "compressor-types",
+  "group-clipping"
  ],
  "terms": [
   "compressor",

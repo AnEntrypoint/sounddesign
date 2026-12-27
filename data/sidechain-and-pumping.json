@@ -198,6 +198,18 @@
   {
    "name": "High-pass as the duck",
    "change": "In place of the volume a high-pass of 12 dB with low resonance, restarted on each quarter: its cutoff jumps up with the kick and sweeps down again. The lows make room, mids and highs play on. Up to about 150 to 250 Hz by our estimate. For basses whose upper part shall never stop."
+  },
+  {
+   "name": "Knock kept, sub ducked",
+   "change": "Give the duck of a bass an attack that lets the low-mid knock at the start of the note through: 5 to 20 ms by our estimate. Or split the bass and duck ONLY the low band: the sub leaves room for the kick, the upper bass stays."
+  },
+  {
+   "name": "Another sound turns the EQ",
+   "change": "One sound drives the gain of an equaliser on another: it lowers its mids, or lifts only its sides, while the first one plays. 2 to 4 dB by our estimate. More exact than a volume duck."
+  },
+  {
+   "name": "Single bands, different masters",
+   "change": "On a synth group: a low shelf ducked by the bass, another band by the kick, and a high shelf that ducks itself for a slight pump. Room is made without the whole group dipping."
   }
  ],
  "notes": [

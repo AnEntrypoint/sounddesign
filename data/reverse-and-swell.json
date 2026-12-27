@@ -119,6 +119,11 @@
    "hear": "Bass gets cloudy",
    "cause": "Lows of the tail grow into the downbeat",
    "fix": "Low cut at 200 to 400 Hz"
+  },
+  {
+   "hear": "Drop sounds sloppy, first kick hardly gets through",
+   "cause": "a whole reversed kick ends with its loudest, brightest part right in front of the real one, and the limiter is already busy",
+   "fix": "Cut its click off, keep it quieter and darker, leave a tiny gap. Often nothing at all in that place is stronger. Test with the group compressed very hard: you hear it at once"
   }
  ],
  "variants": [
@@ -169,6 +174,18 @@
   {
    "name": "Drone from a word",
    "change": "Keep the word forwards and turn only its reverb round. Volume FLAT instead of rising, 4 to 8 bars long, a fade of half a bar at the end: a held ghostly texture and no riser. With a rising volume on the same tail you get a second kind of sweep."
+  },
+  {
+   "name": "Reversed bass note as a pull into the drop",
+   "change": "The bass patch of the track itself, ducking off. One long note over a whole beat, the filter envelope stretched from 1/16 to 1/4 so that it falls over one kick length: snappy at the start, some sustain left, not fully closed. Print, reverse, set the end exactly on the first beat, draw a volume curve on it. The energy climbs like a reversed kick, in the tone of the bass and without a front, so the first kick stands apart and hits hard."
+  },
+  {
+   "name": "Reversed kick without its click",
+   "change": "Print the kick, reverse it. Cut the end off, that is the former click and fast sweep, at a zero crossing, 10 to 40 ms by our estimate, with a short fade so that it stops just before the beat. Cut further until only the sub is left if you like. Set it lower and draw its level: a steep curve sucks harder. The only front that is heard is that of the real first kick."
+  },
+  {
+   "name": "Echo that sucks in and rings out",
+   "change": "One dry lead stab. Reverse it, put a fast echo on it, 1/16 by our estimate, print, cut the silent start, reverse the result again: the repeats now grow TOWARD the hit. Join it to a normal version with a long dub echo: in and out in one gesture, right for a short break."
   }
  ],
  "notes": [
@@ -177,7 +194,8 @@
   "A tail made at a slower tempo is longer and gives more material.",
   "The quickest matching sweep: cut the reverb tail of the pad that has just played and reverse it.",
   "Printing and reversing by hand is final, so people use the same sample and room for ever. Keep the source and the reverb settings beside the print, or use a tool that keeps them live, and you try more.",
-  "A long sweep between two phrases is mostly wrong. One beat with a steep curve fits there, the long one belongs before the break."
+  "A long sweep between two phrases is mostly wrong. One beat with a steep curve fits there, the long one belongs before the break.",
+  "A stock trick made in seconds sounds like one. The same gesture made from the bass, kick or lead of your track takes a few steps more and belongs to it."
  ],
  "related": [
   "risers",
@@ -186,7 +204,10 @@
   "snare-processing",
   "reverb-choices",
   "vocal-glitch",
-  "glass-textures"
+  "glass-textures",
+  "reverb-as-instrument",
+  "audio-editing",
+  "pre-drop"
  ],
  "terms": [
   "reversed",

@@ -187,6 +187,10 @@
   {
    "name": "One effect for each hit",
    "change": "Cut a loop into its hits, give every hit another effect and print it into the audio. Ten effects in a row cost nothing after the print, so extreme rows can be tried. Keep an untouched copy on another track and choose for each section. Never process the only copy."
+  },
+  {
+   "name": "One loop through many rooms",
+   "change": "The same with space: single hits of a percussion loop get a printed reverb each, never the same, two reverbs plus strong distortion on one. Shorten every hit again afterwards, with a curved fade-out, so that it stays percussive. Transpose, stretch or shrink some, move the start inside the slice, mute the last. Check the timing after each step. Leave some hits dry as a reference."
   }
  ],
  "notes": [
@@ -209,7 +213,8 @@
   "animal-and-nature-sounds",
   "recreating-a-sound",
   "multisampling",
-  "additive-synthesis"
+  "additive-synthesis",
+  "audio-editing"
  ],
  "terms": [
   "sampling",

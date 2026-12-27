@@ -24,7 +24,7 @@
    "below": "no way to open the track",
    "above": "too many faders for two hands",
    "moves": "5 to 8 when main leads and atmospheres shall be apart",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Block length",
@@ -33,7 +33,7 @@
    "below": "you only press start",
    "above": "you wait",
    "moves": "",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Top of a level control",
@@ -42,7 +42,7 @@
    "below": "the track never reaches its level",
    "above": "louder than planned in the heat of the moment",
    "moves": "",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Cut of a band in the EQ",
@@ -60,7 +60,7 @@
    "below": "not worth it",
    "above": "dancers notice",
    "moves": "over 8 to 32 bars, prepared both ways and named by what it does",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Level of a mastered track beside raw stems",
@@ -79,6 +79,15 @@
    "above": "dull at home",
    "moves": "kick alone is cleaner than kick and bass, unless both are filtered",
    "basis": "estimate"
+  },
+  {
+   "name": "Travel of the live volume knob",
+   "sweet": "-30 dB to the set level",
+   "range": "silence to the set level",
+   "below": "a mute in place of a level",
+   "above": "the set creeps up until it clips",
+   "moves": "a gain stage behind the fader. The faders themselves are not played",
+   "basis": "once"
   }
  ],
  "right": [
@@ -125,12 +134,26 @@
   {
    "name": "Track that others can play",
    "change": "Give each track a stretch of plain four-to-the-floor kick before the part the audience is meant to hear and again at its end. Whoever mixes it can loop it, fade the old track out, and then your build and drop play as designed."
+  },
+  {
+   "name": "Glitches on demand",
+   "change": "A repeater runs all the time on kick and bass, on percussion and on synths, its mix at 0. One knob each brings it in for some beats: breaks where the track has none. Not on the effects group, which is busy already."
+  },
+  {
+   "name": "Notes beside the stems",
+   "change": "Export the notes of leads and arpeggios too. On stage they drive hardware or a modular rack over the fixed stems, moved by octaves or varied, about four note tracks. This is what makes a set really live."
   }
  ],
  "notes": [
   "It is slow work and only once per track. Do not aim for perfection in the first version, a stage shows more than a week at home.",
   "Most mixing is done with lows and level, mids now and then.",
-  "A mastered track carries its loudness with it, stems do not: compare by ear before the show."
+  "A mastered track carries its loudness with it, stems do not: compare by ear before the show.",
+  "Start a whole row at once, tempo and all channels together, and then stop what you do not want. More reliable than starting loops one by one.",
+  "A block that begins bare and brings percussion in its second half loses its drive when it repeats. Let it move on by itself after one pass and keep the large changes in your hand.",
+  "Store the tempo in EVERY row and not only in the first, so that you can jump in anywhere.",
+  "Colours: yellow, orange, red as it gets fuller, white for breaks, one marked line at the end of a track. Leave a synth loop running over the change so there is never silence.",
+  "Lay out all rows with their empty blocks first and delete the empties later. A few stay as quick mutes.",
+  "The bass needs more energy? Lower the others."
  ],
  "related": [
   "live-performance",
@@ -138,7 +161,8 @@
   "techno-structure",
   "levels-and-loudness",
   "transitions",
-  "intros-and-breaks"
+  "intros-and-breaks",
+  "dj-mixing"
  ],
  "terms": [
   "dj set",
@@ -150,6 +174,7 @@
   "performance template",
   "stage",
   "mixing tracks",
-  "bpm"
+  "bpm",
+  "launch rows"
  ]
 }

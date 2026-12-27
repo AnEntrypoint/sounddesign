@@ -185,7 +185,9 @@
   "Linear phase is the usual choice for band splits on a sum, minimum phase for single sounds. Both have a price, see band-splits-and-phase. Leave oversampling off on top of linear phase: both put a small ramp in front of each hit, and a clean compressor in the computer hardly needs it.",
   "Set a band alone, judge it in the whole. Range, attack and release are found in solo, the amount is not.",
   "Keep the good state in slot A and go on in slot B. The winner is the new A. Overcooking is normal, and turning back by hand never lands on the same place.",
-  "A tool that rides the gain in front of the compressor helps an uneven bass or guitar recording. On a finished electronic mix it fights the breaks, whose level should drop."
+  "A tool that rides the gain in front of the compressor helps an uneven bass or guitar recording. On a finished electronic mix it fights the breaks, whose level should drop.",
+  "A full master from level to dither, with values for each stage: master-in-stages. Repairs before it: mix-from-stems.",
+  "Glue and sub: leave the sub out of what the detector hears, low cut at about 100 Hz, or each kick pumps the whole mix."
  ],
  "related": [
   "levels-and-loudness",
@@ -195,7 +197,11 @@
   "band-splits-and-phase",
   "finishing",
   "sidechain-trigger",
-  "judging-by-ear"
+  "judging-by-ear",
+  "master-in-stages",
+  "mix-from-stems",
+  "group-clipping",
+  "compressor-types"
  ],
  "terms": [
   "master",

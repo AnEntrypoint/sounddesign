@@ -1,0 +1,160 @@
+{
+ "slug": "produce-to-mix",
+ "title": "Sounds chosen for their place",
+ "section": "mix",
+ "summary": "Each sound is picked or built for a free spot in height, width and distance, so that the rough mix is already close to the final one.",
+ "choose": "Use it from the first sound of a track. When the parts exist and share one octave begin with register-choice. When everything is written and still crowded see eq-and-masking.",
+ "why": "An orchestra balanced itself before there were equalisers: instruments of different height stand at different distances and sides. A place has three parts, level, tone and side. If two sounds differ in at least two of them they hardly cover each other, and there is nothing left to repair.",
+ "steps": [
+  "Open an analyser with the curve of one or two tracks of the style behind it. It is a loose guide, not a target.",
+  "Start at the bottom: kick and bass.",
+  "Next one mid synth. Limit it with a band-pass, so it is born with free space on both sides.",
+  "Then a pad. Keep it out of the bass, and give it the sides.",
+  "Then percussion and hats for the top.",
+  "Before each new sound name the gap: how high, how near, left, right or centre. Look for a sound that fits this gap.",
+  "Trim with small cuts only. If a part needs more than about 4 dB, choose another sound.",
+  "Save sounds of your own under the place they fill."
+ ],
+ "settings": [
+  {
+   "name": "Share of the kick and bass range that other sounds may use",
+   "sweet": "none below about 150 Hz",
+   "range": "up to 250 Hz in breaks",
+   "below": "no harm at this end",
+   "above": "the low end loses its outline",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low mids just above the bass",
+   "sweet": "a visible dip",
+   "range": "one deliberate low pad when kick and bass rest",
+   "below": "cold",
+   "above": "the bass goes unclear",
+   "moves": "most dance tracks show this scoop",
+   "basis": "several"
+  },
+  {
+   "name": "Slope of the band-pass on a mid synth",
+   "sweet": "12 dB, two poles",
+   "range": "6 to 24 dB",
+   "below": "no limit",
+   "above": "small and pinched, a 24 dB one took too much away in one case",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Trim by EQ after choosing",
+   "sweet": "0 to 3 dB",
+   "range": "up to 4 dB",
+   "below": "no harm at this end",
+   "above": "the wrong sound",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Width of the first of two pads",
+   "sweet": "sides 120 to 140 %, middle -3 to -6 dB",
+   "range": "100 to 180 %",
+   "below": "both in one spot",
+   "above": "hollow in mono",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Width of the second one",
+   "sweet": "sides 80 to 100 %, middle at full",
+   "range": "50 to 110 %",
+   "below": "a mono layer, may be right",
+   "above": "both in one spot",
+   "moves": "small steps",
+   "basis": "estimate"
+  },
+  {
+   "name": "References behind the analyser",
+   "sweet": "2 to 3",
+   "range": "1 to 5",
+   "below": "you copy it",
+   "above": "you follow nobody",
+   "moves": "see reference-listening",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "With all equalisers off the mix is readable.",
+  "You can say for each sound where it stands: high or low, near or far, left, right, centre.",
+  "Muting a part leaves a hole you can see on the analyser."
+ ],
+ "faults": [
+  {
+   "hear": "Every new sound needs a big cut",
+   "cause": "it was chosen alone",
+   "fix": "Choose it while the others play"
+  },
+  {
+   "hear": "A deep pad sounds right alone and blurs the bass",
+   "cause": "it fills the dip above the bass",
+   "fix": "High-pass it and keep its dark colour, see the variant"
+  },
+  {
+   "hear": "Repeats of an echo fill the space the EQ made",
+   "cause": "the equaliser stands in front of the echo",
+   "fix": "Put it behind"
+  },
+  {
+   "hear": "The track follows the curve and sounds like nobody",
+   "cause": "the curve was the target",
+   "fix": "Match only the broad shape"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Mid synth behind an echo",
+   "change": "A simple sequence in the key of the track, band-pass with 12 dB, 400 Hz to 2 kHz by our estimate. Echo behind it with little saturation and an opened stereo field. Then a light equaliser: low cut and a soft high cut that trim the repeats too, so other parts find room above and below."
+  },
+  {
+   "name": "Deep pad without its lows",
+   "change": "A wide dark pad through a high-pass in place of a band-pass, 120 to 200 Hz by our estimate. It keeps its deep character and leaves the bass alone."
+  },
+  {
+   "name": "Two wide synths, each leaning to its side",
+   "change": "Reduce the width of both a little. Shift one field a little to the right and the other a little to the left, each still going about 25 % over the centre. Clearer and larger than two full-width sounds on top of each other."
+  },
+  {
+   "name": "Places from partials",
+   "change": "Two layers that must fit: give each its own set of harmonics and its own fundamental in an additive synth. Cleaner than cutting full sounds apart. A bass goes the other way round, a full wave and then a filter."
+  },
+  {
+   "name": "Distance without reverb",
+   "change": "Far: less low end, less top, less level. Near: more low end. The nearer you are to a source the more bass it has. The distance is set before any room is added."
+  }
+ ],
+ "notes": [
+  "Position is decided once by choosing and never again by mixing.",
+  "When a new line adds nothing although it is nice alone, move it by an octave before you touch the EQ. The free octave is heard at once.",
+  "A new part starts too low in level and comes up. That keeps room for the next one.",
+  "Two sounds may share one place when they never sound together."
+ ],
+ "related": [
+  "register-choice",
+  "eq-and-masking",
+  "stereo-width",
+  "levels-and-loudness",
+  "reference-listening",
+  "additive-synthesis",
+  "lead-layering",
+  "preset-hygiene"
+ ],
+ "terms": [
+  "mix while writing",
+  "sound selection",
+  "place in the mix",
+  "stage",
+  "depth",
+  "orchestra",
+  "free spot",
+  "analyser",
+  "choose sounds",
+  "arrangement mix"
+ ]
+}

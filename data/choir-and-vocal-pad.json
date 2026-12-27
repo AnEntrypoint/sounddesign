@@ -157,6 +157,10 @@
   {
    "name": "Sung vowels over a synth body",
    "change": "Convincing voices are hard to synthesise, so take real ones. Layer A: two samplers with recorded vowels, ah and ee, both following the keys, mixed. Layer B: a synth, analog, additive, granular or wavetable, on the same notes. One control crossfades them: more voice is a choir, more synth a pad. A tape-type echo, then a recorded space, each on one control. For robotic speech take a formant oscillator in place of the samples."
+  },
+  {
+   "name": "Two singers out of one chant",
+   "change": "One chant, tuned to the track. A copy a fifth higher, C to G, each note checked against the scale, or an octave higher. Shift the FORMANT of the copy, even note by note: up is rounder and nearer to a sine, down is a larger throat, 2 to 5 semitones by our estimate. Rounded glides between single notes. Echo and reverb on both together if the sample was dry. It reads as different people. See tuning-recordings."
   }
  ],
  "notes": [
@@ -173,7 +177,8 @@
   "evolving-pad",
   "gated-chord-lead",
   "reverb-choices",
-  "shimmer-reverb"
+  "shimmer-reverb",
+  "tuning-recordings"
  ],
  "terms": [
   "choir",

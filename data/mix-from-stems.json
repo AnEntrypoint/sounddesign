@@ -1,0 +1,176 @@
+{
+ "slug": "mix-from-stems",
+ "title": "The last mix from stems",
+ "section": "mix",
+ "summary": "The project is printed to seven or eight stems and mixed once more in an empty session, with all faults repaired before anything reaches the master.",
+ "choose": "Use it when the arrangement is final and the project is heavy or confusing. If parts still change stay in the project. For stems that go on stage see live-set-from-stems, for the chain after this step master-in-stages.",
+ "why": "With sixty channels each problem gets a small share of attention. With eight there is time for every one, and the computer is nearly idle, so heavy tools can be used. Printing also ends the search for sounds: what is left are levels, tone and dynamics.",
+ "steps": [
+  "Go through every channel once and look for boosts from the writing phase that nobody needs any more.",
+  "Take the compressor and limiter that kick and bass share off, keep their equalisers.",
+  "Render from the full project: kick, bass, snare, open hat, other percussion, main leads, other synths, effects. All start at the same bar.",
+  "Load them into an empty project, all faders at 0 dB, and check that the sum equals the old mix.",
+  "Keep a muted second set of all stems to compare with.",
+  "Put the shared compressor back on kick and bass together.",
+  "Begin at the FULLEST part. Lay the averaged spectrum of a trusted track over yours and compare the broad shape.",
+  "Mend one thing, then listen again to everything: a cut lets other sounds come forward.",
+  "Test with an overdriven limiter, see group-clipping. Repair what triggers it, repeat.",
+  "Then work backwards to the sparse parts. They need not match the full one."
+ ],
+ "settings": [
+  {
+   "name": "Stems",
+   "sweet": "7 to 8",
+   "range": "6 to 12",
+   "below": "you cannot reach the snare or the hat",
+   "above": "the old confusion comes back",
+   "moves": "snare and open hat always apart, they need another tone than the rest",
+   "basis": "once"
+  },
+  {
+   "name": "Dip where the ear is most alert",
+   "sweet": "2 to 6 kHz, a gentle hollow",
+   "range": "1 to 6 dB under a straight line",
+   "below": "sharp, tires quickly",
+   "above": "dull",
+   "moves": "screams, cries and hard FM squelches live here. Finished dance music mostly has this dip",
+   "basis": "once"
+  },
+  {
+   "name": "Dip above kick and bass",
+   "sweet": "200 to 800 Hz, a gentle hollow",
+   "range": "1 to 6 dB",
+   "below": "mud, no room for the bass",
+   "above": "thin, no body",
+   "moves": "keep some mids",
+   "basis": "several"
+  },
+  {
+   "name": "Repair of a hump in the low mids",
+   "sweet": "1 to 2 dB, wide",
+   "range": "0.5 to 4 dB",
+   "below": "not heard",
+   "above": "thin",
+   "moves": "often gives more clarity than a lift of the highs",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time for repairs before the master",
+   "sweet": "30 to 60 minutes",
+   "range": "15 minutes to a day",
+   "below": "faults are mastered in",
+   "above": "you start to remix",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Computing load after printing",
+   "sweet": "a few percent",
+   "range": "up to 20 %",
+   "below": "no harm at this end",
+   "above": "something still runs live",
+   "moves": "about 80 % before, in one case",
+   "basis": "once"
+  },
+  {
+   "name": "Glue on kick and bass after the export",
+   "sweet": "1 to 2 dB",
+   "range": "0 to 4 dB",
+   "below": "two separate sounds",
+   "above": "pump that nobody planned",
+   "moves": "found by exaggerating first, see compressor-types",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Old mix and new mix at equal loudness: the new one is clearer in the first ten seconds.",
+  "The limiter works on kick and bass and hardly on anything else.",
+  "Nothing is left that you hope the master will hide."
+ ],
+ "faults": [
+  {
+   "hear": "Kick and bass fall apart in the new session",
+   "cause": "the shared compressor was rendered into each stem alone",
+   "fix": "Render them without it and put it on both together"
+  },
+  {
+   "hear": "Snare suddenly too loud after a cut in the synths",
+   "cause": "it had been covered, and you had turned it up",
+   "fix": "Set it again. Every cut needs a new listen"
+  },
+  {
+   "hear": "Weak snare that no EQ helps",
+   "cause": "it is hidden by louder material near it",
+   "fix": "Lower the material, not lift the snare"
+  },
+  {
+   "hear": "Kick and bass lose their punch under wide atmospheres",
+   "cause": "their low end lies over the pair",
+   "fix": "Lower the lows of the atmospheres, do not delete them"
+  },
+  {
+   "hear": "Percussion too loud after a wide lift on the sum",
+   "cause": "the lift caught it too",
+   "fix": "Find the correction on the output, then remove it and do it in the channels"
+  },
+  {
+   "hear": "Compared with a reference it seems right to the ear and wrong on the curve",
+   "cause": "the ear is used to the mix",
+   "fix": "Too little mid and too much low end is the usual drift. Trust the curve as a pointer, then the ear next day"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two frozen curves",
+   "change": "Freeze the average of a mix you trust, show yours under it. Do it twice: a part with only kick and bass, and a full part. Comparing moving curves from memory does not work."
+  },
+  {
+   "name": "Find the tone that shouts",
+   "change": "Solo the sound, look for the area that stands out, sweep a narrow lift through it until one tone shouts, then cut exactly there by 2 to 6 dB, our estimate."
+  },
+  {
+   "name": "Cut only when it is too much",
+   "change": "A synth that dips too low now and then: a moving equaliser that acts from 200 to 500 Hz only, by our estimate, in place of a fixed cut that thins everything. On a snare with too much crunch in the upper mids it works too but softens the hit. A clipper after it gives the density back."
+  },
+  {
+   "name": "Kick that seems too clicky alone",
+   "change": "In a dense mix the kick needs more top to get through. With only the bass it then sounds sharp. Do not take the click back because of the solo."
+  },
+  {
+   "name": "A bell before a shelf",
+   "change": "Percussion lacks highs: a shelf lifts too much. A bell on the missing range of one or two octaves is enough. For a thin snare the missing part was in the low mids."
+  },
+  {
+   "name": "Balancing tool as an adviser",
+   "change": "Put an automatic balancer on the output or on a group, read what it wants to raise and cut, do that with ordinary equalisers in the channels, then switch it off. Proof: at the next test it has little left to do. Limit its range on groups without lows, or it adds lows to the hats. It is not made for music with a heavy sub and does not notice that one is missing."
+  }
+ ],
+ "notes": [
+  "Hearing for highs tires first. After hours you accept a mix that is too dark, or one that lacks sub. Reference at the start of each hour.",
+  "Such a balancer changes levels per band and not phase, and leaves an audible pump in fast music if it stays on: a slower time for the highs helps.",
+  "Intros with few highs are meant to be so. Do not correct them to the curve of the drop.",
+  "In a long list of files let the program render all stems in one queue, named before you start."
+ ],
+ "related": [
+  "master-in-stages",
+  "group-clipping",
+  "levels-and-loudness",
+  "eq-and-masking",
+  "reference-listening",
+  "compressor-types",
+  "finishing",
+  "live-set-from-stems"
+ ],
+ "terms": [
+  "stem mix",
+  "export stems",
+  "bounce",
+  "mix preparation",
+  "before mastering",
+  "mixdown",
+  "spectrum compare",
+  "masking",
+  "cpu load",
+  "low mids"
+ ]
+}

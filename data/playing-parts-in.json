@@ -22,7 +22,7 @@
    "below": "you lose the feel of the groove",
    "above": "fingers fall behind",
    "moves": "",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Length of a pass",
@@ -128,12 +128,22 @@
   {
    "name": "Hits and rolls apart",
    "change": "Play main hits, accents and rolls in separate passes to separate channels, see trailer-score."
+  },
+  {
+   "name": "Fast filter moves",
+   "change": "Stretch the part to double length, record the knob at that slow speed, join notes and control data, squeeze both back. Moves too quick for any hand become exact, and the curve gets a finer resolution."
+  },
+  {
+   "name": "Beats played, then fitted",
+   "change": "Play free takes on pads or with sticks at an easy tempo, 85 and 140 BPM for example, warp them to the track and process them into loops. Living drums without much technique. The controller must answer to how hard you hit, and a small vibration helps to keep time."
   }
  ],
  "notes": [
   "No idea is missing when a fast line fails, only muscle memory. The slow tempo also gives time to think where each note goes.",
   "Quantising after a slow take does no harm, but often it is not needed.",
-  "Print the good take at once when chance is involved, or use random values from a fixed seed. See random-per-note."
+  "Print the good take at once when chance is involved, or use random values from a fixed seed. See random-per-note.",
+  "People tense up as soon as recording runs. Jam along first and fetch the last played notes from the memory of the program. It works for knob moves too. Quantise afterwards.",
+  "Duplicate the part, record another cutoff ride on each copy, change between them against the track. Comparing beats polishing the first one."
  ],
  "related": [
   "live-performance",
@@ -142,7 +152,9 @@
   "percussion-loops",
   "polyrhythm-and-swing",
   "melody-and-scale",
-  "trailer-score"
+  "trailer-score",
+  "recording-and-latency",
+  "drum-programming"
  ],
  "terms": [
   "recording",

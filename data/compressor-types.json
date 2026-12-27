@@ -1,0 +1,169 @@
+{
+ "slug": "compressor-types",
+ "title": "Compressor types",
+ "section": "mix",
+ "summary": "Clean, VCA, FET, tube and optical compressors differ mainly in speed and in the colour they leave. Choose by the job and test by overdoing it.",
+ "choose": "Read it when you have several compressors and no reason to take one of them. What attack, release and ratio do stands in compression-and-transients. If one hit is too loud, correct its strength or its envelope and use no compressor at all.",
+ "why": "The part that measures the level has a speed of its own. A light bulb and a sensor are slow and depend on the input, a transistor reacts within a fraction of a millisecond. The faster it is the better it holds peaks and the easier it bends the wave. Tubes and transistors add harmonics, clean digital code adds none.",
+ "steps": [
+  "Say what the compressor is for: join, hold a peak, bring up a tail, add colour.",
+  "Choose the type by speed: fast for single peaks on drums, medium and exact for kick and bass, slow for a whole mix or a thin lead.",
+  "Look which way the attack and release knobs run before you turn them.",
+  "Switch automatic make-up gain off.",
+  "Exaggerate: threshold far down, ratio high, gain up until it pumps.",
+  "Set attack first, then release, so that the gain is back before the next hit.",
+  "Halve the make-up gain. Then lower the ratio, then lift the threshold until you only just hear it.",
+  "Match the loudness, bypass, compare. Keep it only if the treated version is really better."
+ ],
+ "settings": [
+  {
+   "name": "Attack, very fast type (FET) on drums",
+   "sweet": "0.1 to 1 ms",
+   "range": "0.02 to 3 ms",
+   "below": "bends the wave of low drums",
+   "above": "peaks pass, then another type does it better",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack, exact type (VCA) on kick and bass",
+   "sweet": "10 to 30 ms",
+   "range": "1 to 60 ms",
+   "below": "the front of the kick goes flat",
+   "above": "does nothing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack, tube type on a mix",
+   "sweet": "20 to 50 ms",
+   "range": "5 to 100 ms",
+   "below": "dull",
+   "above": "no hold on peaks",
+   "moves": "the type is slow by nature, do not ask it to catch peaks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction, drum group",
+   "sweet": "3 to 6 dB",
+   "range": "1 to 10 dB",
+   "below": "no unit",
+   "above": "small and flat",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction, kick and bass together",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 5 dB",
+   "below": "no harm at this end",
+   "above": "body lost, pump",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reduction, mix or master",
+   "sweet": "0.5 to 2 dB",
+   "range": "0 to 3 dB",
+   "below": "no effect",
+   "above": "pumps with every kick",
+   "moves": "less if the groups are compressed already",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio while you search",
+   "sweet": "8 to 1 and more",
+   "range": "4 to 1 to limiting",
+   "below": "you do not hear what the times do",
+   "above": "no harm, it is only a test",
+   "moves": "never leave the test settings in",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You can name the type by what it does to one drum loop when it is overdone.",
+  "At equal loudness hits of the percussion sit together as one unit and still have fronts.",
+  "On a master the needle moves a little and the groove does not."
+ ],
+ "faults": [
+  {
+   "hear": "Fast attack set, and the front still pokes out",
+   "cause": "on many units of the fast transistor type the knobs run backwards, higher is faster",
+   "fix": "Turn it the other way and listen. Copies may be turned round again or not labelled"
+  },
+  {
+   "hear": "Master lets single peaks through",
+   "cause": "a slow or optical type stands there",
+   "fix": "Take an exact or tube type for glue and leave peaks to a clipper or limiter"
+  },
+  {
+   "hear": "Drum group sounds lazy",
+   "cause": "a slow tube type on material with high peaks",
+   "fix": "A fast type, or clip the peaks first"
+  },
+  {
+   "hear": "Level jumps from hit to hit on dense percussion",
+   "cause": "release longer than the gap between hits",
+   "fix": "Shorten it until the gain is back in time"
+  },
+  {
+   "hear": "Compressed version always wins",
+   "cause": "it is louder, or automatic gain is on",
+   "fix": "Match by meter and switch the automatic gain off"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Clean digital",
+   "change": "No colour, any time setting. The default for almost every job and for all ducking."
+  },
+  {
+   "name": "VCA type: exact and quick",
+   "change": "For kick and bass together. It joins their fronts and takes some of the plastic sound off a synth bass."
+  },
+  {
+   "name": "FET type: very fast, slightly dirty",
+   "change": "For drum and percussion groups and for a hi-hat that pokes out. With all ratio buttons pressed at once it nearly limits, yet lets some peaks through: a loud, excited sound to be blended in."
+  },
+  {
+   "name": "Tube type: slow and full",
+   "change": "Keeps fronts even when overdone, adds harmonics and body. For a mix, a master or a thin lead. Poor on drums with high peaks."
+  },
+  {
+   "name": "Optical type: slow and hard to foresee",
+   "change": "Often without attack or release knobs, its time depends on what comes in. For voices and single instruments. Not for the last stage of a master, where it can miss peaks."
+  },
+  {
+   "name": "Set the glue by its groove",
+   "change": "On a kick and bass group: threshold low, ratio high, gain up until the pump is obvious. Turn attack and release until the PUMP grooves with the pattern. Only then lower the ratio and raise the threshold to 1 to 2 dB of reduction, by our estimate."
+  }
+ ],
+ "notes": [
+  "The make-up gain is half of the effect: it is what brings the quiet parts up.",
+  "A slow attack with strong reduction and gain gives even a flat tone a front. A compressor works the other way round from a synth envelope there: a longer attack is MORE click.",
+  "The exaggerated setting is also the quickest way to compare an unknown compressor with one you know.",
+  "Do these settings with rested ears. Tired ones always ask for more."
+ ],
+ "related": [
+  "compression-and-transients",
+  "sidechain-trigger",
+  "mix-bus-and-mastering",
+  "group-clipping",
+  "master-in-stages",
+  "ear-training",
+  "judging-by-ear"
+ ],
+ "terms": [
+  "vca",
+  "fet",
+  "opto",
+  "optical",
+  "vari-mu",
+  "tube compressor",
+  "1176 style",
+  "glue compressor",
+  "which compressor",
+  "character",
+  "all buttons in"
+ ]
+}

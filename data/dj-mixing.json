@@ -1,0 +1,150 @@
+{
+ "slug": "dj-mixing",
+ "title": "Mixing finished tracks",
+ "section": "work",
+ "summary": "Joining mastered tracks in a set: prepared entry points, lows that are never doubled, and levels that only go down.",
+ "choose": "For DJ sets inside a music program or on decks, and for seeing what your own tracks must offer to be mixed. For your own music in separate parts see live-set-from-stems.",
+ "why": "Two basses at once are two low waves in the same place: they cancel or pile up, and both lose their pulse. Mids and highs bear an overlap for some bars. A finished master already reaches full scale, so each boost clips it.",
+ "steps": [
+  "Enter the true tempo of each track by hand. Programs guess wrong, 89 for 142 BPM for example.",
+  "Set the start exactly on the first hit.",
+  "Set further entries: first kick and bass, the middle, and a place near the end. A loop over the intro can wait as long as you need.",
+  "Bring the new track in with its lows fully out and its mids well down, then raise its level.",
+  "Over 8 to 32 bars exchange the mids slowly, one down, one up.",
+  "Exchange the lows in ONE short move on the first beat of a phrase.",
+  "Take the old track out.",
+  "Listen for a double knock of the kicks. Shift one track by a few milliseconds until it is gone."
+ ],
+ "settings": [
+  {
+   "name": "Top of a level control",
+   "sweet": "0 dB, the original level",
+   "range": "0 dB",
+   "below": "the track never reaches its level",
+   "above": "clips a finished master",
+   "moves": "not +6 dB as on many faders",
+   "basis": "several"
+  },
+  {
+   "name": "Range of the EQ knobs",
+   "sweet": "cut only",
+   "range": "no boost",
+   "below": "no harm at this end",
+   "above": "clips",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Lows playing at once",
+   "sweet": "one track",
+   "range": "one track",
+   "below": "a hole for a beat is fine",
+   "above": "hollow or doubled low end",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Exchange of the mids",
+   "sweet": "8 to 32 bars",
+   "range": "4 to 64 bars",
+   "below": "sudden",
+   "above": "two tunes at once",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Exchange of the lows",
+   "sweet": "within a beat",
+   "range": "up to 1 bar",
+   "below": "no harm at this end",
+   "above": "both basses meet",
+   "moves": "on the first beat of a phrase",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tempo change with pitch tied to it",
+   "sweet": "1 to 3 BPM at a time",
+   "range": "up to 3 %",
+   "below": "no harm at this end",
+   "above": "heard as a change of key",
+   "moves": "steps such as 140, 142, 143, 144 pass almost unnoticed",
+   "basis": "several"
+  },
+  {
+   "name": "Shift against a double kick",
+   "sweet": "2 to 10 ms",
+   "range": "0 to 15 ms",
+   "below": "no change",
+   "above": "heard as a flam",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Nobody can say in which bar the new track took over.",
+  "The pulse of the low end never gets weaker during the blend.",
+  "The limiter at the output never works. It is only insurance."
+ ],
+ "faults": [
+  {
+   "hear": "Kick sounds hollow or doubled though both tracks are on the grid",
+   "cause": "the bodies of the two kicks are out of phase",
+   "fix": "Nudge one track by milliseconds, or take the lows of one out earlier"
+  },
+  {
+   "hear": "Kick turns soft and grainy after a tempo change",
+   "cause": "a stretching mode",
+   "fix": "Let the pitch move with the tempo"
+  },
+  {
+   "hear": "Instruments played along are out of tune",
+   "cause": "the pitch moved with the tempo",
+   "fix": "Start each track at the tempo it was written in"
+  },
+  {
+   "hear": "Set gets louder and louder",
+   "cause": "controls that go above 0 dB",
+   "fix": "Ceiling at the original level, make room by lowering the others"
+  },
+  {
+   "hear": "Automatic loops fall out of time",
+   "cause": "loops switched on and off by the program",
+   "fix": "Prepared entry points alone are more solid"
+  }
+ ],
+ "variants": [
+  {
+   "name": "With a crossfader",
+   "change": "Works for thin or percussive music. As soon as the music has heavy bass blend by EQ and level."
+  },
+  {
+   "name": "Own loops for sets",
+   "change": "Render loops of 4, 8 and 16 bars in the usual keys and at every tempo you play, 140, 141, 142 and so on. Better than stretching live."
+  }
+ ],
+ "notes": [
+  "If tempo and grid agree little else can go wrong. Slow mids make the rest.",
+  "The same knock appears between two layered kicks in one track.",
+  "What a track needs for this: a plain stretch near start and end, see track-structure."
+ ],
+ "related": [
+  "live-set-from-stems",
+  "live-performance",
+  "track-structure",
+  "levels-and-loudness",
+  "kick-and-bass-fit",
+  "intros-and-breaks"
+ ],
+ "terms": [
+  "dj",
+  "blend",
+  "eq mix",
+  "beatmatching",
+  "warp",
+  "cue points",
+  "bass swap",
+  "set preparation",
+  "repitch",
+  "crossfader"
+ ]
+}

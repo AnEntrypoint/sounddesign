@@ -1,0 +1,175 @@
+{
+ "slug": "drum-programming",
+ "title": "Drum patterns that sound played",
+ "section": "drums",
+ "summary": "Accents, a strong and a weak hand, and the rule of two arms turn a straight row of sixteenths into a groove without any swing.",
+ "choose": "Use it for hats, ghost snares, rolls and breakdowns. In the main part of a dance track take only ONE of these ideas at a time. Lateness and odd loops are another way, see polyrhythm-and-swing. For the strengths of a melodic line see velocity-and-ghost-notes.",
+ "why": "A drummer has two arms and one of them is weaker. So every second hit is a little softer, no more than two things are struck at once besides the foot, and accents are clear decisions. The ear knows this body. Random strengths imitate the unevenness and miss its order.",
+ "steps": [
+  "Write straight sixteenths on the closed hat, no swing.",
+  "Accent every third note. The accents run three against four over the bar.",
+  "Lower every second note a bit: the weak hand.",
+  "Vary inside each of the three levels by small amounts only.",
+  "Take some hits of the weak hand away from the hat and give them to the snare, very soft, each at another strength, some at zero.",
+  "Delete the ghost right after a main snare, so that the hit can ring.",
+  "Check that no step has more than two sounds beside the kick.",
+  "For a variation keep the rhythm and change WHICH drum plays a hit: ghost to hat, hat to a high tom, then to a low one.",
+  "Keep the kick on all four beats."
+ ],
+ "settings": [
+  {
+   "name": "Accents, 0 to 127",
+   "sweet": "115 to 127, all nearly equal",
+   "range": "105 to 127",
+   "below": "no groove",
+   "above": "none, they are the loudest on purpose",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Strong hand without accent",
+   "sweet": "80 to 95",
+   "range": "65 to 105",
+   "below": "holes",
+   "above": "accents vanish",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Weak hand",
+   "sweet": "60 to 78",
+   "range": "45 to 90",
+   "below": "limps",
+   "above": "machine",
+   "moves": "10 to 20 under the strong hand",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ghost on the snare",
+   "sweet": "20 to 40, each different",
+   "range": "0 to 50",
+   "below": "not there",
+   "above": "a second backbeat",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Variation inside one level",
+   "sweet": "3 to 8",
+   "range": "0 to 12",
+   "below": "machine gun",
+   "above": "levels blur into each other",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance of accents",
+   "sweet": "every third sixteenth",
+   "range": "2 to 7 steps, or a spread by rule over 16",
+   "below": "a march",
+   "above": "random",
+   "moves": "3 over 4 comes round after three beats, so after three bars it starts on beat 1 again",
+   "basis": "once"
+  },
+  {
+   "name": "Sounds at one step beside the kick",
+   "sweet": "1 to 2",
+   "range": "up to 2",
+   "below": "no harm at this end",
+   "above": "crowded and impossible to play",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Syncopated bars before the pattern snaps back",
+   "sweet": "1 to 2",
+   "range": "1 to 4",
+   "below": "not noticed",
+   "above": "the straight beat is forgotten",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "It feels like swing and every note is on the grid.",
+  "You could tap it with two hands.",
+  "When the straight pattern returns after a crooked bar, it feels like a gift."
+ ],
+ "faults": [
+  {
+   "hear": "Hats sound monotonous",
+   "cause": "all hits at one strength",
+   "fix": "Accents first, then the weak hand"
+  },
+  {
+   "hear": "Uneven and still not human",
+   "cause": "random strengths",
+   "fix": "Decide which hand plays each note"
+  },
+  {
+   "hear": "Too busy for the dance floor",
+   "cause": "accents, ghosts, syncopation and rolls together",
+   "fix": "One idea in the main part, the whole mixture in a breakdown"
+  },
+  {
+   "hear": "Fill is crowded",
+   "cause": "new notes were added",
+   "fix": "Keep the hits, exchange the drums"
+  },
+  {
+   "hear": "Backbeat blurs",
+   "cause": "a ghost directly behind the main snare",
+   "fix": "Delete it"
+  },
+  {
+   "hear": "Dancers stumble",
+   "cause": "the kick was moved",
+   "fix": "Syncopate snare, percussion and synths and leave the kick. A shifted kick belongs in a break"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Accents by an even spread",
+   "change": "Let a rule place 5 or 7 accents over 16 steps, or a longer cycle over two bars."
+  },
+  {
+   "name": "Swing on the hats alone",
+   "change": "Each drum in a lane of its own. Straight pattern first, then swing on the hats only, 10 to 20 ms by our estimate, while kick and snare stay. The small difference between the two is a groove that swing on everything does not give."
+  },
+  {
+   "name": "Moved snare, then home",
+   "change": "Snare or percussion off its usual place for one or two bars, then the plain pattern. The return is half of the effect."
+  },
+  {
+   "name": "Accent on the weak hand",
+   "change": "Rare and harder to play. As a single surprise."
+  }
+ ],
+ "notes": [
+  "Expect ugly results among the ghost notes. Try many, keep the few good ones.",
+  "Learn each idea alone and overdone, then use it small.",
+  "Beats played by hand on pads or with sticks at an easy tempo, then warped to the track, bring all this by themselves. The controller has to answer to how hard you hit, and the sound too. See playing-parts-in.",
+  "Fast switching of the drawing grid between 1/16, 1/32 and 1/64 while you write brings rolls in passing."
+ ],
+ "related": [
+  "velocity-and-ghost-notes",
+  "hi-hats-and-noise",
+  "polyrhythm-and-swing",
+  "drum-rolls-and-fills",
+  "percussion-loops",
+  "breakbeats",
+  "playing-parts-in"
+ ],
+ "terms": [
+  "drum pattern",
+  "accent",
+  "weak hand",
+  "sticking",
+  "ghost snare",
+  "human drums",
+  "syncopation",
+  "hat groove",
+  "drummer",
+  "realistic drums"
+ ]
+}
