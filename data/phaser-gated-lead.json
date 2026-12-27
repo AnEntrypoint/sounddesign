@@ -115,12 +115,17 @@
    "hear": "Timbre sweep has a dead zone",
    "cause": "control is linear in hertz",
    "fix": "bend the curve so the low hertz get more travel"
+  },
+  {
+   "hear": "The sweep climbs in audible steps",
+   "cause": "The modulator is moved by a transpose control in semitones, and fine tune reaches only one semitone",
+   "fix": "Use a control that shifts the oscillator in Hz, or a pitch envelope or glide. Test this before you choose the synth"
   }
  ],
  "variants": [
   {
    "name": "In tune growl",
-   "change": "Let the modulator follow the keys at ratio 1 and 24 semitones down. Set the carrier to three times the frequency for a metallic edge. Every quarter bar give the modulator a 25 % chance to fall another octave. Lower the whole patch by an octave for more wobble. Gates at 1/32 and 1/64."
+   "change": "Let the modulator follow the keys at ratio 1 and 24 semitones down. Set the carrier to three times the frequency for a metallic edge. Every quarter bar give the modulator a 25 % chance to fall another octave, from -24 to -36. Set this random source to one way, or it also throws the modulator an octave up. Lower the whole patch by an octave for more wobble. Gates at 1/32 and 1/64."
   },
   {
    "name": "Gated distorted tone",
@@ -171,7 +176,8 @@
   "Any still sound becomes a riff under an exact gate. Save the pattern once and feed other held sounds through it.",
   "Put the gate depth on a control to calm the rhythm, and one more control that switches all effects off. Record while you turn them, dry first, and cut out the parts that are too wild.",
   "When you like the tone and not the pattern step through a folder of gate shapes while the track plays, and through melody shapes in the same way. After a few tries it is another sound, and the first good choice is often the best.",
-  "Keep gate curves and tone tables in two separate collections. Any pair is a new sequence. To compare curves hold one long note with a slow move on the table and a little echo, over the running kick and bass."
+  "Keep gate curves and tone tables in two separate collections. Any pair is a new sequence. To compare curves hold one long note with a slow move on the table and a little echo, over the running kick and bass.",
+  "A copy an octave down is slower and wobbles more. Scatter short pieces of both versions round the section, each with another drawn curve: many variations from two patches."
  ],
  "related": [
   "gated-chord-lead",

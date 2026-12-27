@@ -174,7 +174,7 @@
  ],
  "notes": [
   "Long notes show the sound best. In 1/16 it turns into a tick.",
-  "The EQ is half of the instrument here, so tune it with the sound playing and in the track.",
+  "The EQ is half of the instrument here, so tune it with the sound playing and in the track. Drag one boost through the spectrum while the random values run: boost where it turns into the material, dip where it goes wrong.",
   "A band-pass in place of the high-pass gives an ordinary squelch: fine, but another sound."
  ],
  "related": [

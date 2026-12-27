@@ -184,7 +184,9 @@
   "With key tracking on, the smear follows the note while you render at several pitches. In the frozen wave it follows by itself.",
   "Wave warps such as bend or squeeze on the frozen wave move the balance between mids and highs. That is a free tone control.",
   "Print colour and saturation as part of the sound, before the wave is frozen, rather than as mix processing afterwards.",
-  "Start at zero and fit the bass to the kick by a tiny delay behind the synth: no click and finer control than a turned start phase. The delay with its values: time-alignment."
+  "Start at zero and fit the bass to the kick by a tiny delay behind the synth: no click and finer control than a turned start phase. The delay with its values: time-alignment.",
+  "To hear differences between starts slow the project down for a while: the notes stand apart. Go back to the real tempo before you set decays.",
+  "A dispersed wave is a fashion of modern productions and no condition. A plain saw with a fixed start and notes that end at zero carries a track."
  ],
  "related": [
   "all-pass-dispersion",

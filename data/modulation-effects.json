@@ -201,7 +201,8 @@
   "Move delay time, drive and room size like synth settings, by LFO, envelope or a row of steps. On a tune it sounds odd, for sound design it is the point. Change the ORDER of the effects, or use the same one twice in a row, before you look for a new one.",
   "A small room out of a chorus: move each delay time by another random source with a tiny depth, 0 to 5 % of the range. An even sine movement does not sound like a room.",
   "What a shifter does at which range, for width, tremolo, drums and metal: see frequency-shifting.",
-  "A flanger with feedback until it overdrives is a sound source and no finishing effect: see the flanged drone in phaser-gated-lead."
+  "A flanger with feedback until it overdrives is a sound source and no finishing effect: see the flanged drone in phaser-gated-lead.",
+  "A lead that is right and lacks a nuance: move delay time and depth of its slow chorus by small steps. The colour shifts and the sound stays, where a change at the oscillator would be too much."
  ],
  "related": [
   "phaser-filters",

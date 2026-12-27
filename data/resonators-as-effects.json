@@ -216,7 +216,8 @@
   "Filters that make the pitch must sit inside the voice. A comb, a drive or a reverb that only adds colour stands once behind the sum: one clear colour and less load.",
   "Machines and building noise are good input too. A saw 48 semitones or more under the keys is a row of clicks, and each one rings the bank.",
   "Look at the note of kick and bass first. It is the reference for every resonator, comb and tuned drum.",
-  "What strikes well: rows of pulses, grains, hits. High Q sings, low Q only colours. A whole chord from one source: chord-resonator."
+  "What strikes well: rows of pulses, grains, hits. High Q sings, low Q only colours. A whole chord from one source: chord-resonator.",
+  "Grains and other dense sources hold more partials than a click and drive the bank and the drive behind it harder. Take some drive back each time the source gets richer."
  ],
  "related": [
   "chord-resonator",

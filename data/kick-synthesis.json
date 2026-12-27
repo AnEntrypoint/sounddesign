@@ -149,7 +149,7 @@
   },
   {
    "name": "Traced by eye",
-   "change": "No analysis tool: show the reference behind the synth wave, zoom to the same length and move the pitch points until the cycles lie on each other. The start should not stand at the very top. One low point, bend in and bend out. Judge by the wave, since the time axis of such editors is often stretched at the start."
+   "change": "No analysis tool: show the reference behind the synth wave, zoom to the same length and move the pitch points until the cycles lie on each other. The start should not stand at the very top. One low point, bend in and bend out. Bring both to the same peak first, or a quiet reference makes the copied outline too small. Switch the envelope of the sampler that holds the reference off, or it hides the end, and mute the reference before you judge the copy by ear. Judge by the wave, since the time axis of such editors is often stretched at the start."
   },
   {
    "name": "Self-ringing filter as the body",
@@ -191,7 +191,8 @@
   "Make the simple kick yourself and do not look for it. Resynthesis and random tools give noisy, thin results and lose the body. Building the same clean fall of a sine many times teaches more than a thousand samples.",
   "On one control for the start height of the sweep nearly all character lies in the top 20 %: lower is goa, the very top is a modern click. About 97 % was one favourite. Give that part of the way more travel.",
   "The time to the resting pitch is a share of the length: a quarter of a long kick, a half of a kick that is only one sixteenth long. Both come to about 50 ms.",
-  "Body, punch and click as layers of their own: layered-kick."
+  "Body, punch and click as layers of their own: layered-kick.",
+  "To improve a kick that disappoints switch drive, EQ and click off. Then in this order: length, resting pitch, sweep, level of the front, click, and drive only if it is still missed. Length alone often brings most of the gain."
  ],
  "related": [
   "layered-kick",

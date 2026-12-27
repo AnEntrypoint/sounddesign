@@ -153,7 +153,7 @@
  "variants": [
   {
    "name": "Chant snapped to a scale",
-   "change": "A sung sample with strong vibrato drives the pitch of the synth, which is forced onto a scale. Fast tracking, almost no glide: the vibrato becomes a quick trill between scale notes. One set in use: root, flat second, flat third, flat sixth, flat seventh. Move the formant slowly. The band shift works almost like a filter sweep, band spread gives width."
+   "change": "A sung sample with slides, ornaments and strong vibrato drives the pitch of the synth, which is forced onto a scale. Fast tracking, almost no glide: the vibrato becomes a quick trill between scale notes. Slower tracking and longer glide smear the same phrase into slides: decide this before any effect. A flat voice gives only long still notes. As a source of ideas drag random samples in: rhythm and contour come from the sample, the key from the scale. One set in use: root, flat second, flat third, flat sixth, flat seventh. Move the formant slowly. The band shift works almost like a filter sweep, band spread gives width."
   },
   {
    "name": "Sparse chops with long tails",

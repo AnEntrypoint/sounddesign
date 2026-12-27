@@ -135,6 +135,10 @@
   {
    "name": "Foil and paper",
    "change": "A rustling recording. One control raises the pitch and shortens the loop at the same time, so it starts to stutter and buzz as it climbs. Run it backwards for a fall."
+  },
+  {
+   "name": "First sound of the drop",
+   "change": "Copy the very first hit of the drop to a channel of its own. Repeat it over 1 to 4 bars at 1/4, 1/8, 1/16 and 1/32, pitch and level rising, the last repeat exactly before the beat. The listener is led by the sound that then arrives. Estimate: the bars and steps."
   }
  ],
  "notes": [

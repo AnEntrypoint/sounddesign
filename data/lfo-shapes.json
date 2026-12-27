@@ -173,7 +173,8 @@
   "LFO, envelope or automation? An LFO goes round by itself, an envelope once per note, automation is one drawn move over bars. For the key change the notes and not the oscillator, whole octaves are safe in both.",
   "One way or both ways: one way keeps the base value as the lowest point, both ways moves the centre. Look here first when a pitch or speed seems off.",
   "Move the rate itself for life: lfos-on-lfos. Draw notes and gates: lfo-as-sequencer.",
-  "For the feel of old circuits send each envelope and LFO through a slew of 1 to 5 ms (estimate): their controls could not jump. Leave it out where the front must be sharp."
+  "For the feel of old circuits send each envelope and LFO through a slew of 1 to 5 ms (estimate): their controls could not jump. Leave it out where the front must be sharp.",
+  "On a cutoff that you also play by hand keep the LFO at about half of the travel. At full depth it covers the whole range and the knob does nothing."
  ],
  "related": [
   "lfo-as-sequencer",

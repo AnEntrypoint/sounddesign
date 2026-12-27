@@ -3,7 +3,7 @@
  "title": "Wide lead by split harmonics",
  "section": "leads",
  "summary": "The same wave twice: odd harmonics on one side, even harmonics on the other. It fills the whole width without chorus or detune, and the mono sum is exactly the original wave.",
- "choose": "Choose it for leads, stabs and mid basses that must be very wide and still survive a mono system. If you want a warm, moving width take unison-and-detune. If the track already has two wide parts, keep the lead narrow, see stereo-width. Pure sines and very dark sounds have nothing to split.",
+ "choose": "Choose it for leads, stabs and mid basses that must be very wide and still survive a mono system. If you want a warm, moving width take unison-and-detune. If the track already has two wide parts, keep the lead narrow, see stereo-width. It also suits exact tones such as FM, where detune would add beating. Pure sines and very dark sounds have nothing to split.",
  "why": "Width is a difference between the ears. Usually it comes from delays or detune, and these cancel in mono. Here each overtone lives on one side only, so nothing can cancel. The left ear gets a hollow square-like tone, the right one a tone that seems an octave higher, and the brain joins them.",
  "steps": [
   "Take two oscillators with the same wave, same pitch, same position. Phase randomness 0 on both, no detune.",
@@ -161,7 +161,7 @@
   }
  ],
  "notes": [
-  "Panning two equal copies left and right gives mono, only louder.",
+  "Panning two equal copies left and right gives mono, only louder. A free start phase makes the copies differ and hides that the setup has no real width.",
   "It works best on complicated waves. On a plain saw it is audible but modest.",
   "Delay and reverb behind it can be narrower than usual, since the source is already wide.",
   "At equal level the wide version seems a little louder and livelier. Match the loudness before you decide that it is better.",

@@ -186,7 +186,7 @@
   }
  ],
  "notes": [
-  "Reverse and forward loop per step give fills without new samples.",
+  "Reverse and forward loop per step give fills without new samples. Turn looped steps down a little, since a repeated slice seems louder than a single hit.",
   "Old fast breaks and sped-up voices come from short sampler memory: sounds were recorded fast to fit. Working inside that limit leads to that style.",
   "A sub oscillator under the slices replaces a weak recorded kick.",
   "Shorten the ends of all samples until none runs over the snare. That alone tidies a groove.",
@@ -194,7 +194,8 @@
   "One sampler with all slices beats one sampler per slice: envelope, speed and filter change for the whole break in one move, with exceptions drawn on top. Separate pads only when each hit needs its own effects.",
   "Stop at the end of the slice for tight chops, play on to the end of the file for a natural loop with other entry points, loop the slice for rolls.",
   "Grit of old samplers: mild saturation, a slight random deviation, fewer bits.",
-  "A quick classic: mark the slices, move the marks close to the transients, play them in a new order on every second step and repeat some."
+  "A quick classic: mark the slices, move the marks close to the transients, play them in a new order on every second step and repeat some.",
+  "Leave the pattern running and swap the break under it. With the same number of equal slices every loop plays the same edits, so pattern and sound are chosen apart and the best source for a groove shows within minutes."
  ],
  "related": [
   "percussion-loops",

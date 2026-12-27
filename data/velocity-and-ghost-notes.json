@@ -132,7 +132,7 @@
   },
   {
    "name": "Two copies and a switch",
-   "change": "A copy without harmonic 1 plays in the first half of each beat, the full copy in the second half. Everything else stays identical, so the phase matches."
+   "change": "A copy without harmonic 1 plays in the first half of each beat, the full copy in the second half. Everything else stays identical, so the phase matches. Partial 2 a little lower in the thin copy smooths the join with the kick, without it entirely the note gets too thin."
   },
   {
    "name": "Pluck or sustain",

@@ -11,7 +11,7 @@
   "Rest places: 400 Hz for the high-pass, 1.2 kHz for the band-pass (estimate).",
   "Each cutoff gets its OWN slow smooth chaos, 0.1 to 0.5 Hz, 1 to 2 octaves deep (estimate). Never one source for both.",
   "Level: attack 2 ms, sustain full, release 50 ms.",
-  "Diode-type distortion behind both, 12 to 20 dB, output down by as much.",
+  "Diode-type distortion behind both, 12 to 20 dB, output down by as much. Only now, with the drive running, set cutoffs, resonance and depths finely: the drive changes what they do.",
   "Low cut at 250 Hz, a dip of 2 to 3 dB at 3 kHz.",
   "Outside the synth: widener at 115 %, ping-pong at dotted 1/8 with 45 to 60 % feedback, lows and highs cut, then a reverb of 2 to 3 s at 15 % (estimates).",
   "Play a phrase of 3 to 6 notes, let it echo for one to three bars, then answer with a slightly changed one."

@@ -8,7 +8,7 @@
  "steps": [
   "Start with a clean sine as the fundamental, amp attack 0, decay to a low level, release 1 to 3 s.",
   "Add an FM pair: sine carrier with a sine modulator at an odd ratio, for example 1 to 3.5 or 1 to 7.1. Look at a spectrum: one low tone, a wide gap, then a loose group of partials, none under the fundamental.",
-  "Give the FM amount its own envelope: sustain 0, decay 30 to 150 ms for wood, 200 to 800 ms for metal, with a strongly curved fall. Index at the hit 1.5 to 4.",
+  "Give the FM amount its own envelope: sustain 0, decay 30 to 150 ms for wood, 200 to 800 ms for metal, with a strongly curved fall. Index at the hit 1.5 to 4. If you hear the fall as a sweep, halve its depth.",
   "Scale that envelope by velocity with a curved response, so soft notes stay nearly pure.",
   "Set the level of each upper partial group to its own short decay.",
   "For wood lower the upper group, add 2 to 5 ms attack and a low-pass of 2 to 4 kHz.",

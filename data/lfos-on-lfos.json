@@ -125,6 +125,10 @@
   {
    "name": "A synth as control source",
    "change": "An oscillator that puts out a constant level, its volume moved by an LFO or a random source. A second synth reads this signal as modulation. Any curve of one tool can then drive any other. All effects off, since an EQ removes a constant level. Mute the way to the speakers first: a constant level can damage them. The same signal on a scope shows what a modulator really does."
+  },
+  {
+   "name": "Loop whose times wander",
+   "change": "An envelope that rises and falls in a loop moves one tone control, a slow random LFO another. The same LFO, or key pressure, also moves the rise and fall times of the loop. Nothing comes back in the same way. Moderate depths if the hand shall still steer."
   }
  ],
  "notes": [

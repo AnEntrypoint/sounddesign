@@ -13,7 +13,7 @@
   "Before the snap: low cut at 200 Hz, 3 to 4 dB less at 250 to 500 Hz, 3 to 6 dB more in one band at 800 Hz to 2 kHz that holds the texture (estimates).",
   "After the snap: tame sharp resonances, low cut again, limiter.",
   "Hold one note, print several loops of 8 bars, keep the best.",
-  "Load the best loop again and play it with a simple rhythm. Each note starts at another place.",
+  "Load the best loop again, its root set to the note at which it was printed, and play it with a simple rhythm. Each note starts at another place.",
   "Thin the result to three to eight chops per bar and put echo on the last one."
  ],
  "settings": [
@@ -152,6 +152,11 @@
    "hear": "Clicks",
    "cause": "No fades",
    "fix": "2 ms in, 10 ms out"
+  },
+  {
+   "hear": "The scale snap follows the played keys and not the scale you set",
+   "cause": "The notes that start the chops reach the pitch tool on the same track",
+   "fix": "Put the snap on the group or on an audio track behind it, or block its note input"
   }
  ],
  "variants": [
@@ -169,7 +174,7 @@
   },
   {
    "name": "Not a voice at all",
-   "change": "The same player on a chain of bass one-shots or a percussion loop gives odd offbeat grooves. Record minutes, keep the best hits."
+   "change": "The same player on a chain of bass one-shots or a percussion loop gives odd offbeat grooves, because pieces begin in the middle of a hit. Do not slice it at the hits, and run a firm kick and snare under it. Record minutes, keep the best hits."
   },
   {
    "name": "Sped-up singer",

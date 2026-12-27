@@ -230,7 +230,8 @@
   "A drawn duck has two separate values that a compressor ties together: how long it is silent and how fast it comes back. A short, thin kick can still have a slow fade-in of the bass behind it, which gives the middle and last note more weight. Small on small speakers, clear on a big system.",
   "Straight styles want a nearly square duck: shut during the kick, quickly open, corners only so round that nothing clicks. In effect you set the volume of the first bass note. A long curve pumps and softens a straight groove, right only where it shall pump.",
   "Any device that draws the same curve on the gain gives the same result. Take the one that is quickest to edit, and if you set the same thing in each project build it once with one knob.",
-  "How to feed a compressor so that it ducks as cleanly as a curve: sidechain-trigger."
+  "How to feed a compressor so that it ducks as cleanly as a curve: sidechain-trigger.",
+  "Ducking pays even where kick and bass hardly overlap. A bass wave that is not yet at zero when the kick starts lifts or lowers the whole kick, so its peak is higher than on the first beat, before any bass has played, and each kick differs. Lay the two beats over each other on a scope."
  ],
  "related": [
   "kick-and-bass-fit",

@@ -140,6 +140,11 @@
    "hear": "The print sounds plain, as if the filter were missing",
    "cause": "A bypassed or half open filter still lets the dry sound past the chain",
    "fix": "Mute every dry path and listen to the exact signal that will be printed"
+  },
+  {
+   "hear": "The new wave starts differently on each note, or sounds treated twice",
+   "cause": "Loading a print can switch phase randomness on again, and the printed warp or effect still runs live",
+   "fix": "After every import: phase randomness to 0, then warp and effects that are in the print off"
   }
  ],
  "variants": [

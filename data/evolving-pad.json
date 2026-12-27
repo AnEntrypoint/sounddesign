@@ -9,7 +9,7 @@
   "Pick a rich but soft source: 5 to 9 unison pulse or saw voices, or a wavetable whose frames blend smoothly. Leave out tables that jump between frames, they click.",
   "If the source is a pulse, give every unison voice its own pulse width, spread from the narrow to the wide side of 50 %, and move the whole spread slowly.",
   "Add two quiet sines on the 2nd and 3rd harmonic. Give the 3rd two voices, 4 to 8 cents apart, so it beats across left and right.",
-  "Set amp attack and release to 2.5 to 4 s.",
+  "Set amp attack and release to 2.5 to 4 s. While you build keep the attack short, or every test costs seconds, and set the long one last.",
   "Add a 12 dB low-pass with half key tracking, 300 to 600 Hz at rest, and open it to 1.5 to 3 kHz with an envelope of its own, as slow as the amp or slower (Hz are estimates).",
   "Assign three slow movements: table position or pulse width at 0.05 Hz, sine levels at 0.03 Hz, cutoff at 0.08 Hz. Use chaos or smooth random where the synth has it, a sine where not.",
   "Fade the movement in over 1 to 3 s, so the note starts calm.",
@@ -144,7 +144,7 @@
  "variants": [
   {
    "name": "Overtone sweep pad",
-   "change": "Use a bank of sine partials and let a single slow rise, 8 to 20 s long, move the set of partials that sounds. Add stepped random on the same control and fade its depth in with the same rise: calm start, sparkle later."
+   "change": "Use a bank of sine partials and let a single slow rise, 8 to 20 s long, move the set of partials that sounds. It stays at the top while the key is held, or the tone rushes back down. Add stepped random on the same control and fade its depth in with the same rise: calm start, sparkle later."
   },
   {
    "name": "Pad that revoices itself",

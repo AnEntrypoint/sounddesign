@@ -166,7 +166,8 @@
  "notes": [
   "In a synth with both, phase distortion acts like the mild FM of older digital synths. Under random values it stays musical longer.",
   "Warps in a stack can have another value for each voice. That is often better than detune for a pad.",
-  "A warp slot can hold a filter. Then the voice has one filter more, already inside the oscillator."
+  "A warp slot can hold a filter. Then the voice has one filter more, already inside the oscillator.",
+  "The same smear or bend as a live warp and as a step in the wave editor can sound quite different. Live it can be modulated. Written into the table it takes further edits on top, but it is final once confirmed, so keep a copy of the clean table."
  ],
  "related": [
   "fm-basics",

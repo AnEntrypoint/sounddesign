@@ -133,6 +133,11 @@
    "hear": "Click at the end of the note",
    "cause": "Level is cut off while the filter is still open",
    "fix": "End the level at zero, or let the filter envelope be shorter than the level envelope"
+  },
+  {
+   "hear": "A bass note placed on the kick is not heard",
+   "cause": "The filter has closed before the front of the kick is over",
+   "fix": "Longer decay, 1.5 to 2 times (estimate), or some attack for that note alone, so that its movement comes after the kick. Full sustain makes it loud but stiff, so stay between"
   }
  ],
  "variants": [
@@ -150,7 +155,7 @@
   },
   {
    "name": "Synced curve",
-   "change": "One-shot 1/16 for filter and level. Notes can be drawn full length and it holds at every tempo."
+   "change": "One-shot 1/16 for filter and level. Notes can be drawn full length and it holds at every tempo, where decays in ms need a new setting after a change such as 145 to 138 BPM. Draw the level curve of the kick in note values too and all keep their places. Check only the sweep of the kick by ear, since its click changes when it stretches."
   },
   {
    "name": "Per-harmonic decay",
@@ -162,7 +167,7 @@
   },
   {
    "name": "Second filter only for colour",
-   "change": "Leave the sub and harmonics 2 and 3 dry and send only the top through a driven filter."
+   "change": "Leave the sub and harmonics 2 and 3 dry and send only the top through a driven filter, at part of the mix if its harmonics shall stay clear."
   }
  ],
  "notes": [
@@ -174,7 +179,8 @@
   "Let the envelope push the cutoff only upward from the base. Sustain then reads directly as how far above the floor the note rests. A depth that goes both ways hides that.",
   "Turn phase randomness off before you set the curve. Every hit is then the same and you hear only your own change.",
   "The second, short envelope on the same cutoff is only an accent: shorter decay and smaller amount than the first, set while the bass plays. The first keeps the body, so the punch changes and the tone does not. It helps most in a synth without drawn curves.",
-  "Set the decay only while the sixteenths run at tempo with the kick. A single held note tells little about it."
+  "Set the decay only while the sixteenths run at tempo with the kick. A single held note tells little about it.",
+  "A filter also brings drive, resonance and small inaccuracies of its own. Build the bass once without one, by bands, and compare: then you know what the filter gives and whether you want it."
  ],
  "related": [
   "rolling-psytrance-bass",

@@ -135,7 +135,8 @@
   "Tuning the bass near the pitch of the kick's tail makes the overlap steadier but does not solve it alone.",
   "Good rooms and headphones can still hide such faults. The picture of the wave is the better judge here.",
   "Inside a synth a start phase away from zero often clicks, behind the synth a delay does not.",
-  "To turn phase and time together see kick-and-bass-fit. All methods aim at the same picture, a delay is the gentlest of them."
+  "To turn phase and time together see kick-and-bass-fit. All methods aim at the same picture, a delay is the gentlest of them.",
+  "A clean join does not lower the peak of two loud low tones by much. If kick plus bass still peaks over the kick take the fundamental out of the first bass note first, then align."
  ],
  "related": [
   "kick-and-bass-fit",

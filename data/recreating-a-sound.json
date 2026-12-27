@@ -173,7 +173,9 @@
   "Following the flow works. When you already know the result a practised method gets you there faster, and it is easy to bend into something new.",
   "Rebuild a tool you use from plain parts once: measure its curve with a generator in front and an analyser behind, then imitate it. The copy need not be exact. Afterwards you know what is inside and when you need it.",
   "A copied patch does not match? Check the notes before the settings: pattern, register and glides change a lead as much as the patch does.",
-  "To talk about a sound give the track and the exact time. \"That alien sound\" is something else for each person. Many sounds that seem different share one core, so learn the core and vary it."
+  "To talk about a sound give the track and the exact time. \"That alien sound\" is something else for each person. Many sounds that seem different share one core, so learn the core and vary it.",
+  "Count on a spectrogram which lines stand still, which wobble and when each enters. Still ones become drawn partials in one layer, wobbling ones a second layer with a volume curve of its own, hiss a third. The lowest four lines hold most of the identity. The wobbling layer is mostly too loud at first.",
+  "An imitated instrument only has to pass in the mix, with EQ and reverb. Perfection in solo is wasted time. Where exact likeness counts take a multisample, where envelope and pitch shall bend freely take the synthesis."
  ],
  "related": [
   "reference-listening",
