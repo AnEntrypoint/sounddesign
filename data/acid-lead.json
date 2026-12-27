@@ -1,0 +1,187 @@
+{
+ "slug": "acid-lead",
+ "title": "Acid lead",
+ "section": "leads",
+ "summary": "A sliding saw through a resonant filter whose peak is the real melody. Covers the classic low-pass line and a freer line with two wandering peaks.",
+ "choose": "Choose it for lines that talk and squirm over a steady beat, in the mids or as a mid layer over a sine sub. For a wilder, broken tone take the distorted resonant lead. For single wet accents take the filter squelch. If the part must carry harmony, acid is too narrow: use a stab or a supersaw.",
+ "why": "A saw holds every harmonic, so a moving resonant peak lights them one after another and the ear follows the peak. Slides carry the peak along between notes. Distortion after the filter turns the peak into new harmonics that follow its movement. Two peaks that move apart behave like a mouth that says no known vowel.",
+ "steps": [
+  "Use one saw, one voice, legato. A little sub square is allowed when no other bass plays.",
+  "Use a resonant low-pass, 18 to 24 dB. Set the cutoff low, about 200 to 500 Hz, and the resonance just below whistling.",
+  "Let an envelope with zero sustain open it by 2 to 4 octaves.",
+  "Overlap the notes that shall slide, leave a gap before the others. Accent some notes with more envelope depth and level.",
+  "Add a slow cutoff movement over one bar or more, or play the cutoff and resonance by hand.",
+  "Chorus lightly, then distort after the filter, then EQ. A phaser and a second EQ in the same chain are fine.",
+  "Add a dotted eighth delay with moderate feedback. Prefer it to reverb, which clouds the slides.",
+  "If a sine sub plays the lows, cut the acid below 120 to 200 Hz and place it on the accents of the sub line."
+ ],
+ "settings": [
+  {
+   "name": "Rest cutoff",
+   "sweet": "200 to 500 Hz",
+   "range": "80 Hz to 1.5 kHz",
+   "below": "closed notes vanish",
+   "above": "no contrast left for the envelope",
+   "moves": "up with the register",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance",
+   "sweet": "65 to 85 % of self-ringing",
+   "range": "40 to 98 %",
+   "below": "plain bass",
+   "above": "a whistle that ignores the note",
+   "moves": "more drive needs less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Envelope depth on cutoff",
+   "sweet": "2 to 4 octaves",
+   "range": "1 to 6 octaves",
+   "below": "mumbles",
+   "above": "clicks and quacks",
+   "moves": "accents add one octave",
+   "basis": "estimate"
+  },
+  {
+   "name": "Envelope decay",
+   "sweet": "120 to 350 ms",
+   "range": "40 ms to 1 s",
+   "below": "ticks",
+   "above": "steps blend",
+   "moves": "at 145 BPM a sixteenth is 103 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance swell",
+   "sweet": "25 to 50 % extra for 50 to 300 ms",
+   "range": "0 to 70 %, 6 ms to 1.5 s",
+   "below": "steady tone",
+   "above": "screams at every note",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Slide time",
+   "sweet": "50 to 90 ms",
+   "range": "20 to 200 ms",
+   "below": "reads as a new note",
+   "above": "line smears",
+   "moves": "tempo and distance",
+   "basis": "estimate"
+  },
+  {
+   "name": "Imitated slide by a pitch curve",
+   "sweet": "12 semitones of range, one sloped step",
+   "range": "5 to 24 semitones",
+   "below": "not heard",
+   "above": "cartoon like",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Drive after the filter",
+   "sweet": "6 to 18 dB",
+   "range": "0 to 30 dB",
+   "below": "polite",
+   "above": "peak movement is flattened",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay",
+   "sweet": "dotted eighth, 30 to 45 % feedback",
+   "range": "sixteenth to dotted quarter, up to 65 %",
+   "below": "dry",
+   "above": "covers the slides",
+   "moves": "time is taught, feedback is our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "Random steps on two peaks",
+   "sweet": "1/16 on one, 1/8 or dotted 1/8 on the other",
+   "range": "1/32 to 1/4",
+   "below": "flutter",
+   "above": "too slow for a rhythm",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You can hum the movement of the peak, not only the notes.",
+  "Slides are heard as one note that moves, without a new attack.",
+  "Accents are brighter, not just louder.",
+  "It still speaks at low volume."
+ ],
+ "faults": [
+  {
+   "hear": "Peak hurts between 2 and 4 kHz",
+   "cause": "resonance and drive add up",
+   "fix": "lower the resonance by 10 to 15 %, or limit the depth so the peak stops near 2 kHz"
+  },
+  {
+   "hear": "Sounds like a machine demo",
+   "cause": "even notes, no slides, no accents",
+   "fix": "accent 3 to 5 of 16 steps, slide 2 to 4, leave 3 rests"
+  },
+  {
+   "hear": "Loses weight when the peak opens",
+   "cause": "low-pass resonance thins the bottom",
+   "fix": "leave the lows to a separate sine sub"
+  },
+  {
+   "hear": "Clouded",
+   "cause": "reverb on a fast line",
+   "fix": "replace it with a filtered delay"
+  },
+  {
+   "hear": "Two peaks sound like one vowel",
+   "cause": "both follow one source",
+   "fix": "use two sources with different rates"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two wandering peaks",
+   "change": "Feed one saw into a high-pass and a band-pass, 12 dB each, both resonant, cutoffs separate. Move each with its own slow smooth chaos. They cross, part and meet, unlike a formant filter. Follow with a hot diode distortion, output down, a widener, a filtered dotted ping-pong delay with raised feedback, and reverb. Play a short phrase, let it echo for some bars, then answer with a slightly changed one."
+  },
+  {
+   "name": "Stepped vowels",
+   "change": "Same patch, both sources on synced sample and hold: one at 1/16, the other at 1/8, later dotted 1/8. Held notes become rhythm and the vowel order keeps shifting."
+  },
+  {
+   "name": "Plucked acid note",
+   "change": "Give cutoff and resonance each their own short pluck envelope. Draw a stepped pitch curve over 12 semitones. Slope one step and it reads as a slide within a single note."
+  },
+  {
+   "name": "Acid over a sub",
+   "change": "Write the sine sub first. Put the acid only on the accents of its off-kick notes and filter its lows out."
+  },
+  {
+   "name": "Two saws",
+   "change": "Add a second saw with very little detune only to spread the line left and right."
+  }
+ ],
+ "notes": [
+  "Do not fill every sixteenth in the wandering version. Its echoes are part of the line.",
+  "In the two peak version keep delay and reverb outside the synth, so printed audio can be cut before the effects.",
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+ ],
+ "related": [
+  "distorted-resonant-lead",
+  "filter-squelch",
+  "acid-bass",
+  "glide-and-legato",
+  "resonance",
+  "delay-throws"
+ ],
+ "terms": [
+  "303",
+  "acid",
+  "squelch",
+  "slide",
+  "accent",
+  "resonant low-pass",
+  "two peaks"
+ ]
+}

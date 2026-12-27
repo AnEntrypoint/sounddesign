@@ -1,0 +1,169 @@
+{
+ "slug": "resonant-pluck-lead",
+ "title": "Resonant pluck lead",
+ "section": "leads",
+ "summary": "A tiny click with random colour excites a tuned, ringing comb. The attack is always new and the tail is always in key.",
+ "choose": "Choose it for sparse rhythmic lines on one note, for organic plucks between drums and for wet, half metallic accents. For long notes take the glide lead. For a filter that sweeps instead of rings take the filter squelch.",
+ "why": "A comb filter repeats its input after one period of the note and feeds it back, so any short burst rings at the comb pitch. The burst only decides which overtones start loud. That separates tone from tuning: the exciter may be random, the comb keeps the key.",
+ "steps": [
+  "Use any oscillator. Its wave hardly matters. Let an envelope open its level: attack 0 to 1 ms, decay 5 to 20 ms, sustain 0. Velocity scales the amount.",
+  "Send it only into a resonant filter with two or more peaks, a formant type or a band-pass.",
+  "Send that into a comb with high positive feedback. Let the comb follow the keys at 100 %.",
+  "Tune the comb: hold an A and move the comb frequency until a tuner reads 220 Hz or an octave of it.",
+  "Give the amp envelope a release of 0.5 to 2 s, or the comb is cut off.",
+  "Set three separate random values that renew only at each note: formant position, first filter cutoff around the middle, and oscillator pitch upward.",
+  "Let velocity also raise the comb feedback, so some notes ring longer.",
+  "Compress with a limiting ratio to catch wild plucks, then add delay.",
+  "Write one root note with uneven rhythm. Make the variation with velocities."
+ ],
+ "settings": [
+  {
+   "name": "Exciter decay",
+   "sweet": "5 to 20 ms",
+   "range": "1 to 60 ms",
+   "below": "dull tick, too little energy",
+   "above": "the oscillator itself is heard",
+   "moves": "low notes need longer",
+   "basis": "estimate"
+  },
+  {
+   "name": "Comb feedback",
+   "sweet": "96 to 98.5 %",
+   "range": "85 to 99.5 %",
+   "below": "short knock",
+   "above": "endless ring, notes pile up",
+   "moves": "at G3 97 % rings about 1.2 s and 90 % about 0.3 s",
+   "basis": "estimate"
+  },
+  {
+   "name": "Comb key tracking",
+   "sweet": "100 %",
+   "range": "100 % only for tuned lines",
+   "below": "out of key",
+   "above": "out of key",
+   "moves": "less only for percussion",
+   "basis": "once"
+  },
+  {
+   "name": "Tuning reference",
+   "sweet": "220 Hz for A",
+   "range": "any octave of A",
+   "below": "robotic and low",
+   "above": "metallic and thin",
+   "moves": "read a tuner, not the dial",
+   "basis": "once"
+  },
+  {
+   "name": "Velocity to feedback",
+   "sweet": "1 to 3 points of feedback",
+   "range": "0 to 8 points",
+   "below": "every ring is equal",
+   "above": "hard notes never stop",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random oscillator pitch",
+   "sweet": "0 to 24 semitones up",
+   "range": "0 to 48 up",
+   "below": "same click each time",
+   "above": "clicks get thin",
+   "moves": "upward only",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release",
+   "sweet": "0.5 to 2 s",
+   "range": "0.1 to 6 s",
+   "below": "ring is chopped",
+   "above": "mud on fast rhythms",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance swell in a filter version",
+   "sweet": "25 to 50 % extra, falling over 50 to 300 ms",
+   "range": "10 to 70 %, 6 ms to 1.5 s",
+   "below": "no twang",
+   "above": "whistle",
+   "moves": "6 to 10 ms gives a tick, 1 s and more a fading cry",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "Every hit has another consonant but a tuner shows the same note.",
+  "Loud notes ring longer than soft ones.",
+  "The line works with one note and no effects."
+ ],
+ "faults": [
+  {
+   "hear": "Out of key",
+   "cause": "comb delay is rounded or the dial is not in real hertz",
+   "fix": "tune by ear against a tuner on the played note"
+  },
+  {
+   "hear": "No ring at all",
+   "cause": "amp envelope closes with the exciter",
+   "fix": "lengthen the release of the voice, shorten only the oscillator level"
+  },
+  {
+   "hear": "Single hits explode",
+   "cause": "random formant meets a comb peak",
+   "fix": "limiter ratio, 5 to 8 dB of work, or a narrower random range"
+  },
+  {
+   "hear": "Dull highs from the start",
+   "cause": "loop filter is too low",
+   "fix": "open the low-pass in the loop to 5 to 9 kHz"
+  },
+  {
+   "hear": "Metallic mist",
+   "cause": "long ring on fast notes",
+   "fix": "feedback to 93 to 95 % or fewer notes"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sparse",
+   "change": "Three hits in a longer bar, more delay feedback."
+  },
+  {
+   "name": "Metallic or robotic",
+   "change": "One octave up is metallic, one down is robotic."
+  },
+  {
+   "name": "Extra comb in front",
+   "change": "Let a comb with random pitch feed the tuned one. More strange onsets, same key."
+  },
+  {
+   "name": "Filter instead of comb",
+   "change": "Drive a band-pass with a short pluck and give the resonance its own falling envelope. Softer, less metal, easier to play fast."
+  },
+  {
+   "name": "Grains as the exciter",
+   "change": "Let a granular player strike the comb. Half pad, half percussion."
+  }
+ ],
+ "notes": [
+  "It behaves like a synth followed by a resonator effect. The difference is that here every voice has its own ring.",
+  "Put the random sources on sample and hold with no running rate, triggered by the note. A running random source would bend the ring.",
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+ ],
+ "related": [
+  "comb-filters",
+  "string-models",
+  "plucked-strings",
+  "acid-lead",
+  "rubber-squelch",
+  "resonators-as-effects"
+ ],
+ "terms": [
+  "comb",
+  "pluck",
+  "resonator",
+  "tuned",
+  "karplus",
+  "ringing",
+  "velocity"
+ ]
+}

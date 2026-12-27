@@ -1,0 +1,15 @@
+:root{color-scheme:light dark;--bg:#fbfbf9;--fg:#1b1d1f;--dim:#5b6167;--line:#dcdeda;--soft:#f0f1ec;--link:#0b5c8a;--sweet:#e3f1e4}
+@media (prefers-color-scheme:dark){:root{--bg:#141618;--fg:#e6e7e4;--dim:#a0a6aa;--line:#33383b;--soft:#1d2022;--link:#7cc4ee;--sweet:#1d3323}}
+*{box-sizing:border-box}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
+a{color:var(--link)}header,main,footer{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:baseline;padding-top:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.home{font-weight:700;color:var(--fg);text-decoration:none}nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}nav a{color:var(--dim)}
+h1{font-size:30px;line-height:1.2;margin:28px 0 8px}h2{font-size:19px;margin:32px 0 8px}p,li,dd{max-width:72ch}
+.crumb{margin:20px 0 -18px;font-size:14px}.lead{font-size:18px;color:var(--dim)}li{margin:5px 0}
+.wide{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.4}th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}thead th{color:var(--dim);font-weight:600;white-space:nowrap}tbody th{font-weight:600;min-width:120px}td{min-width:110px}.sweet{background:var(--sweet);font-weight:600}
+.b{display:inline-block;font-size:12.5px;padding:1px 7px;border:1px solid var(--line);border-radius:4px;background:var(--soft);white-space:nowrap}.b.several,.b.ours{border-color:currentColor}.b.estimate{border-style:dashed;color:var(--dim)}
+dt{font-weight:600;margin-top:10px}dd{margin:0}.rel a{margin-right:14px}
+label{display:block;font-size:14px;color:var(--dim);margin-bottom:4px}input{width:100%;max-width:560px;font:inherit;padding:9px 12px;border:1px solid var(--dim);border-radius:6px;background:var(--bg);color:var(--fg)}
+.key{font-size:14px;color:var(--dim)}.list{list-style:none;padding:0}.list span{color:var(--dim)}.raw,footer{font-size:14px;color:var(--dim)}footer{margin-top:48px;padding-top:14px;padding-bottom:32px;border-top:1px solid var(--line)}
+@media print{header nav,input,label{display:none}}

@@ -1,0 +1,150 @@
+{
+ "slug": "dub-chords",
+ "title": "Dub chords",
+ "section": "space",
+ "summary": "One short chord, usually minor, whose life is in its echoes and filter. The note is over at once, the space goes on.",
+ "choose": "Take them for dub techno, psydub and slow breaks, and as an answer to a bass line. For dense full-on grids use a gated chord or a rave stab, since long tails close the gaps there.",
+ "why": "The chord leaves silence behind it, and delay and reverb fill that silence with darker and darker copies. Since each repeat loses lows and highs, the repeats step back in depth instead of getting in the way.",
+ "steps": [
+  "Take 2 saws or a pulse per note, a minor or minor seventh chord in a middle octave.",
+  "Amp: attack 1 to 5 ms, decay 150 to 350 ms, sustain 0 to 15 %, release 60 to 200 ms.",
+  "Band-pass or low-pass at 500 to 1500 Hz with 20 to 45 % resonance, opened by an envelope of 100 to 400 ms.",
+  "Place it off the beat, one or two hits per bar.",
+  "Send it to a dotted 1/8 or 3/16 delay, feedback 50 to 75 %, with a low cut and a high cut inside the loop.",
+  "Send delay and chord to a reverb of 2 to 5 s.",
+  "Play cutoff, delay feedback and send by hand over 8 to 16 bars, record it, keep the best passes."
+ ],
+ "settings": [
+  {
+   "name": "Decay",
+   "sweet": "150 to 350 ms",
+   "range": "60 ms to 1 s",
+   "below": "a click with an echo",
+   "above": "fills the gap itself",
+   "basis": "estimate",
+   "moves": "shorter at higher tempo"
+  },
+  {
+   "name": "Cutoff",
+   "sweet": "500 to 1500 Hz",
+   "range": "250 Hz to 4 kHz",
+   "below": "a thump",
+   "above": "a rave stab",
+   "basis": "estimate",
+   "moves": "by hand"
+  },
+  {
+   "name": "Resonance",
+   "sweet": "20 to 45 %",
+   "range": "0 to 70 %",
+   "below": "plain",
+   "above": "whistles in each repeat",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Delay time",
+   "sweet": "dotted 1/8",
+   "range": "1/16 to 1/2, or free ms",
+   "below": "a flam",
+   "above": "loses the groove",
+   "basis": "several",
+   "moves": "free time a little off the grid sounds older"
+  },
+  {
+   "name": "Delay feedback",
+   "sweet": "50 to 75 %",
+   "range": "30 to 95 %",
+   "below": "one answer only",
+   "above": "builds up over the bar",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Low cut in the delay loop",
+   "sweet": "70 to 560 Hz",
+   "range": "20 Hz to 1 kHz",
+   "below": "repeats pile up in the low end",
+   "above": "telephone after two repeats",
+   "basis": "ours",
+   "moves": "higher for busy bass lines"
+  },
+  {
+   "name": "Unevenness of the chord notes",
+   "sweet": "35 to 60 %",
+   "range": "0 to 70 %",
+   "below": "a sample",
+   "above": "one note only",
+   "basis": "ours",
+   "moves": ""
+  },
+  {
+   "name": "Reverb rise for a blooming stab",
+   "sweet": "dry to 75 % mix over 1 bar",
+   "range": "50 to 100 %",
+   "below": "no bloom",
+   "above": "the dry hit is gone too early",
+   "basis": "once",
+   "moves": ""
+  }
+ ],
+ "right": [
+  "The dry chord alone is short and nearly dull.",
+  "Between two hits you hear at least three repeats, each darker or thinner.",
+  "The bass line stays readable."
+ ],
+ "faults": [
+  {
+   "hear": "mud after four bars",
+   "cause": "lows inside the delay loop",
+   "fix": "raise the loop's low cut to 250 to 400 Hz"
+  },
+  {
+   "hear": "wrong harmony",
+   "cause": "echoes of the last chord under the next one",
+   "fix": "one chord per section, or lower feedback before the change"
+  },
+  {
+   "hear": "sounds like house",
+   "cause": "chord too bright and on every offbeat",
+   "fix": "close the filter, halve the number of hits"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Blooming stab",
+   "change": "Draw a pluck on the source level only, and a second one-bar curve that raises the reverb mix from dry to about 75 % while the note dies. Reverb time around 80 % of its travel, lows cut before it. Print one version that stops dead for the moment before a break and one that rings out."
+  },
+  {
+   "name": "Chord from noise",
+   "change": "White noise through a band-pass, chopped by a falling-saw LFO, into resonators tuned to a minor seventh chord. No pitched oscillator at all. Change the LFO rate for the groove, let random move it later. A delay behind it gives the dub techno chord, a shimmer reverb the ambient one."
+  },
+  {
+   "name": "Tail that moves",
+   "change": "A tight high-passed chord into a very long convolution hall, once. Sweep the high-pass after the hit so that only the tail changes colour."
+  },
+  {
+   "name": "Organ dub",
+   "change": "Two pulses an octave apart with slow motion, voices uneven at about 35 to 50 %."
+  }
+ ],
+ "notes": [
+  "Volume shape belongs on the source and not on the output when a reverb sits in the patch. Otherwise the shape cuts the tail.",
+  "Strummed versions and a drier chord as a first call make the big one larger."
+ ],
+ "related": [
+  "delay-throws",
+  "reverb-choices",
+  "resonators-as-effects",
+  "dark-chord-stab",
+  "psydub-structure",
+  "staggered-voice-pad"
+ ],
+ "terms": [
+  "dub techno",
+  "skank",
+  "echo chord",
+  "minor seventh",
+  "stab with delay"
+ ]
+}

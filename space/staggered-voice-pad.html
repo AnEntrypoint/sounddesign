@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staggered voice pad | sounddesign</title>
+<meta name="description" content="A chord whose notes don&#x27;t behave alike: they start, slide, open or bend at different moments. It turns a block chord into several players.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../index.html">sounddesign</a><nav><a href="../index.html#synthesis">Synthesis</a><a href="../index.html#bass">Bass</a><a href="../index.html#leads">Leads and stabs</a><a href="../index.html#space">Pads and atmospheres</a></nav></header>
+<main>
+<p class="crumb"><a href="../index.html#space">Pads and atmospheres</a></p>
+<h1>Staggered voice pad</h1>
+<p class="lead">A chord whose notes don&#x27;t behave alike: they start, slide, open or bend at different moments. It turns a block chord into several players.</p>
+<h2 id="choose">When to choose it</h2><p>Take it when a pad chord sounds like one key press. It suits psydub, ambient and slow techno. Not for tight offbeat stabs, where all notes must hit together.</p>
+<h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table><thead><tr><th>Setting</th><th>Sweet spot</th><th>Furthest usable</th><th>Too low</th><th>Too high</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>
+<tr><th scope="row">Gap between notes</th><td class="sweet">20 to 60 ms</td><td>5 to 200 ms</td><td>still one block</td><td>an arpeggio</td><td>shorter at fast tempo</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Unevenness of voices</th><td class="sweet">30 to 60 % of its travel</td><td>15 to 80 %</td><td>plain chord</td><td>notes go missing</td><td>about 20 % for rhythm chords, 50 % for pads</td><td><span class="b ours" title="measured or judged in our own work">ours</span></td></tr>
+<tr><th scope="row">Level spread</th><td class="sweet">2 to 5 dB</td><td>1 to 10 dB</td><td>equal voices</td><td>the chord changes its name</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Glide, differing per voice</th><td class="sweet">150 to 500 ms</td><td>50 ms to 2 s</td><td>sounds like a normal chord change</td><td>sour between the chords</td><td>longer for small steps</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">LFO start</th><td class="sweet">new phase per note</td><td>free or per note</td><td>all notes sweep together</td><td>a random one can start loud</td><td></td><td><span class="b several" title="taught in several lessons">several</span></td></tr>
+<tr><th scope="row">Bend of the last note</th><td class="sweet">-12 semitones or +1 semitone</td><td>-12 to +2 semitones</td><td>not noticed</td><td>the chord falls apart</td><td></td><td><span class="b once" title="taught once">once</span></td></tr>
+<tr><th scope="row">Release while bending</th><td class="sweet">4 s to the maximum</td><td>1 to 15 s</td><td>the bend has nothing to move</td><td>next chord blurs</td><td></td><td><span class="b once" title="taught once">once</span></td></tr>
+</tbody></table></div>
+<h2 id="steps">Build it</h2><ol><li>Build one soft saw or wavetable voice with its own envelope and filter per note.</li><li>Restart the tone LFO for every note, so each note has its own place in the cycle.</li><li>Strum the chord: 20 to 60 ms between the notes, lowest first.</li><li>Give notes slightly different levels, 2 to 5 dB, and different filter depths.</li><li>For a chord that slides, use four one-voice synths, one chord note each, overlapping notes, and glide times of for example 180, 260, 350 and 480 ms.</li><li>Add chorus and a long reverb. Keep the lowest note dry and in the middle.</li></ol><h2 id="why">Why it works</h2><p>The ear fuses notes that start and move together into one object. Differences of 20 ms and more in onset, or separate filter phases, let each note be heard as a voice, so the same chord sounds larger and wider.</p><h2 id="right">How to tell it is right</h2><ul><li>You can follow a single note inside the chord.</li><li>The change to the next chord sounds like several hands.</li><li>In mono the chord is still complete.</li></ul>
+<h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>late against the beat</td><td>strum starts on the beat and ends after it</td><td>start the strum early, so its last note lands on the beat</td></tr><tr><td>seasick between chords</td><td>all voices glide by far with the same time</td><td>shorter glides for the outer voices, keep one common note still</td></tr><tr><td>no difference heard</td><td>voices share one filter</td><td>filter per voice, or one synth per note</td></tr></tbody></table></div>
+<h2 id="variants">Variants</h2><dl><dt>Sinking tail</dt><dd>Hold a chord, let go, and bend only the last played note down an octave while everything rings out. The rest of the chord stays put. Works with a +1 and -12 bend range.</dd><dt>Texture, middle and top</dt><dd>Oscillator one well down in pitch as a throat-like texture, a detuned unison one higher for tension, a high sine for shine. The mix between them goes from a musical pad to dark cinema.</dd><dt>Old machine voices</dt><dd>Fixed small offsets per voice for pan, drift, fine tune, envelope time and cutoff, and an LFO whose rate is moved by another LFO.</dd></dl>
+<h2 id="notes">Further notes</h2><ul><li>Sliding chords need a scale plan: keep to chords of one mode and test the order on a plain piano first.</li></ul>
+<h2 id="related">Related</h2><p class="rel"><a href="../space/evolving-pad.html">Evolving pad</a> <a href="../space/dub-chords.html">Dub chords</a> <a href="../synthesis/glide-and-legato.html">Glide and legato</a> <a href="../synthesis/random-per-note.html">Random values per note</a></p>
+<p class="raw"><a href="../data/staggered-voice-pad.json">This page as JSON</a></p>
+</main>
+<footer>A working reference for building sounds. Values are what we expect to hold; each one is marked with what it rests on.</footer>
+</body>
+</html>

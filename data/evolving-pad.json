@@ -1,0 +1,194 @@
+{
+ "slug": "evolving-pad",
+ "title": "Evolving pad",
+ "section": "space",
+ "summary": "A sustained chord sound whose tone keeps changing for as long as it is held. It fills breaks and intros and sits behind leads without asking for attention.",
+ "choose": "Take it when a chord must last 4 bars or more and stay interesting. For a texture without clear chords use a granular cloud. For a chord that answers the kick use a dub chord or a stab. For a pad drawn from a real instrument's overtones use the filter table pad.",
+ "why": "The ear stops noticing a steady spectrum within a few seconds. Several slow movements with different periods never line up again, so the tone keeps giving small news while pitch and level stay calm. Long attacks remove the transient, so the ear hears a space instead of a struck note.",
+ "steps": [
+  "Pick a rich but soft source: 5 to 9 unison pulse or saw voices, or a wavetable whose frames blend smoothly. Leave out tables that jump between frames, they click.",
+  "If the source is a pulse, give every unison voice its own pulse width, spread from the narrow to the wide side of 50 %, and move the whole spread slowly.",
+  "Add two quiet sines on the 2nd and 3rd harmonic. Give the 3rd two voices, 4 to 8 cents apart, so it beats across left and right.",
+  "Set amp attack and release to 2.5 to 4 s.",
+  "Add a 12 dB low-pass with half key tracking and open it with an envelope of its own, as slow as the amp or slower.",
+  "Assign three slow movements: table position or pulse width at 0.05 Hz, sine levels at 0.03 Hz, cutoff at 0.08 Hz. Use chaos or smooth random where the synth has it, a sine where not.",
+  "Fade the movement in over 1 to 3 s, so the note starts calm.",
+  "Voice the chord over 2 to 3 octaves: root, root an octave up, then third and second or fifth close together above.",
+  "Send to delay and a large reverb, with lows cut at 150 to 250 Hz in front of the reverb."
+ ],
+ "settings": [
+  {
+   "name": "Amp attack",
+   "sweet": "2.5 to 4 s",
+   "range": "0.3 to 10 s",
+   "below": "it turns into a slow stab",
+   "above": "the chord changes before it has spoken",
+   "basis": "several",
+   "moves": "shorter at quick chord changes: at most a third of the chord's length"
+  },
+  {
+   "name": "Amp release",
+   "sweet": "2.5 to 4 s",
+   "range": "1 to 12 s",
+   "below": "gaps between chords",
+   "above": "two chords blur into one",
+   "basis": "several",
+   "moves": "shorter when the harmony moves by a semitone"
+  },
+  {
+   "name": "Movement rate",
+   "sweet": "0.03 to 0.15 Hz",
+   "range": "0.01 to 0.5 Hz",
+   "below": "seems still",
+   "above": "reads as vibrato or wobble",
+   "basis": "estimate",
+   "moves": "slower with more movements at once"
+  },
+  {
+   "name": "Table or tone movement depth",
+   "sweet": "15 to 40 % of the travel",
+   "range": "5 to 80 %",
+   "below": "a flat organ",
+   "above": "the chord loses its identity",
+   "basis": "estimate",
+   "moves": "less with bright tables"
+  },
+  {
+   "name": "Unison detune",
+   "sweet": "8 to 18 cents total",
+   "range": "3 to 35 cents",
+   "below": "thin and static",
+   "above": "sour, chord quality is lost",
+   "basis": "estimate",
+   "moves": "less in the low octave"
+  },
+  {
+   "name": "Fade-in of the movement",
+   "sweet": "0.5 to 2 s; 5 to 7 s for a slow build",
+   "range": "0 to 8 s",
+   "below": "the note trembles from the first instant",
+   "above": "short notes never move",
+   "basis": "ours",
+   "moves": ""
+  },
+  {
+   "name": "Filter opening time",
+   "sweet": "0.8 to 2.2 s",
+   "range": "0.2 to 10 s",
+   "below": "a plucked start",
+   "above": "the pad stays dull through the chord",
+   "basis": "ours",
+   "moves": "longer with longer chords"
+  },
+  {
+   "name": "Overtone sine level",
+   "sweet": "18 to 26 dB under the main source",
+   "range": "12 to 32 dB under",
+   "below": "not heard",
+   "above": "an organ stop on top of the pad",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Low cut",
+   "sweet": "120 to 250 Hz",
+   "range": "60 to 400 Hz",
+   "below": "fights bass and kick",
+   "above": "no body in an open break",
+   "basis": "estimate",
+   "moves": "lower when no bass plays"
+  },
+  {
+   "name": "Reverb mix",
+   "sweet": "30 to 50 %",
+   "range": "15 to 80 %",
+   "below": "the pad stands beside the track",
+   "above": "harmony turns to fog",
+   "basis": "estimate",
+   "moves": ""
+  }
+ ],
+ "right": [
+  "After 20 s of one held chord you can't name a point where it repeats.",
+  "A chord change is clear within a second.",
+  "Below 120 Hz the sides are at least 20 dB under the middle.",
+  "Turn it down 10 dB: the track feels empty without it, though nobody would name it."
+ ],
+ "faults": [
+  {
+   "hear": "clicks while it moves",
+   "cause": "table frames with different shapes and no blending between them",
+   "fix": "spectral or cross-faded frame blending, or a smoother table"
+  },
+  {
+   "hear": "fatiguing after a minute",
+   "cause": "movement too fast or too deep, usually on cutoff with resonance",
+   "fix": "halve the depth first, then the rate; keep resonance under 20 %"
+  },
+  {
+   "hear": "muddy with the bass",
+   "cause": "no low cut on pad and reverb",
+   "fix": "cut the pad at 150 to 250 Hz, cut the reverb input as well"
+  },
+  {
+   "hear": "too dark in the low range, too sharp in the high range",
+   "cause": "cutoff doesn't follow the note or follows it fully",
+   "fix": "40 to 60 % key tracking"
+  },
+  {
+   "hear": "clear loop feeling",
+   "cause": "two movements with equal or doubled rates",
+   "fix": "rates in odd relations such as 0.05, 0.07 and 0.11 Hz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Overtone sweep pad",
+   "change": "Use a bank of sine partials and let a single slow rise, 8 to 20 s long, move the set of partials that sounds. Add stepped random on the same control and fade its depth in with the same rise: calm start, sparkle later."
+  },
+  {
+   "name": "Pad that revoices itself",
+   "change": "One key plays a whole chord. Pressure moves minor to minor seventh to minor ninth and stops there. A slow free envelope changes the inversion, over part of the range only."
+  },
+  {
+   "name": "Palette pad",
+   "change": "Pick three or more single timbres that belong together, put them on a line and move slowly along it. Remove the one timbre that spoils the blend rather than equalising it. Shimmer and reverb do the rest."
+  },
+  {
+   "name": "Swelling brass pad",
+   "change": "9 saw voices with slightly reduced detune. One envelope with 500 to 1000 ms attack and 30 % sustain opens a low-pass, the pre-filters of two distortions and the resonance of a peak filter together. Cut lows at 350 to 400 Hz, then drown it. Low notes read as a reese, middle ones as brass. Release 1.5 to 2 s."
+  },
+  {
+   "name": "Lead turned into a pad",
+   "change": "Play the lead patch an octave up, add attack and release, open the cutoff and draw slow upward pitch bends over whole bars. Short bends sound hurried."
+  },
+  {
+   "name": "Pad turned into a pluck",
+   "change": "Put a short decay, 150 to 400 ms, on the cutoff and nothing else: same source, other role."
+  }
+ ],
+ "notes": [
+  "Per-note offsets make a digital pad sound old: small fixed differences per voice in pan, fine tune, level, phase, envelope time and cutoff.",
+  "A synth whose shortest attack can still be heard is wrong for plucks but no worse for pads, since pads live at the slow end.",
+  "A sampled flute layer needs no filter at all under a pad, only its own row of reverb.",
+  "Placing the chord wide, with the tight interval at the top, makes it bigger than more unison does."
+ ],
+ "related": [
+  "filter-table-pad",
+  "staggered-voice-pad",
+  "granular-cloud-pad",
+  "choir-and-vocal-pad",
+  "drone",
+  "reverb-choices",
+  "lfo-shapes",
+  "wavetables"
+ ],
+ "terms": [
+  "pad",
+  "strings",
+  "chord bed",
+  "moving pad",
+  "swell",
+  "ambient"
+ ]
+}

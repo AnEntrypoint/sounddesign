@@ -1,0 +1,168 @@
+{
+ "slug": "bells-and-mallets",
+ "title": "Bells and mallets",
+ "section": "space",
+ "summary": "Struck tones whose upper partials don't fit the harmonic series: bells, chimes, marimba, vibraphone, wood and metal bars.",
+ "choose": "Take them for sparse melodies, sparkle on the first beat of a section, and plucks that must stay sweet. For strings with a full harmonic series use plucked strings. For long glassy clouds use glass textures.",
+ "why": "A bar or a bell vibrates at frequencies that are not whole multiples. The low tone gives the note, the odd high ones give the material. Since the high ones die first and grow with strength, a soft strike is almost a sine and a hard one is bright.",
+ "steps": [
+  "Start with a clean sine as the fundamental, amp attack 0, decay to a low level, release 1 to 3 s.",
+  "Add an FM pair: sine carrier with a sine modulator at an odd ratio, for example 1 to 3.5 or 1 to 7.1. Look at a spectrum: one low tone, a wide gap, then a loose group of partials, none under the fundamental.",
+  "Give the FM amount its own envelope: sustain 0, decay 30 to 150 ms for wood, 200 to 800 ms for metal, with a strongly curved fall.",
+  "Scale that envelope by velocity with a curved response, so soft notes stay nearly pure.",
+  "Set the level of each upper partial group to its own short decay.",
+  "For wood lower the upper group, add 2 to 5 ms attack and a low-pass of 2 to 4 kHz.",
+  "Finish with light chorus and reverb."
+ ],
+ "settings": [
+  {
+   "name": "Modulator ratio, bell",
+   "sweet": "3.5 to 7.1, not a whole number",
+   "range": "1.4 to 14",
+   "below": "electric piano",
+   "above": "a hiss at the start",
+   "basis": "estimate",
+   "moves": "lower ratios for high notes"
+  },
+  {
+   "name": "FM envelope decay",
+   "sweet": "30 to 150 ms wood, 200 to 800 ms metal",
+   "range": "10 ms to 3 s",
+   "below": "a click",
+   "above": "organ with a bell stop",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "FM amount at the hit",
+   "sweet": "index 1.5 to 4",
+   "range": "0.3 to 8",
+   "below": "a sine pluck",
+   "above": "gong or noise",
+   "basis": "estimate",
+   "moves": "less for high notes"
+  },
+  {
+   "name": "Upper partials against the fundamental",
+   "sweet": "-15 to -6 dB at full strength",
+   "range": "-30 to 0 dB",
+   "below": "no material",
+   "above": "the note is lost, a chord appears",
+   "basis": "estimate",
+   "moves": "with velocity"
+  },
+  {
+   "name": "Fundamental sustain",
+   "sweet": "5 to 20 %",
+   "range": "0 to 40 %",
+   "below": "short and dry",
+   "above": "an organ",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Release",
+   "sweet": "1 to 3 s",
+   "range": "0.2 to 10 s",
+   "below": "a damped bar",
+   "above": "melody blurs",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Pitch blip on the attack",
+   "sweet": "1 to 3 semitones over 5 to 15 ms",
+   "range": "0 to 5 semitones",
+   "below": "less strike",
+   "above": "a cartoon spring",
+   "basis": "estimate",
+   "moves": "depth fully by velocity"
+  },
+  {
+   "name": "Register",
+   "sweet": "C4 to C6",
+   "range": "C2 to C7",
+   "below": "donk bass",
+   "above": "only a tick",
+   "basis": "estimate",
+   "moves": ""
+  }
+ ],
+ "right": [
+  "Soft and hard playing differ in colour more than in level.",
+  "A melody is recognised at once.",
+  "No partial below the played note on a spectrum."
+ ],
+ "faults": [
+  {
+   "hear": "sounds like a chord",
+   "cause": "upper partials too low and too near to scale notes",
+   "fix": "move them up and away from fifths and thirds"
+  },
+  {
+   "hear": "clangs out of tune with the track",
+   "cause": "strong inharmonic partial close to the note",
+   "fix": "lower it by 6 dB or change the ratio by a few per cent"
+  },
+  {
+   "hear": "harsh in high notes",
+   "cause": "index doesn't fall with pitch",
+   "fix": "key scale the FM amount down, 3 to 6 dB an octave"
+  },
+  {
+   "hear": "only a sine with a click",
+   "cause": "FM decay too short",
+   "fix": "double it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bell from noise and resonators",
+   "change": "A noise burst of 2 to 10 ms into 4 to 6 parallel band-passes tuned to 1, 2, 3 and 4 times the note, Q 50 to 300, all tracking the key. Add a second bank around 7 times the note and higher, each filter detuned by another small amount. Upper bank down: woody mallet. Up: stringy. If that bank doesn't follow the key it gives a fixed woody texture."
+  },
+  {
+   "name": "Noisy shape in the attack",
+   "change": "In an additive table let frame B be a sine with random points on its curve. An envelope of a few ms moves from B to a pure sine. The strike noise is then in tune with the note. The same envelope on a wave folder gives a thonk."
+  },
+  {
+   "name": "Soft pluck",
+   "change": "Sine with FM only in the first 20 to 60 ms, sustain 0. A little constant FM from velocity keeps hard notes alive. Played low it becomes a donk bass."
+  },
+  {
+   "name": "Self-playing arp",
+   "change": "Add a 4-step pitch table through a scale quantiser and a second table for FM depth with another length, both advanced by each note."
+  },
+  {
+   "name": "Beam struck by grains",
+   "change": "An inharmonic bar model receives its strikes from an envelope follower on a granular texture. More pressure lets more grains strike. A plain high sine pluck makes the attack clean; shimmer and a pitch-shift delay make it magic."
+  },
+  {
+   "name": "Opening gong",
+   "change": "Several gongs layered into one hit, very long reverb, small tuned cymbals or crotales with less reverb. Use it where a crash would stand."
+  }
+ ],
+ "notes": [
+  "Velocity belongs mostly on the level of the upper group and on exciter brightness, only a little on decay. The fundamental stays strong when played softly.",
+  "Doubling a resonator in series makes it ring longer. It is worth it only for the low partials.",
+  "Bouncing a tuned metal recording an octave lower changes a tongue drum into a hand pan."
+ ],
+ "related": [
+  "fm-ratios-and-operators",
+  "modal-resonators",
+  "glass-textures",
+  "plucked-strings",
+  "synth-percussion",
+  "velocity-and-ghost-notes"
+ ],
+ "terms": [
+  "chime",
+  "marimba",
+  "vibraphone",
+  "gong",
+  "glockenspiel",
+  "kalimba",
+  "tine",
+  "tongue drum",
+  "hand pan"
+ ]
+}

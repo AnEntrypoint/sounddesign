@@ -1,0 +1,174 @@
+{
+ "slug": "glide-lead",
+ "title": "Glide lead",
+ "section": "leads",
+ "summary": "A mono line that slides between long notes. It is made wide by two detuned stacks and long by a delay that is louder than usual.",
+ "choose": "Choose it for wide atmospheric themes, answers behind the main line, and breaks. It is a background voice when the delay is high. For fast riffs take the FM lead. When the slides must land on scale notes only, take the quantised slide lead.",
+ "why": "A slide joins two notes into one gesture, as a voice does. Legato keeps the envelope from starting again, so only the pitch moves. Detuned stacks beat slowly, and a distortion after them makes the beating audible as growl. A short pitch curve at new phrases gives the start a consonant.",
+ "steps": [
+  "Use two saw oscillators with 7 to 8 voices each. Spread one wide and one narrow. Set the narrow one slightly louder as the main one.",
+  "Offset the wide one by 3 to 8 cents so the pair beats.",
+  "Drive them into a distortion with moderate gain. Put a high-pass after it with moderate resonance. Its cutoff is the main control.",
+  "Set one voice, legato on, glide 80 to 200 ms. Tie the notes that shall slide.",
+  "Add a one-shot pitch curve that rises into the note: start 2 to 7 semitones low and arrive within 30 to 80 ms. Round its first milliseconds.",
+  "Write long notes on a few scale steps, for example 5, 6, 3, 2, with rests between the phrases.",
+  "Cut a little between 2 and 3 kHz.",
+  "Add a ping-pong delay with high feedback and more than 50 % mix, so the tails fill the rests.",
+  "Draw a slow downward or upward sweep of the high-pass over each phrase."
+ ],
+ "settings": [
+  {
+   "name": "Glide time",
+   "sweet": "80 to 200 ms",
+   "range": "20 to 600 ms",
+   "below": "not heard as a slide",
+   "above": "never arrives",
+   "moves": "short notes and fast tempo need less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Voices per oscillator",
+   "sweet": "7 to 8",
+   "range": "1 to 16",
+   "below": "narrow and plain",
+   "above": "blurred slides",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Offset between the two stacks",
+   "sweet": "3 to 8 cents",
+   "range": "0 to 20 cents",
+   "below": "static",
+   "above": "sour",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Onset pitch curve",
+   "sweet": "30 to 80 ms",
+   "range": "10 to 200 ms",
+   "below": "click",
+   "above": "reads as a laser",
+   "moves": "depth: deeper needs shorter",
+   "basis": "once"
+  },
+  {
+   "name": "Depth of the onset curve",
+   "sweet": "2 to 7 semitones from below",
+   "range": "1 to 12",
+   "below": "no accent",
+   "above": "laser or yelp",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Presence dip",
+   "sweet": "2 to 3 kHz, 2 to 4 dB",
+   "range": "1.5 to 4 kHz, 0 to 6 dB",
+   "below": "shouts",
+   "above": "veiled",
+   "moves": "the band is taught, the amount is our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "Delay mix",
+   "sweet": "50 to 65 %",
+   "range": "15 to 75 %",
+   "below": "line is bare",
+   "above": "notes are hidden",
+   "moves": "lower it for a front lead",
+   "basis": "once"
+  },
+  {
+   "name": "Slow scoop into the note",
+   "sweet": "420 ms with movement fading in over 0.9 s",
+   "range": "150 to 700 ms",
+   "below": "an onset, not a scoop",
+   "above": "a siren",
+   "moves": "solo lines at slow tempo",
+   "basis": "ours"
+  },
+  {
+   "name": "Depth of slow drift",
+   "sweet": "1 to 9 semitones of cutoff at 0.3 to 2 Hz",
+   "range": "0 to 34 semitones",
+   "below": "frozen",
+   "above": "loses its tone",
+   "moves": "drift the filter, not the pitch",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "Tied notes move without a new attack, separate notes start with a small bite.",
+  "With the delay muted there are real rests.",
+  "The pitch is stable at the end of every slide before the next one starts."
+ ],
+ "faults": [
+  {
+   "hear": "Laser at each note",
+   "cause": "onset curve is too deep or too long",
+   "fix": "5 semitones or less, 50 ms or less"
+  },
+  {
+   "hear": "Every note attacks",
+   "cause": "legato is off or notes do not overlap",
+   "fix": "turn legato on, overlap by a few ms"
+  },
+  {
+   "hear": "Seasick",
+   "cause": "too much detune plus slide",
+   "fix": "halve the detune of the main stack"
+  },
+  {
+   "hear": "Muddy tails",
+   "cause": "delay repeats the lows",
+   "fix": "high-pass the delay at 300 to 500 Hz"
+  },
+  {
+   "hear": "Harder than wanted",
+   "cause": "curve restarts on every note",
+   "fix": "legato on. Leave it off on purpose for a hard dance lead"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Gliding wobble",
+   "change": "One octave up, 8 voices, mono, glide on. One slow oscillator moves the cutoff, a second one changes the speed of the first. Let the start point be random at each note. Add small fixed offsets per voice in pan, tuning, volume, phase, envelope times, cutoff and resonance. The wobble never repeats and sounds like old hardware."
+  },
+  {
+   "name": "Gliding chord",
+   "change": "Give each chord note its own mono saw with overlapping notes. Use a slightly different glide time for each voice, for example 90, 130, 170 and 220 ms. The chord melts into the next one. A little reverb is enough."
+  },
+  {
+   "name": "Plain sine theme",
+   "change": "Use a bare sine with the lows cut and little reverb. The character is only in the phrasing, for example six triplet notes at the end against a straight grid. Keep it dry and put the wild effects on a copy."
+  },
+  {
+   "name": "Bent riff",
+   "change": "Short notes that overlap the next one, a filter near self-ringing, long reverb, and a riff of three beats over four."
+  }
+ ],
+ "notes": [
+  "As an extra layer it works best with more delay than feels right alone.",
+  "A curve that ramps up into the note was preferred to one that falls into it.",
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+ ],
+ "related": [
+  "quantised-slide-lead",
+  "glide-and-legato",
+  "pitch-envelopes",
+  "unison-supersaw-lead",
+  "delay-throws",
+  "distorted-resonant-lead"
+ ],
+ "terms": [
+  "portamento",
+  "slide",
+  "legato",
+  "mono",
+  "atmospheric lead",
+  "bend",
+  "melodic"
+ ]
+}

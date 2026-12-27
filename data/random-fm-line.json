@@ -1,0 +1,180 @@
+{
+ "slug": "random-fm-line",
+ "title": "Random FM line",
+ "section": "leads",
+ "summary": "One repeated root note where every step gets its own cutoff, FM depth, pan and length. The changes of tone are heard as a melody.",
+ "choose": "Choose it for moving lines without harmony, for fills, and as a mine for one-shots. It stays in key by itself because the pitch never moves. For a line people hum, take the FM lead with written notes. For long flowing motion take the forest FM sequence.",
+ "why": "With constant pitch the ear follows the strongest partial. A new filter position or FM depth moves that partial, so a phrase appears. Values stored per note repeat with the pattern, which makes them a riff. Values drawn afresh on every pass never settle, which makes them a texture. A mix of both reads as playing.",
+ "steps": [
+  "Use a sine carrier. Modulate its phase with a harmonic rich wave tuned 12 or 24 semitones down, its own output off. Phase modulation stays milder under random values than strong frequency modulation.",
+  "Add a 24 dB band-pass with medium resonance. Make up the lost level after it.",
+  "Set the amp decay to exactly one sixteenth. Lower the sustain and let velocity raise it with a steep curve, so some steps are plucks and some are held.",
+  "Write one root note on every sixteenth. Tune the synth to the key, not the notes.",
+  "Give each note three free values: cutoff, FM depth with a little bend of the modulator wave, and pan. Randomise them around a centre you choose.",
+  "Narrow the spread until most steps sit in one region. Then widen it on three or four chosen notes only.",
+  "Shorten the notes a little and add 5 to 20 ms release, so jumps between values do not click.",
+  "Keep the source dry and free of distortion. Put a limiter for the uneven peaks and then a ping-pong delay on the channel.",
+  "Record several minutes, cut the best bars and only then distort or filter them."
+ ],
+ "settings": [
+  {
+   "name": "Step length",
+   "sweet": "1/16",
+   "range": "1/32 to 1/8",
+   "below": "buzz, no phrase",
+   "above": "reads as single effects",
+   "moves": "tempo",
+   "basis": "several"
+  },
+  {
+   "name": "Modulator pitch",
+   "sweet": "12 to 24 semitones below the carrier",
+   "range": "36 below to 12 above",
+   "below": "wobbles too slowly, especially with a bent wave",
+   "above": "thin and glassy",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Cutoff spread",
+   "sweet": "1 to 2 octaves each way",
+   "range": "0.3 to 3.5 octaves",
+   "below": "one tone repeated",
+   "above": "steps drop into the sub or vanish on top",
+   "moves": "centre near 700 Hz to 1.5 kHz",
+   "basis": "estimate"
+  },
+  {
+   "name": "FM depth spread",
+   "sweet": "10 to 30 % of full depth",
+   "range": "5 to 60 %",
+   "below": "only the filter speaks",
+   "above": "random noise bursts",
+   "moves": "resonance: high resonance needs less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random share of a stored value",
+   "sweet": "100 % renews the step on every pass",
+   "range": "0 to 200 %",
+   "below": "fixed riff",
+   "above": "control over the line is lost",
+   "moves": "200 % was judged too much",
+   "basis": "once"
+  },
+  {
+   "name": "Chance that a note plays",
+   "sweet": "30 to 40 %",
+   "range": "15 to 80 %",
+   "below": "too empty to groove",
+   "above": "no difference from a full line",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Amp decay",
+   "sweet": "one step",
+   "range": "half a step to two steps",
+   "below": "clicks",
+   "above": "steps smear together",
+   "moves": "103 ms for 1/16 at 145 BPM",
+   "basis": "once"
+  },
+  {
+   "name": "Release",
+   "sweet": "5 to 20 ms",
+   "range": "2 to 60 ms",
+   "below": "click at each jump of value",
+   "above": "steps overlap",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pan spread",
+   "sweet": "40 to 70 % each side",
+   "range": "0 to 100 %",
+   "below": "all in the middle",
+   "above": "holes in the middle, tiring on headphones",
+   "moves": "keep the strongest steps near the centre",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Loop one bar: after four rounds you can predict the accents.",
+  "Solo and in the mix no step is more than about 4 dB louder than its neighbours.",
+  "Moving the centre of all cutoffs shifts the whole phrase up or down but the phrase is still the same.",
+  "Muted effects show clean ends without clicks."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like chance, not like music",
+   "cause": "spread is wide on all steps",
+   "fix": "narrow all, widen only a few, keep the first step of the bar fixed"
+  },
+  {
+   "hear": "Some hits jump out",
+   "cause": "resonance meets a strong partial",
+   "fix": "limiter with 3 to 6 dB of work, or edit that one value"
+  },
+  {
+   "hear": "Clicks",
+   "cause": "values change while the note still sounds",
+   "fix": "shorter notes, 5 to 20 ms release"
+  },
+  {
+   "hear": "Muddy low hits",
+   "cause": "random cutoff falls into the bass",
+   "fix": "raise the lower end of the range, cut below 150 Hz"
+  },
+  {
+   "hear": "Too wild and slurred",
+   "cause": "modulator is very low and its wave is bent as well",
+   "fix": "raise it by an octave, bring the bend back to neutral"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Held note with sample and hold",
+   "change": "One long root note. A sample and hold source at 1/16 goes to the cutoff, more random sources to other parameters. It is different at every pass. Record, then choose. Quicker to set up, but a single bad step cannot be repaired."
+  },
+  {
+   "name": "Two patches share one line",
+   "change": "Copy the pattern to a second FM patch and give both a 30 % chance per note. They pass the line to each other and leave rests."
+  },
+  {
+   "name": "Chopped stab with a sweep",
+   "change": "Cut one long FM note with a note repeater and draw one slow sweep of cutoff or pan across it. Speed the repeats up and vary the velocities."
+  },
+  {
+   "name": "Build-up from three steps",
+   "change": "Randomise a cell of three steps and loop it. Lower its centre a little at every repeat. Copy the passage and lower it again, then reverse it to climb back. Widen the spread over time."
+  },
+  {
+   "name": "Random velocity instead of random modulation",
+   "change": "Send velocity to one control that moves the tone. Roll velocities until the riff is good. It is as varied as true chance, but it repeats and can be edited."
+  }
+ ],
+ "notes": [
+  "Three moves shape a set of random values: spread sets how far apart they are, scale widens or narrows them, and the mean shifts them all while the shape stays.",
+  "Long legato notes with a drawn curve in the cutoff lane are a good contrast to sixteenths. Playing a copy at double length gives a slower relative.",
+  "Mix fixed and random notes in one pattern. All random soon becomes wallpaper.",
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+ ],
+ "related": [
+  "fm-lead",
+  "forest-fm-sequence",
+  "random-per-note",
+  "velocity-and-ghost-notes",
+  "variation-over-bars",
+  "one-sample-many-sounds"
+ ],
+ "terms": [
+  "generative",
+  "random",
+  "fm",
+  "per note",
+  "sample and hold",
+  "endless variations",
+  "psytrance"
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "slug": "acid-bass",
+ "title": "Acid bass",
+ "section": "bass",
+ "summary": "A mono saw or square through a resonant low-pass that is opened by a short envelope on every note, with slides and accents. The filter plays as much of the tune as the notes.",
+ "choose": "Use it as a mid-bass above a separate sub, or as the only bass in a sparse techno or acid track. In a full psytrance roll use it as an answer or a lead, since its resonance fights the kick. For lead use see acid-lead.",
+ "why": "A resonant filter lifts one narrow band. When the envelope sweeps this band through the harmonics of a saw, the ear hears each harmonic light up in turn, which reads as a vowel or a squelch. Distortion after the filter then follows the peak and makes the sweep louder and rougher.",
+ "steps": [
+  "One voice, saw, a little square one octave below for weight (about 20 %). Glide only between overlapping notes.",
+  "Low-pass, 18 or 24 dB per octave, resonance 50 to 70 %, just below the point where it whistles by itself.",
+  "Base cutoff 200 to 500 Hz. Envelope: attack 0, decay 150 to 250 ms, sustain 0, depth 2 to 3 octaves.",
+  "Accents: velocity adds envelope depth and a little resonance, and shortens the decay.",
+  "Write 16 steps on one root with one or two octaves, three to five rests and two to four slides.",
+  "Add a slow LFO or a hand on the cutoff over one to four bars.",
+  "Add chorus, then distortion of 6 to 12 dB, then a delay of a dotted eighth with moderate feedback. Delay suits acid better than reverb.",
+  "Cut its lows at 100 to 150 Hz and let a sine sub play the roots."
+ ],
+ "settings": [
+  {
+   "name": "Resonance",
+   "sweet": "50 to 70 %",
+   "range": "30 to 90 %",
+   "below": "a plain pluck",
+   "above": "one whistling tone, the note is lost",
+   "moves": "drive after the filter wants less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Base cutoff",
+   "sweet": "200 to 500 Hz",
+   "range": "80 Hz to 1.5 kHz",
+   "below": "closed, only a thud",
+   "above": "thin and shrill",
+   "moves": "the hand that rides it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Envelope depth",
+   "sweet": "24 to 36 semitones",
+   "range": "12 to 60 semitones",
+   "below": "no squelch",
+   "above": "splashes into noise",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay",
+   "sweet": "150 to 250 ms",
+   "range": "50 to 600 ms",
+   "below": "ticks",
+   "above": "no rhythm in the filter",
+   "moves": "shorter on accents",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slide time",
+   "sweet": "60 ms",
+   "range": "30 to 120 ms",
+   "below": "not heard as a slide",
+   "above": "out of tune at 16ths",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Range of a painted slide",
+   "sweet": "12 semitones",
+   "range": "2 to 12 semitones (estimate)",
+   "below": "no harm at this end",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Slow sweep of the cutoff",
+   "sweet": "1 to 4 bars per turn",
+   "range": "1/2 to 16 bars",
+   "below": "nervous",
+   "above": "seems static",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay",
+   "sweet": "1/8 dotted, 30 to 45 % feedback",
+   "range": "1/16 to 1/4 dotted",
+   "below": "flutters",
+   "above": "washes over the kick",
+   "moves": "cut below 300 Hz",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut above a sub",
+   "sweet": "120 Hz",
+   "range": "80 to 250 Hz",
+   "below": "two subs at once",
+   "above": "no body",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You could hum the filter's movement as a tune of its own.",
+  "Accented notes speak differently, they are not only louder.",
+  "With the sub muted it still grooves; with the acid muted the sub still grooves."
+ ],
+ "faults": [
+  {
+   "hear": "Level jumps when the cutoff moves",
+   "cause": "The resonance crosses the strong low harmonics",
+   "fix": "Distort or limit after the filter"
+  },
+  {
+   "hear": "Bass weight disappears as resonance goes up",
+   "cause": "The filter lowers the band under its peak",
+   "fix": "Separate sine sub"
+  },
+  {
+   "hear": "Slides on every note",
+   "cause": "Notes overlap by accident",
+   "fix": "Shorten all notes, then lengthen only the ones that should slide"
+  },
+  {
+   "hear": "Sounds like an exercise",
+   "cause": "Same strength on all steps",
+   "fix": "Two or three accents, move one rest"
+  },
+  {
+   "hear": "Harsh at 2 to 4 kHz",
+   "cause": "Resonance and drive both high",
+   "fix": "Lower the resonance by 10 % first"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One-shot with a painted slide",
+   "change": "A stepped curve on pitch over 12 semitones inside a single note. One of its steps slopes down and is heard as a slide."
+  },
+  {
+   "name": "Resonance pluck",
+   "change": "Give resonance its own decay envelope beside that of the cutoff. The squelch dies before the note."
+  },
+  {
+   "name": "Mid-bass over a techno sub",
+   "change": "Lows cut, notes only on the accents of the off-kick sub line."
+  },
+  {
+   "name": "Rubber",
+   "change": "Resonance starts 25 to 50 % higher and falls within 50 to 300 ms. Softer than a constant high resonance."
+  }
+ ],
+ "notes": [
+  "Sources and order matter less than the hand on cutoff, resonance and decay during recording. Record long passes and keep the best bars.",
+  "Phaser and EQ in the same drive chain give the classic pedal colour."
+ ],
+ "related": [
+  "acid-lead",
+  "resonance",
+  "glide-and-legato",
+  "bass-sub-and-harmonics",
+  "bass-filter-envelope",
+  "distortion-chains"
+ ],
+ "terms": [
+  "303",
+  "acid",
+  "squelch bass",
+  "resonant bass",
+  "slide",
+  "accent"
+ ]
+}

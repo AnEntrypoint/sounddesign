@@ -1,0 +1,156 @@
+{
+ "slug": "fm-bass",
+ "title": "FM bass",
+ "section": "bass",
+ "summary": "A bass from two or three sine-like oscillators where one bends the phase of the other. It gives hard, woody, rubbery or metallic lows that a filter cannot make.",
+ "choose": "Choose it for short percussive basses (donk), gnarly sustained tones and for lines that change timbre from note to note. For warm or wide basses start from saws.",
+ "why": "The modulator adds side tones above and below the carrier. With a whole-number ratio they all fall on harmonics of the note. A short burst of modulation is bright for a moment and then leaves a clean sine: a hit with solid weight under it.",
+ "steps": [
+  "Carrier: sine on the root. Modulator: sine at ratio 1 or 2, its own output silent. Both restart on each note.",
+  "Modulation envelope: attack 0, decay 30 to 80 ms, sustain 0 to 10 %, steep curve. Depth until the start sounds like wood.",
+  "Level envelope: attack 0, decay 150 to 300 ms, sustain 0 for a donk, 60 % for a held bass.",
+  "Pitch envelope: a tiny blip up at the start, 1 to 3 semitones, 10 to 20 ms.",
+  "Let velocity open the modulation depth and the pitch blip.",
+  "Check the lowest harmonic with a spectrum. If energy lies below the root, change the ratio or cut there.",
+  "Add 2 to 6 dB of soft clipping and a high cut at 5 to 8 kHz."
+ ],
+ "settings": [
+  {
+   "name": "Modulator ratio",
+   "sweet": "1 or 2",
+   "range": "0.5 to 4, whole or half steps",
+   "below": "below 0.5 it wobbles",
+   "above": "metal, a bell",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Modulation index at the peak",
+   "sweet": "2 to 4",
+   "range": "0.5 to 10",
+   "below": "a sine",
+   "above": "noise at the start",
+   "moves": "lower for higher notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Modulation decay",
+   "sweet": "30 to 80 ms",
+   "range": "10 to 300 ms",
+   "below": "only a click",
+   "above": "keeps buzzing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sustained modulation",
+   "sweet": "0 to 10 %",
+   "range": "0 to 60 %",
+   "below": "clean tail",
+   "above": "growl",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch blip",
+   "sweet": "1 to 3 semitones, 10 to 20 ms",
+   "range": "0 to 7 semitones, 5 to 40 ms",
+   "below": "no harm at this end",
+   "above": "a clear zap at the start",
+   "moves": "velocity",
+   "basis": "estimate"
+  },
+  {
+   "name": "Feedback",
+   "sweet": "5 to 15 %",
+   "range": "0 to 40 %",
+   "below": "no harm at this end",
+   "above": "turns into noise",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phase randomness",
+   "sweet": "0 %",
+   "range": "0 to 5 %",
+   "below": "no harm at this end",
+   "above": "each hit has another tone",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The first 50 ms are bright, the rest is a steady low tone.",
+  "Hard notes are rougher and soft ones nearly pure.",
+  "The pitch is clear on every note."
+ ],
+ "faults": [
+  {
+   "hear": "Hollow or out of tune",
+   "cause": "Ratio not whole, or side tones below the root",
+   "fix": "Ratio 1, 2 or 3 exactly, high-pass below the root"
+  },
+  {
+   "hear": "Harsh on higher notes",
+   "cause": "Depth stays the same over the keyboard",
+   "fix": "Lower the depth by about 3 to 6 dB per octave"
+  },
+  {
+   "hear": "No weight",
+   "cause": "Too much modulation at all times takes energy from the root",
+   "fix": "Less sustain, or a clean sine beside it"
+  },
+  {
+   "hear": "Clear zoink on each note",
+   "cause": "Pitch blip too large",
+   "fix": "Halve it, tie it to velocity"
+  },
+  {
+   "hear": "Dead after a second",
+   "cause": "Nothing moves while the note is held",
+   "fix": "A slight comb filter or chorus after the FM"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Donk",
+   "change": "A soft bell patch (sine carrier, modulator one or two octaves up, burst of FM) played in the low register with a longer FM decay."
+  },
+  {
+   "name": "Feedback growl",
+   "change": "Through-zero FM with the carrier fed back into its own modulator, plus a subtle comb after it. Simple, gnarly tones."
+  },
+  {
+   "name": "Chewy to round",
+   "change": "A source that morphs from a sine to a pinched sine feeds the modulator, tuned to -12, -4 or upwards. Comb, distortion, high-pass, then a band-pass or low-pass whose cutoff is stepped once per note from a table. Velocity changes the curve of the FM envelope: a short click or a full round note."
+  },
+  {
+   "name": "Phase modulation, through-zero, soft FM",
+   "change": "Phase modulation is the bright classic, through-zero is grittier and more analog, softened FM is the smoothest. Try all three before you change the ratio."
+  },
+  {
+   "name": "Clean floor",
+   "change": "Add a sine on the root outside the FM pair and cut the pair below 100 Hz."
+  }
+ ],
+ "notes": [
+  "Phase modulation is easier to control than true frequency modulation when the depth moves a lot. It holds the pitch.",
+  "The timbre curve matters more than its depth: a bent, exponential fall gives a pluck, a straight one a wah."
+ ],
+ "related": [
+  "fm-basics",
+  "fm-ratios-and-operators",
+  "growl-bass",
+  "bendy-bass",
+  "random-fm-line",
+  "bells-and-mallets"
+ ],
+ "terms": [
+  "donk",
+  "dx bass",
+  "fm",
+  "feedback fm",
+  "wooden bass",
+  "metallic bass"
+ ]
+}

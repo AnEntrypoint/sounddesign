@@ -1,0 +1,180 @@
+{
+ "slug": "bass-patterns",
+ "title": "Bass patterns",
+ "section": "bass",
+ "summary": "Where the bass notes fall against the kick, how long they last and how they move in pitch. The same patch can carry an intro or a full drop through the pattern alone.",
+ "choose": "Choose the pattern before you polish the sound. Offbeat for intros and calm parts, gallop for the first minutes, half roll when kick and bass must both be loud, full roll for the wall of sound, gaps and slides for dub, a sub on and between the kicks for techno. If the line should carry the tune, use fewer notes and more pitch.",
+ "why": "The low end has room for one voice at a time. The kick takes the start of the beat, so every pattern is a way to fill the rest. Even spacing gives drive, gaps give swing, and a changed note is heard as movement because the root around it stays put.",
+ "steps": [
+  "Write the kick on every beat.",
+  "Offbeat: one long note on the eighth between the kicks, with real sustain and a legato tail.",
+  "Gallop: two short notes on the last two sixteenths of the beat, evenly spaced to the next kick.",
+  "Full roll: three sixteenths after the kick, all on the root.",
+  "Half roll: same notes, but the first of the three is almost inaudible, the other two full. Do this with a synced volume curve over a quarter note. It is more exact than velocity.",
+  "Once it rolls, change pitch on notes two and three only. Leave the first one on the root.",
+  "Change by one pair of steps: +1 with -2, or +2 with -1 semitones. Don't mix the two pairs.",
+  "Rotate which note changes: third, second, third, none. Then lift single notes by an octave.",
+  "Vary the last beat of every fourth bar and leave the rest alone.",
+  "For an answer, remove the bass under the first kick of every second bar and put one long gliding note there."
+ ],
+ "settings": [
+  {
+   "name": "Notes per beat, rolling",
+   "sweet": "3 sixteenths",
+   "range": "1 to 3",
+   "below": "an intro feel",
+   "above": "no room left for the kick",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "First note of the three, half roll",
+   "sweet": "nearly silent, 12 dB or more down",
+   "range": "silent to 6 dB down (estimate)",
+   "below": "turns into a gallop",
+   "above": "kick tail and bass add up",
+   "moves": "short kick tails allow more",
+   "basis": "once"
+  },
+  {
+   "name": "Offbeat note length",
+   "sweet": "1/8",
+   "range": "1/16 to 3/16 (estimate)",
+   "below": "only a tick",
+   "above": "runs into the next kick",
+   "moves": "tempo",
+   "basis": "once"
+  },
+  {
+   "name": "Pitch steps against the root",
+   "sweet": "+1 and -2 semitones",
+   "range": "-2 to +2 semitones, plus octaves",
+   "below": "static, which may be right",
+   "above": "the root is lost",
+   "moves": "scale of the track",
+   "basis": "several"
+  },
+  {
+   "name": "Changed notes per bar",
+   "sweet": "1 to 3 of 12",
+   "range": "0 to 6 of 12",
+   "below": "no harm at this end",
+   "above": "the line becomes a melody and fights the lead",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bars before a variation",
+   "sweet": "4 bars",
+   "range": "2 to 8 bars (estimate)",
+   "below": "restless",
+   "above": "loops audibly",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Second beat accent, garage",
+   "sweet": "level +2 to +4 dB",
+   "range": "+1 to +6 dB",
+   "below": "no swing",
+   "above": "limps",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rest share, dub line",
+   "sweet": "30 to 50 % of the sixteenths",
+   "range": "20 to 70 %",
+   "below": "rolls instead of leaning back",
+   "above": "falls apart",
+   "moves": "slower tempo carries more rest",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can tap the kick through the bass without counting.",
+  "Muting everything but kick and bass still sounds like a part of the track.",
+  "The change at the end of four bars is noticed but does not stop the feet.",
+  "Each pattern change is heard as more or less energy, not as another song."
+ ],
+ "faults": [
+  {
+   "hear": "The roll feels flat after a minute",
+   "cause": "No note ever changes",
+   "fix": "Rotate the changed note and lift one note per two bars by an octave"
+  },
+  {
+   "hear": "The line sounds sour",
+   "cause": "The +1/-2 and the +2/-1 pairs are mixed",
+   "fix": "Stay with one pair per section"
+  },
+  {
+   "hear": "The octave notes jump out",
+   "cause": "Higher notes are louder and brighter",
+   "fix": "Clip just above the level of the low notes, or lower those notes by 2 to 4 dB"
+  },
+  {
+   "hear": "The gallop appears by accident in a roll",
+   "cause": "The first note is too quiet",
+   "fix": "Remove only its fundamental and bring its level back"
+  },
+  {
+   "hear": "The answer note disappears",
+   "cause": "It sits under the kick or lost its body",
+   "fix": "Raise the filter sustain, start it an octave up and slide down"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Octave walk, progressive to full-on",
+   "change": "Sixteenths: low, high, low, low, low, low, high, low, high, low, low, low, low, high. A square-rich wave suits it. Even the octaves with a clipper."
+  },
+  {
+   "name": "Octave groove",
+   "change": "Raise the second and the last note of the beat by an octave and change the choice per beat."
+  },
+  {
+   "name": "Two sub lines, techno",
+   "change": "Copy A holds the root under the kick for the first two sixteenths and enters from zero in phase with the tail. Copy B plays freely between the kicks: two short notes, then a long one, with +1 semitone as the tension note (+3 also works), slides allowed, a little lower in level."
+  },
+  {
+   "name": "Speed garage",
+   "change": "Root plus fourth and the semitone below it, many repeated roots, then alternating octaves. Accent on the second beat. The groove comes before the scale."
+  },
+  {
+   "name": "Pulse drone for intros",
+   "change": "One mono plucked voice on a steady grid, retriggered as long as a key is held, two to three octaves down. Chords above don't stack it."
+  },
+  {
+   "name": "Slow psytech",
+   "change": "One long note per beat that starts on the kick and is shaped per band. See swampy-psytech-bass."
+  },
+  {
+   "name": "Dub",
+   "change": "Slides and gaps, notes that begin off the beat. See dub-bass."
+  }
+ ],
+ "notes": [
+  "Offbeat bass before a fuller roll makes the roll sound bigger without any change of level. The same holds for the gallop.",
+  "Changing the note an octave up is also a way to give the second half of an eight bar phrase more light.",
+  "In a short pattern for the end of four bars, three endings work: +1 then -2, a short gallop an octave up, or the last note an octave up.",
+  "A low root and a kick can live in one multisample, bass in the low octaves and kicks in the high ones, so that one sequence plays both. Useful for live sets."
+ ],
+ "related": [
+  "rolling-psytrance-bass",
+  "kick-and-bass-fit",
+  "dub-bass",
+  "square-saw-bass",
+  "psytrance-grid",
+  "variation-over-bars"
+ ],
+ "terms": [
+  "offbeat bass",
+  "gallop",
+  "half roll",
+  "full roll",
+  "octave bass",
+  "bass groove",
+  "bass line"
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "slug": "glide-and-legato",
+ "title": "Glide and legato",
+ "section": "synthesis",
+ "summary": "The pitch slides from one note to the next, and tied notes don't start their envelopes again. Together they turn a row of notes into a gesture.",
+ "choose": "For acid lines, bent leads, dub bass, voices and flutes. Not for a rolling bass on the grid, for chord stabs or for anything that needs a hard attack on each note; there use a pitch envelope, which bends into every note in the same way.",
+ "why": "A slide tells the ear that one body is moving, not that a new one was struck. Because the envelopes keep running, only pitch and tone change, and the few notes that are not tied stand out as accents.",
+ "steps": [
+  "Set the synth to one voice, legato on, glide on. If only overlapping notes should slide, choose glide for legato notes only.",
+  "Set the glide time by ear on the widest jump of the riff. Start at 40 ms.",
+  "Overlap the notes that should slide by 10 to 30 ms and leave gaps before those that should be struck again.",
+  "Decide what a tied note keeps: normally level, filter and pitch envelopes run on. For a flute or voice let only the fundamental swell gently again.",
+  "Let the slide change the tone too: a little cutoff follows the pitch, so the filter moves with the bend.",
+  "Leave room. Short sparse phrases with a few slides, echoes in the gaps, say more than a slide on every 16th."
+ ],
+ "settings": [
+  {
+   "name": "Glide as articulation",
+   "sweet": "10 to 30 ms",
+   "range": "5 to 40 ms",
+   "below": "a click or no effect",
+   "above": "the note is late",
+   "moves": "always on, each note swoops in and speaks with a small whoop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Glide in a lead or acid line",
+   "sweet": "40 to 90 ms",
+   "range": "25 to 160 ms",
+   "below": "steps, not slides",
+   "above": "the target is reached when the note is over",
+   "moves": "tempo: keep it under two thirds of a 16th for fast lines",
+   "basis": "estimate"
+  },
+  {
+   "name": "Glide of an atmospheric lead or chord",
+   "sweet": "150 to 500 ms",
+   "range": "80 ms to 1.5 s",
+   "below": "sounds like an acid line",
+   "above": "out of tune most of the time",
+   "moves": "chord voices sound richer when each has its own time, 20 to 40 % apart",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch bend range, small gestures",
+   "sweet": "1 semitone up and down",
+   "range": "0.3 to 2 semitones",
+   "below": "only a detune",
+   "above": "the bend becomes a new note",
+   "moves": "for a melodic techno line with detune on the same hand",
+   "basis": "once"
+  },
+  {
+   "name": "Bend of one voice in a held chord",
+   "sweet": "1 semitone up, 12 down",
+   "range": "2 to 12 semitones down",
+   "below": "not noticed",
+   "above": "the chord loses its root",
+   "moves": "only the last played note moves, best during the release",
+   "basis": "once"
+  },
+  {
+   "name": "Slow drawn bend for a rise",
+   "sweet": "1 to 4 bars for 2 to 12 semitones",
+   "range": "1/2 to 8 bars",
+   "below": "too quick, sounds like a wrong note",
+   "above": "the direction is no longer felt",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Overlap of tied notes",
+   "sweet": "10 to 30 ms",
+   "range": "1 ms to half the note",
+   "below": "the synth misses the tie and strikes again",
+   "above": "slides start audibly early",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Slides can be sung. The target note is in tune for at least a third of its length.",
+  "Tied notes have no new click; untied ones clearly have one.",
+  "The line still grooves when all notes are set to one pitch."
+ ],
+ "faults": [
+  {
+   "hear": "No slide at all",
+   "cause": "more than one voice, or notes do not overlap",
+   "fix": "one voice, legato, 10 to 30 ms overlap"
+  },
+  {
+   "hear": "Every note slides and nothing is accented",
+   "cause": "glide always on with long times",
+   "fix": "glide on legato notes only, or shorten it"
+  },
+  {
+   "hear": "The whole line sounds late",
+   "cause": "glide too long for the tempo",
+   "fix": "keep it below two thirds of the shortest note"
+  },
+  {
+   "hear": "Slide moves in audible steps",
+   "cause": "a spectral or frame-based oscillator re-reads its pitch in blocks",
+   "fix": "let a plain sine carry the fundamental and keep the spectral part for the breath"
+  },
+  {
+   "hear": "A tuned resonator stays behind the bend",
+   "cause": "the bend reaches the oscillator but not the comb or filter",
+   "fix": "route pitch bend and glide to the resonator tuning as well, with the same range"
+  },
+  {
+   "hear": "Slides out of key",
+   "cause": "a free bend stops between notes",
+   "fix": "quantise the bend to a scale"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bend that plays a scale",
+   "change": "Set the normal bend range to 0. Let the wheel move transpose instead and snap transpose to a scale such as 0, 2, 3, 5, 7, 8, 11. With glide on, one wheel movement runs through the scale like a riff. A little cutoff on the same wheel makes the resonance climb along."
+  },
+  {
+   "name": "Hard version",
+   "change": "Legato off, glide on: each note strikes again while sliding. More aggressive."
+  },
+  {
+   "name": "Fake slide inside one note",
+   "change": "Draw steps on pitch within 12 semitones and slope one of the steps down. It gives the slide of an acid line without a second note."
+  },
+  {
+   "name": "Sliding chord",
+   "change": "Four mono voices, one saw and one chord note each, notes overlapped, a different glide time per voice. The chord melts into the next one."
+  },
+  {
+   "name": "Octave slide as an answer",
+   "change": "One long bass note on the first beat, an octave up, sliding down an octave, in place of the usual roll at the end of two bars."
+  },
+  {
+   "name": "Riff off the bar",
+   "change": "Overlapping notes in a loop of three beats through a nearly whistling filter: the slides fall on other places in each bar."
+  }
+ ],
+ "notes": [
+  "A scoop at the start of a phrase and a slide within it are different things. With legato on, a pitch envelope speaks only at the start of the phrase and tied notes slide without it. That is the usual setting for wide gliding leads.",
+  "The raised seventh in the scale above gives the bent lines their eastern colour. Locking the scale to the key of the track needs care when the patch is transposed.",
+  "Rapidly trilling to the note just above a held one gives a lively bent phrase without any slide.",
+  "On a flute or voice let the noisy blow sound only when a new phrase begins, not on tied notes. A curved glide sounds more like a player than a straight one.",
+  "In dub the gaps make the groove as much as the slides do.",
+  "Dragging the bend by a whole tone or less on a big swelling chord makes it stranger and more cinematic.",
+  "On an additive or physical model, glide needs smooth retuning of the whole model, which some engines cannot do. Test it before writing the line."
+ ],
+ "related": [
+  "glide-lead",
+  "quantised-slide-lead",
+  "acid-lead",
+  "pitch-envelopes",
+  "dub-bass",
+  "melody-and-scale",
+  "bowed-and-blown-tones"
+ ],
+ "terms": [
+  "portamento",
+  "slide",
+  "legato",
+  "mono",
+  "pitch bend",
+  "tied notes",
+  "scoop",
+  "swoop",
+  "quantised bend"
+ ]
+}

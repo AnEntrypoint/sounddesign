@@ -1,0 +1,158 @@
+{
+ "slug": "gated-chord-lead",
+ "title": "Gated chord lead",
+ "section": "leads",
+ "summary": "A held chord cut into a rhythm by a volume pattern. Harmony and pulse come from one part.",
+ "choose": "Choose it for breaks, intros and lifts, and for turning a pad into a rhythm part. For tone changes on one note take the phaser and gated lead. For single hits take a stab: a gate gives a flow, a stab gives an accent.",
+ "why": "The chord sounds on under the gate, so its slow movement runs through all steps and joins them. The gate gives all voices the same edge, which reads as one instrument however rich the chord is.",
+ "steps": [
+  "Build a bright pad: two saw stacks with 5 to 7 voices, or a wavetable, low-pass at 3 to 6 kHz.",
+  "Spread the chord over two octaves: root, root an octave up, then third and second or fifth above.",
+  "High-pass at 200 to 350 Hz.",
+  "Put a synced gate after the synth. Start with 16 steps of 1/16 and open 8 to 10 of them.",
+  "Round the edges: attack 2 to 5 ms, close 10 to 30 ms.",
+  "Keep the depth at 80 to 100 %, or mix some ungated sound below it.",
+  "Put a slow filter movement of 4 to 8 bars before the gate.",
+  "After the gate add an EQ that removes the clicks in the lows, then delay and reverb.",
+  "Duck it a little with the kick."
+ ],
+ "settings": [
+  {
+   "name": "Gate rate",
+   "sweet": "1/16",
+   "range": "1/8 to 1/32",
+   "below": "slow pumping",
+   "above": "buzz",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Open steps of 16",
+   "sweet": "8 to 10",
+   "range": "4 to 14",
+   "below": "too few to flow",
+   "above": "tremolo without pattern",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Open length of a step",
+   "sweet": "50 to 75 %",
+   "range": "20 to 95 %",
+   "below": "ticks",
+   "above": "steps fuse",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Edge",
+   "sweet": "2 to 5 ms up, 10 to 30 ms down",
+   "range": "1 to 20 up, 3 to 80 down",
+   "below": "clicks",
+   "above": "soft, pattern is lost",
+   "moves": "low chords need more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gate mix",
+   "sweet": "80 to 100 %",
+   "range": "40 to 100 %",
+   "below": "pad with a shimmer",
+   "above": "hard cuts",
+   "moves": "a mix below 100 % is taught for leads",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "200 to 350 Hz",
+   "range": "120 to 600 Hz",
+   "below": "mud with the bass",
+   "above": "thin",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ducking by the kick",
+   "sweet": "2 to 5 dB",
+   "range": "0 to 10 dB",
+   "below": "masks the kick",
+   "above": "pattern is broken by the pump",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter sweep",
+   "sweet": "4 to 8 bars",
+   "range": "2 to 16 bars",
+   "below": "busy",
+   "above": "static",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the drums off you feel the tempo from the chord alone.",
+  "The chord change is heard although no note starts anew.",
+  "No click is heard on a sub speaker."
+ ],
+ "faults": [
+  {
+   "hear": "Clicking bass drum in the lows",
+   "cause": "gate edges on low content",
+   "fix": "cut the lows after the gate as well as before it"
+  },
+  {
+   "hear": "Boring after two bars",
+   "cause": "pattern of one bar",
+   "fix": "use 2 bars, or two gates with uneven lengths"
+  },
+  {
+   "hear": "Reverb fills the holes",
+   "cause": "reverb before the gate or too long",
+   "fix": "put it after the gate, 0.8 to 1.5 s, lows cut"
+  },
+  {
+   "hear": "Chord is unclear",
+   "cause": "distortion on many notes",
+   "fix": "distort only the top voice or not at all"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Whole arrangement on one gate",
+   "change": "Group bass, pads and textures, duck them together and gate them with one shared pattern. Print it as one part. Because all layers open together, they read as one instrument. Split it into separate parts at the drop."
+  },
+  {
+   "name": "Gate that ends its own reverb",
+   "change": "Reverb first, gate last. Hard and unreal, good for one phrase."
+  },
+  {
+   "name": "Re-voicing chord",
+   "change": "Hold one key and let a slow random movement change inversion and wave. The gate keeps the time."
+  },
+  {
+   "name": "Two gates",
+   "change": "Follow with a second gate at 1/32 that has a longer pattern and a roll on the last quarter."
+  }
+ ],
+ "notes": [
+  "Swelling only once per beat is pumping, not gating. Combine both only when the kick pattern is even.",
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+ ],
+ "related": [
+  "phaser-gated-lead",
+  "evolving-pad",
+  "sidechain-and-pumping",
+  "rave-stab",
+  "tension-and-release",
+  "unison-supersaw-lead"
+ ],
+ "terms": [
+  "trance gate",
+  "chord",
+  "rhythm pad",
+  "volume shaper",
+  "chopped pad",
+  "break"
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "slug": "sync-lead",
+ "title": "Sync lead",
+ "section": "leads",
+ "summary": "Hard synced oscillator whose upper pitch is swept while the note stays put. Gives a tearing, vocal, very present lead.",
+ "choose": "Choose it when a lead must bite through drums with one voice and no distortion. It is monophonic by nature: chords turn harsh. For a rounder metallic edge take the FM lead. For width take the unison lead.",
+ "why": "The slave wave is started again at each cycle of the master, so the period, and the pitch you hear, is that of the master. The slave frequency only decides the shape inside the period and puts a broad peak near itself. Sweeping it moves that peak like a formant, with the hard corner of the restart adding brightness.",
+ "steps": [
+  "Set a master saw or square at the note. Its output may stay off.",
+  "Set a slave saw, synced to the master, 7 to 12 semitones above it.",
+  "Send a one-shot envelope to the slave pitch: depth 12 to 24 semitones, attack 0 to 5 ms, decay 200 to 500 ms, sustain 20 to 40 %.",
+  "Mix the plain master in at 20 to 40 % if the note is thin.",
+  "Close a 12 dB low-pass at 5 to 8 kHz to round the corner. Follow the keys by about half.",
+  "Let velocity set the depth of the sweep.",
+  "Play legato with 20 to 60 ms glide. On tied notes do not restart the sweep.",
+  "Add a slow small movement to the slave pitch, 0.1 to 0.4 Hz and 1 to 3 semitones.",
+  "Finish with a short delay, a little chorus and a cut below 150 Hz."
+ ],
+ "settings": [
+  {
+   "name": "Slave offset at rest",
+   "sweet": "7 to 12 semitones up",
+   "range": "0 to 36 up",
+   "below": "plain saw, below the master it changes the timbre little",
+   "above": "thin and nasal",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sweep depth",
+   "sweet": "12 to 24 semitones",
+   "range": "3 to 48",
+   "below": "only a tint",
+   "above": "cartoon tear",
+   "moves": "high notes need less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sweep decay",
+   "sweet": "200 to 500 ms",
+   "range": "40 ms to 4 s",
+   "below": "click like attack",
+   "above": "slow filter like move, also useful",
+   "moves": "note length",
+   "basis": "estimate"
+  },
+  {
+   "name": "Highest slave frequency",
+   "sweet": "below 6 kHz",
+   "range": "up to 0.4 of the sample rate",
+   "below": "no lower limit: it only gets darker",
+   "above": "folded, false tones",
+   "moves": "the ceiling holds for a corrected sync corner. Plain sync folds much earlier",
+   "basis": "ours"
+  },
+  {
+   "name": "Clean master level",
+   "sweet": "20 to 40 %",
+   "range": "0 to 70 %",
+   "below": "no body",
+   "above": "hides the sweep",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass",
+   "sweet": "5 to 8 kHz",
+   "range": "2 to 16 kHz",
+   "below": "the tear is gone",
+   "above": "glare",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Velocity to sweep depth",
+   "sweet": "30 to 60 %",
+   "range": "0 to 100 %",
+   "below": "even",
+   "above": "soft notes lose the character",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Glide",
+   "sweet": "20 to 60 ms",
+   "range": "0 to 150 ms",
+   "below": "stepped",
+   "above": "loose",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "While the slave is swept by hand a tuner stays on one note.",
+  "The sweep reads as a vowel, not as a second pitch.",
+  "High notes have no whistling tones that move against the melody."
+ ],
+ "faults": [
+  {
+   "hear": "Whistles that run the wrong way",
+   "cause": "aliasing",
+   "fix": "use oversampling or a corrected sync, less depth on high notes"
+  },
+  {
+   "hear": "Hurts",
+   "cause": "peak stays at 3 to 5 kHz",
+   "fix": "lower the sustain of the sweep, or cut 2 to 4 dB there"
+  },
+  {
+   "hear": "No bottom",
+   "cause": "only the slave is heard",
+   "fix": "mix the master or a sine at the root"
+  },
+  {
+   "hear": "Flat after the attack",
+   "cause": "sweep ends and nothing moves",
+   "fix": "add the slow small movement"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Slow opening",
+   "change": "Replace the envelope with a ramp of 2 to 8 bars. A riser that never leaves the key."
+  },
+  {
+   "name": "Sync pluck",
+   "change": "Decay 60 to 120 ms, sustain 0, amp the same. Good for grids."
+  },
+  {
+   "name": "Soft restart",
+   "change": "Turn the slave wave around instead of restarting it. Softer and hollower."
+  },
+  {
+   "name": "Step sweep",
+   "change": "Set the slave to fixed intervals, such as 7, 12, 19 and 24 semitones, one per step. The overtones play a second line."
+  }
+ ],
+ "notes": [
+  "No taught recipe for this page has been gathered yet. All values are our own judgement unless marked otherwise."
+ ],
+ "related": [
+  "hard-sync",
+  "fm-lead",
+  "unison-supersaw-lead",
+  "robotic-lead",
+  "pitch-envelopes"
+ ],
+ "terms": [
+  "hard sync",
+  "tearing",
+  "oscillator sync",
+  "vocal",
+  "cutting",
+  "mono"
+ ]
+}

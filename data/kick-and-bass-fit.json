@@ -1,0 +1,194 @@
+{
+ "slug": "kick-and-bass-fit",
+ "title": "Kick and bass fit",
+ "section": "bass",
+ "summary": "Making kick and bass share the low end so that both are loud and neither moves the other.",
+ "choose": "Do this for every track with a steady kick, after both sounds are chosen and before mixing anything else. If the two fight in character, change one of the sounds. No fit can repair a kick whose tail is too long for the pattern.",
+ "why": "Two low waves that sound together add when they move the same way and cancel when they don't. The sum of a kick tail and a bass note at nearly the same level can stand 4 dB above either. Either they take turns, or one of them leaves out the shared part, or they meet at the same point of the wave.",
+ "steps": [
+  "Put kick and bass on a scope over a quarter note, and on a second track their sum.",
+  "Look at the sixteenth where the first bass note starts. Find where the kick's tail is at that moment.",
+  "Shorten the tail, or shift the kick's pitch curve by very small amounts, until the tail crosses zero there. Leave the phase of the bass alone, since that would change its attack.",
+  "Let the kick's tail end on a zero crossing.",
+  "Give the first bass note after each kick a wave without its first harmonic. Notes two and three keep it.",
+  "Add a volume curve over the bass, synced to 1/4: silent on the kick, then steps that open just before each note, with nearly straight lines and slightly slanted edges.",
+  "Compare the peak of the sum with the peak of the kick. It should be the same within 1 dB.",
+  "Lift the harmonic of the bass that lies near the kick's click by 1 to 2 dB, so that both sound like one body.",
+  "Repeat this when key or tempo changes."
+ ],
+ "settings": [
+  {
+   "name": "Peak of the sum against the kick alone",
+   "sweet": "0 to 1 dB higher",
+   "range": "up to 2 dB higher",
+   "below": "no harm at this end",
+   "above": "the limiter ducks the whole mix at each beat",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass level against kick, peak",
+   "sweet": "-1 dB",
+   "range": "-4 to 0 dB (estimate)",
+   "below": "the roll loses power",
+   "above": "the kick no longer leads",
+   "moves": "the denser the pattern, the lower",
+   "basis": "once"
+  },
+  {
+   "name": "First note: fundamental",
+   "sweet": "removed",
+   "range": "removed to -12 dB (estimate)",
+   "below": "no harm at this end",
+   "above": "adds to the tail",
+   "moves": "a very short kick can leave it in",
+   "basis": "several"
+  },
+  {
+   "name": "Volume curve period",
+   "sweet": "1/4, drawn as steps with straight lines",
+   "range": "1/8 to 1/2 (estimate)",
+   "below": "shapes only half of the pattern",
+   "above": "the same shape is needed several times in one curve",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Slope of the step edges",
+   "sweet": "1 to 3 ms",
+   "range": "0.5 to 8 ms",
+   "below": "clicks",
+   "above": "eats the transient, the body swells",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Second note level if you duck by level",
+   "sweet": "25 % to hold the peak",
+   "range": "25 to 100 % (estimate)",
+   "below": "turns into an obvious gallop",
+   "above": "no harm at this end",
+   "moves": "taught as the limit where ducking stops being useful",
+   "basis": "once"
+  },
+  {
+   "name": "Boost at the kick's top peak",
+   "sweet": "+1 to +2 dB, narrow, near 10 kHz",
+   "range": "5 to 12 kHz, up to +3 dB (estimate)",
+   "below": "no harm at this end",
+   "above": "hiss",
+   "moves": "where the kick's own top peak lies",
+   "basis": "once"
+  },
+  {
+   "name": "Mix EQ on the bass",
+   "sweet": "small cuts of 1 to 3 dB above 200 Hz",
+   "range": "only above about 200 Hz",
+   "below": "an EQ below 200 Hz turns the phase and undoes the fit",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low part of other sounds, ducked by the bass",
+   "sweet": "band below 325 Hz",
+   "range": "150 to 400 Hz (estimate)",
+   "below": "mud stays",
+   "above": "the part becomes thin",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The scope shows one continuous low wave through the beat, with no jump at the first bass note.",
+  "Kick alone -12 dB and bass alone -13 dB add up to about -12 dB, not -8 dB.",
+  "Muting and unmuting the bass does not change how hard the kick hits.",
+  "You can turn the pair up as a group and the limiter works evenly."
+ ],
+ "faults": [
+  {
+   "hear": "Peak jumps on the second sixteenth",
+   "cause": "Tail and first note meet at their tops",
+   "fix": "Shift the kick's sweep slightly, or remove the first note's fundamental"
+  },
+  {
+   "hear": "The low end is weak in some bars",
+   "cause": "Random phase in the bass or sub",
+   "fix": "Phase randomness 0 %"
+  },
+  {
+   "hear": "Kick sounds longer than it is, muddy",
+   "cause": "Bass tail reaches into the next kick",
+   "fix": "End the bass at zero before the beat"
+  },
+  {
+   "hear": "Low end pumps",
+   "cause": "A smooth ducking curve with slow return",
+   "fix": "Draw steps, keep the curve near 100 % at each note start"
+  },
+  {
+   "hear": "Bass lost its floor after mixing",
+   "cause": "A low cut on the bass",
+   "fix": "At a 50 Hz root the cut lowers the note itself. Shorten decay and sustain instead"
+  },
+  {
+   "hear": "Smear before the hit",
+   "cause": "Linear-phase EQ on kick or bass",
+   "fix": "Use a normal EQ or none"
+  },
+  {
+   "hear": "The bass change of note alters the tone",
+   "cause": "A fixed EQ cut hits another harmonic on each note",
+   "fix": "Lower that harmonic in the wave"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Half roll",
+   "change": "Keep the first note nearly silent. The two never meet, both can be louder, the wall of sound is thinner."
+  },
+  {
+   "name": "Two waves crossfaded",
+   "change": "A table of two frames, without and with the first harmonic. Velocity selects the frame. Crossfade the levels. A spectral morph would bend the wave."
+  },
+  {
+   "name": "Split sine",
+   "change": "Harmonics on one oscillator, fundamental as a sine on another. A per-note switch sets the sine to 0 on the first note."
+  },
+  {
+   "name": "Phase-locked sub (techno)",
+   "change": "The sub starts from zero under the tail and rises at the same point of the wave, so both look like one endless sine. Align by changing the kick's pitch curve a little. Changing the sub's start phase is clearly heard."
+  },
+  {
+   "name": "Same phase in slow grooves",
+   "change": "Turn the sub's start phase until tail and sub join into one sine. Otherwise the level drops for a few milliseconds."
+  },
+  {
+   "name": "No compressor",
+   "change": "Shape the bass with the volume curve and the envelopes. A compressor brings back the overlap you removed."
+  }
+ ],
+ "notes": [
+  "Why the ear forgives the missing fundamental: the tail of the kick supplies the low tone at that moment.",
+  "With the fundamental removed from the first note, only light ducking is needed and the first note stays present.",
+  "Two reasons for leaving surgical EQ out: it rings, and it turns the phase of just the partials you aligned.",
+  "In our own instrument every bass is measured with every kick set for low end and loudness before it is accepted. A bass that fits only one kick is not finished."
+ ],
+ "related": [
+  "rolling-psytrance-bass",
+  "kick-tail-and-tuning",
+  "sidechain-and-pumping",
+  "bass-phase-and-click",
+  "techno-kick-and-rumble",
+  "levels-and-loudness"
+ ],
+ "terms": [
+  "low end",
+  "sidechain",
+  "ducking",
+  "kick bass phase",
+  "zero crossing",
+  "headroom",
+  "sub alignment"
+ ]
+}

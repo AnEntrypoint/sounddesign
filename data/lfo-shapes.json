@@ -1,0 +1,193 @@
+{
+ "slug": "lfo-shapes",
+ "title": "LFO shapes and rates",
+ "section": "synthesis",
+ "summary": "A repeating curve that moves a setting. Shape, rate, start point and depth decide whether it reads as breathing, rhythm, wobble, siren or a new tone.",
+ "choose": "Use an LFO for movement that repeats, that runs across notes or that has a rhythm of its own. Use an envelope when it must follow each note, a random source when it must not repeat, and drawn automation when it happens once in the track.",
+ "why": "Below about 1 Hz the ear follows a change as motion, from 1 to 12 Hz as rhythm or tremble, from about 20 Hz upward it no longer follows and hears roughness or new partials. The shape says where the time is spent: a sine lingers at its ends, a ramp has one hard edge that acts as an accent, steps make separate notes.",
+ "steps": [
+  "Decide the job: drift, groove, gate, siren or tone. This sets the rate before anything else.",
+  "Choose synced or free. Synced for anything heard as rhythm (1/4 for ducking, 1/8 and 1/16 for gates and steps, 1/2 to 1 bar for sweeps). Free in seconds or Hz for pads, bows, sirens and bubbling that should slide against the grid.",
+  "Choose the start. Restart on each note for stabs and basses so that every note is the same. Restart per voice for chords, so each chord note has its own place in the cycle and the chord turns wide. Free running or a random start point for slow movement.",
+  "Choose the shape: sine or smoothed triangle for drift, falling ramp for repeated plucks, rising ramp for suction, steps for sequences, a drawn zigzag for scraping.",
+  "Set smoothing: 0 for snap, more for liquid slides between steps.",
+  "Set depth last, with one-way (unipolar) movement when the base value is an end stop, and both ways (bipolar) when it is a centre.",
+  "Move the rate itself: a second, slower LFO, a random value or a control on the speed. This removes the machine feel more surely than a complicated shape."
+ ],
+ "settings": [
+  {
+   "name": "Drift rate, pads",
+   "sweet": "0.03 to 0.2 Hz",
+   "range": "0.005 to 0.5 Hz",
+   "below": "nothing is heard to change during the phrase",
+   "above": "the pad wobbles",
+   "moves": "longer chords take slower rates",
+   "basis": "estimate"
+  },
+  {
+   "name": "Movement inside a note",
+   "sweet": "0.3 to 2 Hz slow, 4 to 7 Hz as vibrato",
+   "range": "0.05 to 12 Hz",
+   "below": "the note stands still",
+   "above": "roughness instead of movement",
+   "moves": "4 to 7 Hz is what players do by hand",
+   "basis": "ours"
+  },
+  {
+   "name": "Rhythmic movement",
+   "sweet": "one turn in 1/4 to 2 beats",
+   "range": "1/32 to 16 beats",
+   "below": "slower than this it is a sweep, not a rhythm",
+   "above": "faster than 1/64 the steps fuse into a buzz",
+   "moves": "tempo",
+   "basis": "ours"
+  },
+  {
+   "name": "Sweeps and drawn paths",
+   "sweet": "1/2 bar for a shot, 1 bar for a slow opening",
+   "range": "1/4 to 8 bars (ends estimated)",
+   "below": "a wobble",
+   "above": "a build-up, better drawn as automation",
+   "moves": "note length: the curve should end with the note",
+   "basis": "several"
+  },
+  {
+   "name": "Gate rate",
+   "sweet": "1/16, a second gate in series at 1/32",
+   "range": "1/8 to 1/64",
+   "below": "chops are heard as notes",
+   "above": "a buzz with sidebands around the note",
+   "moves": "uneven pattern lengths let two gates drift apart",
+   "basis": "once"
+  },
+  {
+   "name": "Fade-in of the depth",
+   "sweet": "0.5 to 2 s",
+   "range": "0 to 8 s",
+   "below": "the note begins already shaking",
+   "above": "the movement never arrives",
+   "moves": "0.3 to 0.8 s suits a bow or a voice, 5 to 7 s suits a build",
+   "basis": "ours"
+  },
+  {
+   "name": "Depth of a slow LFO on cutoff",
+   "sweet": "4 to 12 semitones for life, 24 to 48 for a sweep",
+   "range": "1 to 72 semitones",
+   "below": "not heard",
+   "above": "silence or whistle at one end of the turn",
+   "moves": "resonance: the more resonance, the less depth",
+   "basis": "estimate"
+  },
+  {
+   "name": "Edge of a volume gate",
+   "sweet": "3 ms rounding, at most 6 % of a beat",
+   "range": "1 to 15 ms (ends estimated)",
+   "below": "clicks on every step",
+   "above": "the gate turns into a tremolo",
+   "moves": "low notes need the longer edge",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "The movement can be tapped along with (rhythm) or cannot be tapped at all (drift). In between it sounds like a mistake.",
+  "Mute the drums: a synced shape still tells where the beat is.",
+  "At the lowest and the highest point the sound is still useful, not silent or whistling."
+ ],
+ "faults": [
+  {
+   "hear": "Every chord change sounds the same",
+   "cause": "the LFO restarts on every note in all voices",
+   "fix": "let it run free, or restart per voice only"
+  },
+  {
+   "hear": "Bass notes differ in weight",
+   "cause": "the LFO runs free on level or cutoff",
+   "fix": "restart on each note, or lock it to the bar"
+  },
+  {
+   "hear": "Clicks at each step",
+   "cause": "square edges on level, pan or a wave position",
+   "fix": "round the edge to 3 ms or raise smoothing slightly"
+  },
+  {
+   "hear": "Wobble sounds mechanical after four bars",
+   "cause": "one rate, one shape, no change",
+   "fix": "modulate the rate, or change depth per phrase"
+  },
+  {
+   "hear": "Sweep dirties the whole sound",
+   "cause": "the filter that moves stands before a distortion",
+   "fix": "move the filter after the drive, or keep it and accept the dirt as the effect"
+  },
+  {
+   "hear": "Default vibrato nobody asked for",
+   "cause": "an LFO is wired to pitch in the starting patch",
+   "fix": "set that depth to 0 before anything else"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Wobble that never repeats",
+   "change": "LFO 2 moves the rate of LFO 1, and LFO 1 starts at a random point on each note. Set LFO 1 to 2 to 6 Hz and LFO 2 to 0.1 to 0.3 Hz with half the depth."
+  },
+  {
+   "name": "Siren",
+   "change": "LFO 1 free in Hz on pitch, both ways. LFO 2, a drawn curve, on the speed of LFO 1. Let both touch a tone parameter as well."
+  },
+  {
+   "name": "Falling zaps",
+   "change": "A fast LFO on a band-pass cutoff, and a one-shot falling ramp that lowers the centre and slows the fast LFO at the same time. Keep some depth at the end of the ramp."
+  },
+  {
+   "name": "Bow",
+   "change": "A fast rising ramp followed by an irregular zigzag on the level of noise into a tuned resonator. Fade the depth in after the note begins, add a little random to the rate, make the zigzag shallower if it flutters."
+  },
+  {
+   "name": "Steps that loop",
+   "change": "Draw 16 flat steps at random values and let them repeat, instead of a true random. Good patterns can be kept. Raise smoothing part of the way through the phrase to turn steps into slides."
+  },
+  {
+   "name": "Two-dimensional path",
+   "change": "Draw a path in a plane, send its left-right value to one filter and its up-down value to another. Run it free at 1 bar, then 1/2 bar."
+  },
+  {
+   "name": "Swap of two layers",
+   "change": "One LFO moves the pan of two layers in opposite directions between hard left and hard right. The picture turns while the balance stays even."
+  },
+  {
+   "name": "LFO at the pitch of the note",
+   "change": "Let the LFO follow the keys and run at audio rate, smoothing 0. Whatever it moves, a filter, a phaser centre, a level, now produces partials in tune with the note."
+  }
+ ],
+ "notes": [
+  "A strict arpeggio under a filter LFO that floats free of the tempo gives a bubbling line that drifts between nearly in time and out of time. A change of the wobble speed can mark the transition.",
+  "Ducking under a kick works better with nearly straight steps at 1/4 than with a round curve: a curve eats the transient of the next bass note and swells its body. Let each step rise just before its note and slant the edge slightly against clicks.",
+  "One control on both phase and rate of an LFO gives a different movement at each position. It is good for recording variations by hand.",
+  "Repeated noise plucks: a falling ramp on noise level. Its rate alone makes the groove, and a random source on that rate makes it unpredictable.",
+  "A pan sequence of several centre steps, then left, right, left, right, then centre again is heard as juggling; the same steps can also throw the octave of an FM modulator.",
+  "Movement of about 1 s on pitch and level together, so small that it is barely audible, gives a copied acoustic tone its life. Let strength set its depth.",
+  "When a slow LFO is so slow that it almost stands (0.001 Hz) it serves as a random starting place for each phrase."
+ ],
+ "related": [
+  "envelopes",
+  "random-per-note",
+  "macros-and-playable-range",
+  "gated-chord-lead",
+  "sidechain-and-pumping",
+  "phaser-filters",
+  "ring-and-amplitude-modulation"
+ ],
+ "terms": [
+  "lfo",
+  "wobble",
+  "tremolo",
+  "vibrato",
+  "siren",
+  "trance gate",
+  "sync",
+  "retrigger",
+  "smoothing",
+  "rate",
+  "chopped"
+ ]
+}

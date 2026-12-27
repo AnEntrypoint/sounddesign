@@ -1,0 +1,189 @@
+{
+ "slug": "random-per-note",
+ "title": "Random values per note",
+ "section": "synthesis",
+ "summary": "Each note, or each 16th, gets another value of cutoff, tone, length or pan while the pitch may stay the same. The changes are heard as a melody of colour.",
+ "choose": "Right for one-note psychedelic lines, effects, hats and any repeated sound that feels like a machine gun. Not for the pitch or phase of a bass, where every note has to meet the kick in the same way, and not for a theme that people should remember. There, store fixed values per step.",
+ "why": "When pitch stands still, the ear listens to brightness, place and length instead, and follows their jumps like notes. A fixed value per note reads as phrasing. A value that changes inside the note reads as wobble.",
+ "steps": [
+  "Start with a plain patch that has one strong tone control: a two-sine FM sound, or a saw into a resonant band-pass.",
+  "Write one repeated root note in 16ths, or one long held note with a sample-and-hold clocked at 1/16.",
+  "Give three separate random sources to cutoff, tone (FM amount, wave position) and pan. Keep pitch fixed.",
+  "Set spread and centre apart: spread is how far values scatter, centre is where in the spectrum the phrase sits. Narrow the spread until the lowest and highest values are both usable.",
+  "Bend each destination's response curve differently. One random source through a bulged-up curve favours high values, through a sagging curve low ones, so the same pattern doesn't move everything in parallel.",
+  "Make a few notes fixed and only some random. Contrast is what makes the random ones speak.",
+  "Record several minutes without delay and reverb. Cut out the best bars, or slice at the step length and mute the weak slices, then put the effects back on."
+ ],
+ "settings": [
+  {
+   "name": "Clock of the steps",
+   "sweet": "1/16",
+   "range": "1/32 to 1/2 (ends estimated)",
+   "below": "the line drags and changes read as sections",
+   "above": "a blur of ticks",
+   "moves": "tempo; two sources at different rates (1/16 and 1/8, then 1/8 dotted) shift against each other",
+   "basis": "several"
+  },
+  {
+   "name": "Spread on cutoff",
+   "sweet": "18 to 36 semitones, about three quarters of the filter travel",
+   "range": "4 to 60 semitones",
+   "below": "all notes alike",
+   "above": "silent or shrill steps",
+   "moves": "resonance: high resonance needs less spread",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spread on FM amount",
+   "sweet": "a quarter to a half of its range",
+   "range": "5 to 80 %",
+   "below": "no new vowels",
+   "above": "steps of plain noise",
+   "moves": "low modulators take more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spread on pitch (effects only)",
+   "sweet": "about half of the depth, 1 to 3 octaves",
+   "range": "0 to 5 octaves",
+   "below": "sounds out of tune",
+   "above": "unrelated blips",
+   "moves": "snap to octaves or a scale if it must sit with a tune",
+   "basis": "once"
+  },
+  {
+   "name": "Chance that a note plays",
+   "sweet": "30 to 40 % for each of two sounds that share a line, 50 % for fill notes between fixed main notes",
+   "range": "10 to 80 % (ends estimated)",
+   "below": "the line falls apart",
+   "above": "no variation is left",
+   "moves": "busier drums need a lower chance",
+   "basis": "several"
+  },
+  {
+   "name": "Difference between equal strikes",
+   "sweet": "small: under 3 dB in level, a few semitones in cutoff",
+   "range": "1 to 6 dB, 1 to 12 semitones",
+   "below": "machine gun",
+   "above": "reads as a broken or uneven sound",
+   "moves": "only lower brightness from the set value, never raise it, and nothing sticks out",
+   "basis": "ours"
+  },
+  {
+   "name": "Amount of full random",
+   "sweet": "100 % is a new value on every pass",
+   "range": "0 to 150 %",
+   "below": "a fixed pattern with a little life",
+   "above": "at 200 % values pile up at both ends",
+   "moves": "mix fixed notes with fully random ones",
+   "basis": "once"
+  },
+  {
+   "name": "Slow wander inside a held note",
+   "sweet": "1 to 9 semitones at 0.3 to 2 Hz",
+   "range": "0.5 to 34 semitones",
+   "below": "static",
+   "above": "the note loses its identity",
+   "moves": "pads take more than leads",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "You can hum the line of brightness although the pitch never changes.",
+  "No single step makes you turn the volume down, and none disappears.",
+  "Loop it for eight bars: a pattern appears and changes, but it never sounds like dice thrown without a purpose."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds repetitive although it is random",
+   "cause": "one source moves cutoff, pitch and tone together",
+   "fix": "use separate sources, or one source through different curves"
+  },
+  {
+   "hear": "Some steps jump out painfully",
+   "cause": "resonance lines up with a partial",
+   "fix": "limiter after the patch, less spread, or correct those steps by hand"
+  },
+  {
+   "hear": "A few steps drop into the sub",
+   "cause": "the cutoff range reaches too low",
+   "fix": "low cut after the patch, or raise the centre"
+  },
+  {
+   "hear": "A slow sweep under the random steps is not heard",
+   "cause": "the random range fills the whole travel",
+   "fix": "reduce the random range until the sweep shows"
+  },
+  {
+   "hear": "Clicks between steps",
+   "cause": "a sudden jump of level or sustain",
+   "fix": "shorten the notes, add a few ms of release"
+  },
+  {
+   "hear": "The good pass is gone",
+   "cause": "free random is new on each pass",
+   "fix": "render, or store the values as velocities or per-note data in the clip"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Repeatable random",
+   "change": "Random velocities in the clip, routed to the tone control. The same variety, but it plays back the same each time. Roll again until the riff is good, then slowly move base and depth so the rhythm mutates."
+  },
+  {
+   "name": "Chaos in two directions",
+   "change": "A chaotic attractor gives two outputs that belong together without repeating. Send one to the first cutoff and the other to the second cutoff, or one to grain position and one to the mix of three layers. Nearly every key press sounds different."
+  },
+  {
+   "name": "Build-up from a random cell",
+   "change": "Randomise three steps, loop them, lower the centre a little at each repeat, copy the passage lower again, then reverse it to climb back. Widen the spread over time."
+  },
+  {
+   "name": "Random octaves of the modulator",
+   "change": "Every four 16ths, a 25 % chance that the FM modulator drops another octave, one way only. The note stays, the tone falls into a wobble."
+  },
+  {
+   "name": "Random length",
+   "change": "Random value on the length of the pitch or filter envelope: each squelch falls at another speed."
+  },
+  {
+   "name": "Random strike on a tuned resonator",
+   "change": "Random formant, cutoff and pitch only for the short click that excites a key-tracked comb. The attack always differs, the tail is always in key."
+  },
+  {
+   "name": "New value on each hit of a drum loop",
+   "change": "Let the input open a gate that triggers the sample-and-hold, so each hit draws a new delay time or filter place."
+  }
+ ],
+ "notes": [
+  "Smooth random with a rate in Hz gives drift, stepped random gives notes, chaos gives slow turns that seem intended. Raise smoothing on a stepped source to reach the middle.",
+  "Random per voice makes a chord wide: each note reads another place in a sample or table.",
+  "Several players from one line: play it on two or three similar sounds and give each its own small random velocity and timing. Small independent differences read as people.",
+  "Random start position over a loop that is already in key makes a new riff on every pass. The same works with slices of a drum loop.",
+  "A random generator that writes a new pattern once a bar, with pitch change at 0 % and only gates and strengths random, keeps a squelch alive without leaving the key. The gate density sets how busy it is.",
+  "Two very different patches with the same notes and a 30 % chance each juggle the line between them.",
+  "Leave random pitch free and correct it afterwards with a scale-snapping spectral effect; the result keeps its gestures and lands in key.",
+  "In our own engine variation is never put on pitch or phase, so basses stay exact while their colour differs."
+ ],
+ "related": [
+  "random-fm-line",
+  "forest-fm-sequence",
+  "probability-and-sequencers",
+  "velocity-and-ghost-notes",
+  "lfo-shapes",
+  "band-pass-ringing",
+  "what-makes-a-sound-good"
+ ],
+ "terms": [
+  "sample and hold",
+  "s&h",
+  "chaos",
+  "lorenz",
+  "humanise",
+  "probability",
+  "one-note line",
+  "random",
+  "robotic",
+  "machine gun"
+ ]
+}

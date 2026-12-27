@@ -1,0 +1,168 @@
+{
+ "slug": "dub-bass",
+ "title": "Dub bass",
+ "section": "bass",
+ "summary": "A round, dark, played bass with soft starts, slides and holes. It leads the tune in dub, reggae and psydub.",
+ "choose": "Choose it at slow tempos, about 60 to 95 BPM (or double that count), when bass and drums must hold the track alone. Not for fast rolls: the soft attack smears there.",
+ "why": "Fingers on a thick string give a soft start, few high harmonics and a level that sinks slowly. Sliding between overlapping notes imitates a finger that stays on the string. The faint click of the pluck tells the ear that an instrument is playing, even when all the rest is synthetic.",
+ "steps": [
+  "One saw or triangle-like wave, one voice, phase randomness near 0 %.",
+  "Low-pass, dark: base cutoff 100 to 250 Hz, resonance 0 to 10 %, envelope depth 1 to 1.5 octaves.",
+  "Filter attack 10 to 20 ms, decay 300 to 600 ms, sustain 30 %. Level attack 5 to 10 ms, decay about 500 ms, sustain 60 %, release 60 to 120 ms.",
+  "Glide of 60 to 100 ms, active only when notes overlap.",
+  "Layer a very quiet sample of a muted bass guitar pluck, only its first 20 to 40 ms, 18 to 24 dB under the bass.",
+  "Light saturation, then a low-pass that follows the same envelope and removes the clicks the drive has made.",
+  "Optional chorus with frozen rate, 10 to 20 % mix, only above 200 Hz.",
+  "Write the line with 30 to 50 % rests and two or three slides per bar, in a minor or Phrygian scale.",
+  "Duck it in the kick's rhythm with a curve that has no sudden step. Make it mono at the very end."
+ ],
+ "settings": [
+  {
+   "name": "Level attack",
+   "sweet": "5 to 10 ms",
+   "range": "2 to 30 ms",
+   "below": "machine-like pluck",
+   "above": "late, no groove",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter attack",
+   "sweet": "10 to 20 ms",
+   "range": "3 to 80 ms",
+   "below": "a psytrance pluck",
+   "above": "sounds blown",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Base cutoff",
+   "sweet": "100 to 250 Hz",
+   "range": "60 to 500 Hz",
+   "below": "lost on small speakers",
+   "above": "a synth bass, not a string",
+   "moves": "open it a little for higher notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Glide",
+   "sweet": "60 to 100 ms",
+   "range": "30 to 250 ms",
+   "below": "steps",
+   "above": "seasick",
+   "moves": "slower tempo carries more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pluck layer level",
+   "sweet": "18 to 24 dB under the bass",
+   "range": "30 to 12 dB under",
+   "below": "synthetic",
+   "above": "a second instrument",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rests",
+   "sweet": "30 to 50 % of the steps",
+   "range": "20 to 70 %",
+   "below": "crowded",
+   "above": "nothing leads",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chorus mix, lows excluded",
+   "sweet": "10 to 20 %",
+   "range": "0 to 35 %",
+   "below": "no harm at this end",
+   "above": "hollow low end",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Final width",
+   "sweet": "0 % (mono)",
+   "range": "0 to 15 % (estimate)",
+   "below": "no harm at this end",
+   "above": "unsteady in a big room",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Bass and drums alone hold a full minute.",
+  "You notice where the bass is silent.",
+  "Slides feel like a hand, not like an effect."
+ ],
+ "faults": [
+  {
+   "hear": "Clicks at each kick",
+   "cause": "Ducking with a hard edge",
+   "fix": "Round the curve, 5 to 15 ms on each side"
+  },
+  {
+   "hear": "Clicks after the drive",
+   "cause": "The distortion sharpens the start of the note",
+   "fix": "A low-pass after it on the same envelope, or 3 ms more attack"
+  },
+  {
+   "hear": "Every note slides",
+   "cause": "Notes overlap throughout",
+   "fix": "Leave gaps, overlap only where you want the slide"
+  },
+  {
+   "hear": "Bass vanishes on small speakers",
+   "cause": "No harmonics above 150 Hz",
+   "fix": "3 to 6 dB more saturation, or raise the pluck layer"
+  },
+  {
+   "hear": "A melodic drum or guitar covers it",
+   "cause": "Shared band below 325 Hz",
+   "fix": "Duck only that band of the other part from the bass"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Guitar click instead of bass click",
+   "change": "A guitar pluck pitched down as the hidden attack. A little brighter."
+  },
+  {
+   "name": "Two basses",
+   "change": "Split the line between two patches, one deep, one with more tone."
+  },
+  {
+   "name": "Tone ride",
+   "change": "Open the tone slightly for higher notes and vary it from section to section. More natural than one fixed setting."
+  },
+  {
+   "name": "Alive but noisy",
+   "change": "Multiband compression at a low mix raises the string noise and room of the sound."
+  },
+  {
+   "name": "Deep, plain",
+   "change": "A sine with 2 to 4 dB of drive and the same envelopes, for steppers and techno-leaning dub."
+  }
+ ],
+ "notes": [
+  "The holes in the line make the groove as much as the slides do. When a melodic drum with a good low end plays beside the bass, let its low band sink only when the bass sounds. It then fills the holes.",
+  "Scale used in one full example: Phrygian. The step from the root to the flat second gives the dark colour.",
+  "In our own instrument's rules for this family: bass and drums alone must carry a minute before anything else comes in, and plain waves are played with weight and dirt."
+ ],
+ "related": [
+  "bass-patterns",
+  "glide-and-legato",
+  "bass-filter-envelope",
+  "psydub-structure",
+  "dub-chords",
+  "bendy-bass"
+ ],
+ "terms": [
+  "reggae bass",
+  "psydub bass",
+  "electric bass",
+  "steppers",
+  "sliding bass",
+  "fingered bass"
+ ]
+}

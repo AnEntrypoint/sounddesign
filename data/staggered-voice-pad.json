@@ -1,0 +1,135 @@
+{
+ "slug": "staggered-voice-pad",
+ "title": "Staggered voice pad",
+ "section": "space",
+ "summary": "A chord whose notes don't behave alike: they start, slide, open or bend at different moments. It turns a block chord into several players.",
+ "choose": "Take it when a pad chord sounds like one key press. It suits psydub, ambient and slow techno. Not for tight offbeat stabs, where all notes must hit together.",
+ "why": "The ear fuses notes that start and move together into one object. Differences of 20 ms and more in onset, or separate filter phases, let each note be heard as a voice, so the same chord sounds larger and wider.",
+ "steps": [
+  "Build one soft saw or wavetable voice with its own envelope and filter per note.",
+  "Restart the tone LFO for every note, so each note has its own place in the cycle.",
+  "Strum the chord: 20 to 60 ms between the notes, lowest first.",
+  "Give notes slightly different levels, 2 to 5 dB, and different filter depths.",
+  "For a chord that slides, use four one-voice synths, one chord note each, overlapping notes, and glide times of for example 180, 260, 350 and 480 ms.",
+  "Add chorus and a long reverb. Keep the lowest note dry and in the middle."
+ ],
+ "settings": [
+  {
+   "name": "Gap between notes",
+   "sweet": "20 to 60 ms",
+   "range": "5 to 200 ms",
+   "below": "still one block",
+   "above": "an arpeggio",
+   "basis": "estimate",
+   "moves": "shorter at fast tempo"
+  },
+  {
+   "name": "Unevenness of voices",
+   "sweet": "30 to 60 % of its travel",
+   "range": "15 to 80 %",
+   "below": "plain chord",
+   "above": "notes go missing",
+   "basis": "ours",
+   "moves": "about 20 % for rhythm chords, 50 % for pads"
+  },
+  {
+   "name": "Level spread",
+   "sweet": "2 to 5 dB",
+   "range": "1 to 10 dB",
+   "below": "equal voices",
+   "above": "the chord changes its name",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Glide, differing per voice",
+   "sweet": "150 to 500 ms",
+   "range": "50 ms to 2 s",
+   "below": "sounds like a normal chord change",
+   "above": "sour between the chords",
+   "basis": "estimate",
+   "moves": "longer for small steps"
+  },
+  {
+   "name": "LFO start",
+   "sweet": "new phase per note",
+   "range": "free or per note",
+   "below": "all notes sweep together",
+   "above": "a random one can start loud",
+   "basis": "several",
+   "moves": ""
+  },
+  {
+   "name": "Bend of the last note",
+   "sweet": "-12 semitones or +1 semitone",
+   "range": "-12 to +2 semitones",
+   "below": "not noticed",
+   "above": "the chord falls apart",
+   "basis": "once",
+   "moves": ""
+  },
+  {
+   "name": "Release while bending",
+   "sweet": "4 s to the maximum",
+   "range": "1 to 15 s",
+   "below": "the bend has nothing to move",
+   "above": "next chord blurs",
+   "basis": "once",
+   "moves": ""
+  }
+ ],
+ "right": [
+  "You can follow a single note inside the chord.",
+  "The change to the next chord sounds like several hands.",
+  "In mono the chord is still complete."
+ ],
+ "faults": [
+  {
+   "hear": "late against the beat",
+   "cause": "strum starts on the beat and ends after it",
+   "fix": "start the strum early, so its last note lands on the beat"
+  },
+  {
+   "hear": "seasick between chords",
+   "cause": "all voices glide by far with the same time",
+   "fix": "shorter glides for the outer voices, keep one common note still"
+  },
+  {
+   "hear": "no difference heard",
+   "cause": "voices share one filter",
+   "fix": "filter per voice, or one synth per note"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sinking tail",
+   "change": "Hold a chord, let go, and bend only the last played note down an octave while everything rings out. The rest of the chord stays put. Works with a +1 and -12 bend range."
+  },
+  {
+   "name": "Texture, middle and top",
+   "change": "Oscillator one well down in pitch as a throat-like texture, a detuned unison one higher for tension, a high sine for shine. The mix between them goes from a musical pad to dark cinema."
+  },
+  {
+   "name": "Old machine voices",
+   "change": "Fixed small offsets per voice for pan, drift, fine tune, envelope time and cutoff, and an LFO whose rate is moved by another LFO."
+  }
+ ],
+ "notes": [
+  "Sliding chords need a scale plan: keep to chords of one mode and test the order on a plain piano first."
+ ],
+ "related": [
+  "evolving-pad",
+  "dub-chords",
+  "glide-and-legato",
+  "stereo-width",
+  "melody-and-scale",
+  "random-per-note"
+ ],
+ "terms": [
+  "strum",
+  "chord glide",
+  "per-voice",
+  "mpe",
+  "uneven chord"
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "slug": "envelopes",
+ "title": "Envelopes",
+ "section": "synthesis",
+ "summary": "A curve started by each note that moves level, cutoff, FM amount or any other value. Its first 50 ms decide whether a sound reads as struck, plucked, blown or bowed.",
+ "choose": "Use an envelope when the movement must begin with the note. Use a one-shot curve locked to the tempo when a line of repeated short notes has to end exactly on the grid, as in a rolling bass. Take an LFO instead when the movement should repeat or run on across notes. If the shortest attack of a synth can still be heard, or a sustain of zero ends in a click, build plucks on another synth and keep that one for pads.",
+ "why": "The ear names a sound by its onset: how fast the level rises, how much brightness comes with it and how soon that brightness goes. Struck and plucked bodies lose their high partials first, so a cutoff or FM envelope that is shorter than the level envelope sounds natural. A wave that stops anywhere but at zero makes a step, and a step is a click with energy at all frequencies.",
+ "steps": [
+  "Set the level envelope first. Pluck or bass: attack 0 ms, decay about one note length, sustain down, release 5 to 20 ms. Pad: attack and release 2.5 to 4 s.",
+  "Give brightness its own envelope on the cutoff or the FM amount. Make it shorter than the level envelope, so the tone has closed before the tail is over.",
+  "For a bass or a pluck use two envelopes on the same cutoff and add them: a slow one for the body (60 to 110 ms) and a fast one with zero sustain for the bite (8 to 25 ms). Give each its own amount and keep the bite small.",
+  "Bend the decay. Strongly exponential gives a sharp pluck; a bulged curve that stays up and then falls gives body.",
+  "For repeated 16ths replace attack, decay, sustain and release by one drawn curve: one-shot, tempo-synced, 1/16 long, smoothing at 0, last point exactly zero. It needs no release stage, notes can be drawn full length and it holds at any tempo.",
+  "Give every sound with a resonator behind it (comb, ringing filter) a long release on the level envelope, or key-up cuts the ring off.",
+  "Listen to repeated notes, then to a single note in an empty bar. Repeated notes show overlap and clicks, the single note shows whether the tail has the right length."
+ ],
+ "settings": [
+  {
+   "name": "Attack, bass and pluck",
+   "sweet": "0 ms",
+   "range": "0 to 3 ms (end estimated)",
+   "below": "cannot go lower; with a random start phase the step can click",
+   "above": "the transient softens and the note sits behind the beat",
+   "moves": "a start phase at a zero crossing allows a true 0",
+   "basis": "several"
+  },
+  {
+   "name": "Attack and release, pad",
+   "sweet": "2.5 to 4 s",
+   "range": "0.2 to 8 s (ends estimated)",
+   "below": "the pad begins to read as a stab or an organ",
+   "above": "the chord arrives after it is needed and chords blur into each other",
+   "moves": "tempo and chord length; a slower chord change takes a longer attack",
+   "basis": "several"
+  },
+  {
+   "name": "Attack, played or soft bass",
+   "sweet": "5 to 20 ms",
+   "range": "2 to 60 ms",
+   "below": "it turns back into a hard pluck",
+   "above": "the note loses its place against the kick",
+   "moves": "glide and legato hide a longer attack",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter attack for a bass that opens late",
+   "sweet": "60 to 150 ms, set by the groove",
+   "range": "30 to 250 ms",
+   "below": "the opening is not heard as a movement",
+   "above": "the opening falls on the next beat",
+   "moves": "tempo; the opening should peak on an accent",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay of a rolling 16th",
+   "sweet": "exactly 1/16, reaching zero: 105 ms at 143 BPM",
+   "range": "60 to 100 % of a 16th (lower end estimated)",
+   "below": "the roll turns into ticks with holes",
+   "above": "notes overlap and their phases add or cancel",
+   "moves": "tempo",
+   "basis": "several"
+  },
+  {
+   "name": "Bite envelope on cutoff",
+   "sweet": "8 to 25 ms, sustain 0, a third of the body amount or less",
+   "range": "4 to 45 ms",
+   "below": "only a click is added",
+   "above": "it merges with the body and the attack turns dull",
+   "moves": "low notes need the longer end",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay, stab",
+   "sweet": "100 to 500 ms",
+   "range": "50 ms to 1.2 s (ends estimated)",
+   "below": "a tick without a chord",
+   "above": "it becomes a short pad and covers the next hit",
+   "moves": "tempo and how much delay follows",
+   "basis": "ours"
+  },
+  {
+   "name": "Release, short notes",
+   "sweet": "5 to 20 ms",
+   "range": "3 to 60 ms",
+   "below": "click at note end",
+   "above": "overlap with the next note; a synth with few voices steals them",
+   "moves": "shorten the drawn note by the release time, 20 ms for example",
+   "basis": "estimate"
+  },
+  {
+   "name": "Swell on cutoff, drive and resonance",
+   "sweet": "attack 0.5 to 1 s, sustain about 30 %, release 1.5 to 2 s like the level release",
+   "range": "0.2 to 3 s attack (ends estimated)",
+   "below": "reads as a hit",
+   "above": "the peak falls after the note is let go",
+   "moves": "note length: the peak belongs in the first half of the note",
+   "basis": "once"
+  },
+  {
+   "name": "Late layer (fundamental after breath, body after click)",
+   "sweet": "200 to 750 ms for a blown tone, 5 to 15 ms for a drum or stab",
+   "range": "2 ms to 1 s",
+   "below": "layers stack into one pointed peak",
+   "above": "two separate sounds are heard",
+   "moves": "750 ms was the taught upper value for a flute tone",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Soloed, a pluck is bright for less than half of its length and never clicks at its end.",
+  "On a scope a rolling line touches zero before each new note, and every note looks the same.",
+  "Changing the tempo doesn't open gaps or overlaps between the notes.",
+  "A kick or stab begins with a rounded first wave, not with one pointed spike higher than the rest."
+ ],
+ "faults": [
+  {
+   "hear": "Click at the start of notes",
+   "cause": "the wave starts away from zero, or the attack is 0 with a random phase",
+   "fix": "fix the start phase at a zero crossing; if that is not possible use 1 to 3 ms of attack"
+  },
+  {
+   "hear": "Click at the end of notes",
+   "cause": "release at 0, or a drawn curve that ends above zero",
+   "fix": "end the curve at zero, or use 5 to 20 ms release and shorten the notes by the same time"
+  },
+  {
+   "hear": "Short notes smear into each other",
+   "cause": "release or decay longer than the step",
+   "fix": "one-shot curve that ends at zero on the grid"
+  },
+  {
+   "hear": "Pluck sounds flat and electronic",
+   "cause": "one envelope moves level and tone alike",
+   "fix": "give the cutoff or FM amount a shorter, more curved envelope of its own"
+  },
+  {
+   "hear": "Resonator pluck is cut off dry",
+   "cause": "the level envelope closes the voice while the comb is ringing",
+   "fix": "long release on level, short envelope only on the exciter"
+  },
+  {
+   "hear": "Pops when sustain or level is random per note",
+   "cause": "the level jumps from one value to another",
+   "fix": "shorten the notes a little and add a few ms of release"
+  },
+  {
+   "hear": "Drawn snap sounds painfully sharp",
+   "cause": "smoothing 0 on a very steep curve",
+   "fix": "raise the smoothing by a hair, or bend the first segment"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Pad to pluck",
+   "change": "Keep the source and effects of a pad and put a short decay on its cutoff: attack 0, decay 150 to 300 ms, sustain 0. One raw sound now does two jobs."
+  },
+  {
+   "name": "Per-partial decay",
+   "change": "In an additive oscillator give every partial its own decay time: low ones long, high ones short, roughly a straight line or a steep curve after partial 2. It sounds like a filter closing, but phases stay fixed. A sharper curve is snappier."
+  },
+  {
+   "name": "Layered bands, each with its own curve",
+   "change": "Split a saw into harmonic 1, harmonics 2 and 3, and 4 upward. The top band gets the shortest curve, the low bands the longest. The staggered endings form a pluck with no filter at all. The same works as staggered openings for a slow pumping bass."
+  },
+  {
+   "name": "Stab with a built-in room",
+   "change": "Very strong transient, then a drop to a faint long tail (decay to about -25 dB, then a slow release). A delay of 5 to 15 ms before the envelope places it just behind the kick so it pokes out. Quiet unison and noise in the tail read as reverb."
+  },
+  {
+   "name": "Self-repeating sound",
+   "change": "A one-shot shape on level at 1/16 whose floor stays above zero, so a held note pulses and a tail remains between the steps."
+  },
+  {
+   "name": "Struck to bowed on one control",
+   "change": "Move the peak of the exciter envelope from the far left (a spike) to the middle (a slow rise and fall), lower its height and slow it at the same time, because a bow is much louder than a pluck."
+  }
+ ],
+ "notes": [
+  "A tempo-synced one-shot LFO is an envelope with any number of points. Its smoothing or rounding control must be at 0 for a hard start. Several synths are more exact this way than with their standard envelopes; a default attack may stand slightly above true 0.",
+  "Two ways to keep the last effect tidy: put a filter with a fast one-shot curve after chorus, distortion and delay, so the ring of the effects is gated too; or put the level curve on the oscillator so the reverb after it lives on.",
+  "Inside one falling sweep, such as a kick, the level envelope works like an equaliser: a dip at a given moment removes the frequency the sweep passes at that moment.",
+  "For a kick with a detached click, let the level dip for a few ms after the click and then bring the body in.",
+  "In our own work a one-voice sound that is struck again fades what was still sounding in 1 ms while the wave restarts; that is short enough to hide and long enough not to click. Edges of volume gates are rounded over about 3 ms.",
+  "A drum sampler works better with an attack-triggered envelope with its own short decay than with an envelope follower, because the follower copies the tail of the drum."
+ ],
+ "related": [
+  "lfo-shapes",
+  "pitch-envelopes",
+  "bass-filter-envelope",
+  "oscillator-phase",
+  "velocity-and-ghost-notes",
+  "kick-synthesis",
+  "comb-filters"
+ ],
+ "terms": [
+  "adsr",
+  "attack",
+  "decay",
+  "sustain",
+  "release",
+  "one-shot curve",
+  "pluck",
+  "swell",
+  "click",
+  "snappy",
+  "envelope follower"
+ ]
+}

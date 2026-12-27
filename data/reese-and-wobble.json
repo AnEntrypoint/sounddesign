@@ -1,0 +1,165 @@
+{
+ "slug": "reese-and-wobble",
+ "title": "Reese and wobble",
+ "section": "bass",
+ "summary": "Detuned saws whose slow beating makes a dark moving mass, and the wobble, a filter or pitch that swings in time.",
+ "choose": "Choose the reese for long low notes in drum and bass, techno, colour bass and cinematic parts. Choose the wobble when the bass itself should carry the rhythm. Neither fits under a fast roll.",
+ "why": "Two tones a few hertz apart grow louder and softer at the difference of their frequencies. With saws this happens at another speed for each harmonic, so the spectrum moves without any modulator. The same number of cents beats faster on higher notes.",
+ "steps": [
+  "Three to four saw voices, detune 8 to 15 cents in total, plus one saw that is never detuned and starts at a fixed phase. That one keeps the pitch clear.",
+  "Add a sine an octave down, mono, outside of all effects.",
+  "High-pass the saws at 100 to 150 Hz.",
+  "Low-pass 24 dB at 300 Hz to 1.5 kHz with resonance 0 to 15 %.",
+  "Drive: two or three stages of 6 to 12 dB each. Then a little width, then ducking from the kick.",
+  "For a wobble move the low-pass with a synced sine or triangle of 1/8 to 1/4, depth 2 octaves, and change the rate within the phrase.",
+  "Play the detune by hand: raise it together with the cutoff for a gesture and let it go back."
+ ],
+ "settings": [
+  {
+   "name": "Detune, total",
+   "sweet": "8 to 15 cents",
+   "range": "2 to 50 cents",
+   "below": "nearly still",
+   "above": "sour, a chorus of its own",
+   "moves": "lower notes need more for the same speed",
+   "basis": "estimate"
+  },
+  {
+   "name": "Voices",
+   "sweet": "4",
+   "range": "2 to 9",
+   "below": "thin",
+   "above": "a wash without pitch",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Speed of the beating",
+   "sweet": "0.5 to 4 Hz at the root",
+   "range": "0.1 to 10 Hz",
+   "below": "static",
+   "above": "a tremolo",
+   "moves": "detune and pitch",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass",
+   "sweet": "300 Hz to 1.5 kHz",
+   "range": "120 Hz to 6 kHz",
+   "below": "a hum",
+   "above": "a supersaw",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wobble rate",
+   "sweet": "1/8 to 1/4",
+   "range": "1/32 to 1 bar",
+   "below": "slow sweep, a pad",
+   "above": "a buzz",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wobble depth",
+   "sweet": "24 semitones on the cutoff",
+   "range": "7 to 48 semitones",
+   "below": "no harm at this end",
+   "above": "silent gaps",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut on the saws",
+   "sweet": "100 to 150 Hz",
+   "range": "70 to 250 Hz",
+   "below": "sub comes and goes",
+   "above": "hollow",
+   "moves": "root",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch wheel on a detuned pair",
+   "sweet": "+1 / -1 semitone",
+   "range": "0.3 to 12 semitones",
+   "below": "no harm at this end",
+   "above": "no harm at this end",
+   "moves": "small for leads, an octave for a dramatic turn",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "A single held note stays interesting for four bars.",
+  "The sub is steady on the meter while the mids move.",
+  "The pitch is clear although nothing stands still."
+ ],
+ "faults": [
+  {
+   "hear": "Low end comes and goes",
+   "cause": "The detuned voices reach the sub",
+   "fix": "Cut them and use one fixed sine"
+  },
+  {
+   "hear": "Sounds like a trance lead",
+   "cause": "Too bright, too many voices",
+   "fix": "Low-pass below 1.5 kHz, 3 to 4 voices"
+  },
+  {
+   "hear": "Every pass is different",
+   "cause": "Random start phases",
+   "fix": "Fix them, or record several passes and pick one"
+  },
+  {
+   "hear": "Distortion flattens the movement",
+   "cause": "Too much level into it",
+   "fix": "Less drive, or detune more before it"
+  },
+  {
+   "hear": "Wobble feels stiff",
+   "cause": "One rate all the time",
+   "fix": "Change between 1/8, 1/8 triplet and 1/4 inside the bar"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Brassy swell",
+   "change": "Nine saw voices, small detune, low-pass at 25 to 30 %, opened by a swell of 500 to 1000 ms attack. A resonant peak before the drive rises only at the top of the swell. Two distortions, limiting, a low cut near 350 to 400 Hz, then big reverbs. Low notes read as a reese, middle ones as brass. As a rare hit, one note of a bar in four bars."
+  },
+  {
+   "name": "Singing reese that falls into a rhythm",
+   "change": "Four voices and a sine an octave down. Vibrato on pitch by key pressure after a bend of an octave up. At the end the pitch falls by up to 75 semitones: the beating slows down into separate clicks. Cut that end out, stretch it until the clicks sit on the grid and place drums on them."
+  },
+  {
+   "name": "Played detune",
+   "change": "One steady saw and one saw with 4 voices at 2 % detune. One control raises the fine tuning of the second and the low-pass together."
+  },
+  {
+   "name": "High-pass wobble",
+   "change": "A high-pass that swings gently on the normal bass, only in fills and intros."
+  },
+  {
+   "name": "Moving table",
+   "change": "Sweep a dispersed saw through filters, clipping and dispersion, render it each time into a table, keep about ten different frames and move the position. The motion is then part of the oscillator."
+  }
+ ],
+ "notes": [
+  "An odd number of voices keeps one voice in the middle and so a firmer centre.",
+  "For a reese with stable lows but wide mids, split odd and even harmonics to the sides and leave the first harmonic out."
+ ],
+ "related": [
+  "growl-bass",
+  "unison-and-detune",
+  "bass-sub-and-harmonics",
+  "lfo-shapes",
+  "techno-growl-lead",
+  "distortion-chains"
+ ],
+ "terms": [
+  "reese",
+  "wobble",
+  "dnb bass",
+  "detuned bass",
+  "neuro reese",
+  "whisper wobble"
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "slug": "glass-textures",
+ "title": "Glass textures",
+ "section": "space",
+ "summary": "High, shiny, slightly out of ratio tones that sparkle one by one or smear into a shimmering cloud.",
+ "choose": "Take them for the top layer of psychedelic and ambient scenes, 1 kHz and up, where a pad would be too soft. Don't put them over busy hats: they share the same place.",
+ "why": "Glass has few partials, far apart and not in a harmonic row, with little damping. Changing that set at every strike gives endless variety without a change of note.",
+ "steps": [
+  "Take an additive or partial-based source with a triangle, or nearly a sine, as the base. A saw becomes chaos, a pure sine leaves nothing to displace.",
+  "Displace the partials above the second by random amounts, 20 to 60 % of the distance to the next partial.",
+  "Draw a new random set at each strike with sample and hold.",
+  "Strike with a looped envelope in 16ths: attack 1 ms, decay 120 to 400 ms.",
+  "Put one control on the rate of strikes and of the random together, so the whole sequence speeds up and slows down.",
+  "Hold one note of the key.",
+  "For the cloud: delay each frequency band by its own time, 50 to 800 ms, without feedback, let the curve of times drift slowly, then a very large reverb."
+ ],
+ "settings": [
+  {
+   "name": "Displacement of partials",
+   "sweet": "20 to 60 % of the spacing",
+   "range": "5 to 100 %",
+   "below": "a plain triangle pluck",
+   "above": "metal noise",
+   "basis": "estimate",
+   "moves": "less for low notes"
+  },
+  {
+   "name": "New set",
+   "sweet": "every 16th or every strike",
+   "range": "each 32nd to each bar",
+   "below": "one bell repeated",
+   "above": "glitter without shape",
+   "basis": "several",
+   "moves": ""
+  },
+  {
+   "name": "Decay",
+   "sweet": "120 to 400 ms",
+   "range": "40 ms to 2 s",
+   "below": "ticks",
+   "above": "sets overlap to a cluster",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Note",
+   "sweet": "C5 to C6",
+   "range": "C3 to C7",
+   "below": "bell drone",
+   "above": "only hats",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Band delay spread",
+   "sweet": "50 to 800 ms",
+   "range": "10 ms to 3 s",
+   "below": "a chirp",
+   "above": "the rhythm is gone",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Low cut",
+   "sweet": "600 Hz to 1 kHz",
+   "range": "300 Hz to 2 kHz",
+   "below": "clouds the leads",
+   "above": "thin tinsel",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Reverb time",
+   "sweet": "6 to 15 s",
+   "range": "2 to 40 s",
+   "below": "dry clicks",
+   "above": "a constant hiss",
+   "basis": "estimate",
+   "moves": ""
+  }
+ ],
+ "right": [
+  "The pitch centre stays the held note, only the colour jumps.",
+  "Each strike is new but the family is the same.",
+  "It doesn't hurt at loud level: no peak above 4 kHz stands out by more than 10 dB."
+ ],
+ "faults": [
+  {
+   "hear": "noise instead of glass",
+   "cause": "source too rich",
+   "fix": "triangle base, fewer partials"
+  },
+  {
+   "hear": "stabs of pain",
+   "cause": "a random partial lands at 2.5 to 4 kHz with full level",
+   "fix": "gentle dip at 3 kHz, or limit the random range"
+  },
+  {
+   "hear": "sounds like a chord in a wrong key",
+   "cause": "low partials are displaced",
+   "fix": "keep partials 1 and 2 in place"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Swell instead of strikes",
+   "change": "A slow LFO in quarter notes on level and random set together."
+  },
+  {
+   "name": "Towards reverse",
+   "change": "Turn the smear's envelope from falling to rising: the cloud swells into each hit like a reversed cymbal, without a render."
+  },
+  {
+   "name": "Glass from noise",
+   "change": "Smoothed single bands of a noise recording, kept by a spectral filter, blurred and shifted by some Hz. Print and repeat with stronger settings each pass."
+  },
+  {
+   "name": "Glass drum",
+   "change": "A short click into a resonator with metal or glass ratios, model shape moved by an envelope."
+  }
+ ],
+ "notes": [
+  "Random on the partial set is more useful here than random on pitch: the key stays safe.",
+  "Four delay curves blended by one drifting two-axis random never return to the same smear."
+ ],
+ "related": [
+  "bells-and-mallets",
+  "all-pass-dispersion",
+  "random-per-note",
+  "spectral-filtering",
+  "generative-patches",
+  "reverb-choices"
+ ],
+ "terms": [
+  "crystal",
+  "shimmer",
+  "sparkle",
+  "additive",
+  "dispersion",
+  "tinkle"
+ ]
+}

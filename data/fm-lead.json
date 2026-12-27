@@ -1,0 +1,200 @@
+{
+ "slug": "fm-lead",
+ "title": "FM lead",
+ "section": "leads",
+ "summary": "A two operator FM tone turned into a lead by what follows it: a slow chorus, a folder or distortion, and a resonant high-pass that is played by hand. It cuts through a full mix with very little low end.",
+ "choose": "Choose it for the main line of a dense psytrance section, for short dry riffs and for a hard digital tone that still has a clear pitch. For a different timbre on every step take the random FM line. For a warm singing line take the glide lead or a saw. If the line has chords, FM into distortion turns to mud: use the gated chord lead.",
+ "why": "One sine moving the phase of another gives sidebands around the carrier, spaced by the modulator frequency. Two sines are few enough partials that a folder or clipper makes ordered new ones instead of noise. A chorus before the distortion gives the distortion a slightly moving input, so even a short static note has a living tail. The resonant high-pass after it decides which part of that spectrum is loud, which the ear follows like a melody of its own.",
+ "steps": [
+  "Set a sine carrier. Add a sine modulator 24 semitones lower with its own output off. Use one voice, legato, with 5 to 20 ms of glide.",
+  "Raise the FM depth until the tone is clearly edgy but the pitch is still certain, about index 2 to 4.",
+  "Put a 24 dB high-pass right after the oscillators, cutoff about one to two octaves below the carrier, resonance about 80 %. It thins the lows before they reach the distortion.",
+  "Add a chorus with a very slow rate, 0.05 to 0.3 Hz, at 20 to 40 % mix. Keep it before the distortion.",
+  "Add a wavefolder with about 20 dB of drive but only 25 % mix, so the clean tone stays in charge.",
+  "Add a second 24 dB high-pass after the folder with 15 to 20 % resonance. Put its cutoff on one control and cut the ends of its travel to the part where you still hear a change. Let the same control raise the resonance a little at the top.",
+  "Even out the sweep with a gentle compressor at low mix. Then add a small reverb and a dotted eighth ping-pong delay, both filtered and low.",
+  "Write a few long main notes that always play. Between them put short notes that only play about half of the time. Leave gaps and let the delay fill them.",
+  "Cut everything below 150 to 250 Hz and some low mids at the end."
+ ],
+ "settings": [
+  {
+   "name": "Modulator pitch below carrier",
+   "sweet": "24 semitones",
+   "range": "36 below to 24 above",
+   "below": "slow roughness, pitch gets unsure",
+   "above": "thin, bell like and glassy",
+   "moves": "lower carrier notes need a higher modulator",
+   "basis": "once"
+  },
+  {
+   "name": "FM index",
+   "sweet": "2 to 4",
+   "range": "0.5 to 8",
+   "below": "nearly a sine, distortion does all the work",
+   "above": "noise without a clear note, aliasing on high notes",
+   "moves": "less at high notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance of the high-pass before the drive",
+   "sweet": "80 %",
+   "range": "30 to 90 %",
+   "below": "drive sounds flat and even",
+   "above": "one whistling tone rules the line",
+   "moves": "lower it when the drive goes up",
+   "basis": "once"
+  },
+  {
+   "name": "Chorus rate",
+   "sweet": "0.05 to 0.3 Hz",
+   "range": "0 to 1 Hz",
+   "below": "frozen comb colour, also usable",
+   "above": "seasick pitch wobble",
+   "moves": "depth: deeper needs slower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Folder drive",
+   "sweet": "20 dB at 25 % mix",
+   "range": "6 to 30 dB at 15 to 60 % mix",
+   "below": "polite and thin",
+   "above": "buzz without pitch",
+   "moves": "FM index: more FM needs less drive",
+   "basis": "once"
+  },
+  {
+   "name": "Resonance of the played high-pass",
+   "sweet": "15 to 20 %",
+   "range": "5 to 50 %",
+   "below": "sweep is only a loss of level",
+   "above": "whistle at the top of the sweep",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Travel of the played high-pass",
+   "sweet": "200 Hz to 3 kHz",
+   "range": "100 Hz to 6 kHz",
+   "below": "fights the bass",
+   "above": "only fizz is left",
+   "moves": "key: move it with the root",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chance of the short fill notes",
+   "sweet": "50 %",
+   "range": "20 to 75 %",
+   "below": "line falls apart into single notes",
+   "above": "no rests, tiring",
+   "moves": "faster tempo wants fewer",
+   "basis": "once"
+  },
+  {
+   "name": "Delay time",
+   "sweet": "dotted eighth",
+   "range": "sixteenth to dotted quarter",
+   "below": "smears the attack",
+   "above": "echo reads as a second part",
+   "moves": "310 ms at 145 BPM",
+   "basis": "several"
+  },
+  {
+   "name": "Glide",
+   "sweet": "5 to 20 ms",
+   "range": "0 to 60 ms",
+   "below": "hard steps, fine for robotic lines",
+   "above": "staccato notes never reach pitch",
+   "moves": "shorter notes need less",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can sing the notes after one listen, although the tone is rough.",
+  "Turning the played high-pass changes the vowel of the line, and its level stays within about 4 dB.",
+  "With effects off the notes have rests between them. With effects on the rests are filled but the next attack is still clear.",
+  "The band from 2 to 5 kHz is not louder than the band below it."
+ ],
+ "faults": [
+  {
+   "hear": "Harsh and noisy, no pitch",
+   "cause": "too much FM into too much drive",
+   "fix": "halve the FM index first, then lower the drive mix to 25 %"
+  },
+  {
+   "hear": "Short notes sound dead",
+   "cause": "chorus sits after the distortion or is missing",
+   "fix": "move a slow chorus in front of the distortion"
+  },
+  {
+   "hear": "Level jumps while sweeping",
+   "cause": "resonance peak passes strong partials",
+   "fix": "lower the resonance to 15 %, add a compressor at 20 to 30 % mix, trim the travel"
+  },
+  {
+   "hear": "Every hit is a copy",
+   "cause": "fixed phase and no velocity use",
+   "fix": "leave the start phase random, or send velocity to 5 to 15 % of the FM depth"
+  },
+  {
+   "hear": "Lead and bass blur",
+   "cause": "low sidebands of the low modulator",
+   "fix": "raise the first high-pass or raise the modulator by an octave"
+  },
+  {
+   "hear": "Static after four bars",
+   "cause": "only the notes change",
+   "fix": "draw the played high-pass over 4 to 8 bars, or step the modulator by octaves"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Tone made by the effects",
+   "change": "Leave the FM depth at maximum and still, with a little operator feedback for top. Order: chorus, resonant high-pass, distortion, optional second distortion, delay last. Now the high-pass in front of the drive is the only tone control. Keep its range narrow. Feedback is the second control. Stepping the cutoff on every note is possible but soon too much."
+  },
+  {
+   "name": "Two filters steered by chaos",
+   "change": "Put two filters in series after the FM, for example a high-pass and a band-pass. Steer each cutoff from another output of one chaotic source, plus a small random amount on one of them. Nearly every key press then sounds different but related. Follow with a gate pattern mixed below 100 %, a stereo widener and light EQ. Swapping one filter type gives the same behaviour in a new colour."
+  },
+  {
+   "name": "Leaping timbre on a still note",
+   "change": "Step the octave of the modulator with a slow bipolar step pattern of half a bar to one bar, at low depth. The note stays and the tone jumps. Moving the modulator usually sounds better than moving the carrier. The same steps can pan: several centre steps, then left, right, left, right, then centre."
+  },
+  {
+   "name": "FM pluck with a filter",
+   "change": "Saw carrier, sine modulator one octave down. Amp sustain 0, decay sets the length. Give the low-pass its own envelope that is shorter than the amp decay, resonance low. Compress in one band at part mix and add slight distortion. Render a low and a high octave and several takes, since the phase differs, and keep the best."
+  },
+  {
+   "name": "Soft bell pluck",
+   "change": "Pure sine carrier, modulator about two octaves up. FM only in the first 10 to 60 ms, body stays a sine. Add a tiny upward pitch blip on the attack whose depth follows velocity. If you hear it as a blip, it is too much. Let velocity also leave a little constant FM on hard notes. Played low, the same patch is a hollow bass."
+  },
+  {
+   "name": "Chewy to round",
+   "change": "Feed the modulator with a wave that morphs between a sine and a squeezed sine. Send an envelope to FM depth and let velocity change the curve of that envelope, not its amount: soft notes click, hard notes are full. Follow with a comb, distortion, a high-pass against boxiness, and a filter that takes a new fixed cutoff from a list on each note."
+  }
+ ],
+ "notes": [
+  "The melody can be very small: two notes up, two notes up, one up, three times, then a falling arpeggio is enough when the tone moves.",
+  "Kinds of FM: phase modulation as in classic digital synths is clean and controlled. Through-zero frequency modulation is grittier. Modified FM is much smoother. Take the smoothest one that still cuts.",
+  "For a way into the drop, slow the rate of the modulation or turn its steps into ramps, record it, and use short cuts just before the line enters.",
+  "Render the line dry, keep the delay on the audio channel, duplicate the synth, change one thing and render again. Four or five versions that share the notes keep a line alive over a whole track.",
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+ ],
+ "related": [
+  "random-fm-line",
+  "forest-fm-sequence",
+  "robotic-lead",
+  "fm-basics",
+  "fm-ratios-and-operators",
+  "waveshaping-and-folding",
+  "bells-and-mallets"
+ ],
+ "terms": [
+  "fm",
+  "frequency modulation",
+  "psytrance lead",
+  "metallic",
+  "digital",
+  "folded",
+  "operator"
+ ]
+}

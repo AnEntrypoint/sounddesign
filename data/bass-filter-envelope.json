@@ -1,0 +1,189 @@
+{
+ "slug": "bass-filter-envelope",
+ "title": "Bass filter envelope",
+ "section": "bass",
+ "summary": "How the brightness of a bass note moves in time. It decides more about punch, weight and character than the choice of wave.",
+ "choose": "Use it on every bass that starts from a rich wave. For the cleanest phase, or when each part of the spectrum needs its own length, use per-band or per-harmonic decays instead (bass-sub-and-harmonics). A pure sub needs none.",
+ "why": "A bright start of a few milliseconds is heard as a hit, the following fall as the body of a string or skin. Two falls of different speed imitate this better than one, since real plucks lose their top much faster than their middle. The ear measures a bass by its first 30 ms.",
+ "steps": [
+  "Start with resonance 0 %, base cutoff at the note, key tracking 100 %.",
+  "Set one decay that ends with the note and turn up its depth until the note speaks. This is the body.",
+  "Add a second, much shorter decay to the same cutoff and raise its depth until the hit is clear, then take a quarter of it away.",
+  "Bend both curves inward so that they fall fast at first and slowly later.",
+  "Set sustain: 0 for a drum-like note, 30 % for a rounder one.",
+  "Let velocity scale the depth of the short decay first, then of the long one.",
+  "Match the level curve last. It must be at zero when the next note starts.",
+  "Sweep over the whole range you play and check that low and high notes have the same character."
+ ],
+ "settings": [
+  {
+   "name": "Attack",
+   "sweet": "0 ms",
+   "range": "0 to 1 ms for a pluck",
+   "below": "no harm at this end",
+   "above": "a soft edge, the note arrives late",
+   "moves": "dub and garage want more, see variants",
+   "basis": "several"
+  },
+  {
+   "name": "Body decay",
+   "sweet": "70 to 100 % of the note",
+   "range": "40 to 120 % of the note",
+   "below": "a tick",
+   "above": "the next note starts bright and blurred",
+   "moves": "note length",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bite decay",
+   "sweet": "10 to 20 ms",
+   "range": "4 to 40 ms",
+   "below": "inaudible",
+   "above": "becomes a second body",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sustain of the filter",
+   "sweet": "0 to 30 %",
+   "range": "0 to 60 %",
+   "below": "very dry",
+   "above": "a buzz without shape",
+   "moves": "higher for offbeat notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Key tracking",
+   "sweet": "100 %",
+   "range": "50 to 100 % (estimate)",
+   "below": "high notes turn dull",
+   "above": "above 100 % high notes get sharp",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Base cutoff",
+   "sweet": "at the note's fundamental",
+   "range": "-12 to +24 semitones from it (estimate)",
+   "below": "the fundamental itself is filtered away",
+   "above": "always buzzing",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Velocity to depth",
+   "sweet": "6 to 12 semitones",
+   "range": "0 to 24 semitones",
+   "below": "no accents",
+   "above": "soft notes vanish",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slow attack for an opening note",
+   "sweet": "60 to 120 ms",
+   "range": "20 to 250 ms",
+   "below": "reads as a pluck",
+   "above": "reads as a swell that comes late",
+   "moves": "match it to the groove, about a 1/16 to 1/8",
+   "basis": "estimate"
+  },
+  {
+   "name": "Smoothing of drawn curves",
+   "sweet": "0",
+   "range": "0 to 2 ms (estimate)",
+   "below": "no harm at this end",
+   "above": "the hit is rounded off",
+   "moves": "",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "The note reads as one event, not as click plus tone.",
+  "Turning the short envelope off makes the bass step back, turning it on brings it forward without any gain.",
+  "Soft notes are darker, not only quieter."
+ ],
+ "faults": [
+  {
+   "hear": "Clicky but weak",
+   "cause": "Only the short envelope does the work",
+   "fix": "Raise the depth of the long one, lower that of the short one by 6 semitones"
+  },
+  {
+   "hear": "Whistle or bounce in the fall",
+   "cause": "Resonance",
+   "fix": "0 % for rolling bass, 25 to 50 % only for acid and rubber sounds"
+  },
+  {
+   "hear": "Dull on high notes",
+   "cause": "No key tracking",
+   "fix": "Set 100 % and trim the depth again"
+  },
+  {
+   "hear": "Low notes lose their floor",
+   "cause": "The cutoff falls under the fundamental",
+   "fix": "Raise the base to the note"
+  },
+  {
+   "hear": "Timing feels loose",
+   "cause": "Slow or stepped envelopes in the synth",
+   "fix": "Use a one-shot LFO at 1/16 with smoothing 0"
+  },
+  {
+   "hear": "Click at the end of the note",
+   "cause": "Level is cut off while the filter is still open",
+   "fix": "End the level at zero, or let the filter envelope be shorter than the level envelope"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Opening note (garage, whomp)",
+   "change": "Filter attack 60 to 120 ms so that the note opens after it has started. A second low-pass before a soft clipper makes the same move, a last high cut without resonance removes the fizz of the open filter."
+  },
+  {
+   "name": "Played bass (dub)",
+   "change": "5 to 20 ms attack on filter and level, medium decay, some sustain. Loses the machine edge."
+  },
+  {
+   "name": "Resonance with its own envelope",
+   "change": "A second decay on resonance, 50 to 300 ms, gives a rubber twang that dies before the note does."
+  },
+  {
+   "name": "Synced curve",
+   "change": "One-shot 1/16 for filter and level. Notes can be drawn full length and it holds at every tempo."
+  },
+  {
+   "name": "Per-harmonic decay",
+   "change": "Decay time as a falling curve over the harmonic number. Same musical result, no phase shift, needs an additive oscillator."
+  },
+  {
+   "name": "Staggered bands",
+   "change": "Each band of the bass fades in at another moment. The sum sweeps without any filter."
+  },
+  {
+   "name": "Second filter only for colour",
+   "change": "Leave the sub and harmonics 2 and 3 dry and send only the top through a driven filter."
+  }
+ ],
+ "notes": [
+  "Low-pass slope for psytrance bass: 18 dB sits between 12 dB, which leaves buzz, and 24 dB, which closes too fast.",
+  "Several layers must go through one filter per voice with one envelope. Two separate envelopes don't always restart at the same instant.",
+  "In our own instrument, opening times of 1 to 20 ms read as a pluck and 0.2 to 2 s as a pad. A resonance that falls over 50 to 300 ms reads as a twang."
+ ],
+ "related": [
+  "rolling-psytrance-bass",
+  "envelopes",
+  "filters-and-key-tracking",
+  "bass-sub-and-harmonics",
+  "dub-bass",
+  "square-saw-bass"
+ ],
+ "terms": [
+  "cutoff envelope",
+  "pluck",
+  "body and bite",
+  "whomp",
+  "bass punch",
+  "filter decay"
+ ]
+}

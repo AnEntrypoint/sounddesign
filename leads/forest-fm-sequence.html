@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forest FM sequence | sounddesign</title>
+<meta name="description" content="A long held FM tone that changes its colour on every sixteenth. One random value moves several targets through different curves.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../index.html">sounddesign</a><nav><a href="../index.html#synthesis">Synthesis</a><a href="../index.html#bass">Bass</a><a href="../index.html#leads">Leads and stabs</a><a href="../index.html#space">Pads and atmospheres</a></nav></header>
+<main>
+<p class="crumb"><a href="../index.html#leads">Leads and stabs</a></p>
+<h1>Forest FM sequence</h1>
+<p class="lead">A long held FM tone that changes its colour on every sixteenth. One random value moves several targets through different curves.</p>
+<h2 id="choose">When to choose it</h2><p>Choose it for the dark murmuring middle layer of forest and night psytrance, under or between sparse leads. Widen its octave range for very fast styles. It is no hook: for that take the FM lead. For separate hits take the random FM line.</p>
+<h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table><thead><tr><th>Setting</th><th>Sweet spot</th><th>Furthest usable</th><th>Too low</th><th>Too high</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>
+<tr><th scope="row">FM depth</th><td class="sweet">64 to 65 %</td><td>30 to 85 %</td><td>plain hum</td><td>steps turn to noise</td><td>what your control calls full; about index 3 to 6</td><td><span class="b once" title="taught once">once</span></td></tr>
+<tr><th scope="row">Modulator pitch</th><td class="sweet">24 semitones below</td><td>12 to 36 below</td><td>loses the growl</td><td>separate wobbles</td><td></td><td><span class="b once" title="taught once">once</span></td></tr>
+<tr><th scope="row">Random step</th><td class="sweet">1/16</td><td>1/32 to 1/8</td><td>fizz</td><td>too slow to drive</td><td></td><td><span class="b once" title="taught once">once</span></td></tr>
+<tr><th scope="row">Floor of the level curve</th><td class="sweet">20 to 40 %</td><td>10 to 70 %</td><td>chopped, no longer one tone</td><td>no pulse</td><td>the floor must not be zero</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Cutoff travel</th><td class="sweet">400 Hz to 4 kHz</td><td>200 Hz to 7 kHz</td><td>collides with the bass</td><td>hiss</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Dip against ringing</th><td class="sweet">3 kHz, 2 to 5 dB</td><td>2 to 4.5 kHz, 0 to 8 dB</td><td>piercing</td><td>line sinks behind the drums</td><td>the frequency is taught, the amount is our estimate</td><td><span class="b once" title="taught once">once</span></td></tr>
+<tr><th scope="row">Octave steps of the carrier</th><td class="sweet">0 to 1 octave</td><td>0 to 3 octaves</td><td>dark and even</td><td>jumpy, very fast styles only</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Resonator mix</th><td class="sweet">15 to 30 %</td><td>5 to 50 %</td><td>no body</td><td>one note booms through</td><td>tune it to the root</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+</tbody></table></div>
+<h2 id="steps">Build it</h2><ol><li>Sine carrier, sine modulator two octaves lower and silent itself. FM depth about 65 % of a control that reaches full noise at the top.</li><li>Bend the modulator wave a little. Slightly one way gives a low swaying tone. Nearly all the way to the other side gives wobble.</li><li>Use a four pole low-pass with a little resonance and drive. Limit its travel to the mids and upper mids, about 400 Hz to 4 kHz.</li><li>Hold long root notes. Shape the level with a synced 1/16 curve that falls like a decay and stops at 20 to 40 %, not at zero.</li><li>Take one tempo synced, mono sample and hold source at 1/16. Send it to FM depth and to cutoff, and if you like to the octave of the carrier.</li><li>Give each target its own curve. A curve that bulges upward favours high values, one that sags favours low ones. Then lower all depths a little.</li><li>Cut the lows with a filter that has a small bump at its corner. Dip 3 kHz if it rings.</li><li>Mix in a low resonator tuned to the root, or a comb for a detuned colour. If the comb booms, cut the boom after it.</li><li>Render minutes of it without delay. Cut the best pieces and put delay and reverb on the cuts.</li></ol><h2 id="why">Why it works</h2><p>A single random value per step keeps all changes together, so each step sounds like one event. Different response curves stop the targets from moving in parallel, so the same values are not heard as a loop. A level dip on each step that never reaches zero gives rhythm without cutting the tone.</p><h2 id="right">How to tell it is right</h2><ul><li>It sounds held and rhythmic at the same time.</li><li>You cannot tell after how many steps it repeats, yet it never leaves the root.</li><li>The kick and bass lose nothing when it enters.</li><li>Three versions with other octaves sound like relatives.</li></ul>
+<h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>Sounds like a loop</td><td>all targets move the same way</td><td>use a different curve for each, one bulging and one sagging</td></tr><tr><td>Hollow holes between the steps</td><td>level curve reaches zero</td><td>raise the floor to 20 to 40 %</td></tr><tr><td>Painful ring</td><td>resonance and FM meet near 3 kHz</td><td>dip there by 2 to 5 dB, lower the resonance</td></tr><tr><td>Boom on some steps</td><td>comb or resonator feeds the lows</td><td>high-pass the comb return</td></tr><tr><td>Cut tails after editing</td><td>delay was printed</td><td>render dry, add delay after the cutting</td></tr></tbody></table></div>
+<h2 id="variants">Variants</h2><dl><dt>Low and swaying</dt><dd>Bend the modulator slightly to one side, carrier an octave down, octave steps off.</dd><dt>Fast and high</dt><dd>Allow two to three octaves of steps and a brighter cutoff range. Shorten the level curve.</dd><dt>Answering voices</dt><dd>Keep patch and random source. Render three takes that differ only in octave and wave bend. Place them as question and answer. They share a character because they share the source.</dd></dl>
+<h2 id="notes">Further notes</h2><ul><li>Hold the notes legato, so the envelope of the level curve is the only rhythm.</li><li>The low cut with a bump lets the low part of the rhythm through although the sub is gone.</li><li>Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.</li></ul>
+<h2 id="related">Related</h2><p class="rel"><a href="../leads/random-fm-line.html">Random FM line</a> <a href="../leads/fm-lead.html">FM lead</a> <a href="../synthesis/lfo-shapes.html">LFO shapes and rates</a> <a href="../synthesis/random-per-note.html">Random values per note</a></p>
+<p class="raw"><a href="../data/forest-fm-sequence.json">This page as JSON</a></p>
+</main>
+<footer>A working reference for building sounds. Values are what we expect to hold; each one is marked with what it rests on.</footer>
+</body>
+</html>

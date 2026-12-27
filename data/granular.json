@@ -1,0 +1,217 @@
+{
+ "slug": "granular",
+ "title": "Granular synthesis",
+ "section": "synthesis",
+ "summary": "Playing a recording as many short pieces. Position, length, density and randomness of the pieces decide whether it is a stutter, a rhythm, a cloud or a steady pad.",
+ "choose": "Choose it to hold a moment of a recording for ever, to make pads and loops from your own material, and to stutter a voice by hand. For a clean tuned lead take one looped cycle instead. For short clicks used as a pitch see the page on pitched microsound.",
+ "why": "Each piece has a soft window, so many of them overlap without clicks. Pitch comes from the material inside the piece, time from where the next piece is taken, so the two are separate. Long pieces keep the pitch of the source. Pieces shorter than a few cycles lose it and take the pitch of their own repeat rate. Small random differences hide the repeats.",
+ "steps": [
+  "Prepare the source: remove noise, low-cut the rumble, cut out silence, normalise, find its pitch and set the root key.",
+  "For chords use a source that holds only root, octaves and an occasional fifth, then no chord clashes.",
+  "Freeze the play position: the head stands still and only a hand or a modulator moves it.",
+  "Set the length: 80 to 300 ms for a wash, 10 to 40 ms for a stutter or a texture.",
+  "Set 4 to 8 overlapping pieces for a pad, 1 or 2 for a stutter.",
+  "Add small random values for position, pan, level and pitch. Let some pieces play backwards.",
+  "Give each voice its own smooth random on position, so chord notes read different places.",
+  "Shape it with amp attack and release, then add a long reverb or a dotted delay."
+ ],
+ "settings": [
+  {
+   "name": "Piece length, pad",
+   "sweet": "80 to 300 ms",
+   "range": "40 ms to 1 s",
+   "below": "rough, pitch gets unclear",
+   "above": "the source is recognised as a loop",
+   "moves": "longer for low sources",
+   "basis": "estimate"
+  },
+  {
+   "name": "Piece length, texture or stutter",
+   "sweet": "10 to 40 ms",
+   "range": "3 to 80 ms",
+   "below": "a buzz with its own pitch",
+   "above": "a slow echo",
+   "moves": "shorter for percussive layers",
+   "basis": "estimate"
+  },
+  {
+   "name": "Overlap",
+   "sweet": "4 to 8 at once for a pad, 1 to 2 for a stutter",
+   "range": "1 to 64",
+   "below": "gaps, tremolo",
+   "above": "blurred, costly",
+   "moves": "shorter pieces need more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random position",
+   "sweet": "20 to 100 ms around the point",
+   "range": "0 to the whole file",
+   "below": "metallic repeat",
+   "above": "the hand no longer decides what is heard",
+   "moves": "whole file for random chops",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random pitch",
+   "sweet": "0 to 10 cents, or whole octaves",
+   "range": "0 to 50 cents",
+   "below": "slight flanging",
+   "above": "sour chords",
+   "moves": "free pitch only before a scale snapper",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random pan",
+   "sweet": "30 to 70 %",
+   "range": "0 to 100 %",
+   "below": "mono cloud",
+   "above": "no centre",
+   "moves": "keep lows centred",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share of backward pieces",
+   "sweet": "20 to 40 %",
+   "range": "0 to 100 %",
+   "below": "one direction, attacks add up",
+   "above": "only swells",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Window",
+   "sweet": "smooth for pads; fast start and long decay for plucks",
+   "range": "any",
+   "below": "clicks (square)",
+   "above": "tremolo (too peaked)",
+   "moves": "a pure decay clicks: keep about 1 ms of attack",
+   "basis": "once"
+  },
+  {
+   "name": "Rhythmic use: length and density",
+   "sweet": "both in time with the tempo",
+   "range": "1/8 to 1/32 (est.)",
+   "below": "slow pulses",
+   "above": "fuses to a tone",
+   "moves": "leave one layer free of the tempo",
+   "basis": "once"
+  },
+  {
+   "name": "Pad material",
+   "sweet": "octaves and fifths of the root",
+   "range": "up to the full scale for a single held note",
+   "below": "plain",
+   "above": "chords clash",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Low cut of a tuned drum source",
+   "sweet": "about 300 Hz steep, 400 Hz gentle",
+   "range": "below its lowest note (est.)",
+   "below": "boom adds up over the overlap",
+   "above": "the root is lost",
+   "moves": "the note of the instrument",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Hold one note for a minute: no loop point is noticed.",
+  "A chord stays clear.",
+  "The source is still felt in the colour, even if nobody could name it."
+ ],
+ "faults": [
+  {
+   "hear": "Fluttering tremolo",
+   "cause": "too little overlap for the length",
+   "fix": "add pieces or lengthen them"
+  },
+  {
+   "hear": "Metallic ring",
+   "cause": "all pieces start at the same place at a steady rate",
+   "fix": "random position of 20 ms and more, random timing 10 to 30 %"
+  },
+  {
+   "hear": "Clashing chords",
+   "cause": "the source holds chords or melody",
+   "fix": "use an octave and fifth source, or play only roots and octaves"
+  },
+  {
+   "hear": "Muddy",
+   "cause": "lows overlap many times",
+   "fix": "low-cut at 150 to 300 Hz and give the bottom to a sine"
+  },
+  {
+   "hear": "Clicks",
+   "cause": "window too steep",
+   "fix": "1 to 5 ms fade at each end"
+  },
+  {
+   "hear": "Words smear while chopping",
+   "cause": "the chop was made from an effect with a long tail",
+   "fix": "record the treated voice first and chop the recording"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Frozen voice by hand",
+   "change": "Position, length, direction and send to a dotted 1/8 ping-pong delay on four controls. Limit the position range to the good words. Hold one key, record several takes, keep the best parts."
+  },
+  {
+   "name": "Three players, one instrument",
+   "change": "Load three takes of rising complexity: octaves, then fifths, then the full scale. Crossfade between them and move position and crossfade with two outputs of a slow chaotic modulator. It plays phrases that don't repeat."
+  },
+  {
+   "name": "Four corners",
+   "change": "Two tonal layers with big pieces and two percussive ones with small pieces at the corners of a square. Two slow smooth randoms move the point. A second pair moves pan and reverb share, so the sound walks away and comes back."
+  },
+  {
+   "name": "Drone from your own track",
+   "change": "Render all synths of the track, stretch one copy, smear one through a cloud reverb, and load the results in three players. Position near the middle, random pan and level, long pieces."
+  },
+  {
+   "name": "Random chop player",
+   "change": "Random position per note over a tuned loop, pieces at 1/8. Any simple rhythm becomes a new riff in each pass. Record minutes, keep seconds."
+  },
+  {
+   "name": "Pieces as hammers",
+   "change": "Send textured pieces into a tuned comb or resonator bank. Each piece strikes a note: half pad, half percussion. A strummed chord lets the notes enter one by one."
+  },
+  {
+   "name": "With a plain looping sampler",
+   "change": "Fix a very short loop and move its start slowly with an envelope: the pitch stays and the envelope time sets the reading speed. Add random start, random loop length and a loop crossfade and it is granular."
+  },
+  {
+   "name": "Two pitch shifters for their grain",
+   "change": "Run two in parallel, one an octave up and one at the original pitch, and move their grain sizes at random. Use them for the texture, not the pitch."
+  }
+ ],
+ "notes": [
+  "Loud differences in the source are welcome in a texture and unwelcome in a pad.",
+  "For a long horror drone stretch a low bowed take, play two stretched copies with different amounts at once, load the print and play it an octave or more down.",
+  "Bundles of foley, creaks and scrapes work as well as notes.",
+  "Alien voices: one knob for pitch in both directions with the original in the middle."
+ ],
+ "related": [
+  "granular-cloud-pad",
+  "granular-pitched-microsound",
+  "vocal-glitch",
+  "vocal-chop",
+  "atmosphere-from-a-recording",
+  "one-sample-many-sounds",
+  "generative-patches",
+  "resonators-as-effects"
+ ],
+ "terms": [
+  "grains",
+  "cloud",
+  "texture",
+  "freeze",
+  "stutter",
+  "position",
+  "density",
+  "time stretch",
+  "window"
+ ]
+}

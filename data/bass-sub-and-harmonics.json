@@ -1,0 +1,194 @@
+{
+ "slug": "bass-sub-and-harmonics",
+ "title": "Sub and harmonics of a bass",
+ "section": "bass",
+ "summary": "Building a bass from bands of harmonics instead of one wave: the first harmonic as sub, the second and third as body, everything above as character. Each band gets its own length, drive and width.",
+ "choose": "Choose it when one treatment for the whole bass always spoils one part of it: drive that muddies the sub, width that weakens the low end, a decay that suits the top but not the floor. For a plain fast roll one saw and one filter are quicker (rolling-psytrance-bass).",
+ "why": "All harmonics of a periodic wave can be made by separate oscillators with the same start phase, and their sum is the same wave again. Splitting there has no crossover filter, so no ringing and no phase shift. The ear hears the bands as one tone as long as they start together.",
+ "steps": [
+  "Use three oscillators at the same pitch, all with phase randomness 0 % and the same start phase.",
+  "Sub: harmonic 1 only, a sine.",
+  "Body: a saw with only harmonics 2 and 3 left.",
+  "Top: a saw with harmonics 1 to 3 removed.",
+  "Set levels to about 0.76, 0.70 and 1.0 if the synth normalises each wave. Trim until the sum matches the plain saw on a scope.",
+  "Give every band its own level curve, one sixteenth long for a roll: top shortest, body longer, sub longest, all at zero before the next note.",
+  "Send the sub straight to the output, mono, with no effect.",
+  "Give the body light saturation and lower it afterwards by what the saturation added.",
+  "Give the top what you like: filter, drive, chorus, unison, a very short room. Cut its lows below the third harmonic after the effects.",
+  "Join the bands and shape the sum with one volume curve against the kick."
+ ],
+ "settings": [
+  {
+   "name": "Sub level, normalised waves",
+   "sweet": "0.76 of the top band's level",
+   "range": "0.5 to 1.0 (estimate)",
+   "below": "small speakers are fine, big ones are empty",
+   "above": "the kick loses its place",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Body level",
+   "sweet": "0.70",
+   "range": "0.4 to 1.0 (estimate)",
+   "below": "sub and top fall apart",
+   "above": "boxy",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of the top band",
+   "sweet": "30 to 50 ms at 145 BPM",
+   "range": "10 to 100 ms",
+   "below": "no attack left",
+   "above": "buzzes over the lead",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of the sub",
+   "sweet": "80 to 100 ms at 145 BPM",
+   "range": "60 to 103 ms",
+   "below": "no weight",
+   "above": "meets the next note or kick",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sub sustain against the upper bands",
+   "sweet": "30 to 60 % of theirs",
+   "range": "0 to 100 %",
+   "below": "light",
+   "above": "rumbles between the notes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Width of the sub",
+   "sweet": "mono, side at least 20 dB under the middle below 120 Hz",
+   "range": "15 dB to mono",
+   "below": "no harm at this end",
+   "above": "wanders, vanishes in mono",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Width of the top",
+   "sweet": "30 to 60 %",
+   "range": "0 to 100 %",
+   "below": "narrow, which is safe",
+   "above": "bass and lead fight for the sides",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Saturation on the body",
+   "sweet": "2 to 6 dB of drive",
+   "range": "0 to 12 dB",
+   "below": "invisible on small speakers",
+   "above": "mud near 200 Hz",
+   "moves": "turn off DC removal if it shifts the wave",
+   "basis": "estimate"
+  },
+  {
+   "name": "Odd and even halves, level",
+   "sweet": "about -10 dB each",
+   "range": "-14 to -6 dB (estimate)",
+   "below": "no harm at this end",
+   "above": "one side dominates",
+   "moves": "trim by ear until they balance",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Solo of each band sounds poor, the sum sounds complete.",
+  "On a laptop speaker you still follow the line, from harmonics 2 to 4.",
+  "In mono the level below 120 Hz stays the same."
+ ],
+ "faults": [
+  {
+   "hear": "The sum is thinner than the saw",
+   "cause": "Start phases differ or a wave was turned around",
+   "fix": "Same start phase, check the polarity of each band"
+  },
+  {
+   "hear": "The sub flaps after the note",
+   "cause": "Its level curve ends too late or too hard",
+   "fix": "End at zero at the end of the note, last 5 ms as a slope"
+  },
+  {
+   "hear": "Bands heard as three sounds",
+   "cause": "Attack times differ",
+   "fix": "All bands start at the same instant unless you want a sweep"
+  },
+  {
+   "hear": "The top changes the feel of the low end",
+   "cause": "Chorus or unison reaches below the third harmonic",
+   "fix": "Cut its lows after the effect, at about 3 times the root"
+  },
+  {
+   "hear": "Boxy near 200 Hz",
+   "cause": "Saturation on harmonics 2 and 3",
+   "fix": "Less drive or a dip of 2 to 3 dB there before the wave is frozen"
+  },
+  {
+   "hear": "One harmonic sticks out on some notes only",
+   "cause": "A fixed EQ",
+   "fix": "Edit the harmonic in the wave, then every note has the same balance"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two bands",
+   "change": "Fundamental in one voice, all else in another. Enough for most lines and the simplest way to drop the sub from single notes."
+  },
+  {
+   "name": "Moving top",
+   "change": "The top gets a table of two frames: all high harmonics, and harmonic 4 only. Moving between them imitates a closing filter while sub and body stay still."
+  },
+  {
+   "name": "Odd and even, wide and mono-safe",
+   "change": "Two copies of the wave without harmonic 1. One keeps odd harmonics, the other even ones, about -10 dB each, panned apart by the same amount, from 10 % for a hint to 50 % and more for full width. A sine sub stays in the middle. No frequency is on both sides, so mono gives the old bass back."
+  },
+  {
+   "name": "Swell bands",
+   "change": "Fade the bands in one after another instead of out. See swampy-psytech-bass."
+  },
+  {
+   "name": "Harmonic trims in one wave",
+   "change": "Harmonics 3 and 4 a little lower for less boxiness, harmonic 1 up for weight, the harmonic near the kick's click up by 1 to 2 dB. All notes keep this balance."
+  },
+  {
+   "name": "Sub under an acid line",
+   "change": "Cut the lows of the acid voice and let a sine play the root line. Write the sub groove first, then set the acid notes on its accents."
+  },
+  {
+   "name": "Single cycle from any texture",
+   "change": "Loop a tiny piece of a processed sound as a wave, low-pass it until only the bass is left, add slight drive and duck it from the kick. A bass that shares its material with the rest of the track."
+  }
+ ],
+ "notes": [
+  "The body can also have the same envelope as a filter would give: highest band shortest. The timing of highs, mids and sub alone forms the pluck.",
+  "An alternative setting has a short sub and a sustained top. It keeps the roll present without rumble.",
+  "If only the sub's phase has to match the kick, move only the sub. The upper bands keep their attack.",
+  "Judge the sub's rhythm by playing it an octave higher for a moment.",
+  "A distortion on the master can be switched on as a listening aid: it makes faults in the low end audible. Switch it off afterwards."
+ ],
+ "related": [
+  "bass-processing",
+  "rolling-psytrance-bass",
+  "kick-and-bass-fit",
+  "swampy-psytech-bass",
+  "stereo-width",
+  "saturation-and-clipping"
+ ],
+ "terms": [
+  "sub bass",
+  "split bass",
+  "harmonic split",
+  "three band bass",
+  "low mids",
+  "mono bass",
+  "odd even"
+ ]
+}

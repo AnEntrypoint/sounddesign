@@ -1,0 +1,164 @@
+{
+ "slug": "bit-and-rate-reduction",
+ "title": "Bit and sample rate reduction",
+ "section": "synthesis",
+ "summary": "Lowering the sample rate adds mirrored tones that move against the note. Lowering the bit depth adds a gritty noise that follows the level. Together they give old game, robot and talking squelch colours.",
+ "choose": "Choose rate reduction on sounds that sweep, because the mirrored tones then sweep the other way and sound like speech. Choose bit reduction for drums and grainy tails. Don't put it on a full chord or on the sub; for warm weight take saturation.",
+ "why": "A lower rate can't hold anything above half of it. What lies above is mirrored down: a partial at frequency f lands at the distance between f and the nearest multiple of the rate. These tones are not harmonics of the note, so they give a metallic, formant-like colour that changes when pitch or cutoff moves. Fewer bits round each value; the error is hidden under loud parts and heard in quiet ones.",
+ "steps": [
+  "Start with a sweeping, fairly bright sound: a squelch, a formant voice, a zap.",
+  "Low-cut it at 100 to 200 Hz so that the bass stays out of the reducer.",
+  "Lower the sample rate until the colour jumps forward, usually between 4 and 12 kHz.",
+  "Move the source, not the rate: filter or pitch sweeps then talk through the mirrored tones.",
+  "Add a little drive before it if the effect is too thin.",
+  "Blend it under the clean sound at 15 to 40 %. For an old game tone use all of it.",
+  "Low-pass after it at 6 to 10 kHz if it hisses.",
+  "Reverb and delay come after it, unless the tail itself shall be grainy."
+ ],
+ "settings": [
+  {
+   "name": "Sample rate",
+   "sweet": "4 to 12 kHz",
+   "range": "1 to 22 kHz",
+   "below": "only noise, the note is lost",
+   "above": "nothing heard",
+   "moves": "higher for high notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bit depth",
+   "sweet": "6 to 10 bits",
+   "range": "3 to 14 bits",
+   "below": "loud steps, notes break off",
+   "above": "clean",
+   "moves": "lower for drums, higher for tails",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix under a voice",
+   "sweet": "15 to 40 %",
+   "range": "5 to 100 %",
+   "below": "the clean voice only",
+   "above": "words are no longer understood",
+   "moves": "full mix only where the crush is the sound",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive before it",
+   "sweet": "3 to 9 dB",
+   "range": "0 to 18 dB",
+   "below": "thin buzz",
+   "above": "square wave whatever goes in",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Movement of the source while crushed",
+   "sweet": "1 to 3 octaves of sweep",
+   "range": "half an octave to 5 octaves",
+   "below": "static metal colour",
+   "above": "random chirps",
+   "moves": "the sweep makes the talking colour",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut before it",
+   "sweet": "100 to 200 Hz",
+   "range": "60 to 500 Hz",
+   "below": "the bass gets rough edges",
+   "above": "no weight left",
+   "moves": "keep a sub clean beside it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass after it",
+   "sweet": "6 to 10 kHz",
+   "range": "3 to 16 kHz",
+   "below": "the effect is covered",
+   "above": "fatiguing hiss",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The effect is easiest to hear while the sound moves.",
+  "Quiet tails end cleanly or with a grit you want, not with a sudden stop.",
+  "Bass notes are the same with the effect on or off."
+ ],
+ "faults": [
+  {
+   "hear": "Whistling tones out of key",
+   "cause": "mirrored partials of a held note stand still",
+   "fix": "move the source, change the rate by a few percent, or tie the rate to the note"
+  },
+  {
+   "hear": "Tail stutters off",
+   "cause": "too few bits for the quiet end",
+   "fix": "reduce bits before the reverb, or blend the dry tail"
+  },
+  {
+   "hear": "Harsh on every note",
+   "cause": "full mix on a bright wave",
+   "fix": "low-pass the source first or mix 20 %"
+  },
+  {
+   "hear": "No effect",
+   "cause": "the source has nothing near half of the rate",
+   "fix": "open the filter or lower the rate"
+  },
+  {
+   "hear": "It sounds like a cheap effect, not an old machine",
+   "cause": "only the crusher was added",
+   "fix": "use the simple waves, few voices and stepped pitch of such machines too"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Talking squelch",
+   "change": "A squelch with a drawn sweep of a few hundred milliseconds, crusher after it. The mirrored tones act like formants."
+  },
+  {
+   "name": "Robot voice",
+   "change": "Saw through a formant filter with glide, a little drive, rate reduction mixed low. It reads as computer speech."
+  },
+  {
+   "name": "Game pickup",
+   "change": "Square wave, pitch pulled to one note name only, so a smooth sweep jumps from octave to octave. Then a small rate reduction."
+  },
+  {
+   "name": "Tracked rate",
+   "change": "Tie the sample rate to the note at a whole multiple, for example 16 or 32 times. The mirrored tones become harmonics and stay in key."
+  },
+  {
+   "name": "Flanger order",
+   "change": "Try a flanger before and after the reducer. Before it, the moving notches become chattering tones. After it, the grit itself moves."
+  },
+  {
+   "name": "Lossy codec colour",
+   "change": "A spectral remover that drops weak bands gives the sound of a bad call. It also softens harsh ringing after scale snapping."
+  }
+ ],
+ "notes": [
+  "Don't mix an 8-bit sound with smooth high-definition ones unless the contrast is the idea.",
+  "Sample rate reduction may be printed into the sound. Room effects should be added later in the place where it is used.",
+  "Downsample first for a sound that sings, lower bits first for a sound that spits."
+ ],
+ "related": [
+  "crushed-formant-squelch",
+  "robotic-lead",
+  "game-sounds",
+  "waveshaping-and-folding",
+  "formants-and-vowels",
+  "scary-sounds"
+ ],
+ "terms": [
+  "bitcrusher",
+  "downsampling",
+  "aliasing",
+  "8-bit",
+  "lo-fi",
+  "digital",
+  "crush",
+  "decimator"
+ ]
+}

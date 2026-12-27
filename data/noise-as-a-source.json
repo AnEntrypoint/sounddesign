@@ -1,0 +1,199 @@
+{
+ "slug": "noise-as-a-source",
+ "title": "Noise as a source",
+ "section": "synthesis",
+ "summary": "Noise is not only hiss. Through a resonant filter it becomes pitched pings, zaps and wind; as a burst of a few milliseconds it strikes strings and resonators; as a quiet layer it gives breath to a clean tone.",
+ "choose": "Choose it for hats, risers, zaps, wind, and as the hammer or bow of a resonator. As an exciter it beats a pitched oscillator, because it feeds every resonance equally. Don't choose it as the only source of a melodic lead without a resonator or a very narrow filter; take a saw or FM there.",
+ "why": "White noise holds all frequencies at the same level per hertz, so whatever filter or resonator follows decides the tone completely. A narrow filter lets a band through that rings near one frequency and reads as pitch. Because the noise never repeats, equal notes differ a little, which the ear reads as natural.",
+ "steps": [
+  "Take white noise. For an organic character take a breath, a scrape or a machine recording instead.",
+  "Decide its job: burst, steady stream, or layer.",
+  "Burst: attack 0, decay 5 to 20 ms, sustain 0, into a resonator bank or a tuned comb.",
+  "Pitched ping: band-pass 24 dB, resonance raised until the tone is clear but some hiss stays, key tracking 100 %, short decay.",
+  "Random pings: stepped random at 1/16 on the cutoff around a centre you choose, then a slow one-bar sweep of that centre. Lower the random depth until the sweep can be heard.",
+  "Layer: low-cut the noise, let it follow the attack of the tone, and set it 12 to 24 dB under it.",
+  "Cut the lows of the result at 100 to 300 Hz, since random filter steps fall into the bass region."
+ ],
+ "settings": [
+  {
+   "name": "Exciter burst decay",
+   "sweet": "5 to 20 ms",
+   "range": "1 to 150 ms",
+   "below": "only a tick, the resonator stays quiet",
+   "above": "the hiss is heard beside the note",
+   "moves": "longer for low notes and soft mallets",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter for pings and zaps",
+   "sweet": "band-pass, 24 dB per octave",
+   "range": "12 to 48 dB (est.)",
+   "below": "hiss covers the pitch",
+   "above": "whistle without air",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Resonance for a tuned ping",
+   "sweet": "70 to 90 % of the way to self-ringing",
+   "range": "50 to 98 %",
+   "below": "no pitch",
+   "above": "pure whistle, noise share gone",
+   "moves": "less for wide wind sounds",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random step rate",
+   "sweet": "1/16 of a bar",
+   "range": "1/8 to 1/32 (est.)",
+   "below": "reads as separate events",
+   "above": "reads as a rough stream",
+   "moves": "tempo",
+   "basis": "once"
+  },
+  {
+   "name": "Cutoff centre for random pings",
+   "sweet": "600 Hz to 3 kHz",
+   "range": "200 Hz to 8 kHz",
+   "below": "fights the bass",
+   "above": "only ticks",
+   "moves": "keep 1 to 2 octaves of random around it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slow sweep over random steps",
+   "sweet": "one bar, downward",
+   "range": "1/2 to 4 bars (est.)",
+   "below": "not heard as a direction",
+   "above": "gets lost",
+   "moves": "reduce the random depth so that it shows",
+   "basis": "once"
+  },
+  {
+   "name": "Noise layer under a tone",
+   "sweet": "12 to 24 dB below it",
+   "range": "6 to 36 dB below",
+   "below": "nothing gained (too far below)",
+   "above": "the tone turns dusty",
+   "moves": "louder in the attack than in the tail",
+   "basis": "estimate"
+  },
+  {
+   "name": "Noise share that follows the opening envelope",
+   "sweet": "50 to 100 % of its depth",
+   "range": "20 to 100 %",
+   "below": "constant hiss under the note",
+   "above": "nothing left in the tail",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Loop length of recorded noise",
+   "sweet": "2 s and more, random start for each hit",
+   "range": "0.2 s and more",
+   "below": "a flutter or a repeating tone",
+   "above": "only memory is wasted",
+   "moves": "dense hats need random starts most",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut after it",
+   "sweet": "100 to 300 Hz",
+   "range": "60 Hz to 1 kHz",
+   "below": "random steps thump in the bass",
+   "above": "thin",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Two equal hits are close in level but not copies of each other.",
+  "With the resonance on, a melody can be recognised.",
+  "The noise layer is missed when muted and not noticed when it plays."
+ ],
+ "faults": [
+  {
+   "hear": "Machine gun, equal hits",
+   "cause": "the same piece of noise is played each time",
+   "fix": "start at a random place of a long noise loop for each hit"
+  },
+  {
+   "hear": "A whistle sticks out",
+   "cause": "resonance at the self-ringing point",
+   "fix": "lower it until some hiss returns, or let velocity open it"
+  },
+  {
+   "hear": "Random pings jump into the bass",
+   "cause": "random depth below the centre too wide",
+   "fix": "raise the centre, limit the depth to one octave down, low-cut"
+  },
+  {
+   "hear": "It sounds like a hand clap",
+   "cause": "three or more separate bursts within 80 ms between 700 and 5000 Hz",
+   "fix": "use one burst, or fuse them with a longer attack"
+  },
+  {
+   "hear": "Breath covers the note",
+   "cause": "noise as loud in the hold as in the attack",
+   "fix": "fade it to a third after 100 to 300 ms"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Hi-hat",
+   "change": "White noise, short amp envelope, low cut, on the offbeats. Take open and closed from the same source so that they read as one instrument."
+  },
+  {
+   "name": "Filtered drum arp",
+   "change": "Noise into a key-tracked resonant ladder filter, not at full resonance. Play an up and down pattern and ride the amp decay by hand; cut the best bar."
+  },
+  {
+   "name": "Swoosh",
+   "change": "Let the noise run all the time. One control moves cutoff, one moves volume. Fast up then down is a splash, a slow rise is a riser."
+  },
+  {
+   "name": "Chord from hiss",
+   "change": "Noise pulsed by a falling-saw volume LFO, a moving band-pass, then four or more resonators tuned to a minor seventh. No oscillator is needed. Change the LFO rate for the groove."
+  },
+  {
+   "name": "Bow",
+   "change": "Noise with an irregular zigzag on its level into a tuned comb. See the page on string models."
+  },
+  {
+   "name": "Machine and object noise",
+   "change": "An air conditioner, foil or a scrape works like coloured noise. A rising sample pitch that stops at a middle point gives a power-up."
+  },
+  {
+   "name": "Self-made strike noise",
+   "change": "Noise bent into the wave: draw random points on a sine and blend to the clean sine in the first moments. The hiss then follows the note's pitch."
+  }
+ ],
+ "notes": [
+  "A breath recording as exciter gives a less electric string than white noise. Give it a random start phase per note, and use its sample pitch as a tone control.",
+  "Velocity to the brightness of the noise, not only to its level, makes soft notes round.",
+  "In our own drums a noise loop read round and round was recognised as repeating; random start and random length of each stretch removed it.",
+  "A noisy source gives a noisy result under distortion. Drive the tone and add the noise after it if the hiss grows too large."
+ ],
+ "related": [
+  "modal-resonators",
+  "string-models",
+  "hi-hats-and-noise",
+  "zaps",
+  "risers",
+  "band-pass-ringing",
+  "random-per-note",
+  "resonators-as-effects"
+ ],
+ "terms": [
+  "noise",
+  "hiss",
+  "white noise",
+  "exciter",
+  "burst",
+  "breath",
+  "wind",
+  "ping",
+  "sample and hold",
+  "swoosh"
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "slug": "forest-fm-sequence",
+ "title": "Forest FM sequence",
+ "section": "leads",
+ "summary": "A long held FM tone that changes its colour on every sixteenth. One random value moves several targets through different curves.",
+ "choose": "Choose it for the dark murmuring middle layer of forest and night psytrance, under or between sparse leads. Widen its octave range for very fast styles. It is no hook: for that take the FM lead. For separate hits take the random FM line.",
+ "why": "A single random value per step keeps all changes together, so each step sounds like one event. Different response curves stop the targets from moving in parallel, so the same values are not heard as a loop. A level dip on each step that never reaches zero gives rhythm without cutting the tone.",
+ "steps": [
+  "Sine carrier, sine modulator two octaves lower and silent itself. FM depth about 65 % of a control that reaches full noise at the top.",
+  "Bend the modulator wave a little. Slightly one way gives a low swaying tone. Nearly all the way to the other side gives wobble.",
+  "Use a four pole low-pass with a little resonance and drive. Limit its travel to the mids and upper mids, about 400 Hz to 4 kHz.",
+  "Hold long root notes. Shape the level with a synced 1/16 curve that falls like a decay and stops at 20 to 40 %, not at zero.",
+  "Take one tempo synced, mono sample and hold source at 1/16. Send it to FM depth and to cutoff, and if you like to the octave of the carrier.",
+  "Give each target its own curve. A curve that bulges upward favours high values, one that sags favours low ones. Then lower all depths a little.",
+  "Cut the lows with a filter that has a small bump at its corner. Dip 3 kHz if it rings.",
+  "Mix in a low resonator tuned to the root, or a comb for a detuned colour. If the comb booms, cut the boom after it.",
+  "Render minutes of it without delay. Cut the best pieces and put delay and reverb on the cuts."
+ ],
+ "settings": [
+  {
+   "name": "FM depth",
+   "sweet": "64 to 65 %",
+   "range": "30 to 85 %",
+   "below": "plain hum",
+   "above": "steps turn to noise",
+   "moves": "what your control calls full; about index 3 to 6",
+   "basis": "once"
+  },
+  {
+   "name": "Modulator pitch",
+   "sweet": "24 semitones below",
+   "range": "12 to 36 below",
+   "below": "loses the growl",
+   "above": "separate wobbles",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Random step",
+   "sweet": "1/16",
+   "range": "1/32 to 1/8",
+   "below": "fizz",
+   "above": "too slow to drive",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Floor of the level curve",
+   "sweet": "20 to 40 %",
+   "range": "10 to 70 %",
+   "below": "chopped, no longer one tone",
+   "above": "no pulse",
+   "moves": "the floor must not be zero",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cutoff travel",
+   "sweet": "400 Hz to 4 kHz",
+   "range": "200 Hz to 7 kHz",
+   "below": "collides with the bass",
+   "above": "hiss",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip against ringing",
+   "sweet": "3 kHz, 2 to 5 dB",
+   "range": "2 to 4.5 kHz, 0 to 8 dB",
+   "below": "piercing",
+   "above": "line sinks behind the drums",
+   "moves": "the frequency is taught, the amount is our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "Octave steps of the carrier",
+   "sweet": "0 to 1 octave",
+   "range": "0 to 3 octaves",
+   "below": "dark and even",
+   "above": "jumpy, very fast styles only",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonator mix",
+   "sweet": "15 to 30 %",
+   "range": "5 to 50 %",
+   "below": "no body",
+   "above": "one note booms through",
+   "moves": "tune it to the root",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "It sounds held and rhythmic at the same time.",
+  "You cannot tell after how many steps it repeats, yet it never leaves the root.",
+  "The kick and bass lose nothing when it enters.",
+  "Three versions with other octaves sound like relatives."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like a loop",
+   "cause": "all targets move the same way",
+   "fix": "use a different curve for each, one bulging and one sagging"
+  },
+  {
+   "hear": "Hollow holes between the steps",
+   "cause": "level curve reaches zero",
+   "fix": "raise the floor to 20 to 40 %"
+  },
+  {
+   "hear": "Painful ring",
+   "cause": "resonance and FM meet near 3 kHz",
+   "fix": "dip there by 2 to 5 dB, lower the resonance"
+  },
+  {
+   "hear": "Boom on some steps",
+   "cause": "comb or resonator feeds the lows",
+   "fix": "high-pass the comb return"
+  },
+  {
+   "hear": "Cut tails after editing",
+   "cause": "delay was printed",
+   "fix": "render dry, add delay after the cutting"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Low and swaying",
+   "change": "Bend the modulator slightly to one side, carrier an octave down, octave steps off."
+  },
+  {
+   "name": "Fast and high",
+   "change": "Allow two to three octaves of steps and a brighter cutoff range. Shorten the level curve."
+  },
+  {
+   "name": "Answering voices",
+   "change": "Keep patch and random source. Render three takes that differ only in octave and wave bend. Place them as question and answer. They share a character because they share the source."
+  }
+ ],
+ "notes": [
+  "Hold the notes legato, so the envelope of the level curve is the only rhythm.",
+  "The low cut with a bump lets the low part of the rhythm through although the sub is gone.",
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+ ],
+ "related": [
+  "random-fm-line",
+  "fm-lead",
+  "lfo-shapes",
+  "random-per-note",
+  "resonators-as-effects",
+  "comb-filters"
+ ],
+ "terms": [
+  "forest",
+  "dark psytrance",
+  "night",
+  "murmur",
+  "stepped",
+  "chaos",
+  "sample and hold"
+ ]
+}

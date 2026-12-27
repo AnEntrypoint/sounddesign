@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glass textures | sounddesign</title>
+<meta name="description" content="High, shiny, slightly out of ratio tones that sparkle one by one or smear into a shimmering cloud.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../index.html">sounddesign</a><nav><a href="../index.html#synthesis">Synthesis</a><a href="../index.html#bass">Bass</a><a href="../index.html#leads">Leads and stabs</a><a href="../index.html#space">Pads and atmospheres</a></nav></header>
+<main>
+<p class="crumb"><a href="../index.html#space">Pads and atmospheres</a></p>
+<h1>Glass textures</h1>
+<p class="lead">High, shiny, slightly out of ratio tones that sparkle one by one or smear into a shimmering cloud.</p>
+<h2 id="choose">When to choose it</h2><p>Take them for the top layer of psychedelic and ambient scenes, 1 kHz and up, where a pad would be too soft. Don&#x27;t put them over busy hats: they share the same place.</p>
+<h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table><thead><tr><th>Setting</th><th>Sweet spot</th><th>Furthest usable</th><th>Too low</th><th>Too high</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>
+<tr><th scope="row">Displacement of partials</th><td class="sweet">20 to 60 % of the spacing</td><td>5 to 100 %</td><td>a plain triangle pluck</td><td>metal noise</td><td>less for low notes</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">New set</th><td class="sweet">every 16th or every strike</td><td>each 32nd to each bar</td><td>one bell repeated</td><td>glitter without shape</td><td></td><td><span class="b several" title="taught in several lessons">several</span></td></tr>
+<tr><th scope="row">Decay</th><td class="sweet">120 to 400 ms</td><td>40 ms to 2 s</td><td>ticks</td><td>sets overlap to a cluster</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Note</th><td class="sweet">C5 to C6</td><td>C3 to C7</td><td>bell drone</td><td>only hats</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Band delay spread</th><td class="sweet">50 to 800 ms</td><td>10 ms to 3 s</td><td>a chirp</td><td>the rhythm is gone</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Low cut</th><td class="sweet">600 Hz to 1 kHz</td><td>300 Hz to 2 kHz</td><td>clouds the leads</td><td>thin tinsel</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Reverb time</th><td class="sweet">6 to 15 s</td><td>2 to 40 s</td><td>dry clicks</td><td>a constant hiss</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+</tbody></table></div>
+<h2 id="steps">Build it</h2><ol><li>Take an additive or partial-based source with a triangle, or nearly a sine, as the base. A saw becomes chaos, a pure sine leaves nothing to displace.</li><li>Displace the partials above the second by random amounts, 20 to 60 % of the distance to the next partial.</li><li>Draw a new random set at each strike with sample and hold.</li><li>Strike with a looped envelope in 16ths: attack 1 ms, decay 120 to 400 ms.</li><li>Put one control on the rate of strikes and of the random together, so the whole sequence speeds up and slows down.</li><li>Hold one note of the key.</li><li>For the cloud: delay each frequency band by its own time, 50 to 800 ms, without feedback, let the curve of times drift slowly, then a very large reverb.</li></ol><h2 id="why">Why it works</h2><p>Glass has few partials, far apart and not in a harmonic row, with little damping. Changing that set at every strike gives endless variety without a change of note.</p><h2 id="right">How to tell it is right</h2><ul><li>The pitch centre stays the held note, only the colour jumps.</li><li>Each strike is new but the family is the same.</li><li>It doesn&#x27;t hurt at loud level: no peak above 4 kHz stands out by more than 10 dB.</li></ul>
+<h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>noise instead of glass</td><td>source too rich</td><td>triangle base, fewer partials</td></tr><tr><td>stabs of pain</td><td>a random partial lands at 2.5 to 4 kHz with full level</td><td>gentle dip at 3 kHz, or limit the random range</td></tr><tr><td>sounds like a chord in a wrong key</td><td>low partials are displaced</td><td>keep partials 1 and 2 in place</td></tr></tbody></table></div>
+<h2 id="variants">Variants</h2><dl><dt>Swell instead of strikes</dt><dd>A slow LFO in quarter notes on level and random set together.</dd><dt>Towards reverse</dt><dd>Turn the smear&#x27;s envelope from falling to rising: the cloud swells into each hit like a reversed cymbal, without a render.</dd><dt>Glass from noise</dt><dd>Smoothed single bands of a noise recording, kept by a spectral filter, blurred and shifted by some Hz. Print and repeat with stronger settings each pass.</dd><dt>Glass drum</dt><dd>A short click into a resonator with metal or glass ratios, model shape moved by an envelope.</dd></dl>
+<h2 id="notes">Further notes</h2><ul><li>Random on the partial set is more useful here than random on pitch: the key stays safe.</li><li>Four delay curves blended by one drifting two-axis random never return to the same smear.</li></ul>
+<h2 id="related">Related</h2><p class="rel"><a href="../space/bells-and-mallets.html">Bells and mallets</a> <a href="../synthesis/random-per-note.html">Random values per note</a> <a href="../synthesis/spectral-filtering.html">Spectral filtering</a> <a href="../space/generative-patches.html">Generative patches</a></p>
+<p class="raw"><a href="../data/glass-textures.json">This page as JSON</a></p>
+</main>
+<footer>A working reference for building sounds. Values are what we expect to hold; each one is marked with what it rests on.</footer>
+</body>
+</html>

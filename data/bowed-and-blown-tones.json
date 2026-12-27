@@ -1,0 +1,183 @@
+{
+ "slug": "bowed-and-blown-tones",
+ "title": "Bowed and blown tones",
+ "section": "space",
+ "summary": "Sustained notes that are kept alive by friction or breath: strings, flutes, clarinet, duduk, brass-like bowed metal.",
+ "choose": "Take them for themes that need a player's presence. Outside the register of the real instrument they stop being believable and become good synth sounds. For chords without breath use pads.",
+ "why": "Such instruments get energy all the time in small uneven portions, and the noise of that energy speaks before the tone. Two layers with different onsets, stable low partials and unsteady high ones, tell the ear that somebody plays.",
+ "steps": [
+  "Decide the split: a tone layer with the first 1 to 4 harmonics and a breath layer with everything above plus noise.",
+  "Tone layer: sines or a small set of drawn harmonics, attack 200 to 750 ms.",
+  "Breath layer: noise, or the upper partials of a recording with the fundamental filtered out exactly, attack near 0, level 15 to 25 dB under the tone.",
+  "Play it with one voice, legato, with a curved glide of 40 to 120 ms. Only a new phrase gets the blown start, tied notes don't.",
+  "Let slow random of 0.1 to 0.5 Hz move tone colour, and let its depth fade in with the note.",
+  "For a bow instead: noise into a tuned comb with a damped loop. Move the noise level with a fast irregular zigzag, 15 to 40 Hz, that fades in over 100 to 400 ms.",
+  "Add light saturation for body, then delay into reverb."
+ ],
+ "settings": [
+  {
+   "name": "Onset of the fundamental",
+   "sweet": "200 to 750 ms",
+   "range": "20 ms to 1.5 s",
+   "below": "a synth lead",
+   "above": "the note comes too late to play",
+   "basis": "once",
+   "moves": "shorter for fast phrases and hard strikes"
+  },
+  {
+   "name": "Breath level",
+   "sweet": "-25 to -15 dB",
+   "range": "-40 to -6 dB",
+   "below": "electronic",
+   "above": "wind noise with a note in it",
+   "basis": "estimate",
+   "moves": "up in the attack"
+  },
+  {
+   "name": "Bow zigzag rate",
+   "sweet": "15 to 40 Hz, uneven",
+   "range": "6 to 80 Hz",
+   "below": "tremolo",
+   "above": "roughness, then plain noise",
+   "basis": "estimate",
+   "moves": "a few % random on the rate"
+  },
+  {
+   "name": "Bow fade-in",
+   "sweet": "100 to 400 ms",
+   "range": "20 ms to 2 s",
+   "below": "scraped start",
+   "above": "an organ swell",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Glide",
+   "sweet": "40 to 120 ms, curved",
+   "range": "10 to 400 ms",
+   "below": "keyboard steps",
+   "above": "trombone",
+   "basis": "estimate",
+   "moves": "longer for larger steps"
+  },
+  {
+   "name": "Slow drift of colour",
+   "sweet": "0.1 to 0.5 Hz",
+   "range": "0.02 to 1.5 Hz",
+   "below": "frozen",
+   "above": "wobble",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Pitch and level flutter",
+   "sweet": "2 to 6 cents and 0.5 to 1.5 dB at 0.7 to 1 Hz",
+   "range": "up to 15 cents",
+   "below": "dead",
+   "above": "drunk",
+   "basis": "estimate",
+   "moves": "depth by velocity"
+  },
+  {
+   "name": "Register, reed",
+   "sweet": "C3 to C5",
+   "range": "C2 to C6",
+   "below": "a good bass synth",
+   "above": "a whistle",
+   "basis": "once",
+   "moves": ""
+  },
+  {
+   "name": "Harmonics in the tone layer",
+   "sweet": "4 for a duduk, 1 to 2 for a flute",
+   "range": "1 to 8",
+   "below": "organ flute",
+   "above": "breath and tone no longer separate",
+   "basis": "once",
+   "moves": ""
+  }
+ ],
+ "right": [
+  "Take the breath away: the note sounds electronic at once.",
+  "A new phrase and a tied note start differently.",
+  "Nothing you added can be named by a listener."
+ ],
+ "faults": [
+  {
+   "hear": "steps in slides",
+   "cause": "a spectral player jumps between bins",
+   "fix": "carry the fundamental with plain sines, cut it from the sample"
+  },
+  {
+   "hear": "flutters",
+   "cause": "zigzag too deep",
+   "fix": "make it shallower, not slower"
+  },
+  {
+   "hear": "too bright, scratchy bow",
+   "cause": "full-band noise",
+   "fix": "low-pass the noise at 3 to 6 kHz, high-pass at 200 to 400 Hz"
+  },
+  {
+   "hear": "soft notes disappear",
+   "cause": "velocity to noise without a floor",
+   "fix": "leave 20 to 30 % noise at velocity 1"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Wind from the string patch",
+   "change": "Turn the comb feedback negative and play low: only odd harmonics are left, which reads as a reed or a pipe. Another noise source or lower noise pitch changes the instrument completely."
+  },
+  {
+   "name": "Overblow",
+   "change": "A control moves the read point of the recording to a spot rich in harmonics and nearly stops the random. An envelope that starts there and falls to the middle gives the initial puff."
+  },
+  {
+   "name": "Octave flute",
+   "change": "Cut fundamental and second harmonic from the sample, rebuild both with sines, the second a little lower in level and fluttering by its own random."
+  },
+  {
+   "name": "Reed from single cycles",
+   "change": "A table of a few neighbouring cycles cut from a real note, cross-faded by a slow LFO. A short stretch of the partials during the attack fakes the blown onset. Clip softly, add a little noise exciter for breath."
+  },
+  {
+   "name": "Additive duduk",
+   "change": "16 partials are enough. Draw four, copy their levels from a spectrogram, morph between three slightly different sets. Partials above the fourth wobble in pitch by fast random, get distorted and enter later, far quieter. A noise hiss enters with them."
+  },
+  {
+   "name": "Horns of doom",
+   "change": "A string resonator with friction only, no strike. Pressure sets friction level, then density and brightness. Low-pass, then distortion, turns it into brass."
+  },
+  {
+   "name": "Bow pad",
+   "change": "Sustained friction into a string model with long attack; slow random moves the bow position. See the comb pad."
+  }
+ ],
+ "notes": [
+  "Hard blowing in the source recording is useful: its upper partials don't sit in exact ratios.",
+  "The envelope of the tone may start again gently on each tied note while the breath doesn't. That small dip is what a player does.",
+  "A theme two or three octaves under its usual place, in a stack of small, medium and large reverbs, reads as a giant pan flute."
+ ],
+ "related": [
+  "string-models",
+  "comb-filters",
+  "comb-pad",
+  "plucked-strings",
+  "drone",
+  "noise-as-a-source",
+  "glide-and-legato"
+ ],
+ "terms": [
+  "flute",
+  "violin",
+  "cello",
+  "clarinet",
+  "duduk",
+  "ney",
+  "pan pipe",
+  "brass",
+  "woodwind",
+  "breath"
+ ]
+}

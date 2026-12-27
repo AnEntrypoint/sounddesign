@@ -1,18 +1,20 @@
 # sounddesign
 
+A working reference for building sounds on any synth: steps, the sweet spot of each setting, how far it can go, and what breaks past the ends.
+
 GitHub Pages project site: <https://anentrypoint.github.io/sounddesign/>
 
-The site is plain static files served from the repository root of `main`.
-`.nojekyll` is present so the files are published as written, with no build step.
+- `data/<slug>.json` holds one page each. `data/_SCHEMA.md` says how a page is written, `data/_map.json` lists sections and pages.
+- `python3 tools/build.py` checks every page and writes the HTML, `index.html`, `data/index.json` and `llms.txt`. Commit what it writes: Pages serves the files as they are, with no build step.
+- Programs start at `data/index.json` or `llms.txt`.
 
 ## Develop
 
-Open `index.html` in a browser, or serve the folder:
-
 ```sh
+python3 tools/build.py
 python3 -m http.server
 ```
 
 ## License
 
-MIT — see `LICENSE`.
+MIT, see `LICENSE`.

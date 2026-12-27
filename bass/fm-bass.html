@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FM bass | sounddesign</title>
+<meta name="description" content="A bass from two or three sine-like oscillators where one bends the phase of the other. It gives hard, woody, rubbery or metallic lows that a filter cannot make.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../index.html">sounddesign</a><nav><a href="../index.html#synthesis">Synthesis</a><a href="../index.html#bass">Bass</a><a href="../index.html#leads">Leads and stabs</a><a href="../index.html#space">Pads and atmospheres</a></nav></header>
+<main>
+<p class="crumb"><a href="../index.html#bass">Bass</a></p>
+<h1>FM bass</h1>
+<p class="lead">A bass from two or three sine-like oscillators where one bends the phase of the other. It gives hard, woody, rubbery or metallic lows that a filter cannot make.</p>
+<h2 id="choose">When to choose it</h2><p>Choose it for short percussive basses (donk), gnarly sustained tones and for lines that change timbre from note to note. For warm or wide basses start from saws.</p>
+<h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table><thead><tr><th>Setting</th><th>Sweet spot</th><th>Furthest usable</th><th>Too low</th><th>Too high</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>
+<tr><th scope="row">Modulator ratio</th><td class="sweet">1 or 2</td><td>0.5 to 4, whole or half steps</td><td>below 0.5 it wobbles</td><td>metal, a bell</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Modulation index at the peak</th><td class="sweet">2 to 4</td><td>0.5 to 10</td><td>a sine</td><td>noise at the start</td><td>lower for higher notes</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Modulation decay</th><td class="sweet">30 to 80 ms</td><td>10 to 300 ms</td><td>only a click</td><td>keeps buzzing</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Sustained modulation</th><td class="sweet">0 to 10 %</td><td>0 to 60 %</td><td>clean tail</td><td>growl</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Pitch blip</th><td class="sweet">1 to 3 semitones, 10 to 20 ms</td><td>0 to 7 semitones, 5 to 40 ms</td><td>no harm at this end</td><td>a clear zap at the start</td><td>velocity</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Feedback</th><td class="sweet">5 to 15 %</td><td>0 to 40 %</td><td>no harm at this end</td><td>turns into noise</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Phase randomness</th><td class="sweet">0 %</td><td>0 to 5 %</td><td>no harm at this end</td><td>each hit has another tone</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+</tbody></table></div>
+<h2 id="steps">Build it</h2><ol><li>Carrier: sine on the root. Modulator: sine at ratio 1 or 2, its own output silent. Both restart on each note.</li><li>Modulation envelope: attack 0, decay 30 to 80 ms, sustain 0 to 10 %, steep curve. Depth until the start sounds like wood.</li><li>Level envelope: attack 0, decay 150 to 300 ms, sustain 0 for a donk, 60 % for a held bass.</li><li>Pitch envelope: a tiny blip up at the start, 1 to 3 semitones, 10 to 20 ms.</li><li>Let velocity open the modulation depth and the pitch blip.</li><li>Check the lowest harmonic with a spectrum. If energy lies below the root, change the ratio or cut there.</li><li>Add 2 to 6 dB of soft clipping and a high cut at 5 to 8 kHz.</li></ol><h2 id="why">Why it works</h2><p>The modulator adds side tones above and below the carrier. With a whole-number ratio they all fall on harmonics of the note. A short burst of modulation is bright for a moment and then leaves a clean sine: a hit with solid weight under it.</p><h2 id="right">How to tell it is right</h2><ul><li>The first 50 ms are bright, the rest is a steady low tone.</li><li>Hard notes are rougher and soft ones nearly pure.</li><li>The pitch is clear on every note.</li></ul>
+<h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>Hollow or out of tune</td><td>Ratio not whole, or side tones below the root</td><td>Ratio 1, 2 or 3 exactly, high-pass below the root</td></tr><tr><td>Harsh on higher notes</td><td>Depth stays the same over the keyboard</td><td>Lower the depth by about 3 to 6 dB per octave</td></tr><tr><td>No weight</td><td>Too much modulation at all times takes energy from the root</td><td>Less sustain, or a clean sine beside it</td></tr><tr><td>Clear zoink on each note</td><td>Pitch blip too large</td><td>Halve it, tie it to velocity</td></tr><tr><td>Dead after a second</td><td>Nothing moves while the note is held</td><td>A slight comb filter or chorus after the FM</td></tr></tbody></table></div>
+<h2 id="variants">Variants</h2><dl><dt>Donk</dt><dd>A soft bell patch (sine carrier, modulator one or two octaves up, burst of FM) played in the low register with a longer FM decay.</dd><dt>Feedback growl</dt><dd>Through-zero FM with the carrier fed back into its own modulator, plus a subtle comb after it. Simple, gnarly tones.</dd><dt>Chewy to round</dt><dd>A source that morphs from a sine to a pinched sine feeds the modulator, tuned to -12, -4 or upwards. Comb, distortion, high-pass, then a band-pass or low-pass whose cutoff is stepped once per note from a table. Velocity changes the curve of the FM envelope: a short click or a full round note.</dd><dt>Phase modulation, through-zero, soft FM</dt><dd>Phase modulation is the bright classic, through-zero is grittier and more analog, softened FM is the smoothest. Try all three before you change the ratio.</dd><dt>Clean floor</dt><dd>Add a sine on the root outside the FM pair and cut the pair below 100 Hz.</dd></dl>
+<h2 id="notes">Further notes</h2><ul><li>Phase modulation is easier to control than true frequency modulation when the depth moves a lot. It holds the pitch.</li><li>The timbre curve matters more than its depth: a bent, exponential fall gives a pluck, a straight one a wah.</li></ul>
+<h2 id="related">Related</h2><p class="rel"><a href="../bass/growl-bass.html">Growl bass</a> <a href="../bass/bendy-bass.html">Bendy bass</a> <a href="../leads/random-fm-line.html">Random FM line</a> <a href="../space/bells-and-mallets.html">Bells and mallets</a></p>
+<p class="raw"><a href="../data/fm-bass.json">This page as JSON</a></p>
+</main>
+<footer>A working reference for building sounds. Values are what we expect to hold; each one is marked with what it rests on.</footer>
+</body>
+</html>

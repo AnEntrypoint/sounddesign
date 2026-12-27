@@ -1,0 +1,208 @@
+{
+ "slug": "waveshaping-and-folding",
+ "title": "Waveshaping and folding",
+ "section": "synthesis",
+ "summary": "Sending a wave through a bent curve so that it gains harmonics. Clipping flattens the peaks, folding turns them back down, and the level going in is the timbre control.",
+ "choose": "Choose it to make a plain sine, triangle or saw rich, aggressive or vocal, and to make a filter peak scream. Don't feed it chords, dense wavetables or wide unison unless you want noise; put it before the chord effects or treat each voice alone. For clean brightness take a wavetable or FM.",
+ "why": "A curve that isn't straight creates whole multiples of every input frequency, and sums and differences of each pair. One sine gives only multiples, so the result is in tune. Two related tones give a growl. Many unrelated tones give so many sums and differences that it turns into noise. Folding keeps adding ripples as level rises, so the spectrum moves like FM; clipping only approaches a square.",
+ "steps": [
+  "Start with one simple wave: sine, triangle, saw, or sine plus one of its own harmonics.",
+  "Filter before the shaper if a resonant peak shall scream. Set the resonance so that the peak rings clearly before you add drive.",
+  "Raise the level into the shaper: 6 to 12 dB for colour, 20 dB and more for a new sound.",
+  "Turn the output down by the same amount until bypass and effect are equally loud. Judge only then.",
+  "Add a second stage of another kind, for example a diode curve and then a soft clip, rather than one stage at its limit.",
+  "Cut the lows before it for a squelch or a lead. Keep a clean sine beside it for a bass.",
+  "Put a resonant high-pass or low-pass after it and move that, so that the dirt itself stays even.",
+  "Move the input level, the level of one harmonic or the fold amount with an envelope or macro."
+ ],
+ "settings": [
+  {
+   "name": "Drive for colour",
+   "sweet": "6 to 12 dB",
+   "range": "3 to 20 dB",
+   "below": "no change",
+   "above": "chords and tails turn to fuzz",
+   "moves": "less for rich waves",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fold drive",
+   "sweet": "9 to 20 dB",
+   "range": "6 to 30 dB (est.)",
+   "below": "only a slight hollow tone",
+   "above": "bell noise and aliasing",
+   "moves": "less for loud or bright input",
+   "basis": "several"
+  },
+  {
+   "name": "Fold mix",
+   "sweet": "about 25 %",
+   "range": "10 to 100 % (est.)",
+   "below": "the fold is not heard",
+   "above": "the note loses its body",
+   "moves": "full mix for sirens and effects",
+   "basis": "once"
+  },
+  {
+   "name": "Stages in series",
+   "sweet": "2 or 3 different curves",
+   "range": "1 to 4 (est.)",
+   "below": "one curve has to do too much",
+   "above": "hiss, no dynamics",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "One harmonic added to a sine before soft clip",
+   "sweet": "0 to 70 % of the full level, sine at full",
+   "range": "0 to 100 % (est.)",
+   "below": "plain sine",
+   "above": "the harmonic takes over as the note",
+   "moves": "pick a harmonic between 3 and 12",
+   "basis": "once"
+  },
+  {
+   "name": "Output trim",
+   "sweet": "same loudness as bypass, within 1 dB",
+   "range": "within 3 dB",
+   "below": "it seems worse than it is",
+   "above": "it seems better than it is",
+   "moves": "check after every change of drive",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut before the curve, leads",
+   "sweet": "150 to 400 Hz",
+   "range": "80 Hz to 1 kHz",
+   "below": "mud and pumping between lows and peak",
+   "above": "thin",
+   "moves": "lower for low notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clip point to even out octaves",
+   "sweet": "just above the level of the low notes",
+   "range": "0 to 6 dB above them (est.)",
+   "below": "the low notes crackle too",
+   "above": "the high notes stay louder",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Clipped dirt on a synth voice",
+   "sweet": "20 to 60 % of the control range",
+   "range": "0 to 80 %",
+   "below": "polite",
+   "above": "all sounds become alike",
+   "moves": "use less on pads",
+   "basis": "ours"
+  },
+  {
+   "name": "Bias",
+   "sweet": "until upper and lower peaks are equal",
+   "range": "up to a third of full scale (est.)",
+   "below": "lopsided wave, the limiter works on one side",
+   "above": "even harmonics and a thump at each note",
+   "moves": "always follow it with a low cut at 20 to 30 Hz",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Bypassed at equal loudness, the shaped sound has more character, not only more treble.",
+  "A soft note and a hard note have different colours.",
+  "The pitch of the lowest note stays clear.",
+  "The tail fades and does not fizz out in steps."
+ ],
+ "faults": [
+  {
+   "hear": "Noise instead of tone",
+   "cause": "the input is already complex",
+   "fix": "simplify the wave, remove detune, or shape before the chorus"
+  },
+  {
+   "hear": "Low rumble that comes and goes",
+   "cause": "difference tones of two voices",
+   "fix": "one voice at a time through the shaper, or low-cut after it"
+  },
+  {
+   "hear": "Harsh fizz over 8 kHz",
+   "cause": "hard corner of the curve or aliasing",
+   "fix": "soft clip as last stage, low-pass at 8 to 12 kHz, oversample 4 times"
+  },
+  {
+   "hear": "Changing the filter only makes it dirtier",
+   "cause": "the filter sits before the drive",
+   "fix": "move the performed filter behind the last stage"
+  },
+  {
+   "hear": "Clicks between notes",
+   "cause": "the drive lifts the end of the release",
+   "fix": "shorten the release by a third, or gate after it"
+  },
+  {
+   "hear": "The kick loses its place",
+   "cause": "added harmonics fill 100 to 300 Hz",
+   "fix": "dip there after the shaper or keep the low band clean"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Growl by one harmonic",
+   "change": "Sine plus a second sine on a whole multiple into a soft clip. Move only the level of the second one, several sweeps over a long note. It sounds as if the distortion opened, and stays in tune."
+  },
+  {
+   "name": "Folded sine lead",
+   "change": "Sine with a little fold, its phase pushed by a sine one octave or more lower, then a diode curve and a second distortion. Two controls, fold and phase push, cover most tones."
+  },
+  {
+   "name": "Megaphone",
+   "change": "Sine with a pitch sweep, fold with 9 dB drive, then a high-pass whose cutoff follows the same sweep."
+  },
+  {
+   "name": "Slow chorus first",
+   "change": "A very slow chorus before the folder gives short notes a moving tail, since the fold turns tiny phase changes into tone."
+  },
+  {
+   "name": "Shape only the attack",
+   "change": "Send a very short envelope to the fold or clip amount. The start gets a thonk, the body stays pure."
+  },
+  {
+   "name": "Harmonics by envelope",
+   "change": "Drive a soft clip with the amp envelope before it. The attack is bright, the tail clean, without a filter."
+  },
+  {
+   "name": "Post-shaper wash",
+   "change": "Two stages with low-Q filters between them that open with the same slow envelope give a brass swell."
+  }
+ ],
+ "notes": [
+  "Even a very quiet oscillator, near 60 dB down, is heard through several hard stages. Pull the level to zero and mix up.",
+  "The level into a resonant filter before the drive changes the tone more than the drive does. Don't balance oscillators 50 to 50 by habit.",
+  "A filter between two stages gives a more aggressive sound, a filter after both a cleaner top.",
+  "Frozen modulation effects before the curve act as a comb filter and read like resonance.",
+  "Bands of a multiband shaper turn phase at their borders. On bass use separate oscillators instead."
+ ],
+ "related": [
+  "distortion-chains",
+  "saturation-and-clipping",
+  "fm-basics",
+  "techno-growl-lead",
+  "distorted-resonant-lead",
+  "comb-filters",
+  "bit-and-rate-reduction",
+  "one-shot-screech"
+ ],
+ "terms": [
+  "fold",
+  "wavefolder",
+  "clip",
+  "distortion",
+  "drive",
+  "diode",
+  "tube",
+  "soft clip",
+  "hard clip",
+  "saturation",
+  "bias"
+ ]
+}

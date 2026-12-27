@@ -1,0 +1,57 @@
+# sounddesign
+
+Reference for building sounds on any synth. Fetch data/index.json, pick pages by title and terms, then read data/<slug>.json.
+In `settings`, `sweet` is the value to start from, `range` the furthest usable ends, `below` and `above` what goes wrong past them, `basis` what the sweet spot rests on (the ends of the range are our estimate unless the basis is ours) (several: taught in several lessons, once: taught once, ours: measured or judged in our own work, estimate: our estimate).
+
+- [Envelopes](synthesis/envelopes.html): A curve started by each note that moves level, cutoff, FM amount or any other value. Its first 50 ms decide whether a sound reads as struck, plucked, blown or bowed.
+- [LFO shapes and rates](synthesis/lfo-shapes.html): A repeating curve that moves a setting. Shape, rate, start point and depth decide whether it reads as breathing, rhythm, wobble, siren or a new tone.
+- [Random values per note](synthesis/random-per-note.html): Each note, or each 16th, gets another value of cutoff, tone, length or pan while the pitch may stay the same. The changes are heard as a melody of colour.
+- [Velocity and ghost notes](synthesis/velocity-and-ghost-notes.html): The strength of a note as a control of tone, length and weight, not only of level. Ghost notes are quiet or thinned notes that carry the groove between the accents.
+- [Glide and legato](synthesis/glide-and-legato.html): The pitch slides from one note to the next, and tied notes don't start their envelopes again. Together they turn a row of notes into a gesture.
+- [Spectral filtering](synthesis/spectral-filtering.html): Working on a sound partial by partial or band by band: a drawn gain curve over frequency, partials removed, each partial with its own decay, delay or phase, or all partials pulled onto a scale. It makes shapes that no ordinary low-pass can make.
+- [Noise as a source](synthesis/noise-as-a-source.html): Noise is not only hiss. Through a resonant filter it becomes pitched pings, zaps and wind; as a burst of a few milliseconds it strikes strings and resonators; as a quiet layer it gives breath to a clean tone.
+- [Waveshaping and folding](synthesis/waveshaping-and-folding.html): Sending a wave through a bent curve so that it gains harmonics. Clipping flattens the peaks, folding turns them back down, and the level going in is the timbre control.
+- [Bit and sample rate reduction](synthesis/bit-and-rate-reduction.html): Lowering the sample rate adds mirrored tones that move against the note. Lowering the bit depth adds a gritty noise that follows the level. Together they give old game, robot and talking squelch colours.
+- [Granular synthesis](synthesis/granular.html): Playing a recording as many short pieces. Position, length, density and randomness of the pieces decide whether it is a stutter, a rhythm, a cloud or a steady pad.
+- [Rolling psytrance bass](bass/rolling-psytrance-bass.html): A short, bright, percussive saw note on the second, third and fourth sixteenth of every beat, with the kick on the first. Kick and bass together read as one running engine.
+- [Bass patterns](bass/bass-patterns.html): Where the bass notes fall against the kick, how long they last and how they move in pitch. The same patch can carry an intro or a full drop through the pattern alone.
+- [Bass filter envelope](bass/bass-filter-envelope.html): How the brightness of a bass note moves in time. It decides more about punch, weight and character than the choice of wave.
+- [Bass phase and click](bass/bass-phase-and-click.html): Where in its cycle the wave starts, how its harmonics line up, and how that makes the first milliseconds of a bass note firm, soft or uneven.
+- [Kick and bass fit](bass/kick-and-bass-fit.html): Making kick and bass share the low end so that both are loud and neither moves the other.
+- [Sub and harmonics of a bass](bass/bass-sub-and-harmonics.html): Building a bass from bands of harmonics instead of one wave: the first harmonic as sub, the second and third as body, everything above as character. Each band gets its own length, drive and width.
+- [Square and saw bass](bass/square-saw-bass.html): A hollow, brassy bass from a square with some saw in it. It carries more midrange than a saw and speaks well in octave jumps.
+- [Acid bass](bass/acid-bass.html): A mono saw or square through a resonant low-pass that is opened by a short envelope on every note, with slides and accents. The filter plays as much of the tune as the notes.
+- [Dub bass](bass/dub-bass.html): A round, dark, played bass with soft starts, slides and holes. It leads the tune in dub, reggae and psydub.
+- [Synthwave bass](bass/synthwave-bass.html): A steady, slightly drifting analog-style bass that repeats eighths or sixteenths with an octave jump, warm in the low mids and clearly plucked.
+- [Growl bass](bass/growl-bass.html): A distorted low voice that opens and closes like a throat. The motion comes from harmonics that rise and fall in front of a clipper.
+- [Swampy psytech bass](bass/swampy-psytech-bass.html): A slow, wet bass that swells into each beat instead of plucking it. Sub, body and buzz fade in at different moments, so the note opens without a filter.
+- [FM bass](bass/fm-bass.html): A bass from two or three sine-like oscillators where one bends the phase of the other. It gives hard, woody, rubbery or metallic lows that a filter cannot make.
+- [Bendy bass](bass/bendy-bass.html): A bass whose notes fall, rise or swing in pitch. It serves as an answer to a steady bass, as a one-shot, or as a rubbery lead voice in the low register.
+- [Reese and wobble](bass/reese-and-wobble.html): Detuned saws whose slow beating makes a dark moving mass, and the wobble, a filter or pitch that swings in time.
+- [FM lead](leads/fm-lead.html): A two operator FM tone turned into a lead by what follows it: a slow chorus, a folder or distortion, and a resonant high-pass that is played by hand. It cuts through a full mix with very little low end.
+- [Random FM line](leads/random-fm-line.html): One repeated root note where every step gets its own cutoff, FM depth, pan and length. The changes of tone are heard as a melody.
+- [Forest FM sequence](leads/forest-fm-sequence.html): A long held FM tone that changes its colour on every sixteenth. One random value moves several targets through different curves.
+- [Phaser and gated leads](leads/phaser-gated-lead.html): A long note whose colour is swept without steps, by a modulator in hertz or by the notches of a phaser, and which is cut into rhythm by gates.
+- [Resonant pluck lead](leads/resonant-pluck-lead.html): A tiny click with random colour excites a tuned, ringing comb. The attack is always new and the tail is always in key.
+- [Distorted resonant lead](leads/distorted-resonant-lead.html): A simple wave through a filter that rings by itself, driven hard into several distortions. Each filter position gives another scream.
+- [Acid lead](leads/acid-lead.html): A sliding saw through a resonant filter whose peak is the real melody. Covers the classic low-pass line and a freer line with two wandering peaks.
+- [Glide lead](leads/glide-lead.html): A mono line that slides between long notes. It is made wide by two detuned stacks and long by a delay that is louder than usual.
+- [Quantised slide lead](leads/quantised-slide-lead.html): A held note bent freely by hand, with the bend snapped to a scale. A short glide smooths the steps, so it plays like a riffing soloist who never hits a wrong note.
+- [Sync lead](leads/sync-lead.html): Hard synced oscillator whose upper pitch is swept while the note stays put. Gives a tearing, vocal, very present lead.
+- [Unison supersaw lead](leads/unison-supersaw-lead.html): Many slightly detuned saws on one note. Broad, warm and simple to hear, in a clean, a resonant high-pass and a distorted form.
+- [Gated chord lead](leads/gated-chord-lead.html): A held chord cut into a rhythm by a volume pattern. Harmony and pulse come from one part.
+- [Goa arpeggio](leads/goa-arp.html): A running sixteenth line on few scale notes with a slowly opening filter. Its loop length often does not fit the bar, so a short figure stays fresh.
+- [Evolving pad](space/evolving-pad.html): A sustained chord sound whose tone keeps changing for as long as it is held. It fills breaks and intros and sits behind leads without asking for attention.
+- [Filter table pad](space/filter-table-pad.html): A pad in which the gain of every partial is redrawn all the time by a table of spectral shapes. It sounds like a very slow, very complex phaser on a real instrument.
+- [Comb and resonator pad](space/comb-pad.html): A pad made by feeding air, grains or loops into tuned resonators. It is half chord, half blown or struck object.
+- [Granular cloud pad](space/granular-cloud-pad.html): A pad of many short overlapping pieces of a recording, read around a nearly still point. It keeps the colour of the source but loses its beginning and end.
+- [Staggered voice pad](space/staggered-voice-pad.html): A chord whose notes don't behave alike: they start, slide, open or bend at different moments. It turns a block chord into several players.
+- [Choir and vocal pad](space/choir-and-vocal-pad.html): A pad that seems sung: either a synth tone behind two or three vowel resonances, or a cloud of real voice pieces.
+- [Drone](space/drone.html): One long note, usually the root, that holds the floor of a scene. It lives from slow change inside a fixed pitch.
+- [Plucked strings](space/plucked-strings.html): A string made from a short burst of noise and a tuned, damped delay. It gives plectrum, harp, lute and koto-like notes that react to touch.
+- [Bells and mallets](space/bells-and-mallets.html): Struck tones whose upper partials don't fit the harmonic series: bells, chimes, marimba, vibraphone, wood and metal bars.
+- [Bowed and blown tones](space/bowed-and-blown-tones.html): Sustained notes that are kept alive by friction or breath: strings, flutes, clarinet, duduk, brass-like bowed metal.
+- [Glass textures](space/glass-textures.html): High, shiny, slightly out of ratio tones that sparkle one by one or smear into a shimmering cloud.
+- [Atmosphere from a recording](space/atmosphere-from-a-recording.html): A bed of sound made from a file: a field recording, one chord, or a part of the track itself. It gives a scene its own air.
+- [Dub chords](space/dub-chords.html): One short chord, usually minor, whose life is in its echoes and filter. The note is over at once, the space goes on.
+- [Generative patches](space/generative-patches.html): A patch that plays itself: hold one note and it makes phrases, colours and rhythm that never repeat exactly. You record it and keep the good minutes.

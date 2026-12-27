@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choir and vocal pad | sounddesign</title>
+<meta name="description" content="A pad that seems sung: either a synth tone behind two or three vowel resonances, or a cloud of real voice pieces.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../index.html">sounddesign</a><nav><a href="../index.html#synthesis">Synthesis</a><a href="../index.html#bass">Bass</a><a href="../index.html#leads">Leads and stabs</a><a href="../index.html#space">Pads and atmospheres</a></nav></header>
+<main>
+<p class="crumb"><a href="../index.html#space">Pads and atmospheres</a></p>
+<h1>Choir and vocal pad</h1>
+<p class="lead">A pad that seems sung: either a synth tone behind two or three vowel resonances, or a cloud of real voice pieces.</p>
+<h2 id="choose">When to choose it</h2><p>Take it when a break needs something human without words. For a singing solo line use a vowel lead. For words use a vocal chop or a vocoder.</p>
+<h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table><thead><tr><th>Setting</th><th>Sweet spot</th><th>Furthest usable</th><th>Too low</th><th>Too high</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>
+<tr><th scope="row">Lower peak</th><td class="sweet">230 to 700 Hz</td><td>200 to 1050 Hz</td><td>mumbles</td><td>nasal</td><td>chosen by vowel, not by note</td><td><span class="b ours" title="measured or judged in our own work">ours</span></td></tr>
+<tr><th scope="row">Upper peak</th><td class="sweet">520 to 1300 Hz</td><td>500 to 3300 Hz</td><td>merges with the lower one</td><td>squeaky, no longer a mouth</td><td></td><td><span class="b ours" title="measured or judged in our own work">ours</span></td></tr>
+<tr><th scope="row">Peak mix</th><td class="sweet">40 to 85 %</td><td>20 to 100 %</td><td>plain strings</td><td>telephone</td><td></td><td><span class="b ours" title="measured or judged in our own work">ours</span></td></tr>
+<tr><th scope="row">Vowel travel time in a pad</th><td class="sweet">3 to 20 s</td><td>0.8 to 20 s</td><td>talks</td><td>seems still</td><td></td><td><span class="b ours" title="measured or judged in our own work">ours</span></td></tr>
+<tr><th scope="row">Peak Q</th><td class="sweet">5 to 12</td><td>3 to 20</td><td>vague colour</td><td>whistles</td><td>higher Q needs a richer source</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Voices</th><td class="sweet">4 to 8</td><td>2 to 16</td><td>a soloist</td><td>a blurred ensemble</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Vibrato</th><td class="sweet">5 Hz, 10 to 20 cents</td><td>4 to 6.5 Hz, 5 to 40 cents</td><td>machine-like</td><td>opera</td><td>fade in after 0.4 to 1 s</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Breath level</th><td class="sweet">-25 dB</td><td>-35 to -15 dB</td><td>synthetic</td><td>hiss</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+</tbody></table></div>
+<h2 id="steps">Build it</h2><ol><li>Take 4 to 8 saw voices with 8 to 15 cents of detune and slow, small random pitch, 3 to 8 cents.</li><li>Low-pass them gently at 3 to 5 kHz.</li><li>Run them through two parallel band-passes with Q 5 to 12. Start at about 230 and 520 Hz for a closed vowel.</li><li>Move both to about 330 and 830 Hz, or 700 and 1100 Hz for an open one, over 3 to 8 s.</li><li>Mix the peaks at 40 to 85 % against the plain sound.</li><li>Set attack 0.3 to 1.5 s, release 2 to 4 s. Fade a vibrato of 4.5 to 5.5 Hz and 10 to 20 cents in after 0.5 s.</li><li>Add a quiet breath: noise through the same band-passes, 25 dB under.</li><li>Big reverb, dry signal at least as loud as the wet one.</li></ol><h2 id="why">Why it works</h2><p>We hear a voice where two or three resonances sit at the places a mouth would give them, whatever drives them. When they move slowly from one vowel to another, a plain saw starts to sing. Slightly different timing and tuning of several voices makes it a choir.</p><h2 id="right">How to tell it is right</h2><ul><li>People ask who is singing.</li><li>The vowel stays the same when you play an octave higher.</li><li>Consonants never appear.</li></ul>
+<h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>a wah pedal, not a mouth</td><td>both peaks move in parallel</td><td>let them cross or move by different distances</td></tr><tr><td>cartoon voice at high notes</td><td>peaks follow the key</td><td>fix the peaks in Hz, at most 10 to 20 % key tracking</td></tr><tr><td>thin</td><td>peaks too narrow or fully wet</td><td>lower Q, mix the plain tone back to 30 %</td></tr></tbody></table></div>
+<h2 id="variants">Variants</h2><dl><dt>Chop pad</dt><dd>Take tuned vocal chops, stretch or loop them in a granular player with the whole file as random range, and add an octave-up shimmer reverb: a crystal choir.</dd><dt>Noise that sings</dt><dd>Any rough sample, read from random places by several voices tuned to a minor seventh chord, turns into an odd choir.</dd><dt>One singer</dt><dd>One voice with glide, vowel on one control, throat size on another. See the vocoder page.</dd></dl>
+<h2 id="notes">Further notes</h2><ul><li>Vowel positions in Hz from our own tested sounds: 230/520 to 330/830 for a round singer, 290/700 to 700/1100 for an opening one.</li></ul>
+<h2 id="related">Related</h2><p class="rel"><a href="../space/granular-cloud-pad.html">Granular cloud pad</a> <a href="../space/evolving-pad.html">Evolving pad</a></p>
+<p class="raw"><a href="../data/choir-and-vocal-pad.json">This page as JSON</a></p>
+</main>
+<footer>A working reference for building sounds. Values are what we expect to hold; each one is marked with what it rests on.</footer>
+</body>
+</html>

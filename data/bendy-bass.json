@@ -1,0 +1,170 @@
+{
+ "slug": "bendy-bass",
+ "title": "Bendy bass",
+ "section": "bass",
+ "summary": "A bass whose notes fall, rise or swing in pitch. It serves as an answer to a steady bass, as a one-shot, or as a rubbery lead voice in the low register.",
+ "choose": "Choose it for one clear event in one to four bars. If every note bends, the root is lost. For pitch falls that are pure effect see zaps.",
+ "why": "Low pitch moves are heard as size and motion, because a changing low tone is what a large moving body makes. A fall that ends on the root pulls the ear home, so it works as a phrase ending or an answer on beat one.",
+ "steps": [
+  "Copy your normal bass. One voice, legato, glide on.",
+  "Lengthen the filter decay to 200 to 400 ms, set its sustain to 20 to 40 %, and give the filter 10 to 30 ms of attack so that the note opens with a warp.",
+  "Take the normal bass out under the first kick of every second bar.",
+  "Place one long note there that starts an octave above and slides down to the root within a sixteenth to an eighth.",
+  "Or draw the bend: a one-shot pitch curve that starts away from the note and lands on it.",
+  "Let the filter follow the pitch, so that high positions are also brighter.",
+  "Keep the last half of the note on the root.",
+  "Check the end against the kick, the pitch must have landed before the next beat."
+ ],
+ "settings": [
+  {
+   "name": "Bend size, bass answer",
+   "sweet": "12 semitones",
+   "range": "2 to 24 semitones",
+   "below": "sounds like bad tuning",
+   "above": "a zap",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Bend time of a bass note",
+   "sweet": "15 to 100 ms",
+   "range": "5 to 450 ms",
+   "below": "a click",
+   "above": "a siren",
+   "moves": "shorter for small bends",
+   "basis": "ours"
+  },
+  {
+   "name": "Glide between two long notes",
+   "sweet": "1/16 to 1/8 of a bar",
+   "range": "30 to 400 ms",
+   "below": "a step",
+   "above": "never arrives",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Womp sweep",
+   "sweet": "24 semitones, over within the first quarter of the note",
+   "range": "12 to 24 semitones (estimate)",
+   "below": "mild",
+   "above": "loses the root",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Filter attack",
+   "sweet": "10 to 30 ms",
+   "range": "0 to 100 ms",
+   "below": "a plain pluck",
+   "above": "a separate swell",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb pre-delay on a womp",
+   "sweet": "equal to the attack, about 100 ms",
+   "range": "50 to 150 ms (estimate)",
+   "below": "the tail blurs the opening",
+   "above": "an echo",
+   "moves": "attack time",
+   "basis": "once"
+  },
+  {
+   "name": "Share of bent notes",
+   "sweet": "1 in 8 to 1 in 32",
+   "range": "1 in 4 to 1 in 64",
+   "below": "no harm at this end",
+   "above": "no root left",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fine bends inside held notes",
+   "sweet": "0.3 to 2 semitones",
+   "range": "0.1 to 3 semitones",
+   "below": "not heard",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "You remember the answer, but the line still sits on the root.",
+  "The bend arrives in time, it does not run past the beat.",
+  "In mono on a small speaker the fall is still clear."
+ ],
+ "faults": [
+  {
+   "hear": "Off-key feeling",
+   "cause": "The bend ends short of the note or the note is too short",
+   "fix": "Reach the root in the first half of the note"
+  },
+  {
+   "hear": "Bend is not audible",
+   "cause": "It is hidden under the kick",
+   "fix": "Move it later, or start it an octave higher"
+  },
+  {
+   "hear": "Clicks at the start",
+   "cause": "The curve jumps with smoothing off while the level is already open",
+   "fix": "2 to 5 ms attack"
+  },
+  {
+   "hear": "Bass gets thin during the bend",
+   "cause": "Filter doesn't follow the pitch",
+   "fix": "Key track 100 % and tie the cutoff to the bend"
+  },
+  {
+   "hear": "Two basses at once",
+   "cause": "The normal bass was not removed",
+   "fix": "Mute the notes under it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Rising warp",
+   "change": "Start below the note by 5 to 12 semitones. Tension instead of rest."
+  },
+  {
+   "name": "Womp one-shot",
+   "change": "Low register, two octaves of pitch sweep only at the start, a slower separate filter with its own attack, reverb that waits for the attack."
+  },
+  {
+   "name": "Drone with octave flourish",
+   "change": "A held low drone (for instance a blown tube an octave down through one moving resonant peak) with a one-shot of +12 semitones, upward only, or a stepped pattern in the scale."
+  },
+  {
+   "name": "Rubber",
+   "change": "Resonance starts about 35 % higher and falls back in about 180 ms, with a pitch bend of 15 to 60 ms."
+  },
+  {
+   "name": "Fall into rhythm",
+   "change": "Bend a detuned saw stack down by up to 75 semitones. Its beating turns into separate clicks. See reese-and-wobble."
+  },
+  {
+   "name": "Per-note bends",
+   "change": "Draw a different small bend for each held note, up on one and down on the next."
+  }
+ ],
+ "notes": [
+  "Two bent voices that answer each other sound better when one goes up and the other down.",
+  "Bends that miss the scale by a little stand out more and hide the loop. Use that for effects, not for the bass line."
+ ],
+ "related": [
+  "glide-and-legato",
+  "pitch-envelopes",
+  "dub-bass",
+  "bass-patterns",
+  "rubber-squelch",
+  "call-and-response"
+ ],
+ "terms": [
+  "pitch bend bass",
+  "slide bass",
+  "womp",
+  "bass answer",
+  "rubber bass",
+  "falling bass"
+ ]
+}

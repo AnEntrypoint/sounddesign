@@ -1,0 +1,213 @@
+{
+ "slug": "rolling-psytrance-bass",
+ "title": "Rolling psytrance bass",
+ "section": "bass",
+ "summary": "A short, bright, percussive saw note on the second, third and fourth sixteenth of every beat, with the kick on the first. Kick and bass together read as one running engine.",
+ "choose": "Choose it for full-on and most psytrance from about 136 to 150 BPM, where the low end should run without a hole. For an intro or a lighter part take the offbeat or gallop from bass-patterns. For slow psytech or minimal grooves take swampy-psytech-bass. For a played, gliding line take dub-bass.",
+ "why": "A saw holds every harmonic, so a fast closing low-pass can turn it from a click into a hum within one sixteenth. That fall is heard as a pluck. Because every note starts at the same point of the wave, all notes are the same sound, and the ear follows the rhythm instead of the differences. The level reaches zero before the next note, so neither the next bass note nor the next kick meets leftovers.",
+ "steps": [
+  "Take one saw, one voice, no unison. Set phase randomness to 0 % and restart the wave on every note.",
+  "Put the start point at the beginning of the cycle. With a saw drawn as an upward ramp this is 0 degrees. With a saw that falls, start a few degrees before the jump.",
+  "Transpose so that the lowest harmonic of the root lies between 40 and 50 Hz.",
+  "Send it through a low-pass of 18 dB per octave, resonance 0 %, key tracking 100 %, base cutoff at the note itself. The sweep then always ends on the fundamental and never closes below it.",
+  "Add envelope A (body) to the cutoff: attack 0 ms, decay about the length of the sixteenth, sustain 0 to 30 %, depth about 3 octaves.",
+  "Add envelope B (bite) to the same cutoff: attack 0 ms, decay about 15 ms, sustain 0, depth about 1.5 octaves, upward only.",
+  "Shape the level with one tempo-synced curve exactly one sixteenth long: full at once, rounded body, zero at the end. Smoothing off. No release stage is needed.",
+  "Write three equal sixteenths after each kick on the root. Leave the sixteenth of the kick empty.",
+  "Take the fundamental out of the first of the three notes, or lower that note, so that it does not meet the kick's tail.",
+  "Put kick and bass on one scope over a quarter note and check that no peak of the sum stands above the kick."
+ ],
+ "settings": [
+  {
+   "name": "Root, lowest harmonic",
+   "sweet": "40 to 50 Hz",
+   "range": "36 to 62 Hz (estimate)",
+   "below": "small speakers lose the line",
+   "above": "no weight, reads as a low lead",
+   "moves": "key of the track",
+   "basis": "once"
+  },
+  {
+   "name": "Phase randomness",
+   "sweet": "0 %",
+   "range": "0 to 3 % (estimate)",
+   "below": "no harm at this end",
+   "above": "every note differs, some lose their punch or cancel against the kick",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Low-pass slope",
+   "sweet": "18 dB per octave",
+   "range": "12 to 24 dB per octave",
+   "below": "12 dB leaves a buzzing top",
+   "above": "24 dB closes too fast, the note becomes a thud",
+   "moves": "a gentler slope wants a shorter decay",
+   "basis": "once"
+  },
+  {
+   "name": "Resonance",
+   "sweet": "0 %",
+   "range": "0 to 15 % (estimate)",
+   "below": "no harm at this end",
+   "above": "it whistles as it falls and draws attention away from the kick",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Attack of level and filter",
+   "sweet": "0 ms",
+   "range": "0 to 1 ms",
+   "below": "no harm at this end",
+   "above": "1 ms already takes the edge off the transient",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Body decay (envelope A)",
+   "sweet": "70 to 100 ms at 145 BPM, over by the end of the sixteenth",
+   "range": "45 to 105 ms",
+   "below": "only a tick with no body",
+   "above": "still open when the next note starts, the roll blurs",
+   "moves": "one sixteenth lasts 15000 / BPM ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bite decay (envelope B)",
+   "sweet": "10 to 20 ms",
+   "range": "4 to 40 ms",
+   "below": "not heard as part of the note",
+   "above": "merges with the body and only makes it brighter",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter depth, body / bite",
+   "sweet": "36 / 18 semitones",
+   "range": "24 to 60 / 6 to 36 semitones",
+   "below": "dull thump",
+   "above": "clicky and thin, clashes with the kick's click",
+   "moves": "brighter kicks allow more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Body sustain",
+   "sweet": "0 to 30 %",
+   "range": "0 to 50 %",
+   "below": "very punchy, little tone",
+   "above": "buzzes through, less attack",
+   "moves": "lower for punch, higher for body",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level curve length",
+   "sweet": "1/16, zero at its end",
+   "range": "80 to 100 % of 1/16 (estimate)",
+   "below": "holes between the notes, a gallop feel",
+   "above": "notes overlap and the tail lifts the next kick",
+   "moves": "tempo-synced, so it holds at any BPM",
+   "basis": "several"
+  },
+  {
+   "name": "Side level below 120 Hz",
+   "sweet": "at least 20 dB under the middle",
+   "range": "15 dB under the middle to mono",
+   "below": "no harm at this end",
+   "above": "the low end wanders and drops in mono",
+   "moves": "",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "On the scope every note is the same picture, and the line is flat for a moment before each kick.",
+  "Muting the kick leaves a steady triple pulse. Muting the bass leaves a kick that has not changed in level.",
+  "At low volume you still hear each note start, on small speakers too.",
+  "Eight bars of the bare root groove without getting tiring."
+ ],
+ "faults": [
+  {
+   "hear": "Clicks at the end of notes",
+   "cause": "Release 0 with a level that has not reached zero",
+   "fix": "Draw the curve to zero at the end of the sixteenth, or shorten the note by the release time, 15 to 25 ms"
+  },
+  {
+   "hear": "Some notes are weaker or duller",
+   "cause": "Free or random phase, or voices stealing each other",
+   "fix": "Phase randomness 0 %, one voice, notes that end before the next begins"
+  },
+  {
+   "hear": "The attack is missing though the filter is open",
+   "cause": "The first movement of the wave passes before the envelope is fully up, or an attack above 0 ms",
+   "fix": "Set the true minimum attack, move the start point back by 5 to 15 degrees"
+  },
+  {
+   "hear": "The roll sounds like one long buzz",
+   "cause": "Body decay or sustain too high",
+   "fix": "Shorten the body decay by 20 % at a time until the notes separate"
+  },
+  {
+   "hear": "The groove pumps like a gallop",
+   "cause": "The first note is ducked too much",
+   "fix": "Remove its fundamental instead of lowering its whole level"
+  },
+  {
+   "hear": "Big peak where the first note starts",
+   "cause": "Its low end adds to the kick's tail",
+   "fix": "See kick-and-bass-fit"
+  },
+  {
+   "hear": "Thin against the kick",
+   "cause": "Too much energy above 200 Hz or a high-pass on the bass",
+   "fix": "Remove the high-pass, lift the first harmonic in the wave by 1 to 3 dB"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Per-harmonic decay, no filter",
+   "change": "Additive saw. Each harmonic gets its own decay: harmonics 1 and 2 about equally full, a steep curved fall for all higher ones. Sounds like a filter pluck, but without a filter's phase shift. A sharper curve is snappier. A phase-neutral low-pass takes the top off."
+  },
+  {
+   "name": "Three bands, no filter",
+   "change": "Sine for harmonic 1, a wave with harmonics 2 and 3 only, a saw from harmonic 4 up. Each band has its own sixteenth curve, the top one shortest. See bass-sub-and-harmonics."
+  },
+  {
+   "name": "Dispersed wave",
+   "change": "Replace the saw by a saw whose phases were smeared by all-pass filters and frozen into one cycle. Same spectrum, firmer transient, lower peak at the same loudness. See bass-phase-and-click."
+  },
+  {
+   "name": "Rounded per-harmonic version",
+   "change": "Start from a sine whose harmonics get a phase offset that is largest at the bottom, then shape with per-harmonic decay. Three decay curves chosen by velocity: no fundamental, tight, open."
+  },
+  {
+   "name": "Darker or brighter ladder",
+   "change": "A plain 18 dB low-pass is a bit brighter than a ladder type of the same slope. Keep driven and diode filters for leads."
+  },
+  {
+   "name": "Accents by velocity",
+   "change": "Let velocity open the filter and the level a little. Order open, closed, closed, open over four notes gives a groove on one pitch."
+  }
+ ],
+ "notes": [
+  "Two ways to close the note are taught. A normal envelope with about 20 ms release needs every note shortened by those 20 ms. A one-shot curve that ends at zero needs nothing and is the better choice where the synth has it.",
+  "If the synth's own envelopes are loose, use an LFO in one-shot mode with smoothing 0 for level and filter.",
+  "Check the true minimum of the attack control. Some synths start slightly above zero.",
+  "Listeners new to the style take the line for a low arpeggio. It is a bass line and should be mixed as one."
+ ],
+ "related": [
+  "bass-filter-envelope",
+  "bass-phase-and-click",
+  "kick-and-bass-fit",
+  "bass-patterns",
+  "bass-sub-and-harmonics",
+  "psytrance-grid"
+ ],
+ "terms": [
+  "psy bass",
+  "rolling bass",
+  "full-on bass",
+  "sixteenth bass",
+  "kbbb",
+  "saw pluck bass",
+  "triplet feel bass"
+ ]
+}

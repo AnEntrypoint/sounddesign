@@ -1,0 +1,172 @@
+{
+ "slug": "swampy-psytech-bass",
+ "title": "Swampy psytech bass",
+ "section": "bass",
+ "summary": "A slow, wet bass that swells into each beat instead of plucking it. Sub, body and buzz fade in at different moments, so the note opens without a filter.",
+ "choose": "Choose it for psytech, minimal and slow psychedelic grooves, about 90 to 130 BPM, one long note per beat. Not for fast full-on, where a note is too short to open.",
+ "why": "When low harmonics arrive first and high ones later, the ear hears an opening filter, but each band keeps its phase. The level dips under the kick by itself, since every band has its own volume curve. The groove sits in the few milliseconds between the bands.",
+ "steps": [
+  "Split one saw by harmonics: sub (1), body (2 and 3), odd harmonics from 5 up, even harmonics from 4 up. Same pitch, all start phases fixed.",
+  "Give each band its own drawn level curve, free running, one quarter note long. No ordinary envelope.",
+  "Sub: opens about a quarter into the beat or a little earlier, closes late.",
+  "Body: comes in a bit more slowly.",
+  "Two top bands: later still, own curve, only a bit of buzz.",
+  "Turn the start phase of the sub until the kick's tail and the sub look like one unbroken sine.",
+  "Top bands: a dirty low-pass with little resonance, its cutoff moved by one more curve of the same length. Then a very short room and a low cut after it.",
+  "Body: soft clipping of 3 to 6 dB. Sub: nothing.",
+  "Pan odd harmonics to one side and even ones to the other with one control.",
+  "Hold long notes, one per beat, starting on the kick, with small bends up and down inside single notes."
+ ],
+ "settings": [
+  {
+   "name": "Curve length",
+   "sweet": "1/4",
+   "range": "1/8 to 1/2 (estimate)",
+   "below": "a tremolo",
+   "above": "no pulse",
+   "moves": "tempo",
+   "basis": "once"
+  },
+  {
+   "name": "Sub opens at",
+   "sweet": "20 to 25 % of the beat",
+   "range": "10 to 40 %",
+   "below": "fights the kick",
+   "above": "limps",
+   "moves": "kick length",
+   "basis": "once"
+  },
+  {
+   "name": "Body after the sub",
+   "sweet": "20 to 40 ms",
+   "range": "0 to 80 ms",
+   "below": "one block, no sweep",
+   "above": "two separate sounds",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Top after the sub",
+   "sweet": "50 to 120 ms",
+   "range": "20 to 200 ms",
+   "below": "bright start, a pluck",
+   "above": "heard as an offbeat hit",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Top band level",
+   "sweet": "12 to 18 dB under the body",
+   "range": "24 to 8 dB under",
+   "below": "dark, plain",
+   "above": "buzz covers the groove",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass resonance",
+   "sweet": "5 to 15 %",
+   "range": "0 to 30 %",
+   "below": "dry",
+   "above": "acid",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bend inside a note",
+   "sweet": "1 to 2 semitones",
+   "range": "0.3 to 5 semitones",
+   "below": "no harm at this end",
+   "above": "becomes a lead",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Odd and even pan",
+   "sweet": "50 to 100 % apart",
+   "range": "0 to 100 % apart",
+   "below": "mono, fine",
+   "above": "no harm at this end",
+   "moves": "harmonic 1 never takes part",
+   "basis": "once"
+  },
+  {
+   "name": "Room on the top band",
+   "sweet": "0.2 to 0.4 s, 10 to 20 % send",
+   "range": "0.1 to 0.8 s",
+   "below": "dry",
+   "above": "washes the kick",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The bass breathes with the kick with no sidechain on it.",
+  "Kick tail and sub look like one sine on the scope.",
+  "A change of 10 ms in one curve changes the groove."
+ ],
+ "faults": [
+  {
+   "hear": "A dip or knock just after the kick",
+   "cause": "The sub meets the tail in the opposite phase",
+   "fix": "Turn the sub's start phase, or shorten the tail"
+  },
+  {
+   "hear": "Sounds like a pad with sidechain",
+   "cause": "All bands open together",
+   "fix": "Spread their entries by 20 to 100 ms"
+  },
+  {
+   "hear": "Groove is hard to hear while drawing",
+   "cause": "The sub is too low to judge",
+   "fix": "Play the sub an octave higher while you draw"
+  },
+  {
+   "hear": "Mud between 150 and 300 Hz",
+   "cause": "Body band too long or too driven",
+   "fix": "Close it 50 ms earlier"
+  },
+  {
+   "hear": "The buzz sits on top of the hats",
+   "cause": "Top band too loud, cutoff too high",
+   "fix": "Low-pass at 1 to 2 kHz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Darker, swampier",
+   "change": "Low-pass near 600 Hz, more bends, notes that enter 10 to 20 ms late."
+  },
+  {
+   "name": "Resonant bubble",
+   "change": "15 to 25 % resonance on the top bands and a second, faster cutoff dip once per beat."
+  },
+  {
+   "name": "Swap sides",
+   "change": "Turn the odd and even pan around over 8 bars. The motion is wide but loses nothing in mono."
+  },
+  {
+   "name": "Rubber answers",
+   "change": "Every fourth bar one note with a bend of 7 to 12 semitones, see bendy-bass."
+  }
+ ],
+ "notes": [
+  "The entry is faded, so the start phase of the upper bands gives no click here. Only the sub's phase matters.",
+  "Tiny offsets of the curves are the main control of the groove. Save several versions."
+ ],
+ "related": [
+  "bass-sub-and-harmonics",
+  "kick-and-bass-fit",
+  "bendy-bass",
+  "psytrance-grid",
+  "sidechain-and-pumping"
+ ],
+ "terms": [
+  "psytech bass",
+  "minimal psy bass",
+  "zenonesque",
+  "pumping bass",
+  "slow psy bass",
+  "deep psy"
+ ]
+}

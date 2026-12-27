@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resonant pluck lead | sounddesign</title>
+<meta name="description" content="A tiny click with random colour excites a tuned, ringing comb. The attack is always new and the tail is always in key.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../index.html">sounddesign</a><nav><a href="../index.html#synthesis">Synthesis</a><a href="../index.html#bass">Bass</a><a href="../index.html#leads">Leads and stabs</a><a href="../index.html#space">Pads and atmospheres</a></nav></header>
+<main>
+<p class="crumb"><a href="../index.html#leads">Leads and stabs</a></p>
+<h1>Resonant pluck lead</h1>
+<p class="lead">A tiny click with random colour excites a tuned, ringing comb. The attack is always new and the tail is always in key.</p>
+<h2 id="choose">When to choose it</h2><p>Choose it for sparse rhythmic lines on one note, for organic plucks between drums and for wet, half metallic accents. For long notes take the glide lead. For a filter that sweeps instead of rings take the filter squelch.</p>
+<h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table><thead><tr><th>Setting</th><th>Sweet spot</th><th>Furthest usable</th><th>Too low</th><th>Too high</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>
+<tr><th scope="row">Exciter decay</th><td class="sweet">5 to 20 ms</td><td>1 to 60 ms</td><td>dull tick, too little energy</td><td>the oscillator itself is heard</td><td>low notes need longer</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Comb feedback</th><td class="sweet">96 to 98.5 %</td><td>85 to 99.5 %</td><td>short knock</td><td>endless ring, notes pile up</td><td>at G3 97 % rings about 1.2 s and 90 % about 0.3 s</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Comb key tracking</th><td class="sweet">100 %</td><td>100 % only for tuned lines</td><td>out of key</td><td>out of key</td><td>less only for percussion</td><td><span class="b once" title="taught once">once</span></td></tr>
+<tr><th scope="row">Tuning reference</th><td class="sweet">220 Hz for A</td><td>any octave of A</td><td>robotic and low</td><td>metallic and thin</td><td>read a tuner, not the dial</td><td><span class="b once" title="taught once">once</span></td></tr>
+<tr><th scope="row">Velocity to feedback</th><td class="sweet">1 to 3 points of feedback</td><td>0 to 8 points</td><td>every ring is equal</td><td>hard notes never stop</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Random oscillator pitch</th><td class="sweet">0 to 24 semitones up</td><td>0 to 48 up</td><td>same click each time</td><td>clicks get thin</td><td>upward only</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Release</th><td class="sweet">0.5 to 2 s</td><td>0.1 to 6 s</td><td>ring is chopped</td><td>mud on fast rhythms</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Resonance swell in a filter version</th><td class="sweet">25 to 50 % extra, falling over 50 to 300 ms</td><td>10 to 70 %, 6 ms to 1.5 s</td><td>no twang</td><td>whistle</td><td>6 to 10 ms gives a tick, 1 s and more a fading cry</td><td><span class="b ours" title="measured or judged in our own work">ours</span></td></tr>
+</tbody></table></div>
+<h2 id="steps">Build it</h2><ol><li>Use any oscillator. Its wave hardly matters. Let an envelope open its level: attack 0 to 1 ms, decay 5 to 20 ms, sustain 0. Velocity scales the amount.</li><li>Send it only into a resonant filter with two or more peaks, a formant type or a band-pass.</li><li>Send that into a comb with high positive feedback. Let the comb follow the keys at 100 %.</li><li>Tune the comb: hold an A and move the comb frequency until a tuner reads 220 Hz or an octave of it.</li><li>Give the amp envelope a release of 0.5 to 2 s, or the comb is cut off.</li><li>Set three separate random values that renew only at each note: formant position, first filter cutoff around the middle, and oscillator pitch upward.</li><li>Let velocity also raise the comb feedback, so some notes ring longer.</li><li>Compress with a limiting ratio to catch wild plucks, then add delay.</li><li>Write one root note with uneven rhythm. Make the variation with velocities.</li></ol><h2 id="why">Why it works</h2><p>A comb filter repeats its input after one period of the note and feeds it back, so any short burst rings at the comb pitch. The burst only decides which overtones start loud. That separates tone from tuning: the exciter may be random, the comb keeps the key.</p><h2 id="right">How to tell it is right</h2><ul><li>Every hit has another consonant but a tuner shows the same note.</li><li>Loud notes ring longer than soft ones.</li><li>The line works with one note and no effects.</li></ul>
+<h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>Out of key</td><td>comb delay is rounded or the dial is not in real hertz</td><td>tune by ear against a tuner on the played note</td></tr><tr><td>No ring at all</td><td>amp envelope closes with the exciter</td><td>lengthen the release of the voice, shorten only the oscillator level</td></tr><tr><td>Single hits explode</td><td>random formant meets a comb peak</td><td>limiter ratio, 5 to 8 dB of work, or a narrower random range</td></tr><tr><td>Dull highs from the start</td><td>loop filter is too low</td><td>open the low-pass in the loop to 5 to 9 kHz</td></tr><tr><td>Metallic mist</td><td>long ring on fast notes</td><td>feedback to 93 to 95 % or fewer notes</td></tr></tbody></table></div>
+<h2 id="variants">Variants</h2><dl><dt>Sparse</dt><dd>Three hits in a longer bar, more delay feedback.</dd><dt>Metallic or robotic</dt><dd>One octave up is metallic, one down is robotic.</dd><dt>Extra comb in front</dt><dd>Let a comb with random pitch feed the tuned one. More strange onsets, same key.</dd><dt>Filter instead of comb</dt><dd>Drive a band-pass with a short pluck and give the resonance its own falling envelope. Softer, less metal, easier to play fast.</dd><dt>Grains as the exciter</dt><dd>Let a granular player strike the comb. Half pad, half percussion.</dd></dl>
+<h2 id="notes">Further notes</h2><ul><li>It behaves like a synth followed by a resonator effect. The difference is that here every voice has its own ring.</li><li>Put the random sources on sample and hold with no running rate, triggered by the note. A running random source would bend the ring.</li><li>Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.</li></ul>
+<h2 id="related">Related</h2><p class="rel"><a href="../space/plucked-strings.html">Plucked strings</a> <a href="../leads/acid-lead.html">Acid lead</a></p>
+<p class="raw"><a href="../data/resonant-pluck-lead.json">This page as JSON</a></p>
+</main>
+<footer>A working reference for building sounds. Values are what we expect to hold; each one is marked with what it rests on.</footer>
+</body>
+</html>

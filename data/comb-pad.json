@@ -1,0 +1,169 @@
+{
+ "slug": "comb-pad",
+ "title": "Comb and resonator pad",
+ "section": "space",
+ "summary": "A pad made by feeding air, grains or loops into tuned resonators. It is half chord, half blown or struck object.",
+ "choose": "Take it for pads with breath, wood or metal in them, and to turn a rhythm loop into harmony. For a clean synth chord use the evolving pad. For one clear plucked note use plucked strings.",
+ "why": "A comb filter is a short delay with feedback. It rings at one over the delay time and at the multiples of that, whatever goes in. So the pitch comes from the resonator and the character from the exciter: steady noise sounds bowed or blown, single grains sound struck.",
+ "steps": [
+  "Choose the exciter: noise, or a granular player on any lively recording such as a drum loop.",
+  "Follow it with a comb filter tuned to the note, key tracking 100 %. Check the tuning with a tuner, combs often sit octaves too high.",
+  "Set feedback so that it rings 1.5 to 4 s, and put a low-pass of 2 to 6 kHz inside the feedback path.",
+  "For a blown pad give the noise level an attack of 0.5 to 2 s with a curved rise. For a struck pad set grains of 10 to 60 ms with a fast window.",
+  "Keep the voice alive with an amp release of 3 to 6 s, or the ringing is cut.",
+  "Put 3 to 5 key-tracked band-passes in parallel behind the comb as the body, and cross-fade two such sets slowly.",
+  "Play a chord with 30 to 80 ms between the notes so that they enter one after another.",
+  "Add a dotted ping-pong delay and a big reverb whose input is low-passed at 4 to 6 kHz."
+ ],
+ "settings": [
+  {
+   "name": "Comb feedback",
+   "sweet": "97 to 99.5 %",
+   "range": "90 to 99.9 %",
+   "below": "only a tint, no pitch",
+   "above": "runs away or never ends",
+   "basis": "estimate",
+   "moves": "higher for high notes: a 3 s ring needs 98 % at 110 Hz and 99.5 % at 440 Hz"
+  },
+  {
+   "name": "Low-pass in the loop",
+   "sweet": "2 to 6 kHz",
+   "range": "600 Hz to 12 kHz",
+   "below": "a dull thud",
+   "above": "glassy ringing that hurts",
+   "basis": "estimate",
+   "moves": "with velocity and key"
+  },
+  {
+   "name": "Key tracking of the comb",
+   "sweet": "100 %",
+   "range": "99 to 101 %",
+   "below": "flat high notes",
+   "above": "sharp high notes",
+   "basis": "several",
+   "moves": ""
+  },
+  {
+   "name": "Exciter attack, blown",
+   "sweet": "0.5 to 2 s",
+   "range": "0.1 to 5 s",
+   "below": "a tapped start",
+   "above": "late",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Grain length, struck",
+   "sweet": "10 to 60 ms",
+   "range": "3 to 200 ms",
+   "below": "only clicks",
+   "above": "the source shows through",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Grain rate",
+   "sweet": "4 to 16 a second",
+   "range": "1 to 60 a second",
+   "below": "single drops",
+   "above": "merges into a steady tone",
+   "basis": "estimate",
+   "moves": "higher for thicker beds"
+  },
+  {
+   "name": "Exciter level",
+   "sweet": "so the comb peaks at -12 dB",
+   "range": "-24 to -6 dB",
+   "below": "hiss is louder than the tone",
+   "above": "clips inside the loop",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Strum between notes",
+   "sweet": "30 to 80 ms",
+   "range": "0 to 200 ms",
+   "below": "all notes hit at once",
+   "above": "an arpeggio",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Amp release",
+   "sweet": "3 to 6 s",
+   "range": "1 to 12 s",
+   "below": "the ring stops dead",
+   "above": "chords pile up",
+   "basis": "estimate",
+   "moves": ""
+  }
+ ],
+ "right": [
+  "Muting the comb leaves something without pitch.",
+  "The chord is in tune with a plain sine played beside it.",
+  "The highs of each strike die first."
+ ],
+ "faults": [
+  {
+   "hear": "out of tune",
+   "cause": "loop filter and processing add delay",
+   "fix": "shorten the delay until a tuner shows the note, check at both ends of the keyboard"
+  },
+  {
+   "hear": "howls at some notes",
+   "cause": "feedback times peak gain is above 1",
+   "fix": "limit or softly clip inside the loop, lower feedback 1 %"
+  },
+  {
+   "hear": "tone breaks off",
+   "cause": "amp release shorter than the ring",
+   "fix": "lengthen the release"
+  },
+  {
+   "hear": "only noise",
+   "cause": "feedback too low or exciter too steady and bright",
+   "fix": "raise feedback, low-pass the exciter"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Blown pipe pad",
+   "change": "Take a struck comb patch and give only the exciter a slow curved attack. Turn the feedback sign to negative for a hollow, pipe-like tone an octave lower."
+  },
+  {
+   "name": "Bowed string pad",
+   "change": "Noise feeds the string all the time, pressure sets how much, and slow random moves the place where the bow touches. Only reverb behind it."
+  },
+  {
+   "name": "Mallet to wind",
+   "change": "Behind a bank of ringing band-passes, raise noise attack, noise sustain and the mix of a chopping pitch shifter together on one control."
+  },
+  {
+   "name": "Beat through the bank",
+   "change": "A random drum loop in a granular player strikes the bank. Add a plain sine past the bank, with a longer release, for a cleaner tone."
+  },
+  {
+   "name": "Chorus before the bank",
+   "change": "Chorus or reverb in front of the resonators smears a hard hit into a soft onset."
+  }
+ ],
+ "notes": [
+  "Positive feedback gives all harmonics, saw-like. Negative feedback gives odd harmonics only, square-like, and lands an octave lower at the same delay time.",
+  "Left and right combs tuned a little apart are wide but chaotic. Keep them equal when a melody must be clear."
+ ],
+ "related": [
+  "bowed-and-blown-tones",
+  "plucked-strings",
+  "comb-filters",
+  "modal-resonators",
+  "resonators-as-effects",
+  "granular-cloud-pad"
+ ],
+ "terms": [
+  "resonator pad",
+  "blown pad",
+  "karplus",
+  "wind pad",
+  "clouds into rings"
+ ]
+}

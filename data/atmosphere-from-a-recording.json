@@ -1,0 +1,157 @@
+{
+ "slug": "atmosphere-from-a-recording",
+ "title": "Atmosphere from a recording",
+ "section": "space",
+ "summary": "A bed of sound made from a file: a field recording, one chord, or a part of the track itself. It gives a scene its own air.",
+ "choose": "Take it when synth pads sound like every other pad, or when a break needs material from its own track. If exact harmony matters more than colour, use a pad.",
+ "why": "Stretching, freezing and long reverb remove attack and rhythm and leave the average spectrum. Material from the track is in key already and shares its colours, so the bed fits without equalising.",
+ "steps": [
+  "Collect: a few seconds of a flute, the synth group of the track rendered as one file, foil, wood, water, gibberish.",
+  "Clean: cut at zero crossings, fade the end to silence, high-pass rumble at 80 to 300 Hz, remove hiss, normalise.",
+  "Tune: read the strongest low peak and set the root note. Leave noise untuned.",
+  "Make a long version: stretch 8 to 30 times without pitch change, or play it once through a very long reverb and record only the wet output.",
+  "Load two or three long versions into granular players with still heads, a little apart in pan.",
+  "Move the start points until no original attack is heard.",
+  "Add one slow filter movement of 8 bars or more and a level curve that follows the arrangement.",
+  "Print it, cut the best 16 to 32 bars."
+ ],
+ "settings": [
+  {
+   "name": "Stretch",
+   "sweet": "8 to 30 times",
+   "range": "3 to 200 times",
+   "below": "rhythm of the source is heard",
+   "above": "a single grey tone",
+   "basis": "estimate",
+   "moves": "less for noisy sources"
+  },
+  {
+   "name": "Reverb time for a one-hit bed",
+   "sweet": "8 to 20 s",
+   "range": "4 to 60 s",
+   "below": "a hit with a tail",
+   "above": "chords pile up",
+   "basis": "estimate",
+   "moves": "at least twice the chord's length"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "150 to 300 Hz",
+   "range": "80 to 600 Hz",
+   "below": "rumble under the kick",
+   "above": "a thin hiss",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Bed level",
+   "sweet": "-26 to -18 dB under the full mix",
+   "range": "-40 to -14 dB",
+   "below": "missing",
+   "above": "mud",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Change over time",
+   "sweet": "something every 8 to 16 bars",
+   "range": "every 2 to 64 bars",
+   "below": "wallpaper",
+   "above": "draws attention",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Layers",
+   "sweet": "2 to 3",
+   "range": "1 to 5",
+   "below": "flat",
+   "above": "noise floor",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Fade at the cuts",
+   "sweet": "10 to 50 ms",
+   "range": "2 to 500 ms",
+   "below": "clicks",
+   "above": "holes",
+   "basis": "estimate",
+   "moves": ""
+  }
+ ],
+ "right": [
+  "Muted, the scene turns smaller, not different.",
+  "A listener can't say what the source was.",
+  "No sudden low peaks on a meter."
+ ],
+ "faults": [
+  {
+   "hear": "the pluck is still heard",
+   "cause": "start point too early",
+   "fix": "move the start in by 100 to 300 ms and fade in"
+  },
+  {
+   "hear": "fights the harmony",
+   "cause": "stretched part contains a melody",
+   "fix": "use pieces with one chord, one file per chord"
+  },
+  {
+   "hear": "hiss builds up",
+   "cause": "noise in the source is stretched too",
+   "fix": "denoise before, low-pass at 8 to 10 kHz after"
+  },
+  {
+   "hear": "a buzz in the bed",
+   "cause": "loop shorter than the slowest beating",
+   "fix": "longer loop with a cross-fade of 0.5 s or more"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One hit per chord",
+   "change": "One hand pan pluck for each chord into a huge reverb, wet only, one recording per chord. Change files with the chords. No pad synth needed."
+  },
+  {
+   "name": "From noise to harmony",
+   "change": "Split a noisy sample into single tones with spectral splits, blur, shift by some Hz, print, and do it again with stronger settings. After 3 or 4 rounds use the result in a granular or single-cycle player."
+  },
+  {
+   "name": "One file, whole scene",
+   "change": "A tiny loop of the same file, low-passed, as bass; cloud and chords from the same file above; all ducked by one curve. It reads as one instrument."
+  },
+  {
+   "name": "Creaks",
+   "change": "Rulers, doors and wooden toys in a granular stutter patch give plucks for dark scenes."
+  },
+  {
+   "name": "River player",
+   "change": "Wooden flute phrases in tempo-locked grains sound like somebody playing beside a river."
+  },
+  {
+   "name": "Pad machine as a source",
+   "change": "Print a bed from any pad synth and turn it into a table or sample elsewhere, for sharper sounds the pad synth can't make."
+  }
+ ],
+ "notes": [
+  "For stereo field takes listen to left and right alone. Copy the more direct side to both: mono-safe and drier than a sum of both.",
+  "To find where a found sound ends, raise the display gain: large round waves are the object, small spiky ones are the room. Cut where they turn spiky.",
+  "Steady the pitch of a found sound only as far as needed. A little drift and the untouched transient keep it alive."
+ ],
+ "related": [
+  "granular-cloud-pad",
+  "resampling-and-freezing",
+  "one-sample-many-sounds",
+  "reverb-choices",
+  "drone",
+  "animal-and-nature-sounds"
+ ],
+ "terms": [
+  "field recording",
+  "foley",
+  "paulstretch",
+  "soundscape",
+  "ambience",
+  "found sound"
+ ]
+}

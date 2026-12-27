@@ -1,0 +1,174 @@
+{
+ "slug": "unison-supersaw-lead",
+ "title": "Unison supersaw lead",
+ "section": "leads",
+ "summary": "Many slightly detuned saws on one note. Broad, warm and simple to hear, in a clean, a resonant high-pass and a distorted form.",
+ "choose": "Choose it for simple melodies that must sound big, for goa and uplifting lines and for chords in breaks. For mono safe width without beating take the wide lead. For fast dense patterns use fewer voices or a pluck, since detune blurs quick notes.",
+ "why": "Detuned copies drift in and out of phase, so the sum shimmers and the ear hears a group. An odd number of voices keeps one voice at the true pitch in the middle, which holds pitch and mono level. A resonant high-pass on a dense saw moves a bright edge through all partials and leaves the lows free for the bass.",
+ "steps": [
+  "Take a saw with 7 voices, or 5 for fast notes. Use an odd number.",
+  "Detune the outer voices 10 to 20 cents. Spread them in stereo by 60 to 90 %, middle voice in the centre.",
+  "Leave the start phase random.",
+  "Set the amp attack 0 to 5 ms and lower decay and sustain a little, so the start cuts through.",
+  "Add a high-pass at 150 to 300 Hz. For the goa form raise it, add resonance, and sweep it slowly with a synced sine.",
+  "Add a slow phaser, then a delay with different times left, centre and right, for example 2, 3 and 4 steps, each filtered.",
+  "Cut lows, then use a limiter that evens out the sweep.",
+  "Before a new part raise the delay feedback for a moment and sweep the high-pass."
+ ],
+ "settings": [
+  {
+   "name": "Voices",
+   "sweet": "7",
+   "range": "3 to 16",
+   "below": "thin",
+   "above": "a cloud without attack",
+   "moves": "7 to 8 taught for gliding leads. Use odd numbers",
+   "basis": "estimate"
+  },
+  {
+   "name": "Detune of the outer voices",
+   "sweet": "10 to 20 cents",
+   "range": "3 to 45 cents",
+   "below": "slow hollow phasing",
+   "above": "sour, out of tune",
+   "moves": "high notes and more voices need less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stereo spread",
+   "sweet": "60 to 90 %",
+   "range": "0 to 100 %",
+   "below": "flat",
+   "above": "hole in the middle",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack",
+   "sweet": "0 to 5 ms",
+   "range": "0 to 40 ms",
+   "below": "click",
+   "above": "late",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass",
+   "sweet": "150 to 300 Hz",
+   "range": "80 Hz to 4 kHz when swept",
+   "below": "fights the bass",
+   "above": "only air",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance of the high-pass",
+   "sweet": "30 to 55 %",
+   "range": "0 to 80 %",
+   "below": "sweep is only thinning",
+   "above": "whistle",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sweep length",
+   "sweet": "4 to 8 bars",
+   "range": "1/2 to 16 bars",
+   "below": "wobble",
+   "above": "not noticed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay times",
+   "sweet": "2, 3 and 4 sixteenths",
+   "range": "1 to 6 sixteenths",
+   "below": "chorus like",
+   "above": "line falls apart",
+   "moves": "left, centre, right",
+   "basis": "once"
+  },
+  {
+   "name": "Limiter work",
+   "sweet": "3 to 8 dB",
+   "range": "0 to 12 dB",
+   "below": "sweep pumps the level",
+   "above": "no attack left",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "In mono the level falls by less than 3 dB and the pitch is still firm.",
+  "Single notes keep a clear start at the tempo of the track.",
+  "The sweep changes colour, not loudness."
+ ],
+ "faults": [
+  {
+   "hear": "Weak in mono",
+   "cause": "even number of voices, all to the sides",
+   "fix": "odd count, centre voice up by 3 dB, spread to 70 %"
+  },
+  {
+   "hear": "Out of tune with the bass",
+   "cause": "detune too wide",
+   "fix": "outer voices to 12 cents"
+  },
+  {
+   "hear": "Blurred riff",
+   "cause": "many voices and long release",
+   "fix": "5 voices, release under 80 ms"
+  },
+  {
+   "hear": "Built-in vibrato fights the melody",
+   "cause": "a start patch often holds one",
+   "fix": "set the pitch depth of the slow oscillator to zero"
+  },
+  {
+   "hear": "Muddy with drive",
+   "cause": "distortion on beating voices",
+   "fix": "high-pass before the drive, or drive the centre voice only"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Goa form",
+   "change": "Super saw into a high-pass instead of a low-pass, resonance up, slow synced sine on the cutoff, release off, legato with a little glide, slow phaser, limiter pushed hard. Sixteenth patterns."
+  },
+  {
+   "name": "Detuned stab",
+   "change": "Same stack with 150 to 300 ms decay and no sustain."
+  },
+  {
+   "name": "Old hardware",
+   "change": "Small fixed offsets per voice in pan, tuning, phase, envelope times and cutoff. Add a little drift."
+  },
+  {
+   "name": "Colour table",
+   "change": "Resample a sweep between square and saw to one table and choose the mix by position."
+  }
+ ],
+ "notes": [
+  "Turn down feedback and any extra modulation of a ready super saw before you judge the filter.",
+  "Filter models differ a lot in level. Match the level before you compare them.",
+  "A plain saw lead with much reverb, very quiet, once per phrase, is a good far accent.",
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+ ],
+ "related": [
+  "unison-and-detune",
+  "wide-lead",
+  "goa-arp",
+  "gated-chord-lead",
+  "glide-lead",
+  "rave-stab"
+ ],
+ "terms": [
+  "supersaw",
+  "unison",
+  "detune",
+  "goa",
+  "uplifting",
+  "trance",
+  "big saw"
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "slug": "goa-arp",
+ "title": "Goa arpeggio",
+ "section": "leads",
+ "summary": "A running sixteenth line on few scale notes with a slowly opening filter. Its loop length often does not fit the bar, so a short figure stays fresh.",
+ "choose": "Choose it for the constant driving line in goa and full-on, for intros and for long builds. When many parts already play sixteenths, take call and response phrases instead. For tone changes without melody take the random FM line.",
+ "why": "A loop of 5, 6, 7 or 9 steps over a bar of 16 begins at another place each time, so accents fall elsewhere while the notes stay familiar. The filter moves much more slowly than the notes, which gives the long arch.",
+ "steps": [
+  "Take a plain saw with an odd number of voices, 3 to 5, detune under 12 cents.",
+  "Set decay 100 to 200 ms and sustain 20 to 40 %, so the start cuts through.",
+  "Write the rhythm on one note first. Then move single notes by one or two scale steps.",
+  "Choose five or six notes within one octave of the scale, sixteenths.",
+  "Loop them in 5, 6 or 9 steps against 16. Let it run for one or more bars and cut it so that it locks to the bar again.",
+  "Use a resonant high-pass or low-pass and open it slowly over 8 to 32 bars.",
+  "Send a delay at dotted eighth and high-pass its return.",
+  "At transitions raise the delay feedback for the last beat or sweep the high-pass up."
+ ],
+ "settings": [
+  {
+   "name": "Loop length",
+   "sweet": "5 to 6 steps over 16",
+   "range": "3 to 15 steps, not 4, 8",
+   "below": "nervous",
+   "above": "no longer heard as a loop",
+   "moves": "9 steps is taught as well",
+   "basis": "several"
+  },
+  {
+   "name": "Time until it locks again",
+   "sweet": "1 to 2 bars",
+   "range": "8 beats to 4 bars",
+   "below": "drift is not noticed",
+   "above": "listener loses the bar",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Range of notes",
+   "sweet": "one octave",
+   "range": "a fifth to two octaves",
+   "below": "drone",
+   "above": "scattered",
+   "moves": "a modest range is taught",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay",
+   "sweet": "100 to 200 ms",
+   "range": "50 to 400 ms",
+   "below": "ticks",
+   "above": "steps smear",
+   "moves": "about 103 ms per step at 145 BPM",
+   "basis": "estimate"
+  },
+  {
+   "name": "Detune",
+   "sweet": "5 to 12 cents",
+   "range": "0 to 20 cents",
+   "below": "plain",
+   "above": "blurs the run",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter arch",
+   "sweet": "16 bars",
+   "range": "4 to 64 bars",
+   "below": "wah",
+   "above": "not noticed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance",
+   "sweet": "30 to 60 %",
+   "range": "10 to 80 %",
+   "below": "no edge",
+   "above": "peak plays its own tune",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Variation",
+   "sweet": "three equal rounds, the fourth changed",
+   "range": "every 2 to 8 rounds",
+   "below": "restless",
+   "above": "boring",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "After a minute you still cannot tell where the figure begins.",
+  "The line leaves the first sixteenth after the kick clear or quiet.",
+  "Closing the filter fully leaves a pulse, not silence."
+ ],
+ "faults": [
+  {
+   "hear": "Reads as an exercise",
+   "cause": "all steps equal",
+   "fix": "velocities from 70 to 110, two or three rests per bar"
+  },
+  {
+   "hear": "Clashes with the bass",
+   "cause": "notes too low",
+   "fix": "keep it above 300 Hz, or cut below 250 Hz"
+  },
+  {
+   "hear": "Loses the listener",
+   "cause": "it never meets the bar",
+   "fix": "cut the last round short so step 1 falls on beat 1"
+  },
+  {
+   "hear": "Echo mush",
+   "cause": "delay in the same register and level",
+   "fix": "filter the return and keep it 9 to 12 dB below the line"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Loose bubbling arp",
+   "change": "Keep the notes strictly in time but move a high-pass with a free running oscillator. Draw its speed up and down, so the bubbling drifts between in time and out of time. A change of speed marks the transition."
+  },
+  {
+   "name": "Nine notes",
+   "change": "A figure of nine sixteenths over 4/4. It can come from one cycle of a guitar part turned into notes and quantised."
+  },
+  {
+   "name": "Three beat riff",
+   "change": "A riff of 12 steps with overlapping, sliding notes."
+  },
+  {
+   "name": "Arp becomes pad",
+   "change": "Play the same figure an octave up with some attack, long release and open cutoff. Add long slow upward bends per note and a very long smearing reverb."
+  },
+  {
+   "name": "Pattern by note count",
+   "change": "Let a list of scale steps move on by one with each note, and a second list of another length change the tone. Pitch and colour never line up the same way."
+  }
+ ],
+ "notes": [
+  "Same rhythm, other start: move a figure to begin on beat 1, on the second sixteenth of beat 2, or on the fourth sixteenth of beat 3.",
+  "Random riff tools are fine for a first draft. Limit them to a reduced scale, for example five notes of Phrygian, over 32 steps.",
+  "Let slow modulators run free over an arp. When they restart with each note every step sounds equal.",
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+ ],
+ "related": [
+  "unison-supersaw-lead",
+  "grid-synth-stabs",
+  "polyrhythm-and-swing",
+  "melody-and-scale",
+  "variation-over-bars",
+  "delay-throws"
+ ],
+ "terms": [
+  "arpeggio",
+  "goa",
+  "sixteenths",
+  "polymeter",
+  "sequence",
+  "running line"
+ ]
+}

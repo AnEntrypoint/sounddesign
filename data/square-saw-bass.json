@@ -1,0 +1,166 @@
+{
+ "slug": "square-saw-bass",
+ "title": "Square and saw bass",
+ "section": "bass",
+ "summary": "A hollow, brassy bass from a square with some saw in it. It carries more midrange than a saw and speaks well in octave jumps.",
+ "choose": "Choose it for progressive to full-on lines with octaves, for speed garage and for any bass that must be heard on small speakers. Take a plain saw when the lead needs the midrange, and a sine-based bass when only weight is wanted.",
+ "why": "A square has only odd harmonics, which sounds hollow and wide in tone. Some saw brings back the even ones and the cut. A square an octave below a saw strengthens every second step of the combined series, so the pair is heard as one low note with a thick floor.",
+ "steps": [
+  "Take a square and a saw at the same pitch. Set phase randomness to 0 % on both and start both so that they rise together.",
+  "Balance about 70 % square to 30 % saw.",
+  "Optional: record this mix into a table that runs from square to saw, so that one position control sets the balance.",
+  "Send everything through one low-pass of 18 to 24 dB per octave, resonance 0 to 10 %, key tracked.",
+  "Set a filter decay that ends within the note, and sustain by ear between 10 and 40 %.",
+  "Shape the level with a one-shot sixteenth curve: full, a slight dip towards the sustain, zero before the end.",
+  "Write sixteenths that jump between the root and its octave.",
+  "Put a hard clipper after the synth, its ceiling just above the peak of the low notes. The octave notes come down to match and get an edge.",
+  "Take 2 to 3 dB out of the low mids and soften the top above 8 kHz."
+ ],
+ "settings": [
+  {
+   "name": "Share of square",
+   "sweet": "70 %",
+   "range": "40 to 100 %",
+   "below": "plain saw, less mid, more cut",
+   "above": "brassy mids that clash with the kick",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phase randomness",
+   "sweet": "0 % on both",
+   "range": "0 %",
+   "below": "no harm at this end",
+   "above": "the two cancel on some notes and sound thin",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Resonance",
+   "sweet": "0 to 10 %",
+   "range": "0 to 25 %",
+   "below": "no harm at this end",
+   "above": "nasal",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clip ceiling",
+   "sweet": "just above the low notes' peak, 0 to 1 dB over",
+   "range": "-3 to +4 dB from it",
+   "below": "low notes are driven too and get rough",
+   "above": "octave notes stick out",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Filter sustain",
+   "sweet": "10 to 40 %",
+   "range": "0 to 60 %",
+   "below": "dry tick",
+   "above": "drone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Octave of the added square under a saw",
+   "sweet": "1 octave down",
+   "range": "1 to 2 octaves down",
+   "below": "no harm at this end",
+   "above": "detached rumble",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Pulse width",
+   "sweet": "50 %",
+   "range": "35 to 50 %",
+   "below": "thin, reed-like",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive for grit",
+   "sweet": "20 to 40 %",
+   "range": "0 to 60 %",
+   "below": "clean, polite",
+   "above": "harmonics cover the root",
+   "moves": "",
+   "basis": "ours"
+  }
+ ],
+ "right": [
+  "Low and high notes are equally loud but the high ones have more bite.",
+  "The bass keeps its place when the lead enters.",
+  "It still reads as a bass on a phone."
+ ],
+ "faults": [
+  {
+   "hear": "Thin, hollow in a bad way",
+   "cause": "The cycles of square and saw work against each other",
+   "fix": "Start both at the point where they rise"
+  },
+  {
+   "hear": "Kick disappears",
+   "cause": "Too much square between 150 and 400 Hz",
+   "fix": "More saw, or 2 to 3 dB less there"
+  },
+  {
+   "hear": "Octaves jump",
+   "cause": "No clipper, or its ceiling is too high",
+   "fix": "Lower the ceiling to the low notes' peak. Velocity works too but adds no bite"
+  },
+  {
+   "hear": "Static and crowded",
+   "cause": "Square and saw both full",
+   "fix": "A little less saw, or two voices on the square with 2 to 5 cents detune"
+  },
+  {
+   "hear": "Fizz when the filter opens",
+   "cause": "High harmonics go into the clipper",
+   "fix": "High cut without resonance after it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Whomp, speed garage",
+   "change": "Saw plus a square one octave lower (two if you want it darker), both phase locked, one low-pass with resonance 0. A filter envelope with 60 to 120 ms attack opens the note after its start. The same envelope opens a second low-pass that sits before a lightly driven soft clipper. High cut after it, then ducking from the kick. Accent the second beat."
+  },
+  {
+   "name": "High-pass fill",
+   "change": "For a fill or intro switch a high-pass onto the same bass and move its cutoff a little, 150 to 600 Hz. Switch it off again on the drop."
+  },
+  {
+   "name": "Moving balance",
+   "change": "Move the position between square and saw by 10 to 20 % over 8 bars. More square gives brass, more saw cuts through."
+  },
+  {
+   "name": "Saw with a small sub square",
+   "change": "Square at 20 % an octave down only for the floor. Works for acid too."
+  }
+ ],
+ "notes": [
+  "Clipping is better than velocity for matching octaves here, because it adds edge while it lowers the peak.",
+  "The first melody for such a line: down, up, four times down, up, down, up, four times down, up.",
+  "The groove of a garage bass is set by the filter attack. Change it by 10 ms steps against the drums."
+ ],
+ "related": [
+  "bass-patterns",
+  "bass-filter-envelope",
+  "rolling-psytrance-bass",
+  "saturation-and-clipping",
+  "acid-bass",
+  "reese-and-wobble"
+ ],
+ "terms": [
+  "square bass",
+  "octave bass",
+  "whomp",
+  "speed garage",
+  "warp bass",
+  "hollow bass",
+  "brassy bass",
+  "progressive bass"
+ ]
+}

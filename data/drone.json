@@ -1,0 +1,148 @@
+{
+ "slug": "drone",
+ "title": "Drone",
+ "section": "space",
+ "summary": "One long note, usually the root, that holds the floor of a scene. It lives from slow change inside a fixed pitch.",
+ "choose": "Take it under intros, breaks, dub and dark passages, and as the note against which a mode is heard. Not together with a busy rolling bass in the same octave: then lift the drone above 200 Hz or leave it out.",
+ "why": "With the pitch fixed, the ear turns to colour. Slowly shifting overtones, beating between near frequencies and uneven friction noise are then heard as events.",
+ "steps": [
+  "Fix the note on the root. If the source has no clear pitch, find its strongest low peak on a spectrum and tune that.",
+  "Choose a source with inner life: slow FM of a pad wave, a bowed resonator, a stretched recording or a tube-like sample tuned down an octave.",
+  "Move one resonant peak slowly through the overtones: Q 4 to 10, 300 to 1500 Hz, 0.05 to 0.3 Hz.",
+  "Add a second copy, stretched or detuned differently, 3 to 8 cents away, starting elsewhere.",
+  "Keep everything below 120 Hz mono and simple, move only what is above.",
+  "Place scrapes and single events on top at irregular distances of 5 to 20 s."
+ ],
+ "settings": [
+  {
+   "name": "Pitch",
+   "sweet": "root, 40 to 110 Hz fundamental",
+   "range": "30 to 220 Hz",
+   "below": "only felt, not heard",
+   "above": "becomes a pad",
+   "basis": "estimate",
+   "moves": "an octave higher when a bass plays"
+  },
+  {
+   "name": "Overtone sweep",
+   "sweet": "0.05 to 0.3 Hz over 300 to 1500 Hz",
+   "range": "0.01 to 6 Hz",
+   "below": "seems still",
+   "above": "wobble bass",
+   "basis": "estimate",
+   "moves": "1 to 6 Hz for a mouth-played tube"
+  },
+  {
+   "name": "Peak Q",
+   "sweet": "4 to 10",
+   "range": "2 to 20",
+   "below": "no clear overtone",
+   "above": "whistle",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Beating between copies",
+   "sweet": "3 to 8 cents",
+   "range": "1 to 20 cents",
+   "below": "no life",
+   "above": "out of tune",
+   "basis": "estimate",
+   "moves": "fewer cents for higher notes"
+  },
+  {
+   "name": "Stretch of a recording",
+   "sweet": "8 to 30 times",
+   "range": "3 to 100 times",
+   "below": "events are still rhythmic",
+   "above": "grey",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Pitch drift",
+   "sweet": "under 10 cents",
+   "range": "0 to 100 cents",
+   "below": "dead flat, robotic",
+   "above": "sea sickness",
+   "basis": "once",
+   "moves": "a tube recording keeps up to 1 to 2 semitones before you flatten it"
+  },
+  {
+   "name": "Level",
+   "sweet": "-24 to -18 dB under the full mix",
+   "range": "-35 to -12 dB",
+   "below": "not noticed",
+   "above": "tires",
+   "basis": "estimate",
+   "moves": ""
+  }
+ ],
+ "right": [
+  "After a minute you still hear something new.",
+  "A melody in the mode sounds more coloured with it than without.",
+  "A tuner shows the root."
+ ],
+ "faults": [
+  {
+   "hear": "sits out of key",
+   "cause": "free oscillator or untuned source feeds the reverb",
+   "fix": "send it a fixed note, or tune the sample by its strongest partial"
+  },
+  {
+   "hear": "masks the bass",
+   "cause": "energy at 50 to 120 Hz",
+   "fix": "low cut at 150 Hz while the bass plays"
+  },
+  {
+   "hear": "boring",
+   "cause": "only one thing moves",
+   "fix": "second movement with another period, plus rare events"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Tube drone",
+   "change": "Record blowing through a cardboard tube. Cut at a zero crossing, flatten the pitch but not fully, keep the transient, loop it, play it an octave down, and let one resonant peak move like the player's mouth. A one-shot +12 semitone flourish or steps in the scale bring it to life. High keys give a pan flute."
+  },
+  {
+   "name": "Dark FM drone",
+   "change": "Take a slow pad and add FM from one simple wave. Low notes with a big shimmer reverb give a deep hit that rings into a drone."
+  },
+  {
+   "name": "Pressure brass",
+   "change": "A string resonator driven only by friction noise. Key pressure sets friction level, its second half also density and brightness. Low-pass before distortion, then shimmer, delay and reverb."
+  },
+  {
+   "name": "Stretched bow drone",
+   "change": "Low bowed-string takes, gaps faded, effects printed, then two stretchers at different ratios and start points at once. Print again and play it low from a granular player."
+  },
+  {
+   "name": "Uneven wheel",
+   "change": "A crank wheel on two strings turned on purpose unevenly, so the friction grips and slips: a creaking folk drone."
+  },
+  {
+   "name": "Pulsing drone",
+   "change": "One mono voice, two to three octaves down, plucked by a filter envelope from an even step pattern. A held key keeps it pulsing under any chord."
+  }
+ ],
+ "notes": [
+  "To fake a wind instrument ask what moves on the player, then give that one movement to a resonant filter.",
+  "Found objects near the real instrument, a longer tube for example, save much synthesis."
+ ],
+ "related": [
+  "evolving-pad",
+  "bowed-and-blown-tones",
+  "scary-sounds",
+  "atmosphere-from-a-recording",
+  "granular-cloud-pad",
+  "fm-basics"
+ ],
+ "terms": [
+  "root note",
+  "didgeridoo",
+  "bourdon",
+  "tambura",
+  "ground tone"
+ ]
+}

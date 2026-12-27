@@ -1,0 +1,174 @@
+{
+ "slug": "growl-bass",
+ "title": "Growl bass",
+ "section": "bass",
+ "summary": "A distorted low voice that opens and closes like a throat. The motion comes from harmonics that rise and fall in front of a clipper.",
+ "choose": "Choose it for bass music, colour bass, heavy drops, and as single dark accents in techno or psytrance. Not for steady rolling lines, it takes the whole midrange.",
+ "why": "When a sine and one of its own harmonics go into a clipper together, the clipper makes a full set of new harmonics whose pattern depends on their balance. Moving the level of just the one harmonic therefore changes the whole spectrum, as moving a mouth does. The sub stays apart, because it would lose its evenness in the clipper.",
+ "steps": [
+  "Oscillator 1: a sine on the root. Restart its phase.",
+  "Oscillator 2: one single higher harmonic of the same root (start with the 5th to 9th) at full amplitude, from a harmonic-series table parked exactly on a frame.",
+  "Bring oscillator 2 from 0 up to about 70 %, where it is as loud as oscillator 1. This move is the growl. Draw it as an uneven shape in the rhythm, several rises and falls per bar.",
+  "Lower the input of a soft clipper by 6 dB and give it 15 to 25 dB of drive.",
+  "Cut the lows of the result at 80 to 120 Hz and add a clean mono sine as sub.",
+  "Shape the dynamics: multiband compression at 20 to 40 % mix, kick ducking, a faster attack by transient shaping.",
+  "Record long passes with new motion each time, cut the best half bars and play those as a riff."
+ ],
+ "settings": [
+  {
+   "name": "Level of the moving harmonic",
+   "sweet": "0 to 70 %",
+   "range": "0 to 100 %",
+   "below": "only the sine, dull",
+   "above": "past 80 % it covers the root",
+   "moves": "harmonic number",
+   "basis": "once"
+  },
+  {
+   "name": "Harmonic number",
+   "sweet": "5 to 9",
+   "range": "2 to 24",
+   "below": "a hum",
+   "above": "a whistle",
+   "moves": "lower roots allow higher numbers",
+   "basis": "estimate"
+  },
+  {
+   "name": "Table position",
+   "sweet": "exactly on a frame",
+   "range": "on frames only",
+   "below": "between two frames two weak harmonics beat",
+   "above": "no harm at this end",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Drive",
+   "sweet": "15 to 25 dB into a soft clip",
+   "range": "6 to 36 dB",
+   "below": "clean tone that swells",
+   "above": "flat noise, no motion left",
+   "moves": "lower the input for the same drive",
+   "basis": "estimate"
+  },
+  {
+   "name": "Motion rate",
+   "sweet": "1/8 to 1/4",
+   "range": "1/32 to 1 bar",
+   "below": "buzz",
+   "above": "a slow sweep",
+   "moves": "tempo, mix rates within a phrase",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack of the level",
+   "sweet": "10 to 30 ms",
+   "range": "0 to 80 ms",
+   "below": "the bare sine is heard first and hits the track's bass",
+   "above": "late",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut before joining the sub",
+   "sweet": "80 to 120 Hz",
+   "range": "60 to 200 Hz",
+   "below": "two subs beat against each other",
+   "above": "hollow middle",
+   "moves": "root note",
+   "basis": "estimate"
+  },
+  {
+   "name": "Odd and even width",
+   "sweet": "pan 25 to 50 % each way",
+   "range": "0 to 100 %",
+   "below": "mono, still right",
+   "above": "no harm at this end",
+   "moves": "only without harmonic 1",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can speak along with it.",
+  "The sub does not move while the throat does.",
+  "A two second cut works as a hit without any reverb."
+ ],
+ "faults": [
+  {
+   "hear": "Static roar",
+   "cause": "The clipper is so full that level changes are lost",
+   "fix": "6 dB less input, or more range in the motion"
+  },
+  {
+   "hear": "The low end pumps with the growl",
+   "cause": "Sub inside the distorted path",
+   "fix": "Separate sine after the distortion"
+  },
+  {
+   "hear": "Soft, unclear start",
+   "cause": "The sine is heard alone first",
+   "fix": "10 to 30 ms attack, or start the motion above zero"
+  },
+  {
+   "hear": "Whistling tones",
+   "cause": "One harmonic rings in the distortion",
+   "fix": "A dynamic resonance tamer, or 3 to 5 dB less at that harmonic"
+  },
+  {
+   "hear": "All on one side",
+   "cause": "Harmonic 1 is still in a wide odd half",
+   "fix": "Remove it from every frame of both tables"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Harmonic series growl",
+   "change": "Basic wave on the root, harmonic-series table an octave lower with its position fully up, a touch of noise, soft clip. The irregular curve moves the level of the harmonic voice or the drive in time with the pattern."
+  },
+  {
+   "name": "Wide growl",
+   "change": "A growl table split into odd harmonics left and even ones right, first harmonic removed from all frames, own mono sine an octave set to match, then distortion."
+  },
+  {
+   "name": "Two tables in one",
+   "change": "Odd harmonics of one table with even harmonics of another. They fuse into a new timbre. Try pairs until one fits, then sweep a band-pass and high-pass pair or a dirty low-pass."
+  },
+  {
+   "name": "Colour from another groove",
+   "change": "Take a rendered reese, cut it below 200 Hz and dip the mids. Let a rhythmic bass sample drive its gain and a high-pass through two followers. Force all partials to a minor pentatonic scale, tame ringing, and fade back to the raw sound before a transition."
+  },
+  {
+   "name": "Comb growl",
+   "change": "A flanger with rate 0 in front of the clipper, its centre moved by hand, sounds like feedback opening."
+  },
+  {
+   "name": "Chorus in front",
+   "change": "Chorus before the clipper makes the growl wider and less even. After it, softer."
+  },
+  {
+   "name": "Feedback FM",
+   "change": "Let the carrier feed back into its modulator. See fm-bass."
+  }
+ ],
+ "notes": [
+  "Raising the level of one harmonic sounds as if the distortion opened up. That is the cheapest way to get motion.",
+  "Keep the filter out at first. The clipper gives enough shape.",
+  "Bounce with the reverb left outside, so that cuts stay clean."
+ ],
+ "related": [
+  "techno-growl-lead",
+  "reese-and-wobble",
+  "fm-bass",
+  "distortion-chains",
+  "wavetables",
+  "one-sample-many-sounds"
+ ],
+ "terms": [
+  "growl",
+  "dubstep bass",
+  "colour bass",
+  "talking bass",
+  "neuro",
+  "harmonic sweep"
+ ]
+}

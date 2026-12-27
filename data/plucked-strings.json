@@ -1,0 +1,187 @@
+{
+ "slug": "plucked-strings",
+ "title": "Plucked strings",
+ "section": "space",
+ "summary": "A string made from a short burst of noise and a tuned, damped delay. It gives plectrum, harp, lute and koto-like notes that react to touch.",
+ "choose": "Take it when a pluck must sound like an object and not like a filter envelope. For a bright synth pluck use a resonant pluck lead. For struck bars and bells use bells and mallets.",
+ "why": "The delay's length is one trip along the string, so it repeats the burst at the pitch. A low-pass inside the loop takes some highs at every trip, so high partials die first, as on a real string. That is what a fixed filter behind the sound can't do.",
+ "steps": [
+  "Make the exciter: a noise burst of 3 to 15 ms, or better a breathy natural noise sample with a random start on each note.",
+  "Low-pass the burst at 3 to 8 kHz.",
+  "Send it into a comb filter with positive feedback and 100 % key tracking.",
+  "Put a low-pass of 3 to 7 kHz inside the feedback path. This is the string's damping.",
+  "Set feedback for a ring of 1.5 to 4 s in the middle range.",
+  "Hold a note and turn the comb's base tuning until a tuner reads it. The start position is often far too high.",
+  "Set the amp release to 3 s or more, since the comb rings only as long as the voice lives.",
+  "Route velocity to loop low-pass, exciter level and a little to feedback, with curved responses.",
+  "Route pitch bend to the comb tuning, 1 to 2 semitones, because the noise has no pitch to bend.",
+  "Add light chorus, short delay and reverb."
+ ],
+ "settings": [
+  {
+   "name": "Exciter length",
+   "sweet": "3 to 15 ms",
+   "range": "1 to 60 ms",
+   "below": "only a tick, thin tone",
+   "above": "breathy, turns into a bow",
+   "basis": "estimate",
+   "moves": "longer for low strings"
+  },
+  {
+   "name": "Exciter low-pass",
+   "sweet": "3 to 8 kHz",
+   "range": "1 to 16 kHz",
+   "below": "felt or thumb",
+   "above": "scratchy",
+   "basis": "estimate",
+   "moves": "opens with velocity"
+  },
+  {
+   "name": "Loop feedback",
+   "sweet": "98 to 99.7 %",
+   "range": "92 to 99.95 %",
+   "below": "a muted knock",
+   "above": "rings into the next chord",
+   "basis": "estimate",
+   "moves": "higher for high notes for the same time"
+  },
+  {
+   "name": "Loop low-pass",
+   "sweet": "3 to 7 kHz",
+   "range": "800 Hz to 14 kHz",
+   "below": "nylon under a blanket",
+   "above": "steel wire, harpsichord",
+   "basis": "estimate",
+   "moves": "follow the key by 30 to 60 %"
+  },
+  {
+   "name": "Key tracking",
+   "sweet": "100 %",
+   "range": "99 to 101 %",
+   "below": "out of tune",
+   "above": "out of tune",
+   "basis": "several",
+   "moves": ""
+  },
+  {
+   "name": "Amp release",
+   "sweet": "3 to 5 s",
+   "range": "0.5 s to the maximum",
+   "below": "string is stopped by hand",
+   "above": "notes smear",
+   "basis": "several",
+   "moves": "short release makes a palm mute"
+  },
+  {
+   "name": "Bend range",
+   "sweet": "1 to 2 semitones",
+   "range": "0.2 to 5 semitones",
+   "below": "stiff",
+   "above": "slide guitar",
+   "basis": "once",
+   "moves": ""
+  },
+  {
+   "name": "Velocity to loop low-pass",
+   "sweet": "1 to 2 octaves",
+   "range": "0 to 3 octaves",
+   "below": "dead",
+   "above": "soft notes vanish",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Random start of the noise",
+   "sweet": "whole sample",
+   "range": "at least 100 ms",
+   "below": "machine-gun repeats",
+   "above": "none",
+   "basis": "once",
+   "moves": ""
+  }
+ ],
+ "right": [
+  "Highs are gone after 300 ms, the low partials ring on.",
+  "Eight equal notes are not eight equal sounds.",
+  "C reads C on a tuner in three octaves."
+ ],
+ "faults": [
+  {
+   "hear": "a wrong octave or a few cents off",
+   "cause": "the loop filter's delay adds to the comb",
+   "fix": "retune with the damping at its final value"
+  },
+  {
+   "hear": "the ring stops at key up",
+   "cause": "release too short",
+   "fix": "lengthen it"
+  },
+  {
+   "hear": "synthetic buzz",
+   "cause": "no damping in the loop, or plain white noise",
+   "fix": "lower the loop low-pass, change the noise colour"
+  },
+  {
+   "hear": "bend wheel does nothing",
+   "cause": "it moves the noise, not the comb",
+   "fix": "route it to the comb frequency"
+  },
+  {
+   "hear": "low notes huge, high notes tiny",
+   "cause": "ring time falls with pitch",
+   "fix": "raise feedback with key, or lower damping with key"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Pluck to bow",
+   "change": "One control moves the peak of the exciter envelope from a spike at the start to a slow rise and fall and lowers its height, since the bow is much louder. Halfway gives a light pluck that a bow takes over. The amp attack has to reach zero at the pluck end or the pluck is lost."
+  },
+  {
+   "name": "Mallet, pluck, bow",
+   "change": "Three exciters on one cross-fade in this order: short sine-like tone, noise burst, sustained noise with a low-pass against fizz and a high-pass against rumble. Match their loudness."
+  },
+  {
+   "name": "Five instruments on one note",
+   "change": "Stack 5 voices and spread them over exciter type, body and decay instead of detune."
+  },
+  {
+   "name": "Strum in one key",
+   "change": "A short delay of 20 to 60 ms with some feedback in front of the resonator turns one burst into several strikes."
+  },
+  {
+   "name": "Three lute players",
+   "change": "Three different string samples play the same riff, left, right and centre, each with its own random velocity and a few ms of random time. Small independent errors make three people."
+  },
+  {
+   "name": "Hollow body",
+   "change": "Notch at the fundamental with key tracking and a gentle top cut behind the string, cross-faded with the dry string."
+  },
+  {
+   "name": "Glossy strike",
+   "change": "A second comb in parallel with a very short ring adds a polished click to the attack."
+  }
+ ],
+ "notes": [
+  "Curved modulation responses sound organic, straight ones mechanical.",
+  "Two short all-pass stages in series, doubled with slightly different times, make a small spring-like space inside the patch."
+ ],
+ "related": [
+  "string-models",
+  "comb-filters",
+  "bells-and-mallets",
+  "bowed-and-blown-tones",
+  "comb-pad",
+  "velocity-and-ghost-notes"
+ ],
+ "terms": [
+  "guitar",
+  "harp",
+  "karplus strong",
+  "lute",
+  "oud",
+  "koto",
+  "plectrum",
+  "strum"
+ ]
+}

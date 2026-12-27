@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comb and resonator pad | sounddesign</title>
+<meta name="description" content="A pad made by feeding air, grains or loops into tuned resonators. It is half chord, half blown or struck object.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../index.html">sounddesign</a><nav><a href="../index.html#synthesis">Synthesis</a><a href="../index.html#bass">Bass</a><a href="../index.html#leads">Leads and stabs</a><a href="../index.html#space">Pads and atmospheres</a></nav></header>
+<main>
+<p class="crumb"><a href="../index.html#space">Pads and atmospheres</a></p>
+<h1>Comb and resonator pad</h1>
+<p class="lead">A pad made by feeding air, grains or loops into tuned resonators. It is half chord, half blown or struck object.</p>
+<h2 id="choose">When to choose it</h2><p>Take it for pads with breath, wood or metal in them, and to turn a rhythm loop into harmony. For a clean synth chord use the evolving pad. For one clear plucked note use plucked strings.</p>
+<h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table><thead><tr><th>Setting</th><th>Sweet spot</th><th>Furthest usable</th><th>Too low</th><th>Too high</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>
+<tr><th scope="row">Comb feedback</th><td class="sweet">97 to 99.5 %</td><td>90 to 99.9 %</td><td>only a tint, no pitch</td><td>runs away or never ends</td><td>higher for high notes: a 3 s ring needs 98 % at 110 Hz and 99.5 % at 440 Hz</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Low-pass in the loop</th><td class="sweet">2 to 6 kHz</td><td>600 Hz to 12 kHz</td><td>a dull thud</td><td>glassy ringing that hurts</td><td>with velocity and key</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Key tracking of the comb</th><td class="sweet">100 %</td><td>99 to 101 %</td><td>flat high notes</td><td>sharp high notes</td><td></td><td><span class="b several" title="taught in several lessons">several</span></td></tr>
+<tr><th scope="row">Exciter attack, blown</th><td class="sweet">0.5 to 2 s</td><td>0.1 to 5 s</td><td>a tapped start</td><td>late</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Grain length, struck</th><td class="sweet">10 to 60 ms</td><td>3 to 200 ms</td><td>only clicks</td><td>the source shows through</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Grain rate</th><td class="sweet">4 to 16 a second</td><td>1 to 60 a second</td><td>single drops</td><td>merges into a steady tone</td><td>higher for thicker beds</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Exciter level</th><td class="sweet">so the comb peaks at -12 dB</td><td>-24 to -6 dB</td><td>hiss is louder than the tone</td><td>clips inside the loop</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Strum between notes</th><td class="sweet">30 to 80 ms</td><td>0 to 200 ms</td><td>all notes hit at once</td><td>an arpeggio</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Amp release</th><td class="sweet">3 to 6 s</td><td>1 to 12 s</td><td>the ring stops dead</td><td>chords pile up</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+</tbody></table></div>
+<h2 id="steps">Build it</h2><ol><li>Choose the exciter: noise, or a granular player on any lively recording such as a drum loop.</li><li>Follow it with a comb filter tuned to the note, key tracking 100 %. Check the tuning with a tuner, combs often sit octaves too high.</li><li>Set feedback so that it rings 1.5 to 4 s, and put a low-pass of 2 to 6 kHz inside the feedback path.</li><li>For a blown pad give the noise level an attack of 0.5 to 2 s with a curved rise. For a struck pad set grains of 10 to 60 ms with a fast window.</li><li>Keep the voice alive with an amp release of 3 to 6 s, or the ringing is cut.</li><li>Put 3 to 5 key-tracked band-passes in parallel behind the comb as the body, and cross-fade two such sets slowly.</li><li>Play a chord with 30 to 80 ms between the notes so that they enter one after another.</li><li>Add a dotted ping-pong delay and a big reverb whose input is low-passed at 4 to 6 kHz.</li></ol><h2 id="why">Why it works</h2><p>A comb filter is a short delay with feedback. It rings at one over the delay time and at the multiples of that, whatever goes in. So the pitch comes from the resonator and the character from the exciter: steady noise sounds bowed or blown, single grains sound struck.</p><h2 id="right">How to tell it is right</h2><ul><li>Muting the comb leaves something without pitch.</li><li>The chord is in tune with a plain sine played beside it.</li><li>The highs of each strike die first.</li></ul>
+<h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>out of tune</td><td>loop filter and processing add delay</td><td>shorten the delay until a tuner shows the note, check at both ends of the keyboard</td></tr><tr><td>howls at some notes</td><td>feedback times peak gain is above 1</td><td>limit or softly clip inside the loop, lower feedback 1 %</td></tr><tr><td>tone breaks off</td><td>amp release shorter than the ring</td><td>lengthen the release</td></tr><tr><td>only noise</td><td>feedback too low or exciter too steady and bright</td><td>raise feedback, low-pass the exciter</td></tr></tbody></table></div>
+<h2 id="variants">Variants</h2><dl><dt>Blown pipe pad</dt><dd>Take a struck comb patch and give only the exciter a slow curved attack. Turn the feedback sign to negative for a hollow, pipe-like tone an octave lower.</dd><dt>Bowed string pad</dt><dd>Noise feeds the string all the time, pressure sets how much, and slow random moves the place where the bow touches. Only reverb behind it.</dd><dt>Mallet to wind</dt><dd>Behind a bank of ringing band-passes, raise noise attack, noise sustain and the mix of a chopping pitch shifter together on one control.</dd><dt>Beat through the bank</dt><dd>A random drum loop in a granular player strikes the bank. Add a plain sine past the bank, with a longer release, for a cleaner tone.</dd><dt>Chorus before the bank</dt><dd>Chorus or reverb in front of the resonators smears a hard hit into a soft onset.</dd></dl>
+<h2 id="notes">Further notes</h2><ul><li>Positive feedback gives all harmonics, saw-like. Negative feedback gives odd harmonics only, square-like, and lands an octave lower at the same delay time.</li><li>Left and right combs tuned a little apart are wide but chaotic. Keep them equal when a melody must be clear.</li></ul>
+<h2 id="related">Related</h2><p class="rel"><a href="../space/bowed-and-blown-tones.html">Bowed and blown tones</a> <a href="../space/plucked-strings.html">Plucked strings</a> <a href="../space/granular-cloud-pad.html">Granular cloud pad</a></p>
+<p class="raw"><a href="../data/comb-pad.json">This page as JSON</a></p>
+</main>
+<footer>A working reference for building sounds. Values are what we expect to hold; each one is marked with what it rests on.</footer>
+</body>
+</html>

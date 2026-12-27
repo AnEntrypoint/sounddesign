@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filter table pad | sounddesign</title>
+<meta name="description" content="A pad in which the gain of every partial is redrawn all the time by a table of spectral shapes. It sounds like a very slow, very complex phaser on a real instrument.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../index.html">sounddesign</a><nav><a href="../index.html#synthesis">Synthesis</a><a href="../index.html#bass">Bass</a><a href="../index.html#leads">Leads and stabs</a><a href="../index.html#space">Pads and atmospheres</a></nav></header>
+<main>
+<p class="crumb"><a href="../index.html#space">Pads and atmospheres</a></p>
+<h1>Filter table pad</h1>
+<p class="lead">A pad in which the gain of every partial is redrawn all the time by a table of spectral shapes. It sounds like a very slow, very complex phaser on a real instrument.</p>
+<h2 id="choose">When to choose it</h2><p>Take it when a pad must sound organic and electronic at once, with inner motion that no single filter gives. For a plain warm chord use the evolving pad. If the synth has no spectral filter, build the bank of bands below or use a slow phaser on a unison saw.</p>
+<h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table><thead><tr><th>Setting</th><th>Sweet spot</th><th>Furthest usable</th><th>Too low</th><th>Too high</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>
+<tr><th scope="row">Frame scan rate</th><td class="sweet">0.03 to 0.1 Hz</td><td>0.01 to 0.5 Hz</td><td>no movement in one chord</td><td>swirls like a fast phaser</td><td>slower with more ripples per frame</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Scan depth</th><td class="sweet">30 to 60 % of the table</td><td>10 to 100 %</td><td>only a tone change</td><td>passes through empty frames</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Number of bands</th><td class="sweet">48 to 128</td><td>24 to 512</td><td>steps between bands are heard</td><td>smears in time, costs much</td><td>more for low notes</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Attack</th><td class="sweet">3 to 4 s</td><td>0.5 to 8 s</td><td>the sample&#x27;s own start shows</td><td>late behind the chord</td><td></td><td><span class="b once" title="taught once">once</span></td></tr>
+<tr><th scope="row">Release</th><td class="sweet">3 to 4 s</td><td>1 to 10 s</td><td>cuts the shimmer off</td><td>chords overlap</td><td></td><td><span class="b once" title="taught once">once</span></td></tr>
+<tr><th scope="row">Ripple depth in the table</th><td class="sweet">12 to 24 dB</td><td>6 to 40 dB</td><td>sounds like a plain sample</td><td>hollow, partials vanish</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Saw layer cutoff</th><td class="sweet">300 to 800 Hz</td><td>150 to 2000 Hz</td><td>too little body</td><td>covers the moving highs</td><td>with key tracking, 30 to 60 %</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Saw layer detune</th><td class="sweet">5 to 10 cents, 7 or more voices</td><td>2 to 20 cents</td><td>flat bottom</td><td>woolly low end</td><td>many voices, little detune</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+</tbody></table></div>
+<h2 id="steps">Build it</h2><ol><li>Take a tonal recording: one steady note of flute, piano or voice, 2 to 6 s, looped forward and back so that no end is heard.</li><li>Play it in an oscillator that works on the spectrum, or run it through 32 to 64 parallel narrow bands.</li><li>Load a table with rippled, dispersed or comb-like frames as the gain curve over the bands: frame is time, table column is band.</li><li>Give the frame position a slow LFO at 0.03 to 0.1 Hz and 30 to 60 % of the table.</li><li>Set amp attack and release to 3 to 4 s.</li><li>Fill the bottom with a plain sine on the note, or with a unison saw behind a low-pass at 300 to 800 Hz. The spectral layer goes round that low-pass.</li><li>Finish with one simple reverb.</li></ol><h2 id="why">Why it works</h2><p>An ordinary filter has one shape that moves along the frequency axis. Here the shape itself changes: each frame of a table is read as a gain curve over frequency, so different partials rise and fall at once. Rippled frames act like comb notches that travel, which the ear reads as phasing.</p><h2 id="right">How to tell it is right</h2><ul><li>Single overtones seem to sing out and sink again without any note being played.</li><li>The low layer never moves with the ripples.</li><li>No loop point is heard in 30 s.</li></ul>
+<h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>hissy and vague</td><td>a noise source</td><td>use a pitched sample; noise works only for effects</td></tr><tr><td>thin</td><td>the ripples remove the fundamental in some frames</td><td>sine or low-passed saw on the note, outside the spectral filter</td></tr><tr><td>a bump at regular times</td><td>loop ends in the sample</td><td>forward and back loop, or pull the loop end in a little</td></tr><tr><td>two layers instead of one</td><td>the saw layer is too bright</td><td>lower its cutoff until its top meets the lowest partials of the sample</td></tr></tbody></table></div>
+<h2 id="variants">Variants</h2><dl><dt>Moving filtered noise</dt><dd>The same table over a looped noise recording, scanned by hand: wind, machine or interface textures. Expect it to be too noisy for a chord.</dd><dt>Single partials</dt><dd>Draw one very narrow spike as the curve and move it. It isolates near-single tones: small digital signals for screens and science fiction.</dd><dt>Piano source</dt><dd>Swap the flute for a held piano note. Raise the key tracking of the low-pass until high notes open up, then take a third of it back.</dd></dl>
+<h2 id="notes">Further notes</h2><ul><li>The control that was cutoff becomes frame position as soon as the curve comes from a table. Rename it on your panel.</li><li>Changing the speed at which the sample itself is read is a second, independent movement.</li></ul>
+<h2 id="related">Related</h2><p class="rel"><a href="../space/evolving-pad.html">Evolving pad</a> <a href="../synthesis/spectral-filtering.html">Spectral filtering</a> <a href="../space/granular-cloud-pad.html">Granular cloud pad</a> <a href="../space/glass-textures.html">Glass textures</a></p>
+<p class="raw"><a href="../data/filter-table-pad.json">This page as JSON</a></p>
+</main>
+<footer>A working reference for building sounds. Values are what we expect to hold; each one is marked with what it rests on.</footer>
+</body>
+</html>

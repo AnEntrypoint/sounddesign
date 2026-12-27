@@ -1,0 +1,165 @@
+{
+ "slug": "phaser-gated-lead",
+ "title": "Phaser and gated leads",
+ "section": "leads",
+ "summary": "A long note whose colour is swept without steps, by a modulator in hertz or by the notches of a phaser, and which is cut into rhythm by gates.",
+ "choose": "Choose it when rhythm shall come from cutting and not from playing, for precise technical lines and long developments on one note. For chords take the gated chord lead. For a line with melody take the FM lead.",
+ "why": "A gate copies its own rhythm onto any held tone, so tone and rhythm can be developed apart. Two gates in series with uneven pattern lengths drift against each other and give long patterns from short ones. A modulator moved in hertz slides through all ratios, so the timbre turns without jumps. Phaser notches moved once per cycle of the note add sidebands that stay in tune, which sounds like FM.",
+ "steps": [
+  "Hold one long root note on a sine or a saw.",
+  "Modulate a sine carrier with a sine that does not follow the keys. Sweep that modulator smoothly from 0 Hz to 60 to 90 Hz.",
+  "Bend the curve of the sweep so it feels even. Let the same control raise the FM depth, so it gets wilder on the way up.",
+  "Draw the control over the bars: mostly a steady tone, now and then a fall into slow wobble.",
+  "Put a gate at 1/16 with a short attack after it. Follow it with a gate at 1/32 with a longer drawn pattern and a roll at the end.",
+  "Make the two pattern lengths uneven, for example 16 and 12 steps.",
+  "Pan with an offset slow movement, or with a new random place at each gate hit.",
+  "After the gates add delay, a pitch shifting reverb, a little width, gentle compression and EQ. Cut the low clicks of the gate."
+ ],
+ "settings": [
+  {
+   "name": "Modulator sweep",
+   "sweet": "0 to 60 or 90 Hz",
+   "range": "0 to 100 Hz",
+   "below": "only slow wobble",
+   "above": "turns to clang and loses the note",
+   "moves": "the upper end was set below 100 Hz",
+   "basis": "once"
+  },
+  {
+   "name": "First gate",
+   "sweet": "1/16",
+   "range": "1/8 to 1/16",
+   "below": "too slow to drive",
+   "above": "both gates blur",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Second gate",
+   "sweet": "1/32",
+   "range": "1/16 to 1/64",
+   "below": "adds nothing to the first",
+   "above": "buzz",
+   "moves": "use 1/32 and 1/64 for a growl",
+   "basis": "once"
+  },
+  {
+   "name": "Gate attack",
+   "sweet": "1 to 4 ms",
+   "range": "0.5 to 15 ms",
+   "below": "clicks",
+   "above": "soft, no longer technical",
+   "moves": "low notes need more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Open share of a step",
+   "sweet": "50 to 70 %",
+   "range": "25 to 90 %",
+   "below": "ticks",
+   "above": "gate is not heard",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gate depth",
+   "sweet": "70 to 100 %",
+   "range": "40 to 100 %",
+   "below": "reads as tremolo",
+   "above": "hard cut, needs delay after it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phaser feedback",
+   "sweet": "30 to 60 %",
+   "range": "0 to 85 %",
+   "below": "mild",
+   "above": "rings and squeals",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phaser rate as a slow colour",
+   "sweet": "0.05 to 0.2 Hz",
+   "range": "0 to 1 Hz",
+   "below": "fixed notches",
+   "above": "swirl hides the rhythm",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the gates off it is one long developing tone. With the gates on you hear a riff.",
+  "The pattern needs more than two bars before it repeats.",
+  "The mix stays clean below 200 Hz while the gate works."
+ ],
+ "faults": [
+  {
+   "hear": "Clicks under the rhythm",
+   "cause": "gate edges too steep on low content",
+   "fix": "2 to 4 ms attack, high-pass after the gate"
+  },
+  {
+   "hear": "Mechanical",
+   "cause": "both gates have the same length",
+   "fix": "use 16 against 12 or 14 steps"
+  },
+  {
+   "hear": "Phase swirl eats the attack",
+   "cause": "phaser runs too fast or after the reverb",
+   "fix": "slow it to 0.05 to 0.2 Hz, place it before the gates"
+  },
+  {
+   "hear": "Timbre sweep has a dead zone",
+   "cause": "control is linear in hertz",
+   "fix": "bend the curve so the low hertz get more travel"
+  }
+ ],
+ "variants": [
+  {
+   "name": "In tune growl",
+   "change": "Let the modulator follow the keys at ratio 1 and 24 semitones down. Set the carrier to three times the frequency for a metallic edge. Every quarter bar give the modulator a 25 % chance to fall another octave. Lower the whole patch by an octave for more wobble. Gates at 1/32 and 1/64."
+  },
+  {
+   "name": "Gated distorted tone",
+   "change": "Take any strongly distorted sustained lead. Move its tone by velocity. Slowly sweep the base and depth of that control while a synced volume pattern chops it. Leave room in the velocity range for the sweep."
+  },
+  {
+   "name": "Phaser at audio rate",
+   "change": "Use one saw with fixed start phase. Stop the phaser’s own movement and set its stereo offset to 0. Move its centre with a sine that follows the keys, so it turns once per cycle. Feedback adds bite. The result is a grindy FM like tone that stays in tune."
+  },
+  {
+   "name": "Stacked phaser tone",
+   "change": "Render the audio rate phaser to a wavetable while the oscillator phase, the feedback or the phaser type moves in one straight ramp over a bar. Switch the phaser off and sweep the table. Then apply the trick again to the new table."
+  },
+  {
+   "name": "Frozen phaser",
+   "change": "Stop the movement and choose notch places by ear. It is a comb like colour that can be changed per section."
+  }
+ ],
+ "notes": [
+  "The notes hardly matter in the free hertz version, because the tone is set by the modulator. Keep the carrier on the root so its fundamental still fits.",
+  "Vary the drawn movement at every use. A copied sweep is recognised at once.",
+  "Layer the free version with the in tune version for a full line.",
+  "When you capture a sweep to a table, move only one thing. Afterwards use a smaller part of it, which gives finer steps through the good zone.",
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+ ],
+ "related": [
+  "gated-chord-lead",
+  "fm-lead",
+  "phaser-filters",
+  "modulation-effects",
+  "polyrhythm-and-swing",
+  "wavetables"
+ ],
+ "terms": [
+  "trance gate",
+  "chopped",
+  "phaser",
+  "hertz",
+  "stutter",
+  "full-on",
+  "technical"
+ ]
+}

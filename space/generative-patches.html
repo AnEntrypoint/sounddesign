@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generative patches | sounddesign</title>
+<meta name="description" content="A patch that plays itself: hold one note and it makes phrases, colours and rhythm that never repeat exactly. You record it and keep the good minutes.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../index.html">sounddesign</a><nav><a href="../index.html#synthesis">Synthesis</a><a href="../index.html#bass">Bass</a><a href="../index.html#leads">Leads and stabs</a><a href="../index.html#space">Pads and atmospheres</a></nav></header>
+<main>
+<p class="crumb"><a href="../index.html#space">Pads and atmospheres</a></p>
+<h1>Generative patches</h1>
+<p class="lead">A patch that plays itself: hold one note and it makes phrases, colours and rhythm that never repeat exactly. You record it and keep the good minutes.</p>
+<h2 id="choose">When to choose it</h2><p>Take it to find material, for ambient scenes and for long backgrounds. Don&#x27;t leave it running live in a finished track where hits must land on given places: print it and cut.</p>
+<h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table><thead><tr><th>Setting</th><th>Sweet spot</th><th>Furthest usable</th><th>Too low</th><th>Too high</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>
+<tr><th scope="row">Grain rate</th><td class="sweet">1/16 to 1/8 note</td><td>1/32 to 1/2 note</td><td>sparse drops</td><td>a buzz</td><td>one layer free of the grid</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Grain window</th><td class="sweet">1 to 5 ms rise, long fall</td><td>0.5 to 50 ms rise</td><td>clicks</td><td>a pad instead of plucks</td><td></td><td><span class="b once" title="taught once">once</span></td></tr>
+<tr><th scope="row">Chaos rate</th><td class="sweet">0.05 to 0.2 Hz</td><td>0.01 to 1 Hz</td><td>the same phrase for a minute</td><td>no phrase forms</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Share of dissonant material</th><td class="sweet">0 to 40 % of the time</td><td>0 to 100 %</td><td>pretty and flat</td><td>restless</td><td>with the tension of the section</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Number of random sources</th><td class="sweet">2 to 4</td><td>1 to 8</td><td>predictable</td><td>grey average</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Recording length</th><td class="sweet">5 to 10 min</td><td>2 to 60 min</td><td>nothing worth keeping yet</td><td>nobody listens to it all</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Kept share</th><td class="sweet">5 to 20 %</td><td>1 to 50 %</td><td>none</td><td>filler stays in</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+</tbody></table></div>
+<h2 id="steps">Build it</h2><ol><li>Record a tuned instrument three times: A root and octaves, B root and fifths, C all notes of the scale. No silences, denoised, root set, low cut under the lowest note, about 250 to 400 Hz for a hand drum.</li><li>Load A, B and C in three granular players with still heads.</li><li>Lock grain length and grain rate to the tempo, for example 1/8 and 1/16, with one player at double rate and one free.</li><li>Window: fast rise of 1 to 5 ms, long curved fall. That makes plucks of grains.</li><li>Cross-fade the players on one control: A only, then B, then C.</li><li>Move head position and cross-fade by two outputs of one slow chaos source.</li><li>Add random pan, some reversed grains, a dotted ping-pong delay and reverb.</li><li>Hold the root, record 5 to 10 minutes, cut the best 8 bars.</li></ol><h2 id="why">Why it works</h2><p>Random is musical when its limits are musical. If every possible pitch is in the scale and every possible time is on the grid, chance can only choose between good answers.</p><h2 id="right">How to tell it is right</h2><ul><li>No take needs a pitch correction.</li><li>Within one take calm and busy moments follow each other.</li><li>A cut of 8 bars loops as if it was written.</li></ul>
+<h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>aimless</td><td>all parameters random at the same speed</td><td>one slow source for density, one fast source for choice</td></tr><tr><td>wrong notes</td><td>source contains notes outside the key</td><td>filter the source material, not the output</td></tr><tr><td>clicks at each grain</td><td>instant window start</td><td>rise of at least 1 ms</td></tr></tbody></table></div>
+<h2 id="variants">Variants</h2><dl><dt>Same with a flute</dt><dd>Flute phrases instead of drum hits: a distant player who never repeats.</dd><dt>Random tables</dt><dd>One clock advances a pitch table and a colour table of different lengths through a scale quantiser: 4 against 5 steps repeats only after 20 notes.</dd><dt>Chord noise machine</dt><dd>Noise plucks into tuned resonators, pluck rate and band-pass moved by separate randoms.</dd><dt>Random partials</dt><dd>One held note, a new set of partials each 16th. See glass textures.</dd></dl>
+<h2 id="notes">Further notes</h2><ul><li>Turn delay and reverb off when you record a random patch that will be cut on the grid. Add them again on the finished cut.</li><li>Different scaling curves per target hide that all movement comes from one random source.</li></ul>
+<h2 id="related">Related</h2><p class="rel"><a href="../synthesis/random-per-note.html">Random values per note</a> <a href="../space/granular-cloud-pad.html">Granular cloud pad</a> <a href="../space/glass-textures.html">Glass textures</a></p>
+<p class="raw"><a href="../data/generative-patches.json">This page as JSON</a></p>
+</main>
+<footer>A working reference for building sounds. Values are what we expect to hold; each one is marked with what it rests on.</footer>
+</body>
+</html>

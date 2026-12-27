@@ -1,0 +1,147 @@
+{
+ "slug": "synthwave-bass",
+ "title": "Synthwave bass",
+ "section": "bass",
+ "summary": "A steady, slightly drifting analog-style bass that repeats eighths or sixteenths with an octave jump, warm in the low mids and clearly plucked.",
+ "choose": "Choose it for retro electro, synthwave and cinematic intros, between 80 and 120 BPM. For fast dance floors it is too wide and too long: take rolling-psytrance-bass or square-saw-bass.",
+ "why": "Two oscillators a few cents apart beat slowly, so repeated notes are never the same, which the ear takes as warmth. A medium filter decay leaves room for the snare and gives the pulse. The period sound also comes from limits: few voices, one filter, one drum set.",
+ "steps": [
+  "Two saws, or a saw and a pulse of 40 to 50 %, 5 to 8 cents apart. One voice each.",
+  "A sine or square one octave below at 40 to 60 %, phase locked, not detuned.",
+  "Low-pass of 24 dB per octave, resonance 10 to 20 %, base cutoff 150 to 300 Hz, key tracking 50 to 70 %.",
+  "Filter envelope: attack 0 ms, decay 150 to 300 ms, sustain 20 %, depth 2 octaves.",
+  "Level: attack 1 ms, decay 300 ms, sustain 70 %, release 30 to 60 ms. Notes at 70 to 80 % of their step.",
+  "Write eighths or sixteenths on the root, every second or fourth note an octave up, change the root once per bar.",
+  "Add light chorus above 200 Hz, 2 to 5 dB of saturation, and keep everything below 120 Hz mono.",
+  "Duck it by 3 to 6 dB from the kick."
+ ],
+ "settings": [
+  {
+   "name": "Detune",
+   "sweet": "5 to 8 cents",
+   "range": "2 to 15 cents",
+   "below": "digital, still",
+   "above": "out of tune, weak lows",
+   "moves": "lower notes carry less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter decay",
+   "sweet": "150 to 300 ms",
+   "range": "80 to 600 ms",
+   "below": "modern pluck",
+   "above": "no pulse",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Envelope depth",
+   "sweet": "24 semitones",
+   "range": "12 to 36 semitones",
+   "below": "flat",
+   "above": "too sharp for the style",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance",
+   "sweet": "10 to 20 %",
+   "range": "0 to 35 %",
+   "below": "no harm at this end",
+   "above": "acid",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Note length",
+   "sweet": "70 to 80 % of the step",
+   "range": "40 to 95 %",
+   "below": "staccato",
+   "above": "runs together",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sub level",
+   "sweet": "40 to 60 %",
+   "range": "20 to 80 %",
+   "below": "light",
+   "above": "boomy",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chorus mix",
+   "sweet": "10 to 25 %, above 200 Hz",
+   "range": "0 to 40 %",
+   "below": "no harm at this end",
+   "above": "blurred attack",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The line can loop for a minute under pads and still move.",
+  "The octave notes feel like light, not like a new part.",
+  "The snare stays free."
+ ],
+ "faults": [
+  {
+   "hear": "Weak or unsteady low end",
+   "cause": "The detuned saws reach the sub band",
+   "fix": "High-pass them at 90 to 120 Hz and leave that to the sub"
+  },
+  {
+   "hear": "Sounds like a modern trance bass",
+   "cause": "Decay too short, top too bright",
+   "fix": "Longer decay, cutoff down by 6 semitones"
+  },
+  {
+   "hear": "Boomy with the kick",
+   "cause": "Notes too long",
+   "fix": "Shorten to 65 % or duck 2 dB more"
+  },
+  {
+   "hear": "Cheap or flat",
+   "cause": "No drift at all",
+   "fix": "1 to 3 cents of slow random pitch, or slightly different envelopes per voice"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Pulse drone for a cinematic intro",
+   "change": "A default wave two to three octaves down, one voice, filter pluck with low sustain, played by a steady step grid while one key is held. New chords above don't stack it."
+  },
+  {
+   "name": "Pad into pluck",
+   "change": "Any warm pad turns into a bass or pluck with a short decay on its cutoff. A quick way to keep one colour through a track."
+  },
+  {
+   "name": "Drier electro",
+   "change": "Saw only, sub off, decay 120 ms, no chorus."
+  },
+  {
+   "name": "Vintage spread",
+   "change": "Small fixed differences per voice in pan, fine tuning, phase, envelope time, cutoff and resonance. 2 to 5 % each is enough."
+  }
+ ],
+ "notes": [
+  "Only the pulse drone and the pad-to-pluck idea come from lessons. The numbers on this page are our judgement until more is gathered.",
+  "Ready loops in this style are good sketches: keep the notes, replace the sounds with your own."
+ ],
+ "related": [
+  "bass-patterns",
+  "unison-and-detune",
+  "bass-filter-envelope",
+  "square-saw-bass",
+  "reference-listening"
+ ],
+ "terms": [
+  "retro bass",
+  "80s bass",
+  "analog bass",
+  "electro bass",
+  "outrun",
+  "pulse bass"
+ ]
+}

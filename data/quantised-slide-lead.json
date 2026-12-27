@@ -1,0 +1,166 @@
+{
+ "slug": "quantised-slide-lead",
+ "title": "Quantised slide lead",
+ "section": "leads",
+ "summary": "A held note bent freely by hand, with the bend snapped to a scale. A short glide smooths the steps, so it plays like a riffing soloist who never hits a wrong note.",
+ "choose": "Choose it for liquid psydub and psytrance solos, trills and improvised takes. For exact written melodies use normal notes. For slides that pass between the scale notes take the glide lead.",
+ "why": "The quantiser turns a smooth movement into scale steps, and the glide rounds each step. So the hand controls the contour and the scale controls the pitch. When the same movement also shifts a resonant band-pass, tone and pitch rise together, as they do in a voice or on a string.",
+ "steps": [
+  "Use one oscillator, one voice, legato. Saw or square works.",
+  "Set the normal pitch bend range to zero. Send the bend control to the oscillator transpose instead, both ways, about 12 to 24 semitones.",
+  "Snap the transpose to a scale. Harmonic minor, steps 0 2 3 5 7 8 11, gives the typical colour.",
+  "Lock the scale to the key of the track, not to the held note. Check it again after any transposing.",
+  "Add glide until the steps melt but are still separate, 30 to 70 ms.",
+  "Use a band-pass with fairly high resonance and some drive. Place the base low enough that the peak reaches the highs only on big bends.",
+  "Let the bend open the cutoff a little. Put the cutoff on a second hand control as well.",
+  "Add a small slow random movement on the cutoff, so held notes stay alive.",
+  "Effects in order: soft clipping, phaser, dotted ping-pong delay, reverb.",
+  "Hold the root and move the bend control in gestures. Record long, then cut."
+ ],
+ "settings": [
+  {
+   "name": "Bend range",
+   "sweet": "12 to 24 semitones each way",
+   "range": "5 to 36",
+   "below": "only two or three notes",
+   "above": "steps come too fast to aim",
+   "moves": "number of notes in the scale",
+   "basis": "estimate"
+  },
+  {
+   "name": "Scale",
+   "sweet": "harmonic minor, 0 2 3 5 7 8 11",
+   "range": "5 to 7 notes",
+   "below": "fewer notes: safe but plain",
+   "above": "chromatic: no snap is heard",
+   "moves": "the raised seventh carries the colour",
+   "basis": "once"
+  },
+  {
+   "name": "Glide",
+   "sweet": "30 to 70 ms",
+   "range": "0 to 150 ms",
+   "below": "hard digital steps",
+   "above": "scale steps vanish",
+   "moves": "faster hands need less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter resonance",
+   "sweet": "60 to 80 %",
+   "range": "30 to 92 %",
+   "below": "loses the vocal tone",
+   "above": "whistle covers the note",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak position",
+   "sweet": "600 Hz at rest, 2 to 3 kHz on full bends",
+   "range": "300 Hz to 5 kHz",
+   "below": "dull",
+   "above": "sharp",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random drift of the cutoff",
+   "sweet": "1 to 9 semitones at 0.3 to 2 Hz",
+   "range": "0 to 12 semitones",
+   "below": "dead held notes",
+   "above": "covers the gesture",
+   "moves": "",
+   "basis": "ours"
+  },
+  {
+   "name": "Soft clip drive",
+   "sweet": "3 to 9 dB",
+   "range": "0 to 18 dB",
+   "below": "thin",
+   "above": "phaser and filter lose detail",
+   "moves": "first try is usually too much",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay",
+   "sweet": "dotted, 25 to 35 % mix",
+   "range": "eighth to dotted quarter",
+   "below": "bare",
+   "above": "phrases overlap",
+   "moves": "the time is taught, the mix is our estimate",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "A random wiggle of the control sounds like a phrase.",
+  "No position of the control is out of key against the bass.",
+  "On a big bend the tone opens together with the pitch."
+ ],
+ "faults": [
+  {
+   "hear": "Wrong notes",
+   "cause": "scale is tied to the held note or was moved by transposing",
+   "fix": "lock it to the track key and test all steps over the bass"
+  },
+  {
+   "hear": "Sounds like autotune",
+   "cause": "glide is too short",
+   "fix": "raise it to 40 to 70 ms"
+  },
+  {
+   "hear": "Smooth bend without steps",
+   "cause": "glide too long",
+   "fix": "shorten it below 80 ms"
+  },
+  {
+   "hear": "Too shrill",
+   "cause": "base cutoff is too high",
+   "fix": "lower it by an octave, keep the depth"
+  },
+  {
+   "hear": "Static between gestures",
+   "cause": "nothing moves on held notes",
+   "fix": "slow random drift on the cutoff"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Trill",
+   "change": "Hold one note and quickly tap or bend to the scale note above it. A typical ornament of the style."
+  },
+  {
+   "name": "Octave jumper",
+   "change": "Allow only the root as a scale. Any smooth sweep then jumps in octaves. With a square wave it is an old game sound, with a saw it is a yelping lead."
+  },
+  {
+   "name": "Step pattern in a drone",
+   "change": "Send a synced step pattern snapped to semitones to the pitch of a held drone. It plays a small line inside the drone. A one-shot jump of 12 semitones upward is a flourish."
+  },
+  {
+   "name": "Snapped effects",
+   "change": "Send any wild pitch source, such as a singing feedback or a voice, through a pitch corrector set to a pentatonic scale. The source stays wild, the notes fit."
+  }
+ ],
+ "notes": [
+  "If the synth has no quantiser for a control, record the bend as notes and quantise those.",
+  "The order matters: control, quantiser, then glide. With the glide first the steps turn hard again.",
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+ ],
+ "related": [
+  "glide-lead",
+  "melody-and-scale",
+  "macros-and-playable-range",
+  "acid-lead",
+  "vocoder-and-talkbox",
+  "phaser-filters"
+ ],
+ "terms": [
+  "scale snap",
+  "pitch bend",
+  "harmonic minor",
+  "psydub lead",
+  "riff",
+  "trill",
+  "quantize"
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "slug": "velocity-and-ghost-notes",
+ "title": "Velocity and ghost notes",
+ "section": "synthesis",
+ "summary": "The strength of a note as a control of tone, length and weight, not only of level. Ghost notes are quiet or thinned notes that carry the groove between the accents.",
+ "choose": "Use it wherever a line repeats: basses, plucks, drums, leads. For notes that must be exactly equal, such as a kick or a held bass, switch it off. When level must follow the grid to the last dB, a volume shaper is more exact than velocities.",
+ "why": "A real string or skin that is hit harder gets brighter and longer as well as louder. The ear judges strength mostly by brightness, so a tone that opens with strength feels played even at equal level.",
+ "steps": [
+  "Finish the static sound at a medium strength, with all distortion in place. Only then add velocity, because drive changes how much each step is heard.",
+  "Route velocity to one tone control first: depth of the filter or FM envelope, the level of upper partials, or the noise of the exciter.",
+  "Add a smaller amount to level. Leave a floor so that soft notes are still heard.",
+  "Bend the response curve. A straight line feels stiff; a curve that opens late keeps soft playing soft.",
+  "Write strengths in two or three clear classes: accent, normal, ghost. Vary inside a class by a few steps only.",
+  "In a rolling bass make the first of the three notes after the kick the ghost: thin it by removing its fundamental, or lower its level.",
+  "Play the line quietly and hard. Tone has to differ at both ends, and nothing may disappear or shout."
+ ],
+ "settings": [
+  {
+   "name": "Accent, normal, ghost (0 to 127)",
+   "sweet": "105 to 120, 75 to 95, 25 to 45",
+   "range": "20 to 127",
+   "below": "ghosts are lost behind the drums",
+   "above": "everything is an accent and nothing grooves",
+   "moves": "the more distortion, the wider the classes must be",
+   "basis": "estimate"
+  },
+  {
+   "name": "Velocity to level",
+   "sweet": "4 to 8 dB from soft to hard; about 2.5 dB when the tone already answers clearly",
+   "range": "0 to 14 dB (upper end estimated)",
+   "below": "the line is flat unless tone does the work",
+   "above": "soft notes vanish in the mix",
+   "moves": "compression after the patch eats this first",
+   "basis": "ours"
+  },
+  {
+   "name": "Velocity to envelope depth on cutoff or FM",
+   "sweet": "40 to 100 % of the depth",
+   "range": "20 to 100 %",
+   "below": "loud notes are only louder",
+   "above": "soft notes have no attack at all",
+   "moves": "ends of the bent curve matter more than the amount",
+   "basis": "ours"
+  },
+  {
+   "name": "Fundamental of the first bass note after the kick",
+   "sweet": "off at low velocity, full above 50 %",
+   "range": "lowered by 6 dB to fully off (upper end estimated)",
+   "below": "kick tail and bass add up to a peak higher than the kick",
+   "above": "no loss, the kick tail supplies the missing low tone",
+   "moves": "a kick with a very short tail needs less of it",
+   "basis": "several"
+  },
+  {
+   "name": "Level of a ghost 16th in a half roll",
+   "sweet": "25 dB down or nearly inaudible",
+   "range": "-30 to -8 dB",
+   "below": "the roll turns into a gallop",
+   "above": "the wall of a full roll comes back",
+   "moves": "use a volume shaper for this rather than velocity",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch blip opened by velocity",
+   "sweet": "100 % of its depth from velocity",
+   "range": "50 to 100 %",
+   "below": "every note chirps",
+   "above": "not possible",
+   "moves": "the blip itself must be tiny",
+   "basis": "once"
+  },
+  {
+   "name": "Velocity to ring time (comb feedback)",
+   "sweet": "from 0.90 at soft to 0.98 at hard",
+   "range": "0.80 to 0.995",
+   "below": "the soft notes are dead clicks",
+   "above": "hard notes ring into the next chord",
+   "moves": "low notes need less feedback for the same length",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At equal loudness a soft and a hard note can still be told apart.",
+  "The bar leans on the same places when you nod to it, with the drums muted.",
+  "Kick and bass together peak no higher than the kick alone, within about 1 dB."
+ ],
+ "faults": [
+  {
+   "hear": "Line sounds typed in",
+   "cause": "all strengths equal, or random without classes",
+   "fix": "set accents first, then vary by small steps"
+  },
+  {
+   "hear": "Hard notes only get louder",
+   "cause": "velocity reaches level alone",
+   "fix": "move most of it to cutoff, FM depth or upper partials"
+  },
+  {
+   "hear": "Soft notes have no attack",
+   "cause": "the envelope depth falls to zero",
+   "fix": "give the depth a floor of 30 to 40 %"
+  },
+  {
+   "hear": "Gallop where a roll was wanted",
+   "cause": "the first note was ducked as a whole",
+   "fix": "leave its harmonics at full level and take away only its fundamental"
+  },
+  {
+   "hear": "Soft and hard versions of a bass differ in shape",
+   "cause": "the wave was morphed spectrally between with and without fundamental",
+   "fix": "crossfade the two frames instead of morphing them"
+  },
+  {
+   "hear": "Velocity steps can hardly be heard",
+   "cause": "a compressor or strong clipping follows",
+   "fix": "raise the range, or send velocity to a filter after the drive"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Three basses in one",
+   "change": "Velocity morphs between three decay curves: 0 is tight without a fundamental, 50 % is tight and full, 100 % is open with a rounded top. Order them open, closed, closed, open for groove."
+  },
+  {
+   "name": "Two copies and a switch",
+   "change": "A copy without harmonic 1 plays in the first half of each beat, the full copy in the second half. Everything else stays identical, so the phase matches."
+  },
+  {
+   "name": "Pluck or sustain",
+   "change": "Random velocity into sustain through a nearly square curve: some notes are short plucks, some hold."
+  },
+  {
+   "name": "Curve instead of amount",
+   "change": "Velocity bends the shape of the FM envelope rather than its depth: from a short click to a full round note."
+  },
+  {
+   "name": "Loop of accents",
+   "change": "A fixed looping velocity pattern on the cutoff of a ringing filter before distortion. The cutoff jumps of old rave lines work like this and are not random."
+  },
+  {
+   "name": "Quiet copy",
+   "change": "A second layer of the same stab far down in level on the steps between the main hits."
+  }
+ ],
+ "notes": [
+  "Useful targets in a struck model: level of the upper filter bank, brightness and level of the noise, damping in the loop, a little decay. The fundamental stays strong when played softly; that is what makes it believable.",
+  "Velocity can move a hidden macro instead of one parameter. Limit its range so there is room left for a slow sweep on top.",
+  "Softness can also stretch the envelope or slow the attack; a harder pluck may have a longer release.",
+  "Octave jumps in a bass are uneven in level by nature. Clipping just above the level of the low notes evens them better than velocity, because it gives the upper notes bite as well.",
+  "Values taught for one bass and kick: peaks of -12 and -13 dB add up to -8 dB when the first note keeps its fundamental. Ducking that note enough to hold -12 dB made the gallop too obvious.",
+  "A roll of 24 repeats inside one note works with a strength curve that falls or rises along it, and reverb that fades in at the end.",
+  "Our own bar for a finished sound: at strengths 40, 80 and 120 the tone differs, not only the level."
+ ],
+ "related": [
+  "envelopes",
+  "random-per-note",
+  "bass-patterns",
+  "kick-and-bass-fit",
+  "rolling-psytrance-bass",
+  "drum-rolls-and-fills",
+  "saturation-and-clipping"
+ ],
+ "terms": [
+  "velocity",
+  "accent",
+  "ghost note",
+  "dynamics",
+  "groove",
+  "press",
+  "strength",
+  "half roll",
+  "first note without sub"
+ ]
+}

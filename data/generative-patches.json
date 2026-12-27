@@ -1,0 +1,142 @@
+{
+ "slug": "generative-patches",
+ "title": "Generative patches",
+ "section": "space",
+ "summary": "A patch that plays itself: hold one note and it makes phrases, colours and rhythm that never repeat exactly. You record it and keep the good minutes.",
+ "choose": "Take it to find material, for ambient scenes and for long backgrounds. Don't leave it running live in a finished track where hits must land on given places: print it and cut.",
+ "why": "Random is musical when its limits are musical. If every possible pitch is in the scale and every possible time is on the grid, chance can only choose between good answers.",
+ "steps": [
+  "Record a tuned instrument three times: A root and octaves, B root and fifths, C all notes of the scale. No silences, denoised, root set, low cut under the lowest note, about 250 to 400 Hz for a hand drum.",
+  "Load A, B and C in three granular players with still heads.",
+  "Lock grain length and grain rate to the tempo, for example 1/8 and 1/16, with one player at double rate and one free.",
+  "Window: fast rise of 1 to 5 ms, long curved fall. That makes plucks of grains.",
+  "Cross-fade the players on one control: A only, then B, then C.",
+  "Move head position and cross-fade by two outputs of one slow chaos source.",
+  "Add random pan, some reversed grains, a dotted ping-pong delay and reverb.",
+  "Hold the root, record 5 to 10 minutes, cut the best 8 bars."
+ ],
+ "settings": [
+  {
+   "name": "Grain rate",
+   "sweet": "1/16 to 1/8 note",
+   "range": "1/32 to 1/2 note",
+   "below": "sparse drops",
+   "above": "a buzz",
+   "basis": "estimate",
+   "moves": "one layer free of the grid"
+  },
+  {
+   "name": "Grain window",
+   "sweet": "1 to 5 ms rise, long fall",
+   "range": "0.5 to 50 ms rise",
+   "below": "clicks",
+   "above": "a pad instead of plucks",
+   "basis": "once",
+   "moves": ""
+  },
+  {
+   "name": "Chaos rate",
+   "sweet": "0.05 to 0.2 Hz",
+   "range": "0.01 to 1 Hz",
+   "below": "the same phrase for a minute",
+   "above": "no phrase forms",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Share of dissonant material",
+   "sweet": "0 to 40 % of the time",
+   "range": "0 to 100 %",
+   "below": "pretty and flat",
+   "above": "restless",
+   "basis": "estimate",
+   "moves": "with the tension of the section"
+  },
+  {
+   "name": "Number of random sources",
+   "sweet": "2 to 4",
+   "range": "1 to 8",
+   "below": "predictable",
+   "above": "grey average",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Recording length",
+   "sweet": "5 to 10 min",
+   "range": "2 to 60 min",
+   "below": "nothing worth keeping yet",
+   "above": "nobody listens to it all",
+   "basis": "estimate",
+   "moves": ""
+  },
+  {
+   "name": "Kept share",
+   "sweet": "5 to 20 %",
+   "range": "1 to 50 %",
+   "below": "none",
+   "above": "filler stays in",
+   "basis": "estimate",
+   "moves": ""
+  }
+ ],
+ "right": [
+  "No take needs a pitch correction.",
+  "Within one take calm and busy moments follow each other.",
+  "A cut of 8 bars loops as if it was written."
+ ],
+ "faults": [
+  {
+   "hear": "aimless",
+   "cause": "all parameters random at the same speed",
+   "fix": "one slow source for density, one fast source for choice"
+  },
+  {
+   "hear": "wrong notes",
+   "cause": "source contains notes outside the key",
+   "fix": "filter the source material, not the output"
+  },
+  {
+   "hear": "clicks at each grain",
+   "cause": "instant window start",
+   "fix": "rise of at least 1 ms"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Same with a flute",
+   "change": "Flute phrases instead of drum hits: a distant player who never repeats."
+  },
+  {
+   "name": "Random tables",
+   "change": "One clock advances a pitch table and a colour table of different lengths through a scale quantiser: 4 against 5 steps repeats only after 20 notes."
+  },
+  {
+   "name": "Chord noise machine",
+   "change": "Noise plucks into tuned resonators, pluck rate and band-pass moved by separate randoms."
+  },
+  {
+   "name": "Random partials",
+   "change": "One held note, a new set of partials each 16th. See glass textures."
+  }
+ ],
+ "notes": [
+  "Turn delay and reverb off when you record a random patch that will be cut on the grid. Add them again on the finished cut.",
+  "Different scaling curves per target hide that all movement comes from one random source."
+ ],
+ "related": [
+  "random-per-note",
+  "probability-and-sequencers",
+  "granular-cloud-pad",
+  "glass-textures",
+  "polyrhythm-and-swing",
+  "resampling-and-freezing"
+ ],
+ "terms": [
+  "self-playing",
+  "ambient machine",
+  "chaos",
+  "tape loops",
+  "endless"
+ ]
+}

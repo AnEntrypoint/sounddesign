@@ -1,0 +1,197 @@
+{
+ "slug": "spectral-filtering",
+ "title": "Spectral filtering",
+ "section": "synthesis",
+ "summary": "Working on a sound partial by partial or band by band: a drawn gain curve over frequency, partials removed, each partial with its own decay, delay or phase, or all partials pulled onto a scale. It makes shapes that no ordinary low-pass can make.",
+ "choose": "Choose it for slow pads and textures from recordings, for removing exactly one harmonic without phase shift, for bass plucks without a filter, and for turning noise into something in key. For a fast playable sweep with bite take a normal resonant filter. For drums and clicks avoid block based processing, because it smears the attack.",
+ "why": "An ordinary filter turns the phase near its corner and has one fixed kind of slope. When the oscillator is a list of sines, or the sound has been cut into narrow bands, each part gets its own gain, so the curve may have any shape and may move without a corner to hear. Slow rippled curves sound like a phaser because the dips slide through the spectrum. The price is time: narrow bands need long blocks, so attacks spread over the block.",
+ "steps": [
+  "Choose a source with many partials that lasts: a flute, a piano note, a chord, a noise recording. Loop it forward and back, or set the end point a little earlier, so that no seam is heard.",
+  "Split it into bands or use an additive oscillator. 32 to 64 bands give a filter bank sound, 256 bins and more let single partials through.",
+  "Draw a gain curve over frequency. One hump is a band-pass. A ripple of 4 to 10 peaks gives a phaser colour. A thin spike leaves one or two partials.",
+  "Store several curves as frames of a table, 8 to 32 of them, and let one control read through the frames. The whole curve then changes shape instead of only moving up and down.",
+  "Move that control with a smooth slow LFO, one pass in 8 to 30 seconds.",
+  "Remove the lowest partials here and lay a plain sine or a low-passed detuned saw under it, because processed lows are weak and unsteady.",
+  "For a pad set attack and release to 3 to 4 seconds and add one reverb."
+ ],
+ "settings": [
+  {
+   "name": "Bands across the hearing range",
+   "sweet": "32 to 64 for a filter bank, 512 to 2048 bins for single partials",
+   "range": "16 to 4096",
+   "below": "coarse steps, a vocoder colour",
+   "above": "attacks smear by 50 ms and more",
+   "moves": "more bins need slower movement",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peaks in a rippled curve",
+   "sweet": "4 to 10",
+   "range": "2 to 30",
+   "below": "reads as a plain equaliser",
+   "above": "reads as a metallic comb",
+   "moves": "fewer at high notes, since fewer partials are there to hit",
+   "basis": "estimate"
+  },
+  {
+   "name": "Movement of the curve",
+   "sweet": "one pass in 8 to 30 s",
+   "range": "1 s to 2 minutes",
+   "below": "seems to stand still",
+   "above": "sounds like an effect being turned on",
+   "moves": "faster with a sparse source",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pad attack and release",
+   "sweet": "3 to 4 s",
+   "range": "1 to 8 s (est.)",
+   "below": "the block smear is heard as a dull attack",
+   "above": "chords run into each other",
+   "moves": "tempo and chord length",
+   "basis": "once"
+  },
+  {
+   "name": "Removing harmonic 1",
+   "sweet": "cut harmonic 1 exactly, nothing else",
+   "range": "harmonics 1 to 3 (est.)",
+   "below": "the clash with kick or sub stays",
+   "above": "the note becomes thin and seems to jump an octave up",
+   "moves": "only where another layer supplies the low end",
+   "basis": "several"
+  },
+  {
+   "name": "Removing the low harmonics of a very low saw",
+   "sweet": "everything under about harmonic 20",
+   "range": "harmonic 10 to 40 (est.)",
+   "below": "rumble when a band-pass closes",
+   "above": "only thin ticks are left",
+   "moves": "the lower the note, the more harmonics go",
+   "basis": "once"
+  },
+  {
+   "name": "Decay per partial, bass",
+   "sweet": "harmonics 1 and 2 long and about equal, a steep drop in decay time above them",
+   "range": "from a straight slope to a cliff after harmonic 2",
+   "below": "dull thud (all short)",
+   "above": "organ tone without a pluck (all long)",
+   "moves": "sharper curve reads snappier",
+   "basis": "several"
+  },
+  {
+   "name": "Scale snapping, purity",
+   "sweet": "close to 100 %",
+   "range": "70 to 100 % (est.)",
+   "below": "out of tune partials remain",
+   "above": "watery holes between notes at the threshold end",
+   "moves": "noisy sources need more",
+   "basis": "once"
+  },
+  {
+   "name": "Delay per band, smear",
+   "sweet": "0 to 300 ms spread over the spectrum",
+   "range": "0 to 1.5 s",
+   "below": "no change",
+   "above": "the note falls apart into a chirp",
+   "moves": "keep the lows least delayed under a beat",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the movement stopped the sound is still in tune and has a clear pitch or a clear lack of one.",
+  "Moving the table control changes the vowel or colour, not only the brightness.",
+  "In mono at low volume the bottom comes from the plain layer and does not flutter.",
+  "A removed harmonic is gone on an analyser and its neighbours have kept their level."
+ ],
+ "faults": [
+  {
+   "hear": "Too noisy, no note",
+   "cause": "noise as source and a flat curve",
+   "fix": "use a tonal recording, or narrow the curve to a few peaks"
+  },
+  {
+   "hear": "Digital chirping, like a bad call",
+   "cause": "too few bins open or a strong threshold",
+   "fix": "widen the peaks, slow the movement, mix 20 to 40 % of the dry sound back"
+  },
+  {
+   "hear": "The attack has gone soft",
+   "cause": "long analysis block",
+   "fix": "keep the attack dry in its own layer and treat only what follows"
+  },
+  {
+   "hear": "Steps are heard when notes slide",
+   "cause": "the partial positions jump from block to block",
+   "fix": "play the fundamental with a plain sine and keep only the upper partials spectral"
+  },
+  {
+   "hear": "The bottom flutters",
+   "cause": "the curve moves through the lowest partials",
+   "fix": "hold the curve still below 200 Hz or replace the bottom with a sine"
+  },
+  {
+   "hear": "Ringing peaks after scale snapping",
+   "cause": "many partials are forced on the same few frequencies",
+   "fix": "follow it with a dynamic resonance tamer, then lower the wet share"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Phaser-like curve table",
+   "change": "Load a table whose frames are sliding ripples. On a flute or piano it gives a pad with a slow phase colour. Add a sine one octave under it, or a unison saw with little detune through a low-pass."
+  },
+  {
+   "name": "Isolated spikes",
+   "change": "Make the curve so thin that one or two partials pass and step it through the spectrum. Gives interface beeps and science fiction ticks."
+  },
+  {
+   "name": "Per-partial decay instead of a filter",
+   "change": "Give each harmonic of a saw or a phase-spread sine its own decay time, high ones short, low ones long. It plucks like a filter bass but the phase never moves, so every note is the same."
+  },
+  {
+   "name": "Scale snapping",
+   "change": "Force all partials of any noise, feedback or vocal take onto a pentatonic scale. Equalise before it, tame resonances after it. Random material becomes melodic."
+  },
+  {
+   "name": "Moving partial set",
+   "change": "Use a triangle or nearly a sine, displace its upper partials by a seed value and change the seed with a stepped random at 1/16. The pitch stays and each step has another glass colour."
+  },
+  {
+   "name": "Steady lows, unstable air",
+   "change": "Keep the lowest four partials steady, move the pitch of all partials above them by a little random noise and let that group enter later. It reads as breath over a reed."
+  },
+  {
+   "name": "Listening to what a tamer removes",
+   "change": "Put a dynamic resonance tamer on a layer and use only what it takes out as a new layer. The plucky resonance is isolated. Give the other layer the same settings, so that a gap waits for it. Do this before delay and reverb."
+  }
+ ],
+ "notes": [
+  "A narrower table range gives finer movement: 8 similar frames sound smoother than 32 different ones.",
+  "A piano, a flute and a chord through the same curve table give three different instruments, so build the curve once and change the source.",
+  "Key tracking on the ordinary low layer lets high notes open; a small amount is enough.",
+  "Running a noisy sample through harmonic split, blur and frequency shift several times, each pass stronger, turns it into tonal water-like texture."
+ ],
+ "related": [
+  "filter-table-pad",
+  "wavetables",
+  "all-pass-dispersion",
+  "glass-textures",
+  "rolling-psytrance-bass",
+  "phaser-filters",
+  "resampling-and-freezing",
+  "stereo-width"
+ ],
+ "terms": [
+  "spectral",
+  "partials",
+  "harmonics",
+  "additive",
+  "filter curve",
+  "table filter",
+  "fft",
+  "pitch snap",
+  "spectral decay",
+  "remove fundamental",
+  "resynthesis"
+ ]
+}
