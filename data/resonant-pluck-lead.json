@@ -150,6 +150,10 @@
   {
    "name": "No oscillator at all",
    "change": "Resonance at the top, key tracking 100 %, cutoff typed in as the pitch of the played note, 261.63 Hz for C4. The filter is now a sine with a natural pluck. An arpeggio at 1/16, then a little noise, saw or pulse INTO the filter as texture, and reverb. The cutoff on a held random value at 1/16 in place of the keys gives forest birds."
+  },
+  {
+   "name": "Plain pluck from two bent curves",
+   "change": "One saw, a little unison if it may sound like a synth. Level: decay 80 to 200 ms with a strongly bent curve, sustain 0, release 150 to 400 ms, which rings on like a small room. Low-pass on a similar envelope with a STRAIGHTER curve and more release. If the tail is swallowed lower the depth of the filter envelope. A third envelope, shorter than both, upward on the coarse pitch, for a click. One hit on the offbeat, or a few, is typical of progressive. Estimate: all times."
   }
  ],
  "notes": [

@@ -105,7 +105,8 @@
  ],
  "notes": [
   "Two or three such basses serve many tracks. Name them by key, tempo and character.",
-  "A bass note played as a sample changes its envelope with the pitch: an octave up lasts half as long, and the fine punch is gone. Play it from the synth, from one sample per key, or as one cycle with new envelopes."
+  "A bass note played as a sample changes its envelope with the pitch: an octave up lasts half as long, and the fine punch is gone. Play it from the synth, from one sample per key, or as one cycle with new envelopes.",
+  "With evenly spaced notes in the file a sampler that cuts into equal slices does the mapping in one move: 32 notes a semitone apart, 32 slices, 32 keys from the lowest note up."
  ],
  "related": [
   "rolling-psytrance-bass",

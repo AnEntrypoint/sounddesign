@@ -205,7 +205,8 @@
   "It is said that such a wave has no phase trouble with the kick, since it shows no straight sine. Only part of that is true. The peak is lower, and with scattered phases only a few harmonics meet the kick in the same instant and not all of them. The fundamental is still there, so check the sum.",
   "Clean band splitting with nothing in the bands is never neutral: flat level costs one turn of phase per crossover. Compression, saturation and clipping behind it react differently. Wanted on a bass, unwanted elsewhere.",
   "Long chains show best on sounds with much attack, such as percussion. Forty stages are safe, far more can jump in level.",
-  "Turning phase for tone and lining up phase for the mix are two jobs. A smear aligns nothing, and a scope that shows a bent wave is no reason to avoid it. Do the tone first, then align kick and bass, see time-alignment."
+  "Turning phase for tone and lining up phase for the mix are two jobs. A smear aligns nothing, and a scope that shows a bent wave is no reason to avoid it. Do the tone first, then align kick and bass, see time-alignment.",
+  "On a sound that is already full of comb, phaser and panning a disperser is hardly heard: leave it out. Moving its centre while a note sounds gives odd tones and may click."
  ],
  "related": [
   "bass-phase-and-click",

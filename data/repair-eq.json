@@ -160,7 +160,8 @@
   "Channel meters miss very short peaks. A limiter with a peak display shows them.",
   "Listen to the band alone if your EQ can do it.",
   "Order in the channel: repair, dynamics, colour, seat, space. More on what the repaired sound then has to share: eq-and-masking.",
-  "One problem at a time: EQ until the exaggerated test sounds acceptable, then dynamics. Turning both at once hides the cause."
+  "One problem at a time: EQ until the exaggerated test sounds acceptable, then dynamics. Turning both at once hides the cause.",
+  "No EQ at hand, for example inside a sampler: its band-stop filter takes one zone out of a loop just as well."
  ],
  "related": [
   "eq-and-masking",

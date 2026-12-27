@@ -146,6 +146,10 @@
   {
    "name": "Channel strips only",
    "change": "As an exercise mix a track with nothing but a plain EQ, a gate and a compressor on each channel. It works if sounds and arrangement were good, and it shows which other tools you really need."
+  },
+  {
+   "name": "List with time and frequency",
+   "change": "Play the whole track several times without a stop, ears first, scope second. When something sticks out read its frequency, set a mark with the number and go on. About ten points come together, such as 700 Hz here and 5 kHz there. The same number at two places is mostly the same sound twice, so one cut mends both. Then work the list off with small moves, on the sound itself and not on the output. A narrow cut at an exact number is right only because ear and scope both found it there."
   }
  ],
  "notes": [

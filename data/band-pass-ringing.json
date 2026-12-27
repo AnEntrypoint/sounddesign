@@ -168,6 +168,10 @@
   {
    "name": "Glossy raindrops",
    "change": "A noise burst with a sharp front, 2 to 10 ms, into a vowel-like filter curve or a band-pass with high resonance. New random values on each note for shape, cutoff and decay, 30 to 250 ms. A slow LFO that does not restart carries the cutoff up and down over all of it, one turn in 2 to 8 bars. Echo and reverb. A row of single notes on ONE pitch is enough. A saw in place of the noise gives a firmer drop. Estimate: all numbers."
+  },
+  {
+   "name": "EQ as a resonator",
+   "change": "An EQ with very steep, narrow bands, up to 96 dB per octave, rings like a body. Put 3 to 6 bands on partials of the note or on the peaks of a wooden or metal object and strike it with clicks or noise: it seems like a physical model. Bands moved by LFOs give several travelling notches or a vowel. Estimate: the number of bands."
   }
  ],
  "notes": [

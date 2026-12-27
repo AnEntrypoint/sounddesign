@@ -137,6 +137,10 @@
   {
    "name": "Notes blended by the fingers",
    "change": "Pressure for each key moves level, cutoff or tone of THIS note alone: 6 to 12 dB, 1 to 2 octaves, smoothing 20 to 50 ms. Hold three or four notes and lean on one after the other. They melt in and out of each other, which is hard to draw. Only a bend for each note is missing. Without such keys draw one pressure curve for each note. Estimate: the numbers."
+  },
+  {
+   "name": "Every note with its own sweep",
+   "change": "A plain saw with a little unison. The low-pass and its LFO stand inside the voice, and the LFO starts with its note. Play the chord notes one after the other: each sweeps at another moment. A slow rate, 0.1 to 0.5 Hz, makes it clearest. Strength to the speed of the LFO, pressure to the cutoff. Echo, then reverb. The filter must be polyphonic, or all notes share one sweep. Estimate: the rate."
   }
  ],
  "notes": [

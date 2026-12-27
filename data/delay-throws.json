@@ -219,7 +219,7 @@
   "To make an echo felt and not heard turn it down until single repeats are no longer noticed. Width and sparkle stay.",
   "A thin sound can take a wetter echo. When a part changes from a full filter to a narrow band-pass, raise the mix with it.",
   "A live part and its printed or cut copy belong in one group with one echo and one reverb. Automate each before the group. The change from one to the other is then seamless.",
-  "Automate the SEND and not the wet mix. A mix that opens reveals echoes that were already running, and cuts the tail when it closes. A send catches only what is played while it is open. Give the curve that opens it the same length as the envelope of the sound, one bar for a hit of one bar. Returns stay fully wet, or a dry copy adds level.",
+  "Automate the SEND and not the wet mix. A mix that opens reveals echoes that were already running, and cuts the tail when it closes. A send catches only what is played while it is open. Without a send: the echo or reverb fully wet in a lane of its own, a gain IN FRONT of it, and automate this gain. The same holds for reverbs. Give the curve that opens it the same length as the envelope of the sound, one bar for a hit of one bar. Returns stay fully wet, or a dry copy adds level.",
   "Where the send is taken matters. In front of the filter: bright and even, for steady dub echoes. Behind it: follows the sound, for a room that darkens with the lead.",
   "If only the treated version shall be heard send in front of the fader and pull the fader of the source down.",
   "Echo and reverb pile up lows. Turn the band below about 200 Hz down at the end of the chain, restore the level and compare with the dry sound.",

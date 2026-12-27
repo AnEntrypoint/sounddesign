@@ -131,7 +131,7 @@
   },
   {
    "name": "Stuttering loop from one shot",
-   "change": "Any one-shot in a sampler: a kick, a click, even a choir. Endless loop over a small part, loop end just past the point where a repeat would be heard, so plain hits play normally. A random value per note, one way only, shortens the loop: some hits become rolls, some short tones. Decay 60 to 200 ms, curved, opened and closed by a drawn one-bar shape that runs with the bar and does not restart on each note. Strength to sustain: weak notes are dry ticks, strong ones ring. 16 steps on one note, most strengths low, a few raised, some muted. A band-pass on a parallel lane, mixed below the dry sound. If all turns tonal, take a longer sample. Swap the sample and you have a related loop. Estimate: times."
+   "change": "Any one-shot in a sampler: a kick, a click, even a choir. Endless loop over a small part, loop end just past the point where a repeat would be heard, so plain hits play normally. A random value per note, one way only, shortens the loop: some hits become rolls, some short tones. Decay 60 to 200 ms, curved, opened and closed by a drawn one-bar shape that runs with the bar and does not restart on each note. Strength to sustain: weak notes are dry ticks, strong ones ring. 16 steps on one note, most strengths low, a few raised, some muted. A band-pass on a parallel lane, mixed below the dry sound. If all turns tonal, take a longer sample. A second random value on pitch in Hz and not in scale steps, a third on the pan, and a comb with an LFO behind it make it sound like drums spoken by a mouth. Swap the sample and you have a related loop. Estimate: times."
   },
   {
    "name": "Ticks with retriggers",

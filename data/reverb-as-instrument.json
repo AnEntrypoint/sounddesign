@@ -144,6 +144,10 @@
   {
    "name": "Wet hit with its front back",
    "change": "A drum or stab fully wet is splashy and has lost its attack, and less wet lets too much dry sound through. Stay at 100 % and draw the level BEHIND the reverb: a peak of 6 to 10 dB at the hit, down again in 15 to 40 ms. The front returns and the sound stays all room. Estimate: the numbers."
+  },
+  {
+   "name": "Tail without its notes",
+   "change": "A wild lead through a huge reverb, printed. Cut out the notes themselves, keep only the tail, and give it a rise in volume over the first beat, so that it sweeps in. An atmosphere that fits the key, since it comes from the lead."
   }
  ],
  "notes": [

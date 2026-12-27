@@ -131,12 +131,17 @@
   {
    "name": "Film synth with a worn layer",
    "change": "Three layers. Body: a plain unison saw, 5 to 7 voices, 10 to 18 cents, low-pass 1 to 3 kHz, attack 0.3 to 1 s, release 2 s. Wear: ONE note of a recorded instrument rebuilt from partials, read point set by hand on a rough place, a gate against noise, 12 to 18 dB under the body. Shine: a sine one octave or more above, tried by ear, 14 to 20 dB under, with a vibrato of 5 Hz and 5 to 10 cents. Hardly any effects, one reverb. The quiet layer gives what tape and long processing gave old film pads. Estimate: all numbers."
+  },
+  {
+   "name": "Coloured band behind the track",
+   "change": "One layer for the low mids alone. A saw with 7 voices and little detune, a low-pass with an envelope, a second filter that opens and closes slowly, no effects inside. Then a reverb with part of the dry sound taken out, which makes it wide, then lows and highs cut until only 200 to 800 Hz is left (estimate). Bring it in and take it out: if it plays all the time it muddies the mix."
   }
  ],
  "notes": [
   "A pad that seems a little too dry gains air and grain from a granular layer an octave up, mixed low, in FRONT of its reverb.",
   "Save each stage you like before you go on. The first good version is easily lost under the second.",
-  "If one layer is too shrill close a filter on this layer only and leave the common one open."
+  "If one layer is too shrill close a filter on this layer only and leave the common one open.",
+  "Layers inside one synth: give each its own lane of effects, a gate only on the steady one, a comb only on the wild one, lows cut IN FRONT of its filter or drive, mids scooped where another layer speaks. Then one common lane for glue."
  ],
  "related": [
   "evolving-pad",

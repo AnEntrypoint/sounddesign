@@ -180,7 +180,8 @@
   "A subtractive sound gets its edges from drive and resonance. Built from partials it stays clean, which suits pads, atmospheres and plucks. For grit take another method.",
   "Shape FM by leaving partials out BEFORE the modulation and not by a filter behind it. See the chosen partials in fm-lead.",
   "A bass pluck made by such shifted partial envelopes comes near a filter but offers less control of the front. For a psytrance bass take a normal low-pass and envelope.",
-  "When you change single partials of a bass wave by hand use smaller steps the higher you go, or it rings. Removing them here shifts no phase and leaves no ring in front of the note, as an EQ does."
+  "When you change single partials of a bass wave by hand use smaller steps the higher you go, or it rings. Removing them here shifts no phase and leaves no ring in front of the note, as an EQ does.",
+  "A digital table synth often stores each frame as levels of harmonics, up to about 2000 of them, so it is additive inside. Analog additive synths have about eight oscillators, each tuned to one partial."
  ],
  "related": [
   "modal-resonators",

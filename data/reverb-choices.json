@@ -257,8 +257,8 @@
   "A send in front of the fader does not follow the fader: pull the dry sound down and only the room is left. For breaks, and to judge a room by itself.",
   "Trying presets on a send: lock the mix at 100 % wet first, or each preset changes the balance.",
   "From chorus to reverb is one line. Diffusion a little open thickens like a chorus, wide open it is a room. Automate along this line in place of switching effects.",
-  "Choosing by preset and turning only the size is the common habit. Building one from an echo teaches more: reverb-as-instrument.",
-  "Give the returns of reverb and echo an EQ of their own, lows out and perhaps the top, so that wet and dry differ in tone and do not blur each other."
+  "To build one from an echo see reverb-as-instrument.",
+  "Give the returns of reverb and echo an EQ of their own, lows out and perhaps the top, so that wet and dry differ in tone and do not blur each other. Without lows a return can stand louder and the echo bears more feedback. A send goes from too little to too much within a few percent."
  ],
  "related": [
   "delay-throws",

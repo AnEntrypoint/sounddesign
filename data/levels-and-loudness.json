@@ -191,7 +191,7 @@
   },
   {
    "name": "Chain on the output that hardly works",
-   "change": "For those who write with something on the output. In order, each doing next to nothing: a compressor whose detector hears only the fundamental of the bass, 40 to 80 Hz, 1 dB at most, which rounds the low end. Trim. A small EQ. A resonance tamer only around 500 Hz, where a mix gets boxy, 1 to 2 dB. Trim. Limiter, clipper as last ceiling, loudness meter, then a gain that brings the level back to that of the bare mix. The meter in front of this gain shows how loud the track could get. On and off must hardly differ. Off for the final render. Estimate: the Hz and dB."
+   "change": "For those who write with something on the output. In order, each doing next to nothing: a compressor whose detector hears only the fundamental of the bass, 40 to 80 Hz, 1 dB at most, which rounds the low end. Trim. A small EQ. A resonance tamer only between 250 Hz and 1 kHz, where most mixes get boxy, 1 to 2 dB: this one does the most. Trim. Limiter, clipper at 0 dB as last ceiling, its loudness set by the gain in FRONT of it, loudness meter, then a gain that brings the level back to that of the bare mix. The meter in front of this gain shows how loud the track could get. On and off must hardly differ: a plain limiter alone does nearly the same, and an empty output is the better habit unless you know why you want the chain. Off for the final render. Estimate: the Hz of the detector and the dB."
   }
  ],
  "notes": [

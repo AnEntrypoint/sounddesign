@@ -115,6 +115,11 @@
    "hear": "Clicks in every take though the load is low",
    "cause": "perhaps a disk that is nearly full",
    "fix": "Free some space before you blame the interface"
+  },
+  {
+   "hear": "Hiss comes up as soon as a recorded synth is distorted",
+   "cause": "the drive in the computer lifts the noise floor of the preamp with it",
+   "fix": "Distort outside, before the recording, or make the whole sound inside and distort it there"
   }
  ],
  "variants": [

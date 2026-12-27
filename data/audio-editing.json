@@ -120,6 +120,11 @@
    "hear": "The beat stumbles only where the loop starts again",
    "cause": "the loop points of the sample are not exactly on the bar, or a loop in 3/4 runs in a project in 4/4",
    "fix": "Check start and end of the loop first, then the time signature"
+  },
+  {
+   "hear": "A chopped part stumbles as soon as the drums are muted",
+   "cause": "percussion on top hid that it is out of time",
+   "fix": "Check every chop alone against a bare click before you keep it, or go back to the uncut version"
   }
  ],
  "variants": [
@@ -144,7 +149,8 @@
   "Stretching is quick and keeps the flow, slicing keeps every front natural. For percussion slice, for textures stretch.",
   "Cutting at a crossing matters just as much for single cycles that become a wavetable.",
   "Copy the project track and the file before an edit that can not be undone.",
-  "Name rendered notes with pitch and state, raw or processed."
+  "Name rendered notes with pitch and state, raw or processed.",
+  "Cut by equal parts and some slices come out double or begin with silence. Take the equal cut as a start and then move each start onto its attack by hand."
  ],
  "related": [
   "resampling-and-freezing",

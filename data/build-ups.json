@@ -147,6 +147,14 @@
   {
    "name": "Build beside the beat",
    "change": "The echo of a break lead sometimes makes it feel shifted against the grid. Go with it: start the kick of the build at that shifted place too. The drop then comes on the true beat and seems early. A surprise for one break in a track, and hard to mix for a DJ."
+  },
+  {
+   "name": "Sweep evened out by a gain curve",
+   "change": "A filter drawn as an even line does not sound even: the control is not spread evenly over 20 Hz to 20 kHz and the level jumps up somewhere on the way. Print the sweep, look at the wave and draw a volume curve against it, down where it bulges, even if a dip in the middle of a rise looks wrong. The build then grows without a jump."
+  },
+  {
+   "name": "Lead-in made of the tune",
+   "change": "Take the melody that already plays. Keep its high notes where they are, delete the rest and put lower, rhythmic notes between them. It is known and moves forward, so no new part is needed."
   }
  ],
  "notes": [

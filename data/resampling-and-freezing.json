@@ -219,7 +219,8 @@
   "Check that sound really arrives in the recorder before you begin to play. The best accidents come in the first minutes.",
   "A bass or any drum from its own prints: printed-bass. Cuts, fades and tails: audio-editing. Whether to print at all, and when: commit-to-audio.",
   "Two hours of recorded playing hold the loops for a whole arrangement. Begin the track with only a few of them and make variations of these. Too many finds can not be joined.",
-  "If a synced effect can not go slow enough, turn the tempo of the project down, record the pieces and turn it back up."
+  "If a synced effect can not go slow enough, turn the tempo of the project down, record the pieces and turn it back up.",
+  "Leave some seconds of room at the end of each render, or the tail is cut. If a chop shall stay dry and only its end ring, print the dry version and put the echo on a copy. Normalising a quiet print can add 18 dB, so turn the channel down first."
  ],
  "related": [
   "printed-bass",

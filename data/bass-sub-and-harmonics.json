@@ -170,7 +170,7 @@
   },
   {
    "name": "Single cycle from any texture",
-   "change": "Loop a tiny piece of a processed sound as a wave, low-pass it until only the bass is left, add slight drive and duck it from the kick. A bass that shares its material with the rest of the track."
+   "change": "Loop a tiny piece of a processed sound as a wave, low-pass it until only the bass is left, add slight drive and duck it from the kick."
   },
   {
    "name": "Four layers locked in their bands",
@@ -178,7 +178,7 @@
   },
   {
    "name": "Wrecked top, clean sub",
-   "change": "A saw whose first harmonic is set to zero in an additive editor, start phase fixed. It goes through distortion, reverb and compression, and LAST through a low-pass with a decaying envelope, so the grit is there and the pluck stays clear. A sine at the fundamental goes straight to the output past all of this. You can treat the upper part as badly as you like, since the low tone is never touched. For psytrance with an odd, large bass sound. Decay as for a rolling bass, 70 to 100 ms (estimate)."
+   "change": "A saw whose first harmonic is set to zero in an additive editor, start phase fixed. It goes through distortion, reverb and compression, and LAST through a low-pass with a decaying envelope, so the grit is there and the pluck stays clear. A sine at the fundamental goes straight to the output past all of this. You can treat the upper part as badly as you like, since the low tone is never touched. Decay as for a rolling bass, 70 to 100 ms (estimate)."
   },
   {
    "name": "Fundamental on another pitch",
@@ -209,12 +209,11 @@
   "The body can also have the same envelope as a filter would give: highest band shortest. The timing of highs, mids and sub alone forms the pluck.",
   "Two opposite orders both work. Top shortest and sub longest: the plucked roll, when the master is moderate and the kick ends early. Sub shortest and mids sustained: for loud masters, long offbeat notes and kicks with a tail, since the roll stays present without rumble.",
   "If only the sub's phase has to match the kick, move only the sub. The upper bands keep their attack.",
-  "A distortion on the master can be switched on as a listening aid: it makes faults in the low end audible. Switch it off afterwards.",
   "If the separate sub is silent, the note lies above its low-pass: transpose the sine down.",
   "Put a level control between a hard driven stage and the next filter. You keep the tone of the drive without overloading what follows.",
   "A click layer must not follow the keys. Transposed clicks sound wrong on most notes.",
   "A crossover or all-pass smear low in the bass, for example a split at 134 Hz, can add a metallic buzz. Nice in small amounts, but it fills the mids, so cut there afterwards.",
-  "A drop in level when you add a sub is the sign of cancellation. Fix both phases first.",
+  "A plain saw needs no extra sub, it has its fundamental already. A second sine at the same pitch helps only with fixed start phases: with free ones the low end has another level on each note and at times none. A drop in level when you add a sub is the sign of it.",
   "If the sine shall be moved in semitones use a full oscillator for it. Many sub sections only offer octaves.",
   "The three levels are an EQ without phase shift: the top part is a high shelf and changes much, the middle part changes little. If only the mids are wrong exchange the wave of the middle part.",
   "The sub oscillator of a classic synth is mostly a square one or two octaves down: buzzy and weak as a real sub. For a deep, clean tone take a sine or a tuned filter that rings by itself.",

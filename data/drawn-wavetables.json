@@ -152,6 +152,10 @@
   {
    "name": "Pitch fall stored in the table",
    "change": "Draw a wave, give it a falling pitch envelope and turn the whole patch into a table by resynthesis. The position is now the sweep. Use the table on one side of an FM pair, as modulator or as carrier, with a short pluck of 60 to 200 ms that also runs through the position. A warped hit for the end of a bar, or a pluck. Estimate: the ms and FM depth, begin at 20 to 40 %."
+  },
+  {
+   "name": "Saw with a loose bottom",
+   "change": "Three frames of a saw that differ only in partial 1: none, normal, raised by 3 to 6 dB (estimate). The position is now the weight of the bass. At the first end the saw goes into hard drive while a clean sine at the same pitch takes another way, and both meet in front of one filter. At the other end it cures a thin bass without an EQ. Removing the partial in the wave is cleaner than a high-pass."
   }
  ],
  "notes": [

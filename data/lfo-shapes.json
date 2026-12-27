@@ -123,6 +123,11 @@
    "hear": "Default vibrato nobody asked for",
    "cause": "an LFO is wired to pitch in the starting patch",
    "fix": "set that depth to 0 before anything else"
+  },
+  {
+   "hear": "An odd knock at the start of each note",
+   "cause": "a very fast movement on pitch, filter or phase runs at note start",
+   "fix": "Look for the shortest envelope and the quickest LFO first, give it 2 to 5 ms more (estimate) or less depth"
   }
  ],
  "variants": [
@@ -174,7 +179,8 @@
   "One way or both ways: one way keeps the base value as the lowest point, both ways moves the centre. Look here first when a pitch or speed seems off.",
   "Move the rate itself for life: lfos-on-lfos. Draw notes and gates: lfo-as-sequencer.",
   "For the feel of old circuits send each envelope and LFO through a slew of 1 to 5 ms (estimate): their controls could not jump. Leave it out where the front must be sharp.",
-  "On a cutoff that you also play by hand keep the LFO at about half of the travel. At full depth it covers the whole range and the knob does nothing."
+  "On a cutoff that you also play by hand keep the LFO at about half of the travel. At full depth it covers the whole range and the knob does nothing.",
+  "Any oscillator can serve as an LFO: set its frequency factor to zero, so that it no longer follows the keys, and give its speed as a fixed offset in Hz. Then every table is an LFO shape. Turned up into the audio range it is a modulator with a fixed frequency."
  ],
  "related": [
   "lfo-as-sequencer",

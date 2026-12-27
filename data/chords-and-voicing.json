@@ -159,7 +159,7 @@
   },
   {
    "name": "One note moves the chord",
-   "change": "A minor triad runs as an arpeggio, for example C, D sharp, G. In the third or fourth round only its fifth goes up a semitone, G to G sharp. The shape stays and the harmony moves."
+   "change": "A minor triad runs as an arpeggio, for example C, D sharp, G. In the third or fourth round only its fifth goes up a semitone, G to G sharp. The shape stays and the harmony moves. As held rave chords it works the same: C, D sharp, G and then C, D sharp, G sharp, which is the major chord a minor sixth up with C at the bottom. That inversion makes it sound darker, and since both chords hold the root the bass can stay on its one note. For breaks, as contrast to a technical main part."
   },
   {
    "name": "Two chord world",
@@ -168,6 +168,10 @@
   {
    "name": "Linking chord",
    "change": "A static part into a progression: name the scale, list its chords, try each one between the parts on a plain piano until one leads. Then share its notes among the synths."
+  },
+  {
+   "name": "Row played backwards",
+   "change": "Most rows begin on the root chord and so sound alike. Reverse the order, so that the row ENDS there: it now comes home. The quickest way out of the same few chords."
   }
  ],
  "notes": [

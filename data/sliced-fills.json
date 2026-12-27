@@ -191,6 +191,10 @@
   {
    "name": "Long random take as notes",
    "change": "Trim the take exactly to whole bars first, or every slice sits off the beat. Cut it in eighths, one slice per key, and lay the notes in their old order: it plays as before. Now mute, repeat and move single notes. Material by chance, rhythm by decision."
+  },
+  {
+   "name": "Every value by chance",
+   "change": "For a long take to choose from. A drum or synth loop in 32 slices. On each step both the slice and the LENGTH of its loop are drawn by chance, now and then the direction too. Each repeat has another speed, so the stutter races and brakes by itself. Hold the first beat of the bar on its true slice."
   }
  ],
  "notes": [

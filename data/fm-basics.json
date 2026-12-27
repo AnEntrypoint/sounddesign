@@ -205,7 +205,7 @@
   "Sine-like sources give clear metal or bubbles without any filter. Harmonics in the modulator are a second tone control.",
   "A sine moved by a sine gives a wobble with few highs. Add a separate layer of noise or a looped click for the grit, and the top can be mixed for itself.",
   "A short envelope on the harmonics of the modulator, by table position, makes a pluck out of a wobble.",
-  "An oscillator that feeds itself goes from sine towards saw and then noise: start at 5 to 15 %. Two that modulate each other at the same time are chaotic: one of the two depths stays small.",
+  "An oscillator that feeds itself goes from sine towards saw and then noise: start at 5 to 15 %. Two that modulate each other at the same time are chaotic, or partly undo each other: one of the two depths stays small. Look at the scope.",
   "With one modulator the wave runs faster and slower inside each cycle. On a scope it is a sine stretched here and squeezed there, and each further layer adds folds. You build waves rather than choose them.",
   "In stacks of three, tiny steps count: between 3.99 and 4.05 on a scale of 10 the tone may already be another one. Set depth finely, move it over small ranges.",
   "A free matrix in place of fixed algorithms: all depths 0, all sines, no detune. Raise one connection at a time and listen. Every classic layout can be rebuilt and the ones between them found.",

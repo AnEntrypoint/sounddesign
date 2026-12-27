@@ -176,6 +176,10 @@
   {
    "name": "Grainy carrier, random octaves",
    "change": "Carrier: a grainy wavetable pitched far down. Modulator: a sine. The pitch of one of the two is moved by a random value that is snapped to octaves. Each has a spectral warp, one of them moved by another random that differs left and right. The ratio jumps by chance and is always in tune. For textures, pads and strange leads."
+  },
+  {
+   "name": "Modulator built like a small synth",
+   "change": "A sine and a triangle that also move each other, mixed, then filtered, and only this mix moves the phase of a table. A hand-drawn LFO, stepped or curved, on the depth. The triangle moves the cutoff of a filter behind the table as well, at the speed of the note. Distortion on the modulator adds sidebands, a low-pass on it calms them, which neither can do at the output. Check low notes: such a voice may sound good high up and bad below, so keep it above C3 or lower the depth there. Estimate: the border."
   }
  ],
  "notes": [

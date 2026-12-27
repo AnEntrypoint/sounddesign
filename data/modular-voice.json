@@ -182,7 +182,9 @@
   "Mute a voice in its trigger line and not in its audio: the last tail rings out and the voice comes back in time.",
   "Before you unplug a good patch print single hits, then turn a few controls and print more versions. The patch never comes back, the hits do.",
   "A wild patch is mostly cured by LESS depth and not by another source. A small passive attenuator in the cable does it where no level control is free.",
-  "When you can no longer say what the patch does record it and stop there. To mend or explain it turn all effects off and bring them back one at a time."
+  "When you can no longer say what the patch does record it and stop there. To mend or explain it turn all effects off and bring them back one at a time.",
+  "Check the power budget of the case before you add a module. A row at its limit shows it by a new module that does not start.",
+  "A jam need not become a track. It shows which modules earn their place in the case."
  ],
  "related": [
   "sequencer-logic",

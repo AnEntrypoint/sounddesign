@@ -133,7 +133,7 @@
   },
   {
    "name": "Larger or smaller of two curves",
-   "change": "Take at each moment the larger of a falling ramp and a sine, or the smaller. The result has a sharp peak and a round tail that neither source has. Move the crossing point for the shape. See the two-curve kick in kick-synthesis."
+   "change": "Take at each moment the larger of a falling ramp and a sine, or the smaller. The result has a sharp peak and a round tail that neither source has. Move the crossing point for the shape. With one LFO in time and one that runs free, the larger of the two is a pattern that never quite repeats: good on a decay or a cutoff. A source that restarts on each note may look dead in such a sum, so check that first. See the two-curve kick in kick-synthesis."
   },
   {
    "name": "Ramp that restarts itself",

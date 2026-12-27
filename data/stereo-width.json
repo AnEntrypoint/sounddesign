@@ -238,7 +238,7 @@
   "The first half of a widener's control only blends. Above it the phase turn itself grows, and it begins to sound unnatural.",
   "With a widener on the whole bass the low notes wander between the sides as the line moves, like a piano heard from its stool. Let it work above 125 Hz only.",
   "One-shot synth hits often hide much low end. They need the border as much as a bass. Wideners are made for mono sources, be sparing on stereo ones.",
-  "A display of width per frequency shows trouble in the lows at a glance.",
+  "A display of width per frequency shows trouble in the lows at a glance, also a channel that was forgotten. What counts is each part where kick and bass play. In intros and breaks wide lows do no harm.",
   "A new sound with echo or reverb can bring side signal into the lows although it seems fine. A high-pass on that channel cures it.",
   "Two pad-like layers: one with high width and little middle, the other with more middle and slightly less width. Small steps are enough, since they no longer stand in the same place.",
   "Parts in the same range can also be parted by place: main lead in the centre, squelches and acid answers at the sides.",

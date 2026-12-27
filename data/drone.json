@@ -181,6 +181,10 @@
   {
    "name": "Model far below its range",
    "change": "A string, tube or bar model played two to four octaves (estimate) under the real instrument. A sample gets dull and slow there, a model goes on calculating every detail: a deep, rough hum."
+  },
+  {
+   "name": "Random depth in place of a random filter",
+   "change": "A sine, distorted, moves the phase of a second sine or of a table. The depth goes through a level stage of its own, which a random value in time with the track moves, 1/8 to 1/2, one way only: far below zero it clicks. Then a second modulator with another random value. One held note keeps changing its spectrum, more richly than by more depth. A plain echo behind. For a breathing rhythm add a step gate with its own envelope and let chance move the sustain, a little also the decay: the same pattern goes from ticks to nearly tied. Estimate: the rates."
   }
  ],
  "notes": [

@@ -87,6 +87,15 @@
    "above": "a bad player",
    "moves": "none on the kick",
    "basis": "estimate"
+  },
+  {
+   "name": "Random deviation of each automation point",
+   "sweet": "1 to 3 %, new on every pass",
+   "range": "0 to 10 %",
+   "below": "a loop that runs a hundred times is heard as a copy",
+   "above": "the drawn move loses its shape",
+   "moves": "the longer a loop stays, the more it helps. The bend between the points may vary as well. The range is an estimate",
+   "basis": "once"
   }
  ],
  "right": [
@@ -213,7 +222,9 @@
   "A version that loses as the main lead is still material: as the way into the lead, or as a rare guest. Play the calm version most of the time and the wildest one seldom, so that it stays an event.",
   "A four-bar lead that never repeats exactly, small changes in notes AND automation from copy to copy, over many very plain sounds: a casual ear hears one idea, a close one hears movement.",
   "Behind a part full of melody put a short one with rhythm only, above all before an atmospheric break. If most lines are arpeggios give one section to free sweeps alone. Two events close together want a small break between them.",
-  "Give the notes of a good sequence to a second track with another pluck, and let that one play only two or three hits of the phrase now and then: a new colour without a new idea."
+  "Give the notes of a good sequence to a second track with another pluck, and let that one play only two or three hits of the phrase now and then: a new colour without a new idea.",
+  "A new section can open without a crash sample: copy the pattern and put a big drum that is already in the track, with more echo and reverb, in place of one hit.",
+  "An event that comes too often: play it every second time only and put a variation of the same sound in the other place."
  ],
  "related": [
   "transitions",

@@ -166,6 +166,10 @@
   {
    "name": "Harsh lead turned into a bed",
    "change": "Take a harsh lead that already plays in the track. An effect that gives every partial an envelope of its own, set to RISE and not to fall: each partial fades in, as if the sound were slowed and reversed. Behind it an ordinary dense reverb, since the blur alone still glitters. Print, normalise and fade the file in. It can then start anywhere without waiting for the buffer to fill, and lead into the very lead it was made from."
+  },
+  {
+   "name": "Last phrase held as a pad",
+   "change": "A soft lead, flute-like for example, plays into an echo with a hold function. Press hold on its last phrase: the piece repeats in small grains and stands as a pad, more reverb behind it. It carries a break or a change of key and gives both hands free for the next part."
   }
  ],
  "notes": [

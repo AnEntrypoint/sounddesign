@@ -37,7 +37,7 @@
   {
    "name": "Cut after, staccato",
    "sweet": "4 ticks, about a third of a step",
-   "range": "3 to 6 ticks",
+   "range": "3 to 10 ticks",
    "below": "clicks",
    "above": "tied",
    "moves": "one tick is a twelfth of a step here, other divisions exist",
@@ -127,6 +127,10 @@
   {
    "name": "Old entry, new voice",
    "change": "The step list drives a modern synth: the pattern comes from the narrow tool, the tone from the rich one."
+  },
+  {
+   "name": "First an envelope, then only orders",
+   "change": "For the search one plain saw with a short decay, 60 to 120 ms (estimate), and ONE short length for all steps, so that nothing hangs over: only pitch and place count now. When the pattern stands take the envelope off and end each note by its own order: after 1 tick, after 10 ticks, or only at the next note, so that a held note can bend into the one that follows. Then type in another decay for the filter envelope on each step while the loop runs. One still wave turns into a talking line."
   }
  ],
  "notes": [

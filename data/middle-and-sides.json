@@ -121,6 +121,10 @@
   {
    "name": "Width made from the middle",
    "change": "To widen a sound without the look of a widener. Four lanes: the middle, the sides, a quiet lane in which ONLY the middle is made wide and lands at the sides, and another in which the sides are folded to mono. Blend the four levels. Mostly the first three are enough, the third 8 to 15 dB under the middle (estimate)."
+  },
+  {
+   "name": "Movement only at the edges",
+   "change": "Two lanes, one only middle, one only sides. An auto-pan, phaser or tremolo stands on the sides alone, 1/4 to 2 bars a turn, 30 to 60 % deep (estimates). The edges move, the middle stands still, and the mono sum does not change."
   }
  ],
  "notes": [

@@ -173,6 +173,10 @@
   {
    "name": "Crowd from one robot singer",
    "change": "Four copies of that voice for each note. Spread over the copies: vowel position by 15 to 30 % of the travel, pan by 60 to 100 %, the blend of tone and breath by about 10 %, tuning by 4 to 10 cents. The random vowel reaches each copy by another amount, the middle one hardly. Without the pan it is a tangle, with it four singers are heard. Chords, then a reverb of 3 to 6 s. Estimate: the numbers."
+  },
+  {
+   "name": "Syllable by the left hand",
+   "change": "A sampled chant library whose syllable is chosen by keys in a low octave while the melody plays above: a new vowel on each note. Play long, tied phrases and no short ones, since a gate behind them can still cut any rhythm. Keep the melody as notes, print it for a pad or when notes hang."
   }
  ],
  "notes": [

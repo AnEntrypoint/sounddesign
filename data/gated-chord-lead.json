@@ -149,7 +149,8 @@
   "Many gates start with a soft attack. For a percussive result take it down to just above a click, 0 to 2 ms on material without lows, and mix tied steps with short ones.",
   "Move the depth of a gate from 0 to full and the chop grows out of the held note. Switching it on is abrupt.",
   "To turn a gated synth into a full lead raise only the SUSTAIN of its envelope over a few bars: short pulses grow into a held note.",
-  "A gate mixed below 100 % leaves part of the held sound standing. Right for a legato lead that stuck out of a rhythmic part."
+  "A gate mixed below 100 % leaves part of the held sound standing. Right for a legato lead that stuck out of a rhythmic part.",
+  "A gate can be a pluck: 16 steps, each with a chance of its own, only fire a curve of attack and decay without sustain, and this curve multiplies the sound at 100 %. It stands behind the source, so any held sound will do. Raise every third step in value and send that row to the pitch or the filter."
  ],
  "related": [
   "phaser-gated-lead",
