@@ -157,6 +157,10 @@
   {
    "name": "Whole band under one hand",
    "change": "Bass, horns and a high pluck all take the same notes with small random strengths. You play a few notes and hear the full range. Split them later, when each needs a line of its own. The bass then gets the simpler one."
+  },
+  {
+   "name": "Second loop from nothing",
+   "change": "The way out of one loop: finish it as well as you can, go some minutes along the timeline and start another one in the same key and tempo, copying nothing. Then join the two by a break and a build and let each borrow a sound from the other."
   }
  ],
  "notes": [
@@ -175,7 +179,8 @@
   "A style repeats itself until something from outside enters. Bring in one element from another genre, or from another craft: a drummer writes other synth lines than a flute player, a painter hears layers.",
   "Some days away show habits that you do not see at work: always the same synth, always the same vowel filter.",
   "Lay a stretch of the finished arrangement, kick, bass and percussion, as a loop outside the song and try new instruments over it. What works goes back in. Write what is to be refined into the timeline, and close a patch that has become too deep.",
-  "Tired of a track: an hour of free sound design gives fresh ears and new samples. If the project begins to play another style move that part to a project of its own."
+  "Tired of a track: an hour of free sound design gives fresh ears and new samples. If the project begins to play another style move that part to a project of its own.",
+  "A good variation by accident: duplicate the track, mute the copy and write a new section round it with kick and bass. The part you had stays as it was."
  ],
  "related": [
   "finishing",

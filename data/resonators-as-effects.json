@@ -207,6 +207,14 @@
   {
    "name": "Ambience out of kick clicks",
    "change": "Only the fronts cut from kick drums, in a sparse pattern. In this order: an echo with several heads and some drift in time, strong multiband compression up and down, a resonator tuned to a chord, 80 to 95 % wet, a filter, a granular reverb. The speed decides: at 20 to 26 BPM it wobbles like something alive, at 140 it is a glitch. Print there, then stretch to the tempo of the track. Without the resonator it stays a texture; a few resonant filters on notes do the job too."
+  },
+  {
+   "name": "Chaos in front, scale behind",
+   "change": "Source: nearly anything, in key or not: white noise, a saw with random jumps of pitch, or grains out of glitchy loops. Behind it a bank of ringing filters, each tuned to a note of the scale, Phrygian, or only to a triad, fully wet. The bank sets the pitch, so all that comes out fits. Tilt the levels of the whole bank to take mids away in place of an EQ. An LFO of 0.05 to 0.5 Hz on the SPEED at which the tuned notes change. A comb or reversed echo as filter behind it, a peak limiter last, since a bank jumps in level. As lead, bed or arpeggio, and printed and stretched as a sweep. Estimate: the rate."
+  },
+  {
+   "name": "Blips that grow into a tune",
+   "change": "One saw, band-pass with 50 to 75 % resonance, its cutoff on a new random value each sixteenth, a gate of sixteenths on the level. Behind it the same bank, tuned to a triad, its mix at 0. Raise the mix over 4 to 16 bars: first a random filter is heard, then an arpeggio comes out of it. The lowest note of the bank in octave 3 or higher, since octave 2 ran into the bass. Let a little of the dry highs past the bank. Estimate: resonance and bars."
   }
  ],
  "notes": [
@@ -245,6 +253,7 @@
   "autotune effects",
   "make it in key",
   "resonator",
-  "spectral scale"
+  "spectral scale",
+  "scale resonator"
  ]
 }

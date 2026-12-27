@@ -215,7 +215,9 @@
   "The scale matters more for a running arp than for effects: a zap passes before the ear can name its note. Snap random pitch to a scale, or keep it for drums and effects.",
   "Key and root: key-and-root. Lines from chance: random-melodies.",
   "To learn arpeggios print one in each mode, up, down, up and down, stretch it and see which chord note falls on which sixteenth. Then write them by hand. Move one note after every fourth round or add one, and it no longer sounds like the device.",
-  "Two helps in the note editor are easily confused: SHOWING the scale changes nothing, SNAPPING to it moves notes. Show while you write. Both are only right if the notes stand at their true pitch and not in C with a transpose behind."
+  "Two helps in the note editor are easily confused: SHOWING the scale changes nothing, SNAPPING to it moves notes. Show while you write. Both are only right if the notes stand at their true pitch and not in C with a transpose behind.",
+  "A lead of five notes that is enough: steps 5, 6, 1, 2, 3 of the minor scale, up and then down again. In C: G, G sharp, C, D, D sharp.",
+  "Two rounds of a chord row become question and answer when the lead ends downward the first time and upward the second."
  ],
  "related": [
   "key-and-root",

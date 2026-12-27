@@ -37,10 +37,10 @@
   {
    "name": "Mix EQ",
    "sweet": "small cuts, only above about 200 Hz",
-   "range": "up to 6 dB",
+   "range": "up to 6 dB, and up to 3 dB below 500 Hz",
    "below": "no harm at this end",
-   "above": "ringing, notes differ",
-   "moves": "",
+   "above": "ringing, notes differ. 6 dB out at 240 Hz changes the bass itself: a need that large belongs in the patch",
+   "moves": "the 3 dB are an estimate",
    "basis": "once"
   },
   {

@@ -167,6 +167,10 @@
   {
    "name": "Click that survives retuning",
    "change": "When a synth kick is tuned down its click goes with it and gets dull, tuned up it gets sharp. Give the punch a second short pitch envelope of its own on top of the main one, 12 to 24 semitones in 3 to 8 ms (estimate), and correct it AFTER the tuning: more after going down, less after going up. One more control for the colour of the snap. Then an EQ dip where the snap bites and a compressor that holds the boom and lifts the front, and print."
+  },
+  {
+   "name": "Hat as the click",
+   "change": "A hat, a ride or a bit of white noise exactly on the kick, with a very sharp decay of 10 to 30 ms (estimate), so that only the front is left. Only for a kick that lacks top end. A good one does not need it."
   }
  ],
  "notes": [

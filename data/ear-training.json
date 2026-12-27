@@ -107,6 +107,10 @@
   {
    "name": "Measure after guessing",
    "change": "Generator in front, analyser behind an unknown effect: first say what it does, then look. Frequency curve and phase tell what a fancy front hides. See recreating-a-sound."
+  },
+  {
+   "name": "Instrument that does not hold its pitch",
+   "change": "Play a fretless string or a double reed, whose pitch depends on the hand or the lips: first beside a tuner, then without it. The aim is to name notes, later intervals and kinds of chord, by ear."
   }
  ],
  "notes": [

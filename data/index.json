@@ -1369,7 +1369,8 @@
     "snap",
     "finger snap",
     "haas",
-    "backbeat"
+    "backbeat",
+    "clap splash"
    ]
   },
   {
@@ -1608,7 +1609,8 @@
     "digital pluck",
     "soft bell",
     "electric piano tine",
-    "short fm"
+    "short fm",
+    "metal stab"
    ]
   },
   {
@@ -1776,7 +1778,9 @@
     "fx lead",
     "acid hit",
     "resonant hit",
-    "yell"
+    "yell",
+    "metallic screech",
+    "falling squelch"
    ]
   },
   {
@@ -2279,7 +2283,10 @@
     "gated choir",
     "chopped choir",
     "ooh",
-    "ah"
+    "ah",
+    "frozen vowel lead",
+    "robot singer",
+    "monk choir"
    ]
   },
   {
@@ -2420,7 +2427,8 @@
     "breath",
     "shakuhachi",
     "horn section",
-    "synth brass"
+    "synth brass",
+    "war horn"
    ]
   },
   {
@@ -2589,7 +2597,9 @@
     "noise sweep",
     "sweep down",
     "drop off",
-    "explosion tail"
+    "explosion tail",
+    "splash",
+    "swish"
    ]
   },
   {
@@ -2702,7 +2712,8 @@
     "pitched vocal",
     "chant",
     "triplet gate",
-    "shaman"
+    "shaman",
+    "digital vocal drop"
    ]
   },
   {
@@ -3463,7 +3474,8 @@
     "autotune effects",
     "make it in key",
     "resonator",
-    "spectral scale"
+    "spectral scale",
+    "scale resonator"
    ]
   },
   {
@@ -3869,7 +3881,9 @@
     "acid riff",
     "gate pattern",
     "sixteenth line",
-    "acid programming"
+    "acid programming",
+    "metal riff",
+    "counting pattern"
    ]
   },
   {
@@ -4493,7 +4507,9 @@
     "save channel",
     "naming",
     "shortcuts",
-    "sample collection"
+    "sample collection",
+    "too many plug-ins",
+    "choice"
    ]
   },
   {

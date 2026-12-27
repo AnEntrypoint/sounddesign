@@ -137,6 +137,10 @@
   {
    "name": "Echo clap as raw material",
    "change": "A natural clap in which hands are heard, with echo and reverb, printed to a new sample. Reverse it or send it through again. Swap other drums into the same chain: a set of related hits and transitions for techno."
+  },
+  {
+   "name": "Clap splash",
+   "change": "A plain clap, a strong EQ that leaves about 500 Hz to 6 kHz, a reverb of 2 to 5 s at 60 to 100 %, then a second EQ on the wet sound against lows and harsh places. A wide splash for transitions without any synthesis. Estimate: the numbers."
   }
  ],
  "notes": [
@@ -157,6 +161,7 @@
   "snap",
   "finger snap",
   "haas",
-  "backbeat"
+  "backbeat",
+  "clap splash"
  ]
 }

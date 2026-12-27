@@ -157,6 +157,11 @@
    "hear": "The scale snap follows the played keys and not the scale you set",
    "cause": "The notes that start the chops reach the pitch tool on the same track",
    "fix": "Put the snap on the group or on an audio track behind it, or block its note input"
+  },
+  {
+   "hear": "Gated words stumble",
+   "cause": "A gate opens at fixed times, and the consonants fall between them",
+   "fix": "Chop by hand and put each consonant on the grid. A gate suits held vowels only"
   }
  ],
  "variants": [
@@ -199,6 +204,10 @@
   {
    "name": "Strength picks the syllable",
    "change": "A sung phrase with much movement in pitch, in a sampler that follows the pitch along the file and corrects it: from whatever point it starts, the played note is in tune. Strength moves the START place and no longer the loudness, so the row of strengths under the notes chooses the syllables. Attack of 3 to 10 ms (estimate) against clicks. Try low notes as well."
+  },
+  {
+   "name": "Digital voice on the grid",
+   "change": "A spoken line stretched to 1.5 to 3 times its length with a good algorithm, then a bit crusher, then a vocoder or speech codec effect whose carrier pitch is the root of the track. Print, cut the good pieces out and lay them BY HAND, each consonant on a sixteenth. On the row of pieces a clipper, a little more crushing, a filter, ping-pong echo. A jump of the carrier pitch, an octave up or down, marks the end of the phrase. Estimate: stretch and jump."
   }
  ],
  "notes": [
@@ -232,6 +241,7 @@
   "pitched vocal",
   "chant",
   "triplet gate",
-  "shaman"
+  "shaman",
+  "digital vocal drop"
  ]
 }

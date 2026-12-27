@@ -173,6 +173,10 @@
   {
    "name": "Pure tone as a stranger",
    "change": "One bare sine, a new random pitch on each note, 60 to 200 ms, a few notes and then a long rest. All else is in key and rich in overtones, so a pure tone off the scale stands out without being loud. Transpose the group until it no longer disturbs. Late in the last main part it already points to the break. Estimate: the ms."
+  },
+  {
+   "name": "Random figure, melodic reply",
+   "change": "One bar: a figure from a filter with a new random value on each sixteenth, three eighths long. The same length again. In the last quarter a short melodic answer with large echo and reverb. If its notes are known from the main line it is heard as a riff on something old, and you can change it in every round without crowding. Estimate: the split of the bar."
   }
  ],
  "notes": [
@@ -183,7 +187,8 @@
   "Play with one gritty acid type lead, print several takes, and lay cut pieces as question and answer on a grid in place of automating one take.",
   "Cut by content and not only by the grid: a rising bit belongs at the end of a bar where it leads on, a small motif may repeat. Stay in notes for quick changes, print when pieces shall be reversed or stretched.",
   "Put a stab where the drums are silent. Listen to the drum loop alone and mark the empty steps: they ask for something. Repeat it with one note moved up, low cut at 200 Hz and more.",
-  "Avoid the row of layers that enter one after the other every four bars. Let parts juggle, and bring more pieces later in the section."
+  "Avoid the row of layers that enter one after the other every four bars. Let parts juggle, and bring more pieces later in the section.",
+  "Two similar FM hits come round too often? Leave the first and put another sound in the place of the second. Exchange the version on the beat with the one off the beat, so that question and answer do not sit on the same step."
  ],
  "related": [
   "psytrance-grid",

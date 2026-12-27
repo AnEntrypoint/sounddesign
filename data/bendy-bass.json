@@ -163,7 +163,7 @@
   },
   {
    "name": "Glide drop for a break",
-   "change": "Kick, bass and perhaps percussion stop for one beat, later for two. A copy of the track's own bass fills the gap. Only one oscillator, the second makes a held note sound like a lead. Filter envelope off, cutoff still and low enough that mostly lows pass, 150 to 400 Hz (estimate). Ducker off, level held. One voice, glide about 175 ms, two overlapped notes: from the octave or the fifth down to the root. Longer runs in the minor scale. Bypass the groove tools on the copy and do not delete them. Render three or more and try them at different phrase ends."
+   "change": "Kick, bass and perhaps percussion stop for one beat, later for two. A copy of the track's own bass fills the gap. Only one oscillator, the second makes a held note sound like a lead. Filter envelope off, cutoff still and low enough that mostly lows pass, 150 to 400 Hz (estimate). Ducker off, level held. One voice, glide about 175 ms, two overlapped notes: from the octave or the fifth down to the root. Longer runs in the minor scale. The same slide leads from a part without bass into one with it: let it land on the root exactly on the bar line, with no other bass under it. Bypass the groove tools on the copy and do not delete them. Render three or more and try them at different phrase ends."
   },
   {
    "name": "Synced dive",

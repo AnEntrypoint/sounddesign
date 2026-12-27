@@ -175,7 +175,9 @@
   "Begin the track 8 to 16 bars into the timeline (estimate), on a main grid line. A riser or a pick-up can then lead into the first beat later and nothing has to be moved.",
   "The effects that come with your program first: less load, less choice, and old projects open complete. A missing plug-in after months away kills the wish to go on and blocks a partner. Take a special one only when you want its colour.",
   "An update can take away a flaw your sound was built on, such as a compressor that distorts. Look for a legacy mode or print these parts before you update.",
-  "Test a new version of the program on a new project. Print whatever a trial or free-for-now tool makes, since the project may not open with it later."
+  "Test a new version of the program on a new project. Print whatever a trial or free-for-now tool makes, since the project may not open with it later.",
+  "All copies, chops and versions of one sound go into one group. The low cut and the EQ are then set once and not five times, and a lane that holds a single chop is not lost among fifty others.",
+  "Effects by job: a list of about five favourites each for echo, reverb, distortion, filter, colour and multi-effect, and choose only from it. Delete once a year or two what stands on no list. Know one synth so well that it makes every usual sound, and the question which to open is gone."
  ],
  "related": [
   "preset-hygiene",
@@ -201,6 +203,8 @@
   "save channel",
   "naming",
   "shortcuts",
-  "sample collection"
+  "sample collection",
+  "too many plug-ins",
+  "choice"
  ]
 }

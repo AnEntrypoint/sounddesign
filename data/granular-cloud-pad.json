@@ -193,6 +193,10 @@
   {
    "name": "Choir or endless drone from one voice",
    "change": "A sung vowel near the root of the track. Each note draws a new random start point and HOLDS it. The grains then stand there as long as the key is down. A chord from one voice is a choir, a single root over 32 bars a drone that never repeats exactly. Keep the random range small, 2 to 10 % of the file (estimate), or the notes do not belong together. A blip at each note start means that the new position arrives a moment late: attack of 20 to 50 ms (estimate), or set a fixed place by the start marker and use the offset for the random part only."
+  },
+  {
+   "name": "Pad out of a line that plays itself",
+   "change": "Record a random or slowly changing sequence in real time for some minutes. An offline render often starts such a patch anew. Load the recording, look for a good place and loop it. For each grain a random place, random timing, random reverse and random pan, all well up. Random PITCH stays at 0: the recording already holds the right notes."
   }
  ],
  "notes": [

@@ -127,6 +127,14 @@
   {
    "name": "Acid over a sub",
    "change": "Write the sine sub first. Put the acid only on the accents of its off-kick notes and filter its lows out."
+  },
+  {
+   "name": "Line from two numbers",
+   "change": "When no idea comes. Choose a number, 5 for example, and put a note on every fifth sixteenth, four empty steps between. Choose a second one, 7 for example: that is the pitch, 7 semitones up, moved to the nearest note of the scale if it is none. Do it again with other numbers, or shift the row so that it falls beside the beat. Fill all gaps with the root, or the root in two octaves by turns. Copy the bar and change only some of the top notes over the still bottom. The row of five runs against the sixteen steps of the bar, and that is the drive."
+  },
+  {
+   "name": "Riff whose top notes slide",
+   "change": "For such a line on a mono, legato patch with glide of 60 to 110 ms: make the bottom notes a little shorter than their step and the top notes a little longer, so that only the top ones overlap. They slide, the bottom ones strike afresh. Distortion, then two or three filters behind it. A free LFO on the pan whose depth is opened only now and then, as an event. Estimate: the glide."
   }
  ],
  "notes": [
@@ -154,6 +162,8 @@
   "acid riff",
   "gate pattern",
   "sixteenth line",
-  "acid programming"
+  "acid programming",
+  "metal riff",
+  "counting pattern"
  ]
 }

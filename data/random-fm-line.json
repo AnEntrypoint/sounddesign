@@ -182,7 +182,8 @@
   "A random value into loudness gives uneven accents. The same value through ten stairs, some at 0 and some at full, gives notes and rests at equal strength: each raised stair is 10 %.",
   "Keep chorus and unison low on a fast random line. One voice cuts better and every step can be read.",
   "One control for chance and hand: at the bottom a random value moves the filter, and on the way up it takes this random out and becomes the cutoff itself. The change between chance hits and a sweep by hand is typical for forest and hi-tech.",
-  "An FM tone that is only held has little use in a track. Give it a gate or a row of loose sixteenths and keep what falls into place."
+  "An FM tone that is only held has little use in a track. Give it a gate or a row of loose sixteenths and keep what falls into place.",
+  "Under a tune this line is too much. Give it a turn of its own: 8 or 16 bars melody, then this (estimate). Cut the lowest values off the random range first, they are the ones that sound wrong. One ping-pong echo is enough."
  ],
  "related": [
   "fm-lead",

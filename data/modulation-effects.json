@@ -156,7 +156,7 @@
  "variants": [
   {
    "name": "Frozen chorus or flanger",
-   "change": "Rate 0, colour set by delay time or by moving the centre by hand. In front of a distortion it reads as resonance or feedback, behind it as unison."
+   "change": "Rate 0, colour set by delay time or by moving the centre by hand. In front of a distortion it reads as resonance or feedback, behind it as unison. A source with some detail, a plain wave with a little FM, gives the drive more to work on than a bare one. Turn the output down, move the delay time by hand, and hold a new random value on the filter of the chorus at each sixteenth: what the drive receives changes each time."
   },
   {
    "name": "Chorus in front of the drive",
@@ -189,6 +189,10 @@
   {
    "name": "Stepped chorus as a resonator",
    "change": "A chorus is a very short delay. Move its delay time, 2 to 15 ms, in hard steps on the 1/16 grid with 40 to 70 % feedback: each step rings like another string or another place on a drum. Mix at full while you set it, then back to 20 to 50 %. Estimate: all numbers."
+  },
+  {
+   "name": "Chorus as a playable metal bar",
+   "change": "A burst of noise, 5 to 20 ms, into a chorus with rate 0 and high feedback, 80 to 95 %. Its short delay lines ring. The pitch comes from the delay time, the cutoff in the loop only damps. Set the delay to the middle of its range and let the notes move it, then tune by ear. More metallic than a comb, and it does not go as high. Good as a quiet layer on a comb pluck. Estimate: burst and feedback."
   }
  ],
  "notes": [
@@ -203,7 +207,8 @@
   "What a shifter does at which range, for width, tremolo, drums and metal: see frequency-shifting.",
   "A flanger with feedback until it overdrives is a sound source and no finishing effect: see the flanged drone in phaser-gated-lead.",
   "A lead that is right and lacks a nuance: move delay time and depth of its slow chorus by small steps. The colour shifts and the sound stays, where a change at the oscillator would be too much.",
-  "Many phaser and comb effects have a point on their main control: below it they sound like a chorus, above it like vowels. Find it and keep the movement on one side. A crisp digital line often is better without any of them."
+  "Many phaser and comb effects have a point on their main control: below it they sound like a chorus, above it like vowels. Find it and keep the movement on one side. A crisp digital line often is better without any of them.",
+  "Chorus gives a single recorded voice more voices. In a synth take unison at the oscillator for that, and keep the chorus for its place in front of a distortion."
  ],
  "related": [
   "phaser-filters",

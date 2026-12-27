@@ -123,7 +123,7 @@
   {
    "hear": "Drop sounds sloppy, first kick hardly gets through",
    "cause": "a whole reversed kick ends with its loudest, brightest part right in front of the real one, and the limiter is already busy",
-   "fix": "Cut its click off, keep it quieter and darker, leave a tiny gap. Often nothing at all in that place is stronger. Test with the group compressed very hard: you hear it at once"
+   "fix": "Cut its click off, keep it quieter and darker, leave a tiny gap. It is mostly the fast sweep that spends the effect and not the click, so softening the front alone does not help. A close row of kicks costs the first kick in the same way. The reversed bass note does the job without it. Often nothing at all in that place is stronger. Test with the group compressed very hard: you hear it at once"
   }
  ],
  "variants": [

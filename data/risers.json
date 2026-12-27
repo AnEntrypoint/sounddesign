@@ -191,6 +191,10 @@
   {
    "name": "Sweep out of a sequence",
    "change": "A digital line of the track with a low cut. One control for a phaser or comb type sweep, a second for the level, drawn apart. A long modulated hall behind it, printed with its whole tail. Upward or downward both work."
+  },
+  {
+   "name": "Sweep that becomes a line",
+   "change": "A long upward sweep of a resonant filter. A random value held on each sixteenth also goes to the cutoff, its depth at 0 at first and raised slowly over 4 to 8 bars (estimate) to 12 to 24 semitones. By degrees the sweep turns into a sequenced part. Moving the DEPTH of a modulation is the way to let one section grow out of another."
   }
  ],
  "notes": [

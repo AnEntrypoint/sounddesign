@@ -175,7 +175,10 @@
   "A copied patch does not match? Check the notes before the settings: pattern, register and glides change a lead as much as the patch does.",
   "To talk about a sound give the track and the exact time. \"That alien sound\" is something else for each person. Many sounds that seem different share one core, so learn the core and vary it.",
   "Count on a spectrogram which lines stand still, which wobble and when each enters. Still ones become drawn partials in one layer, wobbling ones a second layer with a volume curve of its own, hiss a third. The lowest four lines hold most of the identity. The wobbling layer is mostly too loud at first.",
-  "An imitated instrument only has to pass in the mix, with EQ and reverb. Perfection in solo is wasted time. Where exact likeness counts take a multisample, where envelope and pitch shall bend freely take the synthesis."
+  "An imitated instrument only has to pass in the mix, with EQ and reverb. Perfection in solo is wasted time. Where exact likeness counts take a multisample, where envelope and pitch shall bend freely take the synthesis.",
+  "Before the first knob: bring the tempo of the sample to that of the project, cut out one dry hit, and play a note beside it. The key in a file name is often a semitone off, and a record can lie up to 50 cents between two notes. At the end put your version on the same place in the bar as the original.",
+  "Signs on the scope: a regular wobble in the wave and a metallic tone mean FM. Heavy distortion of a plain wave can look alike, rough mids mean both. The lower the sound the easier it is to read, so kicks and basses can be copied almost exactly. The same frequency range and the same processing are most of the way. For an exact copy load the cut hit as a wavetable.",
+  "A stretched sample carries the grit of its grains and starts the same way each time. A synth with free phase does not. Fix the phase, or print one hit."
  ],
  "related": [
   "reference-listening",

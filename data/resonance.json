@@ -204,7 +204,7 @@
   "Resonance and comb feedback behave alike under velocity: harder notes may ring longer.",
   "Key tracking keeps the peak on the same harmonic, so a line has one colour. Without tracking the peak makes its own melody against the notes.",
   "A filter that rings by itself is not a clean sine: it gets brighter and less exact as it rises and has a wider range. Take it for organic sounds and an oscillator where the tuning must be right. See forest-bubble-line.",
-  "To tune it: resonance full, key tracking 100 %, then find the cutoff at which it whistles the played note. That number differs in every synth. Some models must be struck once before they ring.",
+  "To tune it: resonance full, key tracking 100 %, then find the cutoff at which it whistles the played note. That number differs in every synth. Some models must be struck once before they ring: most digital ones need a click or a little noise, an analog one runs all the time and speaks when a short envelope opens the level. On a filter that blends low, band and high the middle gives the purest tone.",
   "A filter that rings by itself is one more sine oscillator. Its pitch is the cutoff, so an envelope on the cutoff is a pitch envelope. With all oscillators off nothing beats against it.",
   "Saturation inside the resonance decides the kind of ring. Clean: a liquid sine that may spike by 10 to 20 dB (estimate). Hard or folding: the peak stays in place and grows harmonics, for aggression. Very soft: hardly any ring, and all of it in the lows.",
   "Up to about 80 % resonance digital and analog filters are hard to tell apart. Between 80 and 100 % the interesting sounds begin, and often a harsh region at 3 to 6 kHz. Raise it, then watch that band.",

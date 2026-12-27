@@ -201,7 +201,7 @@
   },
   {
    "name": "Knock kept, sub ducked",
-   "change": "Give the duck of a bass an attack that lets the low-mid knock at the start of the note through: 5 to 20 ms (estimate). Or split the bass and duck ONLY the low band: the sub leaves room for the kick, the upper bass stays."
+   "change": "Give the duck of a bass an attack that lets the low-mid knock at the start of the note through: 5 to 20 ms (estimate). Or split the bass and duck ONLY the low band: the sub leaves room for the kick, the upper bass stays. The split has to be clean. A linear phase one keeps the wave, or take a multiband compressor whose lowest band listens to the kick."
   },
   {
    "name": "Another sound turns the EQ",

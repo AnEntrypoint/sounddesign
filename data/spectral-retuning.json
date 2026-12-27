@@ -127,7 +127,8 @@
  ],
  "notes": [
   "This acts on the partials and not on the notes. A pitch corrector for a voice moves the whole sound, this one takes it apart.",
-  "Slides between two scale notes jump, since each partial snaps on its own. That broken glide is part of the colour."
+  "Slides between two scale notes jump, since each partial snaps on its own. That broken glide is part of the colour.",
+  "A resonator bank forces a sound into the key as well, but it ADDS ringing tones at its notes, while this moves the partials that are there. Try the bank first when a ring is welcome, since it is easier to set."
  ],
  "related": [
   "spectral-filtering",

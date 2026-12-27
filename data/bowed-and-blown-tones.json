@@ -180,6 +180,10 @@
   {
    "name": "Synth horn section",
    "change": "Saw with 5 to 7 voices, low-pass opened by an envelope whose attack is rather slow, 40 to 120 ms. Strength moves the attack TIME and the depth of this envelope: harder is quicker and brighter. On the same notes a bass pluck, which speaks a little before the horns, and a high pluck for sparkle, both sensitive to strength as well. Random strengths, a few ms of random time and a chance on some notes. Estimate: the numbers and the direction of the strength."
+  },
+  {
+   "name": "War horn stab",
+   "change": "Two saws 5 to 12 cents apart around C3, low-pass at 1 to 3 kHz opened in 20 to 60 ms. Pitch falls away in the second half of the note by 3 to 12 semitones, slow and then faster. Chorus, then a treble control turned up by 3 to 6 dB that saturates a little. Print a phrase as the first sound of an intro, print it once more an octave up, take one or lay both together. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -187,7 +191,9 @@
   "The envelope of the tone may start again gently on each tied note while the breath doesn't. That small dip is what a player does.",
   "A theme two or three octaves under its usual place, in a stack of small, medium and large reverbs, reads as a giant pan flute.",
   "Clean a recording BEFORE a spectral player analyses it. Held notes stretch its hiss together with the tone, and it is far more obvious than in the plain file.",
-  "A real instrument is recognised by its range, its typical figures and its odd notes outside the plain minor scale more than by its tone. Copy these first."
+  "A real instrument is recognised by its range, its typical figures and its odd notes outside the plain minor scale more than by its tone. Copy these first.",
+  "A double reed such as the duduk is mostly breath in the range of a voice, so it can take the place where a singer would be.",
+  "One single recorded note, a little unsteady in pitch, is enough to bring life into an electronic track. It need not be a performance."
  ],
  "related": [
   "string-models",
@@ -213,6 +219,7 @@
   "breath",
   "shakuhachi",
   "horn section",
-  "synth brass"
+  "synth brass",
+  "war horn"
  ]
 }

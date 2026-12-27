@@ -141,7 +141,8 @@
   "To play a gated patch like a normal instrument take away only the LFO connections, keep oscillators and effects, then raise the level that the LFO used to open.",
   "Curves drawn with a pen on a tablet are more uneven than those made with a mouse. That unevenness is a quick cure for a movement that sounds mechanical. The same pen draws single cycles.",
   "Lines built in this way with all values: goa-arp.",
-  "Let a row move on with each played note, or with the clock? With the notes the rhythm you play is its clock and rests use up no step: a plain pattern then changes all the time, good for riffs. With the clock it runs by itself under one held note, good for arpeggios. A row length that differs from the pattern length gives the longest cycle."
+  "Let a row move on with each played note, or with the clock? With the notes the rhythm you play is its clock and rests use up no step: a plain pattern then changes all the time, good for riffs. With the clock it runs by itself under one held note, good for arpeggios. A row length that differs from the pattern length gives the longest cycle.",
+  "A second LFO on the pitch, in steps of whole octaves only, throws a running loop between registers without a wrong note. The held key moves the whole loop and follows the chords."
  ],
  "related": [
   "lfo-shapes",

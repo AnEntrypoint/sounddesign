@@ -130,7 +130,7 @@
   },
   {
    "name": "Structure only",
-   "change": "Take the bar numbers of the changes and nothing else."
+   "change": "Take the bar numbers of the changes and nothing else. Lay the finished track in the project so that its main drop falls on your loop, and follow it BACKWARDS from there. You see what the ear misses: a drop beside the expected beat, a stretch of 10 beats where 8 or 16 are usual."
   },
   {
    "name": "Copy to learn",
@@ -175,7 +175,9 @@
   "Lay two FROZEN averages over each other, yours and the trusted one, once for a part with only kick and bass and once for a full part. Moving curves can not be compared from memory. More in mix-from-stems.",
   "Two hollows are normal in finished dance music: about 2 to 6 kHz, where the ear is most sensitive, and about 200 to 800 Hz, which leaves room for kick and bass. Read more narrowly the deepest points lie at 200 to 300 Hz and near 3 kHz.",
   "Never let the matching EQ apply its own curve, it comes out far too strong. The graph names the place, 1.5 to 2 kHz for example, then look for the channels that cause it. In that case it was full-range drum hits and one gritty synth.",
-  "Mix by ear first, check after it. The curve helps most where the room lies, above all in the bass. Close is good enough."
+  "Mix by ear first, check after it. The curve helps most where the room lies, above all in the bass. Close is good enough.",
+  "The tools on a finished track may be the same as yours, their settings can not, since another signal goes in. Aim at the spectrum that comes out.",
+  "Work on two tracks in turn: when you go back to the other you hear at once that one of them is far brighter, and can correct both."
  ],
  "related": [
   "recreating-a-sound",

@@ -136,6 +136,10 @@
   {
    "name": "Pad from one lead hit",
    "change": "One dry printed hit of the lead, slowed down and an octave lower, its filter left on when that is part of its character. Two or three reverbs in a row, a granular echo, all fully wet, and a volume pump in quarters. It carries the colour of the lead into the break. Play it a little early."
+  },
+  {
+   "name": "Pad chopped behind its room",
+   "change": "A pad with its reverb, and only behind both a gate: a row of steps on the 1/16 grid fires an attack and decay curve that multiplies the whole level. The tail is chopped with it. Steps at 100 % make the rhythm, others at 20 to 50 % add a hit now and then. A second random row sets the decay, 60 to 400 ms, so some steps stay open longer. Curves that open and close sound softer and more alive than a drawn volume shape. Estimate: the numbers."
   }
  ],
  "notes": [

@@ -96,6 +96,11 @@
    "hear": "Lost its power with the low cut",
    "cause": "too much of the bottom was removed",
    "fix": "Leave more lows in and duck them on each kick"
+  },
+  {
+   "hear": "The filter jumps on notes that still ring",
+   "cause": "one filter for the whole chord starts anew with each note",
+   "fix": "Put the filter lane into the voice, so that every note has its own"
   }
  ],
  "variants": [
@@ -105,7 +110,7 @@
   },
   {
    "name": "Reese below, pure tones on top",
-   "change": "A big atmosphere built by band. Low: a detuned reese, two saws 10 to 25 cents apart, low-pass at 200 to 400 Hz. Mids: related reese layers, high-passed at 250 Hz. Top: something quite different, for example sine tones that wander in pan, one turn in 4 to 12 s. A moving filter only on the top layer. The slow beating below and the pure moving tones above are the contrast. Listen to the top alone with its filter open and judge its movement. Estimate: all numbers."
+   "change": "A big atmosphere built by band. Low: a detuned reese, two saws 10 to 25 cents apart, low-pass at 200 to 400 Hz. Mids: related reese layers, high-passed at 250 Hz. Top: something quite different, for example sine tones that wander in pan, one turn in 4 to 12 s. Those sines stand on several harmonics of the note, each faded in and out by its own slow random: a glossy shimmer. A quiet granular layer adds texture. A moving filter on the top layer, or one slow one over all. The root in two octaves is enough to begin with, higher notes come as the intro grows. EQ the bottom out when another low part starts. The slow beating below and the pure moving tones above are the contrast. Listen to the top alone with its filter open and judge its movement. Estimate: all numbers."
   },
   {
    "name": "Beating sine stack",

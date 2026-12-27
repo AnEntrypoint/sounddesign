@@ -160,6 +160,10 @@
   {
    "name": "New key for an old kick",
    "change": "Click at 0 % key follow, body transposed to the root of the bass, for example from C up 6 semitones to F sharp. Done well, this alone can bring kick and bass into phase."
+  },
+  {
+   "name": "Proven kick, one point moved",
+   "change": "Do not build a kick from nothing for each track. Keep two or three pitch curves that worked, also one read from a finished record, and move only the one point where the sweep meets the note of the bass. From G sharp to A sharp that is a very small move. No compressor: a transparent peak limiter on the kick and a volume duck on the bass. The pair then sounds tight, though the bass patch is an ordinary one."
   }
  ],
  "notes": [

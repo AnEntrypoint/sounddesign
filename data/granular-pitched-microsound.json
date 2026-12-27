@@ -142,10 +142,6 @@
  ],
  "variants": [
   {
-   "name": "Loop as an oscillator",
-   "change": "In a plain sampler loop one click only, start offset on the same click, loop length tuned to the key. An envelope that lengthens the loop after a while makes a held note open out."
-  },
-  {
    "name": "Rhythm into tone",
    "change": "Speed up a one-beat loop of kick and three bass notes until the beats fuse and the tone goes on rising. Attack 0, release so short that the ends don't overlap. Chorus depth and mix rise with it. A build-up."
   },
@@ -188,6 +184,10 @@
   {
    "name": "New pitch on every sixteenth",
    "change": "The same patch, but the repeat rate comes from a stepped random at 1/16 and not from the keys. Vowels, foley or any texture as source. Each step has another pitch from a slice too short to be recognised. A high-tech glitch line. Send the random through scale stairs if it must be in key."
+  },
+  {
+   "name": "Note that breaks into clicks",
+   "change": "A short one-shot, a pluck or a cowbell, in a sampler with a loop of one period: 7.6 ms is C3, set with a tuner. A curve makes the loop longer on a held note: the tone falls, slows down and breaks below about 20 Hz into separate clicks. The other way it is a riser, played low a bass. A cross-fade at the loop edge takes the clicks out and dulls the tone. The length is the pitch, the content only the tone. A cowbell was good, a hand pan rang too much. Leave the length and move the playback pitch of the sample inside the loop: the vowel shifts while the note stands, for a talking lead."
   }
  ],
  "notes": [

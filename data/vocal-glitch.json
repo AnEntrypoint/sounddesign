@@ -180,7 +180,7 @@
   },
   {
    "name": "Speech as a synth line",
-   "change": "A repeater that grabs a tiny slice and repeats it at the frequency of the played note. Notes in the low octaves stutter, high ones turn the speech into a tone in key. Clean and level the recording, print it, and stretch it so that a syllable falls on each beat. Play the fifth of the key in several octaves through an arpeggiator, up or random. Behind it a band-pass or a flanger-type filter with a drawn curve on its cutoff, and an auto-pan at 100 % with up to 16 drawn steps. Print, then echo. The pitch comes from the repeat rate, the timbre from the syllable it catches."
+   "change": "A repeater that grabs a tiny slice and repeats it at the frequency of the played note, or lets the words through while no key is held. Several spoken lines laid over each other on one group leave no silence for it to catch. Notes in the low octaves stutter, high ones turn the speech into a tone in key. Clean and level the recording, print it, and stretch it so that a syllable falls on each beat. Play the fifth of the key in several octaves through an arpeggiator, up or random. Behind it a band-pass or a flanger-type filter with a drawn curve on its cutoff, and an auto-pan at 100 % with up to 16 drawn steps. Print, then echo. The pitch comes from the repeat rate, the timbre from the syllable it catches."
   },
   {
    "name": "Rhythmic word repeats",
@@ -227,7 +227,7 @@
   "The fast hard pan left and right is typical for the style. Check in mono that no word is lost.",
   "Treatment sets the scene as much as the words: pitched down reads as techno, in grains as psychedelic. Choose it for the style and not for the sentence alone.",
   "Extreme voice effects also suit pads, atmospheres and synth lines. A sung voice that shall be understood: vocal-chain.",
-  "Spoken words from films and speeches belong to somebody. For music that you release take your own recordings or cleared speech, and in any case speech without music under it. Creaking wood, rulers and room noises work as well, as long as the sound keeps changing."
+  "Spoken words from films and speeches belong to somebody. Film quotes are found and claimed by streaming services. For music that you release take your own recordings, or interviews and talks whose speaker agreed. For sung phrases a library sorted by pitch saves the transposing. In any case take speech without music under it. Creaking wood, rulers and room noises work as well, as long as the sound keeps changing."
  ],
  "related": [
   "vocal-chop",

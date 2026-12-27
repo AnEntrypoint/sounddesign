@@ -145,6 +145,11 @@
    "hear": "Slide sounds rushed or does not arrive",
    "cause": "The pattern changed and the glide time did not",
    "fix": "Set it again on the shortest tied note"
+  },
+  {
+   "hear": "The slide is there but dark",
+   "cause": "with legato on the filter envelope runs only at the first note and has closed before the slide comes",
+   "fix": "Raise the sustain of the filter envelope"
   }
  ],
  "variants": [

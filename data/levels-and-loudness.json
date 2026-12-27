@@ -161,6 +161,11 @@
    "hear": "A drum does not speak",
    "cause": "the lead over it is too loud",
    "fix": "Turn the lead down before you EQ the drum"
+  },
+  {
+   "hear": "Channel settings turn out wrong without the output chain",
+   "cause": "A heavy chain on the output changed what you heard, or a cut in the mids there also cut kick, bass and lead",
+   "fix": "Take everything off the output first, listen again, and mend each fault on its own channel"
   }
  ],
  "variants": [
@@ -183,6 +188,10 @@
   {
    "name": "Limiter on the output while you write",
    "change": "Four habits work: always on, never, only at the end, or on the output but bypassed and switched on now and then. We advise the last. Always on makes sense when prints leave the project as finished sounds. One-shots and loops then all get one peak, -3 dB for example, so that the kit is even. It shows early whether the kick gets lost once the track is limited, and that has to be mended in the mix and not after the final render. Compare at equal loudness, or the limiter always wins."
+  },
+  {
+   "name": "Chain on the output that hardly works",
+   "change": "For those who write with something on the output. In order, each doing next to nothing: a compressor whose detector hears only the fundamental of the bass, 40 to 80 Hz, 1 dB at most, which rounds the low end. Trim. A small EQ. A resonance tamer only around 500 Hz, where a mix gets boxy, 1 to 2 dB. Trim. Limiter, clipper as last ceiling, loudness meter, then a gain that brings the level back to that of the bare mix. The meter in front of this gain shows how loud the track could get. On and off must hardly differ. Off for the final render. Estimate: the Hz and dB."
   }
  ],
  "notes": [

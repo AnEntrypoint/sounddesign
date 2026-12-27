@@ -129,6 +129,11 @@
    "hear": "Drop arrives without fullness",
    "cause": "a synth with much low and middle filled the space of the bar before",
    "fix": "Cut its lows and mids there, so that the drop brings them"
+  },
+  {
+   "hear": "Force is gone as soon as the lead enters",
+   "cause": "the lead begins in a low register, and its lows take room from kick and bass",
+   "fix": "Start the line an octave higher, or high-pass it at 200 to 300 Hz (estimate) for the first bars"
   }
  ],
  "variants": [

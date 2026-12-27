@@ -176,6 +176,14 @@
   {
    "name": "Three sines, no effects",
    "change": "A chain of three sines, each moving the phase of the next. The third is what adds the noisy, sparkling tones round the ring: two sines give only a plain ring. If there are only two operators give the modulator a slightly richer wave than a sine. Depth on a one-shot curve that falls in 100 to 400 ms, one step per octave for the ratios to begin with. Estimate: all numbers."
+  },
+  {
+   "name": "Metal out of a very low note",
+   "change": "An oscillator with feedback or deep FM, played 3 to 5 octaves under its usual place. Down there its partials stand close and move slowly, and that is the texture: at an ordinary pitch it is gone. Then take ALL lows out, 24 dB per octave at 400 Hz to 1 kHz. Hits come out bright or dull by chance, since one turn of the modulation is longer than the note: restart the phase, or print ten and choose. Four beats of the best stretch make a transition. Use it seldom. Estimate: octaves and Hz."
+  },
+  {
+   "name": "Squelch that falls, stands and opens",
+   "change": "One bar long. A one-shot LFO on the coarse pitch, one way only, falls 12 to 36 semitones in the first half and then rests exactly on the root. With a two-way depth it misses the root. A second envelope adds a very small extra drop in the first 20 to 60 ms, less than you think. When the pitch stands a filter sweep takes over for the second half. A ping-pong echo on a send, fully wet: another curve of one bar keeps the send shut during the squelch and opens it for the tail, so the front stays dry. A widener behind the ping-pong can pull it back to the middle, so try the other order. Estimate: the ranges."
   }
  ],
  "notes": [
@@ -201,6 +209,8 @@
   "fx lead",
   "acid hit",
   "resonant hit",
-  "yell"
+  "yell",
+  "metallic screech",
+  "falling squelch"
  ]
 }

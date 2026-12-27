@@ -162,7 +162,7 @@
   },
   {
    "name": "Odd and even, wide and mono-safe",
-   "change": "Two copies of the wave without harmonic 1. One keeps odd harmonics, the other even ones, about -10 dB each, panned apart by the same amount, from 10 % for a hint to 50 % and more for full width. A sine sub stays in the middle. No frequency is on both sides, so mono gives the old bass back."
+   "change": "Two copies of the wave without harmonic 1. One keeps odd harmonics, the other even ones, about -10 dB each, panned apart by the same amount, from 10 % for a hint to 50 % and more for full width. A sine sub stays in the middle. No frequency is on both sides, so mono gives the old bass back. At slow, progressive tempos: in a fast roll the notes are too short to hear the width."
   },
   {
    "name": "Harmonic trims in one wave",

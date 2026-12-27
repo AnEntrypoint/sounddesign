@@ -189,6 +189,10 @@
   {
    "name": "Three lanes from one source",
    "change": "The same sound into three lanes side by side: one reversed, one through a tuned resonator, one through a frequency shifter, the last one low, since it gets wild first. Add them to taste."
+  },
+  {
+   "name": "Random synth, scale, stretch",
+   "change": "A synth that plays by itself with wild jumps of pitch, through a bank of resonators tuned to the scale, printed, then stretched as far as the tool goes. Nearly every try gives a usable pad in key."
   }
  ],
  "notes": [

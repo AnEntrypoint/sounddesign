@@ -119,6 +119,11 @@
    "hear": "The pulses stop dead",
    "cause": "Wobble depth reaches zero",
    "fix": "Lift the end of the curve that controls the depth"
+  },
+  {
+   "hear": "The part after a noise splash seems dull",
+   "cause": "the splash held more highs than the part itself, or splashes fill every gap",
+   "fix": "Lower the noise until what follows no longer loses its top, and keep it for a few gaps"
   }
  ],
  "variants": [
@@ -156,7 +161,15 @@
   },
   {
    "name": "Whole intro in one held note",
-   "change": "The root of the track, held once. Three layers start together: an open hit with a large hall, noise that falls from 10 kHz to 300 Hz over 4 to 8 bars, and a flute-like or synth tone on the root under a low-pass that closes from 6 kHz to 400 Hz in the same time. Level full at once, then 12 to 18 dB down over the length, so that it thins out until the beat enters. Estimate: layers and numbers."
+   "change": "The root of the track, held once. Three layers start together: an open hit with a large hall, noise that falls from 10 kHz to 300 Hz over 4 to 8 bars, and a flute-like or synth tone on the root under a low-pass that closes from 6 kHz to 400 Hz in the same time. Level full at once, then 12 to 18 dB down over the length, so that it thins out until the beat enters. Recorded instruments and a chant may be part of the stack. Keep a second version without the low hit, which also goes over a running bass. Estimate: layers and numbers."
+  },
+  {
+   "name": "Filter whistle that glides",
+   "change": "All oscillators off, low-pass with its resonance up to self-ringing: the filter is the tone. An envelope straight on the cutoff jumps. Send it through a lag of 50 to 300 ms first and use the smoothed curve: the whistle glides in and out. Travel 2 to 4 octaves above or below 1 kHz, decay 0.5 to 2 s, echo behind it. For a wilder one let an unheard triangle move the cutoff at the speed of a note. Plain sweeps suit the beginning of a track, the wild ones come later. Estimate: the numbers."
+  },
+  {
+   "name": "Sweep stretched by a wrong tempo",
+   "change": "Print a sweep, tell the program a tempo two to four times too high (estimate), and let a good stretch algorithm fill the time: longer, grainy, clearly stretched. Lay it so that it leads up to the change."
   }
  ],
  "notes": [
@@ -181,6 +194,8 @@
   "noise sweep",
   "sweep down",
   "drop off",
-  "explosion tail"
+  "explosion tail",
+  "splash",
+  "swish"
  ]
 }

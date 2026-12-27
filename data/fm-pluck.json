@@ -102,6 +102,11 @@
    "hear": "Boomy",
    "cause": "sidebands under the note with a ratio below 1",
    "fix": "Low cut at 250 Hz"
+  },
+  {
+   "hear": "Ugly fizz on top",
+   "cause": "a table with hard edges as modulator, its depth moved by strength",
+   "fix": "A little saturation, then a low-pass at 6 to 9 kHz (estimate). Less random depth alone does not cure it"
   }
  ],
  "variants": [
@@ -120,6 +125,14 @@
   {
    "name": "Chewy to round",
    "change": "Feed the modulator with a wave that morphs between a sine and a squeezed sine. Send an envelope to FM depth and let velocity change the curve of that envelope, not its amount: soft notes click, hard notes are full. Follow with a comb, distortion, a high-pass against boxiness, and a filter that takes a new fixed cutoff from a list on each note."
+  },
+  {
+   "name": "Metallic stab, two stages of FM",
+   "change": "Three oscillators, only the first is heard. The first is a plain wave, moved in frequency by the second, one or two octaves lower. The second is moved by the third at the same pitch or an octave higher. For the modulators a sine, or a table whose frames are the sines of the harmonic series: with these the result is always in tune. Index 1.5 to 4 on the first, 0.5 to 2 on the second, level decay 100 to 250 ms. Then a distortion of 6 to 12 dB, then a band from about 400 Hz to 4 kHz, so that only the mids are left, the reverb LAST. The reverb of the synth itself is off, since a drive behind it makes a mess. Root note, placed as a pick-up just before a kick. Estimate: octaves, index and all numbers."
+  },
+  {
+   "name": "Order and chaos from one patch",
+   "change": "The same FM pluck on two tracks. One plays a tune. The other gets a new random pitch at each note, 24 semitones wide, some bend inside the note, a random share of extra FM so that only some notes turn metallic, and a chance of about 50 % that a note plays at all. FM only in the first 10 to 60 ms (estimate): with wide bends the ratio leaves the harmonics, and that must not reach the held part. The two answer each other and belong together by their tone."
   }
  ],
  "related": [
@@ -139,6 +152,7 @@
   "digital pluck",
   "soft bell",
   "electric piano tine",
-  "short fm"
+  "short fm",
+  "metal stab"
  ]
 }

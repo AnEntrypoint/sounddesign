@@ -138,7 +138,8 @@
   "The slope is a tone control. Steep filters cut cleanly and make peak and sweep pointed, gentle ones sound open. Several gentle ones in a row are the way between.",
   "A dull filter in the synth is no reason to change the synth: leave it open and move EQ bands behind it. Two humps are the quick way to a psychedelic lead.",
   "No band-pass? Low-pass and high-pass at nearly the same point, both moved by one source. Move one of them a little extra and the width of the band breathes. Check that the modulation reaches both.",
-  "A saw under a swept low-pass is worn out. Other things to sweep: the levels of the partials, drawn filter shapes, notches, two peaks."
+  "A saw under a swept low-pass is worn out. Other things to sweep: the levels of the partials, drawn filter shapes, notches, two peaks.",
+  "Several filters and an EQ with all cutoffs on ONE control are a filter of your own. Save the block as one unit and it serves any synth. Blocks can stand in a row, side by side, or one in each band, and inside each other: a shimmer only in the mids, for example."
  ],
  "related": [
   "filters-and-key-tracking",

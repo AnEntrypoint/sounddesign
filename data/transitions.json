@@ -165,7 +165,7 @@
   },
   {
    "name": "Echo cut by hand",
-   "change": "Render the lead. Take its first three sixteenths and repeat this slice, so it reads as a dotted echo, but you choose what is repeated. Take another slice after every three kicks. Let a filter on the cut copy open slowly from about 70 % of its travel and slam shut at the drop, as the filter in a dub echo does. Send the live part and the cut copy to one group with one short echo of about 1/8 at low mix, a little reverb and a widener: the switch between them is not heard. For the last one to four bars. No feedback mush at the drop."
+   "change": "Render the lead. Take its first three sixteenths and repeat this slice, so it reads as a dotted echo, but you choose what is repeated. Take another slice after every three kicks. Let a filter on the cut copy open slowly from about 70 % of its travel and slam shut at the drop, as the filter in a dub echo does. Send the live part and the cut copy to one group with one short echo of about 1/8 at low mix, a little reverb and a widener: the switch between them is not heard. For the last one to four bars. No feedback mush at the drop. With notes in place of audio loop the first six sixteenths of the lead under a closing filter, and put another sound into the space at the end."
   },
   {
    "name": "Caught wash",
@@ -223,7 +223,8 @@
   "One single hit of a harsh signature lead right at the break is stronger than a line of it.",
   "Before you add a pad for the background raise reverb and feedback on a lead that is already there at the end of its part. The atmosphere then belongs to the track.",
   "Reverb on the lows is normally wrong. As a short gesture in builds and breaks it is good, if the one control that brings it also takes it away at once on the drop.",
-  "For a transition: much distortion, a high-pass that opens inwards, slow panning through the bar, printed. Repeat one slice on the beat and let the last bit ring on."
+  "For a transition: much distortion, a high-pass that opens inwards, slow panning through the bar, printed. Repeat one slice on the beat and let the last bit ring on.",
+  "The size of the sign tells the size of the change. Before a new idea it has to be larger than between two similar sections, a filter sweep on the bass for example. When the next section has a very different low end lead there with a stretch of filtered kick and bass, or the change is a hole."
  ],
  "related": [
   "risers",

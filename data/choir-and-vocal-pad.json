@@ -161,6 +161,18 @@
   {
    "name": "Two singers out of one chant",
    "change": "One chant, tuned to the track. A copy a fifth higher, C to G, each note checked against the scale, or an octave higher. Shift the FORMANT of the copy, even note by note: up is rounder and nearer to a sine, down is a larger throat, 2 to 5 semitones (estimate). Rounded glides between single notes. Echo and reverb on both together if the sample was dry. It reads as different people. See tuning-recordings."
+  },
+  {
+   "name": "Lead from one frozen vowel",
+   "change": "A chant phrase in a granular player, its root set so that the phrase sits in the key. Stop the read point on one good vowel and measure THAT place with a tuner: its note often differs from the key of the phrase. Retune by the difference. One voice, legato, glide 60 to 150 ms. Grains of 80 to 200 ms with a wander of 1 to 5 % sound human, 20 to 50 ms without wander mechanical. Then a rhythm gate, and the echo BEHIND it: the repeats carry the gate on and add a second rhythm. Estimate: the numbers."
+  },
+  {
+   "name": "Robot singer whose breath belongs to it",
+   "change": "One saw. For the breath multiply noise by the same saw: the hiss takes on the pitch of the note. A blend goes from tone to breath, 20 to 35 % breath. A vowel filter takes a new random vowel at each note start, two to four chosen vowels, so every note seems another syllable. Attack 5 to 20 ms, decay 200 to 500 ms, sustain 40 to 70 %, strength to level. Played high, C5 and up, it is a sampled elf choir. Estimate: the numbers."
+  },
+  {
+   "name": "Crowd from one robot singer",
+   "change": "Four copies of that voice for each note. Spread over the copies: vowel position by 15 to 30 % of the travel, pan by 60 to 100 %, the blend of tone and breath by about 10 %, tuning by 4 to 10 cents. The random vowel reaches each copy by another amount, the middle one hardly. Without the pan it is a tangle, with it four singers are heard. Chords, then a reverb of 3 to 6 s. Estimate: the numbers."
   }
  ],
  "notes": [
@@ -191,6 +203,9 @@
   "gated choir",
   "chopped choir",
   "ooh",
-  "ah"
+  "ah",
+  "frozen vowel lead",
+  "robot singer",
+  "monk choir"
  ]
 }

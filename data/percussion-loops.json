@@ -58,7 +58,7 @@
    "range": "0 to 100 %",
    "below": "crowded middle",
    "above": "falls apart",
-   "moves": "",
+   "moves": "a two-way stepped curve, a quarter long, gives each sixteenth its own place",
    "basis": "estimate"
   },
   {
@@ -206,7 +206,7 @@
   "Ghost notes without programming: a filtered ping-pong echo with little feedback. Turn it too loud to hear what it does, then back until you only feel it.",
   "Pan by dialogue: call left, answer right, while the groove plays. No row from left to right.",
   "Two groups of percussion, set apart by dynamics. Main hits, open hat, snare or clap, crash: light ducking, light clipping. All else, loops, fills and second snares: more ducking, harder clipping, lower level. The shaved peaks of the second group let the main hits stand out, and the kick keeps the largest dynamics of all.",
-  "A drawn volume curve in tempo on hats, loops or bass tightens their tails and lets the fronts of the others through. Alone it seems small, in the mix it decides.",
+  "A drawn volume curve in tempo, 1/16 with a quick front, on hats, loops or bass tightens their tails, above all BEHIND a distortion, which swells body and tail until all hits stick together, and lets the fronts of the others through. Alone it seems small, in the mix it decides.",
   "Give each voice of a drum machine its own channel, and see that the doubled sum is muted. The snare can then have its own drive and one stab its own echo. The kick channel alone feeds the ducking.",
   "A pattern with separate sounds beats a printed loop: swap the kick, mute the bass, change the rhythm. After each swap match the level again.",
   "When effects have eaten the body of a hit layer an untreated ordinary one on the same triggers, about half and half, and leave the effects as they are.",

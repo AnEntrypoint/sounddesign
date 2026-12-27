@@ -163,7 +163,7 @@
  ],
  "notes": [
   "Two kinds of signal: a voltage says HOW MUCH, a gate says WHEN. Swapping them is where it gets interesting.",
-  "A grid inside the music program is at hand for everyday patches. Its blocks are smaller than hardware modules, one of which often hides many. Hardware or a separate rack is for hands-on searching.",
+  "A grid inside the music program is at hand for everyday patches. Its blocks are smaller than hardware modules, one of which often hides many. Hardware or a separate rack is for hands-on searching. What you learn with plain blocks, oscillator, filter, envelope, gate and clock, holds for every synth. A scripted environment mostly teaches itself.",
   "A small set asks for odd questions, and these teach more than a second case of modules. Set a problem and look for the way.",
   "For a first hardware set the filter can wait if you work with a computer, since it can be added there. Others put it first, because the filter is what you play.",
   "Old analog oscillators drift. A tuner or scope in the rack saves time.",
