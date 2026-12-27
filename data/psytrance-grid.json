@@ -164,6 +164,10 @@
   {
    "name": "One held tone, two rhythms",
    "change": "One FM voice on ONE long note. Split its output to two amplifiers, each opened by its own evenly spread row, 5 and 7 hits over 16 for example, decay 40 to 120 ms. One goes left, one right, 50 to 80 %, and a main stab of another kind stays in the centre. A different filter in front of each amplifier makes two sounds of them. A common stereo echo behind. Estimate: all numbers."
+  },
+  {
+   "name": "Accent that steps aside",
+   "change": "Accents in pairs: in one beat on its third sixteenth, in the next on its fourth, and so on by turns. The offbeat and the step behind it take turns, and the line seems shifted against the kick though the grid is plain."
   }
  ],
  "notes": [

@@ -204,6 +204,10 @@
   {
    "name": "Hat slices in other roles",
    "change": "A whole hat loop is heard as hats. A slice of 5 to 30 ms (estimate) has lost that name: put one in the place of the kick, another in that of the snare, and you have the small percussion of quiet, minimal music."
+  },
+  {
+   "name": "One kit stretched step by step",
+   "change": "Several drums, all cut to clicks, in a sampler that can stretch, best one that blends two spectra. One control for the LENGTH of the whole kit and one for its pitch, both moved by a row of steps: short steps are a closed hat, long ones an open hat, pitch steps make variants. Length 15 to 200 ms, pitch 5 semitones both ways (estimate). The pattern comes from the two rows and not from the choice of sample. Also for snare fills."
   }
  ],
  "notes": [

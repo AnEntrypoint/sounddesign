@@ -157,6 +157,10 @@
   {
    "name": "Structure",
    "change": "Build the drop first, copy bass and drums to the left and thin them out. For the build filter the printed drums, and stretch it one or two bars longer than expected with a fragment of the bass."
+  },
+  {
+   "name": "Fills out of the own middle layer",
+   "change": "Take the mid layer of a layered bass without the sub. Fill its clip so that it plays without a gap, ducker off, the percussion running for the ear. Send it through stepped repeaters, ring modulation and glitch effects at extreme settings, one after the other, and print each pass. Cut the few good fragments, put them in the holes of the riff, move them along the grid, delete the rest. Source and prints lie in one group and the ducker sits on that GROUP: every print is then free of ducking and every fragment ducks alike."
   }
  ],
  "notes": [

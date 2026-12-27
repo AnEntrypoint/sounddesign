@@ -133,7 +133,7 @@
   "Read the meter rather than your memory: a sweep passes a fixed band only for a moment.",
   "The same tool holds one booming note of a bass or a hand drum: band at the note, slow release.",
   "A band that lowers itself inside a generative patch is described in eq-and-masking.",
-  "Resonance suppressors do this in many narrow bands at once. Use a small share, or the texture is gone."
+  "Resonance suppressors do this in many narrow bands at once and mostly cut. A spectral balancer also lifts what lies under its curve, which is seldom wanted: look which of the two you have. Use a small share, or the texture is gone."
  ],
  "related": [
   "repair-eq",

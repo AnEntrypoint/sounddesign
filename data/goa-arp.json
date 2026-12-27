@@ -200,7 +200,7 @@
   "Draw an arpeggio as a contour, low, high, middle, and let the held chord fill it. A new chord then keeps the identity of the riff.",
   "Pan, bend and colour written per note in small amounts make a line feel played. Set them so that you only notice when they are switched off.",
   "Five notes are enough if the resonance is near its top and each clock step draws a new cutoff. No filter value repeats, so the loop does not seem to loop. A square speaks more like a mouth, a saw is fuller.",
-  "The older goa style moves by notes and not by edits: layered arpeggios whose notes and layers change slowly over 16 to 64 bars (estimate), from few synths played in few passes. A still line covered by cuts and effects belongs to newer psytrance with its many single stabs.",
+  "The older goa style moves by notes and not by edits. The tone is little more than a saw, some drive and a filter, so write the tune first and process late: layered arpeggios whose notes and layers change slowly over 16 to 64 bars (estimate), from few synths played in few passes. A still line covered by cuts and effects belongs to newer psytrance with its many single stabs.",
   "Simple tone, inventive treatment: start with a plain saw or square, then two different distortions and delays that are themselves filtered or bent. Try this before a more complex oscillator."
  ],
  "related": [

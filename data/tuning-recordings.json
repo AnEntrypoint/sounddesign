@@ -127,6 +127,14 @@
   {
    "name": "Tabla loop over a straight bass",
    "change": "The low drum of a tabla bends round its pitch and rubs against a steady bass, and its ornaments run in triplets and other divisions. Flatten the pitch to the root in a sampler that follows the tempo. Or slice it, write a new order on sixteenths and loop single slices to lengthen them. It works on some loops and fails on others: change the loop before you spend an evening on it."
+  },
+  {
+   "name": "Loop retuned in a grain player",
+   "change": "A loop in C, the track in G: load it in a granular sampler that follows the tempo, state its root as C and play G. The length stays, the pitch moves, nothing is stretched by hand. Print the pieces you need, and use the same loaded loop for rhythmic textures."
+  },
+  {
+   "name": "The track moves, not the recording",
+   "change": "A solo instrument stands between the keys, a wooden flute 44 cents low for example. Read the difference on a tuner and give the same cents to every synth, the bass included. One number, and the recording stays untouched. Shift the recording only when the track is already printed."
   }
  ],
  "notes": [
@@ -135,7 +143,8 @@
   "Snapping to a scale keeps the contour of a melody and removes its wrong notes. Check the long notes by ear all the same.",
   "Hard steps between moved notes sound cut. A short rounded rise or fall between them makes the edit natural.",
   "Snap to pitch fully when the key moves, less for a single note. The wobble inside a note stays, 0 to 30 % straightened (estimate), all of it only for a robot.",
-  "If a shifted phrase still does not fit, loop the track and move the phrase from a keyboard until it sits. Quicker than calculating."
+  "If a shifted phrase still does not fit, loop the track and move the phrase from a keyboard until it sits. Quicker than calculating.",
+  "Two layers of one instrument rub although both were in tune: it was retuned or warmed up between the takes. Record layers in one sitting or write the cents of each take into its name."
  ],
  "related": [
   "vocal-chop",

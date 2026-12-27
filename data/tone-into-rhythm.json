@@ -120,6 +120,10 @@
   {
    "name": "Rhythm into tone",
    "change": "The way back: raise the same control. A groove speeds up into a lead that holds the pattern in its tone. See risers."
+  },
+  {
+   "name": "Percussive tone that slows into the groove",
+   "change": "No calculation: a short tonal hit that repeats is swept lower and slower by hand until its repeats nearly match the tempo. Print it, find the place where it falls on the grid, cut there and loop that piece. Put the hit on the offbeat, where the open hat would be: it locks the groove, and the next percussion layer can enter on it. As a drop: the tone sinks through the break and arrives as the first drum."
   }
  ],
  "notes": [

@@ -184,6 +184,14 @@
   {
    "name": "War horn stab",
    "change": "Two saws 5 to 12 cents apart around C3, low-pass at 1 to 3 kHz opened in 20 to 60 ms. Pitch falls away in the second half of the note by 3 to 12 semitones, slow and then faster. Chorus, then a treble control turned up by 3 to 6 dB that saturates a little. Print a phrase as the first sound of an intro, print it once more an octave up, take one or lay both together. Estimate: all numbers."
+  },
+  {
+   "name": "Drone flute with two pipes",
+   "change": "Two voices of the flute patch: one holds the root, one plays three or four notes of a pentatonic with slides between them. Give each its OWN breath curve. If both swell together they are heard as one chord, if they swell apart as two players. Breath moves level, brightness and noise all the time, 6 to 12 dB. At its top the tone jumps to the octave with 20 to 60 ms of unsteady pitch. Hand-carved wood: every note 3 to 15 cents and a little in tone off its place. A plastic pipe is evener and buzzes more. Bed below it: the root recorded twice and layered. Three reverb sends, small, medium and large, each with an EQ behind it, and little else. Estimate: the numbers."
+  },
+  {
+   "name": "Overblown pipes as a rhythm",
+   "change": "Noise into a tuned delay with a damped loop. Breath above a threshold makes the loop jump to its second or third mode. Three such pipes with slightly different modes, for example 2.0, 2.03 and 1.96 times the note, struck in sixteenths by turns with envelopes of 40 to 120 ms. With a real flute: blow short, hard notes on several pipes, record long, slice the best bars into the beat. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -193,7 +201,8 @@
   "Clean a recording BEFORE a spectral player analyses it. Held notes stretch its hiss together with the tone, and it is far more obvious than in the plain file.",
   "A real instrument is recognised by its range, its typical figures and its odd notes outside the plain minor scale more than by its tone. Copy these first.",
   "A double reed such as the duduk is mostly breath in the range of a voice, so it can take the place where a singer would be.",
-  "One single recorded note, a little unsteady in pitch, is enough to bring life into an electronic track. It need not be a performance."
+  "One single recorded note, a little unsteady in pitch, is enough to bring life into an electronic track. It need not be a performance.",
+  "Instrument, model or sample? A real player gives the moment and a few riffs to sample, a model goes where the real thing can not, a sample is quick. A whole song round live playing is the hardest of the three."
  ],
  "related": [
   "string-models",
@@ -220,6 +229,9 @@
   "shakuhachi",
   "horn section",
   "synth brass",
-  "war horn"
+  "war horn",
+  "overblown flute",
+  "drone flute",
+  "native flute"
  ]
 }

@@ -160,6 +160,10 @@
   {
    "name": "Plain kit through a wild echo",
    "change": "A bare kick, a bare snare and a hat, each on its own evenly spread rhythm, mixed to ONE signal. Then an echo in which nearly every setting is moved by chance, time and range above all, new values each 1/8 to 1/2, feedback 20 to 50 %. Then a reverb with one or two moving settings. All interest is in the effects, so keep the drums primitive. For broken, experimental beats, not over a steady kick. Low cut the return at 150 Hz if a bass plays. Estimate: all numbers."
+  },
+  {
+   "name": "Hits that melt into each other",
+   "change": "Pairs of zaps and effect hits in a sampler that blends their spectra. A SMOOTH random, 0.3 to 2 Hz (estimate), moves the blend, so that each hit lies somewhere between two sounds, while length and pitch go in steps. Without such a sampler crossfade two layers of equal length by the same random."
   }
  ],
  "notes": [

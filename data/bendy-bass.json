@@ -176,6 +176,10 @@
   {
    "name": "Smeared downtempo glide bass",
    "change": "A saw through an all-pass smear, printed to one cycle, see all-pass-dispersion: firm, wet, the same on every note. One voice, attack 3 to 8 ms, decay 300 ms, sustain 60 to 80 %, low-pass of 24 dB at 200 to 600 Hz, drive of 2 to 4 dB. Long notes of 1/4 to 1 bar at 80 to 110 BPM or in half-time drum and bass. Slides are drawn as bend curves with a range of 12 semitones up and down. Estimate: all numbers but the bend range."
+  },
+  {
+   "name": "Rolling bass that answers in slides",
+   "change": "A copy of the main bass, about C1. Its filter envelope gets sustain, 30 to 60 %, and its level 70 to 100 %, or the note has closed before the bend is heard. Slides are drawn for each note in the clip. It plays the holes and the ends of phrases, ducked by the kick like the main line. One slide may climb two or three octaves and go on as a lead. Estimate: the percent."
   }
  ],
  "notes": [

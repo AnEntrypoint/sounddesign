@@ -133,6 +133,10 @@
   {
    "name": "Five voices, each with its own space",
    "change": "One sine is enough. In every voice: four or more short all-pass delays in a row, no two times equal, then a low and a high cut, chorus, and only THEN the level envelope, 1 to 3 s up and 2 to 5 s down. Beside it a dry path with the same envelope. Five voices for each note, and each has another cutoff, pan, all-pass time, pitch ratio (that makes a chord), attack and release. Behind them a tail: middle and sides apart, each with its own all-pass chain, a long delay whose feedback starts at 0 and is raised slowly, a third chain, a filter for swells. The sound wanders through its own space. Good all-pass times are 5 to 50 ms. Estimate: all numbers."
+  },
+  {
+   "name": "Notes blended by the fingers",
+   "change": "Pressure for each key moves level, cutoff or tone of THIS note alone: 6 to 12 dB, 1 to 2 octaves, smoothing 20 to 50 ms. Hold three or four notes and lean on one after the other. They melt in and out of each other, which is hard to draw. Only a bend for each note is missing. Without such keys draw one pressure curve for each note. Estimate: the numbers."
   }
  ],
  "notes": [
@@ -158,6 +162,8 @@
   "chord glide",
   "per-voice",
   "mpe",
-  "uneven chord"
+  "uneven chord",
+  "aftertouch",
+  "polyphonic pressure"
  ]
 }

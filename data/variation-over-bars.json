@@ -182,6 +182,10 @@
   {
    "name": "Take away first",
    "change": "When a section repeats the one before, mute some of its parts, listen to what is left, and only then fill the hole with one effect. Such effects belong in small breaks too, not only before the main drop."
+  },
+  {
+   "name": "New part, same instruments",
+   "change": "Do not copy the block and mute things. Open empty clips for the SAME sounds and write anew: chords become one repeated rhythm, long piano notes a short figure, another mood. The palette holds the parts together. Let the last notes of a phrase reach into the next bar."
   }
  ],
  "notes": [

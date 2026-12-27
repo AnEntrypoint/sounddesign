@@ -136,6 +136,10 @@
   {
    "name": "Beats played, then fitted",
    "change": "Play free takes on pads or with sticks at an easy tempo, 85 and 140 BPM for example, warp them to the track and process them into loops. Living drums without much technique. The controller must answer to how hard you hit, and a small vibration helps to keep time."
+  },
+  {
+   "name": "Playing before the project",
+   "change": "Record free loops on one expressive instrument first: a bed, then a lead, then its percussive tones. The theme of the track comes from these takes, and the rest is built round them. It also settles the bed, since a pad that stays alive for a whole track is easier to play than to program."
   }
  ],
  "notes": [
@@ -145,7 +149,9 @@
   "People tense up as soon as recording runs. Jam along first and fetch the last played notes from the memory of the program. It works for knob moves too. Quantise afterwards.",
   "Duplicate the part, record another cutoff ride on each copy, change between them against the track. Comparing beats polishing the first one.",
   "Where touch shapes the sound, on keys that feel pressure or on a string, learn the shapes of ONE key well and transpose for the rest. The same patch played from a plain grid seems poorer, since nobody shapes the notes: draw each one its own level and cutoff curve.",
-  "Keep the recorder armed all the time. The best take is the one before you pressed the button."
+  "Keep the recorder armed all the time. The best take is the one before you pressed the button.",
+  "A loose percussion take: decide the groove first, slice the take and put each hit on it by hand. Looping the one tidy bar is quicker, but then every round is the same.",
+  "Play to find what suits a sound, write to fix it: played notes are edited anyway, so a mouse is enough and nobody needs a keyboard to begin."
  ],
  "related": [
   "live-performance",

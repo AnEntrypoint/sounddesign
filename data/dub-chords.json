@@ -126,6 +126,10 @@
   {
    "name": "Clean stab, constant echo",
    "change": "One patch, two taps. From the oscillators, IN FRONT of the filter, a short pluck-shaped send goes to bus one: compression, echo at dotted 1/8, reverb. From BEHIND the filter a second, stepped send goes to bus two with another echo or room. One control scales the second send. The filter of the direct chord may now open and close while the echo stays bright and even: two layers from one patch."
+  },
+  {
+   "name": "Old instrument, new space",
+   "change": "One short chord of a sitar, lute or zither, then the usual dub echo and nothing more. A bend on the last note closes the phrase. The hand-played front and the machine space make the whole effect."
   }
  ],
  "notes": [

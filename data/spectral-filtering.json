@@ -117,7 +117,7 @@
   {
    "hear": "The attack has gone soft",
    "cause": "long analysis block",
-   "fix": "keep the attack dry in its own layer and treat only what follows"
+   "fix": "keep the attack dry in its own layer and treat only what follows. Or lift the front again behind the filter: a level envelope with a peak of 4 to 8 dB for 10 to 30 ms (estimate). Linear phase and impulse filters need the same, they turn no phase but smear the hit"
   },
   {
    "hear": "Steps are heard when notes slide",

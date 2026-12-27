@@ -197,6 +197,10 @@
   {
    "name": "Pad out of a line that plays itself",
    "change": "Record a random or slowly changing sequence in real time for some minutes. An offline render often starts such a patch anew. Load the recording, look for a good place and loop it. For each grain a random place, random timing, random reverse and random pan, all well up. Random PITCH stays at 0: the recording already holds the right notes."
+  },
+  {
+   "name": "Four corners",
+   "change": "Four granular players, each with another sample: a dry piano, two printed synth sounds, the same piano with its reverb printed. A point on a square mixes the four, and it wanders by a slow smooth random, 0.03 to 0.1 Hz (estimate), so the colour never comes back. For chords take the version with fewer harmonics, or they get dense."
   }
  ],
  "notes": [

@@ -210,7 +210,8 @@
   "A held pad through a frequency shifter that is moved by a drawn curve or by chance is a riser too. See frequency-shifting.",
   "Judge a riser from its real start. Begin playback inside its long note and it is silent, or its sweep starts anew and never reaches the end. Or print it.",
   "Two or three stock noise risers in new combinations keep you from hearing the same one again.",
-  "A beat or a slice of the track sped up into a tone: loop-riser."
+  "A beat or a slice of the track sped up into a tone: loop-riser.",
+  "A long recorded note of the track with a rising pitch shift, or one piano or flute note reversed to end on the bar, is a riser in the right key and colour. It mostly beats a library file."
  ],
  "related": [
   "loop-riser",

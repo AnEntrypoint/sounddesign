@@ -177,6 +177,10 @@
   {
    "name": "Random figure, melodic reply",
    "change": "One bar: a figure from a filter with a new random value on each sixteenth, three eighths long. The same length again. In the last quarter a short melodic answer with large echo and reverb. If its notes are known from the main line it is heard as a riff on something old, and you can change it in every round without crowding. Estimate: the split of the bar."
+  },
+  {
+   "name": "One take dealt to two chains",
+   "change": "Copy a recorded phrase to a second track. Delete every second piece in one and the others in the other. Each track gets effects of its own, and the reverb or haze of one may ring into the next piece of the other. A short stab of B between long phrases of A is already a dialogue."
   }
  ],
  "notes": [

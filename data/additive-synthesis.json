@@ -158,6 +158,10 @@
   {
    "name": "Shimmer without copies",
    "change": "A tremolo on each partial, its phase shifted along the spectrum in a saw or triangle pattern, two to eight rounds across the band. A tilt lets the high partials take part more than the low ones. The same on pitch by a few cents, for the high partials only, the odd ones, or the octaves only. It moves like unison and stays clean, since no voice is doubled. Sample and hold at a high rate on the top partials alone is heard as white noise over a clean fundamental. Estimate: the rounds."
+  },
+  {
+   "name": "Bed that is quicker the higher it goes",
+   "change": "12 to 24 sines a little off the harmonic series, partial n at n to the power of 1.03 or as measured in a voice. Each has its own slow level movement whose speed grows with its height, 0.1 Hz times n: calm below, restless above. Pan spread by n, a trace of FM on each. With places read from a voice and the read point still, one held note is a drone that speaks a frozen vowel. No wavetable gives this, since it holds only whole multiples. Estimate: all numbers."
   }
  ],
  "notes": [

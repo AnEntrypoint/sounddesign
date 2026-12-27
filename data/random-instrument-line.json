@@ -1,0 +1,194 @@
+{
+ "slug": "random-instrument-line",
+ "title": "One line, many instruments",
+ "section": "leads",
+ "summary": "One short melody in which every note goes to another complete instrument: a mallet, a sine pluck, a struck resonator, a real drum. The notes stay simple, the change of player is the interest.",
+ "choose": "Take it for slow and broken beats, ambient and organic scenes, where one line shall carry the piece. If only the tone colour of ONE sound shall change take random-per-note, for a tight machine-like bar of different stabs grid-synth-stabs, for a bass chopped-bass. When words, chords or a second lead already ask for attention, use one of the instruments alone.",
+ "why": "The ear follows the tune and hears each new colour as another player who knows it. Because only one instrument sounds at a time nothing is masked and the line stays as light as a single pluck. The family is held together by short envelopes, equal loudness and one shared rhythm.",
+ "steps": [
+  "Write one melody of 1 to 2 bars, 5 to 9 notes, in a minor or pentatonic scale, with rests.",
+  "Build 3 to 5 complete instruments, each short: a mallet model, a second metal model, a plain sine pluck, noise into a tuned resonator bank. Add one real multisampled instrument, a hand pan for example, for a human touch.",
+  "Put them behind a selector: each note is sent to ONE of them. They are never stacked.",
+  "Lock the selector to one instrument while you design it, one after the other.",
+  "Noise instrument: oscillators off, noise with a decay of 5 to 20 ms into a bank of tuned resonators that follows the keys, a sine pluck laid under it so that the pitch is clear.",
+  "Give each instrument its own small echo or resonant delay. Very short delay times, tuned high, make it sound like a struck object.",
+  "Set a separate strength curve for each: a soft note must be soft on all of them.",
+  "Match loudness by ear, then let the selector choose at random on each note.",
+  "Record some minutes and keep the best round, or play the selector by hand and keep that order.",
+  "Send all of them lightly to one shared room."
+ ],
+ "settings": [
+  {
+   "name": "Instruments behind the selector",
+   "sweet": "4",
+   "range": "3 to 8",
+   "below": "one sound with a fault now and then",
+   "above": "no family, a sample demo",
+   "moves": "more for longer pieces",
+   "basis": "once"
+  },
+  {
+   "name": "Instruments that sound for one note",
+   "sweet": "1",
+   "range": "1, or 2 for a rare accent",
+   "below": "silent notes",
+   "above": "layers, no change of player",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Notes in the figure",
+   "sweet": "5 to 9 in 1 to 2 bars",
+   "range": "3 to 16",
+   "below": "no tune to follow",
+   "above": "the changes of colour blur",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay of the instruments",
+   "sweet": "150 to 600 ms",
+   "range": "60 ms to 2 s",
+   "below": "all of them are clicks",
+   "above": "tails overlap and it sounds stacked",
+   "moves": "longer at slow tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Noise burst into the resonators",
+   "sweet": "5 to 20 ms",
+   "range": "1 to 60 ms",
+   "below": "a dry tick without tone",
+   "above": "hiss over the note",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sine under the noise instrument",
+   "sweet": "-6 to -3 dB against it",
+   "range": "-15 to 0 dB",
+   "below": "the pitch stays vague",
+   "above": "only a sine is heard",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonant delay of a struck body",
+   "sweet": "1 to 5 ms, feedback 50 to 75 %",
+   "range": "0.3 to 12 ms, 20 to 90 %",
+   "below": "a filter-like colour",
+   "above": "a flutter, no body",
+   "moves": "tune the time to a note of the key",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference in loudness between instruments",
+   "sweet": "within 2 dB",
+   "range": "0 to 5 dB",
+   "below": "no harm at this end",
+   "above": "single notes jump out and seem to be accents",
+   "moves": "measure over a whole note, not by the peak",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shared room",
+   "sweet": "10 to 20 %, 1 to 3 s",
+   "range": "0 to 40 %",
+   "below": "players in different places",
+   "above": "colours melt together",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tempo",
+   "sweet": "70 to 110 BPM",
+   "range": "50 to 130 BPM",
+   "below": "single events",
+   "above": "the ear can't follow the change",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can hum the tune at once and only then notice that the player changes.",
+  "No instrument is louder or longer than the others.",
+  "Each note keeps its strength, whichever instrument gets it.",
+  "Locked to any single instrument the line still works."
+ ],
+ "faults": [
+  {
+   "hear": "A row of samples, no line",
+   "cause": "length and loudness differ too much",
+   "fix": "One decay range for all, match by ear, one shared room"
+  },
+  {
+   "hear": "Two notes at once",
+   "cause": "the instruments are stacked, or tails overlap",
+   "fix": "Selector with one open way, shorter release"
+  },
+  {
+   "hear": "The tune is lost on some notes",
+   "cause": "noise or inharmonic metal without a clear pitch",
+   "fix": "A sine on the note under that instrument, or tune its body"
+  },
+  {
+   "hear": "Accents fall in the wrong places",
+   "cause": "every patch answers to strength in another way",
+   "fix": "A strength curve for each instrument"
+  },
+  {
+   "hear": "It never becomes a phrase",
+   "cause": "the choice is new for ever",
+   "fix": "Print, choose one round, repeat it, change one note in the fourth bar"
+  },
+  {
+   "hear": "The echo changes its colour in mid-tail",
+   "cause": "one echo behind the selector",
+   "fix": "An echo for each instrument, only the room is shared"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bent metal",
+   "change": "A sine pluck of 80 to 200 ms into two resonant delays of 0.5 to 2 ms, feedback 60 to 80 %. Let one of the times fall by 10 to 30 % within the note: it sounds like sheet metal that is being bent. Estimate: all numbers."
+  },
+  {
+   "name": "Fixed order",
+   "change": "Draw the selector as a row of steps with another length than the tune, 5 against 8 for example. The tune then comes back in other colours and repeats exactly after 40 steps."
+  },
+  {
+   "name": "Bass takes the same notes",
+   "change": "In the break a short bass doubles the line, sent past the selector. One idea in two registers, and the low end stays with one player."
+  },
+  {
+   "name": "Accent by instrument",
+   "change": "Tie the selector to strength in place of chance: soft notes to the sine, middle ones to the mallet, hard ones to the metal. The hand then chooses the player."
+  }
+ ],
+ "notes": [
+  "All instruments read one clip. Change a note once and every player follows, which is the practical gain over several tracks.",
+  "It puts all sound design into a single part. Around it a bed, a beat and a bass are enough.",
+  "How to build a selector with zones and short fades: modulation-routing. Bodies: modal-resonators and bells-and-mallets."
+ ],
+ "related": [
+  "random-per-note",
+  "grid-synth-stabs",
+  "modal-resonators",
+  "bells-and-mallets",
+  "modulation-routing",
+  "chopped-bass",
+  "fm-pluck",
+  "resonators-as-effects",
+  "multisampling",
+  "velocity-and-ghost-notes"
+ ],
+ "terms": [
+  "random layer",
+  "instrument selector",
+  "layer switching",
+  "round robin instruments",
+  "one melody many sounds",
+  "instrument rack",
+  "klangfarben"
+ ]
+}

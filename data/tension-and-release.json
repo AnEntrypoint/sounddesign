@@ -173,6 +173,10 @@
   {
    "name": "Pad that slides into the wrong note",
    "change": "A simple held pad on the root, tied, a long glide up to the minor sixth near the end of the phrase, 0.5 to 2 s (estimate), its filter opened slowly by hand and its filter envelope off. Print, cut just before the new bar and leave a short silence."
+  },
+  {
+   "name": "Chord that bends into place",
+   "change": "A minor chord whose notes begin off pitch, each on its own path from 2 to 12 semitones away, some above and some below. All arrive on their chord notes exactly at the first kick. Hold the clash for 1 to 2 bars and put most of the bend into the last beat, or the point is spent early. Each note needs a bend of its own, and clip and synth the same bend range, or they land beside the key. Estimate: distances and bars."
   }
  ],
  "notes": [
@@ -188,7 +192,9 @@
   "To say this is the top let a line or a harmony rise. Sweeps and risers only support it. See the string figure in trailer-score.",
   "Add the notes of a chord one bar after the other, root, third, fifth: a rise without a new instrument. A run of scale steps in the last bar does the work of a riser with notes, see orchestral-writing.",
   "After a wild glitch part the ear has lost the key. Lead it into a pad that holds root and scale: the harmony itself is then the release.",
-  "Show it, take it away, give it back: the full arpeggio for a few bars, a drop into something simpler, then a build to the full version. The listener misses it, and its return is the reward. This is for the middle of a track. In an intro only hint, or the entry has no news, see intros-and-breaks."
+  "Show it, take it away, give it back: the full arpeggio for a few bars, a drop into something simpler, then a build to the full version. The listener misses it, and its return is the reward. This is for the middle of a track. In an intro only hint, or the entry has no news, see intros-and-breaks.",
+  "A mood that has stood long enough may be broken on purpose: a hard break beat after a soft opening works by contrast alone. Mute the top melody there and keep it for a later part.",
+  "Squeaks, flutters and failed notes from a recording are wrong alone and right for a moment in a dense place. Keep them in a folder."
  ],
  "related": [
   "drops",

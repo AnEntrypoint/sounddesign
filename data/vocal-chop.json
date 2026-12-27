@@ -208,6 +208,14 @@
   {
    "name": "Digital voice on the grid",
    "change": "A spoken line stretched to 1.5 to 3 times its length with a good algorithm, then a bit crusher, then a vocoder or speech codec effect whose carrier pitch is the root of the track. Print, cut the good pieces out and lay them BY HAND, each consonant on a sixteenth. On the row of pieces a clipper, a little more crushing, a filter, ping-pong echo. A jump of the carrier pitch, an octave up or down, marks the end of the phrase. Estimate: stretch and jump."
+  },
+  {
+   "name": "Chant that turns into pixels",
+   "change": "One long held chant in a sampler, root set to the key, attack 10 to 30 ms, looped if it is short. Behind it in this order: pitch shift, resonant low-pass, bit reducer, gate. One control runs over 4 to 8 bars: pitch from 0 to -7 or -12 semitones, cutoff from 6 kHz to 600 Hz at 50 to 70 % resonance, the reducer only from 12 to 8 bits. The large movement belongs to pitch and filter. A few Hz of frequency shift on the same control make it stranger. The gate has a drawn row with an attack and release for each step, 5 to 20 and 20 to 80 ms. For triplets take a triplet grid of 12 steps and put the bass on triplets too. Rhythm first, movement after it. First a plain voice is heard, then a chopped one, at last a machine. Estimate: all numbers but the 12 steps."
+  },
+  {
+   "name": "Voice scratched like a record",
+   "change": "Print a long take of a synthetic voice without gates and load it in a sampler as a one-shot. An envelope that runs once pulls the SPEED by -100 % in 100 to 400 ms, so the sound brakes to a stop. Bend its curve for another hand. A row of 16 steps locked to the song decides which notes brake: a few, set by hand. A new random start point for each note, held. Chop by shortening the notes, a gate behind it is harder to control. Speed moves everything at once like vinyl, while a pitch bend on the live synth reaches its oscillators and effects at different moments and smears. Estimate: the ms."
   }
  ],
  "notes": [
@@ -242,6 +250,10 @@
   "chant",
   "triplet gate",
   "shaman",
-  "digital vocal drop"
+  "digital vocal drop",
+  "scratch",
+  "turntable",
+  "pixelated voice",
+  "gated chant"
  ]
 }

@@ -177,6 +177,10 @@
   {
    "name": "Spell from a knocked object",
    "change": "One knock on a household object, recorded close. Loop a tiny part of it, 5 to 60 ms, and move start and end of the loop while it plays. An LFO on pitch, 3 to 8 Hz and a few semitones. Old sampler models, stretch and glitch modes add dirt. A granular echo, then a long reverb. A very short loop over a recording sounds like grains without a granular engine. Estimate: all numbers."
+  },
+  {
+   "name": "Scenery that never loops",
+   "change": "Fire, an engine, water or a cave made by a patch and not by a file runs for ever without a seam and follows the game by two or three values. Engine: a saw at 30 to 90 Hz, its pitch and a low-pass at 300 Hz to 2 kHz both on the speed, uneven tremble of 2 to 5 %. Fire: noise through a low-pass at 400 Hz with a slow random level, and over it random clicks, 3 to 15 a second, each through a band-pass at another place from 1 to 5 kHz. Under water: any sound through a low-pass at 300 to 600 Hz that wanders at 0.1 to 0.3 Hz, single rising sine drops above it. Birds and wind: animal-and-nature-sounds. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -194,7 +198,8 @@
   "finishing",
   "fm-ratios-and-operators",
   "adaptive-game-music",
-  "chip-arp"
+  "chip-arp",
+  "animal-and-nature-sounds"
  ],
  "terms": [
   "sound effect",
@@ -208,6 +213,10 @@
   "jump sound",
   "retro",
   "8-bit",
-  "notification"
+  "notification",
+  "procedural",
+  "engine",
+  "fire",
+  "underwater"
  ]
 }

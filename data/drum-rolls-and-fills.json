@@ -225,7 +225,8 @@
   "Repeat the TRIGGER and not a slice of audio when a synth plays the part. It keeps running, so cutoff and decay can still be turned during the roll and the fill gets a shape.",
   "A roll or fill with the body of a drummer: drum-programming.",
   "A fill made for the breakdown can also lead into an ordinary change of section. Reuse it there. The same holds for the percussion loop of the bare sections: used again as a join it is heard as a plan.",
-  "Straight in front of a drop: kick at 1/32, printed, faded in, a couple of dB under the real kick, so that the first kick of the drop keeps its priority."
+  "Straight in front of a drop: kick at 1/32, printed, faded in, a couple of dB under the real kick, so that the first kick of the drop keeps its priority.",
+  "A fill played by the modulators of a synth patch from one held key is another fill on each key and setting. A well-known library fill is recognised at once."
  ],
  "related": [
   "breakbeats",

@@ -387,7 +387,10 @@
     "spectral tuning",
     "partials to scale",
     "noise to harmony",
-    "tuned noise"
+    "tuned noise",
+    "color bass",
+    "pentatonic filter",
+    "tuned filter bank"
    ]
   },
   {
@@ -405,7 +408,9 @@
     "diffuser",
     "chirp",
     "transient shape",
-    "crossover phase"
+    "crossover phase",
+    "digital spring",
+    "laser from all-pass"
    ]
   },
   {
@@ -2053,6 +2058,23 @@
    ]
   },
   {
+   "slug": "random-instrument-line",
+   "title": "One line, many instruments",
+   "section": "leads",
+   "page": "leads/random-instrument-line.html",
+   "data": "data/random-instrument-line.json",
+   "summary": "One short melody in which every note goes to another complete instrument: a mallet, a sine pluck, a struck resonator, a real drum. The notes stay simple, the change of player is the interest.",
+   "terms": [
+    "random layer",
+    "instrument selector",
+    "layer switching",
+    "round robin instruments",
+    "one melody many sounds",
+    "instrument rack",
+    "klangfarben"
+   ]
+  },
+  {
    "slug": "rave-stab",
    "title": "Rave stab",
    "section": "leads",
@@ -2316,7 +2338,9 @@
     "chord glide",
     "per-voice",
     "mpe",
-    "uneven chord"
+    "uneven chord",
+    "aftertouch",
+    "polyphonic pressure"
    ]
   },
   {
@@ -2428,7 +2452,10 @@
     "shakuhachi",
     "horn section",
     "synth brass",
-    "war horn"
+    "war horn",
+    "overblown flute",
+    "drone flute",
+    "native flute"
    ]
   },
   {
@@ -2713,7 +2740,11 @@
     "chant",
     "triplet gate",
     "shaman",
-    "digital vocal drop"
+    "digital vocal drop",
+    "scratch",
+    "turntable",
+    "pixelated voice",
+    "gated chant"
    ]
   },
   {
@@ -2930,7 +2961,11 @@
     "jump sound",
     "retro",
     "8-bit",
-    "notification"
+    "notification",
+    "procedural",
+    "engine",
+    "fire",
+    "underwater"
    ]
   },
   {

@@ -140,7 +140,8 @@
   "Raising a loud part always costs something somewhere: dynamics, phase or a band. Choose the price you hear least.",
   "Every steep low cut on a bass turns phase as well.",
   "Where a linear phase EQ pays in a mix: wide, gentle moves on kick and bass alone, since the pair stays lined up. All other channels do well with a normal one. Steep cuts ring in front of the hit, so take minimum phase for them and line the pair up again.",
-  "Any one-band effect becomes a multiband one if the split holds a copy in each band with other settings, mildest in the lows."
+  "Any one-band effect becomes a multiband one if the split holds a copy in each band with other settings, mildest in the lows.",
+  "An EQ is no cure for phase: each band of it turns the phase again. Go back to the source and set the phase there."
  ],
  "related": [
   "all-pass-dispersion",

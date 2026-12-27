@@ -10,7 +10,7 @@
   "Go back until it only sings when something moves. That is the working point for lines.",
   "Sweep the cutoff over the whole range you need. If one place shouts, lower the resonance there with the same control.",
   "Set the level of the oscillator into the filter. A low level lets the peak rule, a high level hides it. Don't settle for equal mixes by habit.",
-  "Only then add distortion after it. The drive makes the peak larger and adds its own harmonics.",
+  "Only then add distortion or a bit reducer after it. Alone the narrow peak whistles and is too loud. The drive presses it down toward the rest and grows harmonics at that very place, so the whistle becomes a snarl that moves with the cutoff. Behind the peak, not in front of it.",
   "Let an envelope open the resonance as well as the cutoff if the front should be round and the middle wet, or the other way round.",
   "Trim the output. A peak costs headroom long before it sounds loud."
  ],

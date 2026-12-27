@@ -183,6 +183,10 @@
   {
    "name": "Rooms that sweep along",
    "change": "Long tied notes. One control moves the cutoff of the synth AND the filters inside echo and reverb, so the repeats sweep with the lead and seem part of it. The level envelope, turned over, goes to the reverb mix: dry while the note is held, wet when it is let go. Two echoes in a row: the first is modulated and shapes the tone, the second is plain and only repeats. For a small empty place that leads into a fuller part."
+  },
+  {
+   "name": "Octave flicks",
+   "change": "On held notes draw the pitch as hard jumps of an octave up and back, 1/16 to 1/32 long (estimate), like a hand on the octave switch of an old mono synth. The line gets busy without a new note. Let the last phrase end on a rising one."
   }
  ],
  "notes": [

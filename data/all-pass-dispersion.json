@@ -183,6 +183,14 @@
   {
    "name": "Dispersed saw without its fundamental",
    "change": "A table of two frames, a saw in both. Dispersion with a low amount in frame one and more in frame two, then a second moderate dose over both. LAST a very steep linear phase cut just above partial 1 on all frames, since every step before brings lows back. Position is then how much the wave is smeared, and a clean sine takes the bottom. See bass-sub-and-harmonics."
+  },
+  {
+   "name": "Zap out of a stack",
+   "change": "A sine pluck of 40 to 100 ms whose pitch falls 24 to 48 semitones in 5 to 20 ms. Behind it several chains in a row, each turned up fully, together 50 to 200 stages, centre 150 to 600 Hz. One chain is hardly heard. The stack holds the lows back and turns the click into a long, clean fall. More stages make it longer. Limiter behind. Estimate: all numbers."
+  },
+  {
+   "name": "Restless tone through the stack",
+   "change": "A held tone with a fast random on pitch, 0.3 to 2 semitones at 8 to 20 Hz, and on its filter. Then the same stack. Each jump arrives highs first and lows after: wobble, a trace of noise and a robotic low end, like a digital spring. Keep the pitch random small, the first try is mostly too much. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -194,7 +202,7 @@
   "A live tool that rings in front of the sound needs delay, about 743 ms for one unit. Two in a row can pass what the host can correct. Print and place it by ear.",
   "Tools for this start at extreme settings so that you notice them. For a bass go far down. Far more turns, and all of them squeezed toward one point, chirp and ring: keep that for acid leads and effects, where the squeeze is a good thing to modulate.",
   "What you see on a scope: a wobble that starts fast and slows down within each cycle, like a kick at a standing pitch. Partials and level are those of the saw.",
-  "It is said that such a wave has no phase trouble with the kick, since it shows no straight sine. The fundamental is still there, so check the sum.",
+  "It is said that such a wave has no phase trouble with the kick, since it shows no straight sine. Only part of that is true. The peak is lower, and with scattered phases only a few harmonics meet the kick in the same instant and not all of them. The fundamental is still there, so check the sum.",
   "Clean band splitting with nothing in the bands is never neutral: flat level costs one turn of phase per crossover. Compression, saturation and clipping behind it react differently. Wanted on a bass, unwanted elsewhere.",
   "Long chains show best on sounds with much attack, such as percussion. Forty stages are safe, far more can jump in level.",
   "Turning phase for tone and lining up phase for the mix are two jobs. A smear aligns nothing, and a scope that shows a bent wave is no reason to avoid it. Do the tone first, then align kick and bass, see time-alignment."
@@ -207,7 +215,8 @@
   "filter-squelch",
   "bass-processing",
   "glass-textures",
-  "band-splits-and-phase"
+  "band-splits-and-phase",
+  "zaps"
  ],
  "terms": [
   "disperser",
@@ -217,6 +226,8 @@
   "diffuser",
   "chirp",
   "transient shape",
-  "crossover phase"
+  "crossover phase",
+  "digital spring",
+  "laser from all-pass"
  ]
 }

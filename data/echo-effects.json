@@ -190,7 +190,7 @@
   }
  ],
  "notes": [
-  "When the delay time moves, a repitch mode bends the pitch like tape, for movement you shall hear. A crossfade mode is soft and close to a reverb, for changes nobody shall notice.",
+  "When the delay time moves, a repitch mode bends the pitch like tape, for movement you shall hear. A crossfade mode is soft and close to a reverb, for changes nobody shall notice, and it does not buzz when the time is modulated. Take it as the usual setting and repitch when the bend is the effect.",
   "An effect behind an echo changes all repeats alike. Inside the loop each repeat is changed once more than the one before. See feedback-sound-design.",
   "The delay time is one control with three uses: hundreds of ms are a rhythm, 15 to 50 ms a flutter, a few ms a tone. A tuned resonator is a delay whose time is given as a note. Moving the time always bends the pitch.",
   "Tape or clean? Small moves of the time of a tape-type echo bend the pitch and make a plain patch deep: a colour for single psychedelic sounds. A clean ping-pong for long echoes and for parts that must stay clear.",

@@ -115,6 +115,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Step command line](leads/step-command-arp.html): One bare saw or pulse whose steps each carry their own orders: slide, cut, repeat, glide, level. The movement is in the grid and not in the patch.
 - [Dreamy echo melody](leads/echo-melody-lead.html): A few square-wave notes and a loud quarter-note echo that carries as much of the tune as the notes. A limiter behind the echo brings both to one level.
 - [Grid synth stabs](leads/grid-synth-stabs.html): A bar of short, different sounds that share one rhythm and one root note: plucks, chords, zaps and blips handing the line to each other. The typical middle layer of modern psytrance.
+- [One line, many instruments](leads/random-instrument-line.html): One short melody in which every note goes to another complete instrument: a mallet, a sine pluck, a struck resonator, a real drum. The notes stay simple, the change of player is the interest.
 - [Rave stab](leads/rave-stab.html): A short minor chord with a hard front and a thin shining tail, on the offbeat. Its room is built into the sound, so the front stays dry.
 - [Dark chord stab](leads/dark-chord-stab.html): One heavy, short chord hit with a long shadow. It opens a phrase or closes it, and the space after it is half of the sound.
 - [Hoover](leads/hoover.html): A detuned saw stack played low, whose pitch climbs two octaves and falls back on every note. The classic howling rave sound.

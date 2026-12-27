@@ -167,6 +167,10 @@
   {
    "name": "Bird: random chirps",
    "change": "A sine in a high octave, 1.5 to 5 kHz, soft attack of 5 to 20 ms and a little release, curved. An LFO on pitch, one way only, very small depth. Two random values with a clock at 1/8, one for the SPEED of that LFO and one for its DEPTH. They step together but are not related, so each chirp is new. A quarter clock was too slow. Large reverb, a detune effect and chorus make several birds of it. Estimate: the register."
+  },
+  {
+   "name": "Running water out of a filter",
+   "change": "A pad, a chord or noise through 8 to 20 peaks and notches at uneven distances from 300 Hz to 6 kHz. Move ALL of them together by one or two octaves with a smooth random of 0.2 to 1 Hz. Many edges that slide at once are heard as water. One moving peak is only a wah. Estimate: all numbers."
   }
  ],
  "notes": [

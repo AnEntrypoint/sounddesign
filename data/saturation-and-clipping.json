@@ -133,6 +133,11 @@
    "hear": "Phase of the low end moved",
    "cause": "DC filter or crossover in the stage",
    "fix": "Switch the filter off, or use separate layers"
+  },
+  {
+   "hear": "A lead turns dirty though the drive is small",
+   "cause": "the drive stands behind the reverb and lifts its tail too",
+   "fix": "Drive in front of the reverb, or much less of it"
   }
  ],
  "variants": [

@@ -98,6 +98,11 @@
    "hear": "boring",
    "cause": "only one thing moves",
    "fix": "second movement with another period, plus rare events"
+  },
+  {
+   "hear": "Well tuned parts sound sour over it",
+   "cause": "its partials stand between the notes",
+   "fix": "Mute the drone FIRST when a part seems out of tune though its notes are right. Then snap it, filter it down or keep it for places without tuned parts. Also look for a wheel left between two notes"
   }
  ],
  "variants": [
@@ -172,6 +177,10 @@
   {
    "name": "Module drone in every project",
    "change": "A dust or particle type of digital noise oscillator, recorded as a drone in a known key and cut into a wavetable. It loses some detail and gains voices, recall and any key. Best pitched down."
+  },
+  {
+   "name": "Model far below its range",
+   "change": "A string, tube or bar model played two to four octaves (estimate) under the real instrument. A sample gets dull and slow there, a model goes on calculating every detail: a deep, rough hum."
   }
  ],
  "notes": [

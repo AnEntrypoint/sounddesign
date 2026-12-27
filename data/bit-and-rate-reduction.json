@@ -173,12 +173,12 @@
  "notes": [
   "Don't mix an 8-bit sound with smooth high-definition ones unless the contrast is the idea.",
   "Sample rate reduction may be printed into the sound. Room effects should be added later in the place where it is used.",
-  "Downsample first for a sound that sings, lower bits first for a sound that spits.",
+  "Downsample first for a sound that sings, lower bits first for a sound that spits. A falling rate brings tones out of tune that climb like a riser. Fewer bits press the level range together and leave the tune alone.",
   "As an entrance: automate the rate reducer from strong to clean, like a filter that opens. As a constant effect on a loop keep it light and lift the highs behind it with an EQ.",
   "A buffer has two numbers. Length in seconds is slots divided by clock rate. Repeats a second are clock rate divided by slots, and above about 20 of them you hear a pitch. The same patch goes from crusher through beat repeat to tone.",
   "A tool that is wrong for audio is often right as a colour. Ask what its failure sounds like and blend it with the dry sound.",
   "Audio through a sample and hold is a crusher. A clock near 50 Hz chops it into slices, a clock in the range of tones is rate reduction, and tuning the clock changes the colour.",
-  "Still or moving? Automated reduction jumps in audible steps. For a smooth sweep leave it still and move the source in front of it or a filter behind it. Move the reducer itself when the steps are welcome: as an entrance, in a rhythm, on a build.",
+  "Still or moving? The good range of a reducer is narrow, and a little past it on either side the sound only seems broken. Automated reduction also jumps in audible steps. For a smooth sweep leave it still and move the source in front of it or a filter behind it. Move the reducer itself when the steps are welcome: as an entrance, in a rhythm, on a build.",
   "The lossy colour of a bad call turns from lo-fi into wild texture if you raise the loss far, add glitch repeats, split it into bands and put a reverb behind."
  ],
  "related": [

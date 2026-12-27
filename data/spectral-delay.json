@@ -147,6 +147,10 @@
   {
    "name": "Tape wobble from the same patch",
    "change": "The common amount at 3 to 10 %, mix 100 %, no feedback: only a slight unsteadiness."
+  },
+  {
+   "name": "Laser drawn on a drum",
+   "change": "No feedback, mix 100 %. The curve gives each band a delay of 0 to 300 ms. Highs first and lows last: every hit falls like a laser. Turn the curve round and it rises. An all-pass chain has one fixed shape for this, here you draw it. Store three or four curves and let a slow LFO move between them. Reverse or freeze act on the single bands. Build it from 16 to 32 band-passes, each with a delay of its own. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -161,7 +165,8 @@
   "frozen-partial-textures",
   "all-pass-dispersion",
   "resonators-as-effects",
-  "echo-effects"
+  "echo-effects",
+  "zaps"
  ],
  "terms": [
   "spectral echo",

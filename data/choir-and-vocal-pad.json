@@ -180,7 +180,8 @@
   "One singer becomes a crowd by four small things: detuned moving copies, light chorus, two copies that pan against each other, and a second vowel at the same pitch. A formant filter gives a third character. Watch its resonance in the upper mids.",
   "Check the root of each sample first, or the layers stand in odd intervals.",
   "A flat choir becomes goa when a rhythmic volume gate cuts it. Without the gate it is a filler for intros and empty places. Keep the tone natural, a light high-pass is enough.",
-  "A synth tone that is only like a voice can have more character than a perfect choir library. Do not chase accuracy."
+  "A synth tone that is only like a voice can have more character than a perfect choir library. Do not chase accuracy.",
+  "A held synthetic voice sounds human with a bend range of only 1 semitone and a slow, uneven drift of the wheel, since a small range makes the wheel fine. A second wheel on the size of the reverb."
  ],
  "related": [
   "formants-and-vowels",
