@@ -7,12 +7,12 @@
  "why": "A bar or a bell vibrates at frequencies that are not whole multiples. The low tone gives the note, the odd high ones give the material. Since the high ones die first and grow with strength, a soft strike is almost a sine and a hard one is bright.",
  "steps": [
   "Start with a clean sine as the fundamental, amp attack 0, decay to a low level, release 1 to 3 s.",
-  "Add an FM pair: sine carrier with a sine modulator at an odd ratio, for example 1 to 3.5 or 1 to 7.1. Look at a spectrum: one low tone, a wide gap, then a loose group of partials, none under the fundamental.",
-  "Give the FM amount its own envelope: sustain 0, decay 30 to 150 ms for wood, 200 to 800 ms for metal, with a strongly curved fall. Index at the hit 1.5 to 4. If you hear the fall as a sweep, halve its depth.",
+  "Add an FM pair: sine carrier (the one that is heard) with a sine modulator (it only moves the carrier) at an odd ratio, for example 1 to 3.5 or 1 to 7.1. Look at a spectrum: one low tone, a wide gap, then a loose group of partials, none under the fundamental.",
+  "Give the FM amount its own envelope: sustain 0, decay 30 to 150 ms for wood, 200 to 800 ms for metal, with a strongly curved fall. Index (the FM depth: frequency swing over modulator frequency) at the hit 1.5 to 4. If you hear the fall as a sweep, halve its depth.",
   "Scale that envelope by velocity with a curved response, so soft notes stay nearly pure.",
   "Set the level of each upper partial group to its own short decay.",
   "For wood lower the upper group, add 2 to 5 ms attack and a low-pass of 2 to 4 kHz.",
-  "Finish with light chorus and reverb."
+  "Finish with light chorus at 10 to 20 % and a reverb of 2 to 5 s at 15 to 35 % (estimates)."
  ],
  "settings": [
   {
@@ -118,7 +118,7 @@
  "variants": [
   {
    "name": "Bell from noise and resonators",
-   "change": "A noise burst of 2 to 10 ms into 4 to 6 parallel band-passes tuned to 1, 2, 3 and 4 times the note, Q 50 to 300, all tracking the key. Add a second bank around 7 times the note and higher, each filter detuned by another small amount. Upper bank down: woody mallet. Up: stringy. If that bank doesn't follow the key it gives a fixed woody texture."
+   "change": "A noise burst of 2 to 10 ms into 4 to 6 parallel band-passes tuned to 1, 2, 3 and 4 times the note, Q (centre frequency over width) 50 to 300, all tracking the key. Add a second bank around 7 times the note and higher, each filter detuned by another small amount. Upper bank down: woody mallet. Up: stringy. If that bank doesn't follow the key it gives a fixed woody texture."
   },
   {
    "name": "Noisy shape in the attack",
@@ -134,7 +134,7 @@
   },
   {
    "name": "Beam struck by grains",
-   "change": "An inharmonic bar model receives its strikes from an envelope follower on a granular texture. More pressure lets more grains strike. A plain high sine pluck makes the attack clean; shimmer and a pitch-shift delay make it magic."
+   "change": "An inharmonic bar model receives its strikes from an envelope follower (it turns loudness into a control curve) on a granular texture. More pressure lets more grains strike. A plain high sine pluck makes the attack clean; shimmer and a pitch-shift delay make it magic."
   },
   {
    "name": "Hand pan as a pluck",

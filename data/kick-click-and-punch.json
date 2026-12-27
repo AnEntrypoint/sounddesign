@@ -101,7 +101,7 @@
  "right": [
   "The kick is still found when you turn the mix down until the bass is gone.",
   "Muting the click makes the kick go backwards, not change its pitch.",
-  "The front is rounded on the scope and its peak is no more than 1 to 2 dB over the body."
+  "The front is rounded on the scope and its peak is 0 to 2 dB over the body, 4 dB at most."
  ],
  "faults": [
   {
@@ -132,7 +132,7 @@
   {
    "hear": "Lopsided wave",
    "cause": "A recorded click pushes to one side",
-   "fix": "Shift it with bias in a distortion stage until both sides are even, then limit"
+   "fix": "Shift it with bias (a constant offset of the wave) in a distortion stage until both sides are even, then limit"
   }
  ],
  "variants": [

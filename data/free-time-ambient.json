@@ -110,7 +110,7 @@
   },
   {
    "name": "Cloud with a drifting clock",
-   "change": "One sine. Long attack, long decay, sustain about half, long release, 1 to 5 s each (estimate), so the notes overlap. One held key runs a row of random pitches from a scale on a FREE clock. The rate of this clock is moved by a second sample and hold, smoothed in its rise and fall: the pattern speeds up and slows down. High-pass at 150 to 300 Hz behind it, since long sines pile up in the lows and mask everything. Shimmer last. Free time needs slow envelopes. Short plucks in free time sound like mistakes."
+   "change": "One sine. Long attack, long decay, sustain about half, long release, 1 to 5 s each (estimate), so the notes overlap. One held key runs a row of random pitches from a scale on a FREE clock. The rate of this clock is moved by a second sample and hold (a random value kept until the next pulse), smoothed in its rise and fall: the pattern speeds up and slows down. High-pass at 150 to 300 Hz behind it, since long sines pile up in the lows and mask everything. Shimmer last. Free time needs slow envelopes. Short plucks in free time sound like mistakes."
   },
   {
    "name": "Random level picks the notes",

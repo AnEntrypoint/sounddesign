@@ -6,14 +6,14 @@
  "choose": "Choose it for digital, cheeky comments and for a second colour beside an analog squelch. For an actual vowel take formants-and-vowels. On chords or on long reverb tails it only makes noise. If the track is warm and organic, mix it in low or leave it out.",
  "why": "Everything above half of the new sample rate folds back down. As the source rises, its folded copies fall, and the crossing lines look on a spectrum like two formants gliding. Less resolution in level adds a noise that breathes with the sound.",
  "steps": [
-  "Start from a short dry squelch: saw, resonant filter, drawn one-shot curve of 200 to 600 ms on pitch (12 to 36 semitones) and on cutoff (2 to 4 octaves).",
+  "Start from a short dry squelch: a saw played low, C1 to C3, a resonant filter at 30 to 60 % (estimates), drawn one-shot curve of 200 to 600 ms on pitch (12 to 36 semitones) and on cutoff (2 to 4 octaves).",
   "Turn off its delay and reverb.",
   "Put a low-pass in front of the reducer and tie it to the rate: both on one macro, cutoff near half of the sample rate.",
   "Set the rate to 5 to 10 kHz and sweep the source. Look for the place where it speaks.",
   "Let the resonance of the front low-pass get smaller toward one end of the macro, or that end whistles.",
   "Turn output smoothing up if it tears, down if it should spit.",
   "Behind it: low-pass at 6 to 10 kHz, slight drive.",
-  "Mix 40 to 100 %. Then delay, then reverb.",
+  "Mix 40 to 100 %. Then delay, dotted 1/8 at 15 to 30 %, then reverb at 10 to 20 % (estimates).",
   "Record several passes with another curve or rate and keep the ones that sound like words."
  ],
  "settings": [
@@ -159,7 +159,7 @@
   },
   {
    "name": "Short vowel ticks",
-   "change": "Resonance swell of 6 to 10 ms and two mouth peaks: tiny consonants. In our own set these worked at 1/16."
+   "change": "Resonance swell of 6 to 10 ms and two mouth peaks: tiny consonants. They suit a 1/16 row."
   }
  ],
  "notes": [

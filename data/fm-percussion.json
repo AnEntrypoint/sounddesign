@@ -8,7 +8,7 @@
  "steps": [
   "One sine as the heard oscillator, 80 to 400 Hz, start phase fixed, no key tracking for a drum, tracking on for a line.",
   "A second, silent sine moves its phase or frequency, 6, 11 or 18 semitones away for metal, one or two octaves away for a tuned hit.",
-  "Envelope on the FM depth: attack 0, sustain 0, decay 5 to 60 ms. That is the stick.",
+  "Envelope on the FM depth, up to index 2 to 6 at the strike (index 1 swings the phase by about a sixth of a turn): attack 0, sustain 0, decay 5 to 60 ms. That is the stick.",
   "Envelope on the level: attack 0, sustain 0, decay 80 to 250 ms. That is the body.",
   "Envelope on the pitch: 5 to 24 semitones down in 10 to 60 ms.",
   "Strength to FM depth first, to level second, so hard hits are brighter and not only louder.",

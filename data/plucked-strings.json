@@ -8,14 +8,14 @@
  "steps": [
   "Make the exciter: a noise burst of 3 to 15 ms, or better a breathy natural noise sample with a random start on each note.",
   "Low-pass the burst at 3 to 8 kHz.",
-  "Send it into a comb filter with positive feedback and 100 % key tracking.",
+  "Send it into a comb filter (a short delay with feedback, one period of the note long) with positive feedback and 100 % key tracking.",
   "Put a low-pass of 3 to 7 kHz inside the feedback path. This is the string's damping.",
   "Set feedback for a ring of 1.5 to 4 s in the middle range, 98 to 99.7 %.",
   "Hold a note and turn the comb's base tuning until a tuner reads it. The start position is often far too high.",
   "Set the amp release to 3 s or more, since the comb rings only as long as the voice lives.",
   "Route velocity to loop low-pass, exciter level and a little to feedback, with curved responses.",
   "Route pitch bend to the comb tuning, 1 to 2 semitones, because the noise has no pitch to bend.",
-  "Add light chorus, short delay and reverb."
+  "Add light chorus at 10 to 25 %, a delay of 80 to 250 ms at 10 to 20 % and a reverb of 1 to 3 s at 10 to 25 % (estimates)."
  ],
  "settings": [
   {
@@ -95,7 +95,7 @@
    "sweet": "over the whole sample, 1 s and more",
    "range": "at least 100 ms",
    "below": "machine-gun repeats",
-   "above": "none",
+   "above": "no harm, only a longer file",
    "basis": "once",
    "moves": ""
   },
@@ -197,7 +197,7 @@
  ],
  "notes": [
   "Curved modulation responses sound organic, straight ones mechanical.",
-  "Two short all-pass stages in series, doubled with slightly different times, make a small spring-like space inside the patch.",
+  "Two short all-pass delays (echoes that smear time and keep the tone colour) in series, doubled with slightly different times, make a small spring-like space inside the patch.",
   "Pan, distance and attack set players apart more than other notes do.",
   "Keep a little of the raw strike in the mix: the pick for a guitar, the mallet for a marimba. It makes the model believable.",
   "Vibrato comes late and small. Too much is heard at once.",

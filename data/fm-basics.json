@@ -6,7 +6,7 @@
  "choose": "Take FM for bright, hard and changing tones with few parts: leads, bells, donks, grids, random lines. If a warm tone with a clear fundamental is wanted, start from a saw and a filter. For how the ratio decides between tone and clang go on to fm-ratios-and-operators.",
  "why": "The modulator adds pairs of partials at carrier plus and minus whole multiples of the modulator frequency. The index, that is the depth divided by the modulator's frequency, sets how many: roughly index + 1 pairs are strong. If carrier and modulator stand in whole-number ratio all pairs fall on one harmonic row and the tone is in tune.",
  "steps": [
-  "Take a sine as carrier. Take a second sine as modulator, its own output at zero.",
+  "Take a sine as carrier, the oscillator you hear. Take a second sine as modulator, the one that moves it, its own output at zero. FM synths call both operators.",
   "Choose phase modulation if the synth offers both. It is the same idea with a steadier pitch and a wider usable range.",
   "Tune the modulator 12 or 24 semitones below for a growling lead, equal for a plain bright tone, above for bells.",
   "Raise the amount until the pitch begins to blur, then go back by a quarter.",
@@ -46,7 +46,7 @@
   {
    "name": "Modulator below the carrier, leads",
    "sweet": "12 to 24 semitones",
-   "range": "0 to 36",
+   "range": "0 to 36 semitones",
    "below": "only brighter",
    "above": "wobble instead of tone",
    "moves": "",
@@ -89,7 +89,7 @@
    "basis": "once"
   },
   {
-   "name": "PM by an LFO at audio rate",
+   "name": "Phase modulation by an LFO (a repeating curve) at the speed of the note",
    "sweet": "follows the key, 24 semitones down, smoothing off, full depth",
    "range": "0 to 36 semitones down",
    "below": "only bright",
@@ -125,12 +125,12 @@
   {
    "hear": "Pitch goes sharp or flat with more amount",
    "cause": "True frequency modulation with an offset or a wave that is not symmetrical",
-   "fix": "Use phase modulation or a through-zero type, or a sine as modulator"
+   "fix": "Use phase modulation or a through-zero type (its frequency may swing below zero, so the average stays), or a sine as modulator"
   },
   {
    "hear": "Harsh and glassy on high notes",
    "cause": "Too many partials fold back",
-   "fix": "Lower the amount with key tracking, about 30 to 50 % less per octave"
+   "fix": "Lower the amount as notes rise (negative key tracking), about 30 to 50 % less per octave"
   },
   {
    "hear": "Thin tone",

@@ -7,7 +7,7 @@
  "why": "Below 120 Hz one or two partials carry all the level. Every filter or crossover that turns their phase changes the peak and the fit with the kick, though the tone seems the same. Processing in bands, or in the wave, leaves those partials alone.",
  "steps": [
   "Fix first what the synth can fix: decay, sustain, partial levels, start phase.",
-  "Split into fundamental, harmonics 2 and 3, and harmonic 4 upward. Split by oscillators or copies, not by a crossover.",
+  "Split into fundamental, harmonics 2 and 3, and harmonic 4 upward. Split by oscillators or copies, not by a crossover (filters that cut a sound into bands).",
   "Fundamental: no effect, mono.",
   "Harmonics 2 and 3: light saturation, 2 to 6 dB, no offset filter on the drive. Match the level again.",
   "Top: drive, widening, chorus, filter as you like.",
@@ -176,7 +176,7 @@
   },
   {
    "name": "Odd impulse with bite",
-   "change": "A convolver with a strange impulse that is no room, for glitchy basses. A convolver smears everything, so exaggerate first: a transient shaper in FRONT with attack and pump up and sustain down. An envelope on the level does the same but leaves nothing after the front. Keep the fundamental beside it."
+   "change": "A convolver (it plays the sound through a recorded response, see impulse-responses) with a strange impulse that is no room, for glitchy basses. A convolver smears everything, so exaggerate first: a transient shaper in FRONT with attack and pump up and sustain down. An envelope on the level does the same but leaves nothing after the front. Keep the fundamental beside it."
   },
   {
    "name": "Attack by band",

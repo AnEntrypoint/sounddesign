@@ -6,7 +6,7 @@
  "choose": "Take it when music must react at once: speed, danger, entering a zone. A written track is better for scenes with a fixed length. For single effects see game-sounds, for free running patches without a game generative-patches.",
  "why": "Notes from one small set fit in any order, so the game may choose when they sound. A steady root under a changing upper note is heard as harmony. More notes in a second read as more energy, long before anything gets louder.",
  "steps": [
-  "Build one voice: a sine at MIDI note 60 plus an offset, multiplied by an envelope with attack and decay only.",
+  "Build one voice: a sine at MIDI note 60 (middle C, 261.6 Hz) plus an offset, Hz = 440 x 2^((note - 69) / 12), multiplied by an envelope with an attack of 2 to 5 ms (estimate) and a decay only.",
   "Set the decay to 0.2 s and the level well under full, since raw oscillators are loud.",
   "Leave only trigger, note, decay and level open as inputs. Copy this block for further voices.",
   "Voice one plays the root on each step. Voice two takes the next offset from a list, in order or shuffled, for example 0, 7, 8. Set one of them an octave lower, note 48.",
@@ -37,9 +37,9 @@
   {
    "name": "Lateness of the second voice",
    "sweet": "15 to 40 ms",
-   "range": "10 to 100 ms",
+   "range": "5 to 80 ms",
    "below": "hardly felt",
-   "above": "falls apart, 100 ms was judged too much",
+   "above": "falls apart, two events",
    "moves": "",
    "basis": "estimate"
   },

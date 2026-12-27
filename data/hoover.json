@@ -47,8 +47,8 @@
    "name": "Register",
    "sweet": "one octave under the lead register",
    "range": "half an octave to two octaves under it",
-   "below": "a mere rumble while it climbs",
-   "above": "thin and shrill at the top of the climb",
+   "below": "thin and shrill at the top of the climb",
+   "above": "a mere rumble while it climbs",
    "moves": "",
    "basis": "once"
   },
@@ -136,7 +136,6 @@
   }
  ],
  "notes": [
-  "Estimate: the times in ms.",
   "A pulse wave with moving width beside the saws gives the older, hollower type. Mix it in at 20 to 40 % (estimate)."
  ],
  "related": [

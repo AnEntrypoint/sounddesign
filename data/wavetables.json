@@ -4,7 +4,7 @@
  "section": "synthesis",
  "summary": "A row of single-cycle waves with one position control. It can hold a filter sweep, a bent wave, a chain of effects or a spoken word, and play it at any pitch.",
  "choose": "Take a table when a tone should travel through several colours in tune, or when a costly or unstable treatment should become a plain, stable oscillator. If you only need brighter and darker, a saw with a filter is simpler. If time and noise of the recording matter take granular.",
- "why": "Any steady tone is one cycle repeated. Store the cycle and you own its spectrum with all phases. Effects like all-pass smear, drive or resonance ring over time when they run live. Frozen into the cycle they start and stop with the note, and every note is the same.",
+ "why": "Any steady tone is one cycle repeated. Store the cycle and you own its spectrum with all phases. Effects like an all-pass smear (see all-pass-dispersion), drive or resonance ring over time when they run live. Frozen into the cycle they start and stop with the note, and every note is the same.",
  "steps": [
   "Prepare the source: one voice, phase randomness 0, start at the start of the cycle, attack 0, amp envelope flat, reverb and delay off.",
   "Switch the filter movement and ducking off. You will put them back behind the new oscillator.",
@@ -13,7 +13,7 @@
   "For one tone keep the single best loud frame, not the first one. For movement change one thing only while rendering, in one straight ramp over 1 to 4 bars.",
   "Thin the table to 8 to 10 clearly different frames and morph between them.",
   "Choose the morph: spectral for smooth travel, plain crossfade when each frame's shape must stay as it is.",
-  "Compare the level with the old sound and correct it. New waves are usually normalised.",
+  "Compare the level with the old sound and correct it. New waves are usually normalised, that is raised to full level.",
   "Move position with an envelope, a slow LFO, velocity or a random value, and give the filter back its job."
  ],
  "settings": [
@@ -39,8 +39,8 @@
    "name": "Note to render",
    "sweet": "low, C2 or the track's root in the middle of the instrument's range",
    "range": "A1 to C4",
-   "below": "few partials above the window",
-   "above": "few partials stored",
+   "below": "one cycle may not fit the window, and the top is lost",
+   "above": "few partials stored, dull when played lower",
    "moves": "",
    "basis": "several"
   },
@@ -111,7 +111,7 @@
    "name": "Register of a table made from audio",
    "sweet": "two octaves under the usual place",
    "range": "1 to 3 octaves down",
-   "below": "thin and shrill, aliasing",
+   "below": "thin and shrill, false tones",
    "above": "muddy, single cycles are heard",
    "moves": "more partials fall into the audible band, less false tones",
    "basis": "once"

@@ -7,7 +7,7 @@
  "why": "When pitch stands still, the ear listens to brightness, place and length instead, and follows their jumps like notes. A fixed value per note reads as phrasing. A value that changes inside the note reads as wobble.",
  "steps": [
   "Start with a plain patch that has one strong tone control: a two-sine FM sound, or a saw into a resonant band-pass.",
-  "Write one repeated root note in 16ths, or one long held note with a sample-and-hold clocked at 1/16.",
+  "Write one repeated root note in 16ths, or one long held note with a sample-and-hold (it takes a random value at each clock tick and keeps it until the next) clocked at 1/16.",
   "Give three separate random sources to cutoff, tone (FM amount, wave position) and pan. Keep pitch fixed.",
   "Set spread and centre apart: spread is how far values scatter, centre is where in the spectrum the phrase sits. Narrow the spread until the lowest and highest values are both usable.",
   "Bend each destination's response curve differently. One random source through a bulged-up curve favours high values, through a sagging curve low ones, so the same pattern doesn't move everything in parallel.",
@@ -18,7 +18,7 @@
   {
    "name": "Clock of the steps",
    "sweet": "1/16",
-   "range": "1/32 to 1/2",
+   "range": "1/2 (slow) to 1/32 (fast)",
    "below": "the line drags and changes read as sections",
    "above": "a blur of ticks",
    "moves": "tempo; two sources at different rates (1/16 and 1/8, then 1/8 dotted) shift against each other. A quarter for long gated notes",
@@ -26,7 +26,7 @@
   },
   {
    "name": "Spread on cutoff",
-   "sweet": "18 to 36 semitones, about three quarters of the filter travel",
+   "sweet": "18 to 36 semitones",
    "range": "4 to 60 semitones",
    "below": "all notes alike",
    "above": "silent or shrill steps",
@@ -137,7 +137,7 @@
   },
   {
    "name": "Chaos in two directions",
-   "change": "A chaotic attractor gives two outputs that belong together without repeating. Send one to the first cutoff and the other to the second cutoff, or one to grain position and one to the mix of three layers. Nearly every key press sounds different."
+   "change": "A chaotic attractor (a formula that wanders without repeating) gives two outputs that belong together without repeating. Send one to the first cutoff and the other to the second cutoff, or one to grain position and one to the mix of three layers. Nearly every key press sounds different."
   },
   {
    "name": "Build-up from a random cell",
@@ -193,7 +193,6 @@
   "Random pitch: limit it to the notes of one chord. A whole minor scale holds every passing note and sounds chaotic.",
   "A noise recording pitched so far down that no hiss is left is a smooth random source. Each recording has its own handwriting.",
   "What a stepped random does depends on its target: on a filter it bubbles, on a table position the whole tone changes. For the second use a table made from recordings. A saw to square table hardly changes and sounds dull.",
-  "What counts is where a good moment stands beside your own lines.",
   "Set the direction: one way keeps the value as the lowest point, both ways moves around it. Pitch that only goes up sounds one-sided.",
   "After some trials draw the steps you liked as a fixed shape over one or more bars. Good moments then come back, and accents fall where the groove needs them.",
   "The simplest chance control: a random value that goes both ways, sent to a target that can not go under 0. About half of the notes stay untouched. Shift its centre to change the odds.",

@@ -8,9 +8,9 @@
  "steps": [
   "Take 2 saws or a pulse per note, a minor or minor seventh chord in a middle octave.",
   "Amp: attack 1 to 5 ms, decay 150 to 350 ms, sustain 0 to 15 %, release 60 to 200 ms.",
-  "Band-pass or low-pass at 500 to 1500 Hz with 20 to 45 % resonance, opened by an envelope of 100 to 400 ms.",
+  "Band-pass or low-pass at 500 to 1500 Hz with 20 to 45 % resonance, opened by 1 to 2 octaves (estimate) with an envelope of 100 to 400 ms.",
   "Place it off the beat, one or two hits per bar.",
-  "Send it to a dotted 1/8 or 3/16 delay, feedback 50 to 75 %, with a low cut and a high cut inside the loop. Low cut 250 to 500 Hz, high cut 3 to 5 kHz (estimate).",
+  "Send it to a dotted 1/8 delay (three sixteenths), feedback 50 to 75 %, with a low cut and a high cut inside the loop. Low cut 250 to 500 Hz, high cut 3 to 5 kHz (estimate).",
   "Send delay and chord to a reverb of 2 to 5 s.",
   "Play cutoff, delay feedback and send by hand over 8 to 16 bars, record it, keep the best passes."
  ],
@@ -70,7 +70,7 @@
    "moves": "higher for busy bass lines"
   },
   {
-   "name": "Unevenness of the chord notes",
+   "name": "Unevenness of the chord notes (level, filter and start differ, see staggered-voice-pad)",
    "sweet": "35 to 60 %",
    "range": "0 to 70 %",
    "below": "a sample",
@@ -113,11 +113,11 @@
  "variants": [
   {
    "name": "Blooming stab",
-   "change": "Draw a pluck on the source level only, and a second one-bar curve that raises the reverb mix from dry to about 75 % while the note dies. Reverb time around 80 % of its travel, lows cut before it. Print one version that stops dead for the moment before a break and one that rings out."
+   "change": "Draw a pluck on the source level only, and a second one-bar curve that raises the reverb mix from dry to about 75 % while the note dies. Reverb of 4 to 10 s (estimate), lows cut before it. Print one version that stops dead for the moment before a break and one that rings out."
   },
   {
    "name": "Chord from noise",
-   "change": "White noise through a band-pass, chopped by a falling-saw LFO, into resonators tuned to a minor seventh chord. No pitched oscillator at all. Change the LFO rate for the groove, let random move it later. A delay behind it gives the dub techno chord, a shimmer reverb the ambient one."
+   "change": "White noise through a band-pass, chopped by a falling-saw LFO at 1/8 to 1/4 (estimate), into resonators tuned to a minor seventh chord. No pitched oscillator at all. Change the LFO rate for the groove, let random move it later. A delay behind it gives the dub techno chord, a shimmer reverb the ambient one."
   },
   {
    "name": "Organ dub",

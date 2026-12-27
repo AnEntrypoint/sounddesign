@@ -9,7 +9,7 @@
   "Voice: a single cycle of a saw, one voice, two or three octaves up, no filter envelope.",
   "Pattern of 32 steps. First the main notes, about every second step, three to five different ones.",
   "Then short high notes in the gaps.",
-  "Give each note a length by a cut order: a tick (1 tick, a twelfth of a step), staccato (4 ticks), or open.",
+  "Give each note a length by a cut order: a tick (1 tick, a twelfth of a step, about 9 ms at 145 BPM), staccato (4 ticks), or open.",
   "Add slides on 20 to 30 % of the steps: up or down by 2 to 12 semitones, or a glide to the next note.",
   "On two or three steps a fast run through a chord, on one or two a repeat.",
   "Set the level of each step with care, the notes in the gaps 6 to 12 dB under the main ones.",

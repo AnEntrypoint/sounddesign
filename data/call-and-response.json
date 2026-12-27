@@ -12,7 +12,7 @@
   "Try other splits until each part makes sense alone.",
   "Give the caller the first half and leave at least a beat before the answer.",
   "Set them apart by one or two things: brightness, space, side, register. Not by all of them.",
-  "Print both dry and put the effects back on each track, more echo on the slower one.",
+  "Print both dry (record them to audio) and put the effects back on each track, more echo on the slower one.",
   "Every fourth time let the answer be missing, late or shorter."
  ],
  "settings": [
@@ -55,7 +55,7 @@
   {
    "name": "Level of the answer",
    "sweet": "0 to 3 dB under the call",
-   "range": "-6 to +2 dB",
+   "range": "6 dB under to 2 dB over the call",
    "below": "an echo",
    "above": "steals the lead",
    "moves": "",
@@ -108,7 +108,7 @@
   {
    "hear": "They step on each other",
    "cause": "Echo tails of the call cover the answer",
-   "fix": "Shorter feedback, or duck the echo from the answer"
+   "fix": "Shorter feedback, or let the answer turn the echo down"
   },
   {
    "hear": "Answers become boring",
@@ -168,7 +168,7 @@
   },
   {
    "name": "Two running leads thinned out",
-   "change": "Both lines play through 32 bars and it is too much. Park a copy. Delete the last 16 bars, cut the rest on the grid and take out pieces so that holes of 3 to 4 sixteenths stay. Shift the pieces until the leads take turns. Now on the group: echo of 6 sixteenths, feedback raised to 50 to 65 % (estimate). Its tail closes the holes and both read as one line with two voices. On the full line the same echo would be mush. The melodic lead may have echo and reverb, the FM one only reverb, so each stands in its own room."
+   "change": "Both lines play through 32 bars and it is too much. Park a copy. Delete the last 16 bars, cut the rest on the grid and take out pieces so that holes of 3 to 4 sixteenths stay. Shift the pieces until the leads take turns. Now on the group: echo of 6 sixteenths, feedback raised to 50 to 65 % (estimate). Its tail closes the holes and both read as one line with two voices. On the full line the same echo would be mush. The melodic lead may have echo and reverb, the FM one (see fm-basics) only reverb, so each stands in its own room."
   },
   {
    "name": "Pure tone as a stranger",

@@ -37,7 +37,7 @@
   {
    "name": "Inner tuning of wave B",
    "sweet": "12 to 24 semitones up",
-   "range": "-24 to +48",
+   "range": "-24 to +48 semitones",
    "below": "little change",
    "above": "glassy, needs oversampling",
    "moves": "",

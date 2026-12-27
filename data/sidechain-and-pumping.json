@@ -44,7 +44,7 @@
   },
   {
    "name": "Time to full level, bass",
-   "sweet": "90 to 105 ms at 145 BPM, before the second sixteenth",
+   "sweet": "90 to 100 ms at 145 BPM, before the second sixteenth at 103 ms",
    "range": "60 to 200 ms at 145 BPM",
    "below": "clash with the tail",
    "above": "gallop, thin bass",
@@ -153,7 +153,7 @@
   },
   {
    "name": "Foreign groove",
-   "change": "Two followers read a rhythmic sound: one drives gain, one a high-pass on the target."
+   "change": "Two level followers (loudness as a control curve) read a rhythmic sound: one drives gain, one a high-pass on the target."
   },
   {
    "name": "Smooth duck for dub",

@@ -7,7 +7,7 @@
  "why": "Several things rise at once when people or machines strain: pitch, brightness, rate, level. The ear joins these into one expectation. The closer the changes come to each other, the nearer the end seems, so a curve that speeds up works better than a straight one. A riser that stops exactly before the hit makes the hit louder without any gain.",
  "steps": [
   "Choose the length first: 1 or 2 bars for a small turn, 4 or 8 for a drop. Place the end on the last instant before the downbeat.",
-  "Pick a source: noise for air, a saw through a resonant filter for a scream, or a loop from the track itself for something that belongs.",
+  "Pick a source: noise for air, a saw through a filter with 40 to 75 % resonance (estimate) for a scream, or a loop from the track itself for something that belongs.",
   "Put all movements on one control: pitch or cutoff, effect depth, effect mix.",
   "Draw the control as a curve that rises slowly first and fast in the last quarter.",
   "Fade the level in from silence, about 12 dB lower in the first half than at the end.",

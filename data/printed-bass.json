@@ -53,7 +53,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Length of a printed note",
+   "name": "Length of a slice, note and gap together",
    "sweet": "1/4 at the tempo of the track",
    "range": "1/8 to 1 bar",
    "below": "no body for longer notes",

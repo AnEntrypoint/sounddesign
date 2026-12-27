@@ -6,7 +6,7 @@
  "choose": "Set aside one evening for it outside a track, then a minute here and there. While an idea is hot, leave order alone: play first, name later. For the sounds themselves see preset-hygiene, for finishing a track finishing.",
  "why": "Each search and each decision about cables takes attention from the music, and momentum that is lost does not come back by itself. What is decided once and stored costs nothing the next hundred times.",
  "steps": [
-  "Make a start template: empty groups for kick and bass, percussion, synths and effects, their sends, the duck, the listening path of room-and-monitoring.",
+  "Make a start template: empty groups for kick and bass, percussion, synths and effects, their sends, the duck (the dip under the kick), the listening path of room-and-monitoring.",
   "Give each group its own reverb and echo returns where they serve only that group. The group fader, its EQ and its stem then hold dry and wet together. One shared room for all stays global.",
   "Keep the source of notes, the synth, its layers and its effects on ONE channel. Bring out about five controls. Store the channel whole, with notes.",
   "Name it by its job, not by its mood.",
@@ -115,7 +115,7 @@
   {
    "hear": "A riser is silent or ends too early when you start in the middle",
    "cause": "long note begins before the play position, or restarts its sweep there",
-   "fix": "Judge it from its real start, or print it"
+   "fix": "Judge it from its real start, or print it (record it to audio)"
   }
  ],
  "variants": [

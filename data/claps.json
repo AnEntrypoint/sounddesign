@@ -10,7 +10,7 @@
   "Shorten the tail of the noisy one, so that no recorded room is left.",
   "Or build one: white noise through a band-pass at 1 to 1.5 kHz, three bursts of 5 to 8 ms at 0, 10 and 20 ms, then a last one that decays over 80 to 200 ms.",
   "Soften the click: attack up by 0.5 to 2 ms, no more.",
-  "Take the rest of the click away with an all-pass smear or a transient shaper on each layer. Try both orders.",
+  "Take the rest of the click away with an all-pass smear (a row of filters that delays some frequencies by a few ms) or a transient shaper on each layer. Try both orders.",
   "Delay one side of layer one by some milliseconds, and one side of layer two by another time. 6 to 18 ms, never the same.",
   "Low cut at 200 to 400 Hz, then a room of 0.3 to 0.6 s at 10 to 20 % for both (estimate).",
   "Press mono and listen for a hollow tone."

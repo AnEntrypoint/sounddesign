@@ -9,7 +9,7 @@
   "Take a clock at 1/16 and let it move a counter of 8 or 16 steps. Reset the counter when the song starts.",
   "Let the counter choose one entry of a list, with a hard switch and no glide.",
   "First list: on and off for the gate. Second list: pitch. Third: strength. All read by the same counter, or by counters of other lengths.",
-  "Pitch: values, then the range in octaves, then the scale. In this order.",
+  "Pitch: values, then the range in octaves, then the scale, for example 0 3 5 7 10 semitones. In this order.",
   "Join the gate with the clock (both must be on) for separate notes of half a step. Leave the clock out and neighbouring steps tie into one long note.",
   "Add the pitch of the held key at the end, so one key moves the whole pattern.",
   "For drums give each part a clock: hat every sixteenth, snare every second eighth, kick every quarter. Then write the rules between them.",
@@ -63,7 +63,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Ratchet clock",
+   "name": "Ratchet clock (fast repeats inside a step)",
    "sweet": "1/32, opened by a slow 1/2 clock",
    "range": "1/24 to 1/64",
    "below": "no roll is heard",
@@ -155,7 +155,7 @@
   },
   {
    "name": "Table read in two directions",
-   "change": "16 notes in a square of 4 by 4. One control moves left and right, another up and down, and the nearest cell plays. Two LFOs of different speed and shape in place of the hand make a point that bounces round the table: melodies from geometry. A new rate is a new, related tune. Trigger it from its own row of 16 steps with a chance on each."
+   "change": "16 notes in a square of 4 by 4. One control moves left and right, another up and down, and the nearest cell plays. Two LFOs (repeating waves) of different speed and shape in place of the hand make a point that bounces round the table: melodies from geometry. A new rate is a new, related tune. Trigger it from its own row of 16 steps with a chance on each."
   },
   {
    "name": "Five players on one table",
@@ -190,7 +190,7 @@
   "AND: only when both. OR: when any. XOR: when just one. NOT: the opposite. Say the rule in words first, for example roll only if neither kick nor snare plays.",
   "The backbeat allows everything above it. With a steady kick and snare the oddest hats are heard as syncopation. Loosen the top first and the foundation last.",
   "Which rule fires the dice changes the result strongly. Try several before you add more parts. A chance in front of the rolls and a dice on their clock are enough for fills that never repeat.",
-  "Add the played key behind the scale and the pattern keeps its exact shape. Add it in front of the scale and the pattern stays in key. The second half is our own reasoning.",
+  "Add the played key behind the scale and the pattern keeps its exact shape. Add it in front of the scale and the pattern stays in key. The second half is an estimate.",
   "Randomness is there to come across a phrase. Repetition makes it music. Freeze first, then shape it with range, length and direction.",
   "Let a dice move the visible steps and not hidden values. You then see what came up and can correct one step.",
   "Feed a memory with a counter and not with a running ramp, or each cell is written many times in one round.",

@@ -8,9 +8,9 @@
  "steps": [
   "Fix the note on the root. If the source has no clear pitch, find its strongest low peak on a spectrum and tune that.",
   "Choose a source with inner life: slow FM of a pad wave, a bowed resonator, a stretched recording or a tube-like sample tuned down an octave.",
-  "Move one resonant peak slowly through the overtones: Q 4 to 10, 300 to 1500 Hz, 0.05 to 0.3 Hz. 12 to 18 dB of peak (estimate).",
-  "Add a second copy, stretched or detuned differently, 3 to 8 cents away, starting elsewhere.",
-  "Keep everything below 120 Hz mono and simple, move only what is above. Whole drone at -24 to -18 dB under the full mix.",
+  "Move one resonant peak slowly through the overtones: Q (centre frequency over width) 4 to 10, 300 to 1500 Hz, 0.05 to 0.3 Hz. 12 to 18 dB of peak (estimate).",
+  "Add a second copy, stretched or detuned differently, 3 to 8 cents (hundredths of a semitone) away, starting elsewhere.",
+  "Keep everything below 120 Hz mono and simple, move only what is above. Whole drone 18 to 24 dB under the full mix.",
   "Place scrapes and single events on top at irregular distances of 5 to 20 s."
  ],
  "settings": [
@@ -70,7 +70,7 @@
   },
   {
    "name": "Level",
-   "sweet": "-24 to -18 dB under the full mix",
+   "sweet": "-24 to -18 dB against the full mix",
    "range": "-35 to -12 dB",
    "below": "not noticed",
    "above": "tires",

@@ -21,7 +21,7 @@
   {
    "name": "Notes per beat, rolling",
    "sweet": "3 sixteenths",
-   "range": "1 to 3",
+   "range": "1 to 3 sixteenths",
    "below": "an intro feel",
    "above": "no room left for the kick",
    "moves": "",
@@ -127,7 +127,7 @@
  "variants": [
   {
    "name": "Octave walk, progressive to full-on",
-   "change": "Sixteenths: low, high, low, low, low, low, high, low, high, low, low, low, low, high. A square-rich wave suits it. Even the octaves with a clipper."
+   "change": "Sixteenths: low, high, low, low, low, low, high, low, high, low, low, low, low, high. These are 14 steps: let them turn against the bar of 16, or add two low ones (estimate). A square-rich wave suits it. Even the octaves with a clipper."
   },
   {
    "name": "Octave groove",

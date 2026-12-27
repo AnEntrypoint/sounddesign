@@ -6,10 +6,10 @@
  "choose": "Choose it for progressive to full-on lines with octaves, for speed garage and for any bass that must be heard on small speakers. Take a plain saw when the lead needs the midrange, and a sine-based bass when only weight is wanted.",
  "why": "A square has only odd harmonics, which sounds hollow and wide in tone. Some saw brings back the even ones and the cut. A square an octave below a saw strengthens every second step of the combined series, so the pair is heard as one low note with a thick floor.",
  "steps": [
-  "Take a square and a saw at the same pitch. Set phase randomness to 0 % on both and start both so that they rise together.",
+  "Take a square and a saw at the same pitch, root at 40 to 65 Hz (estimate). Set phase randomness to 0 % on both and start both so that they rise together.",
   "Balance about 70 % square to 30 % saw.",
   "Optional: record this mix into a table that runs from square to saw, so that one position control sets the balance.",
-  "Send everything through one low-pass of 18 to 24 dB per octave, resonance 0 to 10 %, key tracked. Base cutoff 80 to 150 Hz, opened by 2 to 3 octaves (estimate).",
+  "Send everything through one low-pass of 18 to 24 dB per octave, resonance 0 to 10 %, following the note fully. Base cutoff 80 to 150 Hz, opened by 2 to 3 octaves (estimate).",
   "Filter decay 70 to 100 ms at 140 BPM, so that it ends within the note, sustain 10 to 40 %: low for a pluck, high for a brassy tone (times are estimates).",
   "Shape the level with a one-shot sixteenth curve: full, a slight dip towards the sustain, zero before the end.",
   "Write sixteenths that jump between the root and its octave.",
@@ -142,7 +142,7 @@
  ],
  "notes": [
   "Clipping is better than velocity for matching octaves here, because it adds edge while it lowers the peak.",
-  "The first melody for such a line: down, up, four times down, up, down, up, four times down, up.",
+  "The first melody for such a line: down, up, four times down, up, down, up, four times down, up. That is 14 steps: add two low ones to fill a bar of 16 (estimate).",
   "The groove of a garage bass is set by the filter attack. Change it by 10 ms steps against the drums.",
   "A single softer square with a 12 dB filter, 1 s of decay, slides of 130 ms and slightly NEGATIVE key tracking is the calm relative: see progressive-bass. Full tracking keeps short octave jumps equally bright, slightly negative tracking keeps long notes warm.",
   "The square of old analog synths is not quite square: its flat parts slope down, more so on low notes, and its saw is curved with less weight at the bottom. That means less low end, more top and a stronger click, which is why it cuts. To copy it put a gentle high-pass behind a clean wave, or add a little saw to the square."

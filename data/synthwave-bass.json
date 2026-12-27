@@ -7,13 +7,13 @@
  "why": "Two oscillators a few cents apart beat slowly, so repeated notes are never the same, which the ear takes as warmth. A medium filter decay leaves room for the snare and gives the pulse. The period sound also comes from limits: few voices, one filter, one drum set.",
  "steps": [
   "Two saws, or a saw and a pulse of 40 to 50 %, 5 to 8 cents apart. One voice each.",
-  "A sine or square one octave below at 40 to 60 %, phase locked, not detuned.",
-  "Low-pass of 24 dB per octave, resonance 10 to 20 %, base cutoff 150 to 300 Hz, key tracking 50 to 70 %.",
+  "A sine or square one octave below at 40 to 60 %, started at the same phase on every note, not detuned.",
+  "Low-pass of 24 dB per octave, resonance 10 to 20 %, base cutoff 150 to 300 Hz, key tracking 50 to 70 % (the cutoff follows the note by that share).",
   "Filter envelope: attack 0 ms, decay 150 to 300 ms, sustain 20 %, depth 2 octaves.",
   "Level: attack 1 ms, decay 300 ms, sustain 70 %, release 30 to 60 ms. Notes at 70 to 80 % of their step.",
   "Write eighths or sixteenths on the root, every second or fourth note an octave up, change the root once per bar.",
   "Add light chorus above 200 Hz, 2 to 5 dB of saturation, and keep everything below 120 Hz mono.",
-  "Duck it by 3 to 6 dB from the kick."
+  "Duck it: each kick turns it down by 3 to 6 dB for a moment."
  ],
  "settings": [
   {
@@ -85,7 +85,7 @@
    "range": "0.5 to 5 %",
    "below": "unison sounds flat",
    "above": "lows smear, the hit loses its front",
-   "moves": "judge it on the low notes",
+   "moves": "judge it on the low notes: about 1 to 4 cents (estimate)",
    "basis": "once"
   },
   {
@@ -144,7 +144,7 @@
   },
   {
    "name": "Gritty phase-modulated saw",
-   "change": "One saw, three octaves down, small unison detune of about 2 %, phase randomness 0 %. A sine that follows the keys, two octaves below the note, moves the phase of the saw at audio rate, full depth, smoothing 0. Low-pass opened by an envelope with sustain 0 and a decay of 157 to 185 ms. Metallic, robotic grit, yet tight, since the start is always the same. If the synth has no phase modulation, a key-tracked LFO at audio rate does it."
+   "change": "One saw, three octaves down, small unison detune of about 2 %, phase randomness 0 %. A sine that follows the keys, two octaves below the note, moves the phase of the saw at audio rate, full depth, smoothing 0. Low-pass opened by an envelope with sustain 0 and a decay of 157 to 185 ms, from a base cutoff of 80 to 200 Hz up by 2 to 3 octaves (Hz and octaves are estimates). Metallic, robotic grit, yet tight, since the start is always the same. If the synth has no phase modulation, a key-tracked LFO at audio rate does it."
   },
   {
    "name": "Pump inside the patch",

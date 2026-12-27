@@ -58,7 +58,7 @@
    "range": "-10 to -6 LUFS",
    "below": "quiet beside others in a set",
    "above": "leads lose their clean edge",
-   "moves": "other styles lower",
+   "moves": "other styles lower. LUFS is heard loudness against full scale, nearer to 0 is louder",
    "basis": "several"
   },
   {

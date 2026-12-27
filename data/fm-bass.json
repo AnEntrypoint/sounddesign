@@ -6,7 +6,7 @@
  "choose": "Choose it for short percussive basses (donk), gnarly sustained tones and for lines that change timbre from note to note. For warm or wide basses start from saws.",
  "why": "The modulator adds side tones above and below the carrier. With a whole-number ratio they all fall on harmonics of the note. A short burst of modulation is bright for a moment and then leaves a clean sine: a hit with solid weight under it.",
  "steps": [
-  "Carrier: sine on the root. Modulator: sine at ratio 1 or 2, its own output silent. Both restart on each note.",
+  "Carrier: sine on the root, 40 to 80 Hz (estimate). Modulator: sine at ratio 1 or 2, its own output silent. Both restart on each note.",
   "Modulation envelope: attack 0, decay 30 to 80 ms, sustain 0 to 10 %, steep curve. Depth index 2 to 4 at the peak, until the start sounds like wood.",
   "Level envelope: attack 0, decay 150 to 300 ms, sustain 0 for a donk, 60 % for a held bass.",
   "Pitch envelope: a tiny blip up at the start, 1 to 3 semitones, 10 to 20 ms.",

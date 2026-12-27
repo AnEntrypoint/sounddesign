@@ -7,13 +7,13 @@
  "why": "A fast glide passes through many frequencies before the ear can name one, so it is heard as an event and not as a note. A filter peak that moves through noise or a rich wave does the same without any pitch. Because no note is heard, a zap fits any harmony. It needs dry space around it, since a tail hides the very movement that makes it.",
  "steps": [
   "Take a sine for a clean laser, a saw for a dirty one, noise for a hissing one. One voice, key tracking off, so that each key gives the tuned sound.",
-  "Draw a one-shot pitch curve: start 36 to 60 semitones above the resting pitch, fall in 60 to 200 ms, steep first and then flat. Smoothing 0. Leave the curve a little uneven, a perfect line sounds like a test tone.",
+  "Draw a one-shot pitch curve: start 36 to 60 semitones above a resting pitch of 100 to 250 Hz (estimate), fall in 60 to 200 ms, steep first and then flat. Smoothing 0. Leave the curve a little uneven, a perfect line sounds like a test tone.",
   "Level: attack 0 to 2 ms, end within 80 to 250 ms, no sustain.",
   "With noise or a saw use a band-pass of 24 dB per octave, resonance 50 to 75 %, and put the same curve on its cutoff.",
   "Add a second movement at another speed: a wobble that slows down, a filter that goes the other way, or a new random value for each hit.",
   "Give a sine some distortion, 6 to 12 dB, so that overtones follow the fall and small speakers can play it.",
   "Cut the lows at 150 to 300 Hz so that it never meets kick and bass.",
-  "Print it, bring the level up, then put a ping-pong delay with raised feedback on the audio and not in the patch.",
+  "Print it, bring the level up, then put a ping-pong delay with 40 to 65 % feedback (estimate) on the audio and not in the patch.",
   "Make 6 to 10 versions by redrawing the curve, then place two or three of them, not all."
  ],
  "settings": [
@@ -172,7 +172,7 @@
   },
   {
    "name": "Echo that each hit bends",
-   "change": "Single drum hits into a delay. A follower on the hit and a new random value per hit both move the time. Print a lot, keep a few. The ugly ones are good reversed."
+   "change": "Single drum hits into a delay. A level follower on the hit and a new random value per hit both move the time. Print a lot, keep a few. The ugly ones are good reversed."
   },
   {
    "name": "Another synthesis type each step",

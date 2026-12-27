@@ -6,7 +6,7 @@
  "choose": "Choose it for bass music, colour bass, heavy drops, and as single dark accents in techno or psytrance. Not for steady rolling lines, it takes the whole midrange.",
  "why": "When a sine and one of its own harmonics go into a clipper together, the clipper makes a full set of new harmonics whose pattern depends on their balance. Moving the level of just the one harmonic therefore changes the whole spectrum, as moving a mouth does. The sub stays apart, because it would lose its evenness in the clipper.",
  "steps": [
-  "Oscillator 1: a sine on the root. Restart its phase.",
+  "Oscillator 1: a sine on the root, 40 to 80 Hz (estimate). Restart its phase.",
   "Oscillator 2: one single higher harmonic of the same root (the 10th to 12th for a tearing sound, the 5th to 9th for a rounder one) at full amplitude, from a harmonic-series table parked exactly on a frame.",
   "Bring oscillator 2 from 0 up to about 70 %, where it is as loud as oscillator 1. This move is the growl. Draw it as an uneven shape in the rhythm, several rises and falls per bar.",
   "Lower the input of a soft clipper by 6 dB and give it 15 to 25 dB of drive.",
@@ -99,7 +99,7 @@
   {
    "name": "Motion rate, modern techno and neuro",
    "sweet": "1/16, a drawn looped curve",
-   "range": "1/32 to 1/8",
+   "range": "1/8 (slow) to 1/32 (fast)",
    "below": "a slow mouth, another style",
    "above": "a buzz without shape",
    "moves": "tempo",
@@ -153,7 +153,7 @@
   },
   {
    "name": "Colour from another groove",
-   "change": "Take a rendered reese, cut it below 200 Hz and dip the mids. Let a rhythmic bass sample drive its gain and a high-pass through two followers. Force all partials to a minor pentatonic scale, tame ringing, and fade back to the raw sound before a transition."
+   "change": "Take a rendered reese, cut it below 200 Hz and dip the mids. Let a rhythmic bass sample drive its gain and a high-pass through two level followers (each turns the loudness of the sample into a control curve). Force all partials to a minor pentatonic scale, tame ringing, and fade back to the raw sound before a transition."
   },
   {
    "name": "Comb growl",

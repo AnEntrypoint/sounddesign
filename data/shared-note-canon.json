@@ -14,7 +14,7 @@
   "Let a third voice take its place in the field from the pitches of the first two: scale both values to 0 to 1 and round them to four steps. It then only moves when they move.",
   "Hold the pitch of every voice until its next note starts.",
   "Send one incoming note to the transposition of all voices, so that a single key moves the whole web.",
-  "Give each voice its own sound or at least its own octave, pan and length. One reverb behind all."
+  "Give each voice its own sound or at least its own octave, pan and length (decay 80 to 400 ms, estimate). One reverb behind all."
  ],
  "settings": [
   {
@@ -104,7 +104,7 @@
   {
    "hear": "Notes slide or change while they ring",
    "cause": "the pitch runs freely behind the gate",
-   "fix": "sample and hold on the pitch, triggered by the note. Leave it out only if you want slides"
+   "fix": "sample and hold on the pitch (it takes a value and keeps it until the next trigger), fired by the note. Leave it out only if you want slides"
   },
   {
    "hear": "The derived voice stands still or jumps wildly",
@@ -141,7 +141,7 @@
   },
   {
    "name": "Tune and its shadow",
-   "change": "A slow LFO or a random value is written step by step into a small memory and snapped to a scale. One voice reads the present note, the other the one BEFORE it, each with its own rhythm: the tune chases itself. Move the reading place with another slow source. If that source loops, the tune loops too."
+   "change": "A slow LFO (repeating wave) or a random value is written step by step into a small memory and snapped to a scale. One voice reads the present note, the other the one BEFORE it, each with its own rhythm: the tune chases itself. Move the reading place with another slow source. If that source loops, the tune loops too."
   },
   {
    "name": "One row, three speeds",

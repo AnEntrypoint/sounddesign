@@ -114,7 +114,7 @@
   },
   {
    "name": "Beyond hearing",
-   "change": "The same loop with a frequency shift, up to about half of its range, on top of the rise in pitch, through a high-pass of 24 dB, over 8 bars. The shift adds range and metal. Let it peak a bar before the drop, fall, and then leave silence."
+   "change": "The same loop with a frequency shift of up to 2 to 5 kHz (estimate) on top of the rise in pitch, through a high-pass of 24 dB, over 8 bars. The shift adds range and metal. Let it peak a bar before the drop, fall, and then leave silence."
   },
   {
    "name": "Slice of the lead into a tone",

@@ -9,9 +9,9 @@
   "Load 8 to 16 short one-shots with hard fronts, or a drum loop cut at every hit, one per key.",
   "Give ALL of them the same envelope: attack 0, sustain 0, decay 30 to 90 ms, fade-out of 5 to 10 ms.",
   "Bring them to equal level within 3 dB, high-pass the kit at 250 Hz.",
-  "Play sixteenths. A held random value picks the sample, a second one the pitch, 2 to 5 semitones, a third the pan, 20 to 40 %.",
+  "Play sixteenths. A held random value (new at each hit, still in between) picks the sample, a second one the pitch, 2 to 5 semitones, a third the pan, 20 to 40 %.",
   "Open only 40 to 60 % of the steps by chance, and give 10 to 20 % of the hits a retrigger at 1/32 or 1/64.",
-  "Clipper of 2 to 4 dB, then one short echo or room for all.",
+  "Clipper of 2 to 4 dB, then one short echo or room of 0.3 to 0.8 s for all, 10 to 20 % (estimate).",
   "Record 3 to 5 minutes of the output alone. Loop the best 1 or 2 bars.",
   "Lay it 6 to 10 dB under the regular drums and duck it in quarters by 2 to 4 dB."
  ],

@@ -10,7 +10,7 @@
   "Set 8 taps over one bar, locked to the tempo, feedback 0.",
   "Give each tap a level, a pan and, if wanted, a pitch from the scale. The muted taps make the rhythm.",
   "Pan them left and right in turn, or centre, right, left, centre.",
-  "Loosen it: 54 to 58 % swing, 5 to 15 ms between left and right.",
+  "Loosen it: 54 to 58 % swing (the place of the second of two steps, 50 % is straight), 5 to 15 ms between left and right.",
   "For a bed raise the feedback of the WHOLE loop to 50 to 80 %, soften the attack of the source and play few notes.",
   "Let the times of the middle taps wobble slowly and very little. Leave the outer taps still.",
   "Low-pass behind the taps against small clicks, then a long reverb.",
@@ -171,7 +171,7 @@
   },
   {
    "name": "Rhythm from one hit",
-   "change": "A vocal chop or a single bongo. Four delays side by side, each fully wet with feedback 0, so each is exactly one copy, and a dry lane beside them. Places 3, 5, 7 and 10 sixteenths, or 11 for the last: numbers that do not divide each other. Every tap has its own place, centre, left, right, centre, and its own filter. Behind the group one ordinary echo of 4/16 with feedback repeats the whole figure."
+   "change": "A vocal chop or a single bongo. Four delays side by side, each fully wet with feedback 0, so each is exactly one copy, and a dry lane beside them. Places 3, 5, 7 and 10 sixteenths, or 11 for the last, so that no number divides another. Every tap has its own place, centre, left, right, centre, and its own filter. Behind the group one ordinary echo of 4/16 with feedback repeats the whole figure."
   },
   {
    "name": "Pluck that grows into a room",

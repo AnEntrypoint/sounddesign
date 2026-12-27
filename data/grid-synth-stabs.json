@@ -9,12 +9,12 @@
   "Write one rhythm of a bar on a plain pluck, all on the root. Leave at least a third of the steps empty.",
   "Decide for each hit what it is: pluck, chord, long tied note, sweep or blip.",
   "Copy the track once for each role and mute in every copy the notes of the others. Now no two layers sound together.",
-  "Build the pluck: saw, a sine modulator 12 semitones down with its output off, amp sustain 0, decay 90 to 180 ms. A low-pass with low resonance closes on its own envelope of 50 to 110 ms, so it shuts before the note ends.",
+  "Build the pluck: saw, a sine modulator 12 semitones down with its output off, amp sustain 0, decay 90 to 180 ms. A low-pass with low resonance closes from 2 to 5 kHz (estimate) on its own envelope of 50 to 110 ms, so it shuts before the note ends.",
   "Compress the pluck in one band at 30 to 50 % mix, add 3 to 6 dB of distortion (estimates). Render a low and a high octave, several takes, and keep the best.",
-  "Build the ticking saw: saw one or two octaves down, 2 voices, about 9 % detune, two low-passes on one 1/8 curve, fold distortion with moderate drive, chorus with much feedback and frozen rate, then a 24 dB low-pass with a sharper curve that starts fully closed. It cuts off the ring of the chorus.",
+  "Build the ticking saw: saw one or two octaves down, 2 voices, about 9 % detune, two low-passes from 150 to 400 Hz up by 2 to 4 octaves on one 1/8 curve (estimate), fold distortion with moderate drive, chorus with much feedback and frozen rate, then a 24 dB low-pass with a sharper curve that starts fully closed. It cuts off the ring of the chorus.",
   "Build the blip: a wavetable full of unlike frames, a new random position held for each note, multiband compression behind it.",
   "Put chords or long notes on the few remaining places.",
-  "Cut all layers below 200 Hz. Send all to one short reverb and one dotted eighth delay with lows cut.",
+  "Cut all layers below about 250 Hz. Send all to one short reverb and one dotted eighth delay with lows cut.",
   "Play four bars. Change one hit in the second or fourth."
  ],
  "settings": [
@@ -69,7 +69,7 @@
    "range": "4 to 20 %",
    "below": "stiff",
    "above": "soft",
-   "moves": "",
+   "moves": "percent of the detune control, roughly 5 to 12 cents (estimate)",
    "basis": "once"
   },
   {

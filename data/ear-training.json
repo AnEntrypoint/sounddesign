@@ -35,7 +35,7 @@
   {
    "name": "Error to aim for in balance",
    "sweet": "under 2 dB per stem",
-   "range": "3 to 1 dB",
+   "range": "1 to 3 dB",
    "below": "finer than the ear needs",
    "above": "your mixes miss in the same way",
    "moves": "levels first, then width",
@@ -44,9 +44,9 @@
   {
    "name": "Boost or cut in the first EQ drills",
    "sweet": "6 to 9 dB, one octave wide",
-   "range": "12 down to 2 dB",
-   "below": "you can not hear it yet",
-   "above": "trains nothing any more",
+   "range": "2 to 12 dB, going down with practice",
+   "below": "you can not hear it yet, under 6 dB in the first weeks",
+   "above": "too easy, trains nothing",
    "moves": "halve it when you hit 8 of 10",
    "basis": "estimate"
   },

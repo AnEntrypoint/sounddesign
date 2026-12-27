@@ -10,7 +10,7 @@
   "Set the resting pitch to the root of the track, or its fifth, between 43 and 55 Hz.",
   "Give the pitch a one-shot curve. It starts at 2 to 8 kHz, is under 200 Hz after 12 to 25 ms and reaches the resting pitch after 40 to 60 ms, up to 90 ms for a long sweep. Steep first, then flat, one bend and no wiggle.",
   "Put the last two points of the pitch curve on the same note, so that the tail stands still.",
-  "Draw the level curve: full at once, a dip of 2 to 5 dB at 5 to 15 ms, a rounded body, a smooth fall over the last 20 to 40 ms to exactly zero.",
+  "Draw the level curve: full at once, a dip of 2 to 4 dB at 5 to 15 ms (more if it booms), a rounded body, a smooth fall over the last 20 to 40 ms to exactly zero.",
   "Set the length by the bass: the tail ends at about the first sixteenth after the kick, or before the first bass note.",
   "Lay a click of 3 to 10 ms on top, 6 to 12 dB under the body. A sine alone sounds dull at the front, because a real click is more complex than one sine can be.",
   "Look at the sum on a scope beside a kick you trust. It should start rounded, with no needle at the front.",
@@ -102,7 +102,7 @@
  "right": [
   "On a loud system you hear one event: a knock that turns into weight.",
   "The tail can be sung or measured as one note. It does not slide.",
-  "The front of the wave is round, no single peak stands more than 1 to 2 dB above the body.",
+  "The front of the wave is round, its peak stands 0 to 2 dB above the body, 4 dB at most.",
   "Every hit draws the same picture on the scope."
  ],
  "faults": [
@@ -153,7 +153,7 @@
   },
   {
    "name": "Self-ringing filter as the body",
-   "change": "A steep low-pass with so much resonance that it whistles. Its cutoff falls from high to low with a very fast envelope. Mix a little oscillator or noise under it for a dirty, analog undertone. See techno-kick-and-rumble. Without the undertone it is the clean kick of early goa, a way for synths that have no sine wave. End the fall at 45 to 55 Hz."
+   "change": "A steep low-pass with so much resonance that it whistles. Its cutoff falls with the times of the sweep above. Mix a little oscillator or noise under it for a dirty, analog undertone. See techno-kick-and-rumble. Without the undertone it is the clean kick of early goa, a way for synths that have no sine wave. End the fall at 45 to 55 Hz."
   },
   {
    "name": "Level curves by style",
@@ -173,13 +173,13 @@
   },
   {
    "name": "Kick from one click",
-   "change": "No oscillator: a single click, one sample to 1 ms long, at the beat. Disperser with the centre at 80 to 150 Hz and its amount far up, 30 stages and more: all partials of the click arrive one after another, high ones first, and that already is a falling sweep. Transient shaper with the attack down 3 to 6 dB, a second disperser a little lower, gain of 12 dB and more, limiter, soft saturation. No envelope anywhere. Estimate: all numbers. Good for odd, hollow kicks, less for one that must be tuned. See all-pass-dispersion."
+   "change": "No oscillator: a single click, one sample to 1 ms long, at the beat. Disperser (a chain of all-pass filters that delays low partials more than high ones) with the centre at 80 to 150 Hz and its amount far up, 30 stages and more: the partials arrive one after another, high ones first: a falling sweep. Transient shaper with the attack down 3 to 6 dB, a second disperser a little lower, gain of 12 dB and more, limiter, soft saturation. No envelope anywhere. Estimate: all numbers. Good for odd, hollow kicks, less for one that must be tuned. See all-pass-dispersion."
   }
  ],
  "notes": [
   "Moving the late points of the level curve up gives more sustain. Lowering the early ones gives more snap for the same peak.",
   "A slightly triangular wave adds low mids for small speakers. A pure sine is cleaner and easier to fit to a bass.",
-  "In our own instrument hard hits bend further and carry more noise on all drums, but the kick keeps the same tuning on every hit.",
+  "Hard hits may bend further and carry more noise on all other drums. The kick keeps the same tuning on every hit.",
   "A kick stays almost the same for a whole track. Prepare it once with care, print it to one sample, and spend live modules and voices on sounds that change.",
   "Time is frequency in a sweep. A shorter tail removes boom, a fade-in removes click, a dip in the middle removes body. Do it here before you reach for an EQ or a compressor.",
   "The first milliseconds of a sweep stand out in level. Lower them in the level curve first. Otherwise a limiter reacts to them and not to the body, and differently at each pitch.",
@@ -189,7 +189,7 @@
   "Play the finished synth kick on neighbouring notes against the bass and choose by ear. It need not be the root: in D the kick may stand on G.",
   "A triangle brings a few more harmonics and works as well as a sine. Other waves rarely fit.",
   "Make the simple kick yourself and do not look for it. Resynthesis and random tools give noisy, thin results and lose the body. Building the same clean fall of a sine many times teaches more than a thousand samples.",
-  "On one control for the start height of the sweep nearly all character lies in the top 20 %: lower is goa, the very top is a modern click. About 97 % was one favourite. Give that part of the way more travel.",
+  "On one control for the start height of the sweep nearly all character lies in the top 20 %: lower is goa, the very top is a modern click. Begin at about 97 %. Give that part of the way more travel.",
   "The time to the resting pitch is a share of the length: a quarter of a long kick, a half of a kick that is only one sixteenth long. Both come to about 50 ms.",
   "Body, punch and click as layers of their own: layered-kick.",
   "To improve a kick that disappoints switch drive, EQ and click off. Then in this order: length, resting pitch, sweep, level of the front, click, and drive only if it is still missed. Length alone often brings most of the gain.",

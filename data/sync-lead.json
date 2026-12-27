@@ -7,14 +7,14 @@
  "why": "The slave wave is started again at each cycle of the master, so the period, and the pitch you hear, is that of the master. The slave frequency only decides the shape inside the period and puts a broad peak near itself. Sweeping it moves that peak like a formant, with the hard corner of the restart adding brightness.",
  "steps": [
   "Set a master saw or square at the note. Its output may stay off.",
-  "Set a slave saw, synced to the master, 7 to 12 semitones above it.",
+  "Set a slave saw, hard synced to the master (each cycle of the master starts it again), 7 to 12 semitones above it.",
   "Send a one-shot envelope to the slave pitch: depth 12 to 24 semitones, attack 0 to 5 ms, decay 200 to 500 ms, sustain 20 to 40 %. Level: attack 0 to 3 ms, sustain 70 to 100 %, release 50 to 120 ms (estimate).",
   "Mix the plain master in at 20 to 40 % if the note is thin.",
   "Close a 12 dB low-pass at 5 to 8 kHz to round the corner. Follow the keys by about half.",
   "Let velocity set the depth of the sweep.",
   "Play legato with 20 to 60 ms glide. On tied notes do not restart the sweep.",
   "Add a slow small movement to the slave pitch, 0.1 to 0.4 Hz and 1 to 3 semitones.",
-  "Finish with a short delay, a little chorus and a cut below 150 Hz."
+  "Finish with a delay of 1/16 to dotted 1/8 at 10 to 20 % mix, a chorus at 10 to 20 % (estimates) and a cut below 150 Hz."
  ],
  "settings": [
   {
@@ -116,7 +116,7 @@
  "faults": [
   {
    "hear": "Whistles that run the wrong way",
-   "cause": "aliasing",
+   "cause": "aliasing: harmonics above half the sample rate fold back down",
    "fix": "use oversampling or a corrected sync, less depth on high notes"
   },
   {

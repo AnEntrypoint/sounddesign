@@ -2,11 +2,11 @@
  "slug": "lfos-on-lfos",
  "title": "LFOs that move each other",
  "section": "synthesis",
- "summary": "A second LFO on the speed, depth, phase or shape of the first. A held note gets phrases, rushes and drags and never quite repeats, without any random source.",
+ "summary": "A second LFO (a repeating curve that moves a setting) on the speed, depth, phase or shape of the first. A held note gets phrases, rushes and drags and never quite repeats, without any random source.",
  "choose": "For long held notes, ambient, glitch textures and leads that should live by themselves. For a groove one LFO on all targets is clearer, it reads as a single gesture. If the ear shall learn the pattern take lfo-as-sequencer.",
  "why": "One regular movement is learned in two rounds. When its speed or depth is moved by another one of unequal length the sum takes many rounds to come back. All parts are still smooth and locked, so it sounds played and not random.",
  "steps": [
-  "LFO one on the target: a sine or falling ramp, 2 to 6 Hz, or 1/8 in time.",
+  "LFO one on the target, for example a filter cutoff: a sine or falling ramp, 2 to 6 Hz, or 1/8 in time.",
   "LFO two on the SPEED of LFO one: 0.1 to 0.3 Hz, depth up to half of the speed.",
   "In time with the song let it change only in whole ratios: half, two, three, four times.",
   "Switch off the phase lock of LFO one, or each change of speed clicks.",
@@ -16,6 +16,15 @@
   "Record 3 minutes, keep the best bars."
  ],
  "settings": [
+  {
+   "name": "First LFO on a cutoff",
+   "sweet": "2 to 6 Hz, 12 to 24 semitones deep",
+   "range": "0.5 to 12 Hz, 4 to 48 semitones",
+   "below": "hardly a movement",
+   "above": "a flutter that falls silent or whistles at the ends",
+   "moves": "less depth with more resonance",
+   "basis": "estimate"
+  },
   {
    "name": "Speed of the second LFO",
    "sweet": "0.1 to 0.3 Hz",

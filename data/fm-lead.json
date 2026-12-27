@@ -7,7 +7,7 @@
  "why": "One sine moving the phase of another gives sidebands around the carrier, spaced by the modulator frequency. Two sines are few enough partials that a folder or clipper makes ordered new ones instead of noise. A chorus before the distortion gives the distortion a slightly moving input, so even a short static note has a living tail. The resonant high-pass after it decides which part of that spectrum is loud, which the ear follows like a melody of its own.",
  "steps": [
   "Set a sine carrier. Add a sine modulator 24 semitones lower with its own output off. Use one voice, legato, with 5 to 20 ms of glide.",
-  "Raise the FM depth until the tone is clearly edgy but the pitch is still certain, about index 2 to 4. Level: attack 0 to 2 ms, sustain 60 to 80 %, release 30 to 80 ms (estimate).",
+  "Raise the FM depth until the tone is clearly edgy but the pitch is still certain, about index 2 to 4 (index 1 swings the phase by a sixth of a turn). Level: attack 0 to 2 ms, sustain 60 to 80 %, release 30 to 80 ms (estimate).",
   "Put a 24 dB high-pass right after the oscillators, cutoff about one to two octaves below the carrier, resonance about 80 %. It thins the lows before they reach the distortion.",
   "Add a chorus with a very slow rate, 0.05 to 0.3 Hz, at 20 to 40 % mix. Keep it before the distortion.",
   "Add a wavefolder with about 20 dB of drive but only 25 % mix, so the clean tone stays in charge.",

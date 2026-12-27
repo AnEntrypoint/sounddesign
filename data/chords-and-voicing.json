@@ -6,7 +6,7 @@
  "choose": "Use it for intros, breaks, pads and anything with a progression. While a bass stays on one root keep to the root chord, see melody-and-scale. For the sound of a stab see dark-chord-stab and gated-chord-lead.",
  "why": "Notes that lie close together in a low register rub and blur. The same notes spread over several octaves each get a place, and the ear can follow every voice. A steady pace of changes becomes a rhythm of its own that the listener leans on, and a change off that pace is heard as a mistake.",
  "steps": [
-  "Choose one key and build triads only from its notes: take a scale note, skip one, take the next, skip one.",
+  "Choose one key and build triads (chords of three notes) only from its notes: take a scale note, skip one, take the next, skip one.",
   "In C minor this gives C minor, G minor and E flat major among others. Major chords inside a minor key are normal.",
   "Find a row of two to four chords on a plain piano sound. Decide the order by ear.",
   "Fix one pace: a change every half bar, every bar or every two bars.",
@@ -159,7 +159,7 @@
   },
   {
    "name": "One note moves the chord",
-   "change": "A minor triad runs as an arpeggio, for example C, D sharp, G. In the third or fourth round only its fifth goes up a semitone, G to G sharp. The shape stays and the harmony moves. As held rave chords it works the same: C, D sharp, G and then C, D sharp, G sharp, which is the major chord a minor sixth up with C at the bottom. That inversion makes it sound darker, and since both chords hold the root the bass can stay on its one note. For breaks, as contrast to a technical main part."
+   "change": "A minor triad runs as an arpeggio, for example C, D sharp (the same key as E flat), G. In the third or fourth round only its fifth goes up a semitone, G to G sharp. The shape stays and the harmony moves. As held rave chords it works the same: C, D sharp, G and then C, D sharp, G sharp, which is the major chord a minor sixth up with C at the bottom. That inversion makes it sound darker, and since both chords hold the root the bass can stay on its one note. For breaks, as contrast to a technical main part."
   },
   {
    "name": "Two chord world",
@@ -184,7 +184,7 @@
   "Open voicing: raise the third of a minor triad by an octave, C, G, D sharp above. Three notes then sound wide and clear, and the movement of each one can be heard.",
   "A round of four bass roots can carry the harmony of a whole track. An arpeggio that stays on one chord above it is correct, one that moves with the roots is stronger.",
   "A chord on each key and a name on it: progressions are then written as single notes. Store the set and transpose it. Begin with minor triads and versions with one note moved up.",
-  "The chord part can also feed its own arpeggio: its notes in 1/16 or 1/32 over a few octaves, with echo, printed.",
+  "The chord part can also feed its own arpeggio: its notes in 1/16 or 1/32 over a few octaves, with echo, recorded to audio.",
   "Chords cost time. On one note a track is quick, since everything sits on it. With a moving bass each section has to keep power, hook and mood by itself. Keep kick, bass and drive exactly as hard as in a hard track, then even a sweet tune does not turn soft. It is worth it: more people stay, and older psytrance had more such changes.",
   "Parallel chords: record ONE chord and play the sample at other pitches. All voices move by the same interval, so some notes leave the scale, and that is the sound of early rave, house and jungle. Far simpler than writing each chord, and wrong where the harmony shall flow.",
   "A quick start: let a generator write chords from the scale, then move single notes by ear until the row is yours. Repeated chord hits stay alive with strengths that differ from hit to hit.",

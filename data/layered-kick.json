@@ -12,7 +12,7 @@
   "Click: the first 5 to 10 ms of a sampled kick or stick, pitch fixed, 6 to 12 dB under the body.",
   "Listen to each once alone, then balance with levels and envelopes only.",
   "Separate: high-pass the punch at 80 to 100 Hz and the click at 1 kHz, take the highs off the body above 300 Hz (Hz are estimates).",
-  "Slow compressor attack of 20 to 30 ms on the body, a fast one of 1 ms on the punch, 3 to 6 dB of distortion on the click. Then one volume curve over the sum: that is the outline of the kick.",
+  "Slow compressor attack of 20 to 30 ms on the body, a fast one of 1 ms on the punch, 2 to 4 dB of reduction each (0 to 6, estimate), 3 to 6 dB of distortion on the click. Then one volume curve over the sum: that is the outline of the kick.",
   "Print one hit, cut the tail to the first bass note, check it on a scope beside a kick you trust."
  ],
  "settings": [
@@ -45,8 +45,8 @@
   },
   {
    "name": "Level of the click",
-   "sweet": "6 to 12 dB under the body",
-   "range": "0 to 24 dB under",
+   "sweet": "-12 to -6 dB against the body",
+   "range": "-24 to 0 dB",
    "below": "not heard on small speakers",
    "above": "uses the headroom",
    "moves": "style: less for goa and dark",

@@ -74,7 +74,7 @@
    "name": "Kept share",
    "sweet": "5 to 20 %",
    "range": "1 to 50 %",
-   "below": "none",
+   "below": "good moments are thrown away too",
    "above": "filler stays in",
    "basis": "estimate",
    "moves": ""
@@ -127,7 +127,7 @@
   },
   {
    "name": "Random tables",
-   "change": "One clock advances a pitch table and a colour table of different lengths through a scale quantiser: 4 against 5 steps repeats only after 20 notes."
+   "change": "One clock advances a pitch table and a colour table of different lengths through a scale quantiser, which moves each value to the nearest note of the scale: 4 against 5 steps repeats only after 20 notes."
   },
   {
    "name": "Chord noise machine",
@@ -139,7 +139,7 @@
   },
   {
    "name": "One drifting voice into a clocked echo",
-   "change": "A digital oscillator on the root, its tone moved by a slow LFO of small depth, through a filter and a level stage. A few notes in Phrygian into an echo that runs on the sequencer's clock, its settings lightly modulated. The echo makes the rhythm while the tone drifts under it."
+   "change": "A digital oscillator on the root, its tone moved by a slow LFO of small depth, through a filter and a level stage. A few notes in Phrygian (0, 1, 3, 5, 7, 8, 10 semitones) into an echo that runs on the sequencer's clock, its settings lightly modulated. The echo makes the rhythm while the tone drifts under it."
   },
   {
    "name": "Still pitch, moving tone",
@@ -186,7 +186,7 @@
   "Turn delay and reverb off when you record a random patch that will be cut on the grid. Add them again on the finished cut.",
   "Different scaling curves per target hide that all movement comes from one random source.",
   "Record dry and wet in the same pass, since a random patch never repeats. The dry take serves as a sharp part, the wet one as scenery.",
-  "A scale limit with few notes, root, third and seventh, is the switch between music and noise. Place it behind the slew, so slides step through the notes.",
+  "A scale limit with few notes, root, third and seventh, is the switch between music and noise. Place it behind the slew (the smoothing of jumps), so slides step through the notes.",
   "One random module can drive times, pitch, FM depth, filter, echo and grains. All of it changes at the end of a cycle, which sounds composed. Give each target its own amount.",
   "Keep a mute and a low output level in front of the speakers while you patch, and look at a modulation on a scope before you listen.",
   "Lock all chance to the tempo: gates, decays and cutoffs then sit in the groove. Judge it over kick and bass, not alone. If it is too loose, take evenly spread hits for the gates and leave only the tone to chance.",

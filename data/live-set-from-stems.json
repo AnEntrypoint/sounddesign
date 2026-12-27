@@ -2,7 +2,7 @@
  "slug": "live-set-from-stems",
  "title": "A set from your own stems",
  "section": "work",
- "summary": "Finished tracks cut into a few stems and loops, so that a set plays by itself and can be broken open at any moment.",
+ "summary": "Finished tracks cut into a few stems (one audio file for each group) and loops, so that a set plays by itself and can be broken open at any moment.",
  "choose": "For a live or DJ set with your own music. If you want to play sounds and not tracks, see live-performance. If you only mix finished tracks of others, the parts on lows, tempo and controls still hold.",
  "why": "Four stems give most of what can be done on a stage with two hands: mute, filter, swap lows, throw into echo. If each block starts the next one by itself, doing nothing is a safe state, and that frees the head for the few moves that count.",
  "steps": [

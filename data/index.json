@@ -31,7 +31,7 @@
    "section": "synthesis",
    "page": "synthesis/envelopes.html",
    "data": "data/envelopes.json",
-   "summary": "A curve started by each note that moves level, cutoff, FM amount or any other value. Its first 50 ms decide whether a sound reads as struck, plucked, blown or bowed.",
+   "summary": "A curve started by each note that moves level, filter cutoff, FM depth or any other value. Its first 50 ms decide whether a sound reads as struck, plucked, blown or bowed.",
    "terms": [
     "adsr",
     "attack",
@@ -114,7 +114,7 @@
    "section": "synthesis",
    "page": "synthesis/lfo-shapes.html",
    "data": "data/lfo-shapes.json",
-   "summary": "A repeating curve that moves a setting. Shape, rate, start point and depth decide whether it reads as breathing, rhythm, wobble, siren or a new tone.",
+   "summary": "An LFO (low-frequency oscillator) is a repeating curve that moves a setting. Shape, rate, start point and depth decide whether it reads as breathing, rhythm, wobble, siren or a new tone.",
    "terms": [
     "lfo",
     "wobble",
@@ -135,7 +135,7 @@
    "section": "synthesis",
    "page": "synthesis/lfo-as-sequencer.html",
    "data": "data/lfo-as-sequencer.json",
-   "summary": "A drawn curve of steps and ramps that plays notes, gates or accents from one held key. Fast to draw, always in key when rows and depth match, and one pattern can feed many targets.",
+   "summary": "An LFO (a repeating curve that moves a setting), drawn as steps and ramps, plays notes, gates or accents from one held key. Fast to draw, always in key when rows and depth match, and one pattern can feed many targets.",
    "terms": [
     "step lfo",
     "drawn lfo",
@@ -153,7 +153,7 @@
    "section": "synthesis",
    "page": "synthesis/lfos-on-lfos.html",
    "data": "data/lfos-on-lfos.json",
-   "summary": "A second LFO on the speed, depth, phase or shape of the first. A held note gets phrases, rushes and drags and never quite repeats, without any random source.",
+   "summary": "A second LFO (a repeating curve that moves a setting) on the speed, depth, phase or shape of the first. A held note gets phrases, rushes and drags and never quite repeats, without any random source.",
    "terms": [
     "cross modulation",
     "lfo rate modulation",
@@ -208,7 +208,7 @@
    "section": "synthesis",
    "page": "synthesis/macros-and-playable-range.html",
    "data": "data/macros-and-playable-range.json",
-   "summary": "One control that moves several settings along chosen curves between chosen ends. It turns a patch into something that can be played, automated and varied without breaking.",
+   "summary": "One control, a macro, moves several settings along chosen curves between chosen ends and turns a patch into something that can be played, automated and varied without breaking.",
    "terms": [
     "macro",
     "mod wheel",
@@ -323,7 +323,7 @@
    "section": "synthesis",
    "page": "synthesis/phaser-filters.html",
    "data": "data/phaser-filters.json",
-   "summary": "A row of notches cut into a spectrum and moved. Slow it is a colour, frozen per note it speaks, and moved at the speed of the note it makes a tone like FM.",
+   "summary": "A row of notches, narrow gaps, cut into a spectrum and moved. Slow it is a colour, frozen per note it speaks, and moved at the speed of the note it makes a tone like FM.",
    "terms": [
     "notch",
     "all-pass",
@@ -340,7 +340,7 @@
    "section": "synthesis",
    "page": "synthesis/formants-and-vowels.html",
    "data": "data/formants-and-vowels.json",
-   "summary": "Two or three resonant peaks at fixed places make any rich tone sound like a mouth. Moving them makes it speak, whatever note is played.",
+   "summary": "Two or three resonant peaks at fixed places, the formants, make any rich tone sound like a mouth. Moving them makes it speak, whatever note is played.",
    "terms": [
     "talking",
     "vowel filter",
@@ -359,7 +359,7 @@
    "section": "synthesis",
    "page": "synthesis/spectral-filtering.html",
    "data": "data/spectral-filtering.json",
-   "summary": "Working on a sound partial by partial or band by band: a drawn gain curve over frequency, partials removed, each partial with its own decay, delay or phase, or all partials pulled onto a scale. It makes shapes that no ordinary low-pass can make.",
+   "summary": "Working on a sound partial by partial (its single sine tones) or band by band: a drawn gain curve over frequency, partials removed, each partial with its own decay, delay or phase, or all partials pulled onto a scale. It makes shapes that no ordinary low-pass can make.",
    "terms": [
     "spectral",
     "partials",
@@ -492,7 +492,7 @@
    "section": "synthesis",
    "page": "synthesis/fm-ratios-and-operators.html",
    "data": "data/fm-ratios-and-operators.json",
-   "summary": "The ratio between modulator and carrier decides whether FM sounds like a string, a reed, a bell or scrap metal. More operators add layers, each with its own envelope.",
+   "summary": "The ratio between modulator (the oscillator that moves the other) and carrier (the one you hear) decides whether FM sounds like a string, a reed, a bell or scrap metal. More operators, as these oscillators are called, add layers, each with its own envelope.",
    "terms": [
     "ratio",
     "coarse",
@@ -714,7 +714,7 @@
    "section": "synthesis",
    "page": "synthesis/granular.html",
    "data": "data/granular.json",
-   "summary": "Playing a recording as many short pieces. Position, length, density and randomness of the pieces decide whether it is a stutter, a rhythm, a cloud or a steady pad.",
+   "summary": "Playing a recording as many short pieces, the grains. Position, length, density and randomness of the pieces decide whether it is a stutter, a rhythm, a cloud or a steady pad.",
    "terms": [
     "grains",
     "cloud",
@@ -3593,7 +3593,7 @@
    "section": "mix",
    "page": "mix/mix-from-stems.html",
    "data": "data/mix-from-stems.json",
-   "summary": "The project is printed to seven or eight stems and mixed once more in an empty session, with all faults repaired before anything reaches the master.",
+   "summary": "The project is printed to seven or eight stems, one audio file for each group, and mixed once more in an empty session, with all faults repaired before anything reaches the master.",
    "terms": [
     "stem mix",
     "export stems",
@@ -3643,7 +3643,7 @@
    "section": "music",
    "page": "music/psytrance-grid.html",
    "data": "data/psytrance-grid.json",
-   "summary": "The top layer of full-on psytrance: many short sounds that share one rhythm so tightly that they read as one talking machine.",
+   "summary": "The top layer of full-on, the fast and driving kind of psytrance: many short sounds that share one rhythm so tightly that they read as one talking machine.",
    "terms": [
     "grid",
     "sequence layering",
@@ -3986,7 +3986,7 @@
    "section": "music",
    "page": "music/probability-and-sequencers.html",
    "data": "data/probability-and-sequencers.json",
-   "summary": "Letting chance choose notes, colours or gaps inside fences you set. The machine offers, you choose and print.",
+   "summary": "Letting chance choose notes, colours or gaps inside fences you set. The machine offers, you choose and record.",
    "terms": [
     "chance",
     "generative",
@@ -4005,7 +4005,7 @@
    "section": "music",
    "page": "music/random-melodies.html",
    "data": "data/random-melodies.json",
-   "summary": "A random or looping value, forced onto a few allowed notes and fired by a gate with a rhythm of its own. One held key writes endless lines, and the good ones are printed.",
+   "summary": "A random or looping value, forced onto a few allowed notes and fired by a gate with a rhythm of its own. One held key writes endless lines, and the good ones are recorded.",
    "terms": [
     "random melody",
     "generative melody",
@@ -4098,7 +4098,7 @@
    "section": "music",
    "page": "music/beat-from-loops.html",
    "data": "data/beat-from-loops.json",
-   "summary": "Loops and one-shots from a library cut down to the few hits that carry the idea, brought to one key and tempo, and rebuilt into a groove of your own.",
+   "summary": "Loops and one-shots (single hits) from a library cut down to the few hits that carry the idea, brought to one key and tempo, and rebuilt into a groove of your own.",
    "terms": [
     "hip hop",
     "boom bap",
@@ -4612,7 +4612,7 @@
    "section": "work",
    "page": "work/live-set-from-stems.html",
    "data": "data/live-set-from-stems.json",
-   "summary": "Finished tracks cut into a few stems and loops, so that a set plays by itself and can be broken open at any moment.",
+   "summary": "Finished tracks cut into a few stems (one audio file for each group) and loops, so that a set plays by itself and can be broken open at any moment.",
    "terms": [
     "dj set",
     "live set",

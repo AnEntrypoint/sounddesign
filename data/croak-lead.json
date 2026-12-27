@@ -6,7 +6,7 @@
  "choose": "Choose it for long tied squelches, organic answers and forest or psydub leads. For quick single hits take filter-squelch. For a smooth talking lead take acid-lead or formants-and-vowels. It has no low end and should not replace a bass.",
  "why": "Cycles that come 15 to 60 times a second are heard one by one and as a note at the same time. Every cycle strikes the resonant filter anew, so the filter speaks in little knocks. If the wave has no low harmonics, a closed filter is silent and the sound can be played like an instrument.",
  "steps": [
-  "Take a saw 3 to 5 octaves below normal. On C3 it should run at 15 to 40 Hz.",
+  "Take a saw 3 to 5 octaves below normal and play it where it runs at 15 to 40 Hz: C3 to D sharp 4 with 3 octaves, C5 to D sharp 6 with 5.",
   "Remove its harmonics below about number 20 in the wave editor. A high-pass inside the oscillator takes out what is left.",
   "Put a 24 dB band-pass behind it, resonance 60 to 85 %, a little drive.",
   "Behind that an all-pass smear or diffuser, 20 to 50 % wet, for moisture.",
@@ -14,7 +14,7 @@
   "Slow chaos or smoothed random on the cutoff, 3 to 8 semitones.",
   "Another, independent one on pitch, depth on a second macro: 0 for clear notes, 2 to 7 semitones for squelchy ones.",
   "Mono, legato, 50 to 150 ms glide. Write long tied notes with rests.",
-  "A little delay, dotted, lows cut.",
+  "A little delay, dotted 1/8 at 15 to 25 % mix, lows cut at 300 Hz (estimate).",
   "Play both macros for some minutes and cut out the best phrases."
  ],
  "settings": [

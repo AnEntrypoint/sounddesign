@@ -4,7 +4,7 @@
  "section": "fx",
  "summary": "A reverb that is played, fed back, frozen or reversed makes tones, swells and builds of its own out of one short pluck.",
  "choose": "Take it for transitions, scenes and one-shots. To place a sound in a room use reverb-choices. For effects that sing by themselves see feedback-sound-design, for an octave glow shimmer-reverb.",
- "why": "A reverb is a crowd of short delays with feedback. If they stand still and close it rings like metal, if they are smeared it is a cloud, if nothing leaves the loop it is a pad. Moving any of its values while sound is inside bends that sound. A follower on the input can open or close all this in time with the hit.",
+ "why": "A reverb is a crowd of short delays with feedback. If they stand still and close it rings like metal, if they are smeared it is a cloud, if nothing leaves the loop it is a pad. Moving any of its values while sound is inside bends that sound. A follower on the input, which turns loudness into a control curve, can open or close all this in time with the hit.",
  "steps": [
   "Use a rich, very short source: one square wave with a pluck of 20 to 80 ms, almost a tick when dry. A sine gives the room little to work on.",
   "Cut the lows at 250 to 400 Hz IN FRONT of the reverb, so the sub never reaches the room.",
@@ -151,7 +151,7 @@
   },
   {
    "name": "Pad from one click of tone",
-   "change": "A sine tuned very high to the root, decay 10 to 40 ms, no sustain. A richer wave gives a richer pad. Into a convolution reverb with a large hall, 100 % wet, its input or output 6 to 12 dB down, since a fully wet hall gets loud. BEHIND it a new level envelope, attack 0.5 to 2 s, release 3 to 6 s, so that the pluck is never heard, only the body. Then ping-pong at 1/4 and a second reverb. The room is the oscillator. Estimate: the numbers except the mix and the 1/4."
+   "change": "A sine tuned very high to the root, decay 10 to 40 ms, no sustain. A richer wave gives a richer pad. Into a convolution reverb (it uses a recorded room, see impulse-responses) with a large hall, 100 % wet, its input or output 6 to 12 dB down, since a fully wet hall gets loud. BEHIND it a new level envelope, attack 0.5 to 2 s, release 3 to 6 s, so that the pluck is never heard, only the body. Then ping-pong at 1/4 and a second reverb. The room is the oscillator. Estimate: the numbers except the mix and the 1/4."
   }
  ],
  "notes": [

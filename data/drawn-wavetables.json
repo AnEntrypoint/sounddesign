@@ -10,7 +10,7 @@
   "Give both end frames their final sound: a low band-pass in the first and a high one in the last, a phase smear of opposite sign, or 1 and 8 repeats of the cycle.",
   "Listen to both ends. They are the limits of the later sweep, so both have to sound good.",
   "Let the tool fill the frames between. 8 to 16 clearly different frames are enough, 256 for a filter sweep.",
-  "Processes over the whole table go in this order: window that brings both ends of the cycle to zero, band-pass, fold, low-pass against the fizz.",
+  "Processes over the whole table go in this order: window that brings both ends of the cycle to zero, band-pass, fold (peaks bent back on themselves, see waveshaping-and-folding), low-pass against the fizz.",
   "Bring all frames to equal loudness, line up the phase of the fundamentals, remove offset.",
   "Go through the table slowly on a LOW note and mark dead or quiet places. Change the order of the frames or lift these few with a little drive.",
   "Play it: position by a new random value per note, by an envelope of 60 to 500 ms, or by an LFO of 1 to 4 bars."
@@ -48,7 +48,7 @@
    "sweet": "from harmonic 2 to 4 up to harmonic 16 to 32",
    "range": "harmonic 1 to 64",
    "below": "dull",
-   "above": "fizz, aliasing in high notes",
+   "above": "fizz, and false tones on high notes",
    "moves": "register",
    "basis": "estimate"
   },

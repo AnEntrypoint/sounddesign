@@ -10,7 +10,7 @@
   "Collect 4 to 8 sounds with different length and height. Trim each start.",
   "Write one bar with accents off the kick. Then mute a third of the hits.",
   "Give low hits the middle and small ones places at 20 to 60 % left and right.",
-  "High-pass the group at 150 to 300 Hz and cut its level when the lead enters.",
+  "High-pass the group at 150 to 300 Hz and lower it by 2 to 4 dB when the lead enters.",
   "For life: send the group to a chance-driven retrigger effect whose dry path is blocked, and print several minutes of only its output.",
   "Keep the best one or two bars. Place them against the dry drums.",
   "Change one detail every 2 or 4 bars, for example a reversed hit or a muted one."
@@ -209,7 +209,7 @@
   "A drawn volume curve in tempo, 1/16 with a quick front, on hats, loops or bass tightens their tails, above all BEHIND a distortion, which swells body and tail until all hits stick together, and lets the fronts of the others through. Alone it seems small, in the mix it decides.",
   "Give each voice of a drum machine its own channel, and see that the doubled sum is muted. The snare can then have its own drive and one stab its own echo. The kick channel alone feeds the ducking.",
   "A pattern with separate sounds beats a printed loop: swap the kick, mute the bass, change the rhythm. After each swap match the level again.",
-  "When effects have eaten the body of a hit layer an untreated ordinary one on the same triggers, about half and half, and leave the effects as they are.",
+  "When effects have eaten the body of a hit, layer an untreated ordinary one on the same triggers, about half and half, and leave the effects as they are.",
   "Two layers, two jobs: an ordinary loop holds the groove, a second one with random pitch gives the psychedelic part. Neither has to do both.",
   "Check percussion with a tone against the bass note as soon as the groove stands. A clash is often noticed only weeks later.",
   "For a template: group one holds closed hat, offbeat open hat, snare and a clap-like second snare, which hardly change from track to track. Group two holds the odd and atmospheric percussion that gives each track its face. A third folder: crashes and big hits with reverb, ready to be reversed.",

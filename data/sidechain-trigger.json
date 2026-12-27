@@ -8,10 +8,10 @@
  "steps": [
   "Send a copy of the kick to a channel of its own. Turn its fader fully down: nobody hears it.",
   "On it: a transient shaper at its fastest setting, attack up, sustain down.",
-  "Then a gate with look-ahead. Shorten its hold until only the first tiny tick is left.",
+  "Then a gate with look-ahead, which reads the sound a few ms before it plays. Shorten its hold until only the first tiny tick is left.",
   "Gain until the tick reaches full scale.",
   "Take the detector signal of the compressor from this channel BEFORE the fader.",
-  "Compressor on the part to be ducked: peak detector, left and right linked, attack as fast as it goes, look-ahead 2 to 3 ms.",
+  "Compressor on the part to be ducked: peak detector, left and right linked, attack as fast as it goes, look-ahead 2 to 3 ms, ratio 10 to 1 or more, threshold so low that each tick reaches the full depth (both estimates).",
   "Set hold and release until the gap grooves. To see it, put white noise on the ducked channel for a moment and look at it on a scope beside the kick.",
   "Set the depth to silence first, listen with a long reverb on the part, then turn the depth back."
  ],

@@ -3,7 +3,7 @@
  "title": "Tone into rhythm",
  "section": "fx",
  "summary": "A lead note falls until its single waves are heard as separate hits, and lands as a groove on the grid. The wave shape of the tone is the pattern of the rhythm.",
- "choose": "For the step from a break into a drop, or as the start of a drum pattern. It needs a moment without other tuned parts. For the way up, from beat to tone, see risers. For repeats of one tiny sample see granular-pitched-microsound.",
+ "choose": "For the step from a break into a drop, or as the start of a drum pattern. It needs a moment without other tuned parts. For the way up, from beat to tone, see loop-riser. For repeats of one tiny sample see granular-pitched-microsound.",
  "why": "Pitch and tempo are one scale. 142 beats a minute are 2.37 beats a second, a very low tone. Below about 20 waves a second the ear counts, above it hears a note. A wave with several sharp corners in one cycle is a bright tone when fast and a pattern of clicks when slow.",
  "steps": [
   "Work out the speed of the bar: BPM / 60 is one beat in Hz, divided by 4 it is one bar. 142 BPM gives 2.367 and 0.5917 Hz.",
@@ -19,7 +19,7 @@
   {
    "name": "End speed",
    "sweet": "BPM / 240 Hz: one cycle is one bar",
-   "range": "BPM / 60 to BPM / 480 Hz",
+   "range": "BPM / 480 to BPM / 60 Hz",
    "below": "longer than two bars, the pattern is lost",
    "above": "one cycle per beat: a plain pulse",
    "moves": "tempo. Type it with four or more decimals",
@@ -119,7 +119,7 @@
   },
   {
    "name": "Rhythm into tone",
-   "change": "The way back: raise the same control. A groove speeds up into a lead that holds the pattern in its tone. See risers."
+   "change": "The way back: raise the same control. A groove speeds up into a lead that holds the pattern in its tone. See loop-riser."
   },
   {
    "name": "Percussive tone that slows into the groove",

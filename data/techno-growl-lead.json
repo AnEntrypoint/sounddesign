@@ -11,13 +11,13 @@
   "One macro moves the level of oscillator 2 from 0 to about 70 %, where both are about equally loud.",
   "Soft clip with high drive, 18 to 30 dB, and its input turned down until the bottom of the sweep is almost clean.",
   "Level attack of 20 to 80 ms, so the bare low sine at the start isn't heard.",
-  "Low cut at 100 to 150 Hz, reverb behind it.",
+  "Low cut at 100 to 150 Hz, behind it a reverb of 1.5 to 4 s at 10 to 25 % (estimate).",
   "Hold one note of 2 to 4 bars and draw several rises and falls of the macro, each version another curve.",
   "Render dry, keep only the best part, often the first sweep or the middle. Build the riff from such cuts. Duck it with the kick, sharpen its front with a transient shaper.",
   "PLAYED LEAD. Saw 1: phase randomness 0, never detuned. Saw 2: four voices, 2 % detune, random phase, fine tune slightly off.",
   "Both through a low-pass, resonance 0, fairly open at 2 to 5 kHz, then a 24 dB high-pass at 120 to 200 Hz.",
   "One wheel raises the fine tune of saw 2 from 3 to about 30 cents and opens the low-pass. The pitch wheel has 1 semitone.",
-  "Hard clip almost to the limit at 85 to 95 % mix, volume down, chorus with frozen rate and lows cut, a second shaper for grit, low cut, much very large reverb on a send.",
+  "Hard clip almost to the limit at 85 to 95 % mix, volume down, chorus with frozen rate and lows cut, a second shaper for grit, low cut, a very large reverb on a send, 5 to 10 s, at 20 to 40 % (estimate).",
   "Few notes, octaves alternating, repeated. Record many passes of the wheel and keep the best bars."
  ],
  "settings": [
@@ -72,7 +72,7 @@
    "range": "0 to 6 %",
    "below": "stiff",
    "above": "no grounding",
-   "moves": "",
+   "moves": "percent of the detune control, roughly 2 to 5 cents (estimate)",
    "basis": "once"
   },
   {

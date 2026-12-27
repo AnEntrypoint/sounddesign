@@ -12,7 +12,7 @@
   "For a dispersed wave: play one long note with filter movement and ducking switched off.",
   "Send it through a chain of 5 to 7 all-pass stages centred between 400 and 500 Hz, key tracked, with a little drive. Resonance of the stages about 18 %, drive 1 to 3 dB.",
   "Look at one cycle. You want fast ripples first, then one slow, sine-like wave, balanced above and below zero.",
-  "Record the note, cut exactly one cycle from a steady part, normalise it, and load it as a single-cycle wave.",
+  "Record the note, cut exactly one cycle from a steady part, bring it to full level, and load it as a single-cycle wave.",
   "Shift the start of this cycle until the first ripple begins at the note's start.",
   "Put the filter, the envelopes and the volume curve back and match the loudness to the old wave."
  ],

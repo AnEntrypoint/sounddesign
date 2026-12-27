@@ -11,7 +11,7 @@
   "High two: the same at +24 semitones, 6 dB lower to start with.",
   "Pan high one 50 % to the left and high two 50 % to the right.",
   "Send both into one short reverb or textured impulse, 100 % wet. This small space is the colour of the shimmer.",
-  "Behind it a delay of a dotted eighth.",
+  "Behind it a delay of a dotted eighth, 20 to 40 % mix, 10 to 30 % feedback (estimates).",
   "Put one large master reverb last. The dry path goes straight into it as well, so all paths share one space.",
   "Give each grain setting its own small random movement, so that grains never overlap in the same way.",
   "Use the levels of the two high paths as the wet control. Low cut the high paths at 300 to 600 Hz."

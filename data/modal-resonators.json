@@ -8,12 +8,12 @@
  "steps": [
   "Make the exciter: white noise, level decay 3 to 15 ms, sustain 0, its own low-pass opened by velocity.",
   "Set 4 to 6 parallel steep band-passes at 1, 2, 3, 4 and more times the note. For the note A these are 220, 440, 660, 880 Hz.",
-  "Give all of them 100 % key tracking and one control for ring time.",
+  "Give all of them 100 % key tracking, so that they follow the note, and one control for ring time.",
   "Put the upper three of them on their own level control: down is wood, up is string.",
   "Add a second bank from about 7 times the note upward, 1540 Hz here, and move each filter off by another amount with one macro. Its levels matter little, its tuning is the material.",
   "Leave the upper bank without key tracking if a fixed woody grain should lie on all notes.",
   "Send velocity mostly to the upper bank and the exciter's brightness, a little to ring time, hardly to the fundamental.",
-  "Add a bit of raw noise on top, then a convolution or plate reverb.",
+  "Add a bit of raw noise on top, 20 to 30 dB under the ring (estimate), then a plate reverb or one made from a recorded room.",
   "Keep the bank inside each voice, so tails overlap and are not struck again."
  ],
  "settings": [
@@ -36,7 +36,7 @@
    "basis": "once"
   },
   {
-   "name": "Q of the low bank",
+   "name": "Q of the low bank (centre divided by width)",
    "sweet": "50 to 300",
    "range": "15 to 1000",
    "below": "knock",

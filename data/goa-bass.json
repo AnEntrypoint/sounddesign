@@ -8,7 +8,7 @@
  "steps": [
   "Sub: one sine two octaves below the played note, no filter, in the centre. Fixed start phase.",
   "Give its level a small envelope, about 2 to 4 dB of extra level for 30 to 60 ms, sustain high. It pulses but does not stop.",
-  "Side layer: one saw one octave below the played note, two unison voices, a very slight detune, both panned out.",
+  "Side layer: one saw one octave below the played note, two unison voices (copies of the same note), a very slight detune, both panned out.",
   "Send only the saw through a low-pass at 150 to 400 Hz with resonance 0 to 10 %, opened by a normal bass envelope with 60 to 120 ms of decay. The sub goes round the filter.",
   "Low-cut the saw at 100 to 150 Hz, so that the sides carry no floor.",
   "Write sixteenths on the root, also on the step where the kick plays.",

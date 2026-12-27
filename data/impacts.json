@@ -6,7 +6,7 @@
  "choose": "Choose an impact at section starts and in breaks. One in 16 bars is the most, and far fewer is better for a long form, see the notes. In a running groove a crash alone is better than a boom, because the low end is taken. For small accents take zaps.",
  "why": "Size is judged from three things: how low it goes, how long it rings and how much later the room answers. So an impact needs a clear front, a low body and a long, filtered tail. If all three are loud it is only loud, since each hides the other.",
  "steps": [
-  "Take one source for each job: front (0 to 30 ms), body (30 to 400 ms), tail (up to several seconds).",
+  "Take one source for each job: front (0 to 30 ms), body (30 to about 500 ms), tail (up to several seconds).",
   "Body: any kick, or a sine falling from 120 to 40 Hz in 200 ms, tuned to the root or fifth.",
   "Front: a click, a metal hit or a cut drum, high-passed at 1 kHz, 6 to 10 dB under the body.",
   "Tail: send the body to three reverbs side by side, small, medium and large, for example 0.6, 2 and 8 s.",
@@ -82,7 +82,7 @@
   {
    "name": "How often",
    "sweet": "once per section, every 16 to 32 bars",
-   "range": "every 4 bars to once in a track",
+   "range": "once in a track to every 16 bars",
    "below": "parts start unmarked",
    "above": "loses its meaning",
    "moves": "",
@@ -98,7 +98,7 @@
   {
    "hear": "Loud but small",
    "cause": "All in the mids, no gap between front and tail",
-   "fix": "Dip 200 to 500 Hz, give the reverb 30 to 60 ms of pre-delay"
+   "fix": "Dip 200 to 500 Hz, give the reverb 30 to 60 ms of pre-delay, the gap before it answers"
   },
   {
    "hear": "The drop loses its kick",
@@ -129,7 +129,7 @@
  "variants": [
   {
    "name": "Kick in a hall",
-   "change": "One hit of your own kick with a long reverb, kept as the hit of the break. It fits, because it is from the track. Cut the tail of the printed kick short, low-pass it at 200 to 800 Hz IN FRONT of the reverb with no drive, so that the click never excites the room. Then an impulse response of a church, hall or large open space, 70 to 100 % wet, 3 to 8 s. You hear the room as the hit. Estimate: Hz, mix and time."
+   "change": "One hit of your own kick with a long reverb, kept as the hit of the break. It fits, because it is from the track. Cut the tail of the printed kick short, low-pass it at 200 to 800 Hz IN FRONT of the reverb with no drive, so that the click never excites the room. Then an impulse response (a recorded answer of a room, see impulse-responses) of a church, hall or large open space, 70 to 100 % wet, 3 to 8 s. You hear the room as the hit. Estimate: Hz, mix and time."
   },
   {
    "name": "Chord in a hall",

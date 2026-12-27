@@ -126,7 +126,7 @@
   },
   {
    "name": "Played comb of scale bands",
-   "change": "The same idea as a filter in each voice, so that it can be played: 10 to 20 narrow band-passes, Q 20 to 60, at root, 3, 5, 7 and 10 semitones over four octaves, all following the key. Noise, a grain player, a voice or a glitchy FM growl goes in and only these pitches come out: C gives the pentatonic on C. Three things can be moved that a snap to scale does not offer: the pitch of the whole comb against the note for warped, gliding chords, the set of bands, and the distance between them. Let a follower on the source widen the bands by 5 to 20 %, attack 2 ms, release 100 ms, so that loud hits spread it. A second held key adds its own set. For a talking lead in question and answer, then for short alien fills. With a table as filter curve: one frame holds the partials of the scale. Estimate: all numbers but the scale."
+   "change": "The same idea as a filter in each voice, so that it can be played: 10 to 20 narrow band-passes, Q 20 to 60, at root, 3, 5, 7 and 10 semitones over four octaves, all following the key. Noise, a grain player, a voice or a glitchy FM growl goes in and only these pitches come out: a played C gives the minor pentatonic on C. Three things can be moved that a snap to scale does not offer: the pitch of the whole comb against the note for warped, gliding chords, the set of bands, and the distance between them. Let a follower on the source widen the bands by 5 to 20 %, attack 2 ms, release 100 ms, so that loud hits spread it. A second held key adds its own set. For a talking lead in question and answer, then for short alien fills. With a table as filter curve: one frame holds the partials of the scale. Estimate: all numbers but the scale."
   }
  ],
  "notes": [

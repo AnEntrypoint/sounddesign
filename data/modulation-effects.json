@@ -4,7 +4,7 @@
  "section": "mix",
  "summary": "Chorus, flanger, phaser, frequency shifter and very short moving delays: used slowly as life, frozen as a colour, and at audio rate as a sound source.",
  "choose": "Use slow movement for pads, dull leads and organs, frozen settings for a fixed colour in front of a distortion, audio rate for grindy FM-like tones. Leave bass fundamentals and kicks dry. If two or three effects of this kind already run on a sound, remove one instead of adding another.",
- "why": "All of them mix a sound with a changed copy of itself. Where both meet out of step, notches appear. A delay makes evenly spaced notches, heard as pitch or metal. An all-pass chain makes few and uneven ones, heard as vowels. A shifter moves each partial by the same number of hertz and breaks the harmony.",
+ "why": "All of them mix a sound with a changed copy of itself. Where both meet out of step, notches appear. A delay makes evenly spaced notches, heard as pitch or metal. An all-pass chain (filters that turn the phase and leave the level alone) makes few and uneven ones, heard as vowels. A shifter moves each partial by the same number of hertz and breaks the harmony.",
  "steps": [
   "Choose the kind by the result: chorus for thickness, flanger for metal, phaser for vowel motion, shifter for unrest.",
   "Set mix to 100 % first, find the colour with the rate at zero, then go down to 20 to 50 %.",
@@ -12,17 +12,17 @@
   "Low cut the effect at 150 to 300 Hz.",
   "Place it: in front of distortion to feed it, behind distortion for width and air.",
   "Use feedback for bite, 20 to 60 %.",
-  "For audio rate: freeze the own LFO, set stereo offset to 0, and move the centre by an oscillator that follows the key, with smoothing 0.",
-  "Print the good moments."
+  "For audio rate: freeze its own LFO (the slow wave that moves it), set stereo offset to 0, and move the centre by an oscillator that follows the key, with smoothing 0.",
+  "Print (record to audio) the good moments."
  ],
  "settings": [
   {
    "name": "Rate for life",
    "sweet": "0.05 to 0.3 Hz",
-   "range": "0 to 1 Hz",
+   "range": "0 to 1 Hz, for organ colours up to 7 Hz",
    "below": "no harm at this end",
    "above": "seasick",
-   "moves": "faster for organ colours, 5 to 7 Hz",
+   "moves": "5 to 7 Hz is an organ colour and no longer slow life",
    "basis": "estimate"
   },
   {
@@ -44,12 +44,30 @@
    "basis": "estimate"
   },
   {
+   "name": "Flanger delay time",
+   "sweet": "1 to 5 ms",
+   "range": "0.2 to 10 ms",
+   "below": "only the very top moves",
+   "above": "a chorus, no metal",
+   "moves": "at rate 0 it rings at 1000 / ms Hz: 2 ms is 500 Hz",
+   "basis": "estimate"
+  },
+  {
    "name": "Phaser feedback",
    "sweet": "20 to 50 %",
    "range": "0 to 85 %",
    "below": "soft",
    "above": "whistle",
    "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stages of a phaser, two make one notch",
+   "sweet": "4 to 8",
+   "range": "2 to 24",
+   "below": "one faint dip",
+   "above": "smeared or whistling",
+   "moves": "more stages bear less feedback",
    "basis": "estimate"
   },
   {
@@ -140,7 +158,7 @@
   {
    "hear": "Audio-rate version is unsteady",
    "cause": "Free start phase, stereo offset or smoothing",
-   "fix": "All three to zero"
+   "fix": "Start phase fixed, offset and smoothing at zero"
   },
   {
    "hear": "Whistle at one spot",
@@ -156,7 +174,7 @@
  "variants": [
   {
    "name": "Frozen chorus or flanger",
-   "change": "Rate 0, colour set by delay time or by moving the centre by hand. In front of a distortion it reads as resonance or feedback, behind it as unison. A source with some detail, a plain wave with a little FM, gives the drive more to work on than a bare one. Turn the output down, move the delay time by hand, and hold a new random value on the filter of the chorus at each sixteenth: what the drive receives changes each time."
+   "change": "Rate 0, colour set by delay time or by moving the centre by hand. In front of a distortion it reads as resonance or feedback, behind it as unison (several detuned copies). A source with some detail, a plain wave with a little FM, gives the drive more to work on than a bare one. Turn the output down, move the delay time by hand, and hold a new random value on the filter of the chorus at each sixteenth: what the drive receives changes each time."
   },
   {
    "name": "Chorus in front of the drive",
@@ -172,7 +190,7 @@
   },
   {
    "name": "Stacked rounds",
-   "change": "Print this into a wavetable while the oscillator phase or the feedback rises from 0 to full over one bar, switch the phaser off, scan the table, apply the phaser again, print again. Narrow the table to the good part for finer steps."
+   "change": "Print this into a wavetable (a row of single waves) while the oscillator phase or the feedback rises from 0 to full over one bar, switch the phaser off, scan the table, apply the phaser again, print again. Narrow the table to the good part for finer steps."
   },
   {
    "name": "Any effect at audio rate",
@@ -184,7 +202,7 @@
   },
   {
    "name": "Riser helper",
-   "change": "Chorus depth and mix from dry to 50 % on the same macro as the pitch of a riser."
+   "change": "Chorus depth and mix from dry to 50 % on the same macro (one control for several settings) as the pitch of a riser."
   },
   {
    "name": "Stepped chorus as a resonator",

@@ -7,12 +7,12 @@
  "why": "Old tape, records and samplers lost the highs, bent the peaks and added noise. The ear takes this loss for age and nearness. Because kick and snare leave the top free, chords and crackle fill it and nothing sticks out.",
  "steps": [
   "Lay a recording of crackle or room noise under the whole beat. Record at least 16 bars of it before you loop.",
-  "Kick: any plain sample. Distortion by bands with the mix turned down, then a high cut that takes the click away, 1 to 3 kHz.",
+  "Kick: any plain sample. Distortion by bands, 6 to 12 dB of drive (estimate), with the mix turned down, then a high cut that takes the click away, 1 to 3 kHz.",
   "Snare: the same kind of distortion, but keep its highs and cut a little of the low end, 120 to 200 Hz.",
-  "Render both with no tail, load the prints into a drum sampler and mute the originals. Each drum may have several prints.",
+  "Render both with no tail, load the prints (the recorded files) into a drum sampler and mute the originals. Each drum may have several prints.",
   "Write kick and snare only, 70 to 90 BPM. Leave hats and rides out at first.",
   "Bass: a sampled upright, played with the normal stroke and not the hard plucked one. Cut the low mids by 3 to 6 dB at 200 to 350 Hz until it is no longer boomy.",
-  "Chords: two to four simple ones on any soft pad. Tape emulation, firm compression, highs rolled off, a simple ducking from the kick.",
+  "Chords: two to four simple ones on any soft pad. Light tape emulation (see tape-colour), firm compression, highs rolled off, a dip of 2 to 4 dB at each kick, over within 200 ms (estimate).",
   "Lead: play an electric piano over the loop by hand, several takes, each note with its own strength. Keep the best one.",
   "Compare with and without each layer. If the beat works with fewer, leave it so."
  ],

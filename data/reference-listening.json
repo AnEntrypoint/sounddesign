@@ -8,7 +8,7 @@
  "steps": [
   "Choose two or three tracks: one for sound, one for structure, one for low end. Same style and tempo range.",
   "Load one into the project on its own track, past the master effects.",
-  "Lower it to the loudness of your mix. A finished master is often 6 to 10 LU louder.",
+  "Lower it to the loudness of your mix. A finished master is often 6 to 10 LU (dB of measured loudness) louder.",
   "Listen once as a listener and write down what you remember.",
   "Mark its sections in bars and copy these marks as empty blocks for your track.",
   "List its sounds by type and role: plucked, struck, blown, noise; who leads, who answers, who fills.",
@@ -38,8 +38,8 @@
   },
   {
    "name": "Reduction of a finished master",
-   "sweet": "-6 to -10 dB",
-   "range": "-3 to -14 dB",
+   "sweet": "6 to 10 dB down",
+   "range": "3 to 14 dB down",
    "below": "master still wins",
    "above": "it sounds weak",
    "moves": "",
@@ -138,7 +138,7 @@
   },
   {
    "name": "Sketch from a loop",
-   "change": "Start from a ready multi-layer loop: mute its kick and snare and use your own, replace the bass, keep a hat and the melody notes for another sound. Keep notes, not only audio. Filter what you print."
+   "change": "Start from a ready multi-layer loop: mute its kick and snare and use your own, replace the bass, keep a hat and the melody notes for another sound. Keep notes, not only audio. Filter what you record."
   },
   {
    "name": "Compare drums on a scope",
@@ -163,7 +163,7 @@
  ],
  "notes": [
   "Name the job of a sound in the reference before you copy it. Many famous sounds are simple and shine by their place.",
-  "From our own work: each new sound had to answer in which records of its style it carries the groove and what it does there. What belonged only to a machine or a decade was dropped.",
+  "Ask of each new sound in which records of its style it carries the groove and what it does there. Drop what belongs only to a machine or a decade.",
   "A style's typical sound often comes from the limits of its tools. Taking the same limit leads there faster than taking its presets.",
   "A new style: study one element at a time in several tracks, for example only how the bass moves. Failed first tries mostly carry habits of another style.",
   "Compare the lowest peak of a reference bass with the harmonics above it. If they do not belong to one pitch, the low tone was replaced or layered. A presence that you feel and can not name often comes from there.",

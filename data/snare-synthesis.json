@@ -112,7 +112,7 @@
    "range": "0 to +24 semitones",
    "below": "rumble of a tom",
    "above": "pings",
-   "moves": "tune it to the track by MIDI, with the noise part fixed",
+   "moves": "tune it to the track by the note it plays, with the noise part fixed",
    "basis": "once"
   }
  ],
@@ -169,7 +169,7 @@
   },
   {
    "name": "Modelled snare with wires",
-   "change": "A near triangle wave whose partials are stretched apart, sustain 0, short decay, plus a second curve that adds level, saw content and soft clipping only at the front. Low cut. Then four very short modulated delays tuned as resonators, each one fed by the others. One alone has a tone, four that feed each other become noise, and that is the wires. A blend of dry skin and wires works as the snare lever. Saturate, shorten again, add a small room, hold the peaks down with a compressor without make-up gain."
+   "change": "A near triangle wave whose partials are stretched apart, sustain 0, short decay, plus a second curve that adds level, saw content and soft clipping only at the front. Low cut. Then four very short modulated delays tuned as resonators, 2 to 8 ms, all different, 50 to 75 % feedback (estimate), each one fed by the others. One alone has a tone, four that feed each other become noise, and that is the wires. A blend of dry skin and wires works as the snare lever. Saturate, shorten again, add a small room, hold the peaks down with a compressor without make-up gain."
   },
   {
    "name": "Rim into snare",
@@ -181,7 +181,7 @@
   },
   {
    "name": "Tone that turns into noise, one FM voice",
-   "change": "A chain of five sines, each moving the phase of the next, only the last one heard. Up to three modulators it still sounds like a robot, with the fourth it is noise. Turn the start phases until the peaks are even. An envelope on the depth of the last modulation: 0 at the hit, full after 3 to 10 ms, so the hit starts as a pure tone. Pitch envelope 12 to 24 semitones, 10 to 20 ms. Level decay 80 to 200 ms. The depth envelope needs a longer release than the level, or the sine comes back at the end. High-pass with some resonance as an artificial ring. Distortion right behind the voice to even the peaks, mono, then a small damped reverb of 0.3 to 0.6 s. Tone and noise are one oscillator, so their phase and balance always fit, and it plays melodies. Estimate: times."
+   "change": "A chain of five sines, each moving the phase of the next, only the last one heard. Ratios between 1 and 4, not all whole, index 1 to 3 at each link (estimate; index 1 swings the phase by about a sixth of a turn). Up to three modulators it still sounds like a robot, with the fourth it is noise. Turn the start phases until the peaks are even. An envelope on the depth of the last modulation: 0 at the hit, full after 3 to 10 ms, so the hit starts as a pure tone. Pitch envelope 12 to 24 semitones, 10 to 20 ms. Level decay 80 to 200 ms. The depth envelope needs a longer release than the level, or the sine comes back at the end. High-pass with some resonance as an artificial ring. Distortion right behind the voice to even the peaks, mono, then a small damped reverb of 0.3 to 0.6 s. Tone and noise are one oscillator, so their phase and balance always fit, and it plays melodies. Estimate: times."
   },
   {
    "name": "The same with two oscillators",

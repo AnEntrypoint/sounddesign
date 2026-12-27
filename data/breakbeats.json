@@ -12,7 +12,7 @@
   "Play the slices in their original order first.",
   "Change little: double a kick, repeat the second beat, copy three steps to another place.",
   "Make four phrases of one or two bars and order them, instead of one long random pattern.",
-  "Add one macro that shortens a loop inside the slice for stutters.",
+  "Add one macro (a knob that moves one or more settings) that shortens a loop inside the slice for stutters.",
   "Lower hits that jump out one by one, then a limiter for density. 3 to 6 dB.",
   "High-pass at 80 to 150 Hz if another kick or a bass runs along."
  ],
@@ -183,7 +183,7 @@
   },
   {
    "name": "Random comb hits by send",
-   "change": "The break sliced, played faster. Send one: ping-pong at dotted 1/8 with much feedback. Send two: a comb filter whose pitch takes a new random value on each note, or drifts by a slow chaos. Two rows of one bar choose which slices go where. The dry break stays whole."
+   "change": "The break sliced, played faster. Send one: ping-pong at dotted 1/8 with 50 to 70 % feedback (estimate). Send two: a comb filter whose pitch takes a new random value on each note, or drifts by a slow chaos. Two rows of one bar choose which slices go where. The dry break stays whole."
   },
   {
    "name": "Fixed skeleton, free middle",

@@ -7,7 +7,7 @@
  "why": "A saw or click has all partials lined up at one instant. That makes a high peak. If each partial arrives at a slightly other time, the peak is lower at equal loudness, so the sound can be turned up. The ear hears a delay of a few milliseconds between highs and lows as one object with a firm front, longer ones as a chirp.",
  "steps": [
   "Hold a low note, for example A at 110 Hz.",
-  "Put a chain of all-pass filters on it, about 6 stages. Turn on key tracking and set the centre to an octave of the note, 110 to 500 Hz.",
+  "Put a chain of all-pass filters on it, about 6 stages. Turn on key tracking, so that they follow the note, and set the centre to an octave of the note, 110 to 500 Hz.",
   "Watch the wave: you want fast ripples that slow into a low sweep, evenly above and below zero, like a tiny kick in each cycle.",
   "Stop when it wobbles or lasts longer than half the note.",
   "Render one long note with filter, ducking and phase randomness off. Keep one steady frame as a wavetable.",
@@ -31,7 +31,7 @@
    "range": "2 to 50 for a sound, up to 512 as an effect with a limiter behind it",
    "below": "no change",
    "above": "wobbly, a zap",
-   "moves": "three stacked two-crossover splits give the same amount. A plain saw bass wants 4 to 5 turns of phase",
+   "moves": "three units in a row that split the sound at two crossovers (the borders between bands) give the same amount. A plain saw bass wants 4 to 5 turns of phase",
    "basis": "several"
   },
   {

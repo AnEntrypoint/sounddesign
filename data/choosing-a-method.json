@@ -7,12 +7,12 @@
  "why": "A method decides which changes are easy. Taking away from a full wave is quick and predictable. Adding sines is exact. Moving one wave by another gives many partials from two controls. Reading through stored waves changes the whole spectrum at once. The wrong method can often do it too, with ten times the work.",
  "steps": [
   "Name the sound: is it struck, plucked, held or noisy? Does it need metal, warmth, speech or a real object?",
-  "Everyday basses, leads and pads: subtractive. A full wave and a filter.",
-  "Metal, grit, robot and hard plucks: FM. Two sines and one depth.",
-  "A tone that changes its body while it sounds, or your own recording as an oscillator: wavetable.",
-  "Exact or pure spectra, glass, slow pads without a filter sweep: additive.",
+  "Everyday basses, leads and pads: subtractive. A full wave, such as a saw, and a filter that takes away.",
+  "Metal, grit, robot and hard plucks: FM (frequency modulation: one wave shakes the pitch of another so fast that new partials appear). Two sines and one depth, called the index.",
+  "A tone that changes its body while it sounds, or your own recording as an oscillator: wavetable (a row of single cycles, called frames, read one after the other).",
+  "Exact or pure spectra, glass, slow pads without a filter sweep: additive. Many sines, the partials, each with its own level.",
   "Strings, pipes, skins and bars: a tuned delay or resonator struck by a short burst.",
-  "Clouds, speech bits, time stretching: granular.",
+  "Clouds, speech bits, time stretching: granular. A recording played as many short overlapping pieces, the grains.",
   "Build a first draft with one method in ten minutes. If it does not come near change the method and not the settings.",
   "Only then add a second method for what is still missing, mostly attack or air."
  ],

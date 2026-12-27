@@ -136,15 +136,15 @@
   },
   {
    "name": "Cloud without a granular engine",
-   "change": "A plain looping sampler with unipolar random on loop start, a second random on loop length and a loop cross-fade does the same. More smoothing on the random makes it more grain-like. Several unison voices tuned to a minor seventh chord make a pad of any noise."
+   "change": "A plain looping sampler with one-way random on loop start, a second random on loop length and a loop cross-fade does the same. More smoothing on the random makes it more grain-like. Several unison voices tuned to a minor seventh chord make a pad of any noise."
   },
   {
    "name": "Two shifter lanes",
-   "change": "Behind the cloud put two pitch shifters side by side, one at +12, one near 0, and use their grain size as the tone control, moved by slow random."
+   "change": "Behind the cloud put two pitch shifters side by side, one at +12, one near 0, and use their grain size, 20 to 200 ms (estimate), as the tone control, moved by slow random."
   },
   {
    "name": "Fully different layers",
-   "change": "Granular for the texture, the same file as a single-cycle loop for chords, and granular into a long convolution reverb: three pads from one file."
+   "change": "Granular for the texture, the same file as a single-cycle loop for chords, and granular into a long convolution reverb (see impulse-responses): three pads from one file."
   },
   {
    "name": "Pad or drone from a piano or flute",

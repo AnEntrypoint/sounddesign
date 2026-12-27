@@ -8,7 +8,7 @@
  "steps": [
   "Take one saw, one voice, and play it LOW, between C1 and C3. High notes don't squelch.",
   "Put it through a high-pass of 24 to 36 dB with a resonance of 30 to 60 %.",
-  "Use one envelope for two targets in opposite directions: pitch starts 12 to 36 semitones high and falls to the note, the high-pass starts low and rises by 2 to 4 octaves.",
+  "Use one envelope for two targets in opposite directions: pitch starts 12 to 36 semitones high and falls to the note, the high-pass starts at 100 to 300 Hz (estimate) and rises by 2 to 4 octaves.",
   "Sustain 0, so a held note squelches once. Decay 120 to 350 ms.",
   "Bulge the curve: it stays up at first and then falls. That gives the body.",
   "Lengthen the decay until you hear the whole movement and stop there.",
@@ -96,7 +96,7 @@
    "range": "one note plus octaves",
    "below": "no harm at this end",
    "above": "fights the lead",
-   "moves": "change of pitch 0 %. It passes through many pitches anyway, and another note changes the tone of the hit",
+   "moves": "it passes through many pitches anyway, and another note changes the tone of the hit",
    "basis": "several"
   },
   {

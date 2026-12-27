@@ -6,12 +6,12 @@
  "choose": "Use it as a mid-bass above a separate sub, or as the only bass in a sparse techno or acid track. In a full psytrance roll use it as an answer or a lead, since its resonance fights the kick. For lead use see acid-lead.",
  "why": "A resonant filter lifts one narrow band. When the envelope sweeps this band through the harmonics of a saw, the ear hears each harmonic light up in turn, which reads as a vowel or a squelch. Distortion after the filter then follows the peak and makes the sweep louder and rougher.",
  "steps": [
-  "One voice, saw, a little square one octave below for weight (about 20 %). Glide only between overlapping notes.",
+  "One voice, saw, notes from about 55 to 220 Hz (estimate), a little square one octave below for weight (about 20 %). Glide only between overlapping notes.",
   "Low-pass, 18 or 24 dB per octave, resonance 50 to 70 %, just below the point where it whistles by itself.",
   "Base cutoff 200 to 500 Hz. Envelope: attack 0, decay 150 to 250 ms, sustain 0, depth 2 to 3 octaves.",
   "Accents: velocity adds envelope depth and a little resonance, and shortens the decay.",
   "Write 16 steps on one root with one or two octaves, three to five rests and two to four slides.",
-  "Add a slow LFO or a hand on the cutoff over one to four bars.",
+  "Add a slow LFO (a repeating curve) or a hand on the cutoff over one to four bars.",
   "Add chorus, then distortion of 6 to 12 dB, then a delay of a dotted eighth with moderate feedback. Delay suits acid better than reverb.",
   "Cut its lows at 100 to 150 Hz and let a sine sub play the roots."
  ],

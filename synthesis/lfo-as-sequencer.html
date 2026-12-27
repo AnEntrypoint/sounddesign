@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LFO as a step sequencer | sounddesign</title>
-<meta name="description" content="A drawn curve of steps and ramps that plays notes, gates or accents from one held key. Fast to draw, always in key when rows and depth match, and one pattern can feed many targets.">
+<meta name="description" content="An LFO (a repeating curve that moves a setting), drawn as steps and ramps, plays notes, gates or accents from one held key. Fast to draw, always in key when rows and depth match, and one pattern can feed many targets.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../icon.svg">
 <link rel="stylesheet" href="../style.css">
@@ -14,11 +14,11 @@
 <main>
 <p class="crumb"><a href="../index.html#synthesis">Synthesis</a></p>
 <h1>LFO as a step sequencer</h1>
-<p class="lead">A drawn curve of steps and ramps that plays notes, gates or accents from one held key. Fast to draw, always in key when rows and depth match, and one pattern can feed many targets.</p>
+<p class="lead">An LFO (a repeating curve that moves a setting), drawn as steps and ramps, plays notes, gates or accents from one held key. Fast to draw, always in key when rows and depth match, and one pattern can feed many targets.</p>
 <h2 id="choose">When to choose it</h2><p>When a synth has no arpeggiator, when you look for a surprise, or when one pattern shall move several settings at once. If the bass already sets the rhythm write notes, they are exact and easy to compare. For the drift, wobble and siren see <a href="../synthesis/lfo-shapes.html">LFO shapes and rates</a>, for rules and counters <a href="../music/sequencer-logic.html">Sequencers from clocks, counters and logic</a>.</p>
 <h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table><thead><tr><th>Setting</th><th>Sweet spot</th><th>Furthest usable</th><th>Too low</th><th>Too high</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>
 <tr><th scope="row">Stepped LFO as a sequencer</th><td class="sweet">12 or 24 semitones of depth, the grid with the same number of rows</td><td>12 to 36 semitones</td><td>too few notes for a line</td><td>rows get hard to hit</td><td>rows and depth must match, or every step is out of tune</td><td><span class="b several" title="taught in several lessons">several</span></td></tr>
-<tr><th scope="row">Columns</th><td class="sweet">16 in one bar</td><td>8 to 64</td><td>no line</td><td>slow to draw</td><td>for longer shapes set the rate to the length of ONE step</td><td><span class="b several" title="taught in several lessons">several</span></td></tr>
+<tr><th scope="row">Columns</th><td class="sweet">16 in one bar</td><td>8 to 64 in one bar</td><td>no line</td><td>slow to draw</td><td>for longer shapes set the rate to the length of ONE step</td><td><span class="b several" title="taught in several lessons">several</span></td></tr>
 <tr><th scope="row">Minor rows</th><td class="sweet">0, 2, 3, 5, 7, 8, 10</td><td>root and fifth only, to the full scale</td><td>safe and plain</td><td>a foreign row is heard at each round</td><td>only the held note decides the key</td><td><span class="b several" title="taught in several lessons">several</span></td></tr>
 <tr><th scope="row">Edge of a volume gate</th><td class="sweet">3 ms rounding, at most 6 % of a beat</td><td>1 to 15 ms</td><td>clicks on every step</td><td>the gate turns into a tremolo</td><td>low notes need the longer edge</td><td><span class="b ours" title="measured or judged in our own work">ours</span></td></tr>
 <tr><th scope="row">Gate length against pitch length</th><td class="sweet">12 against 16 steps</td><td>any except 4, 8 and 16 against 16</td><td>the pair repeats at once</td><td>no pattern is felt</td><td></td><td><span class="b several" title="taught in several lessons">several</span></td></tr>

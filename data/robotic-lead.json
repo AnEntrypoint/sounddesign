@@ -6,7 +6,7 @@
  "choose": "Choose it for technical, dark psytrance leads and for sections where a melody would be too sweet. For flowing motion take forest-fm-sequence, for a hummable line glide-lead. If words should be recognised take vocoder-and-talkbox. It needs space: with a busy grid on top it turns to noise.",
  "why": "A robot voice jumps between fixed mouth shapes without gliding. A value that is picked at the start of a note and held does the same with a filter or an FM tone. As the pitch stands still, the ear follows the colour instead.",
  "steps": [
-  "Take a sine with a small fold as carrier. Take a second sine 12 to 24 semitones lower, own output off, to push its phase. Push 30 to 80 %, or true FM of only 5 to 20 %.",
+  "Take a sine with a small fold as carrier (a folder bends the tips of the wave back; 3 to 6 dB, estimate). Take a second sine 12 to 24 semitones lower, own output off, to push its phase. Push 30 to 80 %, or true FM of only 5 to 20 %.",
   "Leave the start phase random, so that hits differ slightly.",
   "Chorus at low mix, 15 to 25 %, before everything else.",
   "18 dB filter at 300 Hz to 1.5 kHz with 30 to 50 % resonance behind it (estimates). Try low-pass first, then switch it to high-pass: the tail then lives in the highs and does not muddy.",
@@ -15,7 +15,7 @@
   "Put fold, phase push and the last filter on one macro, each with its own limits.",
   "Move that macro by velocity, and give the notes random velocities. This is as varied as true chance, but it repeats and can be edited.",
   "Shorten decay and sustain until it is a pluck of 80 to 200 ms, with some long notes.",
-  "Write a static line on the root with one or two foreign notes. Delay dotted eighth, both sides equal, and a little reverb. Delay feedback 35 to 55 %, reverb only above 1.5 to 3 kHz.",
+  "Write a static line on the root with one or two foreign notes. Delay dotted eighth, both sides equal, and a little reverb. Delay feedback 35 to 55 %, mix 20 to 30 % (estimate), reverb only above 1.5 to 3 kHz.",
   "Render a pass without delay and reverb, mute the bad notes, put the effects back."
  ],
  "settings": [

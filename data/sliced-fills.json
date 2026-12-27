@@ -73,8 +73,8 @@
   },
   {
    "name": "How often a random repeat fires",
-   "sweet": "one step in four to eight",
-   "range": "one in two to one in 32",
+   "sweet": "one step in eight to one in four",
+   "range": "one in 32 to one in two",
    "below": "never noticed",
    "above": "the loop is only stutter",
    "moves": "",

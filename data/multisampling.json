@@ -47,7 +47,7 @@
   {
    "name": "Notes for a soft layer",
    "sweet": "2 in each octave, root and fifth",
-   "range": "1 to 4",
+   "range": "1 to 4 in each octave",
    "below": "tone changes over the keys",
    "above": "no gain",
    "moves": "bright sources need more",

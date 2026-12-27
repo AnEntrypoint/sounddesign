@@ -4,16 +4,16 @@
  "section": "mix",
  "summary": "Tuned combs, band-pass banks and chord resonators placed behind any sound, so that noise, drums, voices or random FM take on the key of the track.",
  "choose": "Use one when a sound is right in texture and wrong or empty in pitch. For a playable string or bell build the resonator into the synth: comb-filters, modal-resonators, string-models. For already tonal chords it is too much, since each new tone meets each old one.",
- "why": "A resonator answers only at its own frequencies and rings on after the input stops. Whatever strikes it, the answer has the pitch you set. The input decides rhythm, attack and brightness.",
+ "why": "A resonator answers only at its own frequencies and rings on after the input stops. Whatever strikes it, the answer has the pitch you set. The input decides rhythm, attack and brightness. A comb is a very short echo fed back into itself: a delay of 1000 / Hz ms rings at that note, 9.1 ms at 110 Hz.",
  "steps": [
-  "Choose the notes: root alone is always safe, root and fifth nearly always, a minor seventh chord for a section with one harmony.",
+  "Choose the notes: root alone is always safe, root and fifth nearly always, a minor seventh chord (0 3 7 10 semitones) for a section with one harmony.",
   "Low cut the input at 100 to 250 Hz.",
   "Run it in parallel, 20 to 50 % wet. Fully wet turns the source into a synth.",
   "Set feedback so that the ring ends before the next important hit: 60 to 90 %.",
   "Tune with a held note and a tuner. A comb is often some cents flat at high pitch.",
   "Take the top off the ring by a low-pass in the loop or an EQ behind it.",
   "EQ the booming first partial if it joins the bass.",
-  "Echo and reverb after that."
+  "Echo and reverb after that, 10 to 30 % each (estimate)."
  ],
  "settings": [
   {
@@ -58,7 +58,7 @@
    "range": "40 ms to 5 s",
    "below": "click",
    "above": "chords run together",
-   "moves": "tempo",
+   "moves": "tempo, and the feedback: at 110 Hz 80 % rings about 0.3 s, 90 % about 0.6 s, an octave up half as long",
    "basis": "estimate"
   },
   {
@@ -162,7 +162,7 @@
   },
   {
    "name": "Snap everything to a scale",
-   "change": "A spectral effect moves all partials of any sound to the notes of a minor pentatonic scale. In front of it EQ: lows out, one mid band up. Behind it a resonance tamer, a second EQ and a limiter. For voices, feedback, random FM and growls. Fade it out toward a break and the raw, noise-like rhythm returns."
+   "change": "A spectral effect moves all partials of any sound to the notes of a minor pentatonic scale (0 3 5 7 10 semitones). In front of it EQ: lows out, one mid band up. Behind it a resonance tamer, a second EQ and a limiter. For voices, feedback, random FM and growls. Fade it out toward a break and the raw, noise-like rhythm returns."
   },
   {
    "name": "Key-tracked EQ as body",
@@ -174,7 +174,7 @@
   },
   {
    "name": "Single grains snapped to a scale",
-   "change": "A grain cloud with its rate turned down until single grains are heard, 4 to 10 a second (estimate). Level, a boost somewhere in the mids, then a spectral snap to a minor pentatonic scale with high purity and its synthetic part low, level again, reverb. Any key now gives notes of the scale. The boost in front chooses which notes win: sweep it by hand, 200 Hz to 2 kHz, 6 to 12 dB (estimate), and the tone wanders as if under water. Keep reverb BEHIND the snap, in front of it the boost is hard to control. Tame the hiss at the end. Second life: print it long, load it as grains and lock the read point to 1/8 for chops. An LFO on the grain rate gives the breath."
+   "change": "A grain cloud with its rate turned down until single grains are heard, 4 to 10 a second (estimate). Level, a boost somewhere in the mids, then a spectral snap to a minor pentatonic scale with high purity and its synthetic part low, level again, reverb. Any key now gives notes of the scale. The boost in front chooses which notes win: sweep it by hand, 200 Hz to 2 kHz, 6 to 12 dB (estimate), and the tone wanders as if under water. Keep reverb BEHIND the snap, in front of it the boost is hard to control. Tame the hiss at the end. Second life: print it long, load it as grains and lock the read point to 1/8 for chops. An LFO (slow repeating wave) on the grain rate gives the breath."
   },
   {
    "name": "Drum that changes material",
@@ -210,7 +210,7 @@
   },
   {
    "name": "Chaos in front, scale behind",
-   "change": "Source: nearly anything, in key or not: white noise, a saw with random jumps of pitch, or grains out of glitchy loops. Behind it a bank of ringing filters, each tuned to a note of the scale, Phrygian, or only to a triad, fully wet. The bank sets the pitch, so all that comes out fits. Tilt the levels of the whole bank to take mids away in place of an EQ. An LFO of 0.05 to 0.5 Hz on the SPEED at which the tuned notes change. A comb or reversed echo as filter behind it, a peak limiter last, since a bank jumps in level. As lead, bed or arpeggio, and printed and stretched as a sweep. Estimate: the rate."
+   "change": "Source: nearly anything, in key or not: white noise, a saw with random jumps of pitch, or grains out of glitchy loops. Behind it a bank of ringing filters, each tuned to a note of the scale, Phrygian (0 1 3 5 7 8 10), or only to a triad (0 3 7), fully wet. The bank sets the pitch, so all that comes out fits. Tilt the levels of the whole bank to take mids away in place of an EQ. An LFO of 0.05 to 0.5 Hz on the SPEED at which the tuned notes change. A comb or reversed echo as filter behind it, a peak limiter last, since a bank jumps in level. As lead, bed or arpeggio, and printed and stretched as a sweep. Estimate: the rate."
   },
   {
    "name": "Blips that grow into a tune",
@@ -228,7 +228,7 @@
   "Filters that make the pitch must sit inside the voice. A comb, a drive or a reverb that only adds colour stands once behind the sum: one clear colour and less load.",
   "Machines and building noise are good input too. A saw 48 semitones or more under the keys is a row of clicks, and each one rings the bank.",
   "Look at the note of kick and bass first. It is the reference for every resonator, comb and tuned drum.",
-  "What strikes well: rows of pulses, grains, hits. High Q sings, low Q only colours. A whole chord from one source: chord-resonator.",
+  "What strikes well: rows of pulses, grains, hits. High Q (a narrow band) sings, low Q only colours. A whole chord from one source: chord-resonator.",
   "Grains and other dense sources hold more partials than a click and drive the bank and the drive behind it harder. Take some drive back each time the source gets richer.",
   "A tuned resonator gives most on rough, noisy input. A pad that is full of harmonics already gains little."
  ],

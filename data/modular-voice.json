@@ -14,7 +14,7 @@
   "Tune: unplug everything from the pitch inputs, send one sine of each oscillator to a two-channel scope and turn until the second wave stands still beside the first.",
   "A filter between mixer and amplifier, with its own envelope and one more source.",
   "Mix control signals before the target: envelope plus LFO into the cutoff, step row plus LFO into the release. The faders of this mixer are the depths.",
-  "One scale snap for all pitches, with the range set in front of it.",
+  "One scale snap (a quantiser, it moves each pitch to the nearest note of a scale) for all pitches, with the range set in front of it.",
   "Record from the start."
  ],
  "settings": [
@@ -26,6 +26,24 @@
    "above": "too few notes to judge a patch",
    "moves": "",
    "basis": "several"
+  },
+  {
+   "name": "Envelope on the level, first voice",
+   "sweet": "attack 1 to 5 ms, decay 100 to 300 ms",
+   "range": "attack 0 to 50 ms, decay 20 ms to 2 s",
+   "below": "clicks, or only ticks",
+   "above": "notes run together, the rhythm is lost",
+   "moves": "clock: keep the decay near one or two steps",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter of the first voice",
+   "sweet": "rest cutoff 200 to 800 Hz, opened by 1 to 3 octaves",
+   "range": "80 Hz to 5 kHz, 0 to 5 octaves",
+   "below": "dull or silent",
+   "above": "no movement, every note bright",
+   "moves": "height of the notes and wave: a sine needs no filter",
+   "basis": "estimate"
   },
   {
    "name": "Border between rhythm and tone",
@@ -146,7 +164,7 @@
   },
   {
    "name": "Low-pass gate voice that plays itself",
-   "change": "One oscillator, sine first, saw or square once a filter is in. A looping envelope of 2 to 6 s, cut down to a range of about one octave, goes into a scale snap: that is the tune. The snap sends a trigger each time it picks a new note, and this trigger opens a low-pass gate, so pitch and hit are always together. Gate time of a few ms gives short plucks of 50 to 150 ms, 100 ms and more gives full notes. A second, faster looping envelope of 0.5 to 2 s is started by the first and added to it: the melody nearly repeats. One very slow random curve of 0.01 to 0.05 Hz changes both times and moves the transpose input of the snap. Cutoff takes another slow curve, 2 to 5 semitones. Reverb behind it. Chance only on slow things. Estimate: the numbers other than the short gate."
+   "change": "One oscillator, sine first, saw or square once a filter is in. A looping envelope of 2 to 6 s, cut down to a range of about one octave, goes into a scale snap: that is the tune. The snap sends a trigger each time it picks a new note, and this trigger opens a low-pass gate, which closes level and highs together, so pitch and hit are always together. Gate time of a few ms gives short plucks of 50 to 150 ms, 100 ms and more gives full notes. A second, faster looping envelope of 0.5 to 2 s is started by the first and added to it: the melody nearly repeats. One very slow random curve of 0.01 to 0.05 Hz changes both times and moves the transpose input of the snap. Cutoff takes another slow curve, 2 to 5 semitones. Reverb behind it. Chance only on slow things. Estimate: the numbers other than the short gate."
   },
   {
    "name": "More layers from the same oscillator",

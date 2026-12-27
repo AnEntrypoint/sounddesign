@@ -6,14 +6,14 @@
  "choose": "Take it when a sound should ring at the played note or gain a metallic body. For wood, bars and bells, whose overtones are not whole multiples, take modal-resonators. As a mix effect on drums and voices see resonators-as-effects. For moving notches without a pitch take phaser-filters.",
  "why": "A repeat every 1/f seconds is a tone of frequency f: 10 ms gives 100 Hz, 4.55 ms gives 220 Hz. All whole multiples fit into that time and ring too. If the feedback is turned upside down, only the odd multiples survive and the tone falls an octave. Each round loses a little, so ring time is delay time x 3 / -log10(feedback): at 220 Hz a feedback of 90 % rings 0.3 s, 98 % 1.5 s and 99.5 % 6 s.",
  "steps": [
-  "Set key tracking to 100 %. Without it the comb drones on one note.",
+  "Set key tracking to 100 %, so that the comb follows the played note. Without it the comb drones on one note.",
   "Hold an A and turn the comb's frequency until a tuner shows A. If it has a base note, set it to an A in any octave. Work in semitones, not in hertz.",
   "Choose the sign: plus is string and saw, minus is hollow, wind and square.",
   "Feed it something short: a 5 to 20 ms burst of noise, a click, a drum hit. Or something steady: noise for a bow or a flute.",
   "Raise the feedback to 96 to 98.5 % for a pluck, and give the voice a long release, or you never hear the ring.",
   "Set the low-pass inside the loop. It makes the highs die first, as on a real string.",
   "Let velocity raise the feedback or open the low-pass in the loop.",
-  "Follow it with an EQ or a few band-passes as a body, then a limiter against wild notes."
+  "Follow it with an EQ or a few band-passes as a body, 2 to 4 broad peaks of 3 to 6 dB between 200 Hz and 3 kHz (estimate), then a limiter against wild notes."
  ],
  "settings": [
   {
@@ -72,7 +72,7 @@
   },
   {
    "name": "Interval between source and comb",
-   "sweet": "unison or an octave below",
+   "sweet": "the same pitch or an octave below",
    "range": "-24 to +24 semitones",
    "below": "dark, robotic",
    "above": "metallic",
@@ -184,7 +184,7 @@
   },
   {
    "name": "Drum loop as a tuned line",
-   "change": "An organic percussion loop into a flanger whose own movement is off. Feedback high, 80 to 95 % (estimate), delay time 9.09 ms for A at 110 Hz or 2.27 ms for the A two octaves up. Each hit draws a new random value through a staircase that only knows octaves. The drummer plays the rhythm, the delay the tune. The sign of the feedback gives a second colour. A little depth and rate afterwards is vibrato."
+   "change": "An organic percussion loop into a flanger (a very short delay with feedback whose time normally moves), its own movement off. Feedback high, 80 to 95 % (estimate), delay time 9.09 ms for A at 110 Hz or 2.27 ms for the A two octaves up. Each hit draws a new random value through a staircase that only knows octaves. The drummer plays the rhythm, the delay the tune. The sign of the feedback gives a second colour. A little depth and rate afterwards is vibrato."
   },
   {
    "name": "Snare that turns into a bending string",

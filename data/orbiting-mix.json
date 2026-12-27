@@ -6,10 +6,10 @@
  "choose": "For headphone versions, breaks and calm pieces. It is wrong for a club master: on speakers the circle becomes a slow pan. For one sound that moves see modulation-effects, for width without movement stereo-width.",
  "why": "Two ears judge side by level and arrival, and distance by loudness and the share of room. A slow pan with a dip in level and more room at the far point is therefore heard as a circle. Low waves carry no direction. Moving them only turns their phase and thins the bass.",
  "steps": [
-  "Split into three bands. Send everything below 250 Hz straight through, mono, dry, without any effect.",
+  "Split into three bands, borders at 250 Hz and 2 to 4 kHz (the upper one is an estimate). Send everything below 250 Hz straight through, mono, dry, without any effect.",
   "Put one round LFO on the pan of the mids and highs, one turn in 8 to 16 s, 60 to 80 % deep.",
   "Copy it with the opposite sign to the other band or to a second pan stage, so that left and right mirror each other.",
-  "Add a stereo tool per band: middle lowered, sides raised, blended with the dry signal, so percussion still cuts through.",
+  "Add a stereo tool per band: middle 2 to 4 dB down, sides 2 to 4 dB up (estimate), blended with the dry signal, so percussion still cuts through.",
   "Set a room of 0.3 to 0.6 s on the FULL signal first until its size is right. Then move it into the mid and high bands and set the amount in each, 10 to 25 %.",
   "Let level fall by 2 to 4 dB and room rise at the far point of the circle.",
   "If it is too much blend dry signal back in, do not shorten the pan.",

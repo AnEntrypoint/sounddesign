@@ -8,12 +8,12 @@
  "steps": [
   "Unknown loop or track: loop 1 to 4 bars with little going on.",
   "Load a plain saw, no filter, and step through all twelve notes. Wrong keys rub and sound driven. One note clicks in at once: the root. A second good one is mostly the fifth. The octave does not matter.",
-  "Compare one long note with a tuner. If it is 5 to 50 cents off, the reference was tuned lower or higher, and your notes are right.",
+  "Compare one long note with a tuner. If it is 5 to 50 cents (hundredths of a semitone) off, the reference was tuned lower or higher, and your notes are right.",
   "Own track: write the theme as one long note with kick and bass on C. Transpose theme and bass TOGETHER, start at A and go down until all of it speaks.",
   "Stay with a bass root between 40 and 55 Hz: E 41.2, F 43.7, F sharp 46.2, G 49.0, A 55.0 Hz.",
   "Write in one key you know, such as C minor, and shift the whole player or channel, +7 for G, +5 for F. Never clip by clip.",
   "Put kick, bass and every held or repeated sound on the root first. Only when this works give one or two parts a melody.",
-  "Print samples and multisamples only when the key is fixed, and write it into every file name."
+  "Record samples and multisamples only when the key is fixed, and write it into every file name."
  ],
  "settings": [
   {

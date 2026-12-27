@@ -92,7 +92,7 @@
   },
   {
    "name": "Loudness of sounds in a set",
-   "sweet": "one value for all, for example -18 LUFS momentary for each phrase",
+   "sweet": "one value for all, for example -18 LUFS momentary (loudness over 0.4 s) for each phrase",
    "range": "within 1.5 dB",
    "below": "choice by loudness is excluded, good",
    "above": "unfair choice",
@@ -192,12 +192,12 @@
   }
  ],
  "notes": [
-  "From our own work: a sound is played softly, firmly and with its controls moving from still to wild, all at equal loudness, before anybody chooses.",
-  "Every bass was tested with every drum set of its family. The outliers in low end and loudness were then heard as grooves, since numbers alone don't say whether an outlier is a fault.",
-  "When a new measurement and an approved sound disagree, we changed the sound or gave it a written exception. We did not loosen the general limit in silence.",
-  "Thresholds are for finding suspects. One of our string pads broke a limit slightly, was judged by ear and stayed.",
+  "Before anybody chooses, play a sound softly, firmly and with its controls moving from still to wild, all at equal loudness.",
+  "Try every bass with every drum set of its family. Hear the outliers in low end and loudness as grooves, since numbers alone don't say whether an outlier is a fault.",
+  "When a new measurement and an approved sound disagree, change the sound or give it a written exception. Do not loosen the general limit in silence.",
+  "Thresholds are for finding suspects. A sound that breaks a limit slightly may stay when the ear agrees.",
   "Percussion may sound weak alone after its low cut. Other sounds fill that place.",
-  "Kick, bass and percussion together peaked at about -10 dB in one worked example. Get near such values, then go on by ear.",
+  "Kick, bass and percussion together may peak at about -10 dB. Get near such values, then go on by ear.",
   "Switch between the group alone and the whole track. A layer that is too bright alone can be right in the mix.",
   "Test the monitor and recording path before you judge width. One wrong switch makes everything mono.",
   "Put a limiter behind what you explore. It guards your ears and stops you from choosing the louder version. Watch that it does not work so hard that it becomes the sound.",

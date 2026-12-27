@@ -6,16 +6,16 @@
  "choose": "Read this to build the engine. The finished sounds stand on plucked-strings and bowed-and-blown-tones. For bars and bells take modal-resonators. If you want one specific real instrument, a sample or a resynthesis is quicker, see recreating-a-sound.",
  "why": "A wave runs along a string and back, once for each cycle of the note. The delay is that round trip. At each turn some highs are lost, which the low-pass imitates. A bow sticks and slips many times a second, so it is not one push but a jagged stream of them.",
  "steps": [
-  "Set a delay or comb filter to the note, key tracking 100 %, feedback 96 to 99.5 %. Tune it with a tuner: the middle of the control is often octaves away.",
+  "Set a delay or comb filter to the note, key tracking 100 % (its pitch follows the keys), feedback 98 to 99.7 % for a pluck, 95 to 99 % for a bow or a breath. Tune it with a tuner: the middle of the control is often octaves away.",
   "Put a low-pass into the loop, 3 to 7 kHz.",
   "Give the voice a long release. The string is silent as soon as its voice ends.",
   "Pluck: noise with a spike of 3 to 15 ms, no smoothing. A breathy recorded noise with random start is better than plain white.",
   "Bow: hold the noise and move its level by a fast curve that rises and then zigzags. Fade that movement in over 100 to 500 ms, add a little random to its rate.",
-  "Blow: the same as the bow, with the feedback turned to minus and the noise tuned lower.",
+  "Blow: the same as the bow, with the feedback turned to minus and the noise tuned lower. Minus drops the note by an octave, so halve the delay time if it shall stay.",
   "Filter the noise before the loop: this is the brightness of the player. The low-pass in the loop is the age of the string.",
   "Velocity: harder opens the loop low-pass, raises the noise and the feedback a little. Leave a floor so soft notes don't vanish.",
   "Send the pitch bend to the delay, 1 to 2 semitones.",
-  "Add a body: a notch near the fundamental, two or three broad peaks between 200 Hz and 1.5 kHz, then light saturation, chorus and reverb."
+  "Add a body: a notch near the fundamental, two or three broad peaks between 200 Hz and 1.5 kHz, 3 to 6 dB each (estimate), then light saturation, chorus and reverb."
  ],
  "settings": [
   {
@@ -102,7 +102,7 @@
   {
    "name": "Bend range",
    "sweet": "1 to 2 semitones",
-   "range": "0.2 to 5",
+   "range": "0.2 to 5 semitones",
    "below": "stiff",
    "above": "unreal",
    "moves": "",

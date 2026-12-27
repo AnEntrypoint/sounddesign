@@ -10,7 +10,7 @@
   "Accents first: 3 to 5 of 16, in groups of three with now and then two or four, so that they run across the bar. Strength 110 to 127, all others 60 to 90.",
   "Pitches next: two to four different ones, for example root, flat second and flat seventh, or root, minor third and fifth. Change the notes on every third step or so.",
   "Octaves: put 2 to 4 notes up by 12, one by 24.",
-  "Slides: tie 2 to 4 notes to the next one, overlap 10 to 30 ms. The tied note lasts two sixteenths when the slide takes more than 70 ms.",
+  "Slides: tie 2 to 4 notes to the next one, overlap 10 to 30 ms, glide 50 to 90 ms, or 110 to 160 ms for a clear bend. The tied note lasts two sixteenths when the slide takes more than 70 ms.",
   "Only now take gates away while kick and bass play: 3 to 6 rests. The notes stay, the rhythm changes.",
   "Copy it. In the copy move two accents and one octave: that is the answer.",
   "Over the track shorten the loop to 6 or 12 steps for a drift, then go back to 16."
@@ -106,7 +106,7 @@
  "variants": [
   {
    "name": "Goa acid with gates taken away",
-   "change": "The classic bass-line machine, 16 sixteenths all on at first. Mostly root, a few notes on every third step or so: in C minor for example G, two times D sharp, A sharp, G. Then random octaves, accents and slides. Only then switch single steps off while kick and bass play. The notes stay, the rhythm changes, and the line seems to evolve. Shorten the loop over the track, for example to six steps. Low cut at 150 to 250 Hz, a ping-pong echo with only one or two repeats. Plain settings are enough: accents and slides make the acid."
+   "change": "The classic bass-line machine, 16 sixteenths all on at first. Mostly root, a few notes on every third step or so: in C minor for example G, two times D sharp, A sharp, G. Then random octaves, accents and slides. Only then switch single steps off while kick and bass play. The notes stay, the rhythm changes, and the line seems to evolve. Shorten the loop over the track, for example to six steps. Low cut at 150 to 250 Hz, a ping-pong echo (left and right by turns) with only one or two repeats. Plain settings are enough: accents and slides make the acid."
   },
   {
    "name": "Accents before pitches",
@@ -134,12 +134,12 @@
   },
   {
    "name": "Riff whose top notes slide",
-   "change": "For such a line on a mono, legato patch with glide of 60 to 110 ms: make the bottom notes a little shorter than their step and the top notes a little longer, so that only the top ones overlap. They slide, the bottom ones strike afresh. Distortion, then two or three filters behind it. A free LFO on the pan whose depth is opened only now and then, as an event. Estimate: the glide."
+   "change": "For such a line on a mono, legato patch with glide of 60 to 110 ms: make the bottom notes a little shorter than their step and the top notes a little longer, so that only the top ones overlap. They slide, the bottom ones strike afresh. Distortion, then two or three filters behind it. A free LFO (slow repeating wave) on the pan whose depth is opened only now and then, as an event. Estimate: the glide."
   }
  ],
  "notes": [
   "An accent of the old machine is on or off. It is louder and has another decay. Between them is nothing.",
-  "For generated patterns set the scale, the number of notes and the share of accents and slides first. Then make two related patterns and switch between them. Minor Phrygian suits.",
+  "For generated patterns set the scale, the number of notes and the share of accents and slides first. Then make two related patterns and switch between them. Phrygian suits, minor with the second note a semitone lower.",
   "Accents that change slowly: fire them from two rhythms, the clock and an evenly spread pattern. A random value changes how fast an accent builds up or fades, but renew it only on steps WITHOUT an accent. The line then shifts from bar to bar and does not jump.",
   "A patch in which LFOs play the line has a second job: switch most of them off and write the tune as notes.",
   "For a small link of two bars a plain version is enough: saw, resonant low-pass, distortion, reverb, echo. It then stays away until the next change.",

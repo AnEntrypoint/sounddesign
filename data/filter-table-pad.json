@@ -7,11 +7,11 @@
  "why": "An ordinary filter has one shape that moves along the frequency axis. Here the shape itself changes: each frame of a table is read as a gain curve over frequency, so different partials rise and fall at once. Rippled frames act like comb notches that travel, which the ear reads as phasing.",
  "steps": [
   "Take a tonal recording: one steady note of flute, piano or voice, 2 to 6 s, looped forward and back so that no end is heard.",
-  "Play it in an oscillator that works on the spectrum, or run it through 32 to 64 parallel narrow bands.",
-  "Load a table with rippled, dispersed or comb-like frames as the gain curve over the bands: frame is time, table column is band.",
+  "Play it in an oscillator that works on the spectrum, or run it through 48 to 128 parallel narrow bands.",
+  "Load a table with rippled or comb-like frames as the gain curve over the bands: frame is time, table column is band. To draw one: 4 to 12 hills between 100 Hz and 10 kHz, 12 to 24 dB from hill to valley, shifted and unevenly spaced from frame to frame.",
   "Give the frame position a slow LFO at 0.03 to 0.1 Hz and 30 to 60 % of the table.",
   "Set amp attack and release to 3 to 4 s.",
-  "Fill the bottom with a plain sine on the note, or with a unison saw behind a low-pass at 300 to 800 Hz. The spectral layer goes round that low-pass. 6 to 12 dB under it (estimate).",
+  "Fill the bottom with a plain sine on the note, or with a unison saw behind a low-pass at 300 to 800 Hz. The spectral layer does not pass through that low-pass. Set the low layer 6 to 12 dB under the spectral one (estimate).",
   "Finish with one simple reverb, 4 to 8 s at 25 to 40 % (estimate), and a low cut at 120 to 200 Hz if a bass plays."
  ],
  "settings": [
@@ -68,6 +68,15 @@
    "above": "hollow, partials vanish",
    "basis": "estimate",
    "moves": ""
+  },
+  {
+   "name": "Hills per frame",
+   "sweet": "4 to 12",
+   "range": "2 to 30",
+   "below": "a single wah peak",
+   "above": "fine comb, sounds like a room",
+   "moves": "more hills want a slower scan",
+   "basis": "estimate"
   },
   {
    "name": "Saw layer cutoff",

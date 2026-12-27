@@ -181,7 +181,7 @@
   },
   {
    "name": "Two sends opened by a drawn curve",
-   "change": "A saw lead through a low-pass with an envelope; velocity sets its depth and decay. Compression and a small room on the main path. Send one: ping-pong at dotted 1/8, much feedback, fully wet. Send two: a large impulse reverb, fully wet, its return turned down. A curve of one bar that runs with the song opens each send for one or two short moments, edges rounded by a few ms, the reverb on another note than the echo. Only chosen notes throw, tails ring out, the line stays clean."
+   "change": "A saw lead through a low-pass with an envelope; velocity sets its depth and decay. Compression and a small room on the main path. Send one: ping-pong at dotted 1/8, much feedback, fully wet. Send two: a large impulse reverb (a recorded room), fully wet, its return turned down. A curve of one bar that runs with the song opens each send for one or two short moments, edges rounded by a few ms, the reverb on another note than the echo. Only chosen notes throw, tails ring out, the line stays clean."
   },
   {
    "name": "Echoes that get darker or thinner",
@@ -208,7 +208,7 @@
   "Raising the feedback for the last bar is the simplest transition there is.",
   "An echo rate of dotted 1/8 plus a reverb on the echo only makes a large space with a clean dry sound.",
   "With a dotted echo, place the notes sparsely. A note on each sixteenth leaves no gap for an answer.",
-  "Put the mix on a macro that ends at about 50 %.",
+  "Put the mix on a control that ends at about 50 %.",
   "One repeat, fully wet, feedback 0 is no echo but a shift in time. Use it to push a layer back by some milliseconds, or to place a room on the offbeat. Set it in steps first, then fine in ms against a hat.",
   "Let the tail duck under its own notes, see sidechain-and-pumping.",
   "Layers that share a rhythm get different echo times, for example 2/16, 3/16 and 3/8, one of them without ping-pong. The repeats miss each other and spread the layers in the picture.",

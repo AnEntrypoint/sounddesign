@@ -10,7 +10,7 @@
   "Choose the kind by what should remain. Low-pass keeps the body, high-pass leaves edge and wetness, band-pass leaves a voice, and two resonant filters together make a mouth.",
   "Set the slope. 12 dB lets the top speak, 18 dB is the middle road for basses, 24 dB closes fully.",
   "Set key tracking: 100 % for basses and plucks, 10 to 60 % for leads and pads.",
-  "Set the resting cutoff for the softest moment, then add envelope depth for the attack.",
+  "Set the resting cutoff for the softest moment, then add envelope depth for the attack: 1 to 4 octaves (estimate).",
   "Split the movement over two envelopes added at the cutoff: a fast one for the bite, a slow one for the body. You can then play the slow one live without losing the front.",
   "Decide the place. Before a distortion the filter decides what is driven. After it, the filter plays with the dirt itself.",
   "Put the control on one knob and cut off the parts of its travel where nothing is heard.",
@@ -82,7 +82,7 @@
   },
   {
    "name": "Static wave-shaping high-pass",
-   "sweet": "about 35 Hz, 12 dB, medium to low Q",
+   "sweet": "about 35 Hz, 12 dB, medium to low resonance",
    "range": "15 to 40 Hz",
    "below": "no change",
    "above": "loses lows",

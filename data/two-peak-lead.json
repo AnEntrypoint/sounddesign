@@ -102,7 +102,7 @@
  "variants": [
   {
    "name": "Stepped vowels",
-   "change": "Same patch, both sources on synced sample and hold: one at 1/16, the other at 1/8, later dotted 1/8. Held notes become rhythm and the vowel order keeps shifting."
+   "change": "Same patch, both sources on synced sample and hold (a random value that stands still until the next clock step): one at 1/16, the other at 1/8, later dotted 1/8. Held notes become rhythm and the vowel order keeps shifting."
   },
   {
    "name": "Main lead with a peak at each end",

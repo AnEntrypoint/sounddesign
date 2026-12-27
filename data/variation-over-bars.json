@@ -9,7 +9,7 @@
   "Make the loop good enough to stand for 8 bars unchanged.",
   "Copy it to 4 bars. Leave three equal and change the end of the fourth.",
   "Copy to 16. Change one layer at bar 5, 9 and 13: in, out, octave, filter or length.",
-  "Print each moving part several times with other settings and choose per bar, instead of drawing many automation lanes.",
+  "Print (record to audio) each moving part several times with other settings and choose per bar, instead of drawing many automation lanes.",
   "Prepare a calm and a busy version of the lead. Colour them differently and arrange these blocks.",
   "Give one slow movement to the whole 16 bars, such as a filter, pan or decay.",
   "Let one rare event come once in 16 or 32 bars.",
@@ -162,7 +162,7 @@
   },
   {
    "name": "One dial for pumping",
-   "change": "Two drawn duck shapes, tight and open, faded into each other over the track."
+   "change": "Two drawn shapes for the dip under the kick, tight and open, faded into each other over the track."
   },
   {
    "name": "Glitch and clean",
@@ -199,10 +199,10 @@
  ],
  "notes": [
   "Repeating with one difference is the oldest form: a, a, a, b.",
-  "From our own instrument work: eight equal notes should not be eight equal sounds. Small random differences downwards from the best value are safe, since no hit becomes harsher than designed.",
+  "Eight equal notes should not be eight equal sounds. Small random differences downwards from the best value are safe, since no hit becomes harsher than designed.",
   "A random patch is raw material. Arrangement starts when you group its good moments into a calm and a busy phrase.",
   "No filter left in the patch: automate an EQ low-pass placed before delay and reverb.",
-  "An arp feels less mechanical when its LFOs run free and don't restart on each note.",
+  "An arp feels less mechanical when its LFOs (the slow waves that move the tone) run free and don't restart on each note.",
   "Move a long lead with a high-pass and not with the usual low-pass. It gets thinner and fuller but stays bright.",
   "Two time scales in one loop: a new value on each sixteenth and one slow sweep over 8 bars. The slow one gives the direction.",
   "An LFO or synced random over one or two bars on drive or filter gives a fixed step pattern another colour on each pass. No note changes.",

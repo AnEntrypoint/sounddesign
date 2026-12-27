@@ -10,7 +10,7 @@
   "Trace pitch and level with a tool, or by eye with the sample shown behind the synth wave.",
   "Delete most traced points. Keep 4 to 8 on each curve. Set them with straight lines first, bend the lines last.",
   "Pitch: take away the very first sharp piece of the sweep. The end is flat, on the note of your track.",
-  "Lock the phase from a point early in the tail, so that changes in the sweep before it do not shift the tail that already fits.",
+  "Lock the phase from a point early in the tail (there the sine is set to a fixed point of its wave on every hit), so that changes in the sweep before it do not shift the tail that already fits.",
   "Level: start low and rise within 1 to 3 ms. End with two points, one that holds and one at zero. Smooth the small waves of the trace.",
   "Lay sample and copy over each other on a scope in two colours. If one is the mirror of the other turn its polarity.",
   "Correct the tone in the level curve: less level early is less top, a dip later is a cut at the frequency that passes just then.",

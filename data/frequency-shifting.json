@@ -8,10 +8,10 @@
  "steps": [
   "Decide the job first, since it sets the range: width up to 3 Hz, tremolo up to 20 Hz, a drum in key up to about 50 Hz, new metallic tones from 100 Hz.",
   "Set the full range of the control to that job, 10, 20 or 100 Hz, so that the whole travel is usable.",
-  "Width: fully wet, left side down and right side up by the same small amount.",
+  "Width: fully wet (no dry sound beside it), left side down and right side up by the same small amount.",
   "Tremolo: half wet, the shift drawn from 0 to 20 Hz over 4 bars.",
   "Drum in key: fully wet. Mark the root of the track in three octaves on an analyser, loop the hit and turn the shift until the peak of its body stands on the nearest mark. Try up as well as down and keep the better one. The fifth works too. It need not be exact, a drum slides anyway.",
-  "Metal: fully wet or half, 100 Hz and more, moved by steps, a drawn curve or a follower on the hits.",
+  "Metal: fully wet or half, 100 Hz and more, moved by steps, a drawn curve or a follower (a control that copies the loudness of the hits).",
   "With feedback put a low cut and a high cut INSIDE the loop, so that no bubble of highs and no boom of lows builds up, while the first pass stays full.",
   "Bring the hits back: a follower with a slow attack on the wet amount, or a compressor behind.",
   "Match the level, then compare one bar with and one bar without."
@@ -73,7 +73,7 @@
   },
   {
    "name": "Follower on the wet share",
-   "sweet": "about 29 %, one way",
+   "sweet": "about 29 %, upwards only",
    "range": "10 to 80 %",
    "below": "the effect covers the hits",
    "above": "the effect comes and goes audibly",

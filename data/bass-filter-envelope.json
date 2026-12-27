@@ -6,7 +6,7 @@
  "choose": "Use it on every bass that starts from a rich wave. For the cleanest phase, or when each part of the spectrum needs its own length, use per-band or per-harmonic decays instead (bass-sub-and-harmonics). A pure sub needs none.",
  "why": "A bright start of a few milliseconds is heard as a hit, the following fall as the body of a string or skin. Two falls of different speed imitate this better than one, since real plucks lose their top much faster than their middle. The ear measures a bass by its first 30 ms.",
  "steps": [
-  "Start with resonance 0 %, base cutoff at the note, key tracking 100 %.",
+  "Start with a low-pass of 18 dB per octave (12 or 24 also work, see the notes), resonance 0 %, base cutoff at the note, key tracking 100 %: the cutoff then follows the played note exactly.",
   "Set one decay that ends with the note and turn up its depth until the note speaks. This is the body.",
   "Add a second, much shorter decay to the same cutoff and raise its depth until the hit is clear, then take a quarter of it away.",
   "Bend both curves inward so that they fall fast at first and slowly later.",
@@ -41,6 +41,15 @@
    "below": "inaudible",
    "above": "becomes a second body",
    "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Depth on the cutoff, body / bite",
+   "sweet": "36 / 18 semitones",
+   "range": "24 to 60 / 6 to 36 semitones",
+   "below": "a dull thump",
+   "above": "clicky and thin, clashes with the click of the kick",
+   "moves": "brighter kicks allow more; a long, soft note takes less",
    "basis": "estimate"
   },
   {

@@ -2,7 +2,7 @@
  "slug": "beat-from-loops",
  "title": "A beat from found loops",
  "section": "music",
- "summary": "Loops and one-shots from a library cut down to the few hits that carry the idea, brought to one key and tempo, and rebuilt into a groove of your own.",
+ "summary": "Loops and one-shots (single hits) from a library cut down to the few hits that carry the idea, brought to one key and tempo, and rebuilt into a groove of your own.",
  "choose": "Choose it for hip-hop, breaks, lo-fi and quick sketches, and to get going when an empty project blocks you. If you need full control over notes and tone, build the parts. For one drum break see breakbeats, for a worn sound lo-fi-beat.",
  "why": "A loop holds one or two moments that carry its idea, and much that only fills. Repeating just these moments turns a melodic phrase into a rhythm figure, and the holes leave room for the other loops. Sounds chosen while the track plays are chosen for the place, so they need less repair.",
  "steps": [
@@ -14,7 +14,7 @@
   "Put these hits on the grid. Then move ONE of them a little ahead of the beat and compare.",
   "Take a single stab out of a longer phrase and loop it.",
   "One drum loop below. Leave a short gap at the end of the bar.",
-  "Notch single ringing tones out of the bass. High-pass all but bass and drums.",
+  "Notch single ringing tones out of the bass. High-pass all but bass and drums at 150 to 300 Hz (estimate).",
   "Change every sound until it is yours: pitch, cut, filter, room, reverse."
  ],
  "settings": [

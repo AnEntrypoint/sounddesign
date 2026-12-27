@@ -10,9 +10,9 @@
   "Tone layer: sines or a small set of drawn harmonics, attack 200 to 750 ms.",
   "Breath layer: noise, or the upper partials of a recording with the fundamental filtered out exactly, attack near 0, level 15 to 25 dB under the tone.",
   "Play it with one voice, legato, with a curved glide of 40 to 120 ms. Only a new phrase gets the blown start, tied notes don't.",
-  "Let slow random of 0.1 to 0.5 Hz move tone colour, and let its depth fade in with the note.",
-  "For a bow instead: noise into a tuned comb with a damped loop. Move the noise level with a fast irregular zigzag, 15 to 40 Hz, that fades in over 100 to 400 ms.",
-  "Add light saturation for body, then delay into reverb."
+  "Let slow random of 0.1 to 0.5 Hz move tone colour over 10 to 25 % of its travel (estimate), and let its depth fade in with the note.",
+  "For a bow instead: noise into a tuned comb with a damped loop, values in comb-pad. Move the noise level by 3 to 8 dB (estimate) with a fast irregular zigzag, 15 to 40 Hz, that fades in over 100 to 400 ms.",
+  "Add light saturation of 2 to 4 dB for body, then a delay at 10 to 20 % into a reverb of 2 to 5 s (estimates)."
  ],
  "settings": [
   {
@@ -105,7 +105,7 @@
  "faults": [
   {
    "hear": "steps in slides",
-   "cause": "a spectral player jumps between bins",
+   "cause": "a spectral player jumps between bins, its narrow frequency slots",
    "fix": "carry the fundamental with plain sines, cut it from the sample"
   },
   {
@@ -187,7 +187,7 @@
   },
   {
    "name": "Drone flute with two pipes",
-   "change": "Two voices of the flute patch: one holds the root, one plays three or four notes of a pentatonic with slides between them. Give each its OWN breath curve. If both swell together they are heard as one chord, if they swell apart as two players. Breath moves level, brightness and noise all the time, 6 to 12 dB. At its top the tone jumps to the octave with 20 to 60 ms of unsteady pitch. Hand-carved wood: every note 3 to 15 cents and a little in tone off its place. A plastic pipe is evener and buzzes more. Bed below it: the root recorded twice and layered. Three reverb sends, small, medium and large, each with an EQ behind it, and little else. Estimate: the numbers."
+   "change": "Two voices of the flute patch: one holds the root, one plays three or four notes of a minor pentatonic (0, 3, 5, 7, 10 semitones) with slides between them. Give each its OWN breath curve. If both swell together they are heard as one chord, if they swell apart as two players. Breath moves level, brightness and noise all the time, 6 to 12 dB. At its top the tone jumps to the octave with 20 to 60 ms of unsteady pitch. Hand-carved wood: every note 3 to 15 cents and a little in tone off its place. A plastic pipe is evener and buzzes more. Bed below it: the root recorded twice and layered. Three reverb sends, small, medium and large, each with an EQ behind it, and little else. Estimate: the numbers."
   },
   {
    "name": "Overblown pipes as a rhythm",

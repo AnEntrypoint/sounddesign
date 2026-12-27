@@ -6,10 +6,10 @@
  "choose": "Use it for every kick that shares the low end with a bass line. In styles where the kick is the bass, take techno-kick-and-rumble. If the bass is the part that must move, read kick-and-bass-fit first.",
  "why": "At 50 Hz one cycle lasts 20 ms. A tail and a bass note that overlap by only one or two cycles either add up to a peak or cancel, depending on where each wave is. Tuning and ending the tail on purpose turns this from luck into a setting.",
  "steps": [
-  "Find the root of the track and its frequency in the first octave: E 41.2, F 43.7, F sharp 46.2, G 49.0, G sharp 51.9, A 55.0, A sharp 58.3 Hz.",
+  "Find the root of the track and its frequency in the first octave: E 41.2, F 43.7, F sharp 46.2, G 49.0, G sharp 51.9, A 55.0, A sharp 58.3 Hz. For the roots B, C, C sharp, D and D sharp take the fifth instead: F sharp, G, G sharp, A, A sharp.",
   "Put the end of the pitch curve on it. Give the curve two last points of the same height, so that the note stands.",
   "Cut the length so that the tail dies at about the first sixteenth. The kick will seem longer in the mix, since the bass goes on in its place.",
-  "Turn the level of the last part up for a moment, find a zero crossing, end the curve there, and turn it down again.",
+  "Turn the level of the last part up for a moment, find a zero crossing (a point where the wave passes zero), end the curve there, and turn it down again.",
   "Play the bass. On a scope over one beat, look at the point where the first bass note starts.",
   "Move the pitch curve of the kick by tiny amounts until the tail passes zero there. This is hardly heard. Shifting the start phase of the bass is clearly heard, so leave that alone.",
   "Adjust the volume curve of the bass by a little, then stop.",
@@ -22,7 +22,7 @@
    "range": "root, fifth, or no clear note",
    "below": "weak against the bass",
    "above": "weak against the bass",
-   "moves": "in keys above A the fifth below is often better. A boomy kick may also stand slightly off the key",
+   "moves": "for roots above A sharp the fifth, placed below the root, is often better. A boomy kick may also stand slightly off the key",
    "basis": "several"
   },
   {
@@ -170,10 +170,10 @@
   "Tuning by ear at 50 Hz is hard. Play the kick two octaves up, tune it against the root, and return.",
   "If one bass note after the kick has no fundamental, the tail may be longer and louder. The ear fills in the missing tone, because the tail supplies it.",
   "If the pitch of a sampled kick cannot be moved without harm, a shift of all partials by a few hertz tunes it more naturally than transposing.",
-  "When a kick has been made for the track, try the fifth as well as the root. In C, a kick on G was judged better once.",
+  "When a kick has been made for the track, try the fifth as well as the root. In C, a kick on G can be the better one.",
   "Two views on tuning. Root or fifth of the bass, set with a tuner: right for tight modern low ends. By ear in tiny steps, slightly off the key if it sits better: right for boomy goa kicks, where no phase join is planned.",
   "Compare the outline of two kicks only on the same note. A lower one has longer waves in its tail. Print a kick in the key you will use and put the key in its name.",
-  "A kick that sweeps has no single pitch. With a layer that stands still below it, tune only that layer and leave the sweep alone. See the sweep and hum version in kick-synthesis.",
+  "A kick that sweeps has no single pitch. With a layer that stands still below it, tune only that layer and leave the sweep alone. See the sweep and hum version in layered-kick.",
   "Two orders of work. Choose the kick note first and write bass and held notes on it, when the kick is the thing you are sure of. Or find the key by ear with theme and bass and tune the kick last, when all other parts are synths and can still move.",
   "To move the tail by a few degrees look at the pitch curve on straight scales for time and pitch. A logarithmic view hides at which point of the fall the bass comes in. Go up or down, whichever needs the smaller shift."
  ],

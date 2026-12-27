@@ -2,17 +2,17 @@
  "slug": "phaser-filters",
  "title": "Phaser filters",
  "section": "synthesis",
- "summary": "A row of notches cut into a spectrum and moved. Slow it is a colour, frozen per note it speaks, and moved at the speed of the note it makes a tone like FM.",
+ "summary": "A row of notches, narrow gaps, cut into a spectrum and moved. Slow it is a colour, frozen per note it speaks, and moved at the speed of the note it makes a tone like FM.",
  "choose": "Take it for robotic, nasal leads and for liquid movement on rich, steady sounds. It does nothing for a sine. When the ringing has to be in tune take comb-filters. For drums that should sound wet a frequency shifter is stronger, see liquid-drums.",
  "why": "All-pass filters turn the phase of each frequency by another amount. Mixed with the dry sound, places turned by half a cycle vanish. With feedback the ranges between the notches turn into peaks. Unlike a comb the notches aren't at whole multiples, so they sound like a mouth or a room and not like a note.",
  "steps": [
   "Feed it a dense spectrum: FM, a saw stack, noise or a driven tone. If you only have a plain wave, add an unheard modulator to it first.",
-  "Stop the phaser's own movement. Set the centre by hand and listen from end to end.",
+  "Choose the number of stages (poles, two of them make one notch): 8 to 12 for speech, 4 for a soft swish. Stop the phaser's own movement. Set the centre by hand and listen from end to end.",
   "Choose the sign of the feedback. The negative version is hollower and often the better one for a voice.",
   "Raise the feedback until it speaks, at most to about 90 %.",
   "Decide how the centre moves: one new place on each note, a slow sweep, or a sine that follows the key.",
   "Keep both channels alike for a lead. Offset them for pads and stabs.",
-  "Put distortion before it for more material, very light distortion after it for glue."
+  "Put distortion before it for more material, 6 to 15 dB of drive, very light distortion after it for glue, 1 to 3 dB (estimates)."
  ],
  "settings": [
   {

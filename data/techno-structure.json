@@ -7,10 +7,10 @@
  "why": "When little changes, the ear becomes sensitive to small moves: a decay 20 ms longer, a filter opened slightly further. So one slow control can carry 32 bars. The low end is one instrument: kick, tail and sub take turns so closely that they are heard as one.",
  "steps": [
   "Make the kick, tuned and short, its tail over after about one sixteenth.",
-  "Write the sub groove: the root under the tail for the first two sixteenths, then free notes between the kicks.",
+  "Write the sub groove: the root, 41 to 52 Hz, under the tail for the first two sixteenths, then free notes between the kicks.",
   "Set the room: a wet copy of the kick placed on the offbeat, see techno-kick-and-rumble.",
-  "Write the mid voice on the accents of the sub line, with its lows cut.",
-  "Hats from noise on constant sixteenths. Move their decay, not their level.",
+  "Write the mid voice on the accents of the sub line, with its lows cut below 120 to 200 Hz (estimate).",
+  "Hats from noise on constant sixteenths. Move their decay, 20 to 120 ms (estimate), not their level.",
   "Choose two or three slow controls: decay, cutoff, send. Give each its own length, 8, 16 and 32 bars.",
   "Record live passes with your hands on these controls over the running loop.",
   "Arrange by muting: add or remove one element each 8 or 16 bars.",
@@ -148,7 +148,7 @@
  "variants": [
   {
    "name": "One synth, one track",
-   "change": "All drums and tones from one instrument with a self-ringing filter: kick, tuned percussion, hats, stabs. Print each, pick the best hits. Good for ideas. For very precise modern styles use dedicated kick tools."
+   "change": "All drums and tones from one instrument with a self-ringing filter: kick, tuned percussion, hats, stabs. Record each to audio, pick the best hits. Good for ideas. For very precise modern styles use dedicated kick tools."
   },
   {
    "name": "Melodic techno",

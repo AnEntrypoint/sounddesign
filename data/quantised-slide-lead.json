@@ -138,11 +138,11 @@
   },
   {
    "name": "Snapped effects",
-   "change": "Send any wild pitch source, such as a singing feedback or a voice, through a pitch corrector set to a pentatonic scale. The source stays wild, the notes fit."
+   "change": "Send any wild pitch source, such as a singing feedback or a voice, through a pitch corrector set to a pentatonic scale (minor: 0 3 5 7 10). The source stays wild, the notes fit."
   },
   {
    "name": "Every step a new note",
-   "change": "In place of a bend each scale step that the wheel crosses starts a new note. It works whatever the bend range of the synth, and a random velocity per note, 5 to 20 % of the cutoff travel (estimate), gives each note another tone. The attacks come very fast, so it suits patches without a click at the front. For patches with a strong attack take the real bend, which does not start again, with the same range in sender and synth, for example 24 and 24. With glide on, these new notes slide into each other: wobble the wheel freely over ONE held key and lines turn and flow off the grid, in key all the same. Phrygian suits it as well as harmonic minor."
+   "change": "In place of a bend each scale step that the wheel crosses starts a new note. It works whatever the bend range of the synth, and a random velocity per note, 5 to 20 % of the cutoff travel (estimate), gives each note another tone. The attacks come very fast, so it suits patches without a click at the front. For patches with a strong attack take the real bend, which does not start again, with the same range in sender and synth, for example 24 and 24. With glide on, these new notes slide into each other: wobble the wheel freely over ONE held key and lines turn and flow off the grid, in key all the same. Phrygian (0 1 3 5 7 8 10) suits it as well as harmonic minor."
   },
   {
    "name": "Two filters on the second wheel",

@@ -8,7 +8,7 @@
  "steps": [
   "Ask for every part: who could play this? Most instruments play one note at a time, a few play two.",
   "Write the chord voice by voice and give each voice to one group.",
-  "Draw strengths for every note. Rising slopes, clear accents where you imagine a big drum.",
+  "Draw strengths (velocity, 1 to 127) for every note. Rising slopes, clear accents where you imagine a big drum.",
   "Give the same accents to bass, low drums and short strings. Between them write shorter and softer notes.",
   "Choose the most important moment of the phrase. Let all long notes swell to it and fall after it, by level AND brightness on the modulation wheel.",
   "Move a few accents off the beat. The ear then wants the regular one back.",
@@ -28,7 +28,7 @@
   {
    "name": "Swell of a held note",
    "sweet": "from 40 to 100 % of the wheel and back",
-   "range": "20 to 127 of 127",
+   "range": "15 to 100 %",
    "below": "an organ",
    "above": "a siren",
    "moves": "peak on the strongest beat of the phrase",

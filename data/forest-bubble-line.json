@@ -11,11 +11,11 @@
   "If the filter stays silent, send one short burst of an oscillator through it and turn the oscillator down again.",
   "Hold one root note for some bars.",
   "Send a random value, new on each 1/16, to the pitch or cutoff, 12 to 36 semitones wide.",
-  "Limit the values to root, minor third and fifth. Leave the limit out for darker styles.",
-  "Put a slew behind the random value: a quick rise of 5 to 20 ms, a slower fall of 30 to 90 ms, or the other way round.",
+  "Limit the values to root, minor third and fifth (0, 3 and 7 semitones, in all octaves). Leave the limit out for darker styles.",
+  "Put a slew behind the random value (it limits how fast the value may move, so a step becomes a slide): a quick rise of 5 to 20 ms, a slower fall of 30 to 90 ms, or the other way round.",
   "Let a second random value, one step a bar, lengthen the rise and shorten the fall.",
   "Give it gaps: a short level envelope on the clock, fired by a gate that opens by chance.",
-  "Low cut at 200 to 400 Hz first in the channel, then echo, then a large reverb.",
+  "Low cut at 200 to 400 Hz first in the channel, then echo, dotted 1/8 with 30 to 50 % feedback (estimate), then a large reverb of 3 to 6 s (estimate).",
   "Play step rate, slew and range by hand for several minutes. Record without echo and reverb, cut the best parts, put the effects back."
  ],
  "settings": [

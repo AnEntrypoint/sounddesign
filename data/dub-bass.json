@@ -6,15 +6,15 @@
  "choose": "Choose it at slow tempos, about 60 to 95 BPM (or double that count), when bass and drums must hold the track alone. Not for fast rolls: the soft attack smears there.",
  "why": "Fingers on a thick string give a soft start, few high harmonics and a level that sinks slowly. Sliding between overlapping notes imitates a finger that stays on the string. The faint click of the pluck tells the ear that an instrument is playing, even when all the rest is synthetic.",
  "steps": [
-  "One saw or triangle-like wave, one voice, phase randomness near 0 %.",
+  "One saw or triangle-like wave, one voice, phase randomness near 0 %, so that each note starts at the same point of the wave.",
   "Low-pass, dark: base cutoff 100 to 250 Hz, resonance 0 to 10 %, envelope depth 1 to 1.5 octaves.",
   "Filter attack 10 to 20 ms, decay 300 to 600 ms, sustain 30 %. Level attack 5 to 10 ms, decay about 500 ms, sustain 60 %, release 60 to 120 ms.",
   "Glide of 60 to 100 ms, active only when notes overlap.",
   "Layer a very quiet sample of a muted bass guitar pluck, only its first 20 to 40 ms, 18 to 24 dB under the bass.",
-  "Light saturation, then a low-pass that follows the same envelope and removes the clicks the drive has made.",
+  "Light saturation, 2 to 4 dB of drive (0 to 8), then a low-pass that follows the same envelope and removes the clicks the drive has made.",
   "Optional chorus with frozen rate, 10 to 20 % mix, only above 200 Hz.",
-  "Write the line with 30 to 50 % rests and two or three slides per bar, in a minor or Phrygian scale.",
-  "Duck it in the kick's rhythm with a curve that has no sudden step. Make it mono at the very end."
+  "Write the line with 30 to 50 % rests and two or three slides per bar, in natural minor (0, 2, 3, 5, 7, 8, 10 semitones above the root) or Phrygian (0, 1, 3, 5, 7, 8, 10).",
+  "Duck it (turn it down for a moment) by 3 to 6 dB in the kick's rhythm, with a curve that has no sudden step. Make it mono at the very end."
  ],
  "settings": [
   {
@@ -55,8 +55,8 @@
   },
   {
    "name": "Pluck layer level",
-   "sweet": "18 to 24 dB under the bass",
-   "range": "30 to 12 dB under",
+   "sweet": "-24 to -18 dB against the bass",
+   "range": "-30 to -12 dB",
    "below": "synthetic",
    "above": "a second instrument",
    "moves": "",
@@ -150,8 +150,8 @@
  ],
  "notes": [
   "The holes in the line make the groove as much as the slides do. When a melodic drum with a good low end plays beside the bass, let its low band sink only when the bass sounds. It then fills the holes.",
-  "Scale used in one full example: Phrygian. The step from the root to the flat second gives the dark colour.",
-  "In our own instrument's rules for this family: bass and drums alone must carry a minute before anything else comes in, and plain waves are played with weight and dirt.",
+  "Phrygian is the most fitting scale: the step from the root to the flat second gives the dark colour.",
+  "A rule for this family: bass and drums alone must carry a minute before anything else comes in, and plain waves are played with weight and dirt.",
   "Not every sine is clean. Some synths add harmonics. Look at an analyser before you rely on a pure sub.",
   "Use a full oscillator for the sine even when a simple sub section would do. If you want FM, phase or another shape later you need not rebuild."
  ],

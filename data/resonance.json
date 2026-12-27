@@ -4,13 +4,13 @@
  "section": "synthesis",
  "summary": "The peak a filter builds at its cutoff. Low it is nothing, in the middle it is a vowel, high it is a second tone that whistles, and at the top it is an oscillator of its own.",
  "choose": "Raise it when the movement of a filter should be heard as a line: acid, squelches, screeches, sweeps. Keep it at zero for rolling basses and for anything that must sit behind the kick. If the ringing tone has to follow the notes exactly, comb-filters are more reliable.",
- "why": "A filter with feedback returns part of its output at the cutoff frequency. Near full feedback a small push is enough to keep it swinging, so it rings like a sine at the cutoff. The narrower the peak, the longer it rings: time to fall by 60 dB is about 2.2 x Q / frequency, so Q 50 at 1 kHz rings 0.11 s.",
+ "why": "A filter with feedback returns part of its output at the cutoff frequency. Near full feedback a small push is enough to keep it swinging, so it rings like a sine at the cutoff. The narrower the peak, the longer it rings. Q says how narrow: the centre frequency divided by the width. Time to fall by 60 dB is about 2.2 x Q / frequency, so Q 50 at 1 kHz rings 0.11 s.",
  "steps": [
   "Set the cutoff to about 1 kHz and raise resonance until you hear a whistle on top of the note.",
   "Go back until it only sings when something moves. That is the working point for lines.",
   "Sweep the cutoff over the whole range you need. If one place shouts, lower the resonance there with the same control.",
   "Set the level of the oscillator into the filter. A low level lets the peak rule, a high level hides it. Don't settle for equal mixes by habit.",
-  "Only then add distortion or a bit reducer after it. Alone the narrow peak whistles and is too loud. The drive presses it down toward the rest and grows harmonics at that very place, so the whistle becomes a snarl that moves with the cutoff. Behind the peak, not in front of it.",
+  "Only then add distortion, 6 to 20 dB of drive (estimate), or a bit reducer after it. Alone the narrow peak whistles and is too loud. The drive presses it down toward the rest and grows harmonics at that very place, so the whistle becomes a snarl that moves with the cutoff. Behind the peak, not in front of it.",
   "Let an envelope open the resonance as well as the cutoff if the front should be round and the middle wet, or the other way round.",
   "Trim the output. A peak costs headroom long before it sounds loud."
  ],
@@ -167,7 +167,7 @@
   },
   {
    "name": "Kick from a whistle",
-   "change": "Ladder low-pass at full resonance, oscillators off, cutoff falls from high to low with a very fast envelope. Add a little wave and noise for dirt."
+   "change": "Ladder low-pass at full resonance, oscillators off, cutoff falls from 1 to 4 kHz to about 50 Hz with a very fast envelope, 30 to 100 ms (estimate). Add a little wave and noise for dirt."
   },
   {
    "name": "Wide or narrow",
@@ -183,7 +183,7 @@
   },
   {
    "name": "Melody out of the peak",
-   "change": "Any full synth sound, one key held. Low-pass or band-pass with the resonance just under self-ringing. Its cutoff, random or drawn, snaps to the notes of the scale, so the peak plays the tune and the oscillator only feeds it. Drive in or behind the filter. For more grit multiply the output with a sine at the cutoff frequency: the new partials follow the tune. It easily takes over, so set its mix low beside a main lead."
+   "change": "Any full synth sound, one key held. Low-pass or band-pass with the resonance just under self-ringing. Its cutoff, random or drawn, snaps to the notes of the scale, so the peak plays the tune and the oscillator only feeds it. Drive in or behind the filter. For more grit multiply the output (ring modulation) with a sine at the cutoff frequency: the new partials follow the tune. It easily takes over, so set its mix low beside a main lead."
   },
   {
    "name": "Peak only in the middle of the sweep",

@@ -2,7 +2,7 @@
  "slug": "lfo-as-sequencer",
  "title": "LFO as a step sequencer",
  "section": "synthesis",
- "summary": "A drawn curve of steps and ramps that plays notes, gates or accents from one held key. Fast to draw, always in key when rows and depth match, and one pattern can feed many targets.",
+ "summary": "An LFO (a repeating curve that moves a setting), drawn as steps and ramps, plays notes, gates or accents from one held key. Fast to draw, always in key when rows and depth match, and one pattern can feed many targets.",
  "choose": "When a synth has no arpeggiator, when you look for a surprise, or when one pattern shall move several settings at once. If the bass already sets the rhythm write notes, they are exact and easy to compare. For the drift, wobble and siren see lfo-shapes, for rules and counters sequencer-logic.",
  "why": "An LFO is a list of values read by a ramp in time with the song. If the grid has one row for each semitone of the depth, every flat step is a note. A step on the level is a gate, a sloped line is a slide exactly at that place.",
  "steps": [
@@ -29,7 +29,7 @@
   {
    "name": "Columns",
    "sweet": "16 in one bar",
-   "range": "8 to 64",
+   "range": "8 to 64 in one bar",
    "below": "no line",
    "above": "slow to draw",
    "moves": "for longer shapes set the rate to the length of ONE step",

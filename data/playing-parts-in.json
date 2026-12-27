@@ -10,7 +10,7 @@
   "Loop 8 to 16 bars of the backing and play through them without stopping. Keep accidents that sound good.",
   "Play the filter or another control in a second pass, at the same slow tempo.",
   "Bring the tempo back.",
-  "If all notes are late by the same amount, move the whole take to the left. Then listen before you quantise.",
+  "If all notes are late by the same amount, move the whole take to the left. Then listen before you quantise (pull notes to the grid).",
   "Spread the accents: some to the empty beginning, fewer at the busy end, since you add more the longer you play.",
   "Record two to four takes and compare one played fast with one played slow."
  ],
@@ -119,7 +119,7 @@
  "variants": [
   {
    "name": "When the tempo can not change",
-   "change": "Print the backing, stretch it to twice its length, play over it, then scale notes and automation to 50 %."
+   "change": "Record the backing to audio, stretch it to twice its length, play over it, then scale notes and automation to 50 %."
   },
   {
    "name": "Tap the rhythm first",

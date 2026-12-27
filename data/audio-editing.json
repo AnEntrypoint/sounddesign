@@ -58,7 +58,7 @@
    "range": "up to 6 %, one semitone",
    "below": "no harm",
    "above": "out of key",
-   "moves": "the cleanest of all, pitch moves along",
+   "moves": "the cleanest of all, pitch moves along: 3 % is half a semitone, so retune anything with a note",
    "basis": "estimate"
   },
   {

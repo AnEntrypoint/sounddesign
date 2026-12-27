@@ -9,11 +9,11 @@
   "One sine, or a sine with a trace of triangle, phase restarted on each hit.",
   "Start the pitch at 250 to 900 Hz. Let it fall under 120 Hz within 20 to 40 ms and reach the root after 80 to 140 ms.",
   "Level: attack 1 to 4 ms, body round, fall over 180 to 320 ms. No dip or only a shallow one.",
-  "For the front use something soft: felt, a tom stick, a recorded bounce of a ball, or 5 ms of noise with a low-pass at 2 to 4 kHz.",
+  "For the front use something soft: felt, a tom stick, a recorded bounce of a ball, or 5 ms of noise with a low-pass at 2 to 5 kHz.",
   "Start the body 1 to 4 ms after a recorded front, so that both do not stack.",
   "Add 1 to 3 dB of soft saturation for the second and third harmonic.",
   "Tune the tail to the root and end it before the bass note that carries the groove.",
-  "In slow styles send a copy to a dark room, low-cut at 100 Hz."
+  "In slow styles send a copy to a dark room: 0.8 to 2 s, low cut at 100 Hz, high cut at 2 to 4 kHz, 10 to 18 dB under the dry kick (estimate)."
  ],
  "settings": [
   {

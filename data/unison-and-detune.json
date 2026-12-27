@@ -4,12 +4,12 @@
  "section": "synthesis",
  "summary": "Several copies of one oscillator, slightly out of tune and spread over the stereo field. It makes a tone broad and alive, and takes away focus in the same measure.",
  "choose": "Choose it for wide leads, supersaw stabs, pads and thick mid basses. For a lead that must stay centred and survive distortion use two oscillators with one fixed detune. For width without beating use the odd and even split on wide-lead. For a sub never use it.",
- "why": "Two tones a few cents apart beat: their sum swells and fades at the difference of their frequencies. Difference in hertz = frequency x (2 ^ (cents / 1200) - 1). At 440 Hz 10 cents beat 2.5 times a second, at 55 Hz only once in 3 seconds. So the same detune is lively high up and a slow wobble or a hole in the lows.",
+ "why": "Two tones a few cents (hundredths of a semitone) apart beat: their sum swells and fades at the difference of their frequencies. Difference in hertz = frequency x (2 ^ (cents / 1200) - 1). At 440 Hz 10 cents beat 2.5 times a second, at 55 Hz only once in 3 seconds. So the same detune is lively high up and a slow wobble or a hole in the lows.",
  "steps": [
   "Decide who holds the pitch. Keep one oscillator, or the middle voice, in tune and in the centre.",
   "Use an odd number of voices, so there is a middle voice. Start with 7.",
   "Raise detune until it shimmers, then go back by a third.",
-  "Lower the side voices against the middle one until the note has a clear pitch again.",
+  "Lower the side voices against the middle one, by 3 to 9 dB (estimate), until the note has a clear pitch again.",
   "Spread them 60 to 100 %. Check in mono: the level should fall by less than 3 dB.",
   "High-pass the stack at 120 Hz or more and give the lows to a single wave.",
   "Test on the lowest note of the part, not on a high one.",
@@ -55,11 +55,11 @@
   },
   {
    "name": "Detune on a bass layer",
-   "sweet": "about 2 % of the range",
+   "sweet": "about 2 % of the detune range",
    "range": "0 to 5 %",
    "below": "flat and still",
    "above": "smeared low end, no front",
-   "moves": "judge on the lowest note",
+   "moves": "judge on the lowest note. In plain values some 2 to 5 cents (estimate)",
    "basis": "several"
   },
   {
@@ -72,12 +72,12 @@
    "basis": "once"
   },
   {
-   "name": "Gridded two-voice saw",
-   "sweet": "about 9 %",
+   "name": "Detune of a two-voice saw in a line on the grid",
+   "sweet": "about 9 % of the detune range",
    "range": "4 to 20 %",
    "below": "stiff",
    "above": "loses its bite",
-   "moves": "short notes bear more",
+   "moves": "short notes bear more. In plain values some 8 to 15 cents (estimate)",
    "basis": "once"
   },
   {
@@ -95,7 +95,7 @@
    "range": "0 to 60 %",
    "below": "like one machine",
    "above": "loose, late notes",
-   "moves": "envelope times, cutoff and pan. Tuning is the exception: 0 to 3 cents, see staggered-voice-pad",
+   "moves": "envelope times, cutoff and pan; in plain values times and cutoff 5 to 15 % apart (estimate). Tuning is the exception: 0 to 3 cents, see staggered-voice-pad",
    "basis": "ours"
   },
   {

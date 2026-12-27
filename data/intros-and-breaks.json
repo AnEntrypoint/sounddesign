@@ -11,7 +11,7 @@
   "Add a pulse: a low mono pluck on a steady grid, or a gated pad.",
   "Add one sign of life: a voice, a flute, a creature, once in 4 to 8 bars.",
   "Hint at the hook: its tone without its rhythm, or its rhythm without its tone.",
-  "Let one filter or one level open slowly over the whole part.",
+  "Let one filter or one level open slowly over the whole part: a low-pass from 300 Hz up to 8 kHz (estimate).",
   "Bring drums in from light to heavy: shaker, hats, percussion, then kick.",
   "Low cut everything that is not meant to carry the lows, so that the bass is news when it comes.",
   "End with a thinner bar and a gap."
@@ -82,7 +82,7 @@
   },
   {
    "name": "Loudness under the drop",
-   "sweet": "6 to 10 LU",
+   "sweet": "6 to 10 LU (dB of measured loudness)",
    "range": "3 to 16 LU",
    "below": "no lift",
    "above": "people turn up the volume, then get hurt",
@@ -166,7 +166,7 @@
   },
   {
    "name": "One-piece loop",
-   "change": "Bass, pads and textures grouped as a single wide instrument: one gate pattern and one duck over all of it, printed as one file, only the reverb send moves. In the drop it splits into separate bass, pad and melody."
+   "change": "Bass, pads and textures grouped as a single wide instrument: one gate pattern and one duck over all of it, printed (recorded) as one file, only the reverb send moves. In the drop it splits into separate bass, pad and melody."
   },
   {
    "name": "Offbeat first",
@@ -186,7 +186,7 @@
   },
   {
    "name": "Drone cinema",
-   "change": "Loop synth with glide whose wobble never repeats: an LFO on the speed of the LFO, random start per note, small fixed differences per voice."
+   "change": "Loop synth with glide whose wobble never repeats: a slow wave (LFO) on the speed of the LFO that moves it, random start per note, small fixed differences per voice."
   },
   {
    "name": "Dead stop",
@@ -210,7 +210,7 @@
   },
   {
    "name": "Hints of what will come",
-   "change": "In the first bars place reversed, stretched and filtered bits of leads that enter later, with some foley. It keeps interest, and the later parts feel known."
+   "change": "In the first bars place reversed, stretched and filtered bits of leads that enter later, with some foley (everyday noises). It keeps interest, and the later parts feel known."
   },
   {
    "name": "Trace of the lead",
@@ -222,7 +222,7 @@
   },
   {
    "name": "Theme from one family",
-   "change": "Samples of one kind or one region, flutes, reed and other wood for example, set a theme at once and without research. What counts is what they make people think of. A sound from elsewhere may fit better."
+   "change": "Samples of one kind or one region, flutes, reed and other wood for example, set a theme at once. What counts is what they make people think of, so a sound from elsewhere may fit better."
   },
   {
    "name": "One key for 32 bars",
@@ -244,7 +244,7 @@
   "For a build-up render the drums of the drop and filter them.",
   "The intro needs a low end of its own. Parts borrowed from the main section had their lows cut for kick and bass, so put together they are thin. One low drone or pad in intro and breaks only, gone when the bass starts. See drone.",
   "Take the ducking off everything you borrow for a part without a kick: it still dips for a kick that is not there and loses its front. Work on a copy of the channel.",
-  "Go through the finished track and stop where the colour changes strongly: a chant, a bongo loop, a squeak. One bit of each in the intro is enough to say what is coming. A colour that nobody hinted at seems to come from nowhere.",
+  "Stop in the finished track where the colour changes strongly: a chant, a bongo loop, a squeak. One bit of each in the intro is enough to say what is coming. A colour that nobody hinted at seems to come from nowhere.",
   "If the full sound has been heard in the intro its real entry has no interest left. That holds for the kick too: give intro kicks a channel of their own, a little softer and with fewer lows, or the ear adjusts to the real one and the drop brings nothing new.",
   "The same atmosphere recordings in intro AND breaks tie the calm parts together. In or next to the key, turned down. See tuning-recordings.",
   "For a DJ leave a stretch of plain kick before the part you want people to hear and one at the end, and add one thing at a time: if all enter together two main parts are mixed over each other. See live-set-from-stems.",

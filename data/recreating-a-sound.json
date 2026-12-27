@@ -10,12 +10,12 @@
   "Say what it is: struck, plucked, blown, noise, voice. Then what moves: pitch, brightness, level, place.",
   "Pitch: tune the end or the steady part. Is there a fall or rise at the start, how far and how long?",
   "Level: draw the outline. Time to the peak, dip, decay, tail. Note ms.",
-  "Tone: look at the spectrum of attack, middle and end. All harmonics: saw. Only odd: square. Uneven: FM, bar or metal. No lines: noise.",
-  "Movement: count turns in a beat. Is it the same each time (LFO, envelope) or new on each note (random, velocity)?",
+  "Tone: look at the spectrum of attack, middle and end. All harmonics: saw. Only odd: square. Uneven: FM (see fm-basics), bar or metal. No lines: noise.",
+  "Movement: count turns in a beat. Is it the same each time (LFO, a repeating wave, or envelope) or new on each note (random, velocity)?",
   "Space last: dry width, echo time, length of the room. Build without them.",
   "Build with the fewest parts: one source, one filter, one envelope. Add only what is still missing.",
   "Switch between both at equal loudness, fix the largest difference first.",
-  "Play it with other notes. If it breaks, the original had key tracking or was played in one register only."
+  "Play it with other notes. If it breaks, the original had key tracking (settings that follow the note) or was played in one register only."
  ],
  "settings": [
   {
@@ -111,7 +111,7 @@
   {
    "hear": "Vowel missing",
    "cause": "One filter peak only",
-   "fix": "Second peak, or a comb or phaser"
+   "fix": "Second peak, or a comb (see comb-filters) or phaser"
   },
   {
    "hear": "Good only on one note",
@@ -142,7 +142,7 @@
   },
   {
    "name": "Search by machine",
-   "change": "Let a program turn the numbers of a patch towards the spectrum and outline of the recording. In our work this gave useful drafts and nothing more: each still needed the ear and a trait of its own."
+   "change": "Let a program turn the numbers of a patch towards the spectrum and outline of the recording. Expect useful drafts and nothing more: each still needs the ear and a trait of its own."
   },
   {
    "name": "Natural instrument",

@@ -145,7 +145,7 @@
   "Do these settings with rested ears. Tired ones always ask for more.",
   "Two jobs, two kinds. Repair: even out a level, hardly heard, needs a clean type. Colour: a multiband one from above and below, or a tube, adds saturation and edge. The usual mistake is to repair with a coloured one, which stamps its sound on the material. The multiband kind is sharp and dirty on drums and pleasant on synths.",
   "By character: clean digital for even fronts, tube for sparkle and slap on percussion or a synth, the punchy FET kind for the mids of kick, bass and drums, where it can also turn muddy.",
-  "Soft knee and automatic make-up off, release at zero, threshold at the bottom, then attack, release, make-up to zero, ratio, threshold: the same search on every type."
+  "Soft knee (the ratio sets in by degrees) and automatic make-up off, release at zero, threshold at the bottom, then attack, release, make-up to zero, ratio, threshold: the same search on every type."
  ],
  "related": [
   "compression-and-transients",

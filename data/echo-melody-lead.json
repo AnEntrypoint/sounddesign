@@ -12,7 +12,7 @@
   "Low-pass at 1.5 to 4 kHz with 15 to 30 % resonance, then a gentle resonant high-pass at 150 to 300 Hz. Level: attack 2 ms, decay 300 to 600 ms, sustain 40 to 60 %, release 200 ms (estimates).",
   "Hard shaper at about 60 % drive and 60 % wet. It makes most of the tone.",
   "Chorus at 20 % mix, reverb of 1.5 to 3 s at 15 %, compression of 2 to 3 dB, EQ (estimates).",
-  "Echo at 1/4 with 55 to 75 % feedback, coloured, the right side shifted by about a quarter of a step, mix turned down until the notes lead, 25 to 35 %.",
+  "Echo at 1/4 with 55 to 75 % feedback, coloured, the right side shifted by about a quarter of a sixteenth (27 ms at 140 BPM), mix turned down until the notes lead, 25 to 35 %.",
   "Last a brick-wall limiter. Lower its threshold until note and echo are nearly equally loud, then go back 1 to 2 dB."
  ],
  "settings": [
@@ -36,7 +36,7 @@
   },
   {
    "name": "Offset of the right side",
-   "sweet": "about 25 %",
+   "sweet": "about 25 % of a sixteenth",
    "range": "0 to 40 %",
    "below": "stands still",
    "above": "two rhythms",
@@ -81,8 +81,8 @@
   },
   {
    "name": "Second oscillator",
-   "sweet": "3 voices, 8 to 12 dB lower",
-   "range": "1 to 5 voices, 4 to 18 dB lower",
+   "sweet": "3 voices, -12 to -8 dB against the square",
+   "range": "1 to 5 voices, -18 to -4 dB",
    "below": "plain",
    "above": "covers the square",
    "moves": "",

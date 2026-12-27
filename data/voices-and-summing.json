@@ -11,7 +11,7 @@
   "Shorten decay, sustain and release until each note is at zero before the next one starts. At 145 BPM a sixteenth is 103 ms.",
   "If the synth offers a choice for a reused voice, take the one that cuts the old note and not the one that takes it over.",
   "Put the filter and its envelope inside the voice.",
-  "If a drive or an all-pass smear must stand in front of that filter, run this effect lane per voice as well. If the load is too high, print.",
+  "If a drive or an all-pass smear (see all-pass-dispersion) must stand in front of that filter, run this effect lane per voice as well. If the load is too high, print.",
   "Leave echo, reverb and widening behind the sum.",
   "Put a strong multiband compressor on the output for a moment to hear tails, clicks and uneven notes. Take it off again."
  ],
@@ -46,7 +46,7 @@
   {
    "name": "Voices for a pad with its own filter per note",
    "sweet": "number of chord notes plus 2 to 4",
-   "range": "4 to 16",
+   "range": "4 to 16 voices",
    "below": "tails are cut at the chord change",
    "above": "load without gain",
    "moves": "release time",

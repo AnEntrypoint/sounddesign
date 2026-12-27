@@ -8,7 +8,7 @@
  "steps": [
   "Bass on one root, rhythm in its pattern and not in its notes.",
   "Write in C and shift the notes on their way to the synth: +5 for F, +7 for G, +8 for G sharp.",
-  "Choose the mode by its half steps: the more pairs of neighbours a semitone apart, the more eastern.",
+  "Choose the mode, the scale laid over that root, by its half steps: the more pairs of neighbours a semitone apart, the more eastern.",
   "Pick about five of its notes. Take out some neighbours a whole tone away from the half step pairs.",
   "Lay them out like an arpeggio, with jumps of an octave.",
   "Rest on the root and the fifth, pass quickly over the half steps, tie them with a short glide.",
@@ -46,7 +46,7 @@
   },
   {
    "name": "Trill between the pair",
-   "sweet": "1/32 or 12 to 16 notes a second",
+   "sweet": "12 to 18 notes a second, 1/32 at 90 to 135 BPM",
    "range": "6 to 20 a second",
    "below": "a melody",
    "above": "a buzz",
@@ -137,7 +137,7 @@
   "Think along time and not upwards: with one root interest comes from form, density and rhythm.",
   "The twelve steps are one system among many. If a note sounds right it is right.",
   "One track of chords that feeds bass, lead and arpeggio lets you change scale or chord for the whole piece at once and listen, in place of mending each part.",
-  "For lines from an LFO or chance send the modulator through drawn stairs, one step for each allowed note. The steps can stand at any height, so quarter tones work as well as semitones, and the drawing can be stored as a scale of its own. The travel of the modulation has to equal the range of the stairs, see random-melodies.",
+  "For lines from an LFO (a repeating wave) or chance send the modulator through drawn stairs, one step for each allowed note. The steps can stand at any height, so quarter tones work as well as semitones, and the drawing can be stored as a scale of its own. The travel of the modulation has to equal the range of the stairs, see random-melodies.",
   "A chance note outside the scale may stay if it sounds good. Test it again after a change of the tuning: what was right in twelve equal steps can be wrong in another temperament."
  ],
  "related": [

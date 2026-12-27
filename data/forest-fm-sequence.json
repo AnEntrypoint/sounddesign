@@ -8,11 +8,11 @@
  "steps": [
   "Sine carrier, sine modulator two octaves lower and silent itself. FM depth about 65 % of a control that reaches full noise at the top.",
   "Bend the modulator wave a little. Slightly one way gives a low swaying tone. Nearly all the way to the other side gives wobble.",
-  "Use a four pole low-pass with 10 to 25 % resonance and 3 to 6 dB of drive (estimates). Limit its travel to the mids and upper mids, about 400 Hz to 4 kHz.",
+  "Use a four pole (24 dB per octave) low-pass with 10 to 25 % resonance and 3 to 6 dB of drive (estimates). Limit its travel to the mids and upper mids, about 400 Hz to 4 kHz.",
   "Hold long root notes. Shape the level with a synced 1/16 curve that falls like a decay and stops at 20 to 40 %, not at zero.",
   "Take one tempo synced, mono sample and hold source at 1/16. Send it to FM depth and to cutoff, and if you like to the octave of the carrier.",
   "Give each target its own curve. A curve that bulges upward favours high values, one that sags favours low ones. Then lower all depths a little.",
-  "Cut the lows with a filter that has a small bump at its corner. Dip 3 kHz if it rings.",
+  "Cut the lows at 150 to 250 Hz with a filter that has a small bump at its corner. Dip 3 kHz if it rings.",
   "Mix in a low resonator tuned to the root, or a comb for a detuned colour. If the comb booms, cut the boom after it.",
   "Render minutes of it without delay. Cut the best pieces and put delay and reverb on the cuts."
  ],

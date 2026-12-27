@@ -6,10 +6,10 @@
  "choose": "Take it when a pad chord sounds like one key press. It suits psydub, ambient and slow techno. Not for tight offbeat stabs, where all notes must hit together.",
  "why": "The ear fuses notes that start and move together into one object. Differences of 20 ms and more in onset, or separate filter phases, let each note be heard as a voice, so the same chord sounds larger and wider.",
  "steps": [
-  "Build one soft saw or wavetable voice with its own envelope and filter per note: low-pass of 12 to 24 dB at 600 Hz to 1.5 kHz, envelope 1 octave, attack 0.5 to 2 s, sustain 70 %, release 2 to 5 s (estimates).",
+  "Build one soft saw or wavetable voice with its own envelope and filter per note: low-pass of 12 to 24 dB per octave at 600 Hz to 1.5 kHz, envelope 1 octave, attack 0.5 to 2 s, sustain 70 %, release 2 to 5 s (estimates).",
   "Restart the tone LFO for every note, so each note has its own place in the cycle.",
   "Strum the chord: 20 to 60 ms between the notes, lowest first.",
-  "Give notes slightly different levels, 2 to 5 dB, and different filter depths.",
+  "Give notes slightly different levels, 2 to 5 dB, and different filter depths, 0.5 to 1.5 octaves (estimate). One control for all such differences between the notes, from alike to far apart, is called unevenness here.",
   "For a chord that slides, use four one-voice synths, one chord note each, overlapping notes, and glide times of for example 180, 260, 350 and 480 ms.",
   "Add chorus at 20 to 30 % mix and a reverb of 5 to 10 s at 30 to 45 % (estimates). Keep the lowest note dry and in the middle."
  ],
@@ -132,7 +132,7 @@
   },
   {
    "name": "Five voices, each with its own space",
-   "change": "One sine is enough. In every voice: four or more short all-pass delays in a row, no two times equal, then a low and a high cut, chorus, and only THEN the level envelope, 1 to 3 s up and 2 to 5 s down. Beside it a dry path with the same envelope. Five voices for each note, and each has another cutoff, pan, all-pass time, pitch ratio (that makes a chord), attack and release. Behind them a tail: middle and sides apart, each with its own all-pass chain, a long delay whose feedback starts at 0 and is raised slowly, a third chain, a filter for swells. The sound wanders through its own space. Good all-pass times are 5 to 50 ms. Estimate: all numbers."
+   "change": "One sine is enough. In every voice: four or more short all-pass delays (echoes that smear the time and keep the tone colour) in a row, no two times equal, then a low and a high cut, chorus, and only THEN the level envelope, 1 to 3 s up and 2 to 5 s down. Beside it a dry path with the same envelope. Five voices for each note, and each has another cutoff, pan, all-pass time, pitch ratio (that makes a chord), attack and release. Behind them a tail: middle and sides apart, each with its own all-pass chain, a long delay whose feedback starts at 0 and is raised slowly, a third chain, a filter for swells. The sound wanders through its own space. Good all-pass times are 5 to 50 ms. Estimate: all numbers."
   },
   {
    "name": "Notes blended by the fingers",

@@ -53,9 +53,9 @@
    "basis": "once"
   },
   {
-   "name": "Wide layer, middle",
-   "sweet": "-3 to -6 dB",
-   "range": "0 to -12 dB",
+   "name": "Wide layer, middle lowered by",
+   "sweet": "3 to 6 dB",
+   "range": "0 to 12 dB",
    "below": "crowds the lead",
    "above": "flat and artificial at silence",
    "moves": "",
@@ -213,7 +213,7 @@
   },
   {
    "name": "Widener from two dispersers",
-   "change": "What a mono widener does: a copy hard left and one hard right, each through its own all-pass chain. First one very high, 8 to 14 kHz (estimate), amount nearly full, no squeeze, then one stage at the lowest frequency. Tune the right chain slightly off the left one. Blend with the dry sound: about 41 % wet equals the full setting of such a tool. For more add a few stages. Each frequency then leans to one side, peaks on the left where the right has dips. Kick and bass stay out of it."
+   "change": "What a mono widener does: a copy hard left and one hard right, each through its own all-pass chain (see all-pass-dispersion). First one very high, 8 to 14 kHz (estimate), amount nearly full, no squeeze, then one stage at the lowest frequency. Tune the right chain slightly off the left one. Blend with the dry sound: about 41 % wet equals the full setting of such a tool. For more add a few stages. Each frequency then leans to one side, peaks on the left where the right has dips. Kick and bass stay out of it."
   },
   {
    "name": "Width as an event",

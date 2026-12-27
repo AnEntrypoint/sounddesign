@@ -8,7 +8,7 @@
  "steps": [
   "One saw, one voice, long low note: it holds all partials and shows what a filter does.",
   "Decide the wiring. In a row for steep, narrow and crisp. Side by side for vowels and notches. Check that the second one is fed by the clean source and not by the first.",
-  "Set two or three peaks: 500, 1500 and 2500 Hz to begin with, Q 4 to 10, 9 to 15 dB of lift for EQ bands.",
+  "Set two or three peaks: 500, 1500 and 2500 Hz to begin with, Q (centre divided by width, so higher is narrower) 4 to 10, 9 to 15 dB of lift for EQ bands.",
   "One control moves all of them, each through a curve and range of its own: one 2 octaves up, one 1 octave up, one half an octave DOWN.",
   "Lower the gain where peaks cross, since they add up there.",
   "A second control for all resonances, a third for an offset of 1 to 3 semitones between left and right, above 200 Hz only.",

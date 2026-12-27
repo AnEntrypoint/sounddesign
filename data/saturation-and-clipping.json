@@ -10,7 +10,7 @@
   "Choose: soft clip for round density, hard clip for peaks, tube type for low mids, tape type for a softer top.",
   "Drive by 1 to 3 dB for peaks, 3 to 8 dB for colour.",
   "Turn the output down to equal loudness and compare.",
-  "Look at the wave. If one half is flatter than the other, add bias until both are equal.",
+  "Look at the wave. If one half is flatter than the other, add bias, a constant offset in front of the curve, until both are equal.",
   "Filter behind it if fizz appears. In front of it if only one range should work.",
   "Shorten decays afterwards. All tails have become longer.",
   "On a group, clip before the limiter."

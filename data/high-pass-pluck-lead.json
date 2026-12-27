@@ -12,7 +12,7 @@
   "High-pass with a gentle slope, 12 dB, resonance about half. Its envelope is off.",
   "Level: attack 0 to 2 ms, decay 100 to 200 ms, sustain 0 to 20 %, release 30 to 80 ms.",
   "Soft clip or clipper at about 30 % drive and 30 to 40 % wet, with a low cut in front of the driven path only. The clean low mids stay clean.",
-  "Echo at a dotted eighth, 40 to 60 % feedback, wide, no modulation in it. A short reverb, very little. Light compression.",
+  "Echo at a dotted eighth, 40 to 60 % feedback, 20 to 30 % mix, wide, no modulation in it. A reverb of 0.5 to 1 s at 5 to 10 %. Compression of 1 to 3 dB (mix, reverb and dB are estimates).",
   "EQ: lowest lows out, a soft wide dip near 660 Hz if it rings there.",
   "Record the cutoff by hand across the phrase, 100 Hz to 1.5 kHz."
  ],

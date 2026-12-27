@@ -4,7 +4,7 @@
  "section": "mix",
  "summary": "Changing how a sound moves in level: more front, more tail, or less jumping about.",
  "choose": "Use it when a sound has the right tone and the wrong shape. If you made the sound yourself, change its envelope first. Synth basses and electronic kicks rarely need a compressor. To make room for a kick use sidechain-and-pumping.",
- "why": "A compressor turns level down after a delay, the attack time, and lets go after another, the release. A long attack lets the front through and lowers the rest, so the front seems stronger. A short one flattens the front. The tail comes up when the gain is made up.",
+ "why": "A compressor turns down what is over its threshold (ratio 4: 4 dB over come out as 1), after a delay, the attack time, and lets go after another, the release. A long attack lets the front through and lowers the rest, so the front seems stronger. A short one flattens the front. The tail comes up when the gain is made up.",
  "steps": [
   "Say what is wrong: weak front, short tail, or uneven hits.",
   "Weak front: attack 20 to 80 ms, ratio 3 to 6, release until the next hit, 3 to 8 dB of reduction.",

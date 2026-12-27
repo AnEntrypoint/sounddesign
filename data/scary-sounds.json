@@ -7,13 +7,13 @@
  "why": "The ear is warned by sounds that behave like living or breaking things: irregular friction, screaming peaks between 1 and 4 kHz, pitches that slide between the notes, and rooms whose size can't be told. Regular rhythm calms, so avoid it. Silence before the sound does half of the work.",
  "steps": [
   "Build a bed: a low drone from a stretched bowed or scraped recording, 10 to 20 times longer, tuned low, for example near C1 to C2.",
-  "Use two copies with different stretch and start point, 5 to 10 cents apart, so voices pass each other slowly.",
+  "Use two copies with different stretch and start point, 5 to 10 cents (hundredths of a semitone) apart, so voices pass each other slowly.",
   "Add small random movement on a low-pass between 300 Hz and 1.5 kHz, slower than 0.2 Hz.",
   "Place single scrapes, creaks and springs on top, 5 to 20 s apart and never at equal distances.",
-  "Shriek: sustained friction noise into three to five narrow resonators at unrelated pitches between 1.5 and 6 kHz. Bend all of them together by hand, 2 to 7 semitones.",
+  "Shriek: sustained friction noise into three to five narrow resonators, Q (centre frequency over width) 20 to 60 (estimate), at unrelated pitches between 1.5 and 6 kHz, the loudest at 2 to 4 kHz. Bend all of them together by hand, 2 to 7 semitones.",
   "Move a quiet layer from left to right while another moves the opposite way.",
   "Leave 1 to 3 s of near silence before the loudest event.",
-  "One long dark reverb for the bed, almost none on the nearest scrape."
+  "One long dark reverb for the bed, 6 to 12 s with highs cut at 2 to 4 kHz (estimate), almost none on the nearest scrape."
  ],
  "settings": [
   {

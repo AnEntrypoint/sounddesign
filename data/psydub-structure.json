@@ -3,15 +3,15 @@
  "title": "Psydub structure",
  "section": "music",
  "summary": "Slow, deep and organic: bass and drums carry the ground, the mixing desk plays the tune, and many small guests come and go.",
- "choose": "Choose it at 60 to 100 BPM (or double count) when a piece should unfold rather than drop. For dance floors take techno-structure or the full-on pages. For a piece without beat take generative-patches and pads.",
+ "choose": "Choose it at 60 to 100 BPM (or double count) when a piece should unfold rather than drop. For dance floors take techno-structure or psytrance-grid. For a piece without beat take generative-patches and pads.",
  "why": "At a slow tempo there is much time between two hits. Echo and reverb can fill it and are heard as music of their own. A groove made of gaps invites guests, so many sounds fit, as long as each has its register, tone and place in the bar.",
  "steps": [
   "Start with drums and bass. They must hold for one minute alone.",
-  "Bass: slides and rests, 30 to 50 % of the steps empty, minor or Phrygian.",
+  "Bass: slides and rests, 30 to 50 % of the steps empty, minor (0 2 3 5 7 8 10 semitones) or Phrygian (0 1 3 5 7 8 10).",
   "Build two parts: one where the bass moves through chords, one flat and hypnotic on the root. Odd sounds go to the flat one.",
-  "Collect layers before you arrange: guitar or lute figures, voice noises, hand drums, a pad of printed reverb, zaps.",
+  "Collect layers before you arrange: guitar or lute figures, voice noises, hand drums, a pad of recorded reverb, zaps.",
   "Give each new part another register, another tone and a free rhythmic place. If it lacks one of the three, change it or leave it out.",
-  "Send single hits into echo and spring by hand: a rim, the end of a chord, one word.",
+  "Send single hits into echo and spring reverb by hand: a rim, the end of a chord, one word.",
   "Play the mix: ride faders, filters and sends in three to five passes and record each pass.",
   "Cut the best passes together, then fix details.",
   "Test both directions between the parts. If flat to moving stumbles, use a linking chord or a break."
@@ -64,7 +64,7 @@
   },
   {
    "name": "Echo time",
-   "sweet": "dotted 1/8 or 3/16",
+   "sweet": "dotted 1/8, which is 3/16",
    "range": "1/16 to 1/2",
    "below": "comb",
    "above": "unrelated to the beat",
@@ -132,7 +132,7 @@
   {
    "hear": "Muddy middle",
    "cause": "Handpan, guitar and pad all at 200 to 500 Hz",
-   "fix": "Split the drum: duck only its band below 325 Hz from the bass, reverb on highs, echo on mids"
+   "fix": "Split the drum: let the bass turn down only its band below 325 Hz, reverb on highs, echo on mids"
   },
   {
    "hear": "Drum effects double the drums",
@@ -192,7 +192,7 @@
   }
  ],
  "notes": [
-  "In our own instrument work roots dub and psydub are different families: in the first the bass line is the tune and chords stay away, the second is neither slow psytrance nor roots with effects.",
+  "Roots dub and psydub are different families: in the first the bass line is the tune and chords stay away, the second is neither slow psytrance nor roots with effects.",
   "Moving to flat usually flows. Flat to moving usually needs help.",
   "The arrangement grows more naturally when all layers are there before the order is fixed.",
   "Print everything that runs away or carries noise. The project stays light and the best moment is kept.",

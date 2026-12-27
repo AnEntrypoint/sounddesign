@@ -6,7 +6,7 @@
  "choose": "Choose it for wild effects, risers, drones and dub hits, when chance may join in. Not for parts that must be the same each time, unless you print them. For a controlled ringing tone take a tuned resonator (resonators-as-effects).",
  "why": "A loop that returns as much as it takes keeps ringing at the frequencies that fit into its length: one cycle is one trip through the delay. At 100 % feedback it holds, above it grows until something limits it. So time sets pitch, feedback sets life, and whatever stands in the loop acts again on every trip.",
  "steps": [
-  "Put a delay fully wet on a track, time in ms and not in beats, 5 to 50 ms for tones, 100 to 400 ms for clouds.",
+  "Put a delay fully wet on a track, time in ms and not in beats, 5 to 20 ms for tones, 100 to 400 ms for clouds.",
   "Put a limiter behind it, ceiling -6 dB, and turn your monitors down before anything else.",
   "Feed it one short sound: a hat tick is enough. After that it feeds itself.",
   "Map three controls: time, feedback, and difference between left and right.",
@@ -109,7 +109,7 @@
   {
    "hear": "Pitch jumps in steps",
    "cause": "Delay time is synced or changes without gliding",
-   "fix": "Free ms, repitch mode instead of cross-fade"
+   "fix": "Free ms, repitch mode (the pitch bends like tape when the time moves) instead of cross-fade"
   },
   {
    "hear": "Clashes with the track",
@@ -134,7 +134,7 @@
   },
   {
    "name": "Snapped to a scale",
-   "change": "Feedback, gentle EQ, spectral pitch snap to a minor pentatonic, EQ again, reverb. The random tones become melody. A one-voice tuner is the cheap way."
+   "change": "Feedback, gentle EQ, spectral pitch snap to a minor pentatonic (0, 3, 5, 7, 10 semitones), EQ again, reverb. The random tones become melody. A one-voice tuner is the cheap way."
   },
   {
    "name": "Frozen chorus",

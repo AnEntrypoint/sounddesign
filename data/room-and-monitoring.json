@@ -129,7 +129,7 @@
   },
   {
    "hear": "Headphones stay too quiet to judge",
-   "cause": "high impedance on a weak output, for example one of 33 ohms",
+   "cause": "headphones of high impedance, 250 ohms for example, on a weak output that itself has 33 ohms",
    "fix": "A headphone amplifier. High impedance says nothing about quality"
   },
   {

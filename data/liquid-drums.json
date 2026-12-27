@@ -11,10 +11,10 @@
   "Frequency shifter, 100 % wet. Widen its range from the usual twenty hertz to 100 to 400 Hz.",
   "Random A: stepped random with much smoothing, 3 to 8 Hz, 20 to 40 % depth on the shift. This is the wobble.",
   "Random B: the same at 0.1 to 0.5 Hz, added on top. This is the slow sweep.",
-  "Restore width by letting the right side shift against the left.",
+  "Restore width by letting the right side shift against the left: the same amount the other way is full width, a third of it a slight turn.",
   "Hit accent: let the drum trigger a short envelope of 40 to 150 ms that pushes the shift upward by a small amount.",
   "Put one short random delay before the shifter and one after it, 5 to 25 ms, 30 to 60 % feedback, each at about 50 % mix. The first leaves a metallic tail, the shifter then makes it flow.",
-  "Low cut the end, lift a high shelf by 2 to 4 dB.",
+  "Low cut the end at 60 to 120 Hz, lift a high shelf above 5 kHz by 2 to 4 dB (estimate).",
   "Put wobble, sweep, accent and shift on four controls and record several minutes by hand. Listen to each movement alone once, then ride them together."
  ],
  "settings": [
@@ -56,8 +56,8 @@
   },
   {
    "name": "Low shelf before it",
-   "sweet": "-4 to -9 dB below 200 Hz",
-   "range": "0 to -18 dB",
+   "sweet": "4 to 9 dB of cut below 200 Hz",
+   "range": "0 to 18 dB of cut",
    "below": "growl on every low hit",
    "above": "thin",
    "moves": "",

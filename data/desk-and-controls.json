@@ -85,7 +85,7 @@
   {
    "hear": "Hum or buzz from a hardware synth",
    "cause": "unbalanced cable over some metres, or a loop through two mains plugs",
-   "fix": "Balanced outputs and cables. If the synth has none, a short cable into a DI box, and one power strip for all"
+   "fix": "Balanced outputs and cables. If the synth has none, a short cable into a DI box (it makes the line balanced), and one power strip for all"
   },
   {
    "hear": "Nothing to play on after a gig",

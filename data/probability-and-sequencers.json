@@ -2,12 +2,12 @@
  "slug": "probability-and-sequencers",
  "title": "Probability and sequencers",
  "section": "music",
- "summary": "Letting chance choose notes, colours or gaps inside fences you set. The machine offers, you choose and print.",
+ "summary": "Letting chance choose notes, colours or gaps inside fences you set. The machine offers, you choose and record.",
  "choose": "Choose it to find riffs you would not write, to thin a stream and to keep single-note lines alive. Not for the hook itself once it is found: freeze it. For chance per note inside a patch see random-per-note.",
  "why": "Pure chance has no memory, so it can't build expectation. Chance on a clock is heard as rhythm, chance in a scale as melody, and chance that is recorded and repeated as a riff. The fences make the music.",
  "steps": [
   "Fix three things that stay: clock (1/16), root, length of notes.",
-  "Give chance one job at first: which notes sound, or which colour each has. Not both.",
+  "Give chance one job at first: which notes sound, or which colour each has (cutoff or another setting of the tone). Not both.",
   "Fill every step and take notes away by chance: about 70 % removed at 1/16, 50 to 60 % at 1/8.",
   "Keep a few anchor notes at 100 %, such as the first and the last of the bar.",
   "Set the spread of the colour value and where its middle lies. Wide spread only on chosen notes.",
@@ -148,7 +148,7 @@
  "variants": [
   {
    "name": "One chance, many curves",
-   "change": "One stepped random at 1/16 moves FM depth, cutoff and octave, each through its own bent curve: bulged up prefers high values, bulged down low ones. Nobody hears that it is one source."
+   "change": "One stepped random at 1/16 moves FM depth (see fm-basics), cutoff and octave, each through its own bent curve: bulged up prefers high values, bulged down low ones. Nobody hears that it is one source."
   },
   {
    "name": "Step cell build",
@@ -168,7 +168,7 @@
   },
   {
    "name": "Speeding LFO",
-   "change": "A stepped random or another LFO sets the speed of an LFO. The shape rushes and drags, which one LFO can't do."
+   "change": "A stepped random or another LFO sets the speed of an LFO (a repeating wave that moves a control). The shape rushes and drags, which one LFO can't do."
   },
   {
    "name": "Velocity as recorded chance",
@@ -196,7 +196,7 @@
   },
   {
    "name": "Gate by chance with long and short hits",
-   "change": "A held wavetable or FM drone, its filter or simply its level closed at rest. A random value at 1/16 goes through ten stairs of which three are high: a chance of 30 % that a short envelope opens it. High stairs divided by all stairs is the chance. Second version: the envelope starts on every sixteenth and the random changes its LENGTH, so short and long hits alternate, and the same value moves the filter. Works behind any audio."
+   "change": "A held drone, its filter or simply its level closed at rest. A random value at 1/16 goes through ten stairs of which three are high: a chance of 30 % that a short envelope opens it. High stairs divided by all stairs is the chance. Second version: the envelope starts on every sixteenth and the random changes its LENGTH, so short and long hits alternate, and the same value moves the filter. Works behind any audio."
   },
   {
    "name": "One chance, two players and a rest",

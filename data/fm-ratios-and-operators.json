@@ -2,7 +2,7 @@
  "slug": "fm-ratios-and-operators",
  "title": "FM ratios and operators",
  "section": "synthesis",
- "summary": "The ratio between modulator and carrier decides whether FM sounds like a string, a reed, a bell or scrap metal. More operators add layers, each with its own envelope.",
+ "summary": "The ratio between modulator (the oscillator that moves the other) and carrier (the one you hear) decides whether FM sounds like a string, a reed, a bell or scrap metal. More operators, as these oscillators are called, add layers, each with its own envelope.",
  "choose": "Read this when an FM tone is out of tune, too plain or too much like a bell. For the amount and the kinds of FM see fm-basics. If you want an inharmonic body with exact control over each partial, modal-resonators are easier to steer.",
  "why": "Partials stand at carrier + n x modulator and carrier - n x modulator. Negative results fold back as positive ones. With whole-number ratios they fall on harmonics, with a ratio below 1 also on undertones, with an odd ratio such as 1 to 1.41 they fall nowhere near each other, and the ear hears metal.",
  "steps": [
@@ -12,7 +12,7 @@
   "For bells leave the grid: turn the coarse tune without steps and watch the spectrum. Aim for one low tone, a wide gap, then a jumble far above.",
   "Keep a clean sine at the note itself as the bottom of any inharmonic tone.",
   "Give each operator its own envelope: the bottom long, the top short.",
-  "For a clang choose an offset that is not a multiple of 12 semitones, and switch key tracking off on both.",
+  "For a clang choose an offset that is not a multiple of 12 semitones, and switch key tracking off on both, so that every key gives the same clang.",
   "Play the whole range. Ratios that sound good at C4 may be noise at C6."
  ],
  "settings": [

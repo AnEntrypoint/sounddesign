@@ -56,7 +56,7 @@
    "name": "Register of a table made from audio",
    "sweet": "two octaves under the usual place",
    "range": "1 to 3 octaves down",
-   "below": "thin and shrill, aliasing",
+   "below": "thin and shrill, false tones",
    "above": "muddy, single cycles are heard",
    "moves": "more partials fall into the audible band, less false tones",
    "basis": "once"

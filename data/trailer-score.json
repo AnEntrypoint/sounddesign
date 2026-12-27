@@ -7,11 +7,11 @@
  "why": "Weight comes from slow, large steps, energy from fast small ones. At 75 BPM both fit at once: big hits on the beat, sixteenths between them. The listener reads a line that climbs as growth, far more clearly than any sweep of noise, since it promises a goal, the root an octave higher.",
  "steps": [
   "Read the brief two or three times. Ask about everything that is open before you write a note. The result has to be the client's idea and yours together.",
-  "Map time before sound: length and tempo give the number of bars. 1:15 at 75 BPM is three parts of eight bars, with some seconds before and after for a sweep in and out.",
+  "Map time before sound: length and tempo give the number of bars. Three parts of eight bars last 76.8 s at 75 BPM. If exactly 1:15 is asked take 80 BPM: 72 s, and 3 s are left for a sweep in and out.",
   "Set empty markers: scene, intense part, wind-down. The job is now two loops and a variation.",
   "Write the main low line and mark its accents.",
   "Drums from it: a tuned sine hit doubles only the accents.",
-  "Play big drums in for 8 to 16 bars in separate passes: main hits, accents, rolls. Quantise to straight 1/16, rolls to 1/32.",
+  "Play big drums in for 8 to 16 bars in separate passes: main hits, accents, rolls. Quantise (pull to the grid) to straight 1/16, rolls to 1/32.",
   "Put a short string figure over it: low notes stay, the top note climbs one scale step at a time.",
   "Lay a long driven power chord on beat one of each phrase.",
   "Sweeps last and quiet. The music carries the peak.",
@@ -33,7 +33,7 @@
    "range": "16 to 32",
    "below": "no development",
    "above": "crowded",
-   "moves": "bars = seconds x BPM / 240 in 4/4",
+   "moves": "bars = seconds x BPM / 240 in 4/4: 23.4 at 75 BPM, 25 at 80",
    "basis": "once"
   },
   {
@@ -115,7 +115,7 @@
   {
    "hear": "The chord bites too hard",
    "cause": "the attack of the driven guitar",
-   "fix": "Transient shaper, attack down by 3 to 6 dB"
+   "fix": "Transient shaper (turns the front of a hit up or down), attack down by 3 to 6 dB"
   },
   {
    "hear": "Piece lacks weight",

@@ -13,7 +13,7 @@
   "Set the order in depth: sparkle above 6 kHz, upper mids 2 to 6 kHz, mids 500 Hz to 2 kHz, punch 200 to 500 Hz.",
   "If the line covers more than an octave, split by place instead of by frequency: a steady one in the middle, a wide moving one at the sides with its middle turned down.",
   "Align the attacks to within 2 ms, or let the body layer start 5 to 15 ms later on purpose.",
-  "Turn off each layer's own delay and reverb and send all of them to one reverb, fully wet. Middle layer less, wide layer more.",
+  "Turn off each layer's own delay and reverb and send all of them to one reverb of 1 to 2.5 s (estimate), fully wet. Middle layer less, wide layer more.",
   "Group them: gentle compression of 1 to 3 dB, one low cut, one level.",
   "Mute each in turn. If you miss nothing, delete it."
  ],
@@ -38,8 +38,8 @@
   },
   {
    "name": "Wide layer",
-   "sweet": "sides about 130 %, middle -3 to -6 dB",
-   "range": "100 to 180 %, 0 to -12 dB",
+   "sweet": "sides about 130 %, middle -6 to -3 dB",
+   "range": "100 to 180 %, middle -12 to 0 dB",
    "below": "overlaid, not separated",
    "above": "flat and artificial with no middle at all",
    "moves": "",
@@ -65,7 +65,7 @@
   },
   {
    "name": "Level of support layers",
-   "sweet": "-6 to -14 dB under the main one",
+   "sweet": "-14 to -6 dB against the main one",
    "range": "-20 to 0 dB",
    "below": "inaudible",
    "above": "two leads",
@@ -189,7 +189,7 @@
   },
   {
    "name": "Morph through four leads",
-   "change": "Four raw lead shapes, one croaky, one FM, two others, all on the same note, octave and loudness matched, their own filters, LFOs, echo and reverb off. Each goes through its own band-pass, resonance slightly up, key tracking low, base about 260 Hz, sweep up to about 90 semitones on a bent curve. One control fades from one to the next and drives the filters at the same time: the outgoing layer sweeps up while the next one comes down into place. Let the last curve start a little late. Behind the sum: gain, a limiter set to the level of the quietest dips, a dotted 1/4 echo, reverb. For long held notes over many bars. Move the control more slowly than the notes."
+   "change": "Four raw lead shapes, one croaky, one FM, two others, all on the same note, octave and loudness matched, their own filters, LFOs, echo and reverb off. Each goes through its own band-pass, resonance slightly up, key tracking low, base about 260 Hz, swept up by as much as 70 semitones, to about 15 kHz, on a bent curve. One control fades from one to the next and drives the filters at the same time: the outgoing layer sweeps up while the next one comes down into place. Let the last curve start a little late. Behind the sum: gain, a limiter set to the level of the quietest dips, a dotted 1/4 echo, reverb. For long held notes over many bars. Move the control more slowly than the notes."
   },
   {
    "name": "Two waves in turn",

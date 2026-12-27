@@ -130,7 +130,7 @@
   },
   {
    "name": "Tail with a movement of its own",
-   "change": "For a chopped vocal or an acid line. The echo stands fully wet in a lane of its own, the dry sound beside it stays clean. In the lane a saturation and a filter. A follower on the dry input moves the cutoff, turned round, so that the filter opens while the tail fades. Attack 1 to 10 ms, RELEASE 300 ms to 1.5 s: the slow release is the sweep, fired again by every word. For separate words, chops and hits. On a running line the follower never falls: print it there and lay in the good places. Estimate: the times."
+   "change": "For a chopped vocal or an acid line. The echo stands fully wet in a lane of its own, the dry sound beside it stays clean. In the lane a saturation and a filter. A follower (its output is the loudness) on the dry input moves the cutoff, turned round, so that the filter opens while the tail fades. Attack 1 to 10 ms, RELEASE 300 ms to 1.5 s: the slow release is the sweep, fired again by every word. For separate words, chops and hits. On a running line the follower never falls: print it there and lay in the good places. Estimate: the times."
   },
   {
    "name": "Pitch-warped tail",

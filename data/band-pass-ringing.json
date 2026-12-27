@@ -4,15 +4,15 @@
  "section": "synthesis",
  "summary": "A narrow band-pass that is struck by clicks, noise or a very low wave and answers with a short tone at its own cutoff. The source gives the time, the filter gives the pitch and colour.",
  "choose": "Take it for blips, pings, wet ticks, croaks and squelches whose pitch is played by the cutoff. When the tone must stay exactly in tune over the keyboard take comb-filters or modal-resonators. For one moving vowel over a held note take a normal resonant filter.",
- "why": "A click contains all frequencies at once. The filter keeps one and lets it die away in about 2.2 x Q / frequency seconds. If the clicks come slower than about 20 a second you hear drops, faster than that you hear a note with a mouth.",
+ "why": "A click contains all frequencies at once. The filter keeps one and lets it die away in about 2.2 x Q / frequency seconds, Q being its centre divided by its width. If the clicks come slower than about 20 a second you hear drops, faster than that you hear a note with a mouth.",
  "steps": [
   "Choose the striker: a saw tuned 3 to 4 octaves down, one click repeated, noise with a short envelope, or a gated wave.",
   "Take the low harmonics out of it, so that a closed filter means silence and not rumble.",
   "Set a 24 dB band-pass and raise resonance until each click pings.",
   "Move the cutoff: by hand, by one random value per step, or by a drawn curve.",
   "Give pitch of the striker and cutoff separate sources. If both move together the ear learns the pattern at once.",
-  "Add a little drive in or after the filter.",
-  "Compress to lift the short tones. Then cut the lows.",
+  "Add a little drive in or after the filter, 3 to 9 dB (estimate).",
+  "Compress by 3 to 8 dB to lift the short tones, then cut the lows below 100 to 200 Hz (estimates).",
   "Render several minutes without delay and reverb, cut out the good drops, then add the delay."
  ],
  "settings": [
@@ -64,7 +64,7 @@
   {
    "name": "Random step on the striker's pitch",
    "sweet": "1/16, about half depth",
-   "range": "1/32 to 1/8, 20 to 100 %",
+   "range": "1/8 to 1/32, 20 to 100 %",
    "below": "static",
    "above": "noise of events",
    "moves": "",
@@ -73,7 +73,7 @@
   {
    "name": "Random step on the cutoff",
    "sweet": "1/4, about three quarters of the travel",
-   "range": "1/16 to 1/2, 30 to 100 %",
+   "range": "1/2 to 1/16, 30 to 100 %",
    "below": "one colour",
    "above": "shrill and dull by turns",
    "moves": "its own source, not the one for pitch",
@@ -151,7 +151,7 @@
   },
   {
    "name": "Noise pings with a slope",
-   "change": "Noise only, stepped random at 1/16 around a centre, plus a slow bipolar sweep of the centre over one bar, downward first. Keep the random range small enough that the sweep is heard."
+   "change": "Noise only, stepped random at 1/16 around a centre, plus a slow sweep of the centre, both ways round it, over one bar, downward first. Keep the random range small enough that the sweep is heard."
   },
   {
    "name": "Tuned drum",

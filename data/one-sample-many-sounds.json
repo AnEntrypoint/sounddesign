@@ -4,12 +4,12 @@
  "section": "work",
  "summary": "Getting bass, lead, pad, drums and effects out of a single recording. The parts share a colour, so the track holds together by itself.",
  "choose": "Choose it when a track lacks identity, when you are stuck with presets, or for a scene of its own. If you need a clean, exact sound such as a main kick, build that one normally.",
- "why": "What a recording is depends on how much of it you read at once. A few milliseconds repeated are a wave with a pitch, 50 to 200 ms are a grain or a hit, seconds are a texture. The same file therefore gives every role, and all of them keep its fingerprint.",
+ "why": "What a recording is depends on how much of it you read at once. A few milliseconds repeated are a wave with a pitch, 50 to 200 ms are a grain (a small piece among many) or a hit, seconds are a texture. The same file therefore gives every role, and all of them keep its fingerprint.",
  "steps": [
   "Record or choose 5 to 60 s with several textures in it: tone, noise, attack, gap.",
   "Clean it: cut at zero crossings, fade the end to true zero, low cut the rumble, normalise.",
   "Find its pitch with a tuner or a spectrum and set the root.",
-  "Wave: loop one cycle or one click, line up the start, trim the length until the tuner shows the played note. Length follows the keys at 100 %. Low-passed, this is the bass.",
+  "Wave: loop one cycle or one click, line up the start, trim the length until the tuner shows the played note. The length follows the keys at 100 % (an octave up, half as long). Low-passed, this is the bass.",
   "Lead: the same loop through a band-pass or a driven filter, glide on.",
   "Pad: a longer loop with random start and length, cross-fade, 4 to 8 voices.",
   "Drums: single attacks cut to 30 to 200 ms, pitched, enveloped.",
@@ -55,10 +55,10 @@
   },
   {
    "name": "Transposition",
-   "sweet": "-12 to -24 semitones changes the object",
+   "sweet": "-24 to -12 semitones changes the object",
    "range": "-36 to +24",
-   "below": "same object",
-   "above": "aliasing, mush",
+   "below": "under -36 only dull mush",
+   "above": "chipmunk, thin, false mirrored tones",
    "moves": "",
    "basis": "estimate"
   },
@@ -158,7 +158,7 @@
   },
   {
    "name": "Leftover reel",
-   "change": "Put all unused pieces of a session in random order into one long clip, print it and write date, key and tempo into its name. Load such reels into a random player later. They bring small arrangements and not single hits, which helps when you are stuck."
+   "change": "Put all unused pieces of a session in random order into one long clip, record it to audio and write date, key and tempo into its name. Load such reels into a random player later. They bring small arrangements and not single hits, which helps when you are stuck."
   },
   {
    "name": "One voice, three jobs",

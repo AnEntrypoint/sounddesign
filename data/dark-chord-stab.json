@@ -6,9 +6,9 @@
  "choose": "Choose it as a mark in the arrangement: first beat of a phrase, end of a fill, first hit of a grid. For a repeating offbeat chord take rave-stab or dub-chords. For a single note accent take one-shot-screech. More than one or two in four bars take its weight away.",
  "why": "Low mids and close voicing read as dark: the notes nearest to each other rub in the range where the ear is rough. A short source into a very long room lets the room speak alone, so a filter on the source after the hit changes the tail and not the chord.",
  "steps": [
-  "Take a minor triad between C3 and C4 and put its top note at the bottom. Try the flat second above the root as a passing colour.",
+  "Take a minor triad (0, 3, 7 semitones) with its root between E3 and E4 and put its top note an octave down: the lowest note then stands at 123 to 247 Hz. Try the flat second, 1 semitone above the root, as a passing colour.",
   "Sound: two saws a few cents apart, or a saw with some FM, plus a square an octave down at half level.",
-  "Low-pass 24 dB at 600 Hz to 2 kHz, resonance 10 to 20 %, envelope of 2 octaves, decay 150 to 300 ms.",
+  "Low-pass 24 dB resting at 300 to 600 Hz, resonance 10 to 20 %, opened to 1 to 4 kHz at the hit by an envelope of 2 to 3 octaves, decay 150 to 300 ms.",
   "Amp: attack 0 to 3 ms, decay 200 to 400 ms, sustain 0, release 100 ms.",
   "Drive it lightly after the filter, 4 to 8 dB. A second soft stage is better than one hard one.",
   "High-pass at 120 to 200 Hz if a bass plays on, lower if it stands alone.",
@@ -164,7 +164,7 @@
  ],
  "notes": [
   "Chord hits that need a long tail should be rendered: you can then cut, fade and reverse the tail.",
-  "In our own set a dark stab with a release of only 2 ms worked as a dead stop. The silence after it is also a shadow.",
+  "A dark stab with a release of only 2 ms is a dead stop. The silence after it is also a shadow.",
   "Judge it with the bar before and after, never alone."
  ],
  "related": [

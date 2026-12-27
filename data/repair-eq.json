@@ -7,7 +7,7 @@
  "why": "Drums and cymbals are resonators: size and tension give each a set of tones that ring longer than the rest. One such tone is hardly noticed alone. Ten layers with ten of them cover everything. Compressors and drives lift quiet parts, so they lift these tones too, and every dB you remove in front of them counts double behind them.",
  "steps": [
   "Loop the sound and turn the volume down a little, because the test is piercing.",
-  "Make a narrow boost and move it slowly through the range. At a bad place the sound gets clearly worse, then better again. Go back to the worst point.",
+  "Make a narrow boost, Q (centre frequency over width) 6 to 12 (estimate), and move it slowly through the range. At a bad place the sound gets clearly worse, then better again. Go back to the worst point.",
   "Change the width there. Some tones are harmless with a very sharp band and unbearable with a wider one, since the neighbours are the trouble.",
   "Turn the boost into a cut of 3 to 6 dB. Bypass and compare at once, the ear gets used to the tone.",
   "Still annoying? Start again an octave above and below the first place. The disturbance often sits on a relative too.",
@@ -19,7 +19,7 @@
  "settings": [
   {
    "name": "Boost while you search",
-   "sweet": "8 to 12 dB, narrow",
+   "sweet": "8 to 12 dB, narrow, Q 6 to 12",
    "range": "6 to 15 dB",
    "below": "nothing shows",
    "above": "everything sounds bad",
@@ -131,7 +131,7 @@
  "variants": [
   {
    "name": "Three stages for a sample",
-   "change": "One: bad tones out. Two: lows out that disturb kick and bass. Three: seat it. A snare with much middle gets a high shelf up, or a small dip in the mids, or a little of both, then a hint of reverb. Stage one alone is hardly heard, yet it makes the rest steady."
+   "change": "One: bad tones out. Two: lows out that disturb kick and bass. Three: seat it. A snare with much middle gets a high shelf up (all above one frequency lifted), or a small dip in the mids, or a little of both, then a hint of reverb. Stage one alone is hardly heard, yet it makes the rest steady."
   },
   {
    "name": "Snare",

@@ -92,7 +92,7 @@
   {
    "name": "Random pan rate",
    "sweet": "2 to 6 Hz, smoothed",
-   "range": "0 to 1/16",
+   "range": "0 to 10 Hz, about a sixteenth at 145 BPM",
    "below": "mono",
    "above": "jumps",
    "moves": "",

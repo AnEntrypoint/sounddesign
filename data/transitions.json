@@ -9,7 +9,7 @@
   "Play the hard cut between the two parts and listen for what is missing: warning, energy, key or space.",
   "If energy is missing, thin the last bar: bass out, then percussion, one gap before the beat.",
   "If a warning is missing, pick one or two of the track's sounds as section enders and use them at every end, in the same place.",
-  "If the colours differ too much, send both parts through one strong effect. Close it over 4 beats, cut at the darkest point, open it on the new part.",
+  "If the colours differ too much, send both parts through one strong effect, for example low-pass and rate reduction (table). Close it over 4 beats, cut at the darkest point, open it on the new part.",
   "If the keys differ, put one linking chord between them. See chords-and-voicing.",
   "Print the effect as audio, cut on the beat, fade 5 to 20 ms.",
   "Leave the first beat of the new part dry.",
@@ -209,7 +209,7 @@
   },
   {
    "name": "One knob from filter to space",
-   "change": "On a group: a high-pass that rises, 30 Hz to 1 kHz, and with the same knob a reverb that opens, for synths also an echo whose feedback grows. The thinner the sound the more echo. It covers the hole that the lows leave and is more alive than a bare filter. Estimate: the ends, keep the feedback under 85 %."
+   "change": "On a group: a high-pass that rises, 30 Hz to 1 kHz, and with the same knob a reverb that opens, for synths also an echo whose feedback grows. The thinner the sound the more echo. It covers the hole that the lows leave. Estimate: the ends, keep the feedback under 85 %."
   }
  ],
  "notes": [

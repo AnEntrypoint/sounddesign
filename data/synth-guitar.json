@@ -10,7 +10,7 @@
   "Low-pass of 24 dB, base 300 to 600 Hz, resonance 0 to 15 %. Its envelope: attack 0, decay 100 to 250 ms, sustain 0 to 20 %, depth 3 octaves (base and depth are estimates). That is the pick.",
   "Level envelope: attack 0, decay 300 ms to 1 s, release 30 to 80 ms.",
   "High-pass at about 100 Hz, so that the drive is not fed with lows.",
-  "Overdrive of the pedal type, 20 to 35 dB, then move its bias by 15 to 35 % until the tone gets brutal. If you have only soft types, set two or three of 8 to 12 dB in a row.",
+  "Overdrive of the pedal type, 20 to 35 dB, then move its bias (a constant offset of the wave) by 15 to 35 % until the tone gets brutal. If you have only soft types, set two or three of 8 to 12 dB in a row.",
   "Low-pass at 5 to 7 kHz or a speaker simulation behind the drive against the fizz.",
   "Write a riff with one finger: root, a few scale notes, rests, some notes cut very short. Only then echo and a small room."
  ],

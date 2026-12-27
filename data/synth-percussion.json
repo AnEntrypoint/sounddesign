@@ -13,7 +13,7 @@
   "Second resonator in series for odd partials: flanger, comb or string type, short feedback, 10 to 40 % wet.",
   "Move one value of the second filter with a smooth random, so that hits differ.",
   "Turn strength off for hits that must be equal, on for everything played.",
-  "Finish with an echo in tempo for a spacey one, or distortion for a physical one."
+  "Finish with an echo in tempo, dotted 1/8 at 15 to 30 % mix, for a spacey one, or 3 to 9 dB of distortion for a physical one (estimates)."
  ],
  "settings": [
   {
@@ -151,7 +151,7 @@
   },
   {
    "name": "Random noise pings",
-   "change": "Only noise, band-pass 24 dB, a new cutoff every 1/16 around a chosen centre, and a slow one-bar sweep of that centre, downward first."
+   "change": "Only noise, band-pass 24 dB, a new cutoff every 1/16, up to an octave either way of a centre between 600 Hz and 3 kHz, and a slow one-bar sweep of that centre by 1 to 2 octaves, downward first. Estimate: Hz and octaves."
   },
   {
    "name": "Sine blips on a grid",
@@ -163,7 +163,7 @@
   },
   {
    "name": "Skin pluck",
-   "change": "Near triangle wave with stretched partials and no wires, a little of the feeding delays mixed in, longer reverb."
+   "change": "Near triangle wave with stretched partials and no wires, a little of the cross-fed delays mixed in (see the modelled snare in snare-synthesis), longer reverb."
   },
   {
    "name": "Noise steered by random notes",

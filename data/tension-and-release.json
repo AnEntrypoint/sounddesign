@@ -164,11 +164,11 @@
   },
   {
    "name": "Filter in front of the room",
-   "change": "An extra low-pass or high-pass behind chorus and drive but IN FRONT of the reverb. Close or thin the sound over 4 to 8 bars: the source goes, the tail rings on naturally. Move it by hand, by an envelope or a slow LFO."
+   "change": "An extra low-pass or high-pass behind chorus and drive but IN FRONT of the reverb. Close or thin the sound over 4 to 8 bars: the source goes, the tail rings on naturally. Move it by hand, by an envelope or a slow LFO (repeating wave)."
   },
   {
    "name": "Sixth to fifth",
-   "change": "Kick and bass stay on the root. A pad holds root and minor sixth, C and G sharp, in the last bar or beats, and on the next downbeat root and fifth, C and G. The rub of one semitone is the tension and its end the release. Two copies, one with a swell and one flat, echo, reverb, printed so that the tail can be cut."
+   "change": "Kick and bass stay on the root. A pad holds root and minor sixth, C and G sharp, in the last bar or beats, and on the next downbeat root and fifth, C and G. The rub of one semitone is the tension and its end the release. Two copies, one with a swell and one flat, echo, reverb, printed (recorded to audio) so that the tail can be cut."
   },
   {
    "name": "Pad that slides into the wrong note",

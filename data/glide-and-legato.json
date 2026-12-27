@@ -10,7 +10,7 @@
   "Set the glide time by ear on the widest jump of the riff. Start at 40 ms.",
   "Overlap the notes that should slide by 10 to 30 ms and leave gaps before those that should be struck again.",
   "Decide what a tied note keeps: normally level, filter and pitch envelopes run on. For a flute or voice let only the fundamental swell gently again.",
-  "Let the slide change the tone too: a little cutoff follows the pitch, so the filter moves with the bend.",
+  "Let the slide change the tone too: let the cutoff follow the pitch by 30 to 60 % (key tracking, estimate), so the filter moves with the bend.",
   "Leave room. Short sparse phrases with a few slides, echoes in the gaps, say more than a slide on every 16th."
  ],
  "settings": [
@@ -155,7 +155,7 @@
  "variants": [
   {
    "name": "Bend that plays a scale",
-   "change": "Set the normal bend range to 0. Let the wheel move transpose instead and snap transpose to a scale such as 0, 2, 3, 5, 7, 8, 11. With glide on, one wheel movement runs through the scale like a riff. A little cutoff on the same wheel makes the resonance climb along."
+   "change": "Set the normal bend range to 0. Let the wheel move transpose instead and snap transpose to a scale such as 0, 2, 3, 5, 7, 8, 11 semitones (harmonic minor). With glide on, one wheel movement runs through the scale like a riff. A little cutoff on the same wheel makes the resonance climb along."
   },
   {
    "name": "Hard version",

@@ -2,7 +2,7 @@
  "slug": "mix-from-stems",
  "title": "The last mix from stems",
  "section": "mix",
- "summary": "The project is printed to seven or eight stems and mixed once more in an empty session, with all faults repaired before anything reaches the master.",
+ "summary": "The project is printed to seven or eight stems, one audio file for each group, and mixed once more in an empty session, with all faults repaired before anything reaches the master.",
  "choose": "Use it when the arrangement is final and the project is heavy or confusing. If parts still change stay in the project. For stems that go on stage see live-set-from-stems, for the chain after this step mix-bus-and-mastering.",
  "why": "With sixty channels each problem gets a small share of attention. With eight there is time for every one, and the computer is nearly idle, so heavy tools can be used. Printing also ends the search for sounds: what is left are levels, tone and dynamics.",
  "steps": [
@@ -12,7 +12,7 @@
   "Load them into an empty project, all faders at 0 dB, and check that the sum equals the old mix.",
   "Keep a muted second set of all stems to compare with.",
   "Put the shared compressor back on kick and bass together.",
-  "Begin at the FULLEST part. Lay the averaged spectrum of a trusted track over yours and compare the broad shape.",
+  "Begin at the FULLEST part. Lay the averaged spectrum of a trusted track over yours and compare the broad shape: a nearly straight fall of about 4.5 dB per octave from the bass up (estimate).",
   "Mend one thing, then listen again to everything: a cut lets other sounds come forward.",
   "Test with an overdriven limiter, see group-clipping. Repair what triggers it, repeat.",
   "Then work backwards to the sparse parts. They need not match the full one."
@@ -138,7 +138,7 @@
   },
   {
    "name": "A bell before a shelf",
-   "change": "Percussion lacks highs: a shelf lifts too much. A bell on the missing range of one or two octaves is enough. For a thin snare the missing part was in the low mids."
+   "change": "Percussion lacks highs: a shelf (it lifts all above one point) lifts too much. A bell (one hump) on the missing range of one or two octaves is enough. For a thin snare the missing part was in the low mids."
   },
   {
    "name": "Balancing tool as an adviser",

@@ -9,7 +9,7 @@
   "Set up one main room as a send, fully wet: 1.2 to 2.5 s, low cut 200 to 400 Hz, high cut 6 to 9 kHz. The low cut stands IN FRONT of the reverb, so the sub never excites the room.",
   "Send all layers of one instrument to it. More send is farther, less is nearer.",
   "Give the middle layer less and the wide layer more.",
-  "Pre-delay: 10 to 30 ms for near sounds, or as long as the attack of the sound.",
+  "Pre-delay, the gap before the first reflection: 10 to 30 ms for near sounds, or as long as the attack of the sound.",
   "Set up a second, huge one, 8 to 20 s, only for single hits and transitions.",
   "Keep kick, bass and fast low notes out of both.",
   "Before a drop close the sends one beat early or cut the return.",
@@ -72,7 +72,7 @@
   },
   {
    "name": "Reverb on a psytrance lead",
-   "sweet": "5 to 10 % (estimate), small room, high damping",
+   "sweet": "5 to 10 % (estimate), small room, highs damped",
    "range": "0 to 25 % mix",
    "below": "dry, may be right",
    "above": "blurs sixteenths",

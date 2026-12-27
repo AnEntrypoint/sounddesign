@@ -2,7 +2,7 @@
  "slug": "macros-and-playable-range",
  "title": "Macros and playable range",
  "section": "synthesis",
- "summary": "One control that moves several settings along chosen curves between chosen ends. It turns a patch into something that can be played, automated and varied without breaking.",
+ "summary": "One control, a macro, moves several settings along chosen curves between chosen ends and turns a patch into something that can be played, automated and varied without breaking.",
  "choose": "Use it on every sound that is swept, performed or randomised. A one-shot sound that never changes needs none, and for one plain parameter a saved page of controls is quicker. If a movement is always the same, an envelope or LFO is better than a hand.",
  "why": "A good movement changes several things at once, as a real instrument does: louder is also brighter and longer. A control is playable when equal turns give equal change to the ear. Most raw parameters aren't like that: all the action sits in a small part of their travel.",
  "steps": [
@@ -56,7 +56,7 @@
   {
    "name": "Pitch wheel, bass and lead",
    "sweet": "1 to 2 semitones",
-   "range": "0.3 to 12",
+   "range": "0.3 to 12 semitones",
    "below": "no effect",
    "above": "sounds like a siren",
    "moves": "0 if the wheel plays something else",

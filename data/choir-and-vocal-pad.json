@@ -6,14 +6,14 @@
  "choose": "Take it when a break needs something human without words. For a singing solo line use a vowel lead. For words use vocal-chop or vocoder-and-talkbox.",
  "why": "We hear a voice where two or three resonances sit at the places a mouth would give them, whatever drives them. When they move slowly from one vowel to another, a plain saw starts to sing. Slightly different timing and tuning of several voices makes it a choir.",
  "steps": [
-  "Take 4 to 8 saw voices with 8 to 15 cents of detune and slow, small random pitch, 3 to 8 cents.",
+  "Take 4 to 8 saw voices with 8 to 15 cents (hundredths of a semitone) of detune and slow, small random pitch, 3 to 8 cents.",
   "Low-pass them gently at 3 to 5 kHz.",
-  "Run them through two parallel band-passes with Q 5 to 12. Start at about 230 and 520 Hz for a closed vowel.",
+  "Run them through two parallel band-passes with Q (centre frequency over width) 5 to 12. Start at about 230 and 520 Hz for a closed vowel.",
   "Move both to about 330 and 830 Hz, or 700 and 1100 Hz for an open one, over 3 to 8 s.",
   "Mix the peaks at 40 to 85 % against the plain sound.",
   "Set attack 0.3 to 1.5 s, release 2 to 4 s. Fade a vibrato of 4.5 to 5.5 Hz and 10 to 20 cents in after 0.5 s.",
   "Add a quiet breath: noise through the same band-passes, 25 dB under.",
-  "Big reverb, dry signal at least as loud as the wet one."
+  "Big reverb of 3 to 6 s (estimate), dry signal at least as loud as the wet one."
  ],
  "settings": [
   {
@@ -140,11 +140,11 @@
   },
   {
    "name": "One singer",
-   "change": "One voice with glide, vowel on one control, throat size on another. See the vocoder page."
+   "change": "One voice with glide, vowel on one control, throat size on another. See vocoder-and-talkbox."
   },
   {
    "name": "Gated choir",
-   "change": "Two sampled sung vowels, a low one such as ooh at C4 and a higher one such as ah at A4, both on the same notes, one voice, legato, glide about 120 ms, a slow line of chord tones. High-pass each at 150 to 300 Hz. Path one: an ensemble of detuned moving copies, light chorus, a lot of reverb, EQ. Path two: a formant filter whose two axes follow two random values, new every quarter, lows and highs cut, another reverb, ping-pong echo. A slow LFO of one bar pans both paths in opposite ways, about 35 %. THEN a gate of 32 steps with an attack of 0 to 2 ms, some steps tied, its decay and sustain moved a little by chance. Behind the gate only a hint of echo and reverb. Since the room comes before the gate, each slice is full to its edges and stops dead, like a chopped old record. Estimate: low cut and gate attack in numbers."
+   "change": "Two sampled sung vowels, a low one such as ooh at C4 and a higher one such as ah at A4, both on the same notes, one voice, legato, glide about 120 ms, a slow line of chord tones. High-pass each at 150 to 300 Hz. Path one: an ensemble of detuned moving copies, light chorus, a lot of reverb, EQ. Path two: a formant filter (vowel peaks, see formants-and-vowels) whose two axes follow two random values, new every quarter, lows and highs cut, another reverb, ping-pong echo. A slow LFO of one bar pans both paths in opposite ways, about 35 %. THEN a gate of 32 steps with an attack of 0 to 2 ms, some steps tied, its decay and sustain moved a little by chance. Behind the gate only a hint of echo and reverb. Since the room comes before the gate, each slice is full to its edges and stops dead, like a chopped old record. Estimate: low cut and gate attack in numbers."
   },
   {
    "name": "Gated choir from one sample",

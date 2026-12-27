@@ -63,7 +63,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Second note level if you duck by level",
+   "name": "Level of the first bass note after the kick, if you duck it whole",
    "sweet": "25 % to hold the peak",
    "range": "25 to 100 %",
    "below": "turns into an obvious gallop",

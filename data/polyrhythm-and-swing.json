@@ -11,7 +11,7 @@
   "For swing, split the sixteenths: odd ones on one lane, even ones on the other.",
   "Delay only the even lane: a fully wet delay with zero feedback works as a pure shift. Start at 10 ms and go up in steps of 1 ms while the track plays.",
   "Set it by feel, then never move it again. Movement belongs to decay and tone.",
-  "Give each lane its own decay, moved by a slow stepped LFO, the second copy at another phase.",
+  "Give each lane its own decay, 30 to 120 ms (estimate), moved by a slow stepped LFO (repeating wave), the second copy at another phase.",
   "Put free rolls in the holes of the bass: three hits in a space where no sixteenth stands, or five hits over two beats.",
   "Lock the last hit of every fill to a clear place, the offbeat eighth, so the ear finds the grid again."
  ],
@@ -89,12 +89,12 @@
    "basis": "estimate"
   },
   {
-   "name": "Euclid hits over 16",
+   "name": "Hits spread evenly over 16 (Euclid)",
    "sweet": "3, 5, 7",
    "range": "2 to 13",
    "below": "single hits, no pattern",
    "above": "a stream with a hole",
-   "moves": "another number per layer. 4 is the plain kick, 3 leaves gaps of 5, 5 and 6, 7 leaves 3 2 2 3 2 2 2: the one uneven gap is the swing",
+   "moves": "another number per layer. 4 is the plain kick, 3 leaves gaps of 5, 5 and 6, 7 leaves 3 2 2 3 2 2 2: the uneven gaps are the swing",
    "basis": "once"
   },
   {
@@ -156,7 +156,7 @@
  "variants": [
   {
    "name": "Nine-note runner",
-   "change": "A running line of nine sixteenths, for example taken from a guitar figure. It never sounds obvious."
+   "change": "A running line of nine sixteenths, from a guitar figure for example."
   },
   {
    "name": "Six against four",
@@ -208,7 +208,7 @@
   },
   {
    "name": "Tone in five, notes in four",
-   "change": "Print one hit of an FM lead, so that each note is the same. Play it in a pattern of 4 steps. A high-pass behind it follows a row of 5 steps, with a second slow rise over the bar. Rhythm and colour meet again only after 20 steps. Roll the steps until the groove fits, then print."
+   "change": "Record one hit of an FM lead, so that each note is the same. Play it in a pattern of 4 steps. A high-pass behind it follows a row of 5 steps, with a second slow rise over the bar. Rhythm and colour meet again only after 20 steps. Roll the steps until the groove fits, then print."
   },
   {
    "name": "Lanes with their own clocks",
@@ -249,7 +249,7 @@
   "Movement without a new note: draw the note length as a curve over the bar, give swing to single notes and not to the whole pattern, and split single steps into repeats.",
   "A shuffle delays two of every four sixteenths by a share of the step. Keep it constant, a moving shuffle soon sounds out of time.",
   "Give each layer of a percussion loop its own number of steps. The starts meet only seldom, so it never seems to end, though every part is a strict loop.",
-  "A row of five steps over 4/4 comes round only after five bars. Mute one step and let the row move a second setting too, and one note is a groove.",
+  "A row of five steps comes round after five bars. Mute one step and let the row move a second setting too, and one note is a groove.",
   "Which length: 16 locks to the kick, 12 shifts the accents in a clear way and builds energy, primes such as 7 and 11 change all the time and give figures you would not plan.",
   "The held note is the reset. Strike it again every 4 or 8 bars and the loops snap back to the start, so its length is the length of the phrase.",
   "Two ways to an even spread. Forward: choose hits and steps and spread them. Backward: choose a repeating order of GAPS, 1 2 1 2 for example, fill the 16 steps and count what came out. Think in gaps and not in hits. Learn it on 16 steps, then try odd totals.",

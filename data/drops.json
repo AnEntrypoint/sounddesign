@@ -11,7 +11,7 @@
   "Before it, take out bass for 1 to 4 bars, narrow the width, cut lows of the remaining parts.",
   "Lead in with one rising or thinning element that ends on the beat or just before.",
   "Leave a gap of 1/8 to 1 beat. One dry word or drum may stand in it.",
-  "On beat 1: kick, bass, a crash with a high low cut. No boom under the kick.",
+  "On beat 1: kick, bass, a crash with its lows cut below about 1 kHz. No boom under the kick.",
   "Bring something back that was hinted at before.",
   "After 8 or 16 bars add the element that you kept."
  ],
@@ -45,7 +45,7 @@
   },
   {
    "name": "Loudness step",
-   "sweet": "+3 to +6 LU over the bar before",
+   "sweet": "+3 to +6 LU (dB of measured loudness) over the bar before",
    "range": "0 to +12 LU",
    "below": "no lift",
    "above": "uncomfortable",
@@ -197,7 +197,7 @@
   "What to put into the last beat before it, and why a whole reversed kick there weakens the first one: reverse-and-swell.",
   "Tempo tricks are easy and always work, so they are quickly used up: half time, double time, or break, build, triplet drop, build and back to sixteenths. A loop that only changes its speed tells nothing. Hold one groove, develop it, and take many parts away for the next section. Triplets stay fresh when they melt in and out of an odd groove, or when sixteenths return without a sign while the melody keeps its notes.",
   "Later layers need not enter on beat one of a new round. One that comes in on beat three keeps the feeling that the part is still building.",
-  "A stab on the first beat of a new part can stand in the way. Put it into the gap just before, so that only its tail falls on the beat: the groove starts clean."
+  "A stab (short chord hit) on the first beat of a new part can stand in the way. Put it into the gap just before, so that only its tail falls on the beat: the groove starts clean."
  ],
  "related": [
   "tension-and-release",

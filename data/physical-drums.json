@@ -8,7 +8,7 @@
  "steps": [
   "Exciter: white noise burst of 2 to 15 ms, no filter. Noise works better than a pitched wave, and its decay is already a tone control.",
   "Resonator: 6 to 24 tuned modes, or band-passes with very high resonance. Fundamental at 80 to 400 Hz by key.",
-  "Partials for a skin: about 1, 1.6, 2.1, 2.3, 2.7, 2.9 times the fundamental.",
+  "Partials for a skin: about 1, 1.6, 2.1, 2.3, 2.7, 2.9 times the fundamental, each 2 to 5 dB quieter than the one below it (estimate).",
   "Ring: low modes 200 to 700 ms, high ones 30 to 150 ms.",
   "Pitch envelope 1: from 5 to 12 semitones above down to the note in 10 to 30 ms.",
   "Pitch envelope 2, opposite and smaller: 1 to 3 semitones, moving over 150 to 500 ms. That is the after-bend of a tabla.",
@@ -62,12 +62,12 @@
    "basis": "estimate"
   },
   {
-   "name": "Stretch of the partials",
+   "name": "Stretch of the partials of a plain wave used as skin",
    "sweet": "5 to 25 % wider than whole multiples",
    "range": "0 to 80 %",
    "below": "plucked string",
    "above": "tin",
-   "moves": "",
+   "moves": "only for that version. The ratios in step 3 are uneven already and lie closer together than whole multiples",
    "basis": "estimate"
   },
   {
@@ -151,7 +151,7 @@
   },
   {
    "name": "Acoustic snare",
-   "change": "Stretched near-triangle skin, then four short delays that modulate each other by a sine at quarter-turn offsets. Low cut before them, saturator and small room after. Retune the delay times for another snare. See snare-synthesis."
+   "change": "Stretched near-triangle skin, then four short delays, 2 to 8 ms, all different (estimate), that modulate each other by a sine at quarter-turn offsets. Low cut before them, saturator and small room after. Retune the delay times for another snare. See snare-synthesis."
   },
   {
    "name": "Bendy percussion",

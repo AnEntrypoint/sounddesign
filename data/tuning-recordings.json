@@ -13,7 +13,7 @@
   "Cut the phrase into notes. Move only these to the nearest note of your scale. Hold or stretch a note where it helps.",
   "Leave the small slides and the vibrato inside the notes. Flatten them only for an artificial voice.",
   "Correct late or early syllables on the grid, not all of them.",
-  "In a full arrangement pull the part a few cents closer to the root, then print."
+  "In a full arrangement pull the part a few cents (hundredths of a semitone) closer to the root, then print."
  ],
  "settings": [
   {
@@ -84,7 +84,7 @@
   },
   {
    "hear": "Voice sounds small or huge",
-   "cause": "formants moved with the pitch",
+   "cause": "the formants, the resonances of the throat, moved with the pitch",
    "fix": "Shift the formants back, or choose the other direction"
   },
   {

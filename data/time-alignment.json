@@ -6,11 +6,11 @@
  "choose": "Use it when kick and bass are chosen, their phase inside the synth is fixed, and the join still has a kink. It keeps attack and tone untouched. If the notes simply overlap shorten them first, see kick-and-bass-fit. If every note comes out different fix the start phase first, see bass-phase-and-click.",
  "why": "In the lows time is phase. At 50 Hz one cycle lasts 20 ms, so 3 to 4 ms is a sixth of a turn: nobody hears it as late, and yet the sum with the kick changes completely. Two separate events are only noticed from about 25 to 35 ms on. In between lies a wide range that is free to use.",
  "steps": [
-  "Fix the start phase of the bass and print or freeze the kick, so that each beat is the same.",
+  "Fix the start phase of the bass and print the kick (record it to audio), so that each beat is the same.",
   "If the bass has layers mute the upper one. Look at kick plus sub on a scope over one beat.",
   "Find the place where the falling tail of the kick meets the first bass note. A wiggle or an incomplete wave there is the fault.",
   "Move the bass earlier or later in small steps until the join looks like one even sine.",
-  "If it has to go earlier delay the KICK, or use a tool that reports its delay to the program.",
+  "If it has to go earlier delay the KICK, or use a tool that reports its delay to the program: the program then holds all else back, and a shift to the left is possible.",
   "Bring the upper layers back. They get exactly the same shift.",
   "Listen: the kick gets tighter and the long boom after it is shorter.",
   "Repeat it for another kick, key or tempo."
@@ -92,7 +92,7 @@
    "fix": "Delay the kick in its place, by the same amount"
   },
   {
-   "hear": "The ducking no longer meets the notes",
+   "hear": "The ducking (dip of the bass under the kick) no longer meets the notes",
    "cause": "a volume curve tied to the tempo stands in front of the shift",
    "fix": "Shift first, volume curve behind it, or shift the curve too"
   },

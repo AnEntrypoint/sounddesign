@@ -6,7 +6,7 @@
  "choose": "Choose it for psytech, minimal and slow psychedelic grooves, about 90 to 130 BPM, one long note per beat. Not for fast full-on, where a note is too short to open.",
  "why": "When low harmonics arrive first and high ones later, the ear hears an opening filter, but each band keeps its phase. The level dips under the kick by itself, since every band has its own volume curve. The groove sits in the few milliseconds between the bands.",
  "steps": [
-  "Split one saw by harmonics: sub (1), body (2 and 3), odd harmonics from 5 up, even harmonics from 4 up. Same pitch, all start phases fixed. Tempo 90 to 130 BPM.",
+  "Split one saw by harmonics: sub (1), body (2 and 3), odd harmonics from 5 up, even harmonics from 4 up. Same pitch, root at 40 to 60 Hz (estimate), all start phases fixed. Tempo 90 to 130 BPM.",
   "Give each band its own drawn level curve, free running, one quarter note long. No ordinary envelope.",
   "Sub: opens at 20 to 25 % of the beat, closes at about 95 %.",
   "Body: 20 to 40 ms after the sub, level like the sub.",

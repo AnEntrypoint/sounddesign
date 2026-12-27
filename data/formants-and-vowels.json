@@ -2,7 +2,7 @@
  "slug": "formants-and-vowels",
  "title": "Formants and vowels",
  "section": "synthesis",
- "summary": "Two or three resonant peaks at fixed places make any rich tone sound like a mouth. Moving them makes it speak, whatever note is played.",
+ "summary": "Two or three resonant peaks at fixed places, the formants, make any rich tone sound like a mouth. Moving them makes it speak, whatever note is played.",
  "choose": "Take it for singing leads, talking squelches, choir colours and robot voices. If words must be understood you need a recording or a vocoder, see vocoder-and-talkbox. If only one peak moves you get a wah, and a resonant filter is enough. On bass keep the lowest peak above the fundamental, or the weight goes.",
  "why": "A throat is a tube with a few strong resonances. The voice changes the note, the mouth changes the resonances, and the two are independent. The ear reads the lowest two peaks as the vowel. If all peaks move together by the same factor, the speaker gets smaller or larger.",
  "steps": [
@@ -10,10 +10,10 @@
   "Set two band-passes, or a formant filter. Start with A: 730 and 1090 Hz.",
   "Set the second vowel: E 530 and 1840, I 270 and 2290, O 570 and 840, U 300 and 870 Hz.",
   "Move from one to the other in 100 ms to 1 s for speech, in 3 to 20 s for a pad.",
-  "Switch key tracking of the peaks off, or to at most 30 %. A mouth does not grow with the note.",
+  "Switch key tracking of the peaks (moving with the note) off, or to at most 30 %. A mouth does not grow with the note.",
   "Set one voice and glide for a singer. Slide the note and move the vowel at the same time.",
   "Put a second control on the size: all peaks up or down by up to 7 semitones.",
-  "Add slight drive, then a dotted eighth delay whose lows are cut, so only mids and highs repeat."
+  "Add slight drive, 3 to 9 dB (estimate), then a dotted eighth delay whose lows are cut, so only mids and highs repeat."
  ],
  "settings": [
   {
@@ -62,7 +62,7 @@
    "basis": "ours"
   },
   {
-   "name": "Q of each peak",
+   "name": "Q of each peak (centre divided by width)",
    "sweet": "6 to 12",
    "range": "3 to 30",
    "below": "a soft hump",

@@ -141,7 +141,7 @@
  "variants": [
   {
    "name": "Endless bed from one saw note",
-   "change": "Start patch, one saw, one note on the root in octave 2 or 3, held once. Length endless. Rate 2 to 10 a second, 12 to 24 tones, tones fade in over 0.5 to 2 s, 20 % octave copies. Then a very large moving reverb of 10 s and more. Stop the synth and only move rate, number and fade. Estimate: all numbers."
+   "change": "One plain saw, one note on the root in octave 2 or 3, held once. Length endless. Rate 2 to 10 a second, 12 to 24 tones, tones fade in over 0.5 to 2 s, 20 % octave copies. Then a very large moving reverb of 10 s and more. Stop the synth and only move rate, number and fade. Estimate: all numbers."
   },
   {
    "name": "Sparks from an arpeggio",

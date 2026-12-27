@@ -2,15 +2,15 @@
  "slug": "spectral-filtering",
  "title": "Spectral filtering",
  "section": "synthesis",
- "summary": "Working on a sound partial by partial or band by band: a drawn gain curve over frequency, partials removed, each partial with its own decay, delay or phase, or all partials pulled onto a scale. It makes shapes that no ordinary low-pass can make.",
+ "summary": "Working on a sound partial by partial (its single sine tones) or band by band: a drawn gain curve over frequency, partials removed, each partial with its own decay, delay or phase, or all partials pulled onto a scale. It makes shapes that no ordinary low-pass can make.",
  "choose": "Choose it for slow pads and textures from recordings, for removing exactly one harmonic without phase shift, for bass plucks without a filter, and for turning noise into something in key. For a fast playable sweep with bite take a normal resonant filter. For drums and clicks avoid block based processing, because it smears the attack.",
  "why": "An ordinary filter turns the phase near its corner and has one fixed kind of slope. When the oscillator is a list of sines, or the sound has been cut into narrow bands, each part gets its own gain, so the curve may have any shape and may move without a corner to hear. Slow rippled curves sound like a phaser because the dips slide through the spectrum. The price is time: narrow bands need long blocks, so attacks spread over the block.",
  "steps": [
   "Choose a source with many partials that lasts: a flute, a piano note, a chord, a noise recording. Loop it forward and back, or set the end point a little earlier, so that no seam is heard.",
-  "Split it into bands or use an additive oscillator. 32 to 64 bands give a filter bank sound, 256 bins and more let single partials through.",
+  "Split it into bands or use an additive oscillator. 32 to 64 bands give a filter bank sound, 256 bins (the narrow slices of an analysis) and more let single partials through.",
   "Draw a gain curve over frequency. One hump is a band-pass. A ripple of 4 to 10 peaks gives a phaser colour. A thin spike leaves one or two partials.",
   "Store several curves as frames of a table, 8 to 32 of them, and let one control read through the frames. The whole curve then changes shape instead of only moving up and down.",
-  "Move that control with a smooth slow LFO, one pass in 8 to 30 seconds.",
+  "Move that control with a smooth slow LFO (repeating curve), one pass in 8 to 30 seconds.",
   "Remove the lowest partials here and lay a plain sine or a low-passed detuned saw under it, because processed lows are weak and unsteady.",
   "For a pad set attack and release to 3 to 4 seconds and add one reverb."
  ],
@@ -182,11 +182,11 @@
   },
   {
    "name": "Two splitters in a row",
-   "change": "Outputs one and two open on the first, three and four on the second, another LFO speed on each. Only what passes both is heard. Slices come and go in a texture that is neither phaser nor comb: cascades of partials."
+   "change": "Outputs one and two open on the first, three and four on the second, another LFO speed on each. Only what passes both is heard. Slices come and go as cascades of partials."
   },
   {
    "name": "Drum loop through moving slices",
-   "change": "The same splitter on a drum loop, one or two outputs muted, reverb off, the number of slices moved slowly or fast. Behind it a repeater that cuts rhythm out of the random material. See sequenced-effects."
+   "change": "The same on a drum loop, one or two outputs muted, reverb off, the number of slices moved slowly or fast. Behind it a repeater that cuts rhythm out of the random material. See sequenced-effects."
   },
   {
    "name": "Beat bent into a texture",

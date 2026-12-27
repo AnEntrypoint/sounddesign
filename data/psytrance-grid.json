@@ -2,7 +2,7 @@
  "slug": "psytrance-grid",
  "title": "The psytrance grid",
  "section": "music",
- "summary": "The top layer of full-on psytrance: many short sounds that share one rhythm so tightly that they read as one talking machine.",
+ "summary": "The top layer of full-on, the fast and driving kind of psytrance: many short sounds that share one rhythm so tightly that they read as one talking machine.",
  "choose": "Choose it over a steady kick and bass from about 138 BPM. In slow or organic styles leave more air and use call-and-response. If one lead already fills every sixteenth, a grid will only fight it: use two accents.",
  "why": "When no two layers hit at the same moment, each can be bright and short without masking the others. The ear follows the stream and not the parts, so changes of colour from step to step are heard as melody, though most notes are the root.",
  "steps": [
@@ -14,7 +14,7 @@
   "Give one role the first hit of the phrase and keep it there. A dark chord works well.",
   "Add one-shots with echo in the largest gaps, 1 to 3 in 2 bars.",
   "Let the loop run for 2 bars and change one thing in the second.",
-  "Print the layers dry, put echo and reverb on the audio, cut starts and tails to the grid."
+  "Print the layers dry (record them to audio), put echo (dotted 1/8, 10 to 20 %) and a short reverb (0.5 to 1 s, 5 to 15 %, estimates) on the audio, cut starts and tails to the grid."
  ],
  "settings": [
   {
@@ -72,7 +72,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Euclid hits per layer",
+   "name": "Hits per layer, spread as evenly as possible (Euclid)",
    "sweet": "3, 5 and 7 over 16",
    "range": "2 to 11",
    "below": "too empty",
@@ -81,7 +81,7 @@
    "basis": "once"
   },
   {
-   "name": "Random clock",
+   "name": "Random clock: how often a tone gets a new random value",
    "sweet": "1/16",
    "range": "1/32 to 1/4",
    "below": "rattles",
@@ -124,14 +124,14 @@
   },
   {
    "hear": "Out of key though all is on the root",
-   "cause": "Rendered loops and combs sit some cents off",
+   "cause": "Rendered loops and combs (see comb-filters) sit some cents off",
    "fix": "Resonator or comb on the root, or tune the slices"
   }
  ],
  "variants": [
   {
    "name": "One oscillator, three parts",
-   "change": "Split one FM voice into three paths. Path one: short decay on filter, level and FM. Path two: a softer attack. Path three: no filter, a repeating gate. Each gets its own Euclidean rhythm. The parts always match in tone and fill each other's holes. Set levels one path at a time."
+   "change": "Split one FM voice (an oscillator that bends another, see fm-basics) into three paths. Path one: short decay on filter, level and FM. Path two: a softer attack. Path three: no filter, a repeating gate. Each gets its own Euclidean rhythm. The parts always match in tone and fill each other's holes. Set levels one path at a time."
   },
   {
    "name": "Sliced chaos",
@@ -139,7 +139,7 @@
   },
   {
    "name": "Chord and companion",
-   "change": "An offbeat minor stab, its top note moved to the bottom for darkness. In its gaps the same patch without the wide layers, single notes in octave jumps. A quiet ghost layer of the stab."
+   "change": "An offbeat minor stab (a short chord hit), its top note moved to the bottom for darkness. In its gaps the same patch without the wide layers, single notes in octave jumps. A quiet ghost layer of the stab."
   },
   {
    "name": "Two chance gates",

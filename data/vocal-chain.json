@@ -9,11 +9,11 @@
   "Clean the pauses: cut or gate them, see gates-and-expanders.",
   "Pitch correction with the key of the track set.",
   "Compressor. Look at the peaks and dips of THIS take and set the threshold between them.",
-  "De-esser behind it, one band.",
-  "Added voices: tuned copies at other places and pitches, in the same key as the correction.",
+  "De-esser (a compressor that reacts only to S sounds) behind it, one band.",
+  "Added voices: tuned copies a third, a fifth or an octave away, 10 to 25 ms late (estimate) and at other places, in the same key as the correction.",
   "EQ: low cut, one dip, a little air.",
   "A little saturation.",
-  "Reverb last, with an EQ of its own. Echo beside it for single words."
+  "Reverb last, with an EQ of its own. Echo beside it for single words: 1/4 or dotted 1/8, 20 to 40 % feedback (estimate)."
  ],
  "settings": [
   {
@@ -37,7 +37,7 @@
   {
    "name": "Compression",
    "sweet": "4 to 8 dB on loud words, ratio 3 to 4, attack 5 to 20 ms, release 60 to 150 ms",
-   "range": "2 to 12 dB",
+   "range": "2 to 12 dB, ratio 2 to 6, attack 1 to 30 ms, release 40 to 300 ms",
    "below": "quiet words are lost",
    "above": "breath as loud as words",
    "moves": "threshold by the peaks of the take, never a remembered number",
@@ -100,7 +100,7 @@
   {
    "name": "Reverb",
    "sweet": "1 to 2 s, 10 to 20 %",
-   "range": "0.5 to 6 s",
+   "range": "0.5 to 6 s, 5 to 40 %",
    "below": "glued to the speaker",
    "above": "words blur",
    "moves": "low cut on it at 250 Hz",
@@ -168,7 +168,7 @@
   },
   {
    "name": "Voice effects on other things",
-   "change": "Extreme voice processing also suits pads, atmospheres and synth lines: formant shift, added voices and hard correction on a pad give it a throat."
+   "change": "Extreme voice processing also suits pads, atmospheres and synth lines: formant shift (moves the vowel and not the note), added voices and hard correction on a pad give it a throat."
   }
  ],
  "notes": [

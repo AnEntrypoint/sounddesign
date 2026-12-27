@@ -6,7 +6,7 @@
  "choose": "Choose it for playful, wet accents in psytrance and psydub that should sound like a material and not like a synth. For a singing, vocal squelch take filter-squelch. For a croak on a held note take croak-lead. Next to a busy lead it clutters, since it fills the same range.",
  "why": "The saw is so low that its cycles are half heard as clicks. As the pitch dives, the click rate falls and the material seems to give way. The high-pass takes the weight and leaves the texture between 1 and 10 kHz. Wide peaks there read as foil or rubber, narrow ones as an animal or a glass.",
  "steps": [
-  "Take one saw, 36 semitones down, later try 48. One voice, legato, 30 to 80 ms glide.",
+  "Take one saw, 36 semitones down, later try 48. Play it around C3 to C4, so that it rests at 16 to 33 Hz (estimate). One voice, legato, 30 to 80 ms glide.",
   "Send it through a 24 dB high-pass with resonance of 30 to 55 %. Not a band-pass: that would take away what the EQ needs later.",
   "Use one one-shot curve for pitch and filter. Pitch falls by 60 semitones. The high-pass falls with it, about 3 octaves, from about 2 to 4 kHz to 300 Hz.",
   "Bend the curve so that the fall spends most of its time in the middle and is quick at both ends. Length 150 to 500 ms.",
@@ -14,7 +14,7 @@
   "Soft clip, 6 to 12 dB.",
   "Add an EQ with three or four wide boosts of 4 to 8 dB between 1 and 10 kHz, Q 0.7 to 1.5, and narrower cuts below 1 kHz.",
   "Move the boosts along drawn paths: two that meet and part, or one that goes up and back. One control moves them all, a random value drives that control.",
-  "Lower a boost where it bites. Then a limiter, and a short room or a dotted delay.",
+  "Lower a boost where it bites. Then a limiter, and a short room or a dotted 1/8 delay at 10 to 25 % mix (estimate).",
   "Write longer notes with a chance of 40 to 60 % each. Let some overlap: they do not start the curve again and glide in the tail."
  ],
  "settings": [
@@ -153,7 +153,7 @@
   },
   {
    "name": "Bass version",
-   "change": "Pitch fall of 12 to 24 semitones, low-pass instead of high-pass, resonance swell of about 35 % that dies in 180 ms, sub from a clean sine. In our own set this bounced like a rubber band."
+   "change": "Pitch fall of 12 to 24 semitones, low-pass instead of high-pass, resonance swell of about 35 % that dies in 180 ms, sub from a clean sine. It bounces like a rubber band."
   },
   {
    "name": "Rising",

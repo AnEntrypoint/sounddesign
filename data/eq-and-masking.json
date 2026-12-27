@@ -122,7 +122,7 @@
   {
    "hear": "Low end gets weaker after a low cut",
    "cause": "The cut turns phase and lowers the root",
-   "fix": "Shorten decay and sustain instead The same goes for a track with too much sub: a shorter pitch and level curve of the kick and a shorter bass decay before any cut on the master."
+   "fix": "Shorten decay and sustain instead. The same goes for a track with too much sub: a shorter pitch and level curve of the kick and a shorter bass decay before any cut on the master."
   },
   {
    "hear": "Good alone, lost in the mix",
@@ -191,7 +191,7 @@
   "Give each new part another register, another tone and a free place in the bar. If all three are the same as an old part, EQ will not save it.",
   "A bass and a kick that never sound together may share a peak. There a narrow boost at the same frequency joins them.",
   "Resonators, reverbs and resonant sweeps pile up low energy that small speakers hide. Low cut first in the channel, before echo and reverb.",
-  "Phase of low cuts: linear phase rings before the hit, on a bass even into the note before. Minimum phase is the better choice there.",
+  "Phase of low cuts (see band-splits-and-phase): linear phase rings before the hit, on a bass even into the note before. Minimum phase is the better choice there.",
   "A saw played far below its useful range and then high-passed gives dense, quirky mids and highs with no bass to clash. The EQ may stand anywhere in the chain, also in front of a distortion.",
   "If a new part seems a little off, compare its key with the bass before you touch the EQ. Transposing it often settles it at once.",
   "EQ twice: the ring of a sound before echo and reverb, or they multiply it, and the balance of the mids after heavy processing. Before you render take only the lowest lows off and leave the big EQ for the audio.",
@@ -202,7 +202,7 @@
   "A moving filter with character is for sweeps, vowels and phase. Low cuts and corrections want a clean one that stands still. Do not let one tool do both.",
   "Before any EQ check the octaves: register-choice. On whole mixes see mix-bus-and-mastering.",
   "To bring a range forward cut a little just BELOW it. No level is spent.",
-  "A bell on the missing octave before a shelf: a shelf lifts everything above it too.",
+  "A bell (a lift round one frequency) on the missing octave before a shelf: a shelf lifts everything above it too.",
   "Wide sounds with much low end cover kick and bass even when they are quiet. Lower their lows, do not delete them. After each cut listen again: something that was hidden comes forward and needs its own correction.",
   "Homes of the families, as a start: deep gritty FM in the low mids, squelches in the mids, pads high up, sub for kick and bass alone. Support a sound in its strongest region, or cut it there in all others.",
   "Hiding, shown with noise: white noise over speech makes the words unclear. Take the mids out of the noise and every word is back, though the noise still plays. So cut the sound that matters less, only where the other one lives.",

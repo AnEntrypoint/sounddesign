@@ -6,7 +6,7 @@
  "choose": "Use it at the start of a mix and whenever something seems too quiet. If a part cannot be heard at a sane level, the cause is masking or missing attack: see eq-and-masking and compression-and-transients. For the release version see finishing.",
  "why": "Loudness is the average, peaks are the limit. Two low waves of nearly equal size that meet add up to 6 dB more peak and only little loudness. Most of a loud mix is therefore decided where kick and bass meet, not at the limiter.",
  "steps": [
-  "Set the kick to a peak of -12 dBFS. Leave the master empty.",
+  "Set the kick to a peak of -12 dBFS (12 dB under digital full scale). Leave the master empty.",
   "Bring the bass to 1 dB under it. Look at the peak of both together. It should stay at -12 dB, at most 1 dB over.",
   "Add the lead or the voice until the words or the notes are clear at low volume.",
   "Hats and percussion next: just until they are missed when muted.",
@@ -90,7 +90,7 @@
   },
   {
    "name": "Single sounds before the mix",
-   "sweet": "about -18 LUFS momentary",
+   "sweet": "about -18 LUFS momentary, heard loudness over 0.4 s",
    "range": "-19.5 to -16.5 LUFS",
    "below": "fader at the top",
    "above": "sum clips inside",
@@ -155,7 +155,7 @@
   {
    "hear": "Limiter bites early, though the bass is not loud",
    "cause": "the wave leans to one side of the zero line, so one half reaches the ceiling first",
-   "fix": "Loop the bass, look at a scope, even it out with a high-pass below 20 to 30 Hz, a bias shift or another start phase (estimate)"
+   "fix": "Loop the bass, look at a scope, even it out with a high-pass below 20 to 30 Hz, a bias shift (a constant offset) or another start phase (estimate)"
   },
   {
    "hear": "A drum does not speak",

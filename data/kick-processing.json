@@ -8,8 +8,8 @@
  "steps": [
   "Compare the sample with a kick you trust, both on a scope and at equal loudness. Write down what is wrong: front, boom, tail or pitch.",
   "Draw a volume curve with several stages: full front, a dip exactly where the boom is loudest, then the tail.",
-  "Add a pitch envelope of a few milliseconds if the front lacks snap.",
-  "If the wave leans to one side, push it back with bias before any limiter.",
+  "Add a pitch envelope of 12 to 24 semitones over 3 to 8 ms (estimate) if the front lacks snap.",
+  "If the wave leans to one side, push it back with bias (a constant offset of the wave) before any limiter.",
   "Drive lightly, 1 to 4 dB, only if the kick disappears on small speakers. Shorten the tail again afterwards, since drive lifts it.",
   "EQ last: broad moves of 1 to 3 dB. No low cut on the fundamental.",
   "Put any reverb on a copy, not on the kick itself. Print the dry and the roomy kick as two samples.",
@@ -162,7 +162,7 @@
   },
   {
    "name": "EQ points of a psytrance kick",
-   "change": "Bite: a lift of 1 to 3 dB at 2.5 to 3 kHz, 2.7 kHz was used. Rumble: low cut at about 35 Hz, before any lift. Weight: a passive-type EQ that lifts and lowers the same band at 20 to 30 Hz at once, wide, other bands off: a hump with a dip above it. Compare with a reference curve and not by absolute numbers. Estimate: the amount in dB."
+   "change": "Bite: a lift of 1 to 3 dB at 2.5 to 3 kHz, 2.7 kHz to begin with. Rumble: low cut at about 35 Hz, before any lift. Weight: a passive-type EQ that lifts and lowers the same band at 20 to 30 Hz at once, wide, other bands off: a hump with a dip above it. Compare with a reference curve and not by absolute numbers. Estimate: the amount in dB."
   },
   {
    "name": "Clip the front down to the body",

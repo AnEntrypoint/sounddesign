@@ -147,7 +147,7 @@
  "variants": [
   {
    "name": "Filter kick",
-   "change": "Oscillators off, ladder low-pass, resonance up until it whistles, very fast envelope from high to low on the cutoff. Then mix a little oscillator and noise under it for an analog undertone. Reverb for more boom."
+   "change": "Oscillators off, ladder low-pass (a 24 dB per octave filter that can whistle by itself), resonance up until it whistles, very fast envelope from high to low on the cutoff. Then mix a little oscillator and noise under it for an analog undertone. Reverb for more boom."
   },
   {
    "name": "Warehouse layer",

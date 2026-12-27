@@ -9,7 +9,7 @@
   "Take white noise. For an organic character take a breath, a scrape or a machine recording instead.",
   "Decide its job: burst, steady stream, or layer.",
   "Burst: attack 0, decay 5 to 20 ms, sustain 0, into a resonator bank or a tuned comb.",
-  "Pitched ping: band-pass 24 dB, resonance raised until the tone is clear but some hiss stays, key tracking 100 %, short decay.",
+  "Pitched ping: band-pass 24 dB, resonance raised until the tone is clear but some hiss stays, key tracking 100 % (the cutoff follows the note), short decay.",
   "Random pings: stepped random at 1/16 on the cutoff around a centre you choose, then a slow one-bar sweep of that centre. Lower the random depth until the sweep can be heard.",
   "Layer: low-cut the noise, let it follow the attack of the tone, and set it 12 to 24 dB under it.",
   "Cut the lows of the result at 100 to 300 Hz, since random filter steps fall into the bass region."
@@ -157,7 +157,7 @@
   },
   {
    "name": "Bow",
-   "change": "Noise with an irregular zigzag on its level into a tuned comb. See the page on string models."
+   "change": "Noise with an irregular zigzag on its level into a tuned comb. See string-models."
   },
   {
    "name": "Machine and object noise",

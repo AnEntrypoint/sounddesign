@@ -6,7 +6,7 @@
  "choose": "White noise is right for techno, psytrance and electro. For jazzier or live breaks use recorded hats, with open and closed ones from the same instrument. For pings with a pitch use synth-percussion.",
  "why": "Above about 6 kHz the ear hears time much better than pitch. Length and level then make the groove, tone is secondary. Two hits that are exactly equal are recognised at once, so small random changes matter more here than anywhere else in the kit.",
  "steps": [
-  "Take white noise, or noise mixed with a few inharmonic high partials for metal.",
+  "Take white noise, or noise mixed with a few inharmonic high partials (not whole multiples of one tone) for metal.",
   "High-pass at 6 to 9 kHz with 12 to 24 dB per octave. A small resonance of 10 to 25 % at the cutoff gives it a tone.",
   "Closed: attack 0, decay 20 to 60 ms, sustain 0. Open: decay 150 to 350 ms, on the offbeat eighth.",
   "Let the closed hat cut off the open one.",
@@ -228,7 +228,7 @@
   }
  ],
  "notes": [
-  "In our own drums the closed hat has a short fixed metal part and beside it a noise loop that starts anywhere. That keeps the attack steady and the rest alive.",
+  "Give the closed hat a short fixed metal part and beside it a noise loop that starts anywhere. That keeps the attack steady and the rest alive.",
   "White noise on the offbeat, percussive envelope and nothing else is a complete techno hat.",
   "The kick may be exact on every hit. The hats may not.",
   "With constant sixteenths, move the length and not the level. That makes accents and lets the hats breathe.",

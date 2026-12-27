@@ -8,9 +8,9 @@
  "steps": [
   "Decide what moves in the real thing: throat, bubble, wing, wind around an edge.",
   "Pick the source: clicks for frogs, sine for birds and drops, noise for wind and sea, a crackle recording for fire and foil.",
-  "Give it one or two band-passes with Q 4 to 12 as the body and move them with the pitch.",
+  "Give it one or two band-passes with Q (centre frequency over width) 4 to 12 as the body and move them with the pitch.",
   "Croak: 15 to 45 clicks a second, each through a band-pass at 400 Hz to 1.2 kHz, rate falling slightly over 200 to 500 ms.",
-  "Drop: sine curving upward by an octave within 40 to 120 ms, fade 60 ms, other speed for each drop.",
+  "Drop: sine curving upward by one to two octaves from 400 Hz to 1 kHz (estimate) within 40 to 120 ms, fade 60 ms, other speed for each drop.",
   "Bird: sine at 2 to 6 kHz with two or three quick drawn pitch bends of 3 to 9 semitones, 60 to 200 ms each.",
   "Wind: noise, band-pass at 300 Hz to 1 kHz, Q 2 to 5, cutoff and level moved by one slow random at 0.1 to 0.4 Hz.",
   "Repeat each with new random values and uneven pauses. Two equal calls give it away.",
@@ -73,7 +73,7 @@
   },
   {
    "name": "Bird bed level",
-   "sweet": "-30 to -24 dB under the mix",
+   "sweet": "-30 to -24 dB against the mix",
    "range": "-40 to -15 dB",
    "below": "unheard",
    "above": "masks the hats",
@@ -81,7 +81,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Bed ducking",
+   "name": "Bed ducking, turned down by the kick",
    "sweet": "3 to 6 dB, in quarters",
    "range": "0 to 12 dB",
    "below": "a flat carpet",

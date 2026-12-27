@@ -6,12 +6,12 @@
  "choose": "Choose the reese for long low notes in drum and bass, techno, colour bass and cinematic parts. Choose the wobble when the bass itself should carry the rhythm. Neither fits under a fast roll.",
  "why": "Two tones a few hertz apart grow louder and softer at the difference of their frequencies. With saws this happens at another speed for each harmonic, so the spectrum moves without any modulator. The same number of cents beats faster on higher notes.",
  "steps": [
-  "Three to four saw voices, detune 8 to 15 cents in total, plus one saw that is never detuned and starts at a fixed phase. That one keeps the pitch clear.",
+  "Three to four saw voices on notes of 80 to 130 Hz (estimate), detune 8 to 15 cents in total, plus one saw that is never detuned and starts at a fixed phase. That one keeps the pitch clear.",
   "Add a sine an octave down, mono, outside of all effects.",
   "High-pass the saws at 100 to 150 Hz.",
-  "Low-pass 24 dB at 300 Hz to 1.5 kHz with resonance 0 to 15 %.",
+  "Low-pass of 12 dB per octave, 24 dB for a darker one, at 300 Hz to 1.5 kHz with resonance 0 to 15 %.",
   "Drive: two or three stages of 6 to 12 dB each. Then a little width, then ducking from the kick.",
-  "For a wobble move the low-pass with a synced sine or triangle of 1/8 to 1/4, depth 2 octaves, and change the rate within the phrase.",
+  "For a wobble move the low-pass with a repeating curve (LFO) locked to the tempo, a sine or triangle of 1/8 to 1/4, depth 2 octaves, and change the rate within the phrase.",
   "Play the detune by hand: raise it together with the cutoff for a gesture and let it go back."
  ],
  "settings": [
@@ -54,7 +54,7 @@
   {
    "name": "Wobble rate",
    "sweet": "1/8 to 1/4",
-   "range": "1/32 to 1 bar",
+   "range": "1 bar (slow) to 1/32 (fast)",
    "below": "slow sweep, a pad",
    "above": "a buzz",
    "moves": "tempo",

@@ -46,7 +46,7 @@
   {
    "name": "Early big drums leave",
    "sweet": "at 85 to 90 of 100, as the heaviest drums come in",
-   "range": "a short overlap of 5 to 10",
+   "range": "at 70 to 95 of 100, with an overlap of 5 to 10",
    "below": "a hole",
    "above": "two drum kits, too much",
    "moves": "",
@@ -132,7 +132,7 @@
  ],
  "notes": [
   "Get rough sounds through the whole chain into the finished product first, test there, and replace them afterwards.",
-  "In a live set the same idea is a row of stems with one fader for intensity. See live-set-from-stems.",
+  "In a live set the same idea is a row of stems (one audio file for each group) with one fader for intensity. See live-set-from-stems.",
   "More intensity can mean fewer layers with more weight."
  ],
  "related": [

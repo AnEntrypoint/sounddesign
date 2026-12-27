@@ -6,7 +6,7 @@
  "choose": "Use it when kick and bass never settle, when the mix is full and still weak, or when you hear that something is wrong and not where. For a first rough balance levels-and-loudness is quicker. For cuts between two single sounds see eq-and-masking.",
  "why": "Each band has its own actors. Sub and low mids are kick and bass, the mids belong to the synths and the upper part of both, the top to hats and air. In the full mix the loud ones hide the faults of the others. Alone in one band you hear at once who covers whom, and a balance that is right in every band is right in the sum.",
  "steps": [
-  "Put a splitter with four bands and linear phase on the LISTENING path, all processing off. You only need its solo buttons. It never gets into the render.",
+  "Put a splitter with four bands and linear phase (no band is shifted in time) on the LISTENING path, all processing off. You only need its solo buttons. It never gets into the render.",
   "Loop the main part with kick and bass. Solo the sub band. Kick alone, then bass alone, then both.",
   "Move a wide, gentle EQ on the bass up or down until the kick steps out, then set the level of the bass until both fit in THIS band.",
   "Play the same band of a reference at equal loudness and compare.",
@@ -112,7 +112,7 @@
   },
   {
    "name": "One spectrum, three buses",
-   "change": "Drums, bass and leads on buses of their own, their curves laid over each other in ONE analyser window. Clashes and places that need more ducking are seen at once."
+   "change": "Drums, bass and leads on buses of their own, their curves laid over each other in ONE analyser window. Clashes and places that need more ducking (a dip when the kick plays) are seen at once."
   },
   {
    "name": "Scope and spectrum always open",

@@ -11,9 +11,9 @@
   "Align kick and bass in time and phase on a scope, see time-alignment.",
   "Repair EQ and low cuts, one group after another, see repair-eq. Let everything play while you decide.",
   "Stop for 5 to 10 minutes. Play two or three finished tracks you know, then your own. Mend what now sticks out. This is the one place where you may go back.",
-  "Dynamics: compressor, gate or expander only on channels where the level really wanders.",
+  "Dynamics: compressor, gate or expander only on channels where the level really wanders, 2 to 6 dB of reduction (estimate). See compression-and-transients.",
   "Stop again, compare again.",
-  "Width, middle and side treatment and the EQ that seats sounds.",
+  "Width, treatment of middle and sides (what both speakers share, what differs) and the EQ that seats sounds. See stereo-width, middle-and-sides and eq-and-masking.",
   "Compare once more and switch between mono and stereo through the whole track.",
   "Levels last. After the earlier steps only a few faders have to move.",
   "Save as a new version, listen some hours later or the next day."
@@ -34,7 +34,7 @@
    "range": "-14 to -8 dBFS",
    "below": "no harm at this end",
    "above": "no room for the rest",
-   "moves": "anchor for the whole balance, psytrance",
+   "moves": "anchor for the whole balance, psytrance. 0 dBFS is the digital maximum",
    "basis": "several"
   },
   {

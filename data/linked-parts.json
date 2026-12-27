@@ -4,7 +4,7 @@
  "section": "work",
  "summary": "Repeats that all change when one changes, and a small stock of named versions from which each section picks one.",
  "choose": "For tracks built in blocks, where the same bass and drums return after every break. For free, through-composed pieces it brings little. How a part should vary stands in variation-over-bars.",
- "why": "A track of seven minutes holds perhaps ten minutes of different material and forty of repeats. Without links each correction has to be made in every place, and one is always forgotten. With named versions arranging becomes choosing, which is faster than writing and easier to judge.",
+ "why": "A track of seven minutes, all channels added up, holds perhaps ten minutes of different material and forty of repeats. Without links each correction has to be made in every place, and one is always forgotten. With named versions arranging becomes choosing, which is faster than writing and easier to judge.",
  "steps": [
   "Collect loops and samples freely in a sketch area first.",
   "Make 2 to 4 versions of each important part: straight bass, moving bass, bass with fill.",
@@ -86,7 +86,7 @@
   {
    "hear": "Filter sweep stays behind when a section moves",
    "cause": "automation is tied to the timeline",
-   "fix": "Automation as a block of its own, or print the part"
+   "fix": "Automation as a block of its own, or record the part to audio"
   }
  ],
  "variants": [

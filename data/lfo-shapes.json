@@ -2,7 +2,7 @@
  "slug": "lfo-shapes",
  "title": "LFO shapes and rates",
  "section": "synthesis",
- "summary": "A repeating curve that moves a setting. Shape, rate, start point and depth decide whether it reads as breathing, rhythm, wobble, siren or a new tone.",
+ "summary": "An LFO (low-frequency oscillator) is a repeating curve that moves a setting. Shape, rate, start point and depth decide whether it reads as breathing, rhythm, wobble, siren or a new tone.",
  "choose": "Use an LFO for movement that repeats, that runs across notes or that has a rhythm of its own. Use an envelope when it must follow each note, a random source when it must not repeat, and drawn automation when it happens once in the track.",
  "why": "Below about 1 Hz the ear follows a change as motion, from 1 to 12 Hz as rhythm or tremble, from about 20 Hz upward it no longer follows and hears roughness or new partials. The shape says where the time is spent: a sine lingers at its ends, a ramp has one hard edge that acts as an accent, steps make separate notes.",
  "steps": [
@@ -30,7 +30,7 @@
    "range": "0.05 to 12 Hz",
    "below": "the note stands still",
    "above": "roughness instead of movement",
-   "moves": "4 to 7 Hz is what players do by hand",
+   "moves": "4 to 7 Hz is what players do by hand; as vibrato 10 to 40 cents deep (estimate)",
    "basis": "ours"
   },
   {
@@ -133,11 +133,11 @@
  "variants": [
   {
    "name": "Falling zaps",
-   "change": "A fast LFO on a band-pass cutoff, and a one-shot falling ramp that lowers the centre and slows the fast LFO at the same time. Keep some depth at the end of the ramp."
+   "change": "A fast LFO, 15 to 40 Hz, on a band-pass cutoff, 12 to 24 semitones deep, and a one-shot falling ramp of 300 ms to 1 s that lowers the centre by 2 to 4 octaves and slows the fast LFO to 3 to 6 Hz at the same time. Keep some depth at the end of the ramp. Estimate: the numbers. See zaps."
   },
   {
    "name": "Bow",
-   "change": "A fast rising ramp followed by an irregular zigzag on the level of noise into a tuned resonator. Fade the depth in after the note begins, add a little random to the rate, make the zigzag shallower if it flutters."
+   "change": "A fast rising ramp followed by an irregular zigzag on the level of noise into a tuned resonator. Fade the depth in after the note begins, add a little random to the rate, make the zigzag shallower if it flutters. Values in bowed-and-blown-tones."
   },
   {
    "name": "Swap of two layers",

@@ -60,7 +60,7 @@
    "range": "0 to 4 dB",
    "below": "no harm at this end",
    "above": "melody notes jump out",
-   "moves": "key tracking of cutoff and level",
+   "moves": "key tracking of cutoff and level (both follow the played note)",
    "basis": "ours"
   },
   {
@@ -135,7 +135,7 @@
   {
    "hear": "Dead when played",
    "cause": "Velocity moves only the level",
-   "fix": "Send strength to filter, FM depth, noise or decay"
+   "fix": "Send strength to filter, FM depth (see fm-basics), noise or decay"
   },
   {
    "hear": "Good alone, useless in the track",
@@ -189,8 +189,8 @@
   }
  ],
  "notes": [
-  "Our own bar for a sound had five parts: mature, modern, nuanced, diverse, ready for music. A sound that missed one did not go in, and an empty place was better than a filler.",
-  "The sentence about the unforgettable thing was written by the maker and hidden. A judge wrote a second one after listening. If the two did not meet, the sound went back.",
+  "A useful bar for a sound has five parts: mature, modern, nuanced, different from the others, ready for music. Leave out what misses one: an empty place is better than a filler.",
+  "Write the sentence about the unforgettable thing and hide it. Let a judge write one after listening. If the two do not meet, the sound goes back.",
   "Not every good sound is wide, long or moving. In a full track dry and short sounds are the scarce ones.",
   "Restart the wave and filter of a one-voice sound at each note, and fade what was still ringing within 1 ms. It then starts the same and does not click.",
   "Random differences should only go downwards from the designed value (darker, softer). Then no single hit is harsher than the one you approved.",

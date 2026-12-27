@@ -6,7 +6,7 @@
  "choose": "Choose it for one clear event in one to four bars. If every note bends, the root is lost. For pitch falls that are pure effect see zaps.",
  "why": "Low pitch moves are heard as size and motion, because a changing low tone is what a large moving body makes. A fall that ends on the root pulls the ear home, so it works as a phrase ending or an answer on beat one.",
  "steps": [
-  "Copy your normal bass. One voice, legato, glide on.",
+  "Copy your normal bass, for example that of rolling-psytrance-bass. One voice, legato, glide on.",
   "Lengthen the filter decay to 200 to 400 ms, set its sustain to 20 to 40 %, and give the filter 10 to 30 ms of attack so that the note opens with a warp.",
   "Take the normal bass out under the first kick of every second bar.",
   "Place one long note there that starts an octave above and slides down to the root within a sixteenth to an eighth.",
@@ -81,8 +81,8 @@
   },
   {
    "name": "Share of bent notes",
-   "sweet": "1 in 8 to 1 in 32",
-   "range": "1 in 4 to 1 in 64",
+   "sweet": "1 in 32 to 1 in 8",
+   "range": "1 in 64 to 1 in 4",
    "below": "no harm at this end",
    "above": "no root left",
    "moves": "",

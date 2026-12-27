@@ -10,10 +10,10 @@
   "Pitch envelope: attack 0, decay about 115 ms with a curve bent inward, sustain 0, one way only, so that it lands exactly on the note. Depth 7 to 24 semitones.",
   "First filter in front of the distortion, for the tone: low-pass or band-pass at 800 Hz to 3 kHz.",
   "Diode-type distortion with its own filter in front, 12 to 24 dB.",
-  "Second filter behind it: 24 dB high-pass with a little drive. An envelope with REVERSED amount lets its cutoff rise while the note runs, from about 150 to 500 Hz.",
+  "Second filter behind it: 24 dB high-pass with a little drive. An envelope with REVERSED amount lets its cutoff rise while the note runs, from about 150 to 500 Hz within 100 to 250 ms (estimate).",
   "Multiband compression at 20 to 40 % mix.",
   "Level: attack 0, decay 120 to 250 ms, sustain 0 to 30 %.",
-  "Echo, reverb and widener on the channel and not in the patch.",
+  "Echo (dotted 1/8 at 15 to 25 %), reverb (0.8 to 1.5 s at 10 %) and widener on the channel and not in the patch (estimates).",
   "Write two or three scale notes, up, down, down, up, between the kicks. Three equal runs, the fourth changed.",
   "Bring it in and out with one more filter on the channel."
  ],

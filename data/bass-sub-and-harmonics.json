@@ -19,9 +19,9 @@
  ],
  "settings": [
   {
-   "name": "Sub level, normalised waves",
+   "name": "Sub level, each wave normalised to full level",
    "sweet": "0.76 of the top band's level",
-   "range": "0.5 to 1.0",
+   "range": "0.5 to 1.0 of it",
    "below": "small speakers are fine, big ones are empty",
    "above": "the kick loses its place",
    "moves": "",
@@ -29,8 +29,8 @@
   },
   {
    "name": "Body level",
-   "sweet": "0.70",
-   "range": "0.4 to 1.0",
+   "sweet": "0.70 of the top band's level",
+   "range": "0.4 to 1.0 of it",
    "below": "sub and top fall apart",
    "above": "boxy",
    "moves": "",

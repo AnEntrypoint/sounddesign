@@ -9,7 +9,7 @@
   "Collect spoken or sung vowels and short consonants, one to three speakers, 20 to 60 s.",
   "Cut out silences and breath, level the pieces, set the root of the file if it has one.",
   "Play the file in a granular or slicing player. Lock the start of new pieces to the tempo, for example every second sixteenth. Start position fully random.",
-  "Pitch each piece freely at random, then force everything to the scale of the track with a spectral pitch snap, or pick the notes by hand.",
+  "Pitch each piece freely at random, then force everything to the scale of the track with a spectral pitch snap, which moves each partial to the nearest note of the scale (see spectral-retuning), or pick the notes by hand.",
   "Before the snap: low cut at 200 Hz, 3 to 4 dB less at 250 to 500 Hz, 3 to 6 dB more in one band at 800 Hz to 2 kHz that holds the texture (estimates).",
   "After the snap: tame sharp resonances, low cut again, limiter.",
   "Hold one note, print several loops of 8 bars, keep the best.",
@@ -46,7 +46,7 @@
   },
   {
    "name": "Scale for random pitch",
-   "sweet": "minor pentatonic",
+   "sweet": "minor pentatonic: 0, 3, 5, 7, 10 semitones",
    "range": "3 to 7 notes",
    "below": "a drone",
    "above": "wrong notes meet the chords",

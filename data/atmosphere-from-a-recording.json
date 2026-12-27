@@ -45,7 +45,7 @@
   },
   {
    "name": "Bed level",
-   "sweet": "-26 to -18 dB under the full mix",
+   "sweet": "-26 to -18 dB against the full mix",
    "range": "-40 to -14 dB",
    "below": "missing",
    "above": "mud",
@@ -80,7 +80,7 @@
    "moves": ""
   },
   {
-   "name": "Ducking of the bed",
+   "name": "Ducking of the bed, turned down by the kick",
    "sweet": "3 to 6 dB, in quarters",
    "range": "0 to 12 dB",
    "below": "a flat carpet",
@@ -132,7 +132,7 @@
   },
   {
    "name": "From noise to harmony",
-   "change": "Split a noisy sample into single tones with spectral splits, blur, shift by some Hz, print, and do it again with stronger settings. After 3 or 4 rounds use the result in a granular or single-cycle player."
+   "change": "Split a noisy sample into single tones, see spectral-filtering, blur, shift by 5 to 50 Hz (estimate), print, and do it again with stronger settings. After 3 or 4 rounds use the result in a granular or single-cycle player."
   },
   {
    "name": "One file, whole scene",

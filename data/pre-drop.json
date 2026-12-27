@@ -62,7 +62,7 @@
   },
   {
    "name": "Echo of an organic phrase",
-   "sweet": "ping-pong, dotted 1/4",
+   "sweet": "ping-pong (left and right by turns), dotted 1/4",
    "range": "1/8 to 1/2",
    "below": "fills the gap",
    "above": "rings into the drop",
@@ -70,7 +70,7 @@
    "basis": "once"
   },
   {
-   "name": "Depth of a false drop trick",
+   "name": "How often a false drop is used",
    "sweet": "once per track",
    "range": "1 to 2 times",
    "below": "no harm, the drop is only good",
@@ -108,13 +108,13 @@
   {
    "hear": "Tail covers beat one",
    "cause": "echo or reverb not cut",
-   "fix": "Cut at the bar line or duck it"
+   "fix": "Cut at the bar line, or dip it when the kick plays"
   }
  ],
  "variants": [
   {
    "name": "Speaking table",
-   "change": "One word of computer speech turned into a wavetable, tuned to the root. One held root note. An LFO runs ONCE through the position in the length of the word, about 0.3 to 1 s, as a straight ramp. The word is spoken in the key of the track, alone, before the drop. Estimate: the time. See wavetables."
+   "change": "One word of computer speech turned into a wavetable (a row of single waves), tuned to the root. One held root note. An LFO (a wave that moves a control) runs ONCE through the position in the length of the word, about 0.3 to 1 s, as a straight ramp. The word is spoken in the key of the track, alone, before the drop. Estimate: the time. See wavetables."
   },
   {
    "name": "Lone flute",

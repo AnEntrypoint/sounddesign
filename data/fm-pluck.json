@@ -8,7 +8,7 @@
  "steps": [
   "Carrier: a sine for soft, a saw for a stab. Modulator: a sine, own output off, both restarted on each note.",
   "Ratio: 1/2 (12 semitones down) for a saw-like stab, 4 (two octaves up) for a soft bell, 1 for wood.",
-  "FM envelope: attack 0, sustain 0, decay 10 to 60 ms for the bell, 50 to 110 ms for the stab, steep curve. Depth at the hit: index 1 to 2.5.",
+  "FM envelope: attack 0, sustain 0, decay 10 to 60 ms for the bell, 50 to 110 ms for the stab, steep curve. Depth at the hit: index 1 to 2.5 (index 1 swings the phase by about a sixth of a turn).",
   "Level: attack 0 to 1 ms, decay 90 to 180 ms for a grid, 300 to 800 ms for a bell, sustain 0, release 20 to 60 ms.",
   "Low-pass of 24 dB at 2 to 5 kHz, resonance 0 to 10 %, on an envelope of about 60 % of the level decay, so that it shuts before the note ends.",
   "Velocity to the FM depth, 40 to 80 % of it, and 0 to 15 % constant depth on hard notes.",

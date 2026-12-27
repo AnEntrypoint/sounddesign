@@ -7,14 +7,14 @@
  "why": "The ear needs roughly 20 to 40 ms to name a pitch. A fall that is over sooner is heard as an impact, a slower one as a movement. Equal steps in semitones, not in hertz, sound even, so a straight line in semitones is already a curve in hertz.",
  "steps": [
   "Start from a sine or triangle if the pitch movement itself is the sound, from a saw if it feeds a filter. A sine shows the sweep, a rich wave hides it.",
-  "Use a one-shot envelope or an LFO in one-shot mode, no smoothing, and send it to pitch in semitones.",
+  "Use a one-shot envelope or an LFO (a repeating curve) in one-shot mode, no smoothing, and send it to pitch in semitones.",
   "For an attack: depth 12 to 48 semitones, time 5 to 40 ms, steep first and then flat. The curve must end on the note, not near it.",
   "For a scoop: start 2 to 7 semitones below the note and rise into it in 30 to 80 ms. Round the first few milliseconds.",
   "For a gesture: 12 to 60 semitones in 100 to 600 ms, with a bend in the curve so that it stays longest where the sound is best, usually 300 Hz to 3 kHz.",
   "If one curve can't be steep enough at the start, add a second envelope to pitch: a very short one with most of the depth for the click, a longer one with the rest for the body.",
   "Let velocity set the depth: none to full. Soft notes then stay plain.",
-  "Add some distortion after a swept sine. The overtones follow the sweep and carry it on small speakers.",
-  "For effects switch key tracking off and give the curve a slightly irregular hand-drawn shape."
+  "Add some distortion, 6 to 18 dB of drive (estimate), after a swept sine. The overtones follow the sweep and carry it on small speakers.",
+  "For effects switch key tracking off (the tone then ignores which key is played) and give the curve a slightly irregular hand-drawn shape."
  ],
  "settings": [
   {
@@ -95,16 +95,16 @@
    "range": "12 to 60 semitones",
    "below": "merges with the body",
    "above": "a separate tick",
-   "moves": "15 to 30 dB lower than the body",
+   "moves": "over in 5 to 20 ms (estimate), 15 to 30 dB lower than the body",
    "basis": "once"
   },
   {
    "name": "Dive of a detuned stack",
    "sweet": "down by about 75 semitones",
-   "range": "24 to as far as it goes",
+   "range": "24 semitones to as far as it goes",
    "below": "still a tone",
    "above": "silence between the clicks",
-   "moves": "the beating turns into a rhythm",
+   "moves": "the beating of the voices slows from a hum to separate hits. Spread it over 1 to 4 bars (estimate)",
    "basis": "once"
   },
   {
@@ -157,11 +157,11 @@
  "variants": [
   {
    "name": "Two opposed bends",
-   "change": "For hand drums: a very short fall from high, plus a smaller, much slower bend in the other direction. The second one is the skin relaxing."
+   "change": "For hand drums: a very short fall from high, 12 to 24 semitones in 5 to 20 ms, plus a smaller, much slower bend in the other direction, 1 to 3 semitones over 100 to 300 ms. The second one is the skin relaxing. Estimate: the numbers."
   },
   {
    "name": "Womp",
-   "change": "Low register. Pitch falls 12 to 24 semitones, over quickly. The filter opens more slowly with its own attack. Reverb with about 100 ms pre-delay."
+   "change": "Low register, notes of 40 to 80 Hz. Pitch falls 12 to 24 semitones within 30 to 80 ms. The filter opens more slowly, with its own attack of about 100 ms. Estimate: register and time of the fall. Reverb with about 100 ms pre-delay."
   },
   {
    "name": "Octave sequence in one LFO",

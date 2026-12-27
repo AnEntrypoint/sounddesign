@@ -149,7 +149,7 @@
  "variants": [
   {
    "name": "Random band-pass",
-   "change": "Same source and notes, shifter still. The wobble with the random speed goes to the cutoff of a band-pass in place of the pitch, 12 to 24 dB, resonance 50 to 80 %. Slight distortion in front of the filter. Record a long stretch without touching the controls. A related second voice for answers."
+   "change": "Same source and notes, shifter still. The wobble with the random speed goes to the cutoff of a band-pass in place of the pitch, 12 to 24 dB, resonance 50 to 80 %, centre 500 Hz to 2 kHz, moved by 1 to 2 octaves (Hz and octaves are estimates). Slight distortion in front of the filter. Record a long stretch without touching the controls. A related second voice for answers."
   },
   {
    "name": "Zaps from it",

@@ -11,7 +11,7 @@
   "Route first: percussion summed to one mono input, wide sounds and reverb on separate stereo inputs. Pads through a reverb of their own.",
   "Tune every oscillator on a looped root note before you record. Send drones a note too.",
   "Give 4 to 8 controls, each with its ends at the last good place.",
-  "Join related values on one control: pitch, effect depth and mix for a build; phase and speed of an LFO; glide and sustain.",
+  "Join related values on one control: pitch, effect depth and mix for a build; phase and speed of an LFO (repeating wave); glide and sustain.",
   "Hold one long note so both hands are free, and play the controls.",
   "Record each pass, dry and wet apart. Change one thing at a time.",
   "Practise ways out: a mute, a filter that closes, an effect that stops when you let go.",
@@ -184,7 +184,7 @@
  ],
  "notes": [
   "Clock all random sources from the same sixteenth. Then nothing wild can fall out of time.",
-  "In our own instrument a tape stop bends everything down four octaves within one beat and fades. It works at any moment because it ends in silence.",
+  "A tape stop that bends all down four octaves within a beat and fades works at any moment, because it ends in silence.",
   "Loops and hands should have separate levels, so a solo can be raised without the backing.",
   "Hand over dry and wet versions when someone else arranges.",
   "Pieces found in a jam: arrange them to a loop, group them and give the group one rough EQ. Too much cleaning takes the raw nature away.",

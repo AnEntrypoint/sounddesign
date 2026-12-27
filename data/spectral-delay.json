@@ -6,7 +6,7 @@
  "choose": "Take it to turn a simple sound into a texture, or to keep the echo out of the low end. For an echo with a clear rhythm use delay-throws, for one read at several places multi-tap-echo. Without feedback, as a smear in front of a hit, it is described in glass-textures.",
  "why": "The partials of one note normally arrive together, and that is why we hear one note. If each comes back at another moment the ear follows them one by one. Below roughly 30 ms the repeats fuse, so a band with a very short time and feedback becomes a pitch, one divided by the time.",
  "steps": [
-  "Take a plain source: a sine or a simple soft synth. Rich sounds blur.",
+  "The effect: a tool in which you draw a time for each band, or 16 to 32 band-passes with a delay each (estimate). Take a plain source: a sine or a simple soft synth. Rich sounds blur.",
   "Set the mix at 100 % while you search, feedback at 0.",
   "Give the lows one slow, simple time, or leave them dry.",
   "Give the middle a dotted or triplet time and the top the shortest one.",
@@ -86,7 +86,7 @@
    "range": "5 to 50 ms",
    "below": "grainy lows",
    "above": "attacks get soft",
-   "moves": "",
+   "moves": "the window is the piece of sound analysed at once. Band-passes have none",
    "basis": "estimate"
   },
   {
@@ -150,7 +150,7 @@
   },
   {
    "name": "Laser drawn on a drum",
-   "change": "No feedback, mix 100 %. The curve gives each band a delay of 0 to 300 ms. Highs first and lows last: every hit falls like a laser. Turn the curve round and it rises. An all-pass chain has one fixed shape for this, here you draw it. Store three or four curves and let a slow LFO move between them. Reverse or freeze act on the single bands. Build it from 16 to 32 band-passes, each with a delay of its own. Estimate: all numbers."
+   "change": "No feedback, mix 100 %. The curve gives each band a delay of 0 to 300 ms. Highs first and lows last: every hit falls like a laser. Turn the curve round and it rises. An all-pass chain (see all-pass-dispersion) has one fixed shape for this, here you draw it. Store three or four curves and let a slow LFO move between them. Reverse or freeze act on the single bands. Build it from 16 to 32 band-passes, each with a delay of its own. Estimate: all numbers."
   }
  ],
  "notes": [
