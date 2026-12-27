@@ -1,0 +1,158 @@
+{
+ "slug": "fm-percussion",
+ "title": "FM percussion",
+ "section": "drums",
+ "summary": "Drums and ticks from one or two oscillators: a short burst of FM is the stick, a falling sine is the skin. One voice gives anything from a tom to tin and zaps.",
+ "choose": "Take it for clangs, tribal lines, glitch hits and whole kits without samples. For wood and ringing filters take synth-percussion, for skins with real resonance physical-drums, for a snare that turns from tone to noise snare-synthesis.",
+ "why": "FM adds many partials at once and takes them away as fast as its depth falls. A few milliseconds of it are heard as a strike and not as a tone. A ratio that is no whole number spreads these partials beside the harmonic row, which the ear reads as metal. Once the depth is at 0 only the sine is left, the body.",
+ "steps": [
+  "One sine as the heard oscillator, 80 to 400 Hz, start phase fixed, no key tracking for a drum, tracking on for a line.",
+  "A second, silent sine moves its phase or frequency, 6, 11 or 18 semitones away for metal, one or two octaves away for a tuned hit.",
+  "Envelope on the FM depth: attack 0, sustain 0, decay 5 to 60 ms. That is the stick.",
+  "Envelope on the level: attack 0, sustain 0, decay 80 to 250 ms. That is the body.",
+  "Envelope on the pitch: 5 to 24 semitones down in 10 to 60 ms.",
+  "Strength to FM depth first, to level second, so hard hits are brighter and not only louder.",
+  "Low cut at 100 to 200 Hz, a clipper of 2 to 4 dB, a short room or an echo in tempo."
+ ],
+ "settings": [
+  {
+   "name": "FM offset for a clang",
+   "sweet": "6, 11 or 18 semitones, any that is no multiple of 12",
+   "range": "1 to 40 semitones",
+   "below": "harmonic, like an organ",
+   "above": "bright noise",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "FM depth at the strike",
+   "sweet": "index 2 to 6",
+   "range": "0.5 to 15",
+   "below": "a plain tom",
+   "above": "white noise, no material",
+   "moves": "lower for high notes. Exact pitch matters little here, so go further than on a lead",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay of the FM depth",
+   "sweet": "5 to 60 ms",
+   "range": "4 to 400 ms",
+   "below": "a tick",
+   "above": "a bell",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay of the level",
+   "sweet": "80 to 250 ms",
+   "range": "30 to 600 ms",
+   "below": "only the stick",
+   "above": "a note that rubs with the lead",
+   "moves": "100 to 250 ms for a tribal line",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch fall",
+   "sweet": "5 to 24 semitones in 10 to 60 ms",
+   "range": "0 to 48 semitones, 5 to 200 ms",
+   "below": "a beep",
+   "above": "a zap",
+   "moves": "long falls want less depth",
+   "basis": "estimate"
+  },
+  {
+   "name": "Body pitch",
+   "sweet": "80 to 400 Hz",
+   "range": "50 Hz to 2 kHz",
+   "below": "meets the kick",
+   "above": "a tick without a body",
+   "moves": "root or fifth of the track if it rings longer than 100 ms",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hits in one random print",
+   "sweet": "32 short notes",
+   "range": "16 to 128",
+   "below": "little to choose from",
+   "above": "tired ears",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Stick and body are heard as one hit.",
+  "A soft and a hard hit differ in tone and not only in level.",
+  "With the FM off a clean, tuned drum remains."
+ ],
+ "faults": [
+  {
+   "hear": "Electric piano or bell",
+   "cause": "FM depth falls too slowly",
+   "fix": "Decay under 60 ms, sustain 0"
+  },
+  {
+   "hear": "Only noise",
+   "cause": "depth too high or modulator too far up",
+   "fix": "Halve the index, or lower the modulator by an octave"
+  },
+  {
+   "hear": "Every hit is another drum",
+   "cause": "free start phases or wide random values",
+   "fix": "Fix both phases, trim the ranges"
+  },
+  {
+   "hear": "A sour note over the bass",
+   "cause": "body rings on a pitch outside the key",
+   "fix": "Tune it to the root or fifth, or shorten it below 80 ms"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Clang",
+   "change": "Sine carrier, sine modulator at an odd offset, both without key tracking, one short envelope on level and FM."
+  },
+  {
+   "name": "Tribal FM line",
+   "change": "Carrier: a square with rounded corners. Modulator: a sine that is not heard. An envelope at full amount on the FM depth, very short, 4 to 80 ms, sustain 0: the stick. A slower level envelope of 100 to 250 ms, sustain 0: the body. Band-pass of 24 dB, driven, its mix on a control. ONE step pattern of 16 steps, one bar long, moves everything a little: shape of the carrier, both decays, cutoff, depth and delay time of a chorus. The chorus with short times and more feedback rings like a skin struck at other places. The echo mix swells over two bars. Write running sixteenths on one note first, change the notes last: sparse, random or arpeggiated. Noise or a drum front on top if it lacks attack. It sounds like one player, since all moves with one pattern. Estimate: the ms of the FM envelope."
+  },
+  {
+   "name": "Batch of random FM hits",
+   "change": "Two FM oscillators. A one-shot falling curve on the pitch, another on the FM depth. New random values on each note for four things: time of the curves, FM depth, time of the pitch fall, depth of the pitch fall. Link time and depth so that long falls are shallower. Narrow the ranges until pure noise is rare. Write 32 short notes, print once, cut: 32 hits in a minute. Or hold all the pieces in an arpeggiator with random order for instant glitch percussion. Do it outside of track writing."
+  },
+  {
+   "name": "Drum from one sine that feeds itself",
+   "change": "A sine that moves its own phase: full depth is noise, none is a pure sine. One envelope from full to none in 5 to 40 ms gives the noise front and the sine body in one move. Level decay 80 to 250 ms. Estimate: the ms."
+  },
+  {
+   "name": "Sweep ends as two rows",
+   "change": "An FM drum voice, a sine whose pitch runs from a start to an end frequency, fired on each sixteenth. The note number sets the START, the pitch bend lane the END. Each step then has a sweep of its own that you draw in the piano roll: rising, falling, still. A line of zaps and drums from one voice."
+  },
+  {
+   "name": "Drum voice as a lead",
+   "change": "All FM and sweep at zero leave a plain sine. Send one fixed note, tune it by ear to the root of the bass, then bring the FM back. Strength moves the release, so each note is another length. Later one long held note under an arpeggiator. A drum synth is an FM synth with a pitch sweep."
+  }
+ ],
+ "notes": [
+  "Random values belong on times and depths, with narrow ranges. On the pitch of the body they belong only behind a scale snap or on hits under 80 ms.",
+  "For bongos and tablas with a new pitch on each hit see synth-percussion."
+ ],
+ "related": [
+  "synth-percussion",
+  "fm-basics",
+  "fm-ratios-and-operators",
+  "snare-synthesis",
+  "random-percussion",
+  "zaps",
+  "physical-drums"
+ ],
+ "terms": [
+  "fm drum",
+  "clang",
+  "tribal line",
+  "metal percussion",
+  "fm tom",
+  "drum synth",
+  "glitch hits",
+  "operator drum"
+ ]
+}

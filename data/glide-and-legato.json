@@ -197,7 +197,8 @@
   "Vibrato belongs on the hand: a very small maximum on the wheel, brought in late in long notes. At a fixed depth it sounds mechanical, and the first try is nearly always too much.",
   "Change a chord without a new attack: hold it and bend only the notes that differ, snapped to semitones. The ear hears one living pad that changes its harmony.",
   "Make a slide an event: a gate per step that turns the glide on only where wanted, separate times for up and down. Exponential glide suits pitch, a straight one other targets.",
-  "While you build a patch for expressive single notes keep the bend range at 0. Give back a little at the end: small bends read as vibrato and as a string or brass player. Controller and synth must have the same range."
+  "While you build a patch for expressive single notes keep the bend range at 0. Give back a little at the end: small bends read as vibrato and as a string or brass player. Controller and synth must have the same range.",
+  "Glide time or a drawn bend? One glide time gives every slide the same shape and is set in a second: right for busy lines. A bend curve in the note clip, range one or two octaves, gives each slide a time and shape of its own: right for a slow bass with a few long slides."
  ],
  "related": [
   "glide-lead",

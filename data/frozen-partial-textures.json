@@ -158,6 +158,10 @@
   {
    "name": "Pad resynthesised from a pad",
    "change": "A sample of a digital pad played by a spectral oscillator: the read point nearly still, 1 to 5 % slow drift, attack 200 to 800 ms, release 2 to 4 s, no legato, 4 to 8 voices so that chords and tails overlap, reverb behind it. Estimate: all numbers. Electronic sources mostly suit the spectral way and acoustic ones the grains of granular-cloud-pad, but try both."
+  },
+  {
+   "name": "Metal pad from one strike",
+   "change": "A metal hit that still has a pitch. Use only the first strike of the file. Rebuild it from its partials, read point frozen or walking slowly, one pass in 10 to 30 s. A gate per partial, 25 to 40 dB under the strongest, takes the noise away. Let left and right be gated apart, thresholds 3 to 6 dB from each other: each side keeps other partials, and the pad is wide without chorus. Attack 0.5 to 1 s, release 2 to 4 s, then only a drive of 3 to 9 dB and a reverb of 4 to 8 s. Estimate: all numbers."
   }
  ],
  "notes": [

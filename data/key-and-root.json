@@ -18,11 +18,11 @@
  "settings": [
   {
    "name": "Bass root",
-   "sweet": "41 to 49 Hz, E to G",
+   "sweet": "41 to 52 Hz, E to G sharp. F to G, 44 to 49 Hz, fits most systems",
    "range": "37 to 73 Hz, D to D",
    "below": "many systems can not follow",
    "above": "no weight",
-   "moves": "full-on at 145 to 150 BPM mostly stands on G, A, F, D or E",
+   "moves": "full-on at 145 to 150 BPM mostly stands on G, A, F, D or E. From A sharp up the bass no longer counts as deep, a C at 65 Hz sounds high and the C below it, 33 Hz, is felt and not heard",
    "basis": "several"
   },
   {
@@ -104,7 +104,9 @@
   "Usual roots for full-on psytrance at 145 to 150 BPM: G, A, F, D and E.",
   "A recording that is in the key of the track already must go round the common transpose. Play it at its own root.",
   "The key also decides which octave steps a bass can take. From F the octave up still passes as bass now and then, from A it already sounds like a lead.",
-  "A bass patch belongs to a note. Filter, click and sub were set for one pitch, so write that note into its name, and set these three again when the key changes."
+  "A bass patch belongs to a note. Filter, click and sub were set for one pitch, so write that note into its name, and set these three again when the key changes.",
+  "The room changes the choice: in one small room G speaks and F can only be judged on headphones. Check the root on both.",
+  "Records of the 1990s were made for weaker subs, and jungle basses often lie an octave or more higher than today. For that character move the sub up. Without a loud sub the key is free."
  ],
  "related": [
   "melody-and-scale",

@@ -67,8 +67,8 @@
    "range": "60 to 400 Hz",
    "below": "every sub hit ducks all",
    "above": "reacts to hats",
-   "moves": "the sub stays in the sound, it only leaves the detector",
-   "basis": "estimate"
+   "moves": "the sub stays in the sound, it only leaves the detector. Set it just under the body of the snare: 200 Hz for one at 300 Hz",
+   "basis": "once"
   },
   {
    "name": "Channel link",

@@ -141,6 +141,14 @@
   {
    "name": "Plucky mid layer over the sub",
    "change": "The other way to techno bass, for when kick and sub alone leave the mids bare. An unusual wavetable on the SAME note as the sub in a rhythm of its own with swing, low-pass with a short envelope, 60 to 150 ms, tight level. Compressor, a very small short reverb of 0.2 to 0.5 s, a widener at a low setting, a top cut mixed in part. Low cut at 120 to 200 Hz. The sub has its highs out, this layer its lows, both in one group ducked by the kick. Weight below, rhythm above. Estimate: all numbers."
+  },
+  {
+   "name": "Sub from a ringing filter",
+   "change": "For a synth without a sine. All oscillators off, the resonance of a low-pass turned up until it whistles, cutoff brought down into the bass: a clean sine whose tuning knob is the cutoff. Tune by ear against a sine on the root and listen for the octave, one too low is easily missed. Print one long note, correct the last cents in a sampler and play it from there. A square an octave down is no substitute, it brings overtones."
+  },
+  {
+   "name": "Sub hit cleaned in time",
+   "change": "For garage, house and breaks. One sine on the root, for example G sharp at 51.9 Hz. Pitch envelope of exactly ONE octave down in 30 to 80 ms: punch. A little distortion. Then a drawn volume curve with a dip of 3 to 8 dB at the moment the falling pitch passes the boomy place, mostly near 70 to 90 Hz, 20 to 40 ms wide: an EQ in time that cleans the hit and leaves the note. The curve holds while the key is down. Notes follow the roots of the chord stab. Estimate: all numbers."
   }
  ],
  "notes": [

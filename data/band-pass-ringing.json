@@ -147,7 +147,7 @@
  "variants": [
   {
    "name": "Random squelches from a sub saw",
-   "change": "Saw 48 semitones down, one long held note. Stepped random at 1/16 on pitch, another at 1/4 on the band-pass. Compressor, then a second 24 dB filter by hand to thin the top. Cut into quarter notes and spread sparsely."
+   "change": "Saw 48 semitones down, one long held note. Stepped random at 1/16 on pitch, about half depth, another at 1/4 on the band-pass, about three quarters. Compressor, then a second 24 dB filter by hand to thin the top. Cut into quarter notes and spread sparsely."
   },
   {
    "name": "Noise pings with a slope",

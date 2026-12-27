@@ -172,6 +172,10 @@
   {
    "name": "Chance picks the kind of synthesis",
    "change": "A voice with several oscillator models, table, FM, speech, string. A held random value on each step chooses the MODEL, an arpeggiator or a slow random row in the scale the notes, reverb fully wet behind it. Turned drier and faster the same voice wanders from kick to snare to hat."
+  },
+  {
+   "name": "Chord out of random sines",
+   "change": "Two plain sines and a generator that picks random notes of the scale: 3 to 5 sounding at once, a new one each 1/8 to 1/2, range two octaves from C4, attack 50 to 200 ms. Behind it a grain echo with pitch steps, a light rate reduction and very much reverb, 8 to 15 s at 60 to 80 %. Dry it is nothing, wet the notes melt into a chord that never repeats. Another scale or wave is another pad. Estimate: all numbers."
   }
  ],
  "notes": [

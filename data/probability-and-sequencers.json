@@ -227,7 +227,7 @@
   "A gate by chance needs an envelope that runs once. In loop mode it goes on by itself.",
   "A random line soon settles if part of it repeats each bar: pair a random value with a decay pattern of one bar.",
   "Enter pitch and rhythm apart: a gate on each sixteenth, then notes, octaves, accents and slides, and only then switch gates off. One melody gives many rhythms. A piano roll ties the two together and leads elsewhere.",
-  "Record the notes a sequencer sends, once with all gates on. The clip then plays any other synth.",
+  "Record the notes a sequencer sends, once with all gates on. The clip then plays any other synth. A random row that lives only in the memory of its device is gone when the project is closed.",
   "Four on the floor needs no sequencer row: take every fourth step from a clock divider. The free rows can set release, accents or other values per step. A row need not trigger notes.",
   "Send all sequencers a reset once a bar. After live repatching they drift out of place without it.",
   "Before you press random protect the backbone: kick and snare, or the root notes, on a locked layer. Then decide WHAT may change, order, notes, effects or movement, and how far.",

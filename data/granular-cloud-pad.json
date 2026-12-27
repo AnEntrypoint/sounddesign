@@ -181,13 +181,17 @@
   {
    "name": "Cloud out of bubbles",
    "change": "A sine-like tone full of tiny pitch jumps, see forest-bubble-line, into grains of 50 to 200 ms with random start over 1 to 2 s, then freeze it or chop it. The pitch events are spread in time and the cloud sparkles by itself. Estimate: all numbers."
+  },
+  {
+   "name": "Pluck broken between two rooms",
+   "change": "A struck string or tuned resonator, single notes. First a short reverb of 1 to 2 s with an octave shimmer, 20 to 40 %, which gives each pluck a tail. Then a live stretch or grain effect at exactly half speed, so its copy is an octave lower and still in key, mixed about even with the input: the tail is chopped to grains. Last a big reverb of 5 to 10 s, 30 to 50 %. The first room feeds the chopper, the last one hides the edges. Estimate: all numbers."
   }
  ],
  "notes": [
   "Material already in the key can be played at its own pitch, which keeps its grain clean.",
   "A wandering cross-fade between layers does more than any effect behind them.",
   "With one good set of values you can swap the file: another instrument with the same movement.",
-  "Many grains times unison times chord notes is a heavy load for the computer. Lower unison first.",
+  "Count the load: grains at once times unison times notes held. 30 grains, 16 voices and a chord of five are 2400 and choke a computer. About 7 grains is an ordinary value. Lower unison first.",
   "A still read point with a little wander does not sound musical on its own. Chords, slow movement of the place and an echo make it a pad.",
   "Spread the voices over the TIME of the sample before you spread them over pitch. The pad stays in tune and still lives."
  ],

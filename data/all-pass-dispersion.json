@@ -134,7 +134,7 @@
  "variants": [
   {
    "name": "With other tools",
-   "change": "Several multiband units that do nothing but split and join turn the phase at each crossover: three units with two crossovers each. About ten are too many."
+   "change": "Several multiband units that do nothing but split and join turn the phase at each crossover: three units with two crossovers each. About ten are too many. One stage built by hand: a low-pass and a high-pass at the SAME frequency, side by side, summed. Put 2 to 6 such pairs in a row, each at a slightly different frequency, and let one control move them all. An all-pass made of a delay is another thing and gives no such chirp."
   },
   {
    "name": "Drawn phase",

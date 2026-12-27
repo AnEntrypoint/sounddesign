@@ -117,6 +117,10 @@
   {
    "name": "Compressor on middle and sides of a mix",
    "change": "Middle: soft knee, little compression, since low end, kick and percussion stand there. Sides: higher ratio, so the stereo field comes forward. Compare at equal loudness and in mono, where louder sides vanish."
+  },
+  {
+   "name": "Width made from the middle",
+   "change": "To widen a sound without the look of a widener. Four lanes: the middle, the sides, a quiet lane in which ONLY the middle is made wide and lands at the sides, and another in which the sides are folded to mono. Blend the four levels. Mostly the first three are enough, the third 8 to 15 dB under the middle (estimate)."
   }
  ],
  "notes": [

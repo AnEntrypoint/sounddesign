@@ -170,10 +170,6 @@
    "change": "One LFO moves cutoff and pitch together twice in its cycle. Another flips the oscillator's pan: first blip left, second right. No effects needed. A single one with another curve shape and no pan is the plain version."
   },
   {
-   "name": "Random sub squelches",
-   "change": "A saw 48 semitones down through a 24 dB band-pass, stepped random at 1/16 on pitch with half depth, another at 1/4 on cutoff with three quarters depth. Compressor, then a second low-resonance filter by hand. See band-pass-ringing."
-  },
-  {
    "name": "Gated wet chirps",
    "change": "One plain saw, held note. Moving band-pass, then a second filter with its own shape. Level cut by a 1/16 gate whose steps are rounded ramps. Several all-pass smears, light distortion, reverb. Redraw the two filter shapes for rising, falling, slow and quick versions."
   },
@@ -188,10 +184,6 @@
   {
    "name": "Octave zap with a tail",
    "change": "Saw stack, low-pass opened by rounded ramps, more at the end of the phrase where a high-pass also rises. Pitch by a synced LFO with three places over 24 semitones. One held note. Distortion and filter behind it."
-  },
-  {
-   "name": "Sliced",
-   "change": "Record a bar, slice it, play the slices in a new order with a shrinking loop. See breakbeats."
   },
   {
    "name": "Locked to the accents of the bass",

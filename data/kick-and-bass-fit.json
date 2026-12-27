@@ -219,13 +219,10 @@
   "Cut the kick to end about halfway to the next one. To check mute first the kick and then the sub and look at the waves: one must fit into the gap of the other, and the upper part of the first bass note stays.",
   "Two rules about the phase of the bass, both right in their place. Changing the start phase IN the synth changes the click, so leave it alone. Turning the phase BEHIND the synth keeps the timing and most of the click. With samples it is the only way.",
   "Turn left and right by exactly the same values, or the low end falls apart. Read the correlation per frequency: near 1 is good, below the middle line the sides work against each other.",
-  "On small speakers a poor join is hardly noticed, on a large system it is.",
   "Loudness of the pair by average level: let the 50 to 60 Hz of the kick stand slightly above the bass, 1 to 2 dB (estimate). Level with each other they turn into one dull rumble.",
   "The narrow lift near 10 kHz in the table is on the BASS and small. It ties the bass to the click and does not brighten the kick, whose punch lies at 1 to 5 kHz.",
   "When kick and sub are right alone, fit together and groove, half of the production is done, and what goes on top matters far less. Settle these two before you write the sounds above them.",
-  "If the first note is ducked by a volume curve round its end, or the return clicks.",
-  "The step by step of a tiny delay, with its range in samples: time-alignment.",
-  "A linear-phase EQ on kick or bass smears in front of the hit. Use a normal EQ or none."
+  "If the first note is ducked by a volume curve round its end, or the return clicks."
  ],
  "related": [
   "rolling-psytrance-bass",

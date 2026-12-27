@@ -176,9 +176,11 @@
   "Learn comparator, slew, rectifier and the like in one many-in-one module first and buy single ones for what you keep using. Let analog oscillators warm up, 15 to 30 minutes (estimate), before you tune.",
   "On a modular: split clock and pitch once at the start, so each later module gets them without unplugging. A passive split is fine for gates. A pitch voltage drops with each passive split and goes out of tune, so use a buffered one.",
   "A stereo cable carries two mono signals, pitch left and gate right, split at its end. Not for stereo sources.",
-  "Give each utility a job for good: these outputs always clocks, those always chance, two envelopes short, two full, one offset always the octave switch. Patching goes fast, and only tempo and divisions change.",
+  "Give each utility a job for good: these outputs always clocks, those always chance, two envelopes short, two full, one offset always the octave switch. Patching goes fast, and only tempo and divisions change. Lay lasting connections first and flat, the ones you move often on top, one colour for audio and one for triggers. One clock and one RESET to all rows, so that start always means step one.",
   "One rich analog pair for cross modulation and folding gives the colour, all other voices may be digital. Raw oscillators mono in the middle, textures at the sides.",
-  "Kick, snare and voices that share LFOs and envelopes move as one piece. That is how a single system makes a whole jam."
+  "Kick, snare and voices that share LFOs and envelopes move as one piece. That is how a single system makes a whole jam.",
+  "Mute a voice in its trigger line and not in its audio: the last tail rings out and the voice comes back in time.",
+  "Before you unplug a good patch print single hits, then turn a few controls and print more versions. The patch never comes back, the hits do."
  ],
  "related": [
   "sequencer-logic",

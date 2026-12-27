@@ -165,7 +165,8 @@
   "Detecting attacks keeps up with fast repeats, where a trigger on level misses some. A gate in front stops false hits. If the bass changes its note the fired sub has to follow.",
   "In a loop played by a synth step the pitch with a stepped LFO in time with the track. The speed follows the pitch, and the glitches lock to the beat. Good for the bars before a change.",
   "To play a loop at its own tempo on every key switch key tracking off and fix the pitch at the note where it runs at original speed: 440 Hz if that note is A4. Two loops behind a random switch give changing drums.",
-  "Save the routing of four groups as an empty rack and swap the samples."
+  "Save the routing of four groups as an empty rack and swap the samples.",
+  "Two kinds of chance. New on every pass, or a dice throw that is then frozen: press the random button of a 16-step row, on start point, loop length and filter of a very short looped sample, until a scraping loop is good, and it stays exactly so. Print about four such loops and choose on another day."
  ],
  "related": [
   "percussion-loops",

@@ -152,6 +152,10 @@
   {
    "name": "Without any notes on a grid",
    "change": "A simple FM patch. One LFO shape sets the strength, which drives several values of the patch at once. A second LFO opens and closes the gate. A little noise is mixed in for chance. Start with 1/4 and dotted 1/8 for the two (estimate). Record a long take of changing rhythms, cut out the best short part and use it as the lead line."
+  },
+  {
+   "name": "Gated FM riff",
+   "change": "One held note. The heard sine, a silent one an octave down, its depth well up. An LFO of one bar, drawn as spikes on an even pattern over 16 steps, opens the level. The same or another pattern on the FM depth turns the riff into squelches."
   }
  ],
  "notes": [

@@ -172,6 +172,10 @@
   {
    "name": "Foghorn",
    "change": "A wave between sine and saw with a squeezing phase warp that moves. Long level envelope, 0.6 to 2 s, a clear fall of pitch at the start, 5 to 12 semitones in 60 to 200 ms. One low-pass in the voice and another behind it, both moving. Much distortion and compression, then echo and reverb. Without the effects it is only a long drum machine bass, with them a brass horn: for slow, tribal places and breaks. Estimate: all numbers."
+  },
+  {
+   "name": "Smeared downtempo glide bass",
+   "change": "A saw through an all-pass smear, printed to one cycle, see all-pass-dispersion: firm, wet, the same on every note. One voice, attack 3 to 8 ms, decay 300 ms, sustain 60 to 80 %, low-pass of 24 dB at 200 to 600 Hz, drive of 2 to 4 dB. Long notes of 1/4 to 1 bar at 80 to 110 BPM or in half-time drum and bass. Slides are drawn as bend curves with a range of 12 semitones up and down. Estimate: all numbers but the bend range."
   }
  ],
  "notes": [
@@ -188,7 +192,8 @@
   "tension-and-release",
   "drops",
   "lfo-shapes",
-  "reese-and-wobble"
+  "reese-and-wobble",
+  "all-pass-dispersion"
  ],
  "terms": [
   "pitch bend bass",

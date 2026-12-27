@@ -168,6 +168,10 @@
   {
    "name": "Bowed box with a sliding glass",
    "change": "Contact microphones on a wooden box with a few viola and guitar strings and metal rulers. Bow it and slide a small, thick glass over the wood at the same time: the point of contact moves, and notches and vowels wander like in a phaser. A bow bounced on a ruler gives uneven ticks. Then low cut at 60 to 100 Hz (estimate) and into a granular player."
+  },
+  {
+   "name": "Flute out of a plucked tune",
+   "change": "Print a plucked melody and load it in a player that rebuilds it from partials. An envelope with sustain 0 drives the read point, one way only: it runs through the partials in 80 to 400 ms and then STANDS on one frame, which sounds on as a blown tone. Run it very fast, up to 8 times normal speed, and each note begins with a chirp like a bird. One voice, legato, so tied notes stay on the frozen frame. That frame is seldom the root: measure it and shift the oscillator, 3 semitones in one case. A little glide and a reverb. Estimate: the ms."
   }
  ],
  "notes": [
@@ -184,7 +188,8 @@
   "drone",
   "noise-as-a-source",
   "glide-and-legato",
-  "tuning-recordings"
+  "tuning-recordings",
+  "frozen-partial-textures"
  ],
  "terms": [
   "flute",

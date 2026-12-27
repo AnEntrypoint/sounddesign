@@ -258,8 +258,7 @@
   "Trying presets on a send: lock the mix at 100 % wet first, or each preset changes the balance.",
   "From chorus to reverb is one line. Diffusion a little open thickens like a chorus, wide open it is a room. Automate along this line in place of switching effects.",
   "Choosing by preset and turning only the size is the common habit. Building one from an echo teaches more: reverb-as-instrument.",
-  "Give the returns of reverb and echo an EQ of their own, lows out and perhaps the top, so that wet and dry differ in tone and do not blur each other.",
-  "A huge reverb that stops dead or is sucked away: gates-and-expanders."
+  "Give the returns of reverb and echo an EQ of their own, lows out and perhaps the top, so that wet and dry differ in tone and do not blur each other."
  ],
  "related": [
   "delay-throws",

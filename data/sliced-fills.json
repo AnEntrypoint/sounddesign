@@ -183,6 +183,10 @@
   {
    "name": "Break out of three loops",
    "change": "Print three loops of the track itself: kick and bass, percussion, lead. Load all three in slicers that jump between slices by chance, and let them run at once. Record 30 s or more while you turn the random controls. It seems nonsense, and holds one or two good bars: place those as a break of two bars and take the normal percussion out below."
+  },
+  {
+   "name": "Pitch glitch from tiny slices",
+   "change": "For the last beats before a drop. Take the tail of a rendered lead, keep every second sixteenth and cut each to a different tiny length, 3 to 25 ms (estimate). Repeat each slice end to end until its gap is full. A slice of 5 ms repeated is a tone of 200 Hz, so the lengths make the pitches. Off the grid is fine here. Swap the order by ear and set the last block to 1/64 on the grid, so that the groove locks before the drop. Equal lengths sound static. No take can be repeated exactly, so aim for the type."
   }
  ],
  "notes": [

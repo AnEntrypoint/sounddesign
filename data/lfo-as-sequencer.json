@@ -128,6 +128,10 @@
   {
    "name": "Octave juggling",
    "change": "A pan sequence of several centre steps, then left, right, left, right, then centre again is heard as juggling; the same steps can also throw the octave of an FM modulator."
+  },
+  {
+   "name": "Next curve with each note",
+   "change": "One LFO holds a row of 4 to 8 drawn curves, and each note start moves on to the next one. Draw them two-way, all beginning in the middle: some notes sweep up, others down. To the cutoff of a squelch by 12 to 24 semitones, or to its pitch. Change one curve every few hits and the bars differ. It sounds like chance and is the same on each playback. Without this mode let a row that moves on with each note pick one of several envelopes. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -147,7 +151,8 @@
   "modulation-routing",
   "quantised-slide-lead",
   "step-command-arp",
-  "gated-chord-lead"
+  "gated-chord-lead",
+  "filter-squelch"
  ],
  "terms": [
   "step lfo",

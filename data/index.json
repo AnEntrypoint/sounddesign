@@ -1418,6 +1418,24 @@
    ]
   },
   {
+   "slug": "fm-percussion",
+   "title": "FM percussion",
+   "section": "drums",
+   "page": "drums/fm-percussion.html",
+   "data": "data/fm-percussion.json",
+   "summary": "Drums and ticks from one or two oscillators: a short burst of FM is the stick, a falling sine is the skin. One voice gives anything from a tom to tin and zaps.",
+   "terms": [
+    "fm drum",
+    "clang",
+    "tribal line",
+    "metal percussion",
+    "fm tom",
+    "drum synth",
+    "glitch hits",
+    "operator drum"
+   ]
+  },
+  {
    "slug": "liquid-drums",
    "title": "Liquid drums",
    "section": "drums",

@@ -238,11 +238,7 @@
   },
   {
    "name": "Sharp click of the kick",
-   "change": "The useful front lies at 1 to 5 kHz. If 6 to 8 kHz sticks out the kick is sharp and not punchy. In the mix: a wide dip of about 2 dB there on the kick alone. On a master the hats share this zone: a moving equaliser at 8 kHz on the middle channel is the second choice, and only if the hats stand at the sides."
-  },
-  {
-   "name": "Dynamic master for your own sets",
-   "change": "A flattened master is limited once more by the sound system and turns dull. Leave more range, raise it on stage to the same average loudness, and the kick hits harder. Tell the engineer, and have no odd loud surprises in the track. For tracks that others will play stay near the usual level."
+   "change": "Too much at 6 to 8 kHz is mended on the kick alone, see kick-click-and-punch. On a master the hats share this zone: a moving equaliser at 8 kHz on the middle channel is the second choice, and only if the hats stand at the sides."
   }
  ],
  "notes": [
@@ -250,14 +246,11 @@
   "More drive into the limiter always buys loudness with dynamics. Read both values at once. Music for a club or festival does not have to meet the loudness targets of streaming services, other music may have to.",
   "To bring a band forward cut a little just BELOW it. It costs no level.",
   "An RMS detector follows the average and suits a whole mix, a peak detector suits a duck. A tool that rides the gain in front of the compressor helps an uneven recording and fights the breaks of an electronic track.",
-  "Warm compressors add a low bump, so send less low end in. Go back and forth between tone and dynamics.",
   "Left and right linked keeps the image still. Unlinked lets each side be corrected alone on a wide mix, and moves the image when it works hard.",
   "Linear phase is the usual choice for band splits on a sum, minimum phase for single sounds, see band-splits-and-phase. Leave oversampling off on top of linear phase: both put a small ramp in front of each hit.",
   "Oversampling reduces mirrored tones. The gain is small, a little larger under heavy limiting. While you work it only costs computing power.",
   "The program mostly dithers at the export: leave the dither in the limiter off then. A filter against DC offset is only for waves that sit above or below the zero line.",
   "Self mastering is above all listening: name what is wrong and mend it in the mix. Half an hour to an hour of corrections there saves the problems that pile up here, and a mastering engineer can add character in place of repairs.",
-  "Repairs before this step: mix-from-stems. Clipping group by group: group-clipping.",
-  "Middle and sides apart: middle-and-sides.",
   "A limiter is set right when you hardly hear it at matched level, even with a lift of 10 to 12 dB. Compare several limiters at the same amount of reduction.",
   "Match levels by hand before you compare: automatic make-up gain is not reliable. Notches fail on moving notes, so make only wide and shallow moves. If an EQ lift and a warm compressor together give boom, lower the lows on the way in."
  ],
@@ -273,7 +266,9 @@
   "mix-from-stems",
   "group-clipping",
   "compressor-types",
-  "middle-and-sides"
+  "middle-and-sides",
+  "live-set-from-stems",
+  "kick-click-and-punch"
  ],
  "terms": [
   "master",

@@ -147,7 +147,8 @@
   "Lows of high voices are mostly cut anyway, so do not choose a microphone for them. A metal pop shield keeps more top than foam. A little hiss of S and T is a job for a de-esser.",
   "For work with the mouse and rendered sounds solid drivers count more than the lowest latency.",
   "Check that the input is set to line before you record a synth: through a microphone preamp a line signal comes in distorted. Record a few seconds and listen back first.",
-  "A pocket recorder beside the synths takes a finished patch in seconds, without starting the computer, and serves for field recordings as well."
+  "A pocket recorder beside the synths takes a finished patch in seconds, without starting the computer, and serves for field recordings as well.",
+  "A microphone into guitar pedals: phantom power box if the microphone needs it, a PASSIVE DI box turned round, its low-impedance side as input and its jack side as output, then the pedal. An active box does not work backwards. You need an adapter, since the plugs are the wrong way round. For voices and small objects through drive, echo or filter pedals."
  ],
  "related": [
   "playing-parts-in",

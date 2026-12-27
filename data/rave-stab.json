@@ -164,6 +164,14 @@
   {
    "name": "Stab with a filter at audio rate",
    "change": "The cutoff is moved by an oscillator and not by an LFO, which roughens the tone. One quick stab at the start of the bar, then a gliding note. The sound of old electro rave."
+  },
+  {
+   "name": "Old jungle chord",
+   "change": "One minor or minor seventh chord, printed at one pitch or held together by a chord oscillator, and moved as a whole, see chords-and-voicing. The move is in the filter: a band-pass with high resonance, 60 to 80 %, whose cutoff an envelope throws from 300 Hz up to 2 or 3 kHz and back in 150 to 400 ms, a little random on its height per note. Level decay 300 to 600 ms. Dark echo at dotted 1/8 and a reverb of 2 to 3 s, highs cut at 4 kHz: nineties, as if under water. Estimate: all numbers."
+  },
+  {
+   "name": "Stab that chops itself",
+   "change": "One printed stab, one voice, no fades. For half a beat or a beat it is struck again at 1/16 or 1/32, and each new hit cuts the last. Only the hard fronts are left. The rough repeat of old house records."
   }
  ],
  "notes": [
@@ -179,7 +187,8 @@
   "compression-and-transients",
   "reverse-and-swell",
   "dub-chords",
-  "gates-and-expanders"
+  "gates-and-expanders",
+  "chords-and-voicing"
  ],
  "terms": [
   "chord hit",

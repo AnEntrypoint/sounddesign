@@ -133,6 +133,10 @@
   {
    "name": "Tune out of a wrong guess",
    "change": "Send a noisy or heavily modulated tone into a pitch tracker, its result through the scale snap, and let ANOTHER voice play it. The errors of the tracker are the melody, always in key. Hold the value on each sixteenth if it chatters (estimate)."
+  },
+  {
+   "name": "Dice between phrases",
+   "change": "Not notes but written phrases are drawn by chance. Clips of two beats: the arpeggio upward, the same downward, the tune in 1/16, the tune in 1/8. Every beat one of them is picked at random and runs on from the current place. All of it stays composed, and the order is always new."
   }
  ],
  "notes": [
@@ -143,7 +147,8 @@
   "Allow only the ROOT in the scale snap and any random pitch lands on an octave of the played note. Add the minor third and the fifth, and one held note writes a line that stays in the chord and moves with the key. Always snap behind the modulation and not in front of it.",
   "Three controls describe a random melody: SPREAD, how far notes jump, 0 is one note; BIAS, more low or more high ones; STEPS, from gliding through free to snapped to ever fewer notes. Tune the oscillator to the root of the bass first, then open the spread slowly.",
   "In place of a full scale allow only the few notes you like. The result is still chance and nearly always fits.",
-  "Random for a groove needs a wide range and big jumps. A source that repeats small patterns or stays in a narrow, high range kills the groove."
+  "Random for a groove needs a wide range and big jumps. A source that repeats small patterns or stays in a narrow, high range kills the groove.",
+  "Which helper? A step generator that repeats its result is enough for acid and psychedelic riffs, and its notes can go to any synth. Music that lives from chord changes, film-like pieces above all, gets more from a scale and chord assistant that offers a whole row."
  ],
  "related": [
   "probability-and-sequencers",

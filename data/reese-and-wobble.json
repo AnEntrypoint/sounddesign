@@ -173,6 +173,10 @@
   {
    "name": "Row of speeds",
    "change": "A saw into a low-pass, an LFO at 1/4 on its cutoff. A row of steps multiplies the SPEED of that LFO by whole numbers, 1, 2, 3, 4, 6 or 8: each step has its own division and all of them meet the grid. Second version: a high-pass behind the low-pass, moved by a slower, bent copy of the same curve."
+  },
+  {
+   "name": "Wobble stretched into one vowel",
+   "change": "A strongly driven table with a normal fast wobble, 1/8 or 1/16, until the movement is good. Now slow the same LFO to 1/2 to 2 bars and let it run ONCE per note and hold its end: the vowel opens in slow motion, half bass, half lead. One to three all-pass smears in a row behind it. Pattern: the long growl on the first beat, a short punchy bass and small cuttings of the growl in the gaps. Estimate: the times."
   }
  ],
  "notes": [
@@ -190,7 +194,8 @@
   "techno-growl-lead",
   "distortion-chains",
   "hoover",
-  "synthwave-bass"
+  "synthwave-bass",
+  "all-pass-dispersion"
  ],
  "terms": [
   "reese",

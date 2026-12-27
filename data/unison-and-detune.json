@@ -232,7 +232,7 @@
   },
   {
    "name": "Each voice another FM depth",
-   "change": "Three voices, almost no detune. A silent sine an octave down modulates them, its depth at about 50 %, and the depth is spread a little to both sides over the voices. A small slow LFO on it. Thick, moving and in tune. Or fan the modulator over places of a wavetable instead."
+   "change": "Three voices, almost no detune. A silent sine an octave down modulates them, its depth at about 50 %, and the depth is spread a little to both sides over the voices. A small slow LFO on it. Thick, moving and in tune. Into a heavy distortion the small differences become plain: each voice breaks up in another way, which gives a rich, wide lead. Or fan the modulator over places of a wavetable instead."
   },
   {
    "name": "Any value fanned over the voices",
@@ -255,7 +255,8 @@
   "For fast, cutting random leads leave unison off or low.",
   "In front of a distortion the beating of the voices pushes the drive differently at every moment, so the tone itself moves and gets aggressive. Behind it the same tone only gets wider. Two tools, choose by the aim.",
   "A low sine as two slightly detuned voices, driven until small speakers show it, is a bass drone whose only movement is the beat.",
-  "One detuned note in a chord of clean ones beats alone. Fade that detune in and out and the beating is a rhythm: 5 cents at 220 Hz is about 0.6 beats a second, 20 cents about 2.5."
+  "One detuned note in a chord of clean ones beats alone. Fade that detune in and out and the beating is a rhythm: 5 cents at 220 Hz is about 0.6 beats a second, 20 cents about 2.5.",
+  "Places of a table fanned over 2 to 4 voices are heard as single, separate places. Over 8 and more they melt into one thick tone, and a small change of the spread is no longer noticed."
  ],
  "related": [
   "wide-lead",

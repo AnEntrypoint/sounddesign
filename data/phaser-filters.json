@@ -162,6 +162,10 @@
   {
    "name": "Standing notch bank",
    "change": "Several phasers in a row with depth 0, so none of them moves, and as many stages as they have. Two controls for all of them together: centre and spread. A simple FM tone of sine and triangle in front, or a bare saw. It is a playable notch filter, and each copy makes it more brutal. Estimate: 2 to 4 copies."
+  },
+  {
+   "name": "Moving notches on a plain saw",
+   "change": "A whole lead with few effects. One saw into a filter with 4 to 8 notches that follow a drawn curve over frequency. Only its position moves, by 1 to 3 octaves, and it moves by a curve drawn INSIDE each note: the first hit sweeps up, others answer in their own way. That is more alive than one strength value per hit and more meant than chance. Behind it a compressor of 3 to 6 dB for bite, chorus, dotted 1/8 echo, no reverb. Drive is seldom needed. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -177,7 +181,8 @@
   "comb-filters",
   "modulation-effects",
   "fm-basics",
-  "formants-and-vowels"
+  "formants-and-vowels",
+  "modulation-routing"
  ],
  "terms": [
   "notch",

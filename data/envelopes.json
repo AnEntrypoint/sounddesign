@@ -193,7 +193,6 @@
   "Inside one falling sweep, such as a kick, the level envelope works like an equaliser: a dip at a given moment removes the frequency the sweep passes at that moment.",
   "In our own work a one-voice sound that is struck again fades what was still sounding in 1 ms while the wave restarts; that is short enough to hide and long enough not to click. Edges of volume gates are rounded over about 3 ms.",
   "A drum sampler works better with an attack-triggered envelope with its own short decay than with an envelope follower, because the follower copies the tail of the drum.",
-  "Where the drive stands matters: a level stage behind the distortion keeps the dirt equal until the end of the note. In front of it the tone gets cleaner as the note fades, and noise stays up between notes.",
   "Pitch alone gives an endless tone that changes its notes. The rhythm comes from the gate, through an envelope, into the level. Build in this order and listen after each part.",
   "For percussive noise a level stage with an exponential response sounds more natural than a straight one. The decay seems shorter after the switch, so set the times again.",
   "A patch that is cut into rhythm by an LFO under one long note often has a slow attack. Played with separate sixteenths it needs attack 0 and no gate. Add the pumping as its own stage.",
@@ -216,7 +215,8 @@
   "oscillator-phase",
   "velocity-and-ghost-notes",
   "kick-synthesis",
-  "comb-filters"
+  "comb-filters",
+  "distortion-chains"
  ],
  "terms": [
   "adsr",

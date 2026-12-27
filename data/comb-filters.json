@@ -197,6 +197,10 @@
   {
    "name": "Stepped short echo on a loop",
    "change": "An audio loop into an echo in free time, not synced. Find the lowest usable time and step upward from there with a stepped LFO. At such short times each step is another pitch, so the loop turns into tuned glitches."
+  },
+  {
+   "name": "Bare saw under a drawn sweep",
+   "change": "One saw, one voice, no other colour. Behind it a flanger, comb or resonator type filter. ONE row of steps moves both of its values: the frequency by 2 to 4 octaves and the feedback or twist from 40 to 90 %. Make the shape of the row a control of its own, from jagged over single pulses to a smooth curve. All character lies in the filter. A version that plays each repeat backwards sounds smeared. Estimate: all numbers."
   }
  ],
  "notes": [

@@ -3,7 +3,7 @@
  "title": "Synth percussion",
  "section": "drums",
  "summary": "Small tuned or half-tuned hits between kick and hat: blips, pings, wood, metal and clangs, made from an oscillator, a ringing filter or FM.",
- "choose": "Use it to fill gaps in a groove and to give a pattern a voice of its own. For hand drums and skins with real resonance use physical-drums. For drums that seem to melt see liquid-drums. For one-shots that lead a transition see zaps.",
+ "choose": "Use it to fill gaps in a groove and to give a pattern a voice of its own. For hand drums and skins with real resonance use physical-drums. For drums that seem to melt see liquid-drums, for FM drum voices fm-percussion. For one-shots that lead a transition see zaps.",
  "why": "A struck object has a clear low tone and overtones that die sooner and are not whole multiples. A short oscillator gives the first, a briefly ringing filter or an inharmonic FM gives the second. The shorter the ring, the more it is wood. The longer and the less harmonic, the more it is metal or glass.",
  "steps": [
   "Fundamental: one oscillator, attack 0, sustain 0, decay 30 to 150 ms.",
@@ -158,10 +158,6 @@
    "change": "One sine, its pitch moved by a loop of 16 drawn random steps, mostly high. The same loop repeats, so it becomes a riff. Fade in smoothing halfway for liquid slides. Print a stepped and a smooth take of each and use them as answers."
   },
   {
-   "name": "Clang",
-   "change": "Sine carrier, sine modulator at an odd offset, both without key tracking, one short envelope on level and FM."
-  },
-  {
    "name": "Drum and bass note in one",
    "change": "Long decay on the resonators, fundamental at 50 to 90 Hz, drive. The hit ends as a growling note."
   },
@@ -172,10 +168,6 @@
   {
    "name": "Noise steered by random notes",
    "change": "Only noise, slightly coloured. Hold one note name over several octaves, C2 to C7, and let a random arpeggiator with a range of 48 semitones choose. The pitch of the notes is never heard: they steer. Note to the cutoff of a resonant low-pass, strongly but not fully, 60 to 85 %. Note to resonance, a little. Note to decay, reversed: high notes are shorter, 200 ms at the bottom to 20 ms at the top. An own envelope adds a little to the cutoff: lower the note amount when you add it, or both hit the limit. A slow LFO on the decay over some bars. Ping-pong echo at dotted 1/8. No random source is needed. Estimate: percent and ms."
-  },
-  {
-   "name": "Tribal FM line",
-   "change": "Carrier: a square with rounded corners. Modulator: a sine that is not heard. An envelope at full amount on the FM depth, very short, 4 to 80 ms, sustain 0: the stick. A slower level envelope of 100 to 250 ms, sustain 0: the body. Band-pass of 24 dB, driven, its mix on a control. ONE step pattern of 16 steps, one bar long, moves everything a little: shape of the carrier, both decays, cutoff, depth and delay time of a chorus. The chorus with short times and more feedback rings like a skin struck at other places. The echo mix swells over two bars. Write running sixteenths on one note first, change the notes last: sparse, random or arpeggiated. Noise or a drum front on top if it lacks attack. It sounds like one player, since all moves with one pattern. Estimate: the ms of the FM envelope."
   },
   {
    "name": "Bongo with a new pitch on each hit",
@@ -190,16 +182,8 @@
    "change": "The digital blip, or any dry hit, into an echo with sync off, both sides linked, time 2 to 12 ms, feedback 70 to 95 %, never 100 %. It rings like a tuned pipe: 5 ms is 200 Hz. The time sets the note, the feedback the length. Estimate: all numbers."
   },
   {
-   "name": "Batch of random FM hits",
-   "change": "Two FM oscillators. A one-shot falling curve on the pitch, another on the FM depth. New random values on each note for four things: time of the curves, FM depth, time of the pitch fall, depth of the pitch fall. Link time and depth so that long falls are shallower. Narrow the ranges until pure noise is rare. Write 32 short notes, print once, cut: 32 hits in a minute. Or hold all the pieces in an arpeggiator with random order for instant glitch percussion. Do it outside of track writing."
-  },
-  {
    "name": "Struck filter at the edge",
    "change": "White noise only, level attack 0, sustain 0, decay about 1 ms: just a click. It goes into a filter that can move between low, band and high-pass, resonance parked just BELOW the point where it rings by itself. A second very fast envelope, 10 to 60 ms, pushes the resonance just over that point on each hit and lets it fall back. One row of steps on the cutoff is the tuning of the drum, base cutoff low so that there is room upward. A second row on the filter type is its tone: band-pass is round and bassy, high-pass lets the click through. Move both rows on by one with each note, not by the clock, or draw them by chance per note. One long note is cut by hits spread evenly over 16 steps. A resonator and an echo behind it, a limiter last. Estimate: the resonance time."
-  },
-  {
-   "name": "Drum from one sine that feeds itself",
-   "change": "A sine that moves its own phase: full depth is noise, none is a pure sine. One envelope from full to none in 5 to 40 ms gives the noise front and the sine body in one move. Level decay 80 to 250 ms. Estimate: the ms."
   },
   {
    "name": "Four samples in turn",
@@ -214,14 +198,6 @@
    "change": "Two plain drawn-wave voices with tone and decay, a kick and a snare, one glue type distortion behind both. Too rough for the main kick of a psytrance track, good as an extra percussion layer."
   },
   {
-   "name": "Sweep ends as two rows",
-   "change": "An FM drum voice, a sine whose pitch runs from a start to an end frequency, fired on each sixteenth. The note number sets the START, the pitch bend lane the END. Each step then has a sweep of its own that you draw in the piano roll: rising, falling, still. A line of zaps and drums from one voice."
-  },
-  {
-   "name": "Drum voice as a lead",
-   "change": "All FM and sweep at zero leave a plain sine. Send one fixed note, tune it by ear to the root of the bass, then bring the FM back. Strength moves the release, so each note is another length. Later one long held note under an arpeggiator. A drum synth is an FM synth with a pitch sweep."
-  },
-  {
    "name": "Hits with a new pitch and length each time",
    "change": "A one-shot sample played as a tonal voice, half synth, half effect. Three random sources that step at the SAME synced rate, 1/16 (estimate), with different values: one on pitch, 3 to 7 semitones both ways, one on decay, one on sustain, the last two one way only so that they only add. Every hit gets a pitch and a length of its own and stays in rhythm. Few random notes in a step row, then transpose to the key and try the octaves. Try free pitch against semitones by ear. Record the result as notes, chop it and spread it between the other synths. Estimate: all numbers."
   }
@@ -230,8 +206,6 @@
   "Percussion that has no job in the groove should not key-track. Percussion that answers the lead should.",
   "Record minutes of a random patch without delay, keep the best 5 %, put the delay on the cuts.",
   "A bubbling random line with a short level envelope is percussion too. See forest-bubble-line.",
-  "For a drum that goes without a seam from pure tone to noise see the FM voice in snare-synthesis.",
-  "The exact pitch hardly matters for percussion, so FM may be set as wildly as you like.",
   "Let random patches run, record them and keep the good loops. That builds a percussion library of your own.",
   "Any plucky, distorted, short sound can carry the rhythm in place of acoustic drums. Mute the synth parts while you design it, or you judge the wrong thing.",
   "Print a synth drum while you turn its controls for a few minutes, slice at the hits and load the slices in a sampler. That is a kit of its own, faster than one export per sound.",
@@ -249,7 +223,8 @@
   "modulation-effects",
   "comb-filters",
   "random-per-note",
-  "resonance"
+  "resonance",
+  "fm-percussion"
  ],
  "terms": [
   "blip",

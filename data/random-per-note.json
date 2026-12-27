@@ -193,7 +193,7 @@
   "Random pitch: limit it to the notes of one chord. A whole minor scale holds every passing note and sounds chaotic.",
   "A noise recording pitched so far down that no hiss is left is a smooth random source. Each recording has its own handwriting.",
   "What a stepped random does depends on its target: on a filter it bubbles, on a table position the whole tone changes. For the second use a table made from recordings. A saw to square table hardly changes and sounds dull.",
-  "The machine offers, you choose. The musical part is where a good moment stands beside your own lines.",
+  "The musical part is where a good moment stands beside your own lines.",
   "Set the direction: one way keeps the value as the lowest point, both ways moves around it. Random pitch that only goes up sounds one-sided.",
   "After some trials draw the steps you liked as a fixed shape over one or more bars. Good moments then come back, and accents fall where the groove needs them.",
   "If one random value moves all targets by the same rule the sound only goes from less to more. Give each target its own curve.",

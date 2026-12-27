@@ -175,6 +175,14 @@
   {
    "name": "Echo cut into stutters",
    "change": "An echo whose repeats are chopped, 1/32 to 1/64 (estimate), gives a robotic glitch texture for experimental ambience. It does not replace an ordinary echo."
+  },
+  {
+   "name": "Growling repeats",
+   "change": "For a short, plain bass or stab. Echo at dotted 1/8 in a lane of its own, fully wet, feedback 35 to 55 %, low cut at 150 to 200 Hz. Behind it a drive of 6 to 12 dB and a filter with notches or vowels whose cutoff moves by 1 to 2 octaves at 1/8 or 1/4. The note stays clean, only its echoes growl and seem detuned. Estimate: all numbers but the time."
+  },
+  {
+   "name": "Siren, cut and then echoed",
+   "change": "A square or saw, pitch moved by a slow triangle of 0.2 to 2 Hz over 7 to 24 semitones, band-pass, one or two minutes printed DRY while you turn speed and depth. Cut the pieces where the sweep stands right. Only then the echo, 3/16 or 1/4, feedback 60 to 80 %, high cut 3 kHz: now the repeats belong to the chosen piece and not to what came before it. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -184,7 +192,8 @@
   "Tape or clean? Small moves of the time of a tape-type echo bend the pitch and make a plain patch deep: a colour for single psychedelic sounds. A clean ping-pong for long echoes and for parts that must stay clear.",
   "Phaser, chorus or a small reverb placed only IN the feedback path change the repeats and never the dry sound. Each pass adds up, so begin with 10 to 20 % (estimate).",
   "Picture of an echo: a recorder with one record head, a playhead further on, and the output fed back. Moving the playhead changes the time and bends what is on the tape. Two playheads at different places, left and right, give an offset rhythm.",
-  "Echo and reverb beside the voice with their own send levels, moved a little by chance, give changing depth without automation."
+  "Echo and reverb beside the voice with their own send levels, moved a little by chance, give changing depth without automation.",
+  "Where a send inside a synth leaves decides the tail. In front of the filter: a bright room under a dark sound. Behind it: the tail follows every move of the cutoff."
  ],
  "related": [
   "delay-throws",

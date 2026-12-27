@@ -194,6 +194,10 @@
   {
    "name": "Two waves in turn",
    "change": "Square and saw, never together. A row of 32 random on and off steps switches A, the same row inverted switches B. The band-pass or low-pass is switched OFF on each third or fourth note: the full tone is the accent. Chorus on some notes only, phaser on others, from the same steps. A held random value on the decay. Question and answer inside one patch, no automation. Lengths of 3, 4 and 5 steps keep it from repeating soon. Keep the bass out of it."
+  },
+  {
+   "name": "Front, body and tail",
+   "change": "One lead in three jobs. Body: two to five detuned saws, 8 to 15 cents, holding the note. Front one: a single cycle of an FM wave, its octave checked, its start phase turned until it adds to the body and does not thin it. Front two: noise. Both fronts have only a pluck, 20 to 60 ms and 5 to 20 ms, and stay 12 to 18 dB under the body, since they always come in too loud. The filter works on the BODY only: when a sweep closes it in a transition the unfiltered fronts still carry the rhythm. Then distortion. Estimate: all numbers."
   }
  ],
  "notes": [

@@ -162,7 +162,7 @@
   },
   {
    "name": "Snap everything to a scale",
-   "change": "A spectral effect moves all partials of any sound to the notes of a minor pentatonic scale. In front of it EQ: lows out, one mid band up. Behind it a resonance tamer, a second EQ and a limiter. For voices, feedback, random FM and growls. Fade it out toward a break and the raw noise returns."
+   "change": "A spectral effect moves all partials of any sound to the notes of a minor pentatonic scale. In front of it EQ: lows out, one mid band up. Behind it a resonance tamer, a second EQ and a limiter. For voices, feedback, random FM and growls. Fade it out toward a break and the raw, noise-like rhythm returns."
   },
   {
    "name": "Key-tracked EQ as body",
@@ -174,7 +174,7 @@
   },
   {
    "name": "Single grains snapped to a scale",
-   "change": "A grain cloud with its rate turned down until single grains are heard, 4 to 10 a second (estimate). Level, a boost somewhere in the mids, then a spectral snap to a minor pentatonic scale with high purity and its synthetic part low, level again, reverb. Any key now gives notes of the scale. The boost in front chooses which notes win. An LFO on the grain rate gives the breath."
+   "change": "A grain cloud with its rate turned down until single grains are heard, 4 to 10 a second (estimate). Level, a boost somewhere in the mids, then a spectral snap to a minor pentatonic scale with high purity and its synthetic part low, level again, reverb. Any key now gives notes of the scale. The boost in front chooses which notes win: sweep it by hand, 200 Hz to 2 kHz, 6 to 12 dB (estimate), and the tone wanders as if under water. Keep reverb BEHIND the snap, in front of it the boost is hard to control. Tame the hiss at the end. Second life: print it long, load it as grains and lock the read point to 1/8 for chops. An LFO on the grain rate gives the breath."
   },
   {
    "name": "Drum that changes material",
@@ -217,7 +217,8 @@
   "Machines and building noise are good input too. A saw 48 semitones or more under the keys is a row of clicks, and each one rings the bank.",
   "Look at the note of kick and bass first. It is the reference for every resonator, comb and tuned drum.",
   "What strikes well: rows of pulses, grains, hits. High Q sings, low Q only colours. A whole chord from one source: chord-resonator.",
-  "Grains and other dense sources hold more partials than a click and drive the bank and the drive behind it harder. Take some drive back each time the source gets richer."
+  "Grains and other dense sources hold more partials than a click and drive the bank and the drive behind it harder. Take some drive back each time the source gets richer.",
+  "A tuned resonator gives most on rough, noisy input. A pad that is full of harmonics already gains little."
  ],
  "related": [
   "chord-resonator",

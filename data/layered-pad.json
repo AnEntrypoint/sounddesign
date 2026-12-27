@@ -122,6 +122,10 @@
   {
    "name": "One voice slides over the chord",
    "change": "Load the same pad twice and split the keys just above the chord, near F3. Below: the chord, several voices. Above: one voice, legato, long glide of 300 ms to 1 s, or an octave higher. The chord stands and one singing line of the same tone moves over it. Estimate: the glide time."
+  },
+  {
+   "name": "Film synth with a worn layer",
+   "change": "Three layers. Body: a plain unison saw, 5 to 7 voices, 10 to 18 cents, low-pass 1 to 3 kHz, attack 0.3 to 1 s, release 2 s. Wear: ONE note of a recorded instrument rebuilt from partials, read point set by hand on a rough place, a gate against noise, 12 to 18 dB under the body. Shine: a sine one octave or more above, tried by ear, 14 to 20 dB under, with a vibrato of 5 Hz and 5 to 10 cents. Hardly any effects, one reverb. The quiet layer gives what tape and long processing gave old film pads. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -136,7 +140,8 @@
   "reese-and-wobble",
   "drone",
   "choir-and-vocal-pad",
-  "register-choice"
+  "register-choice",
+  "frozen-partial-textures"
  ],
  "terms": [
   "pad stack",

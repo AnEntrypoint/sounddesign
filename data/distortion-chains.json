@@ -181,10 +181,6 @@
    "change": "Sine fold with about 9 dB drive, high-pass behind it that follows the pitch curve, chorus, low cut, delay of about 65 ms."
   },
   {
-   "name": "Downsampled edge",
-   "change": "A little rate reduction mixed in low under a voice sound. Reads as speech synthesis. See bit-and-rate-reduction."
-  },
-  {
    "name": "Printed chain",
    "change": "Record chorus, hard clip and a moving high-pass into the oscillator, clear the effects, add an ordinary filter and a second distortion, record again. Each round is cleaner to play than the full chain."
   },
@@ -245,10 +241,7 @@
   "Overdrive, saturation and rate reduction each add other partials. A resonant band-pass between them picks what the next one gets. Harsh stages: little drive and a low mix.",
   "Drive on a moving filter throws up low peaks nobody asked for. Put the high-pass straight behind the drive and in front of the echoes.",
   "A slow, smooth random on the drive keeps a held lead alive. At 1/8 it was a little fast.",
-  "Switch the distortion inside a synth off and use one behind it when you want an EQ, a filter or a modulation in front of the drive.",
-  "Work on one chain until it is yours, save it, and use it on many tracks. It becomes a part of your sound.",
-  "A microphone into guitar pedals: phantom power box if the microphone needs it, a PASSIVE DI box turned round, its low-impedance side as input and its jack side as output, then the pedal. An active box does not work backwards. You need an adapter, since the plugs are the wrong way round. For voices and small objects through drive, echo or filter pedals.",
-  "Any one-band effect becomes a multiband one if the split holds a copy in each band with other settings, mildest in the lows. The splits turn phase, see band-splits-and-phase."
+  "Switch the distortion inside a synth off and use one behind it when you want an EQ, a filter or a modulation in front of the drive."
  ],
  "related": [
   "waveshaping-and-folding",

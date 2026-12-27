@@ -163,6 +163,10 @@
   {
    "name": "Metal pluck under pressure",
    "change": "One heard sine. Two silent oscillators move its phase, both at ratios that are no whole numbers. Two separate envelopes of different length: a short one of 20 to 60 ms is the strike, a long one of 300 to 900 ms the body. Some release on the level. Strength sets level and FM depth, and pressure adds to the same amount, so a note can swell after its hit. Bend the response curve: with a straight one soft notes were too strong and loud ones too weak. Estimate: the ms."
+  },
+  {
+   "name": "Bell in a room that changes size",
+   "change": "A sampled glockenspiel, gamelan or other tuned metal, level release 2 to 5 s, or the note is cut before it rings. Behind it an echo in free ms, 5 to 30 ms, feedback raised until it nearly sings, 80 to 95 %. Move its time by 1 to 5 % at 0.1 to 0.3 Hz, in ONE direction only, up or down. Add a random value per note to the time, so each hit rings in another way. Two to four of these with unequal times make a reverb of your own. The ear reads the gap between reflections as the size of a space, so the room seems to grow and shrink. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -181,7 +185,8 @@
   "velocity-and-ghost-notes",
   "multisampling",
   "impacts",
-  "fm-pluck"
+  "fm-pluck",
+  "echo-effects"
  ],
  "terms": [
   "chime",

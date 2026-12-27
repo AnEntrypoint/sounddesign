@@ -201,6 +201,10 @@
   {
    "name": "From single plucks to a cloud on one control",
    "change": "One piano sample. Pitch of the grains locked to octaves of the note over several octaves, order random, up or down as in an arpeggiator. ONE control raises length and number of grains together: at the bottom one grain at a time, percussive, at the top many long ones, a pad, and no hole in between. Position at random per grain, a little random level, much random pan, 25 to 50 % of the grains backwards. A little shimmer, echo and reverb. Later change only the source: a melodic phrase, a loop, or a glittering high sample for a sparkling bed. In a loop the octave grains run at double and half speed, so melody and cross rhythm come by themselves. Estimate: 30 to 400 ms and 1 to 12 grains for the two ends."
+  },
+  {
+   "name": "Keys as places on a tape",
+   "change": "A recorded phrase, a flute loop for example, where the key chooses the PLACE in the file and not the pitch. Pieces of 80 to 250 ms, one or two at once. Hunt for the good moments and write them down as notes. To play the phrase as it is and still keep it alive: a random start of 1 to 3 % per note and a slow drift of 0.03 to 0.1 Hz on the place. The tune stays, the texture is new on each pass. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -214,10 +218,11 @@
   "Take a recording with changing events. One that sounds the same all through gives nothing when the place moves.",
   "No material for a background? Print parts of the track and play them in grains. They fit in key and colour at once.",
   "To find ambiences hold one key, walk slowly through the position and record. A long file with change inside is worth more than a short clean one.",
-  "Another cure for noisy files without one key: let an analysis find the moments that have a clear pitch, cut out only those and put each on its own key. It works for speech, chops and loops. Atonal material gives nothing, so take another file. After moving a region check it against a reference tone.",
+  "Another cure for noisy files without one key: let an analysis find the moments that have a clear pitch, cut out only those and put each on its own key. It works for speech, chops and loops. Atonal material gives nothing, so take another file. After moving a region check it against a reference tone. Often one key out of all is the prize: print it, load it in an ordinary player with that note as the root and play it at every pitch. A riff on such a kit can not be transposed, since the next key is another sound. Drum loops give nothing.",
   "Free random pitch is rarely musical. Lock it to octaves and you can play melodies in any key, or to a chord when you hold one note.",
   "As an insert effect behind a synth you hear the grains while you design. Load a print into a granular player only if you want to play it with keys.",
-  "Grains in time with the beat: granular-loops."
+  "Grains in time with the beat: granular-loops.",
+  "Spectral player or grains? Spectral is stronger at changing a sound, but its release is long and hard to foresee. When you like the result print it and load it as grains, where place, length and speed are exact."
  ],
  "related": [
   "granular-loops",

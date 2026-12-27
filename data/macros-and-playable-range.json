@@ -163,10 +163,6 @@
    "change": "Decay of the slow envelope, amount of both envelopes, cutoff, and glide linked with sustain: four controls for an acid line. Short notes don't have to slide, sliding notes need sustain."
   },
   {
-   "name": "Build-up",
-   "change": "Pitch, effect depth and effect mix on one control, any length."
-  },
-  {
    "name": "Attack as one control",
    "change": "The attack of the clean tone and the decay of the noisy onset get longer together, so soft and hard blowing keep their proportions."
   },
@@ -235,7 +231,6 @@
   "Test both ends of every control: 0 is clean, 100 is still music.",
   "Draw or step ONE control in the sequencer in place of automating each setting behind it. It only works if the control sounds good over its whole way. Glide per step is another good lane.",
   "For pitch, shift and warp take a control that rests in the middle and goes from -100 to +100. The middle is the clean sound. Nobody then has to know that the knob must stand at 50 %.",
-  "How to bend, step or split a control on its way to the targets: see modulation-routing.",
   "A filter takes energy away. Tie a gain or oscillator level to the same control with a similar curve, start level a little lower, so that the sound stays even while the filter comes in.",
   "A filter that rests at its lowest place is not off. It leaves a thin or low hum that rubs against the bass, so let the mix go to a real 0.",
   "The hand-over also works on a phaser-type filter behind a saw: at 0 a drawn step pattern moves it, a steep reversed curve takes the depth of the pattern away with the first touch, and the rest of the way is your sweep.",

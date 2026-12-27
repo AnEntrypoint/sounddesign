@@ -134,7 +134,8 @@
   "For generated patterns set the scale, the number of notes and the share of accents and slides first. Then make two related patterns and switch between them. Minor Phrygian suits.",
   "Accents that change slowly: fire them from two rhythms, the clock and an evenly spread pattern. A random value changes how fast an accent builds up or fades, but renew it only on steps WITHOUT an accent. The line then shifts from bar to bar and does not jump.",
   "A patch in which LFOs play the line has a second job: switch most of them off and write the tune as notes.",
-  "For a small link of two bars a plain version is enough: saw, resonant low-pass, distortion, reverb, echo. It then stays away until the next change."
+  "For a small link of two bars a plain version is enough: saw, resonant low-pass, distortion, reverb, echo. It then stays away until the next change.",
+  "Half of the old machine is its sequencer: a range of one or two octaves, on and off accents and slides in its own places. Write within these limits and most synths with a resonant low-pass come close."
  ],
  "related": [
   "acid-lead",

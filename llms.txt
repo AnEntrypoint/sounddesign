@@ -80,6 +80,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Percussion loops](drums/percussion-loops.html): Repeating beds of small hits that glue kick and bass together and give a section its own gait. Made by layering, by random processes that are printed and cut, or from found sounds.
 - [Percussion by chance: kits and loops from random hits](drums/random-percussion.html): Many unlike one-shots or slices made into one kit by a common envelope, then played by chance, printed and cut. The machine offers, the ear keeps.
 - [Synth percussion](drums/synth-percussion.html): Small tuned or half-tuned hits between kick and hat: blips, pings, wood, metal and clangs, made from an oscillator, a ringing filter or FM.
+- [FM percussion](drums/fm-percussion.html): Drums and ticks from one or two oscillators: a short burst of FM is the stick, a falling sine is the skin. One voice gives anything from a tom to tin and zaps.
 - [Liquid drums](drums/liquid-drums.html): Hand-drum loops that seem to swim: every hit bends, wobbles and leaves a watery trail while the rhythm stays readable.
 - [Physical drums](drums/physical-drums.html): Drums made like real ones: a short strike feeds a set of ringing tones that stand for skin, wood, metal or a tube.
 - [Drum rolls and fills](drums/drum-rolls-and-fills.html): Dense repeats and short breaks in the pattern that tell the listener that something ends or begins.

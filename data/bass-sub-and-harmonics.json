@@ -199,10 +199,6 @@
   {
    "name": "Short sub under long mids",
    "change": "Sub on its own channel, all else on another. The mids are legato, sustain near 97 % for long offbeat notes. The sub decays much earlier, and in the rolling version it is shorter again, set to the millisecond by ear, about 50 to 80 ms at 145 BPM (estimate). Only the mid band gets a trace of chorus or width. EQ, a compressor that touches peaks only, EQ, a drawn duck. In a loud master the lowest partial swells and turns to mud if it lasts as long as the mids."
-  },
-  {
-   "name": "Sub hit cleaned in time",
-   "change": "For garage, house and breaks. One sine on the root, for example G sharp at 51.9 Hz. Pitch envelope of exactly ONE octave down in 30 to 80 ms: punch. A little distortion. Then a drawn volume curve with a dip of 3 to 8 dB at the moment the falling pitch passes the boomy place, mostly near 70 to 90 Hz, 20 to 40 ms wide: an EQ in time that cleans the hit and leaves the note. The curve holds while the key is down. Notes follow the roots of the chord stab. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -231,7 +227,8 @@
   "stereo-width",
   "saturation-and-clipping",
   "goa-bass",
-  "time-alignment"
+  "time-alignment",
+  "techno-sub"
  ],
  "terms": [
   "sub bass",
