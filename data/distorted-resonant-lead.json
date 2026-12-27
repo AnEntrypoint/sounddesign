@@ -128,6 +128,11 @@
    "hear": "Collides with the bass",
    "cause": "lows are distorted too",
    "fix": "cut below 200 to 300 Hz after the drive"
+  },
+  {
+   "hear": "One layer stays plain and does not scream",
+   "cause": "That oscillator goes round the filter",
+   "fix": "Send every oscillator through it. Leave one out only if you want a clean layer beside the clash"
   }
  ],
  "variants": [

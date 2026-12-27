@@ -199,7 +199,8 @@
   "Test filters with one long low saw: it holds all partials, so you hear all a filter can do. Feed it FM or finished sounds afterwards.",
   "A resonance moved by chance or by the keys now and then bites far too hard. A clipper INSIDE the resonance path holds it: the peak then sounds like drive and not like a boosted sine. Without one put a limiter behind the filter and turn down before you test.",
   "Give the cutoff two inputs, an envelope and something else such as strength, chance or an LFO, and one way to turn the envelope over. Most dance patches need just that.",
-  "The slope is a tone control, and several filters can stand under one: stacked-filters."
+  "The slope is a tone control, and several filters can stand under one: stacked-filters.",
+  "Tracking at 100 % only keeps the distance to the note, it does not set it. Hold an A and turn the cutoff until its readout says 110, 220, 440 or 880 Hz. If the ear disagrees with the readout trust the ear, beside a sine. The same for combs and resonators."
  ],
  "related": [
   "stacked-filters",

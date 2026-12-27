@@ -169,7 +169,8 @@
  "notes": [
   "Hard blowing in the source recording is useful: its upper partials don't sit in exact ratios.",
   "The envelope of the tone may start again gently on each tied note while the breath doesn't. That small dip is what a player does.",
-  "A theme two or three octaves under its usual place, in a stack of small, medium and large reverbs, reads as a giant pan flute."
+  "A theme two or three octaves under its usual place, in a stack of small, medium and large reverbs, reads as a giant pan flute.",
+  "Clean a recording BEFORE a spectral player analyses it. Held notes stretch its hiss together with the tone, and it is far more obvious than in the plain file."
  ],
  "related": [
   "string-models",

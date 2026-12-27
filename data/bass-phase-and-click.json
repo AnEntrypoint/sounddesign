@@ -134,6 +134,11 @@
    "hear": "Click before the tone",
    "cause": "Start in the middle of the cycle, or a fade-in on the first frame was captured",
    "fix": "Start at zero crossing, capture with attack 0 ms and skip the first frame"
+  },
+  {
+   "hear": "The start ticks too brightly",
+   "cause": "The upper harmonics line up at the front",
+   "fix": "Flatten the phase curve a little, which changes the shape of the click, or take 1 to 2 dB off the top (estimate)"
   }
  ],
  "variants": [

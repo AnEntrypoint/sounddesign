@@ -171,7 +171,8 @@
   "Find the key first: move kick and bass with ONE transpose control until they sit, then give the same value to all synths of the template. Write every pattern on one root and leave the transposing to that value. It stays locked while you change sounds, so whatever you try is in key.",
   "One template per style, named after it. Fill it with placeholders that only mark a role: a sweep, an arpeggio, noise, a voice. Place it as the full main loop near minute two to three. Leave it unfinished, since parts that are too fixed stand in the way of variation, and renew it now and then.",
   "Loading each instrument by hand makes many small breaks in the flow. That is the whole gain of a template.",
-  "Never start from zero twice: keep one base patch for each synth and improve it a little whenever you use it. It saves the 10 to 20 minutes that a basic sound costs. Print drums and one-shots also when they do not fit this track."
+  "Never start from zero twice: keep one base patch for each synth and improve it a little whenever you use it. It saves the 10 to 20 minutes that a basic sound costs. Print drums and one-shots also when they do not fit this track.",
+  "Begin the track 8 to 16 bars into the timeline (estimate), on a main grid line. A riser or a pick-up can then lead into the first beat later and nothing has to be moved."
  ],
  "related": [
   "preset-hygiene",

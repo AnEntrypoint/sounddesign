@@ -177,7 +177,7 @@
   "A reusable patch follows tempo and key: rates in note values, root right, grain or note length on a control. Save this plain state as the template before anything creative.",
   "Keep note repeaters and echoes that belong to a sound inside the patch. One key then gives the whole phrase.",
   "A big modular effect leads into a rabbit hole. Build the function once, show only the few controls you use, save it, and step through such small tools while mixing. Sort heavy and light ones apart.",
-  "Tie the control to the first block and only then copy it. All copies keep the link and one knob moves the whole stack. After copying anything else check which targets each control still has.",
+  "Tie the control to the first block and only then copy it. All copies keep the link and one knob moves the whole stack. After copying anything else check which targets each control still has. The same goes for settings: finish one-shot mode, release, key tracking and step row on the first layer, copy it, then only swap the samples.",
   "Sort effects by job, filter, echo, space, and swap like for like. Set a rack by ear each time, none fits blindly.",
   "A good test for a finished patch: useful controls, wide and full by itself, playable without printing or heavy processing, a sequence that runs from one held note.",
   "If you build the same grid hit or squelch for every track, print it once as a playable instrument with its processing. The time then goes into placing it.",
@@ -190,7 +190,8 @@
   "Save oscillator, comb effect, vowel filter and gate as ONE patch when the sound only lives in the chain.",
   "Order of projects, templates and the sample library: project-organisation.",
   "Store sounds under the PLACE they fill in a mix: while writing you think of something for this gap.",
-  "Two sizes of dice: a small random step for a nuance of a patch you like, a large one for a new idea. Leave mix and output level out of both."
+  "Two sizes of dice: a small random step for a nuance of a patch you like, a large one for a new idea. Leave mix and output level out of both.",
+  "Store your own samples INSIDE the patch. If the patch only points to a file it is silent as soon as folder or computer changes. Factory material needs no storing."
  ],
  "related": [
   "what-makes-a-sound-good",

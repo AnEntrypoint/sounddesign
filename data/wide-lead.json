@@ -10,7 +10,7 @@
   "In the first keep only the odd harmonics. In the second only the even ones. Many synths have a warp for it, otherwise edit the wave.",
   "Set both to about -10 dB and compare with the single original. The sum should sound the same.",
   "Take harmonic 1 out of the odd copy if the sound goes below 200 Hz. Put it back as a plain sine in the middle.",
-  "Pan the first left and the second right, both on one control: 0 is mono, 10 % is subtle, 50 to 100 % full.",
+  "Pan the first left and the second right, both on one control: 0 is mono, 10 % is subtle, 50 % each way is full width.",
   "Whatever moves the wave position or warp must move both copies alike.",
   "Filter, envelope and drive: one filter for both, the same settings on each side, for example a low-pass of 24 dB at 2 to 6 kHz with 20 to 40 % resonance and an envelope of 1 to 2 octaves, 200 to 400 ms. Drive each side alone by 6 to 12 dB, not the sum (numbers are estimates).",
   "Check in mono: level and tone must stay."
@@ -18,12 +18,12 @@
  "settings": [
   {
    "name": "Pan of each half",
-   "sweet": "30 to 70 %",
-   "range": "0 to 100 %",
+   "sweet": "10 % each way for a hint, up to 50 % for full width",
+   "range": "0 to 100 % each way",
    "below": "mono",
-   "above": "the two ears hear two instruments on headphones",
-   "moves": "full for effects and for the drop",
-   "basis": "estimate"
+   "above": "on headphones the two ears hear two instruments",
+   "moves": "more than 50 % only as an effect. On a finished bass stay near 10 to 25 %",
+   "basis": "once"
   },
   {
    "name": "Level of each half",
@@ -72,7 +72,7 @@
   },
   {
    "name": "Width by section",
-   "sweet": "20 to 40 % verse, 70 to 100 % drop",
+   "sweet": "10 to 25 % verse, 40 to 50 % drop",
    "range": "0 to 100 %",
    "below": "no lift into the drop",
    "above": "nothing left to open",
@@ -163,7 +163,9 @@
  "notes": [
   "Panning two equal copies left and right gives mono, only louder.",
   "It works best on complicated waves. On a plain saw it is audible but modest.",
-  "Delay and reverb behind it can be narrower than usual, since the source is already wide."
+  "Delay and reverb behind it can be narrower than usual, since the source is already wide.",
+  "At equal level the wide version seems a little louder and livelier. Match the loudness before you decide that it is better.",
+  "A split made by a warp stays when table or position change and can be laid over a finished patch in a minute. Harmonics deleted in the wave have to be deleted again in each new table."
  ],
  "related": [
   "stereo-width",

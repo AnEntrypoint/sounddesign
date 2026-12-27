@@ -63,7 +63,7 @@
   },
   {
    "name": "Odd and even split, pan of each side",
-   "sweet": "20 to 100 % of hard left and right, on one control",
+   "sweet": "10 % each side for a hint, up to 50 % each side for full width, on one control",
    "range": "0 to 100 %",
    "below": "original mono",
    "above": "full width, distracting on headphones",

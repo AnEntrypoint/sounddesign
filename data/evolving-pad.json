@@ -208,7 +208,8 @@
   "Low cut before the last common reverb, not behind it.",
   "Give level and cutoff two separate envelopes. With a shared one the brightness follows the loudness exactly, and the pad does not breathe.",
   "A pad that lost its power with the low cut: leave more of the lows in and duck them on each kick. It keeps its weight, and the kick is free.",
-  "Several plain sounds as one large pad: layered-pad."
+  "Several plain sounds as one large pad: layered-pad.",
+  "Too dark? Raise the quiet sines before you open the low-pass. Harmonics 2 and 4 are octaves and neutral. Harmonic 3 adds a fifth to every note, and with a second and a third in the chord that soon crowds."
  ],
  "related": [
   "layered-pad",

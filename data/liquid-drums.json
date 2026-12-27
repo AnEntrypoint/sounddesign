@@ -15,7 +15,7 @@
   "Hit accent: let the drum trigger a short envelope of 40 to 150 ms that pushes the shift upward by a small amount.",
   "Put one short random delay before the shifter and one after it, 5 to 25 ms, 30 to 60 % feedback, each at about 50 % mix. The first leaves a metallic tail, the shifter then makes it flow.",
   "Low cut the end, lift a high shelf by 2 to 4 dB.",
-  "Put wobble, sweep, accent and shift on four controls and record several minutes by hand."
+  "Put wobble, sweep, accent and shift on four controls and record several minutes by hand. Listen to each movement alone once, then ride them together."
  ],
  "settings": [
   {

@@ -173,7 +173,8 @@
   "High-pass, band-pass and peak filters are no choice for the main bass.",
   "Let the envelope push the cutoff only upward from the base. Sustain then reads directly as how far above the floor the note rests. A depth that goes both ways hides that.",
   "Turn phase randomness off before you set the curve. Every hit is then the same and you hear only your own change.",
-  "The second, short envelope on the same cutoff is only an accent: shorter decay and smaller amount than the first, set while the bass plays. The first keeps the body, so the punch changes and the tone does not. It helps most in a synth without drawn curves."
+  "The second, short envelope on the same cutoff is only an accent: shorter decay and smaller amount than the first, set while the bass plays. The first keeps the body, so the punch changes and the tone does not. It helps most in a synth without drawn curves.",
+  "Set the decay only while the sixteenths run at tempo with the kick. A single held note tells little about it."
  ],
  "related": [
   "rolling-psytrance-bass",

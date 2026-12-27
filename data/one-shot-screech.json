@@ -96,6 +96,15 @@
    "above": "fills the space for the next shot",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Distance from one new shot to the next",
+   "sweet": "2 bars",
+   "range": "1 to 8 bars",
+   "below": "echoes run into the next shot and the loop shows",
+   "above": "forgotten",
+   "moves": "two different shots in turn may stand closer",
+   "basis": "once"
   }
  ],
  "right": [

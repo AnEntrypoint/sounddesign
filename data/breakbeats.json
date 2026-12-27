@@ -190,7 +190,7 @@
   "Old fast breaks and sped-up voices come from short sampler memory: sounds were recorded fast to fit. Working inside that limit leads to that style.",
   "A sub oscillator under the slices replaces a weak recorded kick.",
   "Shorten the ends of all samples until none runs over the snare. That alone tidies a groove.",
-  "How to find the slices: the grid for programmed loops, transients for played ones, pitch changes for a piano or a melody. Set the sensitivity just under the highest peaks, then delete false slices and add missing ones by hand.",
+  "How to find the slices: the grid for programmed loops, transients for played ones, pitch changes for a piano or a melody. Set the sensitivity just under the highest peaks, then delete false slices and add missing ones by hand. Bring the loop to full level first, so that one sensitivity suits all loops.",
   "One sampler with all slices beats one sampler per slice: envelope, speed and filter change for the whole break in one move, with exceptions drawn on top. Separate pads only when each hit needs its own effects.",
   "Stop at the end of the slice for tight chops, play on to the end of the file for a natural loop with other entry points, loop the slice for rolls.",
   "Grit of old samplers: mild saturation, a slight random deviation, fewer bits.",

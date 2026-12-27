@@ -141,7 +141,8 @@
   "With look-ahead even a hard squeezed mix keeps the ticks of its transients.",
   "An ordinary compressor hardly pulls a sound to silence, since its reduction hangs on the level of the trigger. That is why drawn curves became the usual tool.",
   "Save the tick chain as one preset. It serves every project.",
-  "What a small ducker can not do is mostly solved by what you feed it."
+  "What a small ducker can not do is mostly solved by what you feed it.",
+  "Keep the kick in a group of its own and take every trigger from that group. Kicks can then be swapped or layered and nothing else has to be patched again."
  ],
  "related": [
   "sidechain-and-pumping",

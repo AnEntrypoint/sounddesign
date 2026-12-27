@@ -173,7 +173,8 @@
  "notes": [
   "To fake a wind instrument ask what moves on the player, then give that one movement to a resonant filter.",
   "Found objects near the real instrument, a longer tube for example, save much synthesis.",
-  "An oscillator that feeds a reverb for a pad still needs a fixed note, the root. Left alone it sits out of key."
+  "An oscillator that feeds a reverb for a pad still needs a fixed note, the root. Left alone it sits out of key.",
+  "Textured and granular beds: one long root, the movement is inside the sound. A plain synth pad stands still in tone, so there the notes should move. Both at once is muddled."
  ],
  "related": [
   "evolving-pad",

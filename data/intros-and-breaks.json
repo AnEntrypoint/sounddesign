@@ -88,6 +88,15 @@
    "above": "people turn up the volume, then get hurt",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Place of the first break, psytrance",
+   "sweet": "just before minute 3",
+   "range": "minute 2 to 4",
+   "below": "the groove has not settled",
+   "above": "the build is stale",
+   "moves": "break where the build already feels as if something has to change",
+   "basis": "once"
   }
  ],
  "right": [

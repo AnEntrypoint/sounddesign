@@ -184,7 +184,10 @@
   "If a tool will not do a job ask what the job is in the end, not what the block is called. An oscillator at 0 Hz is a stopped LFO, a looping envelope is an LFO with two slopes, an LFO at the speed of the note is FM.",
   "The same LFO on two targets, straight or turned over, sounds deliberate. One LFO for each is more chaotic. Choose on purpose.",
   "When you swap the source of a hub check whether the new one goes one way or both ways, or all targets shift.",
-  "Several LFOs and step rows added into ONE signal and sent to one target give a movement no single LFO has, and it stays in time. Scale each of three sources to about a third, or the sum sticks at the ends. One slow, one stepped and a little chance are usually enough. Estimate: the scaling."
+  "Several LFOs and step rows added into ONE signal and sent to one target give a movement no single LFO has, and it stays in time. Scale each of three sources to about a third, or the sum sticks at the ends. One slow, one stepped and a little chance are usually enough. Estimate: the scaling.",
+  "Too few lanes per note? Turn one per-note expression into a control that the synth does read, the modulation wheel for example, and route it inside. Pan needs a lane that goes both ways. Watch what really arrives: host and synth may give the same lane different names.",
+  "A knob that moves on the screen is redrawn about 30 times a second, far too slowly for a short envelope. Send the modulator to a scope: there you see its length, its bend and its clicks.",
+  "Two layers that need exactly the same depth: put one control on both for the search, find the value by ear, type it into both and free the control again."
  ],
  "related": [
   "macros-and-playable-range",

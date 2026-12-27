@@ -135,6 +135,11 @@
    "hear": "You can't go back",
    "cause": "Source deleted",
    "fix": "Keep patch and notes muted beside the audio"
+  },
+  {
+   "hear": "The print sounds plain, as if the filter were missing",
+   "cause": "A bypassed or half open filter still lets the dry sound past the chain",
+   "fix": "Mute every dry path and listen to the exact signal that will be printed"
   }
  ],
  "variants": [

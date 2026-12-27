@@ -126,7 +126,8 @@
  ],
  "notes": [
   "A pad that seems a little too dry gains air and grain from a granular layer an octave up, mixed low, in FRONT of its reverb.",
-  "Save each stage you like before you go on. The first good version is easily lost under the second."
+  "Save each stage you like before you go on. The first good version is easily lost under the second.",
+  "If one layer is too shrill close a filter on this layer only and leave the common one open."
  ],
  "related": [
   "evolving-pad",
