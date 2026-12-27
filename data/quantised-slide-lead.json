@@ -142,7 +142,15 @@
   },
   {
    "name": "Every step a new note",
-   "change": "In place of a bend each scale step that the wheel crosses starts a new note. It works whatever the bend range of the synth, and a random velocity per note, 5 to 20 % of the cutoff travel (estimate), gives each note another tone. The attacks come very fast, so it suits patches without a click at the front. For patches with a strong attack take the real bend, which does not start again, with the same range in sender and synth, for example 24 and 24."
+   "change": "In place of a bend each scale step that the wheel crosses starts a new note. It works whatever the bend range of the synth, and a random velocity per note, 5 to 20 % of the cutoff travel (estimate), gives each note another tone. The attacks come very fast, so it suits patches without a click at the front. For patches with a strong attack take the real bend, which does not start again, with the same range in sender and synth, for example 24 and 24. With glide on, these new notes slide into each other: wobble the wheel freely over ONE held key and lines turn and flow off the grid, in key all the same. Phrygian suits it as well as harmonic minor."
+  },
+  {
+   "name": "Two filters on the second wheel",
+   "change": "A band-pass and a high-pass, both cutoffs on one wheel. If both rise in the same straight way there is an ugly place in the middle where they leave a notch. Give each its own path: one goes from A to B, the other from A to B and back to A. Now every place of the wheel has its own tone. Without hands: two slow random values."
+  },
+  {
+   "name": "Gesture without a hand",
+   "change": "A smooth random curve, caught at uneven times, 2 to 8 a second, snapped to the scale, glide behind it. Record several takes and keep the best phrase. Estimate: the rate."
   }
  ],
  "notes": [

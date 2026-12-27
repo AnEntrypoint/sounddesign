@@ -217,6 +217,10 @@
   {
    "name": "One key for 32 bars",
    "change": "A patch of several dark layers inside one synth, each changing at another slow speed, on a few macros, holds the whole intro on the root. Keep such patches in a folder. Put 32 empty bars before each unfinished track and step through them: a fitting intro takes ten minutes."
+  },
+  {
+   "name": "Pulse without drums",
+   "change": "For beatless pieces and calm breaks. A pluck with a clear, textured front plays an arpeggio over the notes of the pad, 1/8 or 1/16, decay 100 to 300 ms, strengths at random between 40 and 100. It is melody and percussion in one. Over a bare pad loop one foreign hit, a plucked string for example, on the first beat of every second bar is enough detail: another sound each time, with a long echo. Decide beforehand that no drums will come, or habit adds them. Not for a floor that waits for a kick. Estimate: the numbers."
   }
  ],
  "notes": [
@@ -251,7 +255,8 @@
   "pre-drop",
   "chords-and-voicing",
   "track-structure",
-  "build-ups"
+  "build-ups",
+  "velocity-and-ghost-notes"
  ],
  "terms": [
   "breakdown",

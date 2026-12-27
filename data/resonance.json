@@ -209,7 +209,8 @@
   "Saturation inside the resonance decides the kind of ring. Clean: a liquid sine that may spike by 10 to 20 dB (estimate). Hard or folding: the peak stays in place and grows harmonics, for aggression. Very soft: hardly any ring, and all of it in the lows.",
   "Up to about 80 % resonance digital and analog filters are hard to tell apart. Between 80 and 100 % the interesting sounds begin, and often a harsh region at 3 to 6 kHz. Raise it, then watch that band.",
   "A filter that rings by itself, played low with key tracking and a very little envelope on the cutoff, is a drum machine type of bass with a click at its start.",
-  "A narrow band-pass on an FM or distorted lead becomes unbearable while it passes roughly 1 to 5 kHz, where the ear hears screams. Less resonance there, or dynamic-eq."
+  "A narrow band-pass on an FM or distorted lead becomes unbearable while it passes roughly 1 to 5 kHz, where the ear hears screams. Less resonance there, or dynamic-eq.",
+  "What people call analog in software is often only a random start phase, which a bass does not want. The real difference shows in the filter: a good model stays full at high resonance, a plain one thins out to a whistle. Modular and hardware say nothing about it, much of that gear is digital."
  ],
  "related": [
   "filters-and-key-tracking",

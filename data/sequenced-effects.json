@@ -171,6 +171,10 @@
   {
    "name": "Stutters under one filter",
    "change": "Print the source first. Loop or stutter effects on 8 to 10 slots of a step sequencer for effects, each with another repeat time, order by chance. Over ALL steps one double filter with a drawn, slower cutoff curve of 1 to 4 bars. The stutters change quickly and the filter holds them together. Estimate: curve length."
+  },
+  {
+   "name": "Glitch take from raw tables",
+   "change": "Two or three oscillators on noisy tables, for example tables made from files that are no sound at all. A held random value at 1/16 picks the position, a second one which oscillator is heard. Behind it a step row of effects with random settings, then strong multiband compression. Record 5 to 10 minutes and cut out the good moments. The choice of tables decides more than any setting. When more compression changes nothing the sound is as dense as it gets. Estimate: rate and minutes."
   }
  ],
  "notes": [

@@ -160,6 +160,10 @@
   {
    "name": "Drum grid",
    "change": "Rolls and tapped percussion in the holes of a five-note bass. See polyrhythm-and-swing."
+  },
+  {
+   "name": "One held tone, two rhythms",
+   "change": "One FM voice on ONE long note. Split its output to two amplifiers, each opened by its own evenly spread row, 5 and 7 hits over 16 for example, decay 40 to 120 ms. One goes left, one right, 50 to 80 %, and a main stab of another kind stays in the centre. A different filter in front of each amplifier makes two sounds of them. A common stereo echo behind. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -168,7 +172,8 @@
   "A mark for each role by colour makes the picture of the grid readable, and errors visible.",
   "Place extra snares by trying positions while the loop runs: each a little transposed and a little off its place. Stay on sixteenths, thirty-seconds only for a short roll at the end of a phrase.",
   "For one hit mute the others and loop only its beat: many more repeats a minute, so choices come faster. Judge the result in the full loop.",
-  "Which sounds belong? Full-on and night music: mostly synthetic, with one or two strange, voice-like ones. Acoustic instruments and organic texture belong to progressive and psydub. Rich chords matter little in full-on, they are the language of film music."
+  "Which sounds belong? Full-on and night music: mostly synthetic, with one or two strange, voice-like ones. Acoustic instruments and organic texture belong to progressive and psydub. Rich chords matter little in full-on, they are the language of film music.",
+  "A safe first cast for a main groove is one of each: a grinding FM sound, an acid stab, a vowel stab. Three kinds of tone, one rhythm."
  ],
  "related": [
   "grid-synth-stabs",

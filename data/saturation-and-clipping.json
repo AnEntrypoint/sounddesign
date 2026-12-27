@@ -163,6 +163,10 @@
   {
    "name": "Hard clip that keeps its punch",
    "change": "For a drum bus. Gain up, a clipper at 0 dB, gain down by the same: pushing into a fixed clipper is the same as lowering its threshold. One control on both gains, from 6 dB, which is hardly heard, to 30 dB. Bend the curve of the second gain by ear until the loudness stays equal, since clipping does not raise the level in proportion. Transient shaping, attack up and sustain down, joins only in the last part of the travel. Then mix the dry drums back in for body."
+  },
+  {
+   "name": "Colour of a filter without its cut",
+   "change": "A driven filter colours, but it also cuts and turns the phase. On one band of a split set it to notch and put the notch where this band holds nothing, below 100 Hz on a band above 500 Hz for example (estimate). What remains is nearly only the drive."
   }
  ],
  "notes": [

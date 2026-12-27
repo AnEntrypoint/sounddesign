@@ -143,7 +143,9 @@
   "Quantising after a slow take does no harm, but often it is not needed.",
   "Print the good take at once when chance is involved, or use random values from a fixed seed. See random-per-note.",
   "People tense up as soon as recording runs. Jam along first and fetch the last played notes from the memory of the program. It works for knob moves too. Quantise afterwards.",
-  "Duplicate the part, record another cutoff ride on each copy, change between them against the track. Comparing beats polishing the first one."
+  "Duplicate the part, record another cutoff ride on each copy, change between them against the track. Comparing beats polishing the first one.",
+  "Where touch shapes the sound, on keys that feel pressure or on a string, learn the shapes of ONE key well and transpose for the rest. The same patch played from a plain grid seems poorer, since nobody shapes the notes: draw each one its own level and cutoff curve.",
+  "Keep the recorder armed all the time. The best take is the one before you pressed the button."
  ],
  "related": [
   "live-performance",

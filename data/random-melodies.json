@@ -87,6 +87,11 @@
    "hear": "The best phrase is gone",
    "cause": "no memory and no recording",
    "fix": "Record notes from the start, use a loop that can be locked"
+  },
+  {
+   "hear": "Notes slide or change at senseless moments",
+   "cause": "the random value runs free, or only the level is on the clock",
+   "fix": "Hold it with the same clock that opens the level"
   }
  ],
  "variants": [
@@ -148,7 +153,8 @@
   "Three controls describe a random melody: SPREAD, how far notes jump, 0 is one note; BIAS, more low or more high ones; STEPS, from gliding through free to snapped to ever fewer notes. Tune the oscillator to the root of the bass first, then open the spread slowly.",
   "In place of a full scale allow only the few notes you like. The result is still chance and nearly always fits.",
   "Random for a groove needs a wide range and big jumps. A source that repeats small patterns or stays in a narrow, high range kills the groove.",
-  "Which helper? A step generator that repeats its result is enough for acid and psychedelic riffs, and its notes can go to any synth. Music that lives from chord changes, film-like pieces above all, gets more from a scale and chord assistant that offers a whole row."
+  "Which helper? A step generator that repeats its result is enough for acid and psychedelic riffs, and its notes can go to any synth. Music that lives from chord changes, film-like pieces above all, gets more from a scale and chord assistant that offers a whole row.",
+  "No notes arrive on the track you record from a generator? Many have a switch of their own for sending notes. Afterwards cut overlapping notes and lend the clip to other instruments."
  ],
  "related": [
   "probability-and-sequencers",

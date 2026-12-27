@@ -156,6 +156,11 @@
    "hear": "Limiter bites early, though the bass is not loud",
    "cause": "the wave leans to one side of the zero line, so one half reaches the ceiling first",
    "fix": "Loop the bass, look at a scope, even it out with a high-pass below 20 to 30 Hz, a bias shift or another start phase (estimate)"
+  },
+  {
+   "hear": "A drum does not speak",
+   "cause": "the lead over it is too loud",
+   "fix": "Turn the lead down before you EQ the drum"
   }
  ],
  "variants": [
@@ -197,7 +202,8 @@
   "Start new channels low, so there is always room to go up. Only finished masters stay at their own level.",
   "Level between stages does not matter in floating point, except for effects that copy analogue gear. They want an average of about -18 dBFS, see mix-bus-and-mastering. Bringing every print near 0 dB peak before its fader does not make it sound better either. It only makes the work easier, since synths come in loud, their prints soft and bought samples very loud.",
   "Clipping group by group, with one gain in front of all: group-clipping.",
-  "The rule to keep the output empty comes from recording bands, where each element has to stay clean. In electronic music the loud bass and groove are part of the composition, so hearing something near the final loudness may guide decisions. Know the rule, then choose."
+  "The rule to keep the output empty comes from recording bands, where each element has to stay clean. In electronic music the loud bass and groove are part of the composition, so hearing something near the final loudness may guide decisions. Know the rule, then choose.",
+  "Give kick and bass the same meter level in EVERY project and only then set the monitors to the loudness you are used to. Otherwise each new layer goes in louder than the last and in the end all has to come down."
  ],
  "related": [
   "kick-and-bass-fit",

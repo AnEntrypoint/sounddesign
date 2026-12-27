@@ -156,6 +156,10 @@
   {
    "name": "Top loop without samples",
    "change": "Hats and snares from a synth voice each, its level opened by a drawn pattern LFO. One control moves the PHASE of several of these patterns in steps of a sixteenth: the hits land in other places and the loop is a new one, or a fill. Back to 0 for the plain groove."
+  },
+  {
+   "name": "Plain kit through a wild echo",
+   "change": "A bare kick, a bare snare and a hat, each on its own evenly spread rhythm, mixed to ONE signal. Then an echo in which nearly every setting is moved by chance, time and range above all, new values each 1/8 to 1/2, feedback 20 to 50 %. Then a reverb with one or two moving settings. All interest is in the effects, so keep the drums primitive. For broken, experimental beats, not over a steady kick. Low cut the return at 150 Hz if a bass plays. Estimate: all numbers."
   }
  ],
  "notes": [
@@ -177,7 +181,8 @@
   "sequencer-logic",
   "hi-hats-and-noise",
   "resonators-as-effects",
-  "drum-rolls-and-fills"
+  "drum-rolls-and-fills",
+  "echo-effects"
  ],
  "terms": [
   "glitch drums",

@@ -216,7 +216,8 @@
   "Some delays click and tear when their time moves, others follow without a break. The first kind is for glitch, the second for bends, strings and grain-like clouds. Test which kind you have before you build on it.",
   "Comb, flanger, chorus, phaser, echo and string model are one thing at different times. A short time tuned to a note with feedback is a resonator, a longer one an echo. Nearly any time effect can be tuned and played.",
   "To tune a flanger as a string: own rate 0, no offset between the sides, delay time following the key fully, base at a multiple of 12 semitones from the root.",
-  "Pitch bend has no effect when it moves only the exciter. Send the bend to the comb frequency as well."
+  "Pitch bend has no effect when it moves only the exciter. Send the bend to the comb frequency as well.",
+  "The same tone without a tuned comb: set an echo to exactly one period of the note, 1000 / Hz in ms, render it and load one cycle as a wave. On hardware the delay time only plays a scale if its input follows 1 volt per octave, so test two octaves with a tuner first."
  ],
  "related": [
   "string-models",

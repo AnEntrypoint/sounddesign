@@ -101,6 +101,11 @@
    "hear": "Bass and chord collide when the line moves",
    "cause": "voices cross into the low octave",
    "fix": "Transpose the part, or let the bass play only the accents"
+  },
+  {
+   "hear": "A minor line sounds bright, nearly major",
+   "cause": "fifths stacked on each note of the lead",
+   "fix": "Check the stacked notes before you change the melody, take the fifth off the notes where it leaves the scale"
   }
  ],
  "variants": [
@@ -177,7 +182,8 @@
   "A chord on each key and a name on it: progressions are then written as single notes. Store the set and transpose it. Begin with minor triads and versions with one note moved up.",
   "The chord part can also feed its own arpeggio: its notes in 1/16 or 1/32 over a few octaves, with echo, printed.",
   "Chords cost time. On one note a track is quick, since everything sits on it. With a moving bass each section has to keep power, hook and mood by itself. Keep kick, bass and drive exactly as hard as in a hard track, then even a sweet tune does not turn soft. It is worth it: more people stay, and older psytrance had more such changes.",
-  "Parallel chords: record ONE chord and play the sample at other pitches. All voices move by the same interval, so some notes leave the scale, and that is the sound of early rave, house and jungle. Far simpler than writing each chord, and wrong where the harmony shall flow."
+  "Parallel chords: record ONE chord and play the sample at other pitches. All voices move by the same interval, so some notes leave the scale, and that is the sound of early rave, house and jungle. Far simpler than writing each chord, and wrong where the harmony shall flow.",
+  "A quick start: let a generator write chords from the scale, then move single notes by ear until the row is yours. Repeated chord hits stay alive with strengths that differ from hit to hit."
  ],
  "related": [
   "melody-and-scale",

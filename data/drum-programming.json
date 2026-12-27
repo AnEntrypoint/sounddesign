@@ -143,13 +143,18 @@
   {
    "name": "Accent on the weak hand",
    "change": "Rare and harder to play. As a single surprise."
+  },
+  {
+   "name": "Slow played break",
+   "change": "A recorded kit in which each strength is another recording. Anchors at full strength: kick on 1, snare on 2 and 4. At a slow tempo, 70 to 100 BPM, fill ALL other steps with soft hits of 20 to 50, delete what disturbs and vary the rest at random. Leave out an expected hit now and then, the ear hears it anyway. Something small changes in each round, a hat bell in one round only. Too busy? Move half of the additions to the second round. Toms with tail and sustain down, so that no sub rings. Estimate: the numbers."
   }
  ],
  "notes": [
   "Expect ugly results among the ghost notes. Try many, keep the few good ones.",
   "Learn each idea alone and overdone, then use it small.",
   "Beats played by hand on pads or with sticks at an easy tempo, then warped to the track, bring all this by themselves. The controller has to answer to how hard you hit, and the sound too. See playing-parts-in.",
-  "Fast switching of the drawing grid between 1/16, 1/32 and 1/64 while you write brings rolls in passing."
+  "Fast switching of the drawing grid between 1/16, 1/32 and 1/64 while you write brings rolls in passing.",
+  "A soft hit is another sound and not a quieter one: it needs its own recording or a darker tone, and repeats need two or more samples in turn. One snare with many layers beats a folder of single snares, a drummer has only one. Snare and rim struck together are hard to believe."
  ],
  "related": [
   "velocity-and-ghost-notes",
@@ -158,7 +163,8 @@
   "drum-rolls-and-fills",
   "percussion-loops",
   "breakbeats",
-  "playing-parts-in"
+  "playing-parts-in",
+  "snare-synthesis"
  ],
  "terms": [
   "drum pattern",

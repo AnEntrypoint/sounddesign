@@ -169,6 +169,10 @@
   {
    "name": "Two running leads thinned out",
    "change": "Both lines play through 32 bars and it is too much. Park a copy. Delete the last 16 bars, cut the rest on the grid and take out pieces so that holes of 3 to 4 sixteenths stay. Shift the pieces until the leads take turns. Now on the group: echo of 6 sixteenths, feedback raised to 50 to 65 % (estimate). Its tail closes the holes and both read as one line with two voices. On the full line the same echo would be mush. The melodic lead may have echo and reverb, the FM one only reverb, so each stands in its own room."
+  },
+  {
+   "name": "Pure tone as a stranger",
+   "change": "One bare sine, a new random pitch on each note, 60 to 200 ms, a few notes and then a long rest. All else is in key and rich in overtones, so a pure tone off the scale stands out without being loud. Transpose the group until it no longer disturbs. Late in the last main part it already points to the break. Estimate: the ms."
   }
  ],
  "notes": [

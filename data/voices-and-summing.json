@@ -106,6 +106,11 @@
    "hear": "Slides are gone",
    "cause": "More than one voice",
    "fix": "Back to one voice, legato"
+  },
+  {
+   "hear": "Playback stops as soon as the pad plays",
+   "cause": "chord notes times unison times spectral table changes and heavy filters: one patch held 72 voices at once",
+   "fix": "Switch tracks off one by one to find it. Halve the unison, then print it. Do not keep a loaded synth only as a source of notes, a clip does that for nothing"
   }
  ],
  "variants": [

@@ -190,6 +190,10 @@
   {
    "name": "Every pluck a swell",
    "change": "A sine with a short pluck, 80 to 200 ms, sparse notes. Reverb of 3 to 6 s, mostly wet, FIRST, then a buffer effect that plays its live input backwards in pieces of 1/4 to 1 bar. Because the tail was washed out before it was turned round there is no hard edge, only blooming. Pieces of 1/16 and less give a skipping disc. Estimate: all numbers."
+  },
+  {
+   "name": "Whole phrase turned round",
+   "change": "Print a finished phrase of 4 or 8 bars, plucks, grains and echo together, and play it backwards as the second version. Strikes become swells that are sucked away, while key and density stay, so it fits at once. For ambient pieces and calm sections, without the drums."
   }
  ],
  "notes": [

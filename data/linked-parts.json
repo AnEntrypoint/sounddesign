@@ -101,6 +101,10 @@
   {
    "name": "Automation as an instrument",
    "change": "A handful of finished moves, open in 8 bars, close in one, wobble, dip before the drop, each in a block. Place them on any part."
+  },
+  {
+   "name": "Pad clip that feeds the arpeggio",
+   "change": "Send the notes of the pad to a second synth with an arpeggiator in front of it, or to a hardware one. Change a chord once and the arpeggio follows by itself."
   }
  ],
  "notes": [

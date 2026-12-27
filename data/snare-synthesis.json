@@ -209,7 +209,8 @@
   "Make drums in batches, in a session of 20 to 30 minutes of its own: inside a running track each failed try costs momentum. Save the finished snare as a template, make many variants in one sitting, throw most of them away the next day.",
   "Partials that are stretched, not whole multiples, are what the ear takes as a skin instead of a string.",
   "Strength should change more than level: much on the tone part, little on the noise, and a little on the decay, about a fifth of its range. Hard hits then open.",
-  "Name the controls of a drum patch by what you hear and let each move two or three settings: transient (less FM envelope, higher pitch), tight, tone (filter), dirt, decay (level decay, a little sustain, release). One patch then gives a whole kit."
+  "Name the controls of a drum patch by what you hear and let each move two or three settings: transient (less FM envelope, higher pitch), tight, tone (filter), dirt, decay (level decay, a little sustain, release). One patch then gives a whole kit.",
+  "For breaks a high, short snare of the piccolo kind stands out better than a deep one: body end near 200 Hz or above, 60 to 100 ms (estimate). A recorded one that is too low may simply be tuned up."
  ],
  "related": [
   "snare-processing",

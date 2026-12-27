@@ -197,6 +197,10 @@
   {
    "name": "Chord scored note by note",
    "change": "Three or four saw voices, 2 detuned copies each, plus a sine sub, low-pass. Every note of the chord gets its own curves, written together with the notes and not afterwards. High note: starts at a low cutoff, 300 to 600 Hz, and opens over 1 to 3 s. Another note closes at the same time. Detune: 12 to 25 cents on the low notes, reese-like, 2 to 6 on the high ones, and rising toward the END of a note for a brass-like swell. Sub: up on the one note that is the root, down on all others, so the low end stays one voice and can be handed over. Vibrato 4 to 6 Hz faded in late, at another speed on each note. Then scale all curves down by a quarter. Echo, octave-up shimmer and reverb. Estimate: all numbers. How to route it stands in voices-and-summing."
+  },
+  {
+   "name": "Saw that dives under the finger",
+   "change": "One low saw and a low-pass, nothing more, into a very large reverb of 8 to 15 s at 40 to 60 %. Every note gets its own dive and rise of the cutoff, by key pressure, by hand or drawn: 1 to 3 octaves within 1 to 4 s. Slow single notes and wide minor chords, for the dark film synth of the early eighties. Without that movement it is only a saw. Estimate: all numbers."
   }
  ],
  "notes": [

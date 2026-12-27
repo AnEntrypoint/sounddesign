@@ -183,6 +183,10 @@
   {
    "name": "Siren, cut and then echoed",
    "change": "A square or saw, pitch moved by a slow triangle of 0.2 to 2 Hz over 7 to 24 semitones, band-pass, one or two minutes printed DRY while you turn speed and depth. Cut the pieces where the sweep stands right. Only then the echo, 3/16 or 1/4, feedback 60 to 80 %, high cut 3 kHz: now the repeats belong to the chosen piece and not to what came before it. Estimate: all numbers."
+  },
+  {
+   "name": "Pluck that jumps between ranges",
+   "change": "A plain melody on a pluck: two oscillators at one pitch, one moving the other, the FM depth, a low-pass and the level all closed by the SAME envelope, 80 to 250 ms. Then a stereo echo locked to the clock. One random value moves its time by tiny steps, 1 to 3 %. A second one, new each 1/8 or 1/4, jumps between RANGES: a few ms, which is a comb, 20 to 60 ms, and 1/16 to 1/4. The jumps make retriggers, grains and leaps in pitch while the tune stays simple. Feedback 30 to 50 % and NOT moved by chance, or it runs away. For the melodic break the same patch with time and feedback still. Print both: wild pieces for the breakdown, the calm take for the tune. Estimate: all numbers."
   }
  ],
  "notes": [

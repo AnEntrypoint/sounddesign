@@ -187,6 +187,10 @@
   {
    "name": "Pitch glitch from tiny slices",
    "change": "For the last beats before a drop. Take the tail of a rendered lead, keep every second sixteenth and cut each to a different tiny length, 3 to 25 ms (estimate). Repeat each slice end to end until its gap is full. A slice of 5 ms repeated is a tone of 200 Hz, so the lengths make the pitches. Off the grid is fine here. Swap the order by ear and set the last block to 1/64 on the grid, so that the groove locks before the drop. Equal lengths sound static. No take can be repeated exactly, so aim for the type."
+  },
+  {
+   "name": "Long random take as notes",
+   "change": "Trim the take exactly to whole bars first, or every slice sits off the beat. Cut it in eighths, one slice per key, and lay the notes in their old order: it plays as before. Now mute, repeat and move single notes. Material by chance, rhythm by decision."
   }
  ],
  "notes": [

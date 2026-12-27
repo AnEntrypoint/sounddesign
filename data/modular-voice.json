@@ -180,7 +180,9 @@
   "One rich analog pair for cross modulation and folding gives the colour, all other voices may be digital. Raw oscillators mono in the middle, textures at the sides.",
   "Kick, snare and voices that share LFOs and envelopes move as one piece. That is how a single system makes a whole jam.",
   "Mute a voice in its trigger line and not in its audio: the last tail rings out and the voice comes back in time.",
-  "Before you unplug a good patch print single hits, then turn a few controls and print more versions. The patch never comes back, the hits do."
+  "Before you unplug a good patch print single hits, then turn a few controls and print more versions. The patch never comes back, the hits do.",
+  "A wild patch is mostly cured by LESS depth and not by another source. A small passive attenuator in the cable does it where no level control is free.",
+  "When you can no longer say what the patch does record it and stop there. To mend or explain it turn all effects off and bring them back one at a time."
  ],
  "related": [
   "sequencer-logic",

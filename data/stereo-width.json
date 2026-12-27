@@ -197,7 +197,7 @@
   },
   {
    "name": "One side a hair late",
-   "change": "For a thin single voice with wild movement, and for claps: copy one side and delay it by 5 to 25 ms. It turns wide and fat. Under about 1 ms it only shifts the place, over 30 ms it is an echo. Check in mono, since the sum gets a comb colour. It is the one time effect that may be printed before cutting."
+   "change": "For a thin single voice with wild movement, and for claps: copy one side and delay it by 5 to 25 ms. It turns wide and fat. Under about 1 ms it only shifts the place, over 30 ms it is an echo. Check in mono, since the sum gets a comb colour. It is the one time effect that may be printed before cutting. On a bass only for the top band, and safer with a dry mono lane beside the delayed one, both 3 dB down: the sum always keeps the dry part."
   },
   {
    "name": "Opens left, closes right",

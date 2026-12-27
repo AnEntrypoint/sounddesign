@@ -149,6 +149,10 @@
   {
    "name": "Quiet copy",
    "change": "A second layer of the same stab far down in level on the steps between the main hits."
+  },
+  {
+   "name": "Anchored arpeggio",
+   "change": "An arpeggio written out as notes, six in each pass for example. One or two of them, the top layer or the lowest, stay fixed at 100 to 120. All others go down to 25 to 60 and only THESE get random strengths. All notes random sounds random, random round a fixed anchor sounds played. A ping-pong echo doubles the effect: the strong notes jump from side to side in a rhythm of their own, the weak ones only shimmer. Estimate: the strengths."
   }
  ],
  "notes": [

@@ -180,7 +180,7 @@
   },
   {
    "name": "Attack by band",
-   "change": "A transient shaper that works per band. More attack in the LOW band only, then set length and release while that band plays alone. Bring each band back to the level it had: a low band that has grown by 3 dB is loudness and not punch. More attack in the TOP band gives the plucky click of progressive basses."
+   "change": "A transient shaper that works per band. More attack in the LOW band only, then set length and release while that band plays alone. Bring each band back to the level it had: a low band that has grown by 3 dB is loudness and not punch. More attack in the TOP band gives the plucky click of progressive basses. For a fast roll that already has enough low end do the opposite: a little more attack, or less sustain, on mids and highs, and nothing on the low band."
   },
   {
    "name": "Curve on a printed bass",

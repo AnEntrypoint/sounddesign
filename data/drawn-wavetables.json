@@ -148,6 +148,10 @@
   {
    "name": "Hardware tone traced by points",
    "change": "Record one long FM or hardware note, trace one cycle with curve points, then a second one from another moment. Let the editor MOVE the points from shape to shape and write the table. A pulse becomes a saw by its edge travelling, nothing cancels on the way, and a tone that was out of tune over the keys now follows them."
+  },
+  {
+   "name": "Pitch fall stored in the table",
+   "change": "Draw a wave, give it a falling pitch envelope and turn the whole patch into a table by resynthesis. The position is now the sweep. Use the table on one side of an FM pair, as modulator or as carrier, with a short pluck of 60 to 200 ms that also runs through the position. A warped hit for the end of a bar, or a pluck. Estimate: the ms and FM depth, begin at 20 to 40 %."
   }
  ],
  "notes": [

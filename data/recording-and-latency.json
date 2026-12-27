@@ -110,6 +110,11 @@
    "hear": "Hiss rises in the pauses although every send is closed",
    "cause": "a noisy echo or reverb box sits on a return, and compression or drive behind it lifts it",
    "fix": "A mute or level gate BEHIND the effect, closed while nothing rings. Check hiss with the drive on"
+  },
+  {
+   "hear": "Clicks in every take though the load is low",
+   "cause": "perhaps a disk that is nearly full",
+   "fix": "Free some space before you blame the interface"
   }
  ],
  "variants": [
@@ -131,7 +136,7 @@
   },
   {
    "name": "Synth in time by delaying the rest",
-   "change": "A hardware synth comes back late by converter, buffer and effects. Put a sample delay on the group of all SOFTWARE parts. Play kick and hardware sequence, look at both on a scope with a beat grid, start at 2000 samples and turn down until they meet, one setup needed more than 480. Fine-tune on the sixteenths. See time-alignment."
+   "change": "A hardware synth comes back late by converter, buffer and effects. Put a sample delay on the group of all SOFTWARE parts. Play kick and hardware sequence, look at both on a scope with a beat grid, start at 2000 samples and turn down until they meet, one setup needed more than 480. Fine-tune on the sixteenths. See time-alignment. Expect about twice the buffer, in and out, and more with a limiter that looks ahead or a stream in the path. For the test the synth plays a dry, short pluck. EVERY other channel has to pass the delayed group, or some play early."
   },
   {
    "name": "Tube preamp as the missing drive",

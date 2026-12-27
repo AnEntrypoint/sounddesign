@@ -185,6 +185,10 @@
   {
    "name": "Pluck broken between two rooms",
    "change": "A struck string or tuned resonator, single notes. First a short reverb of 1 to 2 s with an octave shimmer, 20 to 40 %, which gives each pluck a tail. Then a live stretch or grain effect at exactly half speed, so its copy is an octave lower and still in key, mixed about even with the input: the tail is chopped to grains. Last a big reverb of 5 to 10 s, 30 to 50 %. The first room feeds the chopper, the last one hides the edges. Estimate: all numbers."
+  },
+  {
+   "name": "Your own playing, held still",
+   "change": "Play the pad for about two minutes, print it, load it, stop the position and take single fragments. Stay on a stretch with ONE harmony, since a chord change under the head is mud. Switch the root detection of the player OFF: C then gives the recording in its own key, chords and all. With it on the player shifts the material to the key you press. That is right for single notes and mostly wrong for chords."
   }
  ],
  "notes": [
@@ -193,7 +197,8 @@
   "With one good set of values you can swap the file: another instrument with the same movement.",
   "Count the load: grains at once times unison times notes held. 30 grains, 16 voices and a chord of five are 2400 and choke a computer. About 7 grains is an ordinary value. Lower unison first.",
   "A still read point with a little wander does not sound musical on its own. Chords, slow movement of the place and an echo make it a pad.",
-  "Spread the voices over the TIME of the sample before you spread them over pitch. The pad stays in tune and still lives."
+  "Spread the voices over the TIME of the sample before you spread them over pitch. The pad stays in tune and still lives.",
+  "No second grain effect on a source that is grains already. A little sparkle on top and an ordinary large reverb are enough. A grain-type reverb is for plain sounds that lack haze."
  ],
  "related": [
   "granular",
