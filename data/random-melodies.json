@@ -92,6 +92,16 @@
    "hear": "Notes slide or change at senseless moments",
    "cause": "the random value runs free, or only the level is on the clock",
    "fix": "Hold it with the same clock that opens the level"
+  },
+  {
+   "hear": "Random lines rub although all is in the scale",
+   "cause": "Phrygian has the root beside its flat second, and overlapping voices or long rooms sound both",
+   "fix": "Plain minor or a pentatonic. The more overlap, the fewer neighbours a semitone apart"
+  },
+  {
+   "hear": "The caught loop holds only half as many different notes",
+   "cause": "The memory runs at another clock than the hold in front of it, so each value is written twice",
+   "fix": "One clock for both"
   }
  ],
  "variants": [
@@ -142,6 +152,14 @@
   {
    "name": "Dice between phrases",
    "change": "Not notes but written phrases are drawn by chance. Clips of two beats: the arpeggio upward, the same downward, the tune in 1/16, the tune in 1/8. Every beat one of them is picked at random and runs on from the current place. All of it stays composed, and the order is always new."
+  },
+  {
+   "name": "Random notes with the root in the gaps",
+   "change": "Spray random notes of the scale over the bar. Then choose a wide rhythm, for example note, two empty, note, one empty, and put every other step back on the root. A pedal line with few melody notes is left. Move whole sections by steps of the scale: down keeps it dark, three steps up can already sound too light. Over chord changes take plain minor."
+  },
+  {
+   "name": "Any key is right",
+   "change": "Load one acid or pluck hit on several keys of a sampler, each tuned to another note of ONE scale. Any key pressed at random is then in the scale. Record sparse stabs dry, move the hits until they sit in the track, then add very long echo and reverb."
   }
  ],
  "notes": [
@@ -154,7 +172,8 @@
   "In place of a full scale allow only the few notes you like. The result is still chance and nearly always fits.",
   "Random for a groove needs a wide range and big jumps. A source that repeats small patterns or stays in a narrow, high range kills the groove.",
   "Which helper? A step generator that repeats its result is enough for acid and psychedelic riffs, and its notes can go to any synth. Music that lives from chord changes, film-like pieces above all, gets more from a scale and chord assistant that offers a whole row.",
-  "No notes arrive on the track you record from a generator? Many have a switch of their own for sending notes. Afterwards cut overlapping notes and lend the clip to other instruments."
+  "No notes arrive on the track you record from a generator? Many have a switch of their own for sending notes. Afterwards cut overlapping notes and lend the clip to other instruments.",
+  "A caught row whose range or register should still change: put the level control for the range and the offset for the register BEHIND the memory and in front of the snap."
  ],
  "related": [
   "probability-and-sequencers",

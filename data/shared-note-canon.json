@@ -142,12 +142,25 @@
   {
    "name": "Tune and its shadow",
    "change": "A slow LFO or a random value is written step by step into a small memory and snapped to a scale. One voice reads the present note, the other the one BEFORE it, each with its own rhythm: the tune chases itself. Move the reading place with another slow source. If that source loops, the tune loops too."
+  },
+  {
+   "name": "One row, three speeds",
+   "change": "Copy one row of pitches to three voices. Bass: low, slow clock, few triggers. Middle: an octave up, a trigger pattern of its own. Top: two octaves up, one ping in a row of 15 steps. Only rhythm, octave and speed differ, so nothing clashes and the ear hears relation in place of clutter. Later move pan and low-pass of each voice slowly and apart."
+  },
+  {
+   "name": "Canon by late notes",
+   "change": "Delay the NOTES and not the audio: every voice plays the same row, one of them 2 steps late, another 3, the bass on time. Different notes of the row meet and form chords. More steps or a slower clock pull the voices further apart and the piece gets larger. A delay of a few ms would only thicken. With clips: shifted copies."
+  },
+  {
+   "name": "Row dealt to several instruments",
+   "change": "A pitch row of 8 steps, triggers in a row of 7, and a third row of 5 that chooses the SOUND of the voice for each note. 8 against 7 against 5 comes round only after 280 steps, and one melody seems to be played by several people. 85 BPM, one reverb. See random-instrument-line for the selector."
   }
  ],
  "notes": [
   "Make it playable at the end: outside only a path and a rate for each voice and one amount. Defaults at 1:1, so it starts simple.",
   "Without a modular tool do it with clips: write one bar of 16 notes, copy it, reverse the copy, shift it an octave, then loop one copy at 12 steps.",
-  "Several synths reading one set belong together at once, even with very different sounds."
+  "Several synths reading one set belong together at once, even with very different sounds.",
+  "Octaves may be added behind the scale snap. Any other distance goes in FRONT of it, and each copy is snapped to the same scale: the chord then changes with the note and stays in key. If it sounds awkward go back to octaves."
  ],
  "related": [
   "probability-and-sequencers",

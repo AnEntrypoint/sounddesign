@@ -130,7 +130,8 @@
   "A clipper on percussion keeps it lively and lets it stand louder at the same peak. It adds a little colour of its own.",
   "A mix without this work has higher peaks and still sounds quieter, and it makes the last limiter work much harder.",
   "The top of the wave becomes square as you go on. A look at the wave tells you how far you are.",
-  "Balance first, clip second, loudness last. A clipper does not repair a sound that is too loud."
+  "Balance first, clip second, loudness last. A clipper does not repair a sound that is too loud.",
+  "With many layers do not press every channel to full scale. A little clipping on kick, snare and bass, the rest of the loudness comes on the sum."
  ],
  "related": [
   "saturation-and-clipping",

@@ -138,6 +138,10 @@
   {
    "name": "Phrase with an endless echo for a break",
    "change": "A complex lead, a short phrase looped, the second pass slightly changed. Echo at dotted 1/4, ping-pong, 65 to 85 % feedback (estimate), filter and echo level automated. Print it, so that you can cut the echo clean at the break, restart the phrase or chop it."
+  },
+  {
+   "name": "Echo that becomes a second player",
+   "change": "Two or three lead notes into a ping-pong echo at dotted 1/4 with 85 to 95 % feedback (estimate): it can ring for a minute or two and shifts against the bar. Write down the pattern that the repeats make, the phrase and its shifted copies, as notes for another synth, in a loop as long as the echo time. Fade it in while the echo still runs, and the echo seems to turn into an instrument. One expression per note on the pan puts the notes of the left and right repeats on their sides in one patch. It also carries a thread of melody through a break that is only rhythm."
   }
  ],
  "notes": [

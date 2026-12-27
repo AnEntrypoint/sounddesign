@@ -116,6 +116,11 @@
    "hear": "Two copied blocks move together",
    "cause": "After copying, both are still tied to the same control",
    "fix": "Check the list of targets after each copy"
+  },
+  {
+   "hear": "A modulator does nothing in its upper half",
+   "cause": "The cutoff is nearly open at rest",
+   "fix": "Lower the base value first, then raise the depth"
   }
  ],
  "variants": [

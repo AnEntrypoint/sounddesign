@@ -118,6 +118,10 @@
   {
    "name": "Stay live",
    "change": "Main lead in search of its melody, parts whose tempo or key may still change, and everything that will be performed: keep the notes."
+  },
+  {
+   "name": "Rooms inside the print",
+   "change": "Try the sizes of reverb on sends. Once the blend is right rebuild it on the channel or group: a dry lane beside a small, a medium and a large room, each fully wet with an EQ and a level control IN FRONT of the room. Closing that control stops new sound and the tail rings out, as on a send, but now the print of the track contains the space."
   }
  ],
  "notes": [

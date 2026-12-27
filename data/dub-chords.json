@@ -130,6 +130,10 @@
   {
    "name": "Old instrument, new space",
    "change": "One short chord of a sitar, lute or zither, then the usual dub echo and nothing more. A bend on the last note closes the phrase. The hand-played front and the machine space make the whole effect."
+  },
+  {
+   "name": "Same chord, several rooms",
+   "change": "Print one chord and load it on four to eight keys, each with another send to echo and reverb: some hits stay dry, some drown. Write the rhythm by changing the key. For another root print the chord anew."
   }
  ],
  "notes": [

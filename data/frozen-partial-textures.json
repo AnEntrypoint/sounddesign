@@ -157,7 +157,7 @@
   },
   {
    "name": "Pad resynthesised from a pad",
-   "change": "A sample of a digital pad played by a spectral oscillator: the read point nearly still, 1 to 5 % slow drift, attack 200 to 800 ms, release 2 to 4 s, no legato, 4 to 8 voices so that chords and tails overlap, reverb behind it. Estimate: all numbers. Electronic sources mostly suit the spectral way and acoustic ones the grains of granular-cloud-pad, but try both."
+   "change": "A sample of a digital pad played by a spectral oscillator: the read point nearly still, 1 to 5 % slow drift, attack 200 to 800 ms, release 2 to 4 s, no legato, 4 to 8 voices so that chords and tails overlap, reverb behind it. Estimate: all numbers. Electronic sources mostly suit the spectral way and acoustic ones the grains of granular-cloud-pad, but try both. A single flute note works as well: hold the read point in one good frame, let a slow random move it a little, add an attack of its own. Pitch is free of time here, so a high flute two or three octaves down is a drone or a bass at full length."
   },
   {
    "name": "Metal pad from one strike",

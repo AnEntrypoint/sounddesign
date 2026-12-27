@@ -203,7 +203,8 @@
   "For the same sound over a whole keyboard, with soft and hard takes, see multisampling.",
   "What to make of a recording. Steady pitch, many overtones, short: a wavetable. Moving pitch or tone: grains. Clear hits: slices on keys. If it is choppy as grains, stretch it far first, print, then load it.",
   "Slices in one sampler share one envelope and one modulation: quick, and they move together. A pad for each hit has its own settings, but every change is done by hand. Choose by whether the sounds shall move as one. For pads and atmospheres take a sampler that blends several layers, for breaks one that cuts.",
-  "Pitch buzzing acoustic sources far out of their range before you judge them. A mouth harp several octaves down is an old-school techno donk."
+  "Pitch buzzing acoustic sources far out of their range before you judge them. A mouth harp several octaves down is an old-school techno donk.",
+  "Save atmospheres and glitches raw, without a sweep or fade printed in. Cut a snippet and sweep it up or down when a place needs it, and one file serves many times."
  ],
  "related": [
   "resampling-and-freezing",

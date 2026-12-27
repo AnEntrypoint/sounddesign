@@ -128,6 +128,11 @@
    "hear": "Reverb makes the low end muddy",
    "cause": "Room on the kick itself",
    "fix": "Copy with a low cut of 80 to 150 Hz, or one that is cut short before the next beat"
+  },
+  {
+   "hear": "Hard click, little body, and the snare loses force",
+   "cause": "A limiter behind it shaves the body and lets the click through",
+   "fix": "Less limiting there first, only then change the kick (estimate)"
   }
  ],
  "variants": [

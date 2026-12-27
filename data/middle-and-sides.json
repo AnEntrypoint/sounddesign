@@ -89,7 +89,7 @@
   {
    "hear": "Lows wander",
    "cause": "low end left in the sides",
-   "fix": "Low cut on the sides at 120 Hz or higher"
+   "fix": "Low cut on the sides at 120 Hz or higher Mostly it is not the bass but atmospheres and voices with lows in their sides: filter these one by one. A cut of the sides under 90 Hz on the master is a test and a last resort."
   },
   {
    "hear": "Part disappears in mono",

@@ -196,6 +196,10 @@
   {
    "name": "Down, down, up",
    "change": "A row of two low notes and one an octave higher, with a small change about every sixth kick, over a slow round of four roots, F sharp, A, B, D for example. The low notes give the weight, the high ones make the pitch heard on small speakers."
+  },
+  {
+   "name": "Kick and bass on one voice",
+   "change": "Put both in one sampler or lane that plays a single voice: each new note ends the one before. The kick cuts the bass, a kick roll removes it by itself, and nothing overlaps or needs ducking. Write kick rolls at lower strength. The cut can click, so let the sampler fade 2 to 5 ms (estimate)."
   }
  ],
  "notes": [
@@ -213,7 +217,8 @@
   "Write the richest line for the LAST drop first. The earlier versions come from it by putting flat beats in place of changed ones: same material, rising energy.",
   "A bass that lands one or two steps beside its plan can groove better than the plan. Hear it with the drums before you correct it.",
   "Save the note changes. Bass on one note until a gap with a drum roll, and the moving version only from there on: now the change is an event.",
-  "In a break let a short bass play the same notes as the pluck above it: one idea in two registers."
+  "In a break let a short bass play the same notes as the pluck above it: one idea in two registers.",
+  "A new bass groove, a sliding one for example, belongs after a break with its own build. In the open groove it sounds like a slip. It also asks for a second join back to the normal bass. If the track has no room for that way back leave it out, above all near the end."
  ],
  "related": [
   "rolling-psytrance-bass",

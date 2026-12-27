@@ -122,7 +122,7 @@
   {
    "hear": "Low end gets weaker after a low cut",
    "cause": "The cut turns phase and lowers the root",
-   "fix": "Shorten decay and sustain instead"
+   "fix": "Shorten decay and sustain instead The same goes for a track with too much sub: a shorter pitch and level curve of the kick and a shorter bass decay before any cut on the master."
   },
   {
    "hear": "Good alone, lost in the mix",

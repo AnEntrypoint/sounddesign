@@ -190,7 +190,7 @@
   },
   {
    "name": "Long random take as notes",
-   "change": "Trim the take exactly to whole bars first, or every slice sits off the beat. Cut it in eighths, one slice per key, and lay the notes in their old order: it plays as before. Now mute, repeat and move single notes. Material by chance, rhythm by decision."
+   "change": "Trim the take exactly to whole bars first, or every slice sits off the beat. Cut it in eighths, one slice per key, and lay the notes in their old order: it plays as before. Now mute, repeat and move single notes. Material by chance, rhythm by decision. For fills chop the good moments out as single hits and put the most restless one last. A repeater loop that does not convince as a whole often holds one good second at its end: cut that out and give it an echo as a one-shot."
   },
   {
    "name": "Every value by chance",

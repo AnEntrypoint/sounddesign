@@ -174,6 +174,11 @@
    "hear": "The track follows the curve and sounds like nobody",
    "cause": "the curve was the target",
    "fix": "Match only the broad shape"
+  },
+  {
+   "hear": "A section with few tracks sounds crowded",
+   "cause": "Several of them speak in the mids and highs at the same moment",
+   "fix": "Vary, shorten or remove one before you reach for the EQ. A one-shot that doubles the arpeggio goes first"
   }
  ],
  "variants": [

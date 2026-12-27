@@ -191,6 +191,10 @@
   {
    "name": "One free value for each slice",
    "change": "32 equal slices, each with one free value in both directions. Send it to the sustain, whose base stands half way, or to the time or mix of an effect behind the sampler. For stutters play a slice in grain mode with the read point frozen and the grain rate locked to 1/32 or 1/64, and move the point a little for life. Three hits twice, then a short change. Slices on the white keys only leave the black ones for a second loop."
+  },
+  {
+   "name": "Clock that changes inside the bar",
+   "change": "Metal and machine recordings with a kick and snare. Count time in ticks, 16 to a step. Cut each hit after a number of ticks, from 2 for a tick to 16 for the whole step, rising over the bar. Repeat a hit every 1 or 2 ticks for a buzz, every 8 for two in a step, with rising levels for a swell. Then change the DIVISION in mid bar: 4 steps to the beat, then 6, 8, 12. The same row runs in another time. Add or remove steps until the bar closes on the beat, print it as a loop. A tuned resonator behind single hits."
   }
  ],
  "notes": [

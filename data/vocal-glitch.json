@@ -148,7 +148,7 @@
  "variants": [
   {
    "name": "Alien",
-   "change": "The direction control moves coarse pitch instead, both ways, with the original in the middle."
+   "change": "The direction control moves coarse pitch instead, both ways, with the original in the middle. Stopped playback, two or three slow random sources on the position and one on the pitch let it swoop up and down by itself."
   },
   {
    "name": "Formant ride",

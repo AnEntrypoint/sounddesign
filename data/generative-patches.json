@@ -176,6 +176,10 @@
   {
    "name": "Chord out of random sines",
    "change": "Two plain sines and a generator that picks random notes of the scale: 3 to 5 sounding at once, a new one each 1/8 to 1/2, range two octaves from C4, attack 50 to 200 ms. Behind it a grain echo with pitch steps, a light rate reduction and very much reverb, 8 to 15 s at 60 to 80 %. Dry it is nothing, wet the notes melt into a chord that never repeats. Another scale or wave is another pad. Estimate: all numbers."
+  },
+  {
+   "name": "Slow players, film mood",
+   "change": "Four voices read one random minor row, each some steps later, see shared-note-canon. On EACH voice a low-pass whose cutoff rests low, 200 to 500 Hz, so that there is room to open. Its movement is a sum of three: a held random value of its own on the clock, a slow sine or triangle, and a fader under your hand, each with its own depth. Pan of each voice drifts apart, the bass stays in the middle. One shared random would make all of it breathe as one block, separate ones make players. One reverb is enough until drums come: these want little of it or none, so give each part a send of its own then. Print the loop. Estimate: the Hz."
   }
  ],
  "notes": [

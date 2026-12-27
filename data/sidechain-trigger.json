@@ -136,7 +136,7 @@
   }
  ],
  "notes": [
-  "Which trigger when: a drawn curve for a bass that always ducks alike. A kick-driven tick for groups that must stop ducking when the kick stops. Notes for anything else.",
+  "Which trigger when: a drawn curve for a bass that always ducks alike. A kick-driven tick for groups that must stop ducking when the kick stops. Notes for anything else. A drawn curve fired by the kick must END at full level: without a kick the part and its tail then come back whole.",
   "Attack says how slowly the duck begins, look-ahead how early. They do not replace each other.",
   "With look-ahead even a hard squeezed mix keeps the ticks of its transients.",
   "An ordinary compressor hardly pulls a sound to silence, since its reduction hangs on the level of the trigger. That is why drawn curves became the usual tool.",

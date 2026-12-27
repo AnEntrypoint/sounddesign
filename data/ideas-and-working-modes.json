@@ -165,6 +165,10 @@
   {
    "name": "Fixed number of channels",
    "change": "Five or ten channels and not one more, or one beat and one instrument. A riser, a fill and a snare must then come out of what is there. Harder: one day of field recording and a track made only of it, so that one noise has to become the kick."
+  },
+  {
+   "name": "Write in a table of steps",
+   "change": "A tracker shows every note, level and length as rows of a table. Any lane can fire any sound, the lane sets level and effects. Good for strict step music, broken beats and sketches, weak at long automation and whole arrangements. Use it as a source of loops for the main program."
   }
  ],
  "notes": [

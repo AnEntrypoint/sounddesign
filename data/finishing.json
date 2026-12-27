@@ -189,6 +189,10 @@
   {
    "name": "Listen where you can not edit",
    "change": "Play the bounced file outside the project, on a walk or with the arrangement hidden, once on speakers and once on headphones, without a stop. Write every fault down, then mend only the list. List done, track done, no new wishes."
+  },
+  {
+   "name": "Shortening pass",
+   "change": "Listen from start to end and drop an empty, named marker wherever it drags, sounds looped or needs a fill. Change nothing yet. Then cut: remove the bars, move all that follows to the left, mend the tails. A time signature mark at the cut restarts the bar count, so the grid stays readable after an odd cut. It can take a minute off a track."
   }
  ],
  "notes": [
@@ -218,7 +222,8 @@
   "Everything is in place and the track still feels bare: listen through once, mark the empty places, then make small one-off effects for those places only. The commonest one: a phrase climbs, the ear expects something on the next first beat, and nothing is there. A break without a voice can be carried by a synth sound in its place. See zaps and transitions.",
   "Three stages for a track, one after the other: all sounds, then the arrangement, then mix and master. Mixed orders mostly end in none of the three.",
   "Two ways in: with a tune or a sound in mind build that first and kick and bass round it, without an idea loop kick and bass and play over them.",
-  "Structure first and detail after it, as in a drawing: the most polished bass does nothing if nothing leads to it. Set the share of time for each stage beforehand, or sketching eats the detail. Your own stock of bass prints saves time for the one part that matters most in this track."
+  "Structure first and detail after it, as in a drawing: the most polished bass does nothing if nothing leads to it. Set the share of time for each stage beforehand, or sketching eats the detail. Your own stock of bass prints saves time for the one part that matters most in this track.",
+  "An idea for the lead comes while you arrange: copy the parts to an empty place on the timeline, build a short main part there and work only on the sound. Then go back to the order."
  ],
  "related": [
   "judging-by-ear",

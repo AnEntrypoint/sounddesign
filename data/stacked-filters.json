@@ -130,6 +130,10 @@
   {
    "name": "Wild filter, then a tame one",
    "change": "A plain saw into a non-linear filter with feedback, one that howls and jumps. Do not sweep it. Park it at a spot where the saw has become something new, distorted, crushed or ring-like, small moves only. A well-behaved filter behind it does the musical sweep. The wild one is part of the oscillator."
+  },
+  {
+   "name": "Two filters with loops of 3 and 5",
+   "change": "One repeated note, low cut, a row of 4 steps for the notes, a hard stepped row of 3 on filter one and a row of 5 on filter two. All three meet again only after 60 steps. Give single steps a random spread, new on each pass, and swap the drawings from clip to clip. Hard steps are stronger here than smoothed ones. An endless squelch from one note."
   }
  ],
  "notes": [

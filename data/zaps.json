@@ -228,7 +228,8 @@
   "Random blips become a rhythm once all random sources run from the same sixteenth clock. Free-running ones sound like a mistake.",
   "One zap patch gives a sweep too: replace the cycling curve by one single ramp and send it to several filters.",
   "Sine for pitch movement, saw or noise for filter movement: a filter needs something to cut.",
-  "A laser front on a lead that hurts: take the pitch zap away and lay a milder click there, 3 to 10 ms. The note stays defined."
+  "A laser front on a lead that hurts: take the pitch zap away and lay a milder click there, 3 to 10 ms. The note stays defined.",
+  "A shot that sweeps, squelches and then settles on a clear note: print it and split it there. Fade the wild part in and send only the settled part to the echo, so the repeats have a pitch."
  ],
  "related": [
   "downlifters-and-sweeps",

@@ -170,13 +170,18 @@
   {
    "name": "Sweep stretched by a wrong tempo",
    "change": "Print a sweep, tell the program a tempo two to four times too high (estimate), and let a good stretch algorithm fill the time: longer, grainy, clearly stretched. Lay it so that it leads up to the change."
+  },
+  {
+   "name": "Fall in two stages",
+   "change": "Two falling sweeps of about the same length start together. Stretch one of them to two to four times its length with a granular stretch. The first makes the splash, the second carries the release on. Estimate: the factor."
   }
  ],
  "notes": [
   "Noise needs a big room to seem large. Put the low cut in front of the reverb and not only behind it.",
   "A sweep on a whole group works because the parts move together. Many separate sweeps cancel each other's direction.",
   "A one-shot ramp in place of a cycling curve turns any squelch patch into a sweep. Record a long pass while you change ramp and filters by hand, then keep the best bits.",
-  "Other good places: just before a break, and over bars where kick and bass are filtered away. With no change behind it a fall weakens the next one. The same patch with its control turned round is the riser at the other end of the break."
+  "Other good places: just before a break, and over bars where kick and bass are filtered away. With no change behind it a fall weakens the next one. The same patch with its control turned round is the riser at the other end of the break.",
+  "To thin kick and bass a little at the end of a part move the low cut of a plain EQ: at rest it changes next to nothing but a slight turn of phase. A synth-type filter colours and resonates even when open, so keep it for a drastic sweep."
  ],
  "related": [
   "zaps",

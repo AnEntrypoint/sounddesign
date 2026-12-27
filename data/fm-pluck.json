@@ -133,6 +133,10 @@
   {
    "name": "Order and chaos from one patch",
    "change": "The same FM pluck on two tracks. One plays a tune. The other gets a new random pitch at each note, 24 semitones wide, some bend inside the note, a random share of extra FM so that only some notes turn metallic, and a chance of about 50 % that a note plays at all. FM only in the first 10 to 60 ms (estimate): with wide bends the ratio leaves the harmonics, and that must not reach the held part. The two answer each other and belong together by their tone."
+  },
+  {
+   "name": "Two filters on one stab",
+   "change": "The same FM patch twice on the same notes, only the filter differs: one copy dark, low-pass at 800 Hz to 2 kHz, one thin, high-pass at 1 kHz and 6 dB lower. In breaks add a ping-pong echo or a large reverb to the thin one. Estimate: all numbers."
   }
  ],
  "related": [

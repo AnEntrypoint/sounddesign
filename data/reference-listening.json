@@ -177,7 +177,8 @@
   "Never let the matching EQ apply its own curve, it comes out far too strong. The graph names the place, 1.5 to 2 kHz for example, then look for the channels that cause it. In that case it was full-range drum hits and one gritty synth.",
   "Mix by ear first, check after it. The curve helps most where the room lies, above all in the bass. Close is good enough.",
   "The tools on a finished track may be the same as yours, their settings can not, since another signal goes in. Aim at the spectrum that comes out.",
-  "Work on two tracks in turn: when you go back to the other you hear at once that one of them is far brighter, and can correct both."
+  "Work on two tracks in turn: when you go back to the other you hear at once that one of them is far brighter, and can correct both.",
+  "Two analysers draw the same mix differently. Take the average curve of a few tracks and of your own on the SAME one, and look at a second before you believe a hump."
  ],
  "related": [
   "recreating-a-sound",

@@ -212,6 +212,10 @@
   {
    "name": "Hat from a confused oscillator",
    "change": "An oscillator that tries to lock to the pitch of its input gets a drone of many tones at once. It can not settle and gives a very high, dense tone close to white noise, with a grain of pitch that plain noise lacks. Behind it a level stage with a very short envelope, 10 to 40 ms (estimate). Let the envelope restart itself and it plays small rolls. In software: an oscillator between 6 and 10 kHz whose pitch is moved very fast and deep by a chord (estimate)."
+  },
+  {
+   "name": "Hat into a dragging echo",
+   "change": "Only the front of a hat, 5 to 20 ms, into an echo whose TIME moves by an LFO or chance. A simple echo that resamples badly while its time moves adds metal and false tones, and here that is the sound. For an ordinary echo keep the time still and move its filter. Estimate: the ms."
   }
  ],
  "notes": [
@@ -228,7 +232,8 @@
   "In a full mix an open hat can lose everything below about 3.5 kHz with a steep cut. A hat that has to carry body keeps more.",
   "A hat loop without groove: a small level movement in time, 1 to 4 dB (estimate), with another curve than the duck of the bass. It should vary the hats and not pump.",
   "Kick and bass own the strong fronts, percussion supports. The sweep of most kicks begins below 8 kHz and the sparkle of the hats lies above, so a clash there is rare and needs no treatment.",
-  "On an acoustic kit the pedal hat chokes the open one shortly after it opens: much tighter. Choke some and let others ring, and length becomes an accent."
+  "On an acoustic kit the pedal hat chokes the open one shortly after it opens: much tighter. Choke some and let others ring, and length becomes an accent.",
+  "Same pattern, closed hats replaced by open ones on every fourth step: enough to mark a new section."
  ],
  "related": [
   "noise-as-a-source",

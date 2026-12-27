@@ -106,6 +106,15 @@
    "above": "people skip",
    "moves": "streaming, not club",
    "basis": "once"
+  },
+  {
+   "name": "Entry of the beat, psytrance",
+   "sweet": "40 to 60 s",
+   "range": "20 s to 2 min",
+   "below": "no picture has formed",
+   "above": "listeners skip",
+   "moves": "older tracks waited longer. Clock times are a guide, the phrase decides. The range is an estimate",
+   "basis": "once"
   }
  ],
  "right": [
@@ -143,6 +152,11 @@
    "hear": "Voice sounds pasted",
    "cause": "Dry voice in a wet scene",
    "fix": "Same reverb, filtered echo, formant colour"
+  },
+  {
+   "hear": "The break sags in the middle",
+   "cause": "It rests, then rests again before the build",
+   "fix": "Start the build where the first rest ends. With a second break still to come the first has to be the shorter one"
   }
  ],
  "variants": [
@@ -160,7 +174,7 @@
   },
   {
    "name": "Gritty filter",
-   "change": "Kick and bass through a low-pass and sample-rate reduction on one control, opened over 16 bars."
+   "change": "Kick and bass through a low-pass and sample-rate reduction on one control, opened over 16 bars. Cut the lows of the bed as well, since a resonant filter lifts them on its way and the drop then adds nothing."
   },
   {
    "name": "Splash and swoosh",
@@ -235,17 +249,18 @@
   "The intro needs a low end of its own. Parts borrowed from the main section had their lows cut for kick and bass, so put together they are thin. One low drone or pad in intro and breaks only, gone when the bass starts. See drone.",
   "Take the ducking off everything you borrow for a part without a kick: it still dips for a kick that is not there and loses its front. Work on a copy of the channel.",
   "Go through the finished track and stop where the colour changes strongly: a chant, a bongo loop, a squeak. One bit of each in the intro is enough to say what is coming. A colour that nobody hinted at seems to come from nowhere.",
-  "Hint and do not show. If the full sound has been heard in the intro its real entry has no interest left.",
+  "Hint and do not show. If the full sound has been heard in the intro its real entry has no interest left. That holds for the kick too: give intro kicks a channel of their own, a little softer and with fewer lows, or the ear adjusts to the real one and the drop brings nothing new.",
   "The same atmosphere recordings in intro AND breaks tie the calm parts together. In or next to the key, turned down. See tuning-recordings.",
   "For a DJ leave a stretch of plain kick before the part you want people to hear, and one at the end. See live-set-from-stems.",
   "Open with something ominous, a sub impact for example, let slight pieces of the main ideas fade in and out under a voice, and bring the risers toward the drop.",
   "Chord sequences belong here: full in intro and break, only the root chord once the bass plays. See chords-and-voicing.",
   "For a DJ the opening adds one thing at a time over raw kick and bass. If all enter together two main parts are mixed over each other. See track-structure.",
   "Strange, spacious effect sounds suit intro and break. Take them out when momentum builds.",
-  "A bass line can be taught early: run its groove through a high-pass that sweeps slowly down in the build, then drop into the plain one-note bass. When the full line comes it is known. See track-structure.",
   "Write the intro last, since it needs what the rest has, but on a fresh day. Something thrown in because you are tired of the track costs the listeners you had.",
   "Repetition and empty space at the start ask for a pad or an atmosphere. Before you add more let the lead come in later.",
-  "Let an echo ring for some bars and start the next part a few beats beside the bar line: an intro in which all enters on beat one is stiff. The smallest intro is one solo instrument in a reverb and a kick in a reverb. All else is decoration."
+  "Let an echo ring for some bars and start the next part a few beats beside the bar line: an intro in which all enters on beat one is stiff. The smallest intro is one solo instrument in a reverb and a kick in a reverb. All else is decoration.",
+  "A working order, built backwards from the beat: a short silence or an echoing phrase, before it the rise, before it the bed. A sub impact on the first hit, a splash with a fall at each new part. Group all of it and begin at -10 dB, since finished samples are loud.",
+  "Do not fall from full power into a break. Announce it with small amounts of several signs: a falling sweep, more echo on the melody, a phrase that comes to rest, thinner lows. A fall says that things calm down, a rise promises a peak."
  ],
  "related": [
   "drops",

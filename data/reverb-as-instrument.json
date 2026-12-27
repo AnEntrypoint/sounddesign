@@ -148,6 +148,10 @@
   {
    "name": "Tail without its notes",
    "change": "A wild lead through a huge reverb, printed. Cut out the notes themselves, keep only the tail, and give it a rise in volume over the first beat, so that it sweeps in. An atmosphere that fits the key, since it comes from the lead."
+  },
+  {
+   "name": "Pad from one click of tone",
+   "change": "A sine tuned very high to the root, decay 10 to 40 ms, no sustain. A richer wave gives a richer pad. Into a convolution reverb with a large hall, 100 % wet, its input or output 6 to 12 dB down, since a fully wet hall gets loud. BEHIND it a new level envelope, attack 0.5 to 2 s, release 3 to 6 s, so that the pluck is never heard, only the body. Then ping-pong at 1/4 and a second reverb. The room is the oscillator. Estimate: the numbers except the mix and the 1/4."
   }
  ],
  "notes": [

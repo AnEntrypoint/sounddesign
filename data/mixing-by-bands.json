@@ -123,7 +123,8 @@
   "Think of 20 Hz to 20 kHz as a row of tanks. Each is filled as far as it goes before it distorts. Loudness without distortion comes from full tanks and not from the limiter.",
   "A dip at 200 to 300 Hz and one near 3 kHz are common in finished dance music. Do not cut them into the sum. Look how the sounds in that band work together, and the dip follows.",
   "Linear phase is right here because it only serves listening. In the signal path of single sounds it has a price, see band-splits-and-phase.",
-  "It takes years to get quick at it. If you do not know what is wrong, the solo buttons at least tell you where."
+  "It takes years to get quick at it. If you do not know what is wrong, the solo buttons at least tell you where.",
+  "Quick look at a dance mix: no other sound stands higher on the analyser than the strongest partial of the bass. What does covers something. Sharp peaks between 1 and 3 kHz over crowded low mids are the usual fault."
  ],
  "related": [
   "levels-and-loudness",

@@ -162,6 +162,14 @@
   {
    "name": "Night lead, stack into stacked drives",
    "change": "A unison stack with some spread, the tune two or three octaves down, glide on overlapped notes. Overdrive, a band-pass of high Q, saturation, then rate reduction with little drive and a low mix. A smooth, slow random, slower than 1/8 and one way only, on the drive. Low cut at 250 Hz and output down INSIDE the patch. A gate with a number of steps that is not 4, 8 or 16. Last a unison on the finished voice for width. No LFO is needed on the tone: the beating of the voices moves the drive. Print it, since it costs much computing power."
+  },
+  {
+   "name": "Repeated rave pattern with a run",
+   "change": "A supersaw stack inside one synth, chorus, distortion, then a low-pass BEHIND the drive that brings the lead in dark: the grit stays the same while the highs open. Echo and a large reverb last. The pattern plays four times. The last round ends in a run: all notes up, or four up and four down, with one or two notes not heard before, then home. For the way down reverse the notes, then set them on the grid again, since unequal lengths fall off it. Start with 7 voices, 15 cents, low-pass from 500 Hz to 10 kHz over 8 to 16 bars. Estimate: all numbers."
+  },
+  {
+   "name": "Sparse hits",
+   "change": "A copy of the lead without its automation: two or three notes, high-pass at 300 to 500 Hz (estimate), a very long reverb. Then other things happen, and a slightly changed phrase answers."
   }
  ],
  "notes": [

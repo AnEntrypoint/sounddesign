@@ -181,18 +181,23 @@
   {
    "name": "One take dealt to two chains",
    "change": "Copy a recorded phrase to a second track. Delete every second piece in one and the others in the other. Each track gets effects of its own, and the reverb or haze of one may ring into the next piece of the other. A short stab of B between long phrases of A is already a dialogue."
+  },
+  {
+   "name": "Loop that makes way",
+   "change": "A full loop and a new bass that answers it: split the loop into bands and duck only the band that collides, fired by the bass. It steps back each time the bass speaks, the rest runs on, and nothing has to be cut."
   }
  ],
  "notes": [
   "Design the second sound while the first is playing. You hear at once whether it answers or only repeats.",
   "Record two played instruments in one pass when they answer each other, so that the timing stays human.",
-  "If you need a third voice, let it speak only once in 8 bars.",
+  "If you need a third voice, let it speak only once in 8 bars. While two leads answer each other mute the grid stabs.",
   "Three simple sounds with their own room are enough. Fill the gaps with echo and reverb and not with a constant line of sixteenths.",
   "Play with one gritty acid type lead, print several takes, and lay cut pieces as question and answer on a grid in place of automating one take.",
   "Cut by content and not only by the grid: a rising bit belongs at the end of a bar where it leads on, a small motif may repeat. Stay in notes for quick changes, print when pieces shall be reversed or stretched.",
   "Put a stab where the drums are silent. Listen to the drum loop alone and mark the empty steps: they ask for something. Repeat it with one note moved up, low cut at 200 Hz and more.",
   "Avoid the row of layers that enter one after the other every four bars. Let parts juggle, and bring more pieces later in the section.",
-  "Two similar FM hits come round too often? Leave the first and put another sound in the place of the second. Exchange the version on the beat with the one off the beat, so that question and answer do not sit on the same step."
+  "Two similar FM hits come round too often? Leave the first and put another sound in the place of the second. Exchange the version on the beat with the one off the beat, so that question and answer do not sit on the same step.",
+  "An effect that falls together with the main stab is not noticed. Put it on a beat where nothing plays: first the stab, then the effect as its answer. In a break too the first one-shot is stronger a beat or two after the one, with silence first."
  ],
  "related": [
   "psytrance-grid",

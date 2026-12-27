@@ -135,6 +135,10 @@
   {
    "name": "Coloured band behind the track",
    "change": "One layer for the low mids alone. A saw with 7 voices and little detune, a low-pass with an envelope, a second filter that opens and closes slowly, no effects inside. Then a reverb with part of the dry sound taken out, which makes it wide, then lows and highs cut until only 200 to 800 Hz is left (estimate). Bring it in and take it out: if it plays all the time it muddies the mix."
+  },
+  {
+   "name": "Recorded texture with a tuned floor",
+   "change": "Wind, a bowed gong or another organic layer has no clear note. Put a plain sine or saw on the root beneath it, or a few detuned sines for more grime. Give them opposite curves: the sine a pluck of 0.5 to 2 s, the texture an attack of 1 to 3 s, so one hands over to the other. The pluck goes to an echo with shimmer, the texture to a different reverb. Let sample or start point change on each note. Estimate: all numbers."
   }
  ],
  "notes": [

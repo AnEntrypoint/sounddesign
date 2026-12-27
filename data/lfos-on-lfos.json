@@ -129,6 +129,10 @@
   {
    "name": "Loop whose times wander",
    "change": "An envelope that rises and falls in a loop moves one tone control, a slow random LFO another. The same LFO, or key pressure, also moves the rise and fall times of the loop. Nothing comes back in the same way. Moderate depths if the hand shall still steer."
+  },
+  {
+   "name": "One chance for speed and octave",
+   "change": "A held random value sets the speed of the LFO on the filter or level of a lead. The same value lifts the pitch by an octave, but only near its top, where the LFO runs fast. Two jumps are heard as one gesture. Printed and reversed it is a riser. Estimate: a new value each 1/4 to 1 bar, the octave for the top quarter of the range."
   }
  ],
  "notes": [

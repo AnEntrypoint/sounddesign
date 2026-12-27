@@ -167,7 +167,7 @@
   },
   {
    "name": "Crusher build",
-   "change": "Bit or rate reduction and a filter on the loop, both automated over 2 to 8 bars, some hits taken out. The tension ends when the clean full loop drops in. Not a permanent sound."
+   "change": "Bit or rate reduction and a filter on the loop, both automated over 2 to 8 bars, some hits taken out. The tension ends when the clean full loop drops in. Not a permanent sound. With clear resonance and one control for rate and cutoff the mirrored tones climb with the filter: a fresh stand-in for the filtered kick and bass."
   },
   {
    "name": "Shaker with a constant room",
@@ -216,7 +216,8 @@
   "For a template: group one holds closed hat, offbeat open hat, snare and a clap-like second snare, which hardly change from track to track. Group two holds the odd and atmospheric percussion that gives each track its face. A third folder: crashes and big hits with reverb, ready to be reversed.",
   "Kits and loops made by chance: random-percussion. A hit whose echo time jumps: zaps and echo-effects.",
   "Other producers know the common packs by heart. A borrowed impact or riser harms nobody, a drum loop or synth phrase that is recognised does. Cut it, swap hits, or keep only its groove.",
-  "For the main part of psytrance the classic drum machine set is nearly always enough: open hat, closed hat, clap. Recorded kits serve for fills and rolls in the breaks. A good mixture for breaks: your own synthetic kick and snare as main hits, recorded cymbals and small fills round them."
+  "For the main part of psytrance the classic drum machine set is nearly always enough: open hat, closed hat, clap. Recorded kits serve for fills and rolls in the breaks. A good mixture for breaks: your own synthetic kick and snare as main hits, recorded cymbals and small fills round them.",
+  "A ducking curve on each loop moves its accent, to the offbeat for example. Several full loops then share one bar, each with another sixteenth in front, and keep their own mix, which slicing breaks up."
  ],
  "related": [
   "random-percussion",

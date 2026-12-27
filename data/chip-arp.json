@@ -119,7 +119,7 @@
   },
   {
    "name": "Fast chord",
-   "change": "One voice runs through three notes so fast, 25 to 60 a second (estimate), that they read as one buzzing chord. The old way to a chord on a machine with few voices."
+   "change": "One voice runs through three notes so fast, 25 to 60 a second (estimate), that they read as one buzzing chord: 0, 3, 7 semitones for minor, 0, 4, 7 for major. A looped single cycle, pulse or saw, two octaves up. Play the speed as expression: fast on some steps, slow on others. Slide 8 semitones up into the next note, or a whole octave down at the end, and switch the level on and off by steps for a flutter. A second wave through a low-pass with a short envelope adds a pluck."
   },
   {
    "name": "Bare practice",

@@ -187,6 +187,10 @@
   {
    "name": "Octave flicks",
    "change": "On held notes draw the pitch as hard jumps of an octave up and back, 1/16 to 1/32 long (estimate), like a hand on the octave switch of an old mono synth. The line gets busy without a new note. Let the last phrase end on a rising one."
+  },
+  {
+   "name": "One lonely stab",
+   "change": "In place of a running line one or two sliding notes in 2 to 4 bars, on odd places of the bar. Take the patch of the running acid lead with everything free-running, so each place sounds a little different. Draw a new filter curve for it, the old one belongs to the old rhythm. Much echo and reverb, one harsh narrow band in the mids cut, printed. The running version is saved for transitions. Estimate: the bars."
   }
  ],
  "notes": [

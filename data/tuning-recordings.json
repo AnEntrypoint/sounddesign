@@ -17,13 +17,13 @@
  ],
  "settings": [
   {
-   "name": "Shift of a whole phrase",
-   "sweet": "0 to 2 semitones",
+   "name": "Shift of a phrase, loop or sample",
+   "sweet": "0 to 3 semitones",
    "range": "up to 5 semitones, more as an effect",
    "below": "stays in its own key",
    "above": "another instrument, grains are heard",
-   "moves": "1 semitone is hardly audible as damage",
-   "basis": "once"
+   "moves": "1 semitone is hardly audible as damage. Beyond 3 voices and woodwind suffer first, so choose the material accordingly. Count semitones, not letters: F to G is +2, A sharp to G is -3",
+   "basis": "several"
   },
   {
    "name": "Left-over error in tuning",
@@ -144,7 +144,8 @@
   "Hard steps between moved notes sound cut. A short rounded rise or fall between them makes the edit natural.",
   "Snap to pitch fully when the key moves, less for a single note. The wobble inside a note stays, 0 to 30 % straightened (estimate), all of it only for a robot.",
   "If a shifted phrase still does not fit, loop the track and move the phrase from a keyboard until it sits. Quicker than calculating.",
-  "Two layers of one instrument rub although both were in tune: it was retuned or warmed up between the takes. Record layers in one sitting or write the cents of each take into its name."
+  "Two layers of one instrument rub although both were in tune: it was retuned or warmed up between the takes. Record layers in one sitting or write the cents of each take into its name.",
+  "How to shift: long pads with a granular stretch, LARGE grains and no protection of the attacks, since small grains make the lows beat. Drum loops by speed and pitch together, tonal loops by stretching."
  ],
  "related": [
   "vocal-chop",

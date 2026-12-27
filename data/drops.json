@@ -134,6 +134,11 @@
    "hear": "Force is gone as soon as the lead enters",
    "cause": "the lead begins in a low register, and its lows take room from kick and bass",
    "fix": "Start the line an octave higher, or high-pass it at 200 to 300 Hz (estimate) for the first bars"
+  },
+  {
+   "hear": "Kick and bass step back at their own entry",
+   "cause": "An atmosphere that starts with them is too bright",
+   "fix": "Bring it in darker, low-pass at 2 to 4 kHz (estimate), and open it over the next bars"
   }
  ],
  "variants": [
@@ -172,6 +177,10 @@
   {
    "name": "One sound that fills it",
    "change": "Kick, bass, percussion and one complex lead line, nothing behind. Harder than laying squelches under it, and stronger. If you find such a sound delete the rest and build the track round it. The same notes copied to other patches are no layer: give each its own rhythm or leave it out."
+  },
+  {
+   "name": "First notes of the lead as a loop",
+   "change": "After a very melodic build do not add more: loop only the first six notes of the lead as a dry, rhythmic figure over kick and bass. The sweet part makes the dry one harder, and the other way round."
   }
  ],
  "notes": [

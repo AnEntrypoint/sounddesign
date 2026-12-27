@@ -184,7 +184,9 @@
   "A wild patch is mostly cured by LESS depth and not by another source. A small passive attenuator in the cable does it where no level control is free.",
   "When you can no longer say what the patch does record it and stop there. To mend or explain it turn all effects off and bring them back one at a time.",
   "Check the power budget of the case before you add a module. A row at its limit shows it by a new module that does not start.",
-  "A jam need not become a track. It shows which modules earn their place in the case."
+  "A jam need not become a track. It shows which modules earn their place in the case.",
+  "A gate needs one step on and one off, so the fastest row runs at half the clock. Run the master fast, 16 times the beat, and divide for each part: slowing the whole patch or one part is then a single change.",
+  "When you build: power cables in before the modules are screwed down. Rails with sliding nuts save hours if you move modules often. For faults read the value on each cable, one stage after the other."
  ],
  "related": [
   "sequencer-logic",

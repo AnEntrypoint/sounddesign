@@ -198,6 +198,14 @@
   {
    "name": "Front, body and tail",
    "change": "One lead in three jobs. Body: two to five detuned saws, 8 to 15 cents, holding the note. Front one: a single cycle of an FM wave, its octave checked, its start phase turned until it adds to the body and does not thin it. Front two: noise. Both fronts have only a pluck, 20 to 60 ms and 5 to 20 ms, and stay 12 to 18 dB under the body, since they always come in too loud. The filter works on the BODY only: when a sweep closes it in a transition the unfiltered fronts still carry the rhythm. Then distortion. Estimate: all numbers."
+  },
+  {
+   "name": "One movement handed on",
+   "change": "Copy the same automation curve to two or three quite different leads. Sound A plays its first part, sound B takes over in the middle of the curve and carries it on. The ear follows one movement while the tone changes: smoother than a row of unrelated one-shots."
+  },
+  {
+   "name": "Change of player note by note",
+   "change": "A pluck and an acid voice, tuned alike, share one pattern of sixteenths. At first a few of its notes go to the acid voice, at each repeat a few more, until all of it is acid. No fade of level, and in the middle it is question and answer."
   }
  ],
  "notes": [
