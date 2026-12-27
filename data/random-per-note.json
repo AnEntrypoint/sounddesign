@@ -174,6 +174,10 @@
   {
    "name": "One random value, a path for each target",
    "change": "A line with a new colour on every note. Two table oscillators, position one way and warp amount the other, and a filter with cutoff and resonance. Draw a path through each of these fields. One random value per note picks the place on all paths at once. The same number means something else for each, so the variations stay related. Keep the path of the filter away from the top corner, where resonance bites, and from the bottom, where the sound is gone. Shift the whole path up for a wetter version."
+  },
+  {
+   "name": "Eight stored values as a preset explorer",
+   "change": "Choose about eight settings that really change the sound: FM amount, wave skew, blend of two tables, cutoff, decay. Pull their base values low, so chance has room upward. Give each one value from a row of eight that is stored and only rolled when you press a button. Roll, listen, save, roll on. One patch becomes a bank of relatives. Drawing the eight bars by hand is as useful once you know what each one does."
   }
  ],
  "notes": [
@@ -195,7 +199,9 @@
   "If one random value moves all targets by the same rule the sound only goes from less to more. Give each target its own curve.",
   "The simplest chance control: a random value that goes both ways, sent to a target that can not go under 0. About half of the notes stay untouched. Shift its centre to change the odds.",
   "The shape of the random matters: square jumps, rounded drifts, triangle and ramp lie between. Square and rounded are used most. A random curve fired once per note is a new odd envelope each time.",
-  "A free pitch or tone becomes usable when a strict gate at 1/16 stands behind it: the content is free, the time is not."
+  "A free pitch or tone becomes usable when a strict gate at 1/16 stands behind it: the content is free, the time is not.",
+  "Chance that is drawn when the project loads gives another patch every time. Before you build on a lucky one put its values into fixed controls or a stored row, or print it. Copying the track does not keep it.",
+  "To build such a memory in a modular: scan a row of eight steps fast, about 32 rounds a second, send step n to output n with a hard switch, and hold each output. All eight values then stand still beside each other, and new ones are only written on the button."
  ],
  "related": [
   "random-fm-line",
@@ -205,7 +211,8 @@
   "lfo-shapes",
   "band-pass-ringing",
   "what-makes-a-sound-good",
-  "forest-bubble-line"
+  "forest-bubble-line",
+  "modulation-routing"
  ],
  "terms": [
   "sample and hold",

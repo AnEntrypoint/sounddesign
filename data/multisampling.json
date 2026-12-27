@@ -167,7 +167,9 @@
   "Save numbered versions before each change of the mapping.",
   "Two takes per note are the useful minimum. A note that has only one may be thrown out: its better covered neighbour shifted by 1 semitone is rarely noticed, and change between takes does more for realism than the exact source pitch. Four takes are for a lead that repeats one note.",
   "Level before cutting: a limiter with its ceiling between the quietest and the loudest note peaks, then gentle compression. Normalise the pieces afterwards, but only if strength is set by the zones and not by the files.",
-  "Save an empty instrument with attack, release, tone, chorus and reverb and the same folder order. The next one is then quick."
+  "Save an empty instrument with attack, release, tone, chorus and reverb and the same folder order. The next one is then quick.",
+  "Before chance may choose between samples set each start on its transient, each root to its real note, and keep a random start inside the part that has sound. Otherwise some notes come late, silent or out of tune.",
+  "Cuts at sample level: at zero, or with a fade of a few samples. After drawing by hand remove the offset, then normalise only the part that needs it. A strange drawn shape can itself be printed and used as a wave."
  ],
  "related": [
   "one-sample-many-sounds",

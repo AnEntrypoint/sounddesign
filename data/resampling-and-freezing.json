@@ -173,6 +173,10 @@
   {
    "name": "Sample your bass across the keys",
    "change": "Switch off ducking and any EQ tuned to one note, leave the overall EQ on, channel at unity. Write one note per beat in semitone steps over two octaves from A1, with gaps so that tails end. Print, then again with another filter setting. Effects delay the print a little: slide the whole file once so that the first attack sits just behind the grid line, and only then cut on every beat and drop each slice on its own key. One voice, retrigger. Every hit starts with the same phase and shape, while notes, ducking and effects stay free."
+  },
+  {
+   "name": "One cycle of a recorded bass",
+   "change": "A recorded bass note in a sampler that loops exactly one cycle, root set right, read place standing still. The key can then go up or down an octave and the punch keeps its speed. New movement: a drawn curve per note on filter or tone, and a second one, 1/16 long and exactly zero at its end, on the level. The sampler's own sustain is fully up, so that only the drawn curves shape the note."
   }
  ],
  "notes": [
@@ -191,7 +195,10 @@
   "With or without the echo in the print? Without it when pieces will be moved, reversed or chopped. With it when the point is to cut the tail to dead silence, or to reverse and slice the tail itself. A live echo rings over every gap.",
   "Sketch by recording: a found sound, trimmed, reversed and pitched down, is new material within a minute. Lower pitch makes the source seem bigger. Speed counts more than quality at this stage.",
   "Several start points in one recording, played as a sequence, put a drum take in a new order on the spot.",
-  "A finished texture as the sample of a synth voice needs no other oscillator: envelope, filter and effects of the synth give it a new life. Some of the best pads are only that."
+  "A finished texture as the sample of a synth voice needs no other oscillator: envelope, filter and effects of the synth give it a new life. Some of the best pads are only that.",
+  "Print a bed or texture dry of reverb. How much room it needs depends on the arrangement, and a printed room can not be taken off. A dry bed can still become background, riser or instrument.",
+  "A bass note played as a sample changes its envelope with the pitch: an octave up lasts half as long, and the fine punch is gone. Play it from the synth, from one sample per key, or as one cycle with new envelopes.",
+  "Record many plain notes of a hardware synth in one session. They are raw material for tables and samplers later."
  ],
  "related": [
   "one-sample-many-sounds",

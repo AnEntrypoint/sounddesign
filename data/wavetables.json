@@ -227,6 +227,22 @@
   {
    "name": "Voice as a lead or a robot",
    "change": "A vocal sample as a table, the used part narrowed to a short, even stretch, so that a sweep passes only a few overtones at nearly equal level. One voice, legato, position moved, effects behind: a singing lead. For a robot growl add FM from a silent oscillator with a harmonic row, whose pitch sets the speed of the wobble, and a skew that borrows harmonics from other frames. The pitch stays steady in both, so they can play a tune."
+  },
+  {
+   "name": "Recorded note as a sweepable table",
+   "change": "A sampler reads a window as long as ONE cycle of the root note and loops it. The root must be right: a wrong one gives a grinding, growling tone, which may be used on purpose. A smooth random or an LFO moves the place, another one the formant. Take a recording that moves and set start and end round its liveliest part. The recording gives only the tone, pitch and envelopes are new."
+  },
+  {
+   "name": "Which sound and which place",
+   "change": "Several vocal samples on all keys, each with its own root, read as single cycles or as frozen grains. A random value held per note chooses the sample, a smooth random walks through it, only to about half its length, since most files are silent after that. A table with two axes, for vocal clusters and odd arps."
+  },
+  {
+   "name": "Drawn in a row of steps",
+   "change": "A row of values, both ways, joined smoothly and read by a ramp at the frequency of the note, is one drawn cycle. 16 to 64 steps by our estimate, more are finer. Draw two or four very different ones, all read by the SAME ramp, and cross-fade: they can never go out of step. Give each stacked voice another place in the morph: thick and wide without detune."
+  },
+  {
+   "name": "Dispersion that turns over",
+   "change": "A drawn table of a few key frames, joined by plain or spectral crossfade. The phase smear is negative in the first frame and positive in the last, so a move through the table wobbles. A band-pass sweep can be drawn over the table as well, its gain lower where the resonance gets sharp. The real filter stays free. Cut the lowest one or two harmonics if a sine plays them."
   }
  ],
  "notes": [
@@ -244,7 +260,10 @@
   "Keep one plain sine beside a complex moving table. It holds pitch and weight at the positions where the table loses the note.",
   "How to draw a cycle and correct its spectrum: see additive-synthesis.",
   "Fast scans through many sampled frames flutter like a flute. Align the phases, keep only a few key frames and crossfade between them: smoother, with less detail.",
-  "For a table take a small, EVEN part of a sample, for example one vowel. A whole word runs through loud and quiet frames."
+  "For a table take a small, EVEN part of a sample, for example one vowel. A whole word runs through loud and quiet frames.",
+  "An oscillator is a list plus a ramp. Anything that holds a shape becomes an oscillator when a ramp at the speed of the note reads it. Slowed down the same thing is an LFO or a sequence. Use a pure phase source as the ramp.",
+  "After heavy editing bring all frames to equal loudness, line up the phase of the fundamentals and remove offset. Otherwise the sweep jumps and the low end cancels in layers. Clicks between frames need a longer crossfade. For speech see the note on whole-table level above.",
+  "A sample cut into frames, a kick for example, wants short crossfades, or its attack is gone."
  ],
  "related": [
   "all-pass-dispersion",

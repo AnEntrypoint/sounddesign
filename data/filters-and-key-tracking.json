@@ -163,7 +163,7 @@
   },
   {
    "name": "Ladder types",
-   "change": "A transistor ladder is round and thick, a diode ladder is rubbery and squeaks, a clean digital type is exact. Clean for basses, dirty for leads."
+   "change": "A transistor ladder is round and thick, a diode ladder is rubbery and squeaks, a clean digital type is exact. Clean for basses, dirty for leads. A clean, bright digital filter also suits wide airy pads, where warmth is in the way. A non-linear type is crunchy: for leads only. Both kinds in one patch is normal in sound design."
   },
   {
    "name": "EQ around a reverb",
@@ -184,6 +184,14 @@
   {
    "name": "Free LFO from wobble to tone",
    "change": "One saw, one voice, glide 40 to 120 ms. A resonant filter with saturation inside its resonance, the cutoff moved by a sine LFO that does not follow the keys. Start at 3 to 6 Hz and speed it up by hand: past about 20 Hz the wobble is no longer movement but a new, screaming wave. Useful up to some kHz, near 20 kHz it is only noise. A second slow LFO morphs the filter type from low-pass through band-pass to high-pass. High oversampling is smooth, low oversampling adds bright digital side tones, so it is a colour control here. From acid to industrial. Glide and first rate are our estimate."
+  },
+  {
+   "name": "Own filter from an EQ curve",
+   "change": "Draw a curve with a steep cut at both ends and two peaks with a dip between them. One control shifts the whole curve in semitones. A second one raises both peaks: that is the resonance. Let the peaks move a little against each other, so they pinch or cross, and lower their gain through a curve where they meet, since they add up there. Saturation behind it. This gives a filter that no model has."
+  },
+  {
+   "name": "Three peaks that travel apart",
+   "change": "A saw into a boosting EQ with three raised peaks, start at about 500, 1500 and 2500 Hz. ONE control moves all three, each along its own drawn curve, one of them mostly against the others. Three more controls: all up or down, together or apart, and an offset between left and right. A complex, speaking sweep for neuro and psytrance leads and basses. Q 4 to 10 and 9 to 15 dB of lift are our estimate. For a clear vowel take band-passes side by side, see formants-and-vowels."
   }
  ],
  "notes": [
@@ -195,7 +203,12 @@
   "A standard envelope falls. On a low-pass that is a pluck. On a high-pass it lets more and more body in, the opposite of a pluck. Turn it upside down or leave it off.",
   "Fast modulation that turns to mush needs more oversampling before it needs another patch. For grit lower it on purpose. Decide at the end, since it costs computing time.",
   "Key tracking on chords separates the notes: without it a cutoff that is right for the low notes swallows the high ones.",
-  "A bass that has to speak on small speakers takes 12 dB, which lets some mids through. 24 dB is cleaner and darker."
+  "A bass that has to speak on small speakers takes 12 dB, which lets some mids through. 24 dB is cleaner and darker.",
+  "Two sorts of drive in filters: hard and cutting as in old bass-line machines, or a soft saturation. Compare them while the cutoff moves fast, on a held note they sound nearly the same. With the cutoff fully open such a filter is a plain drive stage.",
+  "Poles and slopes: 1 pole is 6 dB per octave, 2 are 12, 3 are 18, 4 are 24, 6 are 36. Characters come from stacking simple types: a peak filter that follows the cutoff makes a bump, and a curve on its gain lets the bump appear only in the middle of the sweep.",
+  "To test a filter turn the resonance to the maximum and sweep. Many models get thin or dirty, a good one gets more musical. That one may be driven hard in a lead.",
+  "Band-passes in a row leave almost nothing, side by side each adds its band. Boosting peaks may stand in a row, because they let the rest through.",
+  "A small offset of all filter points between left and right widens a synth without detune or delay. Keep the lows equal on both sides and check in mono."
  ],
  "related": [
   "resonance",

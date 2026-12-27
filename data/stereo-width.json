@@ -188,6 +188,10 @@
   {
    "name": "Low cut by middle and side",
    "change": "For a background layer: cut the lows of the middle far up, 300 to 500 Hz, and those of the sides less, 150 to 250 Hz. The layer seems wider and leaves the centre to kick, bass and lead. Then check the mids; if they are still crowded, cut both. Keep the cut of the sides above 120 Hz, so that the rule for mono lows holds. The method is taught, the numbers are our estimate."
+  },
+  {
+   "name": "Driven middle, wet sides",
+   "change": "For a drum loop. Two lanes, one only middle, one only sides. Middle: EQ first, boomy lows down and snare mids up, then distortion, since the EQ decides what is driven. Sides: reverb, then chorus. The level of the loop turns this reverb down by 6 to 12 dB, by our estimate, so the hits stay dry and the space opens between them. Even a small share of the whole gives depth and excitement."
   }
  ],
  "notes": [
@@ -199,7 +203,11 @@
   "Check the width before you add a widener. Resonated and multi-layer pads are mostly wide already.",
   "Several wideners at small amounts, a unison effect, a chorus and a short stereo delay at 15 to 25 % each, add width without smearing. One at full does smear.",
   "Unison is filler. Use it where little else plays. With many parts keep each to one voice, or they clash at the sides.",
-  "Echo taps: move only some and leave the others still. Still sides with a moving centre keep the source clear and give width. See multi-tap-echo."
+  "Echo taps: move only some and leave the others still. Still sides with a moving centre keep the source clear and give width. See multi-tap-echo.",
+  "Any effect with separate left and right controls also works on middle and sides: turn left and right into middle and sides in front of it and back behind it. Two compressors or two distortions then do two different jobs.",
+  "Distorting the sides of drums mainly lifts the room and blurs the loop. Drive the middle.",
+  "Width per band keeps the lows narrow while mids or highs open. Good on a group of sounds, doubtful on a master.",
+  "In a frequency split leave each lane fully wet, since dry signal mixed back in spoils the split. With middle and sides a partial mix is fine."
  ],
  "related": [
   "wide-lead",

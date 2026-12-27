@@ -189,7 +189,8 @@
   "A noise sample played lower gets darker: a free filter where the layer goes round the main one.",
   "A noise burst as attack starts from level zero, and only a short envelope opens it. What is left over is a constant hiss.",
   "Noise, a filter and movement are enough for hats, snares, percussion and odd lines. The filter and how it moves make the character. The kind of noise is a small difference.",
-  "Rhythm locked to an oscillator: let a voice switch slowly between tone and noise, see wave-switching."
+  "Rhythm locked to an oscillator: let a voice switch slowly between tone and noise, see wave-switching.",
+  "Turn the output down before raw noise goes into crushers and gates. The level jumps, and a crusher that passes few samples may leave only a constant offset."
  ],
  "related": [
   "modal-resonators",

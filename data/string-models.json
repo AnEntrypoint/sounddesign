@@ -199,6 +199,14 @@
   {
    "name": "Long plastic tube",
    "change": "The same strike into a tube model in place of a string, open or closed at the end, no brightness control, ring 200 to 600 ms by our estimate, arpeggiator on it. Closed is hollow and an octave lower."
+  },
+  {
+   "name": "Halo of tuned strings",
+   "change": "String one follows the key and is the only one that is plucked. Two or three more strings are never plucked, they only take energy from the first. Tune them one by one: fifth, octave and unison give the halo of a sitar or a bell, odd intervals a metal clang. Each has its own damping, tone, weight against string one (half the weight is a good start) and level. Turn the plucked string down and only the halo is left. How strongly they are coupled matters most: without coupling a string stays silent, however high its fader. Filter, echo, reverb behind it."
+  },
+  {
+   "name": "String into a metal plate",
+   "change": "The string model excites a plate model. The plate takes its pitch from the string: the pluck in front, a metal wash behind. Mix both outputs. For intros and single accents."
   }
  ],
  "notes": [
@@ -208,7 +216,10 @@
   "Two loops tuned a few cents apart beat like a real pair of strings.",
   "A natural string gets darker while it rings. Full brightness to the end sounds synthetic, so let the loop filter or a falling low-pass follow the decay.",
   "A touch on the string at half of its length with no gap doubles the pitch. At a third you get an octave and a fifth, at a quarter two octaves: flageolets without a new tuning.",
-  "Choose the striker as carefully as the string. A closed hat gives a bright tick, a kick with its decay cut a dull knock, a cloud of grains a bowed or rolling surface. The string gives the note, the striker the rhythm and the front."
+  "Choose the striker as carefully as the string. A closed hat gives a bright tick, a kick with its decay cut a dull knock, a cloud of grains a bowed or rolling surface. The string gives the note, the striker the rhythm and the front.",
+  "Where a string is struck and where it is listened to removes or keeps certain overtones. Moving either place while it plays changes the tone in a way no low-pass can. A little chance on both places per hit gives natural differences.",
+  "Stretching the overtones apart makes a string more like a bar. Small amounts read as a stiff string.",
+  "A very short delay with feedback behind any drum is a string too. See the snare that bends in comb-filters."
  ],
  "related": [
   "plucked-strings",

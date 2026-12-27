@@ -32,8 +32,8 @@
    "range": "150 Hz to 16 kHz",
    "below": "a thump with no knock",
    "above": "a separate tick or a laser before the drum",
-   "moves": "a separate click layer allows a lower start",
-   "basis": "estimate"
+   "moves": "a separate click layer allows a lower start. about 5 kHz is taught, the rest is our estimate",
+   "basis": "once"
   },
   {
    "name": "Time to fall under 200 Hz",
@@ -196,6 +196,14 @@
   {
    "name": "One control from soft to hard",
    "change": "A sine with a fixed start phase, a very steep one-way pitch curve that runs once, and ONE control on its depth: low is a soft goa kick, high a punchy full-on or progressive one. Level: sustain 0, shorter decay, little release. Instead of still more sweep add the front of a kick sample, once per note, low in level. A little compression, some distortion only for hard night styles."
+  },
+  {
+   "name": "Fixed end, played start",
+   "change": "Sine without key tracking, resting at 55 Hz, a very sharp pitch curve in Hz up to about 5 kHz. The played note sets only how HIGH the sweep begins and never where it ends: the keyboard controls the hardness of the click and the drum stays in tune. The same for a snare: rest at about 550 Hz, plus a noise burst with its own short envelope."
+  },
+  {
+   "name": "Two curves, one peak",
+   "change": "For self-made kicks in generative patches. A falling ramp moves the pitch. The larger of that ramp and a sine of the same speed moves the level: a sharp peak with a round tail. Pitch gets only the clean ramp, or the tail wobbles. Fine-tune where the two curves cross. See modulation-routing."
   }
  ],
  "notes": [

@@ -223,7 +223,8 @@
   "Distortion refills what an EQ took out. EQ in front feeds it well, and a second one behind is needed again.",
   "A gentle tube stage on one rough low-mid band can make it simpler and smoother, while other bands get other dirt.",
   "A small bump at the corner of the low cut in front of the drive, Q about half, gives the drive more bite. For plain cleaning keep that Q low, or it lifts the very band you want to lower.",
-  "Three effects finish most leads, plucks and growls: a little distortion, a little echo, a little reverb, in this order. Large reverbs and grain effects are for pads. Judge the patch dry first."
+  "Three effects finish most leads, plucks and growls: a little distortion, a little echo, a little reverb, in this order. Large reverbs and grain effects are for pads. Judge the patch dry first.",
+  "In a row for a character that builds up, side by side for splits (low, mid, high or middle and sides), then one common compressor and filter for glue."
  ],
  "related": [
   "waveshaping-and-folding",

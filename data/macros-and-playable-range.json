@@ -209,6 +209,10 @@
   {
    "name": "Hidden pad in the second half",
    "change": "A granular layer of one struck note, its level at zero. The key pressure, or a wheel, opens it only from the middle of its travel, and pushes a little FM at the same time. One key plays the attack, pressing on brings the pad behind it."
+  },
+  {
+   "name": "Opening that takes the chance away",
+   "change": "The cutoff wanders by a smoothed random value. The control that opens the filter turns the depth of this random down to nothing on the same way. Low is alive, half open is a sweep with odd articulations in it, full is entirely in your hand."
   }
  ],
  "notes": [
@@ -228,7 +232,10 @@
   "Put a setting at its neutral end and let modulation go only away from it. Then 0 is the clean sound. A base in the middle covers the same range but has no clean position.",
   "Multiply two sources when one shall be the volume of the other: LFO times control, random times envelope. It also helps where a synth allows only one source per target.",
   "Group controls by what the ear hears: one for all movement, depth and speed together, and one for colour, all filters.",
-  "Test both ends of every control: 0 is clean, 100 is still music."
+  "Test both ends of every control: 0 is clean, 100 is still music.",
+  "Draw or step ONE control in the sequencer in place of automating each setting behind it. It only works if the control sounds good over its whole way. Glide per step is another good lane.",
+  "For pitch, shift and warp take a control that rests in the middle and goes from -100 to +100. The middle is the clean sound. Nobody then has to know that the knob must stand at 50 %.",
+  "How to bend, step or split a control on its way to the targets: see modulation-routing."
  ],
  "related": [
   "live-performance",
@@ -237,7 +244,8 @@
   "random-per-note",
   "preset-hygiene",
   "filters-and-key-tracking",
-  "sliced-fills"
+  "sliced-fills",
+  "modulation-routing"
  ],
  "terms": [
   "macro",

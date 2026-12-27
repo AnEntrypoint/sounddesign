@@ -1,0 +1,180 @@
+{
+ "slug": "modulation-routing",
+ "title": "Modulation routing: curves, stairs and selectors",
+ "section": "synthesis",
+ "summary": "What to put between a modulator and its target: a bent curve, a staircase, a selector, a hold or a hub. With these parts a wild or simple source always lands on useful values.",
+ "choose": "Use it when a movement is good in part of its range and ugly in the rest, when chance shall hit only right values, or when one control shall choose between several sounds. For what one hand control should do see macros-and-playable-range. For the shapes themselves see lfo-shapes.",
+ "why": "A modulator only delivers a number between 0 and 1. The sound depends on what that number means at the target. A curve in between changes the meaning without touching source or target, so both can be swapped later.",
+ "steps": [
+  "Write down the lowest and the highest value the target may take, in Hz, semitones, ms or dB.",
+  "Type the depth in these units and not in percent of the full range.",
+  "Decide between smooth and stepped. Pitch, octaves, note divisions, slices and sample choice need steps. Cutoff, level and table position may glide.",
+  "For steps draw a staircase between source and target, one stair for each allowed value. Let the last stair end just below the maximum and the first start just above 0.",
+  "For a smooth target bend the curve: flat where the target sounds bad, steep where it speaks.",
+  "Hold the value at the start of the note if it must not change while the note sounds.",
+  "Send a control first to one hub and from there to all targets. Then a hand, an LFO or a random value can take its place with one change.",
+  "If two sources go to one target set each to half, or the sum sticks to the limit.",
+  "Last give the depth its own control, from still to full."
+ ],
+ "settings": [
+  {
+   "name": "Last stair",
+   "sweet": "just under 100 %",
+   "range": "97 to 99.9 %",
+   "below": "the highest value is never reached",
+   "above": "the last step wraps back to the first",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Start of the first stair",
+   "sweet": "0.1 to 0.2 % above 0",
+   "range": "0.05 to 1 %",
+   "below": "an inverted source wraps at the end",
+   "above": "the first value comes late",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Stairs",
+   "sweet": "one for each allowed value: 5 to 7 for a scale, 16 or 32 for slices",
+   "range": "2 to 64",
+   "below": "hardly any choice",
+   "above": "the steps are heard as a slide",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Two sources on one target",
+   "sweet": "50 % each",
+   "range": "30 to 70 % each",
+   "below": "little movement",
+   "above": "long stops at the limit",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Depth of a scale staircase",
+   "sweet": "24 semitones for a two-way source over plus and minus 24, 48 for a one-way source",
+   "range": "12 to 60 semitones",
+   "below": "the stairs fall between the notes",
+   "above": "the line leaves its range",
+   "moves": "the total span must equal the span the stairs were drawn for",
+   "basis": "once"
+  },
+  {
+   "name": "Glide between stored positions",
+   "sweet": "slew at about 84 %, or 20 to 80 ms",
+   "range": "0 to 200 ms",
+   "below": "a hard switch",
+   "above": "positions smear into a sweep",
+   "moves": "the percent is taught once and depends on the tool, the ms are our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "Crossfade between options of a selector",
+   "sweet": "2 to 10 ms",
+   "range": "0 to 50 ms",
+   "below": "clicks",
+   "above": "two options are heard at once",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Any source, even a random one at full speed, gives only usable values.",
+  "The unmodulated sound is one end or the exact middle of the control.",
+  "Source and target can be changed without drawing the curve again."
+ ],
+ "faults": [
+  {
+   "hear": "The top step jumps to the first value",
+   "cause": "The stairs reach 100 %",
+   "fix": "End them just below"
+  },
+  {
+   "hear": "Notes between the notes",
+   "cause": "A smooth fade selects the pitch",
+   "fix": "Nearest value, no interpolation, smoothing 0"
+  },
+  {
+   "hear": "Movement sticks at the top",
+   "cause": "Two full-range sources are added",
+   "fix": "Half depth for each, or multiply them"
+  },
+  {
+   "hear": "Long releases slide to the next pitch",
+   "cause": "The source runs on while the note fades",
+   "fix": "Hold the value from note start to note start"
+  },
+  {
+   "hear": "Tiny turns change far too much",
+   "cause": "Depth is set in percent of a huge range",
+   "fix": "Type Hz or semitones: 50 Hz on a frequency shifter is already clear, 500 Hz is wide"
+  },
+  {
+   "hear": "Two copied blocks move together",
+   "cause": "After copying, both are still tied to the same control",
+   "fix": "Check the list of targets after each copy"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Selector by zones",
+   "change": "Divide the travel of one control into as many equal zones as there are options. Behind it one curve for each option, high only in its zone. It chooses samples, sequences, filters or whole effect chains, and two are never open at once. Hold the control while a sound rings. Four separate switches can not be drawn, played or randomised with one line, a selector can. See sequenced-effects."
+  },
+  {
+   "name": "Round robin from a frozen LFO",
+   "change": "A rising ramp at speed 0, never restarted. Each note or each hit pushes its speed up for a moment, so it moves on a little and stops. On table position, filter or sample choice every hit differs, in order and not by chance. The size of the push is a control: how fast the row is run through."
+  },
+  {
+   "name": "New value for each hit",
+   "change": "A level follower with a threshold on a loop, or a trigger that detects attacks, fires a new held random value. It moves filter, delay time or shift. The changes follow the played rhythm and not a grid. A pitch follower gives a second source: on hand drums it guesses wrongly, and that is useful chaos that belongs to the material."
+  },
+  {
+   "name": "Larger or smaller of two curves",
+   "change": "Take at each moment the larger of a falling ramp and a sine, or the smaller. The result has a sharp peak and a round tail that neither source has. Move the crossing point for the shape. See the two-curve kick in kick-synthesis."
+  },
+  {
+   "name": "Ramp that restarts itself",
+   "change": "The last few percent of a ramp become a trigger through a curve that is zero until the end, and this trigger restarts the ramp. Note start is a second trigger. Needed when the speed is random: the restart always falls on the true end of the round."
+  },
+  {
+   "name": "Audio as a slow curve",
+   "change": "Sample a loop at 1/32 steps and hold each value. The rough outline follows the loop. On filter or level of another sound it makes that sound breathe with the loop."
+  },
+  {
+   "name": "Filter that opens and closes on one turn",
+   "change": "One control through an arch on the cutoff, so it opens and closes again, and through a late curve on a frequency shifter that rises only near the end. Two gestures, one hand."
+  },
+  {
+   "name": "Two weights for fixed and free",
+   "change": "The same target gets a drawn pattern and a stepped random value. One control lowers the first depth while it raises the second. It rests at the pattern and goes free for fills."
+  }
+ ],
+ "notes": [
+  "Put the stairs at the target and leave the source alone. A roughly drawn or random source then still falls on slice starts, scale notes or note divisions.",
+  "A stepped random is a sample and hold with a clock built in. A sample and hold takes any signal and any trigger: notes, hits, a pattern, a second clock.",
+  "Two ways to a random value per note: a random source at speed 0 that draws a new value on each note, or a fast chaotic source behind a hold. The second repeats less audibly.",
+  "The nearest-value mode is also a sound: on a morph between waves it makes hard changes of tone. With a stepped source that is wave switching in rhythm.",
+  "Stored places beat free scrubbing. Find three to eight good spots in a sample or table, put each on one stair, and one knob can only land on a good one.",
+  "A curve that is flat over a part of the travel is the cure for a target that turns ugly there."
+ ],
+ "related": [
+  "macros-and-playable-range",
+  "lfo-shapes",
+  "random-per-note",
+  "sequencer-logic",
+  "sequenced-effects"
+ ],
+ "terms": [
+  "transfer curve",
+  "remap",
+  "quantise",
+  "sample and hold",
+  "selector",
+  "staircase",
+  "mod matrix",
+  "step"
+ ]
+}

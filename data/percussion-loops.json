@@ -208,6 +208,10 @@
   {
    "name": "Loop rebuilt from its attacks",
    "change": "Detect each attack of a drum loop and fire new parts from it. A trimmed, filtered click in place of the old front or on top of it. A sine at the root as an 808-type tail with a length of its own. A burst of noise as a clap. Around them a transient shaper, multiband compression up and down, reverb, a clipper. One order that worked: click, sub, clipper, then clap and reverb, at the end compression, low cut, a softer top and a mix with the dry loop. A transient shaper in front of the sub changes how it reacts."
+  },
+  {
+   "name": "Ear candy without a key",
+   "change": "A chosen set of short, noisy sounds with hard fronts and no pitch, in a pattern that renews itself all the time. Clipper, multi-effect, clipper. It fits every key. The choice of sounds is the work, the order is left to chance."
   }
  ],
  "notes": [
@@ -230,7 +234,12 @@
   "Pan by dialogue: call left, answer right, while the groove plays. No row from left to right.",
   "Working with a random kit: make 4 bars, print, roll again, print again, and choose at the end. Lock the keys that are good and roll only the others, or change one hit for another of its own kind, clap for clap. The groove then varies and is not lost.",
   "Two groups of percussion, set apart by dynamics. Main hits, open hat, snare or clap, crash: light ducking, light clipping. All else, loops, fills and second snares: more ducking, harder clipping, lower level. The shaved peaks of the second group let the main hits stand out, and the kick keeps the largest dynamics of all.",
-  "Detecting attacks keeps up with fast repeats, where a trigger on level misses some. A gate in front stops false hits. If the bass changes its note the fired sub has to follow."
+  "Detecting attacks keeps up with fast repeats, where a trigger on level misses some. A gate in front stops false hits. If the bass changes its note the fired sub has to follow.",
+  "A drawn volume curve in tempo on hats, loops or bass tightens their tails and lets the fronts of the others through. Alone it seems small, in the mix it decides.",
+  "To play a loop at its own tempo on every key switch key tracking off and fix the pitch at the note where it runs at original speed: 440 Hz if that note is A4. Two loops behind a random switch give changing drums.",
+  "Give each voice of a drum machine its own channel, and see that the doubled sum is muted. The snare can then have its own drive and one stab its own echo. The kick channel alone feeds the ducking.",
+  "A pattern with separate sounds beats a printed loop: swap the kick, mute the bass, change the rhythm. After each swap match the level again.",
+  "When effects have eaten the body of a hit layer an untreated ordinary one on the same triggers, about half and half, and leave the effects as they are."
  ],
  "related": [
   "breakbeats",

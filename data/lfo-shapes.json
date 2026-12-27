@@ -232,7 +232,9 @@
   "One step pattern on many targets, each with a small depth: wave shape, decays, filter, effect. The parts move together and it sounds like a player. Another set of targets is another character.",
   "Type the depth of a pitch move in semitones, 12 or 24, and never set it by eye. The scale of a modulation list is often wider than you think.",
   "A stepped LFO on pitch is an arpeggiator for a synth that has none. Prove tuning and speed with two or three steps, then draw denser shapes. Keep them: they are a library of patterns for every patch.",
-  "Draw a complex shape of many steps and set the rate to the length of ONE step, not of the whole: movements become fast and exact, and the LFO is an envelope with as many stages as you like."
+  "Draw a complex shape of many steps and set the rate to the length of ONE step, not of the whole: movements become fast and exact, and the LFO is an envelope with as many stages as you like.",
+  "Look at the shape and at the list of what moves what. By ear alone it is hard to tell which source is doing it. Draw complex shapes with a mouse and play the finished patch with knobs.",
+  "A slow wavetable or a long drawn curve is an LFO with a richer life than a sine. See the arp from three curves in generative-patches."
  ],
  "related": [
   "envelopes",
@@ -243,7 +245,8 @@
   "phaser-filters",
   "ring-and-amplitude-modulation",
   "bendy-bass",
-  "high-pass-pluck-lead"
+  "high-pass-pluck-lead",
+  "modulation-routing"
  ],
  "terms": [
   "lfo",

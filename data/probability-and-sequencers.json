@@ -82,12 +82,12 @@
   },
   {
    "name": "New pattern",
-   "sweet": "every 1 to 4 bars",
+   "sweet": "1, 2, 4 or 8 bars while you search",
    "range": "1 to 16 bars",
    "below": "no memory",
    "above": "a loop",
-   "moves": "",
-   "basis": "estimate"
+   "moves": "1 to 4 bars for quick details, 4 to 8 for percussion under a groove; never for kick and bass",
+   "basis": "once"
   },
   {
    "name": "Listening before you choose",
@@ -196,6 +196,14 @@
   {
    "name": "Weighted scale",
    "change": "Give each note of the scale a chance of its own. Phrygian with the root and the flat second very likely, 80 to 100 %, the others at 5 to 20 % by our estimate: an acid line with a centre and a style. All notes equally likely only wander. Listen to it on a plain sine first, then on the acid patch."
+  },
+  {
+   "name": "One held note, free melody",
+   "change": "A random source into a staircase whose steps are the notes of a Phrygian scale, or better only of a few chosen ones, over 48 semitones. The depth of the pitch modulation must equal the range of the stairs, here 48. A rhythm gate with a fixed pattern behind it. A triangle LFO in place of the random gives an arpeggio up and down."
+  },
+  {
+   "name": "Gate by chance with long and short hits",
+   "change": "A held wavetable or FM drone, its filter or simply its level closed at rest. A random value at 1/16 goes through ten stairs of which three are high: a chance of 30 % that a short envelope opens it. High stairs divided by all stairs is the chance. Second version: the envelope starts on every sixteenth and the random changes its LENGTH, so short and long hits alternate, and the same value moves the filter. Works behind any audio."
   }
  ],
  "notes": [
@@ -214,7 +222,10 @@
   "When much is random keep stretch and pitch small and in one direction. They leave the musical area first. Switch assignments off one by one to hear which one disturbs.",
   "New pattern each bar, but limit how much of it may change, for example 2 to 4 steps. The groove then stays. Pitch, strength and gate rows of different lengths hardly ever repeat, at no cost.",
   "Store good generators apart from the sound. The same row on another envelope is another piece.",
-  "A running gate from one held note: an arpeggiator at 1/16 whose steps are skipped by chance, 20 to 40 % by our estimate."
+  "A running gate from one held note: an arpeggiator at 1/16 whose steps are skipped by chance, 20 to 40 % by our estimate.",
+  "Keep the pattern outside the synth. A row stored in the synth's own arpeggiator is lost when you change the synth. In front of it the same line and movement can be tried on many patches, best with the same few controls mapped in each.",
+  "In place of a full scale allow only the few notes you like. The result is still chance and nearly always fits.",
+  "Fixed gate with free melody already has a hook: the gate repeats, the notes do not, and the ear holds on to the rhythm."
  ],
  "related": [
   "random-per-note",
@@ -227,7 +238,9 @@
   "forest-bubble-line",
   "sliced-fills",
   "adaptive-game-music",
-  "shared-note-canon"
+  "shared-note-canon",
+  "sequencer-logic",
+  "modulation-routing"
  ],
  "terms": [
   "chance",

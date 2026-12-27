@@ -216,6 +216,18 @@
   {
    "name": "Three ducked sends",
    "change": "Small, medium and large, each with an EQ in front and behind, all under the same soft duck from the kick. Any new sound can then be sent there without a later clash. Percussion gets a room of its own."
+  },
+  {
+   "name": "Room, filter, room",
+   "change": "A first reverb widens the sound, a filter sweeps over it, a second reverb rings out behind it. The sweep moves a whole space and its end echoes on. For swells. See also the row of four in atmosphere-from-a-recording."
+  },
+  {
+   "name": "Reverb from choruses",
+   "change": "A plain delay as pre-delay, fully wet, feedback 0. Then a stack of 4 to 8 choruses with little movement, much delay level and a slightly different time in each: many short, uneven echoes are density, and little movement keeps the pitch still. Behind it a delay, fully wet, with feedback, blended by the mix of its LANE, so that only the tail repeats. A reverser here and there smooths it. One control for the mix of all choruses, one named size that moves this mix and the feedback together. The number of choruses is our estimate."
+  },
+  {
+   "name": "Room inside the voice",
+   "change": "See the five-voice pad in staggered-voice-pad: the smear lies in front of the level envelope, so the space starts and stops with the note and is played like an instrument."
   }
  ],
  "notes": [
@@ -225,7 +237,10 @@
   "If a layered lead sounds like several synths, less EQ and one room solves it more often than more EQ.",
   "Much echo and reverb on a pluck works while only kick, bass and percussion play. Take it down with every part that enters.",
   "Shape the tone in front of a reverb or a compressor and not only behind it, since they react to what comes in. For a drastic cut in front take a filter, not an EQ.",
-  "For hits written around their tail take an impulse of a recorded space. Its length can be stretched without losing the tone, and any wave file may serve as the impulse."
+  "For hits written around their tail take an impulse of a recorded space. Its length can be stretched without losing the tone, and any wave file may serve as the impulse.",
+  "What a reverb is made of. Smear: four or more short all-pass delays in a row, no two equal. Tail: the same plus a long delay with feedback. Width: other times for left and right or for middle and sides. A low and a high cut in the loop keep it from piling up.",
+  "To build the loop yourself: add a copy of the end of the chain to its input, through a long delay and a level control. That level is the decay time. Begin with it closed and raise it slowly.",
+  "A plate is a sheet of metal with a driver on one spot and a pickup on another: dense, even, no clear room. Very short and fed with a click or a saw it is an instrument. See modal-resonators."
  ],
  "related": [
   "delay-throws",

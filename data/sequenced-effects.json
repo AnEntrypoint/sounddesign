@@ -1,0 +1,184 @@
+{
+ "slug": "sequenced-effects",
+ "title": "Sequenced effects and beat repeat",
+ "section": "fx",
+ "summary": "A plain loop runs through a row of effects of which only one is open at each moment. A drawn pattern or chance chooses which. Beat repeat is the best known case and can be built from four plain delays.",
+ "choose": "Take it to turn a dull loop into a glitch groove, for fills and for transitions. It is no constant state for a whole track, and it doesn't suit kick and sub. For cutting the audio itself see sliced-fills, for voices see vocal-glitch.",
+ "why": "The ear follows the steady grid and hears the sudden change of tone as a new hit. Closed effects pass the sound unchanged, so they can lie in one row. A repeat needs no buffer: a sound heard one step late, then two steps late, then three, is always the same slice.",
+ "steps": [
+  "Load one simple drum loop.",
+  "Put four complete effect chains in a row, all with their mix at 0. What they hold matters little: a repeater, a crusher, a short echo, a filter.",
+  "Make one control that opens them by zones: the first chain in its first quarter, the second in the next, and so on. Leave a fifth zone where all are closed.",
+  "Move this control with a drawn pattern of one bar in blocks of 1/16 to 1/4.",
+  "Add a stepped random at 1/8 or 1/4 on the same control and a crossfade between pattern and chance.",
+  "Let the low end pass beside the chain, below about 150 Hz.",
+  "Put a limiter behind it.",
+  "Set everything fully wet first, then turn the overall mix down, or open it only for a bar.",
+  "Record several passes, cut the good moments, switch the chain off."
+ ],
+ "settings": [
+  {
+   "name": "Chains to choose from",
+   "sweet": "4",
+   "range": "2 to 8",
+   "below": "predictable",
+   "above": "heavy load, no recognisable colour",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of the drawn pattern",
+   "sweet": "1 bar",
+   "range": "1/2 to 4 bars",
+   "below": "obvious loop",
+   "above": "reads as chance",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Clock of the random choice",
+   "sweet": "1/8 or 1/4",
+   "range": "1/16 to 1 bar",
+   "below": "chatter",
+   "above": "hardly any event",
+   "moves": "tempo",
+   "basis": "once"
+  },
+  {
+   "name": "Share of time with all effects closed",
+   "sweet": "40 to 60 %",
+   "range": "10 to 90 %",
+   "below": "nothing stands out",
+   "above": "no glitch",
+   "moves": "at the start of the bar always closed",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay times for a repeat",
+   "sweet": "1, 2, 3 and 4 steps, feedback 0, fully wet",
+   "range": "2 to 8 taps",
+   "below": "only one repeat",
+   "above": "needs a tap for each step",
+   "moves": "one control scales all times and the speed of the gates",
+   "basis": "once"
+  },
+  {
+   "name": "Division of the repeat",
+   "sweet": "1/16 to 1/8",
+   "range": "1/32 to 1/4",
+   "below": "a pitched buzz below 1/32",
+   "above": "a plain echo of the bar",
+   "moves": "1/4 down to 1/32 was shown",
+   "basis": "estimate"
+  },
+  {
+   "name": "Travel in which the mix opens",
+   "sweet": "the lowest 3 to 6 % of the main control",
+   "range": "1 to 20 %",
+   "below": "click at the start",
+   "above": "part of the travel is wasted",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Edges of the gates",
+   "sweet": "2 to 5 ms",
+   "range": "0.5 to 15 ms",
+   "below": "clicks",
+   "above": "the front of the slice is lost",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the control at rest the loop is exactly the dry loop.",
+  "You can still count the bar.",
+  "One muted bar of it is missed, eight bars of it are too many."
+ ],
+ "faults": [
+  {
+   "hear": "Old and new slices pile up",
+   "cause": "Feedback in the delays, or a dry share in a tap",
+   "fix": "Feedback 0, taps fully wet"
+  },
+  {
+   "hear": "Repeats fall off the grid",
+   "cause": "Delay time and gate speed are set apart",
+   "fix": "One control for both"
+  },
+  {
+   "hear": "Two effects at once by accident",
+   "cause": "A separate switch for each",
+   "fix": "One selector"
+  },
+  {
+   "hear": "A slot that should be silent is heard",
+   "cause": "A freshly loaded preset brought its own mix value",
+   "fix": "Set its mix to 0 after each change"
+  },
+  {
+   "hear": "The groove falls down",
+   "cause": "Kick and sub are chopped as well",
+   "fix": "Repeat only the mids, or split the lows off"
+  },
+  {
+   "hear": "Loud bursts",
+   "cause": "Random settings, resonances",
+   "fix": "Limiter last, less feedback"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Beat repeat from four delays",
+   "change": "Four parallel delays of 1, 2, 3 and 4 steps, feedback 0, fully wet, a closed gate behind each. A ramp as long as four steps opens gate 1, 2, 3 and 4 in turn. In each step you hear the slice that came just before the row began, four times. One division control shortens all delays and speeds up the ramp by the same amount, down to 1/32."
+  },
+  {
+   "name": "Repeat with chance and accents",
+   "change": "A stepped random with one value each quarter moves the division. A second row lowers the output on some steps. When you raise the depth of this row lower the base level, so the peaks stay equal."
+  },
+  {
+   "name": "Repeaters in turn",
+   "change": "Three repeaters with different settings in one row, placed so that two never play at once. Each has two drawn curves, one on speed and one on tone, of different lengths. More variety than one repeater that is modulated."
+  },
+  {
+   "name": "Chance of a treatment per note",
+   "change": "For a line in place of a loop. One random value per note opens a repeater on part of the notes, a second zone of it opens an echo on others, another random sets the echo time. Most notes stay dry. The taught example treated about 80 % of the notes, which is a solo effect. 15 to 30 % suits a line in the mix, by our estimate."
+  },
+  {
+   "name": "Repeat on one band",
+   "change": "Only the mids are repeated and the lows run on. Or each band gets its own random repeat: a strange, wobbling spectrum for a moment."
+  },
+  {
+   "name": "Plain saw as a rhythm machine",
+   "change": "One held saw into the beat repeat, division by chance, a drawn level row behind it. Tiny divisions turn into a new buzz with a pitch. The duller the source, the clearer the rhythm. For neuro and glitch textures."
+  },
+  {
+   "name": "Dissolve and cut again",
+   "change": "First a spectral effect with few partials turns the beat into a texture, then a gate or a repeater at another rate cuts a new groove into it. See spectral-filtering."
+  }
+ ],
+ "notes": [
+  "Set up the switching with empty slots first, then drop in random effects and keep what surprises.",
+  "Put a hub in front of the zone curves. Going from four to eight options then only needs more curves.",
+  "Fully wet to build it, overall mix for the track. Open it for one bar as a transition.",
+  "Eight chains at once cost much computing power. Printed glitches also stay the same at each playback.",
+  "Random patterns in such a tool are a fast way out of a block. Search first and refine afterwards.",
+  "Keep the working block small and with few named controls. The simple version is the one that gets used."
+ ],
+ "related": [
+  "sliced-fills",
+  "vocal-glitch",
+  "delay-throws",
+  "modulation-routing",
+  "transitions"
+ ],
+ "terms": [
+  "beat repeat",
+  "stutter",
+  "glitch",
+  "multi-effect",
+  "effect sequencer",
+  "gater",
+  "buffer"
+ ]
+}

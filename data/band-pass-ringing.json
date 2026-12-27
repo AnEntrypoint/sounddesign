@@ -96,6 +96,15 @@
    "above": "a few lonely ticks",
    "moves": "",
    "basis": "once"
+  },
+  {
+   "name": "Length of a noise click as striker",
+   "sweet": "about 1 ms",
+   "range": "0.3 to 20 ms",
+   "below": "no energy, the filter stays silent",
+   "above": "hiss is heard beside the tone",
+   "moves": "the shorter, the more the cutoff alone is the note",
+   "basis": "once"
   }
  ],
  "right": [
@@ -172,7 +181,8 @@
  "notes": [
   "If a synth has no value per note, take a random source at its slowest speed and let it restart for each voice. The value then hardly moves while the note sounds.",
   "A level envelope is not needed when the filter rings: the ring is the envelope.",
-  "Two of these lines, one low and one high, answer each other well when they never sound on the same step."
+  "Two of these lines, one low and one high, answer each other well when they never sound on the same step.",
+  "The filter type sets click against body in a ping. Band-pass passes less of the strike and sounds round and low, high-pass passes more of it. Type is the attack control, cutoff is the tuning, and a row of steps on both makes a whole percussion line out of one click. See synth-percussion."
  ],
  "related": [
   "resonance",

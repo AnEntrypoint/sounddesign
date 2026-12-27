@@ -143,6 +143,10 @@
   {
    "name": "Ugly modulator",
    "change": "A sine as carrier. The modulator is a hand-drawn, irregular wave: two or three such drawings with a morph between them. Ratio in octaves, the modulator one octave up to begin with. Phases of the partials reset. The number of partials serves as a low-pass, fewer for a darker bass, 16 to 40 by our estimate. Soft clip in the oscillator, then a chorus with speed and depth near zero for a little tail, then a waveshaper and a filter that moves. The rougher the drawing, the more texture: the quickest way to a growl."
+  },
+  {
+   "name": "Squelch from falling ratios",
+   "change": "Play an FM lead two octaves lower and raise the ratio of every operator to 4 or 8 to make up for it. Now the ratios have room to travel down. Sweep them through whole and broken values by an envelope or by hand: the squelch is in the way between the whole numbers. 100 to 500 ms per sweep is our estimate."
   }
  ],
  "notes": [

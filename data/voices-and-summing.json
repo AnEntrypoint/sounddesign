@@ -1,0 +1,146 @@
+{
+ "slug": "voices-and-summing",
+ "title": "Voices and where they are summed",
+ "section": "synthesis",
+ "summary": "How many notes a synth can hold at once, what happens when a voice is reused, and at which point of the chain all voices become one signal. It decides whether every hit has the same front and whether a chord stays clear through filters and drive.",
+ "choose": "Read this when repeated notes lose their punch, when a chord turns to mud in a filter or a drive, or when a pad shall be wide without detune. For the start point of the wave see oscillator-phase. For chords whose notes differ on purpose see staggered-voice-pad.",
+ "why": "A voice that is reused still has some level. The synth must bend from that level to the new start, or it clicks, and this short bend swallows the front of the note. Behind the sum there is only one filter and one envelope for all notes, so a second note can not open it again from zero.",
+ "steps": [
+  "Play three equal sixteenths and look at them on a scope. If the first is sharper than the second and third, voices are being reused too early.",
+  "Set the bass or pluck to 2 to 4 voices with glide off, in place of one voice.",
+  "Shorten decay, sustain and release until each note is at zero before the next one starts. At 145 BPM a sixteenth is 103 ms.",
+  "If the synth offers a choice for a reused voice, take the one that cuts the old note and not the one that takes it over.",
+  "Put the filter and its envelope inside the voice.",
+  "If a drive or an all-pass smear must stand in front of that filter, run this effect lane per voice as well. If the load is too high, print.",
+  "Leave echo, reverb and widening behind the sum.",
+  "Put a strong multiband compressor on the output for a moment to hear tails, clicks and uneven notes. Take it off again."
+ ],
+ "settings": [
+  {
+   "name": "Voices for a bass or pluck without glide",
+   "sweet": "2 to 4",
+   "range": "2 to 8",
+   "below": "a reused voice loses its front",
+   "above": "only computing load, if the notes really end",
+   "moves": "one voice is right for glide, legato and acid",
+   "basis": "once"
+  },
+  {
+   "name": "Gap between the end of one note and the start of the next",
+   "sweet": "5 to 20 ms",
+   "range": "0 to 40 ms",
+   "below": "voices overlap and the front goes soft",
+   "above": "holes in the roll",
+   "moves": "tempo, note length",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level curve of a bass note",
+   "sweet": "one-shot curve, exactly 1/16 long",
+   "range": "80 to 100 % of the step",
+   "below": "a gap in the roll",
+   "above": "the tail meets the next note",
+   "moves": "follows the tempo by itself",
+   "basis": "several"
+  },
+  {
+   "name": "Voices for a pad with its own filter per note",
+   "sweet": "number of chord notes plus 2 to 4",
+   "range": "4 to 16",
+   "below": "tails are cut at the chord change",
+   "above": "load without gain",
+   "moves": "release time",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speed of the filter movement per voice",
+   "sweet": "0.05 to 0.3 Hz, not restarted by the notes",
+   "range": "0.01 to 1 Hz",
+   "below": "the chord stands still",
+   "above": "wobble in each note",
+   "moves": "number of notes: more notes want slower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bend range for expression per note",
+   "sweet": "the same number in keyboard and synth, for example 48 semitones",
+   "range": "2 to 96 semitones, equal on both sides",
+   "below": "the bend stops short of the note",
+   "above": "the bend overshoots",
+   "moves": "",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "Ten equal notes look the same on a scope.",
+  "With the exaggerating compressor on, no note is softer than the first.",
+  "A chord through the drive keeps its single notes."
+ ],
+ "faults": [
+  {
+   "hear": "First bass note punches, the next two are soft",
+   "cause": "The voice is taken over before its envelope is at zero",
+   "fix": "2 or more voices, shorter notes, cut instead of steal"
+  },
+  {
+   "hear": "Crackle at fast repeats",
+   "cause": "Old voices are cut hard",
+   "fix": "1 ms fade on the old note, or more voices"
+  },
+  {
+   "hear": "Oscillators are polyphonic, the front is still soft",
+   "cause": "The filter stands behind the sum and has one envelope for all notes",
+   "fix": "Move the filter into the voice, or make its lane per voice"
+  },
+  {
+   "hear": "Chord turns to mud in the drive",
+   "cause": "The drive sees the sum of all notes",
+   "fix": "Drive per voice, or drive one note at a time"
+  },
+  {
+   "hear": "The computer stutters",
+   "cause": "Heavy effects run once per voice",
+   "fix": "Only the parts that need it per voice, print the rest"
+  },
+  {
+   "hear": "Slides are gone",
+   "cause": "More than one voice",
+   "fix": "Back to one voice, legato"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Pad with separate life per note",
+   "change": "Saws, a chord. In each voice a low-pass moved by a slow LFO or random value that does not restart, so notes that begin at different times open at different moments. Ensemble and chorus per voice and not over the sum. Pressure on vibrato, one more gesture on the filter. Filter, vibrato and chorus of the voices add up to a wide sound, and a held chord works like a slow sequencer. 0.05 to 0.3 Hz is our estimate."
+  },
+  {
+   "name": "A second oscillator slot as an effect",
+   "change": "Where a synth allows it, send oscillator one through the slot of oscillator two in place of a second tone: into a ring or FM stage, a steep filter, a comb, a phaser-type filter, a distortion or a crusher. It then works per voice and in front of the main filter. FM taken from a whole oscillator and not from a sine gives much denser spectra, so start low."
+  },
+  {
+   "name": "EQ or resonator per note",
+   "change": "A narrow EQ curve or a comb that follows the key belongs in the voice: each chord note then gets its own bands. See eq-and-masking."
+  }
+ ],
+ "notes": [
+  "Three modes for a reused voice are common: the old note is taken over, the old note is cut, or a free voice is used. Free voices are best, cutting comes second.",
+  "One voice is no fault in itself. If every note ends in time it sounds the same as many voices, and slides need it. The trouble only starts when tails reach into the next note.",
+  "The fault is easily missed at normal level. It comes out later, when the bass is compressed and driven in the full mix.",
+  "An effect over the sum treats a chord as one sound, an effect per voice treats every note as one. The first glues, the second keeps apart."
+ ],
+ "related": [
+  "rolling-psytrance-bass",
+  "oscillator-phase",
+  "envelopes",
+  "staggered-voice-pad",
+  "distortion-chains"
+ ],
+ "terms": [
+  "voice stealing",
+  "polyphony",
+  "mono",
+  "retrigger",
+  "per voice",
+  "second note soft"
+ ]
+}

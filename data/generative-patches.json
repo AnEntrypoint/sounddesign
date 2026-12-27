@@ -150,6 +150,18 @@
   {
    "name": "Random level picks the notes",
    "change": "Oscillator level at zero. Hold many notes of ONE scale over several octaves. A slow smooth random, a separate one for each voice, lifts the levels: notes come and go, always in key, never on a grid. More notes and a slower random are denser and calmer. Low-pass, short widener, echo, reverb."
+  },
+  {
+   "name": "Arp from three curves",
+   "change": "One simple wave. Three slow, complex tables serve as LFOs A, B and C. A plus B, held on each sixteenth, through scale steps over 24 semitones up and down, is the pitch. B plus C, held on each sixteenth, through a curve that is high in a fifth of its range, opens the level. C plus A moves the cutoff, with one more slow LFO. Every input at 50 %, or the sums clip. Because the sums share parts, melody, rhythm and tone belong together though nothing is written. Other tables or phases are another piece."
+  },
+  {
+   "name": "Ambient from one held key",
+   "change": "Three separate oscillators form a chord, copies in other octaves give inversions. No fixed envelope: a smooth random fades each chord note in and out, one control for all their speeds. A lead on the same root: one slow table is its rhythm and at the same time draws a new pitch over 24 semitones through a list of chosen notes. A bass on the same line two octaves lower. Reverb on the high band only, lows dry. Two mid bands duck themselves, see eq-and-masking. Another held key moves the whole piece."
+  },
+  {
+   "name": "Noise as the composer",
+   "change": "Quiet white noise, thinned until only rare peaks are left: by a crusher that lets just a tiny share of the samples pass, or by a gate with a high threshold. Each click fires a one-shot, fully replaced. Snap the hits to 1/32 with some tolerance and put a chance on top: 0 is silence, automate it open. A value drawn and held on each hit moves a frequency shifter, its mix above or below the middle, since the middle sounds like a flanger. If the hit has lost its body layer a plain hat on the same triggers at about half. Tiny moves of share and threshold make the difference between silence, natural rhythm and a steady buzz."
   }
  ],
  "notes": [
@@ -167,7 +179,12 @@
   "Build a patch in blocks of one job each, sequence, voice, effects: one colour and one label for each, cables led around them, all controls in view. You will still understand it in a year.",
   "A stereo cable carries two mono signals, pitch left and gate right, split at its end. Not for stereo sources.",
   "Before one signal controls something else look at its range on a display. Multiply, for example by 2 to 4, add an offset so that it stays above 0, round it to the number of places of the target. Without that you get no movement or only jumps.",
-  "Hold the pitch on each new note. A pitch that runs freely changes under the sounding note."
+  "Hold the pitch on each new note. A pitch that runs freely changes under the sounding note.",
+  "Random and LFOs that restart with each note give away the beginning of every bar. Let them run free, hold one very long note, fade levels and don't switch.",
+  "Snap random hits to 1/32 but leave a little of their own deviation. Then put a kick below at once: only against a beat can you judge them.",
+  "Fixed gate and free melody already have a hook. It gets better if pitch and gate are sums that share one source, since phrase and rhythm then move together.",
+  "Draw the signal flow before you build and set labelled empty blocks from source to mix. Keep a dry path to check with. Trying things out gives accidents, a plan gives what no ready tool has.",
+  "A patch you can only listen to takes the decisions away. It is a good break, and a source of ideas."
  ],
  "related": [
   "random-per-note",
@@ -180,7 +197,8 @@
   "adaptive-game-music",
   "multi-tap-echo",
   "wave-switching",
-  "shared-note-canon"
+  "shared-note-canon",
+  "sequencer-logic"
  ],
  "terms": [
   "self-playing",

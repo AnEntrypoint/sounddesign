@@ -1,0 +1,145 @@
+{
+ "slug": "tone-into-rhythm",
+ "title": "Tone into rhythm",
+ "section": "fx",
+ "summary": "A lead note falls until its single waves are heard as separate hits, and lands as a groove on the grid. The wave shape of the tone is the pattern of the rhythm.",
+ "choose": "For the step from a break into a drop, or as the start of a drum pattern. It needs a moment without other tuned parts. For the way up, from beat to tone, see risers. For repeats of one tiny sample see granular-pitched-microsound.",
+ "why": "Pitch and tempo are one scale. 142 beats a minute are 2.37 beats a second, a very low tone. Below about 20 waves a second the ear counts, above it hears a note. A wave with several sharp corners in one cycle is a bright tone when fast and a pattern of clicks when slow.",
+ "steps": [
+  "Work out the speed of the bar: BPM / 60 is one beat in Hz, divided by 4 it is one bar. 142 BPM gives 2.367 and 0.5917 Hz.",
+  "Draw one single cycle on a grid of 16. Put a steep spike on each step of the wanted rhythm, for example 5 hits spread evenly over 16.",
+  "Play a short lead melody with it, about an octave down, through distortion and a high-pass with some resonance.",
+  "Put one control on the pitch follow of the oscillator, from full to 0, and on a fixed offset, from 0 to 0.5917 Hz. At the end the key no longer matters and one cycle lasts one bar.",
+  "Hold a last long note and run the control over 1 to 4 bars along a curve.",
+  "On the same control bring in one or two transient shapers: more front, less sustain.",
+  "Change start and bend of the curve in small steps until the clicks fall on the beat.",
+  "Print at once, then put drums on the same accents."
+ ],
+ "settings": [
+  {
+   "name": "End speed",
+   "sweet": "BPM / 240 Hz: one cycle is one bar",
+   "range": "BPM / 60 to BPM / 480 Hz",
+   "below": "longer than two bars, the pattern is lost",
+   "above": "one cycle per beat: a plain pulse",
+   "moves": "tempo. Type it with four or more decimals",
+   "basis": "once"
+  },
+  {
+   "name": "Grid of the drawn cycle",
+   "sweet": "16 steps",
+   "range": "8 to 32",
+   "below": "too few places",
+   "above": "at pitch it is only noise",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Spikes in the cycle",
+   "sweet": "3 to 7",
+   "range": "2 to 12",
+   "below": "dull tone, thin rhythm",
+   "above": "a buzz, and then a stream",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Place where tone turns into beat",
+   "sweet": "about 20 Hz",
+   "range": "12 to 30 Hz",
+   "below": "single hits, easy to count",
+   "above": "heard as a note",
+   "moves": "the clicks: sharper ones separate earlier",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of the fall",
+   "sweet": "1 to 4 bars",
+   "range": "1 beat to 8 bars",
+   "below": "a zap",
+   "above": "the listener loses the thread",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass behind the drive",
+   "sweet": "150 to 300 Hz with a little resonance",
+   "range": "80 to 600 Hz",
+   "below": "thumps and offset",
+   "above": "only ticks",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Transient shaper at the end of the travel",
+   "sweet": "sustain fully down, front up, two in a row",
+   "range": "one to three stages",
+   "below": "ringing between the clicks",
+   "above": "needles",
+   "moves": "0 while the tone still stands, since it eats the sustain",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "At the end the clicks run with a metronome for eight bars.",
+  "The melody and the rhythm are clearly the same sound.",
+  "The clicks are dry between the hits."
+ ],
+ "faults": [
+  {
+   "hear": "Nothing is heard at the end",
+   "cause": "A slow smooth wave has no sound",
+   "fix": "Steeper spikes, drive, resonant high-pass"
+  },
+  {
+   "hear": "The rhythm runs away from the beat",
+   "cause": "The end speed is rounded",
+   "fix": "Four or more decimals, pitch follow exactly 0"
+  },
+  {
+   "hear": "Clicks beside the beat",
+   "cause": "The phase after a free fall is arbitrary",
+   "fix": "Move start and bend of the curve, then print"
+  },
+  {
+   "hear": "Ringing round each click",
+   "cause": "The table holds only a limited number of harmonics",
+   "fix": "Transient shaper, sustain down"
+  },
+  {
+   "hear": "The lead is thin before the fall",
+   "cause": "The shaper is already on",
+   "fix": "Tie its mix to the same control"
+  }
+ ],
+ "variants": [
+  {
+   "name": "From a detuned stack",
+   "change": "No drawn wave: dive a unison stack by 5 to 6 octaves, its beating becomes clicks. Print and stretch them to the grid. See reese-and-wobble."
+  },
+  {
+   "name": "Rhythm into tone",
+   "change": "The way back: raise the same control. A groove speeds up into a lead that holds the pattern in its tone. See risers."
+  }
+ ],
+ "notes": [
+  "Sliding the printed audio onto the beat also works, but the jump can be heard. A new curve is cleaner.",
+  "Drums on the same accents make the landing sound planned.",
+  "The harmonics of a wave at pitch are its rhythm at slow speed. A new drawing gives another tone and another groove at the same time.",
+  "Take an oscillator whose wave can be drawn. The fixed saw of a classic model has only one corner, so it gives one click for each cycle."
+ ],
+ "related": [
+  "risers",
+  "granular-pitched-microsound",
+  "polyrhythm-and-swing",
+  "transitions",
+  "wave-switching"
+ ],
+ "terms": [
+  "pitch to rhythm",
+  "slow down",
+  "BPM to Hz",
+  "clicks",
+  "drop entrance"
+ ]
+}

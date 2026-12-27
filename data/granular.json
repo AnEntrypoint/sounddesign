@@ -72,12 +72,12 @@
   },
   {
    "name": "Share of backward pieces",
-   "sweet": "20 to 40 %",
+   "sweet": "25 to 50 %",
    "range": "0 to 100 %",
    "below": "one direction, attacks add up",
    "above": "only swells",
-   "moves": "",
-   "basis": "estimate"
+   "moves": "about 20 % for a source with a clear front",
+   "basis": "once"
   },
   {
    "name": "Window",
@@ -95,7 +95,7 @@
    "below": "slow pulses",
    "above": "fuses to a tone",
    "moves": "leave one layer free of the tempo",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Pad material",
@@ -180,7 +180,7 @@
   },
   {
    "name": "With a plain looping sampler",
-   "change": "Fix a very short loop and move its start slowly with an envelope: the pitch stays and the envelope time sets the reading speed. Add random start, random loop length and a loop crossfade and it is granular."
+   "change": "Fix a very short loop and move its start slowly with an envelope: the pitch stays and the envelope time sets the reading speed. Add random start, random loop length and a loop crossfade and it is granular. Three things make it: a very short piece repeated, a slow walk through the file, and many voices at different places. With only the first you hear a static buzz. Give each VOICE its own smooth random, by very small amounts, on walking speed and start. Play the notes one after the other and not as a block, so that each voice stands elsewhere. No crossfade gives a clear rattle for glitch, a long one melts the edges into a soft wobble for pads. Best on tonal one-shots, loops give more glitch."
   },
   {
    "name": "Two pitch shifters for their grain",
@@ -209,6 +209,18 @@
   {
    "name": "Cutting window",
    "change": "A noisy file of chopped voice. Window with a hard start and falling end, all random spread OFF: each grain repeats the same, and you get a clear, cutting buzz with rhythm. The same file with a soft window and spread on place and pan is a wide pad. Echo and a very long reverb for both. A hard window together with spread is messy."
+  },
+  {
+   "name": "From single plucks to a cloud on one control",
+   "change": "One piano sample. Pitch of the grains locked to octaves of the note over several octaves, order random, up or down as in an arpeggiator. ONE control raises length and number of grains together: at the bottom one grain at a time, percussive, at the top many long ones, a pad, and no hole in between. Position at random per grain, a little random level, much random pan, 25 to 50 % of the grains backwards. A little shimmer, echo and reverb. Later change only the source: a melodic phrase, a loop, or a glittering high sample for a sparkling bed. In a loop the octave grains run at double and half speed, so melody and cross rhythm come by themselves. 30 to 400 ms and 1 to 12 grains for the two ends are our estimate."
+  },
+  {
+   "name": "One-shot loop that never repeats",
+   "change": "Print a loop with one hit on every eighth, 32 hits, all sounds in one key. One grain at a time, grain rate 1/8, the distance of the hits. Grain window with its peak at the very front. Read position from a ramp as long as the loop, 16 beats, through 32 stairs, the last just under 100 %, so each grain begins exactly on a hit. Draw another 32-step shape and the hits have another order. A second curve of the same length gates the level, for example gaps 1, 2, 1, 2. Random pan and now and then a backward hit. For the chance version two random values at 1/8: one through a hard step to the level, whose edge sets the odds, one through the stairs to the position. One control fades from drawn to random, one halves every time value and shortens the grain with it."
+  },
+  {
+   "name": "Bouncing grains",
+   "change": "Tie the repeat rate to the grain length, so shorter grains repeat faster. An envelope or LFO on the length then speeds up and slows down like a dropped ball. In the last few ms the repeats turn into a tone. For rhythm lock the rate to the tempo in place of this, then length no longer changes the speed."
   }
  ],
  "notes": [
@@ -222,7 +234,10 @@
   "Take a recording with changing events. One that sounds the same all through gives nothing when the place moves.",
   "No material for a background? Print parts of the track and play them in grains. They fit in key and colour at once.",
   "To find ambiences hold one key, walk slowly through the position and record. A long file with change inside is worth more than a short clean one.",
-  "Another cure for noisy files without one key: let an analysis find the moments that have a clear pitch, cut out only those and put each on its own key. It works for speech, chops and loops. Atonal material gives nothing, so take another file. After moving a region check it against a reference tone."
+  "Another cure for noisy files without one key: let an analysis find the moments that have a clear pitch, cut out only those and put each on its own key. It works for speech, chops and loops. Atonal material gives nothing, so take another file. After moving a region check it against a reference tone.",
+  "Length of a loop in beats: count the kicks a straight four would have in it. 16 kicks are 16 beats or 4 bars, and that is the length of the modulator. If hits are skipped the file is longer than you thought, so trim it to exact bars.",
+  "Free random pitch is rarely musical. Lock it to octaves and you can play melodies in any key, or to a chord when you hold one note.",
+  "Once length, wander and movement work, lock them and go through the library: every file is a new instrument."
  ],
  "related": [
   "granular-cloud-pad",
@@ -232,7 +247,8 @@
   "atmosphere-from-a-recording",
   "one-sample-many-sounds",
   "generative-patches",
-  "resonators-as-effects"
+  "resonators-as-effects",
+  "modulation-routing"
  ],
  "terms": [
   "grains",

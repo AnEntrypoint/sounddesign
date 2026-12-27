@@ -146,6 +146,10 @@
   {
    "name": "Rubber",
    "change": "Resonance starts 25 to 50 % higher and falls within 50 to 300 ms. Softer than a constant high resonance."
+  },
+  {
+   "name": "Croak between two filter types",
+   "change": "One saw two octaves down, low enough that single cycles croak. Filter type set BETWEEN band-pass and high-pass, or between band-pass and low-pass: a pure band-pass takes too much away, an in-between type keeps the nasal squeal and lets some air or some body through. High resonance, 70 to 85 %, drive up, the hard type. A drawn step pattern moves the cutoff, one way up from about 200 Hz over 2 to 3 octaves. The octave, the filter type and the drive are taught, the numbers are our estimate."
   }
  ],
  "notes": [

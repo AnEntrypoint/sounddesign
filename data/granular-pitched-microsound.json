@@ -97,6 +97,15 @@
    "above": "jumps",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Base rate for concert pitch",
+   "sweet": "110 Hz, or any A: 55, 220, 440",
+   "range": "27.5 to 880 Hz",
+   "below": "separate ticks",
+   "above": "thin, no texture left",
+   "moves": "55 and 110 have more texture, since each grain is longer",
+   "basis": "once"
   }
  ],
  "right": [
@@ -174,14 +183,20 @@
   },
   {
    "name": "Vocal squelch from two pitches",
-   "change": "The repeat rate of the grains follows the keys at 100 %, base 220 or 440 Hz on A. That is the note. Grains are short enough that only one sounds at a time. The pitch of the sample INSIDE the grain does not follow the keys: it is a fixed shift that one control moves both ways, and it is heard as a vowel or formant sweep, like a pitch-corrected throat. Keep the sum of this shift above zero, a negative one sounds wrong. The read point stands still and chooses the tone: place it by hand on a loud, dense part of a bowed string or a similar rough source, which beats a random place. One voice, a written line, echo."
+   "change": "The repeat rate of the grains follows the keys at 100 %, base 220 or 440 Hz on A. That is the note. Grains are short enough that only one sounds at a time. The pitch of the sample INSIDE the grain does not follow the keys: it is a fixed shift that one control moves both ways, and it is heard as a vowel or formant sweep, like a pitch-corrected throat. Keep the sum of this shift above zero, a negative one sounds wrong. The read point stands still and chooses the tone: place it by hand on a loud, dense part of a bowed string or a similar rough source, which beats a random place. One voice, a written line, echo. On a file of vowels: base 110 Hz, the sample's own speed fixed at a shift of 110 Hz. A second control walks over a staircase of stored places, three to eight good vowels, through a slew, so it glides a little between them. Here the grains need very short fades at both ends, or it only buzzes."
+  },
+  {
+   "name": "New pitch on every sixteenth",
+   "change": "The same patch, but the repeat rate comes from a stepped random at 1/16 and not from the keys. Vowels, foley or any texture as source. Each step has another pitch from a slice too short to be recognised. A high-tech glitch line. Send the random through scale stairs if it must be in key."
   }
  ],
  "notes": [
   "The same recording gives two families: a very short loop is a synth, a longer one with a moving start is a texture.",
   "A kick's transient is a good grain, since it holds everything from the lows to the air in a few milliseconds.",
   "Cut a recording at a zero crossing, denoise it, and normalise before you make loops of milliseconds. Every flaw repeats a hundred times a second.",
-  "A repeater set to the frequency of a note does the same with speech. See vocal-glitch."
+  "A repeater set to the frequency of a note does the same with speech. See vocal-glitch.",
+  "Hard start or short fades? For croaks and click trains the hard start is the sound. For vowels and smooth leads 0.3 to 1 ms of fade at each end, by our estimate, keeps the buzz away.",
+  "Follow the keys with the repeat rate and not with the speed of the sample: pitch and formant are then two separate controls, and any noise can play in tune."
  ],
  "related": [
   "croak-lead",
@@ -190,7 +205,8 @@
   "filter-squelch",
   "risers",
   "drum-rolls-and-fills",
-  "comb-filters"
+  "comb-filters",
+  "tone-into-rhythm"
  ],
  "terms": [
   "click train",

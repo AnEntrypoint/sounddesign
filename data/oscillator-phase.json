@@ -158,6 +158,10 @@
   {
    "name": "Start random on noise",
    "change": "A noise or breath sample used as an exciter should start at a random place on each note. Here equality is the fault."
+  },
+  {
+   "name": "Rising or falling saw",
+   "change": "On a held note both sound the same. On a staccato bass, where a note lasts only a few cycles, the direction is heard, and more so the faster the track. The saw that RISES from bottom to top, phase 0, restarted on each note, is taught as the punchier one: filtered down to the fundamental it shows a whole cycle at once, where the falling one first dips and needs about a cycle and a half. Change nothing but the direction and compare over the kick."
   }
  ],
  "notes": [
@@ -167,7 +171,10 @@
   "Switching harmonics off inside an additive wave leaves the others in place. A steep EQ turns their phase.",
   "To hear faults in the lows, put a distortion on the group for a moment. It makes beating and gaps audible.",
   "Two oscillators at one pitch can cancel on purpose: a sine with turned polarity removes the first harmonic of a saw. See bass-sub-and-harmonics. Stereo spread, unison or free phase destroy the effect.",
-  "Lock the phase while you shape any short sound, also one that will run free later. Otherwise you can not tell your change from chance."
+  "Lock the phase while you shape any short sound, also one that will run free later. Otherwise you can not tell your change from chance.",
+  "A first half wave that pushes the speaker outward is felt as pressure, inward as weaker. That is a theory and depends on the polarity of the whole chain, so test it with an invert switch.",
+  "Synths begin a drawn frame at different points, some in the middle, some at the left edge. The same wave at phase 0 may start at a peak, at the bottom or at zero. Look at the first cycles and do not carry the number over.",
+  "Choose the phase that makes the bass itself sound best. Its fit with the kick is made elsewhere, with timing, length or the end of the kick."
  ],
  "related": [
   "bass-phase-and-click",
@@ -175,7 +182,8 @@
   "all-pass-dispersion",
   "unison-and-detune",
   "wavetables",
-  "rolling-psytrance-bass"
+  "rolling-psytrance-bass",
+  "voices-and-summing"
  ],
  "terms": [
   "phase reset",

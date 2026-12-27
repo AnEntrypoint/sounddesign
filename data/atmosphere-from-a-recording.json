@@ -19,11 +19,11 @@
   {
    "name": "Stretch",
    "sweet": "8 to 30 times",
-   "range": "3 to 200 times",
+   "range": "2 to 200 times",
    "below": "rhythm of the source is heard",
    "above": "a single grey tone",
    "basis": "estimate",
-   "moves": "less for noisy sources"
+   "moves": "less for noisy sources. 2 times is taught as enough for a bare synth loop"
   },
   {
    "name": "Reverb time for a one-hit bed",
@@ -169,6 +169,14 @@
   {
    "name": "Anything to pad",
    "change": "A row of four: reverb, then grains at -12 semitones with an echo inside, feedback fairly high, a little random place and some reversed grains, then a low-pass that takes the ringing top away, then a second reverb. The filter BETWEEN the two rooms is the point: the last room only spreads the soft part. High-pass at 100 to 200 Hz at the end if it booms."
+  },
+  {
+   "name": "Stretch from the first loop",
+   "change": "Take a short melodic or rhythmic synth loop of the track and stretch it with a smearing spectral stretcher. Twice the length is already a pad: attacks vanish, pitch stays, the harmony is left as one slow chord. From there up to an hour. Bare, simple synth sounds suit best, since the smear does the enriching. It is in key and related to the track by itself. Extras in such tools: added harmonics, set low for a growl, separate levels for tone and noise, a drawn filter, a mix of octaves."
+  },
+  {
+   "name": "Bed in rounds",
+   "change": "A few random notes on a handpan. Stretch them, loop only the best part, then record the dry AND the stretched signal together into a second stretcher and stretch again. Repeat as often as you like. Each round adds smear and overtones, the dry part keeps some shape. Print without reverb."
   }
  ],
  "notes": [
@@ -194,6 +202,8 @@
   "paulstretch",
   "soundscape",
   "ambience",
-  "found sound"
+  "found sound",
+  "time stretch",
+  "extreme stretch"
  ]
 }

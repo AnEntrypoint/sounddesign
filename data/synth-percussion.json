@@ -192,6 +192,18 @@
   {
    "name": "Batch of random FM hits",
    "change": "Two FM oscillators. A one-shot falling curve on the pitch, another on the FM depth. New random values on each note for four things: time of the curves, FM depth, time of the pitch fall, depth of the pitch fall. Link time and depth so that long falls are shallower. Narrow the ranges until pure noise is rare. Write 32 short notes, print once, cut: 32 hits in a minute. Or hold all the pieces in an arpeggiator with random order for instant glitch percussion. Do it outside of track writing."
+  },
+  {
+   "name": "Struck filter at the edge",
+   "change": "White noise only, level attack 0, sustain 0, decay about 1 ms: just a click. It goes into a filter that can move between low, band and high-pass, resonance parked just BELOW the point where it rings by itself. A second very fast envelope, 10 to 60 ms, pushes the resonance just over that point on each hit and lets it fall back. One row of steps on the cutoff is the tuning of the drum, base cutoff low so that there is room upward. A second row on the filter type is its tone: band-pass is round and bassy, high-pass lets the click through. Move both rows on by one with each note, not by the clock, or draw them by chance per note. One long note is cut by hits spread evenly over 16 steps. A resonator and an echo behind it, a limiter last. The 1 ms is taught, the resonance time is our estimate."
+  },
+  {
+   "name": "Drum from one sine that feeds itself",
+   "change": "A sine that moves its own phase: full depth is noise, none is a pure sine. One envelope from full to none in 5 to 40 ms gives the noise front and the sine body in one move. Level decay 80 to 250 ms. The way is taught, the ms are our estimate."
+  },
+  {
+   "name": "Four samples in turn",
+   "change": "Four related hits, for example of a tabla, all at level 0. One control through four curves, each high in one quarter, so exactly one sounds. Each note pushes the control on a little, a hold keeps it still while a hit rings, note repeats stand in front. It sounds like a player and never like chance. See modulation-routing."
   }
  ],
  "notes": [
@@ -214,7 +226,8 @@
   "zaps",
   "modulation-effects",
   "comb-filters",
-  "random-per-note"
+  "random-per-note",
+  "resonance"
  ],
  "terms": [
   "blip",

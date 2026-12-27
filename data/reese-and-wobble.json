@@ -161,11 +161,21 @@
   {
    "name": "Groove and free sweep on one control",
    "change": "See the wobble that hands over in macros-and-playable-range: the LFO works while the control is down and lets go as soon as you turn it."
+  },
+  {
+   "name": "Moving cancellation before the drive",
+   "change": "Detuned saws spread wide but NOT fully, so that some voices still cancel in the middle. Then a stage that turns part of each side round in polarity and mixes it into the other. Slow randoms move these amounts, a little for a steady crawl, much for drastic turns. Only then saturation, and a transient shaper with a clipper, pushed. Doubling the whole block with its own randoms makes it wilder. A clean sine passes all of it. It does the job of a moving EQ without one."
+  },
+  {
+   "name": "Dirty top without a fundamental",
+   "change": "Detuned saws whose first harmonic is taken out. A sine at the same pitch takes its place. Top lane: heavy distortion, then three to six notches in a row, each moved by its own random value. Sine lane: a very quiet noise mixed in, then light saturation, for a little movement. The top may be a mess, since pitch comes from below. The number of notches is our estimate."
   }
  ],
  "notes": [
   "An odd number of voices keeps one voice in the middle and so a firmer centre.",
-  "For a reese with stable lows but wide mids, split odd and even harmonics to the sides and leave the first harmonic out."
+  "For a reese with stable lows but wide mids, split odd and even harmonics to the sides and leave the first harmonic out.",
+  "Voices panned fully apart can not beat against each other. Keep part of them near the middle.",
+  "Movement in front of the distortion becomes a moving tone. Behind it, it is only a moving level."
  ],
  "related": [
   "growl-bass",

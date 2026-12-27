@@ -173,7 +173,8 @@
   "A formant filter or a resonant band-pass that jumps needs a compressor BEFORE the echo: growls and piercing tones come closer, and the repeats are even as well.",
   "Set the limiter behind a resonant sweep so that it only touches the peaks while the filter is low. It then holds the level as the filter opens.",
   "A band-pass sweep or a crossfade of layers swings in level. Find its quietest place and set the limiter to that level: all louder places come down to it. Right for leads, wrong for sounds that live from their peak.",
-  "Listen to what a compressor takes away. If the removed part contains something you like, back off. On a bass only loose, floppy bits should be in it. The EQ in front decides what triggers it: lower the bands that hit the threshold too hard, lift those that shall be held, and check the removed part again."
+  "Listen to what a compressor takes away. If the removed part contains something you like, back off. On a bass only loose, floppy bits should be in it. The EQ in front decides what triggers it: lower the bands that hit the threshold too hard, lift those that shall be held, and check the removed part again.",
+  "Put a limiter last before you press any button that rolls all settings of an effect. One roll in many is dangerously loud."
  ],
  "related": [
   "levels-and-loudness",

@@ -1,0 +1,196 @@
+{
+ "slug": "sequencer-logic",
+ "title": "Sequencers from clocks, counters and logic",
+ "section": "music",
+ "summary": "A sequencer is a counter that reads a list. Built from clocks, counters, lists and simple rules it writes beats and melodies that hold together even when chance changes them.",
+ "choose": "Use it for grids, hats, fills and side lines that shall change by themselves, or to find a phrase. For a main tune or a rolling bass write notes. For chance on single notes see probability-and-sequencers, for a whole patch that plays itself see generative-patches.",
+ "why": "Which note and when are two questions. If a fixed list of right notes answers the first and a rule answers the second, both can change freely and nothing leaves the key or the grid. Rules between parts, such as not when the kick plays, hold even if every clock is changed.",
+ "steps": [
+  "Take a clock at 1/16 and let it move a counter of 8 or 16 steps. Reset the counter when the song starts.",
+  "Let the counter choose one entry of a list, with a hard switch and no glide.",
+  "First list: on and off for the gate. Second list: pitch. Third: strength. All read by the same counter, or by counters of other lengths.",
+  "Pitch: values, then the range in octaves, then the scale. In this order.",
+  "Join the gate with the clock (both must be on) for separate notes of half a step. Leave the clock out and neighbouring steps tie into one long note.",
+  "Add the pitch of the held key at the end, so one key moves the whole pattern.",
+  "For drums give each part a clock: hat every sixteenth, snare every second eighth, kick every quarter. Then write the rules between them.",
+  "Lock kick and bass. Let chance touch only the parts above them.",
+  "Let it run, record, keep the good bars."
+ ],
+ "settings": [
+  {
+   "name": "Clock",
+   "sweet": "1/16",
+   "range": "1/32 to 1/4",
+   "below": "hits too rare to be a pattern",
+   "above": "a buzz",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Steps in the counter",
+   "sweet": "8 or 16; 5, 7 or 11 for a row that drifts",
+   "range": "2 to 64",
+   "below": "a trill",
+   "above": "no pattern is recognised",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Length of a random loop",
+   "sweet": "short for a hook, 4 to 8 steps; up to 12 for a line",
+   "range": "2 to 32 steps",
+   "below": "a two-note trill",
+   "above": "never heard as a repeat",
+   "moves": "2 to 12 was shown, the split is our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "Threshold on a loop of random values, for density",
+   "sweet": "about 32 %",
+   "range": "10 to 80 %",
+   "below": "one or two hits a bar",
+   "above": "every step plays",
+   "moves": "depends on whether hits are counted above or below it",
+   "basis": "once"
+  },
+  {
+   "name": "Range of the random values before the scale",
+   "sweet": "one octave",
+   "range": "a fourth to 3 octaves",
+   "below": "a drone on two notes",
+   "above": "leaps, no tune",
+   "moves": "velocity needs range only, no scale",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratchet clock",
+   "sweet": "1/32, opened by a slow 1/2 clock",
+   "range": "1/24 to 1/64",
+   "below": "no roll is heard",
+   "above": "buzz",
+   "moves": "tempo",
+   "basis": "once"
+  },
+  {
+   "name": "Chance of a ratchet",
+   "sweet": "10 to 25 %",
+   "range": "2 to 50 %",
+   "below": "never noticed",
+   "above": "constant chatter",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Voices on one note table",
+   "sweet": "3 to 5, octaves 0, +1, +2, +1, 0",
+   "range": "1 to 5",
+   "below": "a single line",
+   "above": "dense at once, unless each voice plays less",
+   "moves": "lower the chance of each as you add more",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Press play twice and you hear the same bar, unless you chose otherwise.",
+  "Mute the kick and the holes in the other parts show where it was.",
+  "The line can be hummed after four rounds."
+ ],
+ "faults": [
+  {
+   "hear": "The pattern begins somewhere else each time",
+   "cause": "The counter runs free",
+   "fix": "Reset it from the song start"
+  },
+  {
+   "hear": "Pitch slides through wrong notes",
+   "cause": "The list is read with a blend",
+   "fix": "Nearest entry, blend off"
+  },
+  {
+   "hear": "Kick and snare fall together",
+   "cause": "Both clocks meet on the quarter",
+   "fix": "Snare only when its clock is on and the kick is not"
+  },
+  {
+   "hear": "The melody leaps about",
+   "cause": "The full random range goes into the scale",
+   "fix": "Scale the values down first, then snap them"
+  },
+  {
+   "hear": "A sounding hit changes its pitch",
+   "cause": "The dice fall while it rings",
+   "fix": "Draw the new value when the part is silent"
+  },
+  {
+   "hear": "Too dense",
+   "cause": "Every added voice plays its full pattern",
+   "fix": "Thin each one, spread them over octaves"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Backbeat from three clocks",
+   "change": "Hat every sixteenth, snare every second step, kick every fourth. Snare AND NOT kick puts it between the kicks. Rolls: a 1/32 clock AND a slow 1/2 clock, AND NOT kick, AND NOT snare, so they only fill gaps. Normal hat OR rolls gives a steady hat with bursts."
+  },
+  {
+   "name": "Odd hits from colliding clocks",
+   "change": "One hit only when exactly one of two clocks fires (XOR). Two clocks with unlike divisions give shifted patterns that nobody would write. For an extra kick now and then: the regular clock OR a second one with an odd number of steps."
+  },
+  {
+   "name": "Lockable melody",
+   "change": "At each step a dice value is written into a memory and read at once. Stop the writing and the last values loop for ever, write again and they change. Memory and counter need the same length, moved by one control. Freeze pitch, rhythm and accents each for itself: keep the rhythm and look for new notes, or the other way round."
+  },
+  {
+   "name": "Rhythm that can be repeated",
+   "change": "Chance on a trigger is thrown again on each pass and never comes back. Loop random VALUES in place of it and let only the steps above a threshold play. Moving the threshold adds or removes hits while the pattern stays the same."
+  },
+  {
+   "name": "Backwards",
+   "change": "Read the memory from the end. One button turns the phrase round, for pitch and rhythm apart."
+  },
+  {
+   "name": "Table read in two directions",
+   "change": "16 notes in a square of 4 by 4. One control moves left and right, another up and down, and the nearest cell plays. Two LFOs of different speed and shape in place of the hand make a point that bounces round the table: melodies from geometry. A new rate is a new, related tune. Trigger it from its own row of 16 steps with a chance on each."
+  },
+  {
+   "name": "Five players on one table",
+   "change": "Up to five voices read the same table, each with its own movement: one side to side, one up and down, one on a sine path. Each has its own thin trigger row and its own octave. They answer each other and are always in key."
+  },
+  {
+   "name": "Two rows of eight",
+   "change": "One counter reads two lists of 8, a second counter of 2, moved every half bar, chooses the list. That is 16 steps, and the choice can be changed to A A A B."
+  },
+  {
+   "name": "Release fires the next hit",
+   "change": "The end of one hit starts the next sound, its end the one after. The timing is loose and follows the length of the samples. Snap it to a grid only if that bothers."
+  }
+ ],
+ "notes": [
+  "AND: only when both. OR: when any. XOR: when just one. NOT: the opposite. Say the rule in words first, for example roll only if neither kick nor snare plays.",
+  "The backbeat allows everything above it. With a steady kick and snare the oddest hats are heard as syncopation. Loosen the top first and the foundation last.",
+  "Which rule fires the dice changes the result strongly. Try several before you add more parts. A chance in front of the rolls and a dice on their clock are enough for fills that never repeat.",
+  "Add the played key behind the scale and the pattern keeps its exact shape. Add it in front of the scale and the pattern stays in key. The second half is our own reasoning.",
+  "Randomness is there to come across a phrase. Repetition makes it music. Freeze first, then shape it with range, length and direction.",
+  "Let a dice move the visible steps and not hidden values. You then see what came up and can correct one step.",
+  "Feed a memory with a counter and not with a running ramp, or each cell is written many times in one round.",
+  "Building it once by hand is slower than a ready device, but afterwards anything can be sequenced, also a setting inside a sound. Build one engine, then copy it for pitch, gate and strength."
+ ],
+ "related": [
+  "probability-and-sequencers",
+  "generative-patches",
+  "polyrhythm-and-swing",
+  "modulation-routing",
+  "drum-rolls-and-fills"
+ ],
+ "terms": [
+  "boolean",
+  "AND OR XOR",
+  "cartesian sequencer",
+  "turing machine",
+  "shift register",
+  "ratchet",
+  "counter",
+  "euclid",
+  "clock divider"
+ ]
+}

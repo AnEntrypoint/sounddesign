@@ -149,6 +149,10 @@
   {
    "name": "In an acid chain",
    "change": "Phaser between distortion and EQ, or after a soft clip in front of a dotted delay."
+  },
+  {
+   "name": "Standing notch bank",
+   "change": "Several phasers in a row with depth 0, so none of them moves, and as many stages as they have. Two controls for all of them together: centre and spread. A simple FM tone of sine and triangle in front, or a bare saw. It is a playable notch filter, and each copy makes it more brutal. 2 to 4 copies are our estimate."
   }
  ],
  "notes": [

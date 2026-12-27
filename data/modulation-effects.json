@@ -105,6 +105,15 @@
    "above": "it takes over the sound",
    "moves": "high feedback in a small dose is taught, the numbers are our estimate",
    "basis": "estimate"
+  },
+  {
+   "name": "Depth of a frequency shifter",
+   "sweet": "up to 50 Hz for a clear effect",
+   "range": "up to 500 Hz each way for a wide one",
+   "below": "a slow beating",
+   "above": "no trace of the source",
+   "moves": "type it in Hz: percent of the full range is far too coarse",
+   "basis": "once"
   }
  ],
  "right": [
@@ -189,7 +198,8 @@
   "An effect inside a feedback loop is another matter, see feedback-sound-design.",
   "A flanger with one cycle over 8 bars and little feedback gives a random or static sixteenth row a direction. More feedback whistles by itself.",
   "The speed and feedback of a flanger or phaser are build controls themselves: both up on the way to the drop, feedback just below 100 %.",
-  "A filter that is mixed with its dry signal shifts phase. Standing still it lifts a band. Swept, it sounds hollow like a phaser. Keep it still, or fully wet, when the sound shall stay solid."
+  "A filter that is mixed with its dry signal shifts phase. Standing still it lifts a band. Swept, it sounds hollow like a phaser. Keep it still, or fully wet, when the sound shall stay solid.",
+  "Move delay time, drive and room size like synth settings, by LFO, envelope or a row of steps. On a tune it sounds odd, for sound design it is the point. Change the ORDER of the effects, or use the same one twice in a row, before you look for a new one."
  ],
  "related": [
   "phaser-filters",

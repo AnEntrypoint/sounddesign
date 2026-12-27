@@ -147,6 +147,11 @@
    "hear": "Pitch bend has no effect",
    "cause": "The bend moves only the exciter",
    "fix": "Send the bend to the comb frequency"
+  },
+  {
+   "hear": "One pitch grows until it covers all",
+   "cause": "Several combs or resonators in a row add up at the same place",
+   "fix": "5 dB less between the stages, limiter at the end"
   }
  ],
  "variants": [
@@ -185,6 +190,18 @@
   {
    "name": "String from two filters in a row",
    "change": "Any oscillator into a band-pass, then into a comb with its feedback near full. A short envelope with sustain 0 opens only the LEVEL into the comb, so the oscillator is just the pick and the whole tail is the comb. Amp release 2 to 5 s. One slow LFO, shared by all voices, moves the comb pitch by a few cents. Seconds and cents are our estimate."
+  },
+  {
+   "name": "Drum loop as a tuned line",
+   "change": "An organic percussion loop into a flanger whose own movement is off. Feedback high, 80 to 95 % by our estimate, delay time 9.09 ms for A at 110 Hz or 2.27 ms for the A two octaves up. Each hit draws a new random value through a staircase that only knows octaves. The drummer plays the rhythm, the delay the tune. The sign of the feedback gives a second colour. A little depth and rate afterwards is vibrato."
+  },
+  {
+   "name": "Snare that turns into a bending string",
+   "change": "A dry snare into a two-sided delay at its shortest time with raised feedback, then turned down a little. Make the times of left and right differ slightly: a plucked string. Feed much of each side into the other: unstable, metal. A level follower moves the time from high to low with each hit, a second one with another release moves the difference and the cross feed. Mix it under the snare. The string bends after every hit. 2 to 8 ms and 80 to 92 % feedback are our estimate."
+  },
+  {
+   "name": "Seven combs in a row",
+   "change": "Seven combs moved by one control, so they stay in tune with each other. Lower the level by about 5 dB between the groups, limiter last. One control fades the groups in one after the other: first one comb, then the next, at the end a lane with two or more extra ones. It behaves like feedback, but with a fade. All plus, all minus and all wide are three flavours. For gnarly basses, leads and effects."
   }
  ],
  "notes": [
@@ -195,7 +212,9 @@
   "An echo with sync off, very short, both sides linked and its feedback high but never at 100 % is a comb: any dry blip turns into metal percussion. See synth-percussion.",
   "If a comb with much feedback seems dead lengthen the amp release first. Then shorten the source and not the tail.",
   "One LFO for all voices gives a common movement, one per voice a loose, wide one.",
-  "A small offset between the left and right comb, 2 to 10 cents by our estimate, beats like unison. A large one gives two notes."
+  "A small offset between the left and right comb, 2 to 10 cents by our estimate, beats like unison. A large one gives two notes.",
+  "Tune by time: delay in ms is 1000 divided by the Hz. 9.09 ms is A at 110 Hz, half of it is an octave up. Flanger, comb, echo and chorus can all play notes in this way.",
+  "Some delays click and tear when their time moves, others follow without a break. The first kind is for glitch, the second for bends, strings and grain-like clouds. Test which kind you have before you build on it."
  ],
  "related": [
   "string-models",

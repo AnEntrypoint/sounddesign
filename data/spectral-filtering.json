@@ -179,6 +179,22 @@
   {
    "name": "Morph drawn by hand",
    "change": "Draw five very different curves in this order: low-pass, a dip or bump in the middle, band-pass, first vowel, second vowel. Let the tool fill in between. Then bring the peak of every frame to the same height, or the drawn peaks boost and clip."
+  },
+  {
+   "name": "Falling partials from moving slices",
+   "change": "A saw chord. First a chorus and a little reverb, so there are more partials and a smear to work on. Then a splitter that deals the spectrum into many repeating slices over four outputs, of which only one or two are heard. A very slow LFO, 0.03 to 0.2 Hz by our estimate, changes the NUMBER of slices: they get narrower and more numerous and walk over the partials of the saw. It is heard as falling, almost arpeggiated notes and not as a phaser. A slow random on the synth's own low-pass, more reverb and a multiband compressor behind it. Pads and chords suit best, leads too. Put the speed of the LFO on a control."
+  },
+  {
+   "name": "Two splitters in a row",
+   "change": "Outputs one and two open on the first, three and four on the second, another LFO speed on each. Only what passes both is heard. Slices come and go in a texture that is neither phaser nor comb: cascades of partials."
+  },
+  {
+   "name": "Drum loop through moving slices",
+   "change": "The same splitter on a drum loop, one or two outputs muted, reverb off, the number of slices moved slowly or fast. Behind it a repeater that cuts rhythm out of the random material. See sequenced-effects."
+  },
+  {
+   "name": "Beat bent into a texture",
+   "change": "A drum loop through one or more effects that shift the relation of the partials, for example by turning the spectrum round, stacked. The number of partials is a colour: many are clear, few are crushed and lo-fi. Then cut a new groove into the texture with a gate at another rate."
   }
  ],
  "notes": [
@@ -188,7 +204,9 @@
   "Running a noisy sample through harmonic split, blur and frequency shift several times, each pass stronger, turns it into tonal water-like texture.",
   "More resolution is not more quality. High resolution brings out single partials, with ringing and sparkle, and a boing on low material. Low resolution is rougher, as if driven. Start low for bass and vocoding, higher for real voices, and test both: a subtle low boost was once better at high resolution.",
   "Phase is part of the tone. The same curve in linear phase, minimum phase and untreated sounds different once it moves. Untreated phase adds a flanging motion: good for a reese bass, wrong for clean shaping.",
-  "A curve made from the frames of a wave has only whole multiples of the note, so no metal and no bell can come out of it. Put narrow, strongly resonant bands that follow the keys at odd ratios beside it, and blend."
+  "A curve made from the frames of a wave has only whole multiples of the note, so no metal and no bell can come out of it. Put narrow, strongly resonant bands that follow the keys at odd ratios beside it, and blend.",
+  "A splitter with all bands open gives back about the input. It gets interesting when most bands are muted and the borders move: think of it as a set of band-passes whose number is modulated.",
+  "Enrich in front, smooth behind. A static saw gives a thin result, so chorus and a trace of reverb go first. Reverb behind joins the steps. On drums leave both out, so that hits stay hits."
  ],
  "related": [
   "filter-table-pad",

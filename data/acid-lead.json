@@ -123,6 +123,15 @@
    "above": "sharp, shouts",
    "moves": "one control scales all its amounts at once",
    "basis": "once"
+  },
+  {
+   "name": "Soft dip against bite",
+   "sweet": "about 3 kHz, wide, 1 to 3 dB",
+   "range": "2 to 4.5 kHz, 0 to 5 dB",
+   "below": "it stings at every peak",
+   "above": "a deep cut takes the character with the bite",
+   "moves": "the place and the shape are taught, the dB are our estimate",
+   "basis": "once"
   }
  ],
  "right": [
@@ -240,6 +249,10 @@
   {
    "name": "Fast octave switch",
    "change": "A bass-line machine pattern whose octave control is moved very quickly while the notes play, up and back in steps of 1/16 to 1/32 by our estimate: plinky, bubbling jumps. The old machines did not have it. The filter stays still while you do it."
+  },
+  {
+   "name": "Squeaky square",
+   "change": "One square, one voice. Low-pass of the old bass-line type with the resonance at or near its maximum: the squeak is only there with high resonance. Short envelope, a longer tail only on accents. Cutoff swept by hand over the phrase. A drive that suits the sound, then a low cut and the soft dip at about 3 kHz, then echo, a little reverb, limiter, ducking from the kick. Work on the two rows of slides and accents before you touch the filter. The saw is calmer and better for a bass line, the square also serves a progressive bass."
   }
  ],
  "notes": [
@@ -257,7 +270,9 @@
   "A limiter behind the resonance belongs to the sound: it holds the level while the filter opens.",
   "Two ways make an acid sound win: very close to the original with little modulation, or strong movement of its own while the resonant slide stays audible. If modulation hides that slide it is no longer acid.",
   "Compare acid patches with the same note pattern, or you judge the melody.",
-  "For a small link of two bars a plain version is enough: saw, resonant low-pass, distortion, reverb, echo. It then stays away until the next change."
+  "For a small link of two bars a plain version is enough: saw, resonant low-pass, distortion, reverb, echo. It then stays away until the next change.",
+  "What we take for acid is less the wave than how the notes are joined. Few notes, few octaves, accent and slide: inside these limits you nearly always end up right. A free piano roll soon leaves the style.",
+  "For generated patterns set the scale, the number of notes and the share of accents and slides first. Then make two related patterns and switch between them. Minor Phrygian suits."
  ],
  "related": [
   "distorted-resonant-lead",

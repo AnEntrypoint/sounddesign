@@ -141,6 +141,11 @@
    "hear": "Sounds like a wah pedal",
    "cause": "One wide peak moved alone",
    "fix": "Add a second peak, or narrow it and drive it"
+  },
+  {
+   "hear": "A loud tone with no note played",
+   "cause": "Resonance above the point of self-ringing makes its own sound without input",
+   "fix": "Limiter behind the filter whenever resonance is played by hand or modulated near the edge"
   }
  ],
  "variants": [
@@ -171,6 +176,10 @@
   {
    "name": "Overtone of a drum",
    "change": "A resonant filter tuned above the fundamental, its resonance opened by a short envelope, so the overtone rings only at the hit."
+  },
+  {
+   "name": "Pushed over the edge for a moment",
+   "change": "Rest the resonance just below self-ringing and let a very fast envelope lift it just above on each hit. The filter then rings only while it is struck and can not run away. See synth-percussion."
   }
  ],
  "notes": [

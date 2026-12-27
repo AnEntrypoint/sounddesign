@@ -148,13 +148,19 @@
   {
    "name": "Drum debris from a codec",
    "change": "A running beat into a codec degrader, which imitates a file of very low bit rate, 8 to 32 kbit/s by our estimate, and is no rate reducer. BEHIND it a splitter that keeps only the tonal or only the percussive part. The watery errors of the codec are thus sorted into tones and ticks, and a drum loop is effect material. Print and cut."
+  },
+  {
+   "name": "Crushed micro-buffer",
+   "change": "A memory of 64 slots. A counter writes the input into it and reads it back, without smoothing and without oversampling. The clock of the counter is the quality: at 1/32 notes only a rough control curve comes out, at some hundred Hz a crushed beat, a few octaves higher it is nearly clean. Use a pulse without key tracking, tuned up, as the clock. Close the write input by a gate and the last 64 values repeat as a buzzing loop. Read backwards, or run through the memory faster for a higher pitch. Restart it every 3/16 and not on the bar for a cross rhythm. Blend with the dry beat."
   }
  ],
  "notes": [
   "Don't mix an 8-bit sound with smooth high-definition ones unless the contrast is the idea.",
   "Sample rate reduction may be printed into the sound. Room effects should be added later in the place where it is used.",
   "Downsample first for a sound that sings, lower bits first for a sound that spits.",
-  "As an entrance: automate the rate reducer from strong to clean, like a filter that opens. As a constant effect on a loop keep it light and lift the highs behind it with an EQ."
+  "As an entrance: automate the rate reducer from strong to clean, like a filter that opens. As a constant effect on a loop keep it light and lift the highs behind it with an EQ.",
+  "A buffer has two numbers. Length in seconds is slots divided by clock rate. Repeats a second are clock rate divided by slots, and above about 20 of them you hear a pitch. The same patch goes from crusher through beat repeat to tone.",
+  "A tool that is wrong for audio is often right as a colour. Ask what its failure sounds like and blend it with the dry sound."
  ],
  "related": [
   "crushed-formant-squelch",
@@ -163,7 +169,8 @@
   "waveshaping-and-folding",
   "formants-and-vowels",
   "scary-sounds",
-  "forest-bubble-line"
+  "forest-bubble-line",
+  "sequenced-effects"
  ],
  "terms": [
   "bitcrusher",

@@ -173,6 +173,14 @@
   {
    "name": "Wood and string under a synth",
    "change": "A quiet recording of only the attack of a muted bass guitar or a low guitar pluck under each note. The synth then reads as an instrument. Raise the tone control for higher notes and vary it a little per section."
+  },
+  {
+   "name": "Five-band enhancer from simple parts",
+   "change": "Split at about 95 Hz, 600 Hz, 3.2 kHz and 10 kHz. Each band has one gain, one width and one punch control. The gains alone give most of the known effect. A bell EQ per band with low Q comes closer to the curve. Punch is a transient shaper on the lifted band only, attack and speed on one knob. Lows narrow, mids and highs a little wider. Save it with only these controls showing. The borders are taught as measured on the original, not read from its panel."
+  },
+  {
+   "name": "Odd impulse with bite",
+   "change": "A convolver with a strange impulse that is no room, for glitchy basses. A convolver smears everything, so exaggerate first: a transient shaper in FRONT with attack and pump up and sustain down. An envelope on the level does the same but leaves nothing after the front. Keep the fundamental beside it."
   }
  ],
  "notes": [
@@ -185,7 +193,9 @@
   "Drive, saturation, compression and EQ are safe on a bass. Echo, reverb and widening are not. First a good mono bass, then experiments.",
   "If only a linear-phase EQ will do, print the bass and cut the sample after the ringing in front of the note.",
   "For a hump under a thin bass see the lift and cut in eq-and-masking.",
-  "Two small tone moves on a finished bass, best with a spectral tool that changes level and not phase. More sub: split between the first and second harmonic and lift the low side, in place of a new sub layer. More bite: split at 1.2 kHz and lift the high side by 1 to 2 dB. The tiny click hardly shows alone and helps in the full mix. The split points are taught, the dB are our estimate."
+  "Two small tone moves on a finished bass, best with a spectral tool that changes level and not phase. More sub: split between the first and second harmonic and lift the low side, in place of a new sub layer. More bite: split at 1.2 kHz and lift the high side by 1 to 2 dB. The tiny click hardly shows alone and helps in the full mix. The split points are taught, the dB are our estimate.",
+  "An enhancer that splits a bass into bands changes it even with all gains at zero: the crossovers turn the phase and the lows arrive a little later than the click. If that is what you like, one all-pass chain does it with less load and more control. See all-pass-dispersion.",
+  "In a multiband chain let the low band leave before the last effects, so a crusher never touches the bass."
  ],
  "related": [
   "bass-sub-and-harmonics",

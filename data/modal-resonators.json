@@ -205,6 +205,18 @@
   {
    "name": "Twanging ruler or electric piano bar",
    "change": "Change the string or bank to a stiff metal bar, partials near 1, 2.76, 5.4. One strike, long ring of the lowest partial, the upper ones short. Add a small dip in pitch in the first 100 ms for a ruler on a table edge, or a plain sine at the note for an electric piano. Low and dry it is a horror prop. The numbers are our estimate."
+  },
+  {
+   "name": "Struck and droned plate",
+   "change": "A plate reverb model as the oscillator. Drive it with a strike for percussion, or with a saw or a sine for textures. The place of the driver and the places of two pickups decide which overtones speak. Move the driver at random in both directions, each with its own source, and no two hits have the same overtones. Repeat the strike in tempo while the key is held and move its force for a rolling accent. One shared plate is mono: a new note bends what is still ringing. For chords take strings."
+  },
+  {
+   "name": "Noise pluck with chance in the material",
+   "change": "White noise with a short pluck envelope, 5 to 40 ms by our estimate, into a bank of many narrow peaks set to the partials of a real material, bank fully wet. The note moves the lowest peak. Strength goes to the damping and to a blend from metal to wood. Now play uneven or random strengths: each hit is another object. A slow, smoothed row of steps on the choice of material does the same over a phrase."
+  },
+  {
+   "name": "Lead out of noise bursts",
+   "change": "Short noise bursts from a random or drawn row of steps strike a bank tuned to whole multiples of the note, the partials of a saw. Rhythm and loudness come from the noise, pitch from the keys. Morph the bank toward a square, or past it. Filter and effects behind it as on any lead. Any sample or loop can be made a playable tone in the same way."
   }
  ],
  "notes": [
@@ -216,7 +228,10 @@
   "An arpeggiator over a resonator patch sounds like a sampled object, since each strike rings into the next.",
   "Controls that most models share: brightness, how long the partials live, the place of the hit, and inharmonicity from string through wood to metal.",
   "Two ringing stages or two long feedback echoes in a row build up. Keep one short.",
-  "Inharmonicity is a playing control. Sent from strength, harder notes get more metallic. Sent from the keyboard, the whole range drifts to wild bell pitches. Balance each tone control between strength and key."
+  "Inharmonicity is a playing control. Sent from strength, harder notes get more metallic. Sent from the keyboard, the whole range drifts to wild bell pitches. Balance each tone control between strength and key.",
+  "Mix striker and body separately. Striker alone is a dry click, body alone a reverberant texture. Most of the colour of real things lies in how several resonators are tuned, weighted and coupled, and little in the strike.",
+  "A slow change between two materials we know, metal into wood, is stranger than a fully abstract sound. Nobody has heard it, and both ends are believed at once.",
+  "To thin such a sound take partials away at the top or the bottom and leave the cutoff alone, since it sets the pitch."
  ],
  "related": [
   "bells-and-mallets",

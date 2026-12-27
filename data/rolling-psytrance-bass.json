@@ -178,6 +178,11 @@
    "hear": "A layer sounds raw and buzzy over the bass",
    "cause": "The second oscillator or the click does not go through the filter",
    "fix": "Route every source of the bass into the same filter"
+  },
+  {
+   "hear": "The first of the three notes punches, the others are soft",
+   "cause": "One voice is reused before it is at zero, and the synth smooths the jump",
+   "fix": "2 or more voices and shorter notes, or a one-shot level curve that is surely at zero"
   }
  ],
  "variants": [
@@ -224,6 +229,10 @@
   {
    "name": "Smear inside the oscillator",
    "change": "One saw-type wave with a phase smear in the oscillator itself, phase randomness 0. Two gentle low-passes of 12 and 6 dB in a row are 18 dB together, resonance 0. Base cutoff fully DOWN, opened by the envelope alone, so it needs some sustain for held notes. Decay of filter and of level both a sixteenth, then a little shorter, with a steep bend, short release. Nothing rings on behind the note, as it would with an all-pass chain or a multiband tool behind the synth, so no printing is needed. A base cutoff at the note, as in the steps above, is safer for the sub, a closed base is tighter."
+  },
+  {
+   "name": "Several voices in place of one",
+   "change": "Same patch with 2 or more voices, no glide, filter and its two decays INSIDE the voice, each note over before the next begins. Notes two and three then have the same click as note one. An all-pass smear in front of the filter must run per voice too. See voices-and-summing."
   }
  ],
  "notes": [
@@ -235,7 +244,9 @@
   "Look at the tail with much gain: raise the level by 30 dB before the scope and lower it again behind it. Whatever is left of a note under the next one or under the kick disturbs the phase.",
   "Order of work: voice with its phase in order, transient and band shaping, print some octaves, load them in the track, choose the notes, EQ against this kick, check phase and timing again. No heavy EQ before printing, since that depends on the track.",
   "To find the key of a reference, play your bass and move it until its lowest peak falls on theirs in the analyser.",
-  "A square in place of the saw is rounder and more wooden."
+  "A square in place of the saw is rounder and more wooden.",
+  "One voice or several? One voice is right as long as every note truly ends before the next and the synth restarts cleanly. If the second note is softer than the first, take several.",
+  "Which way the saw runs matters on such short notes. See oscillator-phase."
  ],
  "related": [
   "bass-filter-envelope",
@@ -245,7 +256,8 @@
   "bass-sub-and-harmonics",
   "psytrance-grid",
   "resampling-and-freezing",
-  "progressive-bass"
+  "progressive-bass",
+  "voices-and-summing"
  ],
  "terms": [
   "psy bass",

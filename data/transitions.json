@@ -198,6 +198,10 @@
   {
    "name": "Lead that takes over a slowing gate",
    "change": "In the break a gated pad slows down. Put one hit of the coming lead on top of each of its pulses by hand. The pulses drift apart, the lead stays and takes over at the drop. The bass pattern may change in the same place: time seems to stand still and the ear has lost the grid."
+  },
+  {
+   "name": "Out and back into the same part",
+   "change": "A transition need not lead to something new. Take the loop away with a low-pass plus distortion, or with a wash of reverb, and bring the same loop back: a bridge without new material."
   }
  ],
  "notes": [
@@ -205,7 +209,8 @@
   "Slowing or speeding of anything (repeats, wobble, loop length) is understood by all listeners, since falling and rolling things behave like that.",
   "For sweeps use the sample rate, since its mirrored tones move. For grit use bits.",
   "Print the output of a random effect chain, cut the good bars and set them beside the clean beat. Do not leave the chaos live over the track.",
-  "Kick, bass and percussion in one bus with ONE control for filter and effect: the way into a break is then one line of automation."
+  "Kick, bass and percussion in one bus with ONE control for filter and effect: the way into a break is then one line of automation.",
+  "Stuck in a loop that sounds good and leads nowhere? Build the way out first. Throw a transition on it and listen where it goes. Keep three kinds ready: one that does everything with a switch, simple ones to combine, and detailed ones with controls for filter in, filter out and the effect."
  ],
  "related": [
   "risers",

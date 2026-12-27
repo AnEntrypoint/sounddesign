@@ -163,6 +163,10 @@
   {
    "name": "FM that feeds itself",
    "change": "Carrier back into its own modulator. See fm-bass."
+  },
+  {
+   "name": "Glitch inside the echo",
+   "change": "A long echo whose repeats pass through a crushed micro-buffer (see bit-and-rate-reduction) or another destroying effect, are turned down and go back to the input. Each repeat is crushed, reversed and cut once more. The level in this loop must stay below 1."
   }
  ],
  "notes": [
@@ -170,7 +174,8 @@
   "In our own instrument feedback above 95 % counts only while a key is held. Letting go always brings the echo back under control.",
   "A frozen reverb should run without loss and without movement, else it slowly changes colour.",
   "Series, parallel, split by band, dry and wet, and feedback are five different instruments made of the same effects. Split low, mid and high with a chain each and you can wreck the top while the floor stands. A feedback line round a whole chain gives results no single effect has.",
-  "A chain in a loop has a smallest delay of its own, about 20 ms. That length is also heard as a tone."
+  "A chain in a loop has a smallest delay of its own, about 20 ms. That length is also heard as a tone.",
+  "Coupled resonators and self-made loops need a button that empties them at once. Without it an endless ring can only be stopped by reloading the patch."
  ],
  "related": [
   "delay-throws",

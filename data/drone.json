@@ -152,6 +152,10 @@
   {
    "name": "One tone without end",
    "change": "One single note, stretched ten times, printed and stretched again, several rounds. Then a drawn threshold over the spectrum: all that lies under the curve is cut, until only a few partials are left. Print a piece and play it as grains."
+  },
+  {
+   "name": "One oscillator, three slots",
+   "change": "A single oscillator on a held note through three slots in a row: tone, echo, space. Tone is a filter that can change type and slope, its cutoff moved by a smoothed random. Echo is a multi-tap or a dub delay whose time envelopes pull down as a tape stops. Space is a shimmer. Keep the note held and swap ONE slot at a time, like for like, until it fits. The filter model alone changes the character greatly."
   }
  ],
  "notes": [

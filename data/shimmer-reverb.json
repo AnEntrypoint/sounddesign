@@ -24,7 +24,7 @@
    "below": "a fifth or a lower voice joins the chord",
    "above": "thin whistle",
    "moves": "octaves are safe under any chord, a fifth only over simple harmony",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Level of the +24 path against the +12 path",
@@ -86,8 +86,8 @@
    "range": "1/16 to 1/4",
    "below": "thickens only",
    "above": "a separate echo",
-   "moves": "tempo",
-   "basis": "once"
+   "moves": "tempo. ping-pong with low feedback was taught as well",
+   "basis": "several"
   },
   {
    "name": "Master reverb time",
@@ -148,6 +148,10 @@
   {
    "name": "Ready-made unit",
    "change": "A single shimmer reverb does the same with fewer choices. Send level low, 10 to 25 % by our estimate, since every pass adds an octave."
+  },
+  {
+   "name": "Rough ghosts of the octaves",
+   "change": "In each pitched path in this order: a fully wet reverb with a rather short decay, then the grain shifter with the smoothing of its grains switched OFF, a low cut against what the shifter adds below, a reversing delay with another speed in each path, a chorus. All paths into a ping-pong echo at 3/16 with low feedback, then a large reverb at low mix. The jitter of the grains is the shimmer, a clean transposition is sterile. Controls: level of the first octave, level of the second, amount of the end effects, and the DRY level in place of a wet mix, since the end effects still follow."
   }
  ],
  "notes": [

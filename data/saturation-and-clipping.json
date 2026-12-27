@@ -159,6 +159,10 @@
   {
    "name": "Analog gear or models",
    "change": "Their noise is part of the sound. Print it once and work on the audio, so the noise does not add up."
+  },
+  {
+   "name": "Hard clip that keeps its punch",
+   "change": "For a drum bus. Gain up, a clipper at 0 dB, gain down by the same: pushing into a fixed clipper is the same as lowering its threshold. One control on both gains, from 6 dB, which is hardly heard, to 30 dB. Bend the curve of the second gain by ear until the loudness stays equal, since clipping does not raise the level in proportion. Transient shaping, attack up and sustain down, joins only in the last part of the travel. Then mix the dry drums back in for body."
   }
  ],
  "notes": [
@@ -167,7 +171,9 @@
   "A temporary drive on the low end is a good test for mistakes in kick and sub.",
   "On a classic subtractive synth the level of the oscillators into the filter is a drive control. Above about 80 % it overdrives the filter a little: sweeter for leads, wrong for clean lush sounds. Many patches start with all of them at 100 %, so turn them down first.",
   "Drive only the mids and highs: low cut in front of the driven path and the clean sound mixed back. Grit on top, clean low mids.",
-  "How much a sound takes depends on its frequency. Squared low waves are heard at once as distortion. Highs take far more and even seem livelier and louder at a lower peak. Look at one channel on a scope: while the body of the wave is round you are safe."
+  "How much a sound takes depends on its frequency. Squared low waves are heard at once as distortion. Highs take far more and even seem livelier and louder at a lower peak. Look at one channel on a scope: while the body of the wave is round you are safe.",
+  "If you like a harsh clip keep it harsh and mix dry sound back in. That gives more body than clipping less.",
+  "Glitches with hard peaks upset a mix. A clipper in front of and behind their effects tames them, and because they are noise-like hardly anything is lost. On tuned sounds the same clip is heard much sooner."
  ],
  "related": [
   "distortion-chains",
@@ -186,6 +192,7 @@
   "clipper",
   "bias",
   "loud",
-  "density"
+  "density",
+  "drum bus"
  ]
 }

@@ -186,6 +186,10 @@
   {
    "name": "Gritty mono line, ratio on the wheel",
    "change": "Carrier modulated by a silent oscillator one octave down. The modulator is not a sine but a digital wavetable with more harmonics, its position may move, and a bending warp adds more grind. Start with filter and effects OFF and make the raw tone good: FM depth 20 to 60 %. Set the pitch bend range to 0 and send the wheel to the semitones of the MODULATOR, both ways, up to 12 or 24. The played note stays, the ratio moves, and it talks and growls. Never bend the carrier. Strictly one voice, since overlapping dense FM is mud. Add a filter only as one very slow opening over 16 bars and more: a constant riff becomes a break or a build. Mute other busy synths while you write it. FM depth, wheel range and bars are our estimate."
+  },
+  {
+   "name": "Pluck with a noise front and a late bloom",
+   "change": "Three sines. Two moves one, three moves two, both at about 40 % of the scale. One also moves itself, at full depth for a moment: very short decay, 3 to 10 ms, no sustain. That is the noise click. The depth of three has a slight attack of 10 to 40 ms and falls to a medium sustain, so the bright part swells in behind the click. No filter is needed for the movement, but a filter and an echo may follow. One held key through a note repeater with an evenly spread pattern. The depths are taught, the ms are our estimate."
   }
  ],
  "notes": [

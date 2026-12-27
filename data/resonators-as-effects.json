@@ -207,6 +207,18 @@
   {
    "name": "Partials played as notes",
    "change": "The same synth, but the notes are no chord: each is a partial of an imagined body, with a level, a place and a life of its own. Octaves and fifths sound musical, uneven distances like metal or glass. Source: a loop in grains locked to the tempo, its read point moved by steps, so accents change under the same notes. Some partials 100 % to one side, some 50 %, low ones in the middle: wide without chorus and safe in mono. A chance of about 70 % for each note on a repeated stack gives always the same object and never the same hit. Shimmer behind, and a short reverser of a quarter for a watery touch."
+  },
+  {
+   "name": "Drum that changes material",
+   "change": "A tabla or another hand drum loop through a bank with the partials of metal, wood and glass, the blend between them moving slowly or per hit. One drum in changing materials. 30 to 60 % wet and one turn in 1 to 4 bars are our estimate."
+  },
+  {
+   "name": "Chord from narrow note bands",
+   "change": "No resonator needed. For each note of the chord one EQ that first removes everything (a low shelf fully down, 48 dB per octave) and then lets very narrow bands through at the note and its octaves, for A at 55, 110, 220, 440 and 880 Hz, 96 dB per octave, highest Q. Three of these side by side are a triad, for example C, D sharp and G. A tabla or percussion loop then plays the chord in its own rhythm. The bands ring, so put two transient shapers in a row behind it: attack up, sustain and pump fully down. A level follower on the loop draws a new filter value on each hit. Reversed pieces on the mids and reverb on the highs are optional. A fourth note, here G sharp, comes in only now and then by a slow movement: the chord lives and does not change."
+  },
+  {
+   "name": "Wild pitch held in a chord",
+   "change": "One saw whose pitch is moved wildly, into the same fixed note bands. Whatever the pitch does, only partials that meet an open band are heard. Chaos that stays in key, for glitch leads and textures."
   }
  ],
  "notes": [
@@ -220,7 +232,10 @@
   "Drive the notes of the bank from the chord part of the track, and noise or drums follow the harmony.",
   "Notes foreign to the key are tension for a breakdown.",
   "Filters that make the pitch must sit inside the voice. A comb, a drive or a reverb that only adds colour stands once behind the sum: one clear colour and less load.",
-  "Machines and building noise are good input too. A saw 48 semitones or more under the keys is a row of clicks, and each one rings the bank."
+  "Machines and building noise are good input too. A saw 48 semitones or more under the keys is a row of clicks, and each one rings the bank.",
+  "Narrow and steep means long ringing and blurred hits. Restore the attack behind it for drums, leave the ring for pads. Inputs with many frequencies work best, a pure tone between two bands nearly vanishes.",
+  "Build one tuned set of bands and make the other eleven notes with one common offset. A chord is then a choice of three blocks. Many steep bands cost much computing power, so print.",
+  "When a note signal drives the tuning, the root of the tracking must be the resonator's own note in some octave, and depth must equal range: 120 semitones are 100 %, 60 are 50 %, 30 are 25 %. Check with a tuner."
  ],
  "related": [
   "comb-filters",

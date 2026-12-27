@@ -197,6 +197,14 @@
   {
    "name": "One chord, three rooms",
    "change": "Play one large chord through some pad sounds and print them. Give one print a long echo, one a large reverb, and reverse a third. They glue at once, since all hold the same notes, and each can enter in another place."
+  },
+  {
+   "name": "Chord that rises for ever",
+   "change": "Unison voices tuned in octaves so that the set can climb without end: as one voice fades out at the top another fades in at the bottom. Detune at 0, only the common centre moves, slowly and over a small range, one round in 10 to 40 s by our estimate. With detune at 0 the climb passes through harmonics and does not smear. Reverb or shimmer, then a very light unison on the finished sound for width. For film-like tension."
+  },
+  {
+   "name": "Stack of printed instruments",
+   "change": "A brass stab and two to four other instruments, each played on the same root and printed with its movement. One sampler for each. Smooth randoms, quick enough to tremble, move the start and the loop length of every layer, slower ones the level of groups, so that pairs of layers swing in and out. Attack and release 1 to 4 s by our estimate. In a chord every note runs through the samples at another speed, which gives a grainy, moving orchestra."
   }
  ],
  "notes": [
@@ -232,6 +240,8 @@
   "ambient",
   "layered pad",
   "sine pad",
-  "beating"
+  "beating",
+  "shepard tone",
+  "endless rise"
  ]
 }

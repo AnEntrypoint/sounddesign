@@ -222,6 +222,14 @@
   {
    "name": "Two sends opened by a drawn curve",
    "change": "A saw lead through a low-pass with an envelope; velocity sets its depth and decay. Compression and a small room on the main path. Send one: ping-pong at dotted 1/8, much feedback, fully wet. Send two: a large impulse reverb, fully wet, its return turned down. A curve of one bar that runs with the song opens each send for one or two short moments, edges rounded by a few ms, the reverb on another note than the echo. Only chosen notes throw, tails ring out, the line stays clean."
+  },
+  {
+   "name": "Two sides, two treatments",
+   "change": "A stereo echo, fully wet, its overall mix is the amount. Left and right go to separate lanes, each made mono, panned to its side and sent through other effects, a shimmer behind both. ONE random source moves the time, the difference of the sides and how much each side feeds the other. With an echo that follows its time without clicks this sounds like grains. One control for all the chaos, one for the shimmer."
+  },
+  {
+   "name": "Tape-stop pieces from a loop",
+   "change": "A drum loop into an echo at 100 ms whose time is moved by up to 50 % by a drawn row over two bars. Flat steps jump in pitch, curves between them slide and brake like tape. Two or three of these side by side behind gates that open on different steps, one of them at 1/32. Print and cut."
   }
  ],
  "notes": [
@@ -242,7 +250,8 @@
   "Automate the SEND and not the wet mix. A mix that opens reveals echoes that were already running, and cuts the tail when it closes. A send catches only what is played while it is open. Returns stay fully wet, or a dry copy adds level.",
   "Where the send is taken matters. In front of the filter: bright and even, for steady dub echoes. Behind it: follows the sound, for a room that darkens with the lead.",
   "When the delay time moves, a repitch mode bends the pitch like tape, for movement you shall hear. A crossfade mode is soft and close to a reverb, for changes nobody shall notice.",
-  "Echo and reverb beside the voice with their own send levels, moved a little by chance, give changing depth without automation."
+  "Echo and reverb beside the voice with their own send levels, moved a little by chance, give changing depth without automation.",
+  "An effect behind an echo changes all repeats alike. Inside the loop each repeat is changed once more than the one before. See feedback-sound-design."
  ],
  "related": [
   "reverb-choices",
@@ -253,7 +262,8 @@
   "percussion-loops",
   "sidechain-and-pumping",
   "echo-melody-lead",
-  "multi-tap-echo"
+  "multi-tap-echo",
+  "sequenced-effects"
  ],
  "terms": [
   "echo",

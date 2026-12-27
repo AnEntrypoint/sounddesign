@@ -209,6 +209,14 @@
   {
    "name": "Tone in five, notes in four",
    "change": "Print one hit of an FM lead, so that each note is the same. Play it in a pattern of 4 steps. A high-pass behind it follows a row of 5 steps, with a second slow rise over the bar. Rhythm and colour meet again only after 20 steps. Roll the steps until the groove fits, then print."
+  },
+  {
+   "name": "Lanes with their own clocks",
+   "change": "Several rows of modulation beside the notes, each with its own step rate, 1/16, 1/8, 1/4 and 1/2, and its own length. Some steps are written, some are chance. Rates alone meet again with the slowest row. Lengths of 5, 7 and 11 steps stretch it much further, by our estimate of the lengths."
+  },
+  {
+   "name": "Loop that shrinks while it plays",
+   "change": "A metallic comb-like table two octaves down, its position moved by a drawn row of two bars, a second row on the filter as a gate. Start and end of the loop are on two controls, snapped to 16 steps, and act on both rows alike. Shorten the loop while it plays: stutters and new cross rhythms from one pattern, always on the grid."
   }
  ],
  "notes": [
@@ -222,7 +230,8 @@
   "Hats and arpeggio must share the swing of the sixteenths, or they rub.",
   "An odd gate mixed below 100 % shifts the accents and keeps the melody whole.",
   "Odd loop lengths suit leads and arps over a firm kick and bass. Leave the bass in four.",
-  "Try parts against the plan. An effect that belongs on the bar line may work better a little earlier. Cut a part, slide it, listen, and keep what falls into place."
+  "Try parts against the plan. An effect that belongs on the bar line may work better a little earlier. Cut a part, slide it, listen, and keep what falls into place.",
+  "Movement without a new note: draw the note length as a curve over the bar, give swing to single notes and not to the whole pattern, and split single steps into repeats."
  ],
  "related": [
   "percussion-loops",
@@ -231,7 +240,9 @@
   "swampy-psytech-bass",
   "probability-and-sequencers",
   "variation-over-bars",
-  "techno-structure"
+  "techno-structure",
+  "sequencer-logic",
+  "tone-into-rhythm"
  ],
  "terms": [
   "groove",

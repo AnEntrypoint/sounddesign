@@ -105,7 +105,9 @@
     "tied notes",
     "scoop",
     "swoop",
-    "quantised bend"
+    "quantised bend",
+    "pitch bend range",
+    "pitch wheel"
    ]
   },
   {
@@ -274,7 +276,8 @@
     "voice synth",
     "wah",
     "singing synth",
-    "formant filter"
+    "formant filter",
+    "third formant"
    ]
   },
   {
@@ -636,6 +639,40 @@
     "glitch oscillator",
     "switched waves",
     "digital edge"
+   ]
+  },
+  {
+   "slug": "voices-and-summing",
+   "title": "Voices and where they are summed",
+   "section": "synthesis",
+   "page": "synthesis/voices-and-summing.html",
+   "data": "data/voices-and-summing.json",
+   "summary": "How many notes a synth can hold at once, what happens when a voice is reused, and at which point of the chain all voices become one signal. It decides whether every hit has the same front and whether a chord stays clear through filters and drive.",
+   "terms": [
+    "voice stealing",
+    "polyphony",
+    "mono",
+    "retrigger",
+    "per voice",
+    "second note soft"
+   ]
+  },
+  {
+   "slug": "modulation-routing",
+   "title": "Modulation routing: curves, stairs and selectors",
+   "section": "synthesis",
+   "page": "synthesis/modulation-routing.html",
+   "data": "data/modulation-routing.json",
+   "summary": "What to put between a modulator and its target: a bent curve, a staircase, a selector, a hold or a hub. With these parts a wild or simple source always lands on useful values.",
+   "terms": [
+    "transfer curve",
+    "remap",
+    "quantise",
+    "sample and hold",
+    "selector",
+    "staircase",
+    "mod matrix",
+    "step"
    ]
   },
   {
@@ -1817,7 +1854,9 @@
     "ambient",
     "layered pad",
     "sine pad",
-    "beating"
+    "beating",
+    "shepard tone",
+    "endless rise"
    ]
   },
   {
@@ -2005,7 +2044,9 @@
     "paulstretch",
     "soundscape",
     "ambience",
-    "found sound"
+    "found sound",
+    "time stretch",
+    "extreme stretch"
    ]
   },
   {
@@ -2319,6 +2360,38 @@
    ]
   },
   {
+   "slug": "sequenced-effects",
+   "title": "Sequenced effects and beat repeat",
+   "section": "fx",
+   "page": "fx/sequenced-effects.html",
+   "data": "data/sequenced-effects.json",
+   "summary": "A plain loop runs through a row of effects of which only one is open at each moment. A drawn pattern or chance chooses which. Beat repeat is the best known case and can be built from four plain delays.",
+   "terms": [
+    "beat repeat",
+    "stutter",
+    "glitch",
+    "multi-effect",
+    "effect sequencer",
+    "gater",
+    "buffer"
+   ]
+  },
+  {
+   "slug": "tone-into-rhythm",
+   "title": "Tone into rhythm",
+   "section": "fx",
+   "page": "fx/tone-into-rhythm.html",
+   "data": "data/tone-into-rhythm.json",
+   "summary": "A lead note falls until its single waves are heard as separate hits, and lands as a groove on the grid. The wave shape of the tone is the pattern of the rhythm.",
+   "terms": [
+    "pitch to rhythm",
+    "slow down",
+    "BPM to Hz",
+    "clicks",
+    "drop entrance"
+   ]
+  },
+  {
    "slug": "distortion-chains",
    "title": "Distortion chains",
    "section": "mix",
@@ -2520,7 +2593,8 @@
     "clipper",
     "bias",
     "loud",
-    "density"
+    "density",
+    "drum bus"
    ]
   },
   {
@@ -2808,6 +2882,25 @@
     "reactive",
     "speed",
     "zone"
+   ]
+  },
+  {
+   "slug": "sequencer-logic",
+   "title": "Sequencers from clocks, counters and logic",
+   "section": "music",
+   "page": "music/sequencer-logic.html",
+   "data": "data/sequencer-logic.json",
+   "summary": "A sequencer is a counter that reads a list. Built from clocks, counters, lists and simple rules it writes beats and melodies that hold together even when chance changes them.",
+   "terms": [
+    "boolean",
+    "AND OR XOR",
+    "cartesian sequencer",
+    "turing machine",
+    "shift register",
+    "ratchet",
+    "counter",
+    "euclid",
+    "clock divider"
    ]
   },
   {

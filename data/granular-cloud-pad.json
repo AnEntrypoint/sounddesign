@@ -63,12 +63,12 @@
   },
   {
    "name": "Share of reversed grains",
-   "sweet": "10 to 30 %",
+   "sweet": "25 to 50 % for soft swells, 10 to 30 % for a calm bed",
    "range": "0 to 50 %",
    "below": "fine, a little plainer",
    "above": "attacks lose all direction",
-   "basis": "estimate",
-   "moves": ""
+   "basis": "once",
+   "moves": "the first is taught, the second is our estimate"
   },
   {
    "name": "Attack",
@@ -153,13 +153,18 @@
   {
    "name": "Frozen piano",
    "change": "Your own soft piano loop, the read point stopped in its first seconds. Clearly more than one grain at a time, long grains, a little wander so that each reads another place, window centred. Attack 0.5 to 2 s and release 2 to 5 s. Velocity or chance moves the place per note: soft is early, hard is late. The times are our estimate."
+  },
+  {
+   "name": "Pad from your own printed bed",
+   "change": "A finished texture, see the stretched beds in atmosphere-from-a-recording, its root known, silence cut from both ends so that the note speaks at once. Loaded in a granular player and played as chords, with unison and layers. An amp attack of 20 to 100 ms hides clicks. One long bed becomes an instrument."
   }
  ],
  "notes": [
   "Material already in the key can be played at its own pitch, which keeps its grain clean.",
   "A wandering cross-fade between layers does more than any effect behind them.",
   "With one good set of values you can swap the file: another instrument with the same movement.",
-  "Many grains times unison times chord notes is a heavy load for the computer. Lower unison first."
+  "Many grains times unison times chord notes is a heavy load for the computer. Lower unison first.",
+  "A still read point with a little wander does not sound musical on its own. Chords, slow movement of the place and an echo make it a pad."
  ],
  "related": [
   "granular",

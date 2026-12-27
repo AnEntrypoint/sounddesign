@@ -147,6 +147,10 @@
   {
    "name": "Natural instrument",
    "change": "Ask what the player's body moves and give that one movement to a resonant filter. Or record a similar real object."
+  },
+  {
+   "name": "Measure a filter and rebuild it",
+   "change": "Original and copy side by side in an analyser. First match the state at rest: one model rolled off at both ends even when open, 6 dB per octave near 20 Hz at the bottom. Then sweep and draw one curve for every value: the level drops unevenly on the way down, the Q gets softer lower down. Resonance is a separate peak that travels with the cutoff, its height is resonance times a curve of the cutoff. Fix the large errors only, the last ones are not heard."
   }
  ],
  "notes": [
@@ -156,7 +160,10 @@
   "The same idea sounds similar and not equal in another synth. Models of analog parts answer less evenly than plain digital random. Take the difference and look for the strong point of the synth you have.",
   "Moving a patch to another synth: match the principle and not the dial. Filter slope, stereo spread of the unison, start phase and noise level differ most between synths and explain most of what you hear.",
   "After long looping of a reference you can no longer judge how close you are. Rest, or ask someone else. A compressed stream also hides details.",
-  "Change glide time, wave or second filter at the end: the structure stays, the identity changes."
+  "Change glide time, wave or second filter at the end: the structure stays, the identity changes.",
+  "Compare effects in an analyser for frequency, phase, impulse and level, one control at a time. Printed numbers can be scaled: a knob that said 90 Hz split at 95, one that said 500 split at 600. Match the curve and not the label. This works for effects, not for synths.",
+  "What we call analog tone in a filter is mostly level loss, Q and roll-off that change with the cutoff. Copy these relations and not one still curve. Drive and noise are a second matter.",
+  "Published signal charts of good effects can be rebuilt from simple parts. Even a rough copy teaches more than a preset."
  ],
  "related": [
   "reference-listening",

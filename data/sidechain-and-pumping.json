@@ -30,8 +30,8 @@
    "range": "-12 dB to silence",
    "below": "peaks add up",
    "above": "no harm at this end, the kick covers it",
-   "moves": "less if the first note has no fundamental",
-   "basis": "estimate"
+   "moves": "less if the first note has no fundamental. a hard, exactly drawn 1/4 shape from silence to full, all sixteenths equal; freehand curves are for organic music",
+   "basis": "once"
   },
   {
    "name": "Depth on pads and drones",
@@ -182,6 +182,10 @@
   {
    "name": "Row of duck shapes on one knob",
    "change": "Draw a few volume shapes of 1/4 that differ mainly in the level of the FIRST bass note after the kick, put them in a table and let one knob morph through them. Turn until it fits and go on. A second, much softer duck, 1 to 3 dB by our estimate, goes on all backgrounds: reverbs, extra percussion, effects, back synths. In a loud master the kick is clearly freer."
+  },
+  {
+   "name": "Drawn duck fired by the drums",
+   "change": "A level follower on kick or snare does not duck the pad itself, it only FIRES a drawn volume curve. The timing comes from the drums, the shape is yours. Snappier than a compressor, and it follows broken beats where a fixed 1/4 shape fails. The same hits can draw a new random value, a delay time for example."
   }
  ],
  "notes": [

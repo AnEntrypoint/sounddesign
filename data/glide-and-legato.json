@@ -94,6 +94,15 @@
    "above": "the root is never reached",
    "moves": "slower or faster after every change of the pattern: with more notes in a row it sounds rushed or does not arrive. The ends are our estimate",
    "basis": "once"
+  },
+  {
+   "name": "Pitch wheel for eastern and psychedelic lines",
+   "sweet": "+1 / -2 semitones",
+   "range": "0.5 to 5 semitones, each side set for itself",
+   "below": "the next scale note is not reached",
+   "above": "the wheel leaves the scale",
+   "moves": "the scale: from the root +1 is the flat second, -2 the flat seventh",
+   "basis": "once"
   }
  ],
  "right": [
@@ -166,6 +175,10 @@
   {
    "name": "Slide written in the notes",
    "change": "Gap between two notes: no slide. Overlap: slide. Two notes with the same start: a slide into the sounding note, and the one placed a few ticks earlier is where it comes from. A few ticks off the grid: a shorter or later slide. Edit these before you touch the glide time."
+  },
+  {
+   "name": "Two bend ranges on a synth with one",
+   "change": "Send the wheel through two curves. One passes only the half above the centre, the other only the half below. Each goes to pitch with its own amount: up 1, down 2. If the bend range can not go to 0, keep it at 1 and add one more semitone from the lower half. The same split lets a wheel do two different jobs, for example bend up and close a filter down. Test it on a plain pluck, a low-pass with a short decay."
   }
  ],
  "notes": [
@@ -180,7 +193,9 @@
   "A very short amp decay hides every slide. More glide needs more sustain.",
   "Put slides on a fixed place, for example only from the first note of every second beat, and leave the other notes apart. The ear learns where the bend comes and waits for it.",
   "Glide or a drawn pitch curve? Glide for lines whose intervals change, since the notes set start and end. A curve locked to the tempo for one gesture that repeats and must land in time at any tempo.",
-  "In a pad with glide keep the glide a little shorter than the attack: the slides hide in the fade-in. See evolving-pad."
+  "In a pad with glide keep the glide a little shorter than the attack: the slides hide in the fade-in. See evolving-pad.",
+  "The usual range of 2 semitones both ways asks you to know which note may be bent in which direction. Ends that are scale notes land right on more keys. Set the range by the scale and not by habit.",
+  "Vibrato belongs on the hand: a very small maximum on the wheel, brought in late in long notes. At a fixed depth it sounds mechanical, and the first try is nearly always too much."
  ],
  "related": [
   "glide-lead",
@@ -201,6 +216,8 @@
   "tied notes",
   "scoop",
   "swoop",
-  "quantised bend"
+  "quantised bend",
+  "pitch bend range",
+  "pitch wheel"
  ]
 }

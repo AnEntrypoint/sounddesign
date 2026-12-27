@@ -238,7 +238,9 @@
   "Let the keys choose where a sequence STARTS, restart on, while the pitch stays. Jamming then gives phrases that are always in key. Start on the next quarter for loose playing, on the next bar or two for a safe stage.",
   "Colour the notes by name and show the notes of the scale: from far off you see how often root and third return, and wrong notes stand out.",
   "Playing keys that transpose a running pattern of three notes works as an arpeggiator.",
-  "One change of mode in a section is enough, after a harmonically plain part, and then back. Much harmony draws attention from the rhythm. Changes far from the root are hardly noticed over a bass on one note."
+  "One change of mode in a section is enough, after a harmonically plain part, and then back. Much harmony draws attention from the rhythm. Changes far from the root are hardly noticed over a bass on one note.",
+  "Sort basses and rhythmic synths by root note, they must share a key. Noise and glitch sounds go anywhere.",
+  "A pattern written in one key and moved by the held key can follow the chords of the track. See sequencer-logic."
  ],
  "related": [
   "quantised-slide-lead",

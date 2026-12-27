@@ -105,6 +105,15 @@
    "above": "broken radio",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Third peak",
+   "sweet": "A 2440, E 2480, I 3010, O 2410, U 2240 Hz",
+   "range": "2 to 3.5 kHz",
+   "below": "the vowel gets hollow",
+   "above": "a whistle on top",
+   "moves": "6 to 12 dB under the first peak. It can be left out, but it makes the vowel clearer",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -142,6 +151,11 @@
    "hear": "Mumbling",
    "cause": "Moves too short or too small",
    "fix": "Hold each vowel at least 80 ms, move the upper peak by more than 4 semitones"
+  },
+  {
+   "hear": "A plain sweep and no speech",
+   "cause": "Bands too wide, or too much of the dry sound beside them",
+   "fix": "Higher Q, dry sound off, then bring back 10 to 20 % at most"
   }
  ],
  "variants": [
@@ -184,6 +198,14 @@
   {
    "name": "Talking pluck from two band-passes",
    "change": "One saw. Two band-passes with the same raised resonance, Q 8 to 15, their centres 5 to 9 semitones apart, linked, so that one control moves both and the gap stays. Side by side for a vowel, in a row for a sharper tone. Level: sustain 0, decay 80 to 200 ms. A new random value for each note moves both; set its range so that the lowest value does not boom, or cut the lows. Sixteenths on the root alone. Echo and quite much reverb, if only kick, bass and percussion play beside it. For psytrance, dub and chill-out. The numbers are our estimate."
+  },
+  {
+   "name": "Three band-passes side by side",
+   "change": "A saw into three band-passes in parallel, Q 8 to 15, nothing dry, so that only the vowel bands are left. Start with the usual values of a formant chart for A, E and O, given in the steps and in the row of the third peak, then correct by ear while the note sounds. One control walks from vowel to vowel along a curve for each band. A random value drawn at note start and held gives each note a new syllable. Side by side is far more like a voice than three raised peaks on the full sound. More Q and gain makes it whistle. The method is taught, all frequencies come from general charts and count as our estimate, as does the Q."
+  },
+  {
+   "name": "One note, random vowels",
+   "change": "A plain saw in a short row of notes on one pitch, through a resonator bank or filter with vowel maps. A random source changes the vowel from step to step. Formants by chance on a repeated note speak without a melody. A free LFO in place of the held value gives slow, steady speech."
   }
  ],
  "notes": [
@@ -214,6 +236,7 @@
   "voice synth",
   "wah",
   "singing synth",
-  "formant filter"
+  "formant filter",
+  "third formant"
  ]
 }

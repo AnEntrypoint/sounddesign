@@ -163,6 +163,10 @@
   {
    "name": "Plain table lead",
    "change": "One lead-type wavetable, 1 voice, legato, glide 50 to 120 ms. Low-pass with an envelope on the cutoff, plus a small random value per note, 2 to 5 semitones, so no two notes match. Distortion behind it. The numbers are our estimate."
+  },
+  {
+   "name": "Theremin line on the wheel",
+   "change": "A plain tone without a pluck, attack 60 to 200 ms so that notes swell in. Pitch wheel +1 and -2 semitones, a very small vibrato on the second wheel, 5 to 6 Hz and 5 to 20 cents. Slide from note to note with the wheel and always stop at an end or at rest: the way is free, the ends are in the scale. The range is taught, the other numbers are our estimate."
   }
  ],
  "notes": [

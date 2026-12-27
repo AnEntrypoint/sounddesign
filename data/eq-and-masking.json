@@ -154,7 +154,7 @@
   },
   {
    "name": "Key-tracked EQ",
-   "change": "After a comb or a pluck: bands on chosen overtones that follow the note fake the body of an instrument. Better as parallel band-passes than in a row. For a bass in a sampler each key can have its own EQ. Points stand at multiples of the root, for G1 at 49, 98 and 196 Hz. Copy it to the next key and move the points. A cut on one harmonic fits one note only."
+   "change": "After a comb or a pluck: bands on chosen overtones that follow the note fake the body of an instrument. Better as parallel band-passes than in a row. For a bass in a sampler each key can have its own EQ. Points stand at multiples of the root, for G1 at 49, 98 and 196 Hz. Copy it to the next key and move the points. A cut on one harmonic fits one note only. To build one for a synth: narrow bands at the harmonics of A, 55, 110, 220, 440 and 880 Hz, the whole curve shifted by the played note. Inside the voice it does this for each chord note. Exaggerate the gains, then turn the mix back. A movable offset on top sounds like a phaser."
   },
   {
    "name": "EQ after a sweep",
@@ -167,6 +167,10 @@
   {
    "name": "Lift and cut at the same low place",
    "change": "On a passive style EQ raise and lower the same low frequency with a wide band, its tube stage off. That makes a hump with a dip above it. It gives back weight and warmth to a thin bass. It is easily too much: 1 to 3 dB, and move the low cut to balance it. The amount is our estimate."
+  },
+  {
+   "name": "Band that ducks itself",
+   "change": "Split off a band and put a narrow dip in it whose depth follows the level of this very band. When it gets too loud it steps back. Two or more, slightly apart. It is a dynamic EQ from plain parts and tames resonances in generative patches."
   }
  ],
  "notes": [

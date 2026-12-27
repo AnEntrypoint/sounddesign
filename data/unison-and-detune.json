@@ -227,7 +227,9 @@
   "Little detune is close to one hard saw and pierces, much detune is broad and soft. Two layers with different detune do both jobs. The narrow one may be the louder, for a lead that cuts, or the quieter, as an edge on a wide stack. Both are taught.",
   "Any value per voice can be fanned out: table position, warp, filter, FM depth. Detune 0 for a bass, 12 to 24 semitones for effects.",
   "Do not fan out FM depth or detune FM voices for a melody: it is noise at once. One voice for an FM lead, the fan only where noise is wanted.",
-  "For a weak attack that must stay wide lay a quiet click on the start of each note, 2 to 10 ms, in place of less detune. See kick-click-and-punch."
+  "For a weak attack that must stay wide lay a quiet click on the start of each note, 2 to 10 ms, in place of less detune. See kick-click-and-punch.",
+  "When the voices are tuned to a chord or to octaves leave detune at 0, or the notes drift from the root. Blending toward the lower or the upper voices works like an inversion.",
+  "Voices may differ in wave shape alone. They stay in tune, each has its own overtones, and a little pan makes it wide without beating."
  ],
  "related": [
   "wide-lead",
