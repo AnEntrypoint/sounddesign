@@ -187,7 +187,7 @@
  "notes": [
   "A breath recording as exciter gives a less electric string than white noise. Give it a random start phase per note, and use its sample pitch as a tone control.",
   "Velocity to the brightness of the noise, not only to its level, makes soft notes round.",
-  "In our own drums a noise loop read round and round was recognised as repeating; random start and random length of each stretch removed it.",
+  "A short noise loop read round and round is heard as repeating. A random start and a random length for each stretch hide it.",
   "A noisy source gives a noisy result under distortion. Drive the tone and add the noise after it if the hiss grows too large.",
   "Noise through a distortion gets hectic. Send it round the drive and duck it with the same curve as the tone, so that it stays part of the sound.",
   "A noise sample played lower gets darker: a free filter where the layer goes round the main one.",

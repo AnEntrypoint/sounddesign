@@ -223,7 +223,7 @@
   "Noise beats a pitched oscillator as exciter, since every partial finds something in it.",
   "Doubling a filter in series lengthens and purifies its ring. It only pays for the lowest partials.",
   "Tuning counts more than levels in the upper bank. Tune by ear until it stops sounding like a synth.",
-  "In our own work a struck voice was best with full strike noise and key tracking on, and short decays.",
+  "For a struck voice begin with full strike noise, full key tracking and short decays.",
   "Anything may strike: speech, claps, bells, tails of a reverb, grains. The bank answers in its own pitch.",
   "An arpeggiator over a resonator patch sounds like a sampled object, since each strike rings into the next.",
   "Controls that most models share: brightness, how long the partials live, the place of the hit, and inharmonicity from string through wood to metal.",

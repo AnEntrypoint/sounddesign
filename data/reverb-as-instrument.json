@@ -152,6 +152,10 @@
   {
    "name": "Pad from one click of tone",
    "change": "A sine tuned very high to the root, decay 10 to 40 ms, no sustain. A richer wave gives a richer pad. Into a convolution reverb (it uses a recorded room, see impulse-responses) with a large hall, 100 % wet, its input or output 6 to 12 dB down, since a fully wet hall gets loud. BEHIND it a new level envelope, attack 0.5 to 2 s, release 3 to 6 s, so that the pluck is never heard, only the body. Then ping-pong at 1/4 and a second reverb. The room is the oscillator. Estimate: the numbers except the mix and the 1/4."
+  },
+  {
+   "name": "Several rooms on faders",
+   "change": "One plain line goes to two or three different reverbs at once, for example a short dark one, a long bright one and one with a slow echo, each on its own fader and 100 % wet. The notes stay the same. Bring the rooms up and down against each other over 4 to 16 bars, so that the line washes away and comes back. Only one long room is loud at a time, or the line turns to fog. Low cut on each at 200 to 300 Hz. Estimate: all numbers."
   }
  ],
  "notes": [

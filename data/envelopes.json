@@ -191,7 +191,7 @@
   "A tempo-synced one-shot LFO is an envelope with any number of points. Its smoothing or rounding control must be at 0 for a hard start. Several synths are more exact this way than with their standard envelopes; a default attack may stand slightly above true 0.",
   "Two ways to keep the last effect tidy: put a filter with a fast one-shot curve after chorus, distortion and delay, so the ring of the effects is gated too; or put the level curve on the oscillator so the reverb after it lives on.",
   "Inside one falling sweep, such as a kick, the level envelope works like an equaliser: a dip at a given moment removes the frequency the sweep passes at that moment.",
-  "In our own work a one-voice sound that is struck again fades what was still sounding in 1 ms while the wave restarts; that is short enough to hide and long enough not to click. Edges of volume gates are rounded over about 3 ms.",
+  "In our own instrument a one-voice sound that is struck again fades what was still sounding in 1 ms while the wave restarts; that is short enough to hide and long enough not to click. Edges of volume gates are rounded over about 3 ms.",
   "A drum sampler works better with an attack-triggered envelope with its own short decay than with an envelope follower, because the follower copies the tail of the drum.",
   "Pitch alone gives an endless tone that changes its notes. The rhythm comes from the gate, through an envelope, into the level. Build in this order and listen after each part.",
   "For percussive noise a level stage with an exponential response sounds more natural than a straight one. The decay seems shorter after the switch, so set the times again.",

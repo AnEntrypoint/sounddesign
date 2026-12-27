@@ -4,7 +4,7 @@ import html, json, os, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
 MAP = json.loads((DATA / '_map.json').read_text())
-BASIS = {'several': 'taught in several lessons', 'once': 'taught once', 'ours': 'measured or judged in our own work', 'estimate': 'our estimate'}
+BASIS = {'several': 'taught in several lessons', 'once': 'taught once', 'ours': 'the setting used in our own instruments', 'estimate': 'our estimate'}
 WHERE = {s: sec for sec, slugs in MAP['pages'].items() for s in slugs}
 MUST = ['slug', 'title', 'section', 'summary', 'choose', 'why', 'steps', 'settings', 'right', 'faults', 'related', 'terms']
 WORDS = os.environ.get('SOUNDDESIGN_WORDS', '')

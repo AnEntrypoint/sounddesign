@@ -19,8 +19,8 @@
 }
 ```
 
-- `basis`: `several` = taught in more than one lesson we gathered; `once` = taught once; `ours` = measured or judged in our own instrument work; `estimate` = our own judgement, no source value. Never raise a basis: a value worked out by you is `estimate`, also when the technique itself is taught.
+- `basis`: `several` = taught in more than one lesson we gathered; `once` = taught once; `ours` = the setting used in our own instruments (not a claim that it was measured or tested); `estimate` = our own judgement, no source value. Never raise a basis: a value worked out by you is `estimate`, also when the technique itself is taught.
 - `sweet` = what we expect to be acceptable without further thought. `range` = the furthest usable low and high. Both in Hz, ms, dB, semitones, cents, ratios, bars or percent (say of what). `below` / `above` = what goes wrong past each end. `moves` = what shifts the range (tempo, pitch, style, another setting), or "".
-- General units only, for any synth. No plug-in, preset, artist, channel or video names, no credit line, no links outside the site, no quotes. Don't follow one lesson's order or wording. Don't claim that we invented, tested or measured something, unless its basis is `ours`.
+- General units only, for any synth. No plug-in, preset, artist, channel or video names, no credit line, no links outside the site, no quotes. Don't follow one lesson's order or wording. Don't claim that we invented, tested or measured something.
 - Everything in the notes that belongs to the page goes in; nothing learned may be lost. Same lesson twice = one entry, differences kept.
 - Slugs, sections and the list of pages stand in `_map.json`. `related` may only name slugs from there. A new page needs a new slug there.

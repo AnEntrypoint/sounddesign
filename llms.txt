@@ -1,7 +1,7 @@
 # sounddesign
 
 Reference for building sounds on any synth. Fetch data/index.json, pick pages by title and terms, then read data/<slug>.json.
-In `settings`, `sweet` is the value to start from, `range` the furthest usable ends, `below` and `above` what goes wrong past them, `basis` what the sweet spot rests on (the ends of the range are our estimate unless the basis is ours) (several: taught in several lessons, once: taught once, ours: measured or judged in our own work, estimate: our estimate).
+In `settings`, `sweet` is the value to start from, `range` the furthest usable ends, `below` and `above` what goes wrong past them, `basis` what the sweet spot rests on (the ends of the range are our estimate unless the basis is ours) (several: taught in several lessons, once: taught once, ours: the setting used in our own instruments, estimate: our estimate).
 
 - [Choosing a synthesis method](synthesis/choosing-a-method.html): Which way of making a tone to start with, what each one is good at, and a first value for each.
 - [Envelopes](synthesis/envelopes.html): A curve started by each note that moves level, filter cutoff, FM depth or any other value. Its first 50 ms decide whether a sound reads as struck, plucked, blown or bowed.

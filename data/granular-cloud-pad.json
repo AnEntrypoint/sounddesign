@@ -210,7 +210,8 @@
   "Count the load: grains at once times unison times notes held. 30 grains, 16 voices and a chord of five are 2400 and choke a computer. About 7 grains is an ordinary value. Lower unison first.",
   "A still read point with a little wander does not sound musical on its own. Chords, slow movement of the place and an echo make it a pad.",
   "Spread the voices over the TIME of the sample before you spread them over pitch. The pad stays in tune and still lives.",
-  "No second grain effect on a source that is grains already. A little sparkle on top and an ordinary large reverb are enough. A grain-type reverb is for plain sounds that lack haze."
+  "No second grain effect on a source that is grains already. A little sparkle on top and an ordinary large reverb are enough. A grain-type reverb is for plain sounds that lack haze.",
+  "The cloud can feed on the track itself: send the running parts, not the kick and bass, into the grain player and keep only its blurred output. The background then always fits the key."
  ],
  "related": [
   "granular",

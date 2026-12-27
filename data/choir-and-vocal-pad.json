@@ -180,7 +180,7 @@
   }
  ],
  "notes": [
-  "Vowel positions in Hz from our own tested sounds: 230/520 to 330/830 for a round singer, 290/700 to 700/1100 for an opening one.",
+  "Vowel positions in Hz as set in our own sounds: 230/520 to 330/830 for a round singer, 290/700 to 700/1100 for an opening one.",
   "One singer becomes a crowd by four small things: detuned moving copies, light chorus, two copies that pan against each other, and a second vowel at the same pitch. A formant filter gives a third character. Watch its resonance in the upper mids.",
   "Check the root of each sample first, or the layers stand in odd intervals.",
   "A flat choir becomes goa when a rhythmic volume gate cuts it. Without the gate it is a filler for intros and empty places. Keep the tone natural, a light high-pass is enough.",
