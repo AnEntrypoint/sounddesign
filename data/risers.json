@@ -247,6 +247,10 @@
   {
    "name": "Freeze into crushed noise",
    "change": "A short sound caught by a reverb freeze becomes a pad, a random resonant band-pass plays on it, and a filter moved by an oscillator climbs from slow movement to audio rate. See reverb-as-instrument."
+  },
+  {
+   "name": "Kick roll sped up until it is a tone",
+   "change": "About 16 or more repeats of the kick printed as one long clip. A curved pitch rise of 16 semitones over the clip WITHOUT time correction, so that pitch and speed go up together. Print, and do the same again, 3 or 4 times: each pass is shorter and faster until single hits fuse into a pitch. Start with far more kicks than you need, for the clip shrinks. End it shortly before the drop and lay it over a pad. Check the range of the pitch control first: with 1 semitone nothing happens. By our count three full passes end up to 48 semitones up."
   }
  ],
  "notes": [
@@ -261,7 +265,8 @@
   "The curve of a riser must run once and STAY at its last value. A ramp that loops falls back to zero at the end, and the feed of echo and reverb is cut with a jump.",
   "A tone that seems to rise for ever holds tension for as long as you want. Print it and draw the swell by level, since its pitch leads nowhere.",
   "A held pad through a frequency shifter that is moved by a drawn curve or by chance is a riser too. See frequency-shifting.",
-  "Judge a riser from its real start. Begin playback inside its long note and it is silent, or its sweep starts anew and never reaches the end. Or print it."
+  "Judge a riser from its real start. Begin playback inside its long note and it is silent, or its sweep starts anew and never reaches the end. Or print it.",
+  "Two or three stock noise risers in new combinations keep you from hearing the same one again."
  ],
  "related": [
   "downlifters-and-sweeps",
@@ -275,7 +280,8 @@
   "modulation-effects",
   "tone-into-rhythm",
   "pre-drop",
-  "reverb-as-instrument"
+  "reverb-as-instrument",
+  "build-ups"
  ],
  "terms": [
   "uplifter",

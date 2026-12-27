@@ -1,0 +1,186 @@
+{
+ "slug": "vocal-chain",
+ "title": "Mixing a voice",
+ "section": "mix",
+ "summary": "A recorded voice made steady, clean and wide enough to stand in an electronic track, in a fixed order of effects.",
+ "choose": "For sung or spoken lines whose words shall be understood. For a voice used as a rhythm see vocal-chop, as an effect vocal-glitch, as a synth vocoder-and-talkbox. A sample for one bar of a break needs only the gate, the low cut and the echo.",
+ "why": "A voice jumps in level more than any synth, up to 20 dB between a breath and a shout, and carries hiss and room with it. Every effect works on what the one before it leaves: a pitch corrector wants a dry single voice, a compressor lifts hiss, so the hiss control stands behind it, and the room comes last because it must not be compressed or tuned.",
+ "steps": [
+  "Clean the pauses: cut or gate them, see gates-and-expanders.",
+  "Pitch correction with the key of the track set.",
+  "Compressor. Look at the peaks and dips of THIS take and set the threshold between them.",
+  "De-esser behind it, one band.",
+  "Added voices: tuned copies at other places and pitches, in the same key as the correction.",
+  "EQ: low cut, one dip, a little air.",
+  "A little saturation.",
+  "Reverb last, with an EQ of its own. Echo beside it for single words."
+ ],
+ "settings": [
+  {
+   "name": "Pitch correction, natural",
+   "sweet": "slow, 50 to 150 ms, light amount",
+   "range": "20 to 400 ms",
+   "below": "starts to sound robotic",
+   "above": "does nothing",
+   "moves": "only the direction is taught, the ms are our estimate",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch correction as an effect",
+   "sweet": "0 to 10 ms, full amount",
+   "range": "0 to 25 ms",
+   "below": "no harm at this end",
+   "above": "neither natural nor robotic",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Compression",
+   "sweet": "4 to 8 dB on loud words, ratio 3 to 4",
+   "range": "2 to 12 dB",
+   "below": "quiet words are lost",
+   "above": "breath as loud as words",
+   "moves": "threshold by the peaks of the take, never a remembered number",
+   "basis": "estimate"
+  },
+  {
+   "name": "De-esser band",
+   "sweet": "5 to 9 kHz, 3 to 6 dB",
+   "range": "4 to 12 kHz, up to 10 dB",
+   "below": "lisps",
+   "above": "hiss stays",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "90 to 150 Hz",
+   "range": "70 to 250 Hz",
+   "below": "pops and rumble",
+   "above": "thin",
+   "moves": "higher for effect voices",
+   "basis": "estimate"
+  },
+  {
+   "name": "Added voices, level",
+   "sweet": "-12 to -6 dB each",
+   "range": "-20 to -3 dB",
+   "below": "not noticed",
+   "above": "lead voice loses its place",
+   "moves": "turn them down and up again to judge",
+   "basis": "estimate"
+  },
+  {
+   "name": "Added voices, pan",
+   "sweet": "30 to 80 % left and right",
+   "range": "0 to 100 %",
+   "below": "a thicker middle",
+   "above": "two singers at the walls",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb",
+   "sweet": "1 to 2 s, 10 to 20 %",
+   "range": "0.5 to 6 s",
+   "below": "glued to the speaker",
+   "above": "words blur",
+   "moves": "low cut on it at 250 Hz",
+   "basis": "estimate"
+  },
+  {
+   "name": "Saturation",
+   "sweet": "1 to 3 dB",
+   "range": "0 to 8 dB",
+   "below": "no harm at this end",
+   "above": "S sounds spit",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Each word is understood at low volume with the track running.",
+  "No word makes you reach for the fader.",
+  "With the added voices off the line is smaller and not weaker."
+ ],
+ "faults": [
+  {
+   "hear": "S and T get sharper with each step",
+   "cause": "compression and saturation lift them",
+   "fix": "De-esser behind the compressor, less air"
+  },
+  {
+   "hear": "The treated voice always wins",
+   "cause": "it is louder",
+   "fix": "Bring the level back before you judge. An automatic assistant mostly makes it louder and tidies EQ and hiss"
+  },
+  {
+   "hear": "Added voices clash",
+   "cause": "other key or scale than the correction",
+   "fix": "Set both to the same key"
+  },
+  {
+   "hear": "Warbling on slides",
+   "cause": "correction too fast",
+   "fix": "Slower, or only on held notes"
+  },
+  {
+   "hear": "Voice stands in front of the track like a sticker",
+   "cause": "dry, bright, too even",
+   "fix": "Share the reverb of the leads, one dip at 2 to 4 kHz, less compression"
+  },
+  {
+   "hear": "Pauses hiss",
+   "cause": "noise lifted by make-up gain",
+   "fix": "Clean the pauses first"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One voice into a small choir",
+   "change": "Three to six tuned copies: third, fifth, octave below and above, each at another place, 10 to 25 ms apart, 5 to 10 cents off, 9 to 15 dB under the lead. Wide and thick as if sung several times. The numbers are our estimate."
+  },
+  {
+   "name": "Robot voice",
+   "change": "Correction at full speed and strength, narrow EQ, more drive. For a real carrier see vocoder-and-talkbox."
+  },
+  {
+   "name": "Speech in a break",
+   "change": "Gate, low cut at 200 Hz, strong compression, dotted echo on the last word, reverb. No pitch correction."
+  },
+  {
+   "name": "Voice effects on other things",
+   "change": "Extreme voice processing also suits pads, atmospheres and synth lines: formant shift, added voices and hard correction on a pad give it a throat."
+  }
+ ],
+ "notes": [
+  "Suggested settings from an analysing assistant are a start. Match the loudness, then decide.",
+  "Order inside the chain matters more than the single tools.",
+  "Two compressors with 3 dB each are less audible than one with 6 dB. This is our estimate from general practice.",
+  "Recording it well saves half of the chain: recording-and-latency."
+ ],
+ "related": [
+  "gates-and-expanders",
+  "dynamic-eq",
+  "compression-and-transients",
+  "vocal-glitch",
+  "vocal-chop",
+  "vocoder-and-talkbox",
+  "recording-and-latency",
+  "tuning-recordings",
+  "reverb-choices",
+  "formants-and-vowels"
+ ],
+ "terms": [
+  "vocals",
+  "singing",
+  "voice processing",
+  "pitch correction",
+  "autotune",
+  "de-esser",
+  "harmony",
+  "double tracking",
+  "backing vocals",
+  "vocal mix"
+ ]
+}

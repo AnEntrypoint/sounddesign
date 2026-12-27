@@ -1,0 +1,160 @@
+{
+ "slug": "tape-colour",
+ "title": "Tape colour and a bed of noise",
+ "section": "mix",
+ "summary": "Slight unsteadiness, soft limiting and a little hiss that make clean synths sound like a recording.",
+ "choose": "For groups of pads and leads, ambient parts, breaks, lo-fi beats and an intro texture. Not for kick, bass or a fast tight groove, since the pitch wobble blurs them. For strong dirt see distortion-chains, for a whole worn beat lo-fi-beat.",
+ "why": "Tape answers to level: quiet parts pass, loud ones are rounded, so the quiet parts come nearer and nothing pokes out. Its speed is never quite steady, so copies of one sound differ a little in pitch. And nature is never fully silent, so a very quiet noise behind clean sounds reads as a place and not as a fault.",
+ "steps": [
+  "Group the atmospheric sounds: pads, leads, long effects. Leave kick, bass and drums out.",
+  "Put the tape stage last in the group, hiss and motor noise off at first.",
+  "Raise the input by about 10 dB and lower the output by the same 10 dB. Compare at equal loudness.",
+  "Add slow wobble until you notice it on a held note, then halve it.",
+  "Add a trace of fast wobble.",
+  "Last the noise: bring it up in a pause until you hear it, then down until you only miss it when it is muted.",
+  "Duck the noise by the kick, or mute it in the full groove."
+ ],
+ "settings": [
+  {
+   "name": "Input up, output down",
+   "sweet": "10 dB each",
+   "range": "3 to 15 dB",
+   "below": "only the noise is left of the effect",
+   "above": "drive is heard as dirt",
+   "moves": "depends on the level that arrives",
+   "basis": "once"
+  },
+  {
+   "name": "Slow wobble (wow)",
+   "sweet": "0.3 to 1 Hz, 3 to 8 cents",
+   "range": "0.1 to 2 Hz, 1 to 25 cents",
+   "below": "static",
+   "above": "seasick, out of tune with others",
+   "moves": "less on leads than on pads",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fast wobble (flutter)",
+   "sweet": "5 to 10 Hz, 1 to 4 cents",
+   "range": "4 to 20 Hz, 0 to 10 cents",
+   "below": "no harm at this end",
+   "above": "a tremble",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hiss under a bed",
+   "sweet": "-55 to -45 dBFS",
+   "range": "-70 to -35 dBFS",
+   "below": "not there",
+   "above": "covers the air of the pads",
+   "moves": "louder in a bare intro",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loss at the top",
+   "sweet": "3 dB down at 12 to 16 kHz",
+   "range": "none to 3 dB down at 6 kHz",
+   "below": "clean, digital",
+   "above": "dull",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Crosstalk of the sides",
+   "sweet": "5 to 15 %",
+   "range": "0 to 30 %",
+   "below": "wide as before",
+   "above": "narrow",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slap echo, time",
+   "sweet": "60 to 120 ms",
+   "range": "30 to 180 ms",
+   "below": "a comb tone",
+   "above": "a plain echo",
+   "moves": "feedback low, 0 to 15 %",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At equal loudness the group is calmer and nearer, not dirtier.",
+  "Muting the effect makes the parts fall apart a little.",
+  "A tuner shows a slow drift and the ear hears none."
+ ],
+ "faults": [
+  {
+   "hear": "Everything sounds better with it",
+   "cause": "it is louder",
+   "fix": "Match input and output, compare again"
+  },
+  {
+   "hear": "Bass loses its floor",
+   "cause": "the effect is on the whole mix",
+   "fix": "Only on the atmospheric group, or lows past it"
+  },
+  {
+   "hear": "Chords sound sour",
+   "cause": "wobble too deep",
+   "fix": "Under 8 cents on chords"
+  },
+  {
+   "hear": "Hiss jumps in and out",
+   "cause": "a gate or ducking behind it",
+   "fix": "Noise on a channel of its own"
+  },
+  {
+   "hear": "The noise turns harsh on the master",
+   "cause": "limiter lifts it",
+   "fix": "3 to 6 dB less, low-pass at 8 to 10 kHz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Slap as if recorded twice",
+   "change": "A very short tape echo with low feedback: each note gets a second hit, as if the tape had been recorded two times. Unsynced. Moving the time while it runs gives odd, grain-like sounds, good for breaks."
+  },
+  {
+   "name": "Noise as an intro",
+   "change": "Hiss and motor noise alone, a reverb behind them, a slow filter: an intro texture before the first tone enters."
+  },
+  {
+   "name": "Noise for clean machines",
+   "change": "A modular or digital synth line that is too clean gets a constant quiet hiss or room recording under it, only in ambient and soft passages."
+  },
+  {
+   "name": "Without a tape effect",
+   "change": "Chorus with one voice and very low depth for the wobble, a soft clipper with 3 to 6 dB of drive, a shelf down at 12 kHz, a noise channel. Order: wobble, clipper, shelf. The numbers are our estimate."
+  }
+ ],
+ "notes": [
+  "How hot the signal goes in is the main control. All the others are small.",
+  "Lock all settings but two or three and roll only those. Such small differences are often what turns a static sound into a moving one.",
+  "A crackle or a room recording does the same job as hiss. See atmosphere-from-a-recording.",
+  "Average level counts for effects that copy old gear, about -18 dBFS. See levels-and-loudness."
+ ],
+ "related": [
+  "saturation-and-clipping",
+  "lo-fi-beat",
+  "evolving-pad",
+  "atmosphere-from-a-recording",
+  "delay-throws",
+  "modulation-effects",
+  "noise-as-a-source",
+  "intros-and-breaks"
+ ],
+ "terms": [
+  "tape",
+  "wow and flutter",
+  "hiss",
+  "tape saturation",
+  "vintage",
+  "analogue",
+  "noise floor",
+  "slapback",
+  "warmth",
+  "lo-fi"
+ ]
+}

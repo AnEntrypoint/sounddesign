@@ -78,6 +78,24 @@
    "above": "heard as a flam",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Trim",
+   "sweet": "set on a full part: kick, bass, percussion and synths",
+   "range": "never on an intro",
+   "below": "no harm at this end",
+   "above": "the drop comes in far too loud when set on an intro",
+   "moves": "EQ flat while you set it. Match your tracks to each other and to whoever plays before you",
+   "basis": "once"
+  },
+  {
+   "name": "Cue and master in the headphones",
+   "sweet": "half and half",
+   "range": "30 to 70 % cue",
+   "below": "you hear only the room",
+   "above": "you do not hear the fit",
+   "moves": "listen to the cue alone first, for clicks and effects left on",
+   "basis": "once"
   }
  ],
  "right": [
@@ -110,6 +128,11 @@
    "hear": "Automatic loops fall out of time",
    "cause": "loops switched on and off by the program",
    "fix": "Prepared entry points alone are more solid"
+  },
+  {
+   "hear": "Distorted, silent or thin right at the start of the set",
+   "cause": "input on phono, a channel tied to the crossfader, an EQ or filter not at its centre",
+   "fix": "Check before you begin: inputs on line, no crossfader, EQs at noon, filter at zero, left and right outputs, sync and key lock. Ask the one before you, then plug in both outputs in one go"
   }
  ],
  "variants": [
@@ -120,12 +143,27 @@
   {
    "name": "Own loops for sets",
    "change": "Render loops of 4, 8 and 16 bars in the usual keys and at every tempo you play, 140, 141, 142 and so on. Better than stretching live."
+  },
+  {
+   "name": "Percussion of the next track over a bare part",
+   "change": "A bare stretch with kick and bass on deck A. On deck B loop a percussive part of another track, started on the first beat of a phrase. Cut lows and mids of B so that only hats and percussion are left, fade in, and put effects on B alone."
+  },
+  {
+   "name": "Synth beside the decks",
+   "change": "The deck program sends a clock to the synth: a gate every sixteenth, one every eighth, and one per bar that resets the sequences. A second line carries a pitch, so that all oscillators are tuned to the root of the running track with one key. The synth has its own channel in the mixer, with the filter and effects of the mixer. Know the key of each track. Tune in the headphones against its bass, and only then raise the fader. The running track is the safety net while you patch."
   }
  ],
  "notes": [
   "If tempo and grid agree little else can go wrong. Slow mids make the rest.",
   "The same knock appears between two layered kicks in one track.",
-  "What a track needs for this: a plain stretch near start and end, see track-structure."
+  "What a track needs for this: a plain stretch near start and end, see track-structure.",
+  "Let changes meet: where the hats leave track A those of B begin, then trade kick and bass. Bar one on bar one of the phrase, not only beat on beat.",
+  "Loop the end of the outgoing track. A blend that is not working gets more time.",
+  "A groove people react to can be looped and stretched. Look at them and not at the screen: which sounds move people is worth knowing as a producer.",
+  "Marks in each track before the set: hats enter, breaks, drops, good places to mix in. Practise pairs of tracks and filter moves as routines.",
+  "Automatic sync frees the hands for loops, layers and effects, which suits psytrance. Key lock is avoided by some for what it does to kicks.",
+  "Keep a filter on EVERY channel. Do not give it up for a reverb you can have elsewhere.",
+  "A file said to hold several uncompressed tracks but as small as one of them is compressed. Check when quality counts."
  ],
  "related": [
   "live-set-from-stems",

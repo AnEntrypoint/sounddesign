@@ -134,6 +134,10 @@
   {
    "name": "Print and thin",
    "change": "Print the line without its echo, take notes out and let the echo on the channel fill the gaps."
+  },
+  {
+   "name": "Phrase with an endless echo for a break",
+   "change": "A complex lead, a short phrase looped, the second pass slightly changed. Echo at dotted 1/4, ping-pong, 65 to 85 % feedback by our estimate, filter and echo level automated. Print it, so that you can cut the echo clean at the break, restart the phrase or chop it."
   }
  ],
  "notes": [

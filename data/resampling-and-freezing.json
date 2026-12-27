@@ -214,7 +214,8 @@
   "An open synth tempts into small parameters. A printed hit leaves only what counts: envelope, place in the bar and key. More than about five minutes on one patch is a sign to print and go on by cutting.",
   "Check that sound really arrives in the recorder before you begin to play. The best accidents come in the first minutes.",
   "A drum from a synth: render one hit, play it from a sampler, switch the synth off but keep it in the project with patch and notes. No load, and the source can still be changed. The danger is that you go back for ever, so fix a day on which it is final.",
-  "Cuts, fades, warping and tails: audio-editing."
+  "Cuts, fades, warping and tails: audio-editing.",
+  "Whether to print at all, and when: commit-to-audio."
  ],
  "related": [
   "one-sample-many-sounds",
@@ -227,7 +228,8 @@
   "sliced-fills",
   "impulse-responses",
   "audio-editing",
-  "recording-and-latency"
+  "recording-and-latency",
+  "commit-to-audio"
  ],
  "terms": [
   "bounce",

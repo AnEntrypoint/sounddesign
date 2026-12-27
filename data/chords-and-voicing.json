@@ -22,7 +22,7 @@
    "range": "1/2 to 4 bars",
    "below": "hectic, pads never open",
    "above": "static",
-   "moves": "keep it regular, tempo decides",
+   "moves": "keep it regular, tempo decides. Regular over a groove. In breaks and ambient a longer first or last chord is welcome, see the variants",
    "basis": "once"
   },
   {
@@ -119,12 +119,35 @@
   {
    "name": "Melody over a chord",
    "change": "Any note of the scale fits. Repeat a short figure with an odd length, 3 or 5 steps, over the row."
+  },
+  {
+   "name": "Strummed for an intro",
+   "change": "A piano sound, the notes of each chord one after the other like a hand over strings, 15 to 40 ms apart by our estimate, a dub-like echo at dotted 1/8 behind it. For a quick, technical track it fits better than long melodic strings. One example is in F minor."
+  },
+  {
+   "name": "One root, several colours",
+   "change": "The bass stays on a single root. Keep the chord on it and change only its version: plain minor, sus2, sus4, minor seventh. In semitones: 0 3 7, 0 2 7, 0 5 7, 0 3 7 10. Movement without leaving the bass. Then add one other chord of the scale."
+  },
+  {
+   "name": "Smooth by inversion",
+   "change": "Chords in root position jump up and down. Move the single notes that stick out at the top an octave down, so that all chords stay in one register. If a moved note now lies a semitone beside another chord note it rubs: put that one back."
+  },
+  {
+   "name": "Rhythm of the row",
+   "change": "Not all chords equally long and not in the order of the scale. Reorder them, let the first last twice as long and the others equal. Stretch the whole row for ambient. Let the last chord hang for suspense."
+  },
+  {
+   "name": "Finished row under a finished tune",
+   "change": "Write the melody from one scale only until it holds. Then either build chords from the notes of that scale, or take a finished row in a key of the same kind and shift the melody to it: from C minor to B flat minor is 2 semitones down. Both work because the scale type is the same."
   }
  ],
  "notes": [
   "Major scale in steps: two, two, one, two, two, two, one semitones. Natural minor: two, one, two, two, one, two, two. The pattern is the same from every start note.",
   "Major or minor names the distances inside the chord, not the mood of the piece.",
-  "Notes outside the scale give tension when you know which one you break and where it goes."
+  "Notes outside the scale give tension when you know which one you break and where it goes.",
+  "Being in the scale is not enough: some versions hold a note that rubs with the root. Play them while the track runs and keep those that fit.",
+  "Without drums the harmony has to carry the interest: real chords in the pads of an ambient piece, not single notes.",
+  "For the pad of a break take the chords of the arpeggio you already have."
  ],
  "related": [
   "melody-and-scale",

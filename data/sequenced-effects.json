@@ -183,7 +183,8 @@
   "A repeater with an own repeat time for each step works on an arpeggio too. In front of echo and reverb the tails stay smooth, behind them the tails are chopped with it.",
   "As long as effects only play along nothing is lost, so try orders first. When one works print it, switch the source off and go on in the audio.",
   "One sound with a new effect every bar or half bar is the answering line known from psychedelic music. Eight effects in a selector do it on one channel, without eight copies.",
-  "In a row of glitch effects only time and pitch must take the whole signal. Give filter, drive and crusher one band each, 300 Hz and up for example: the loop keeps its low end and is still mangled."
+  "In a row of glitch effects only time and pitch must take the whole signal. Give filter, drive and crusher one band each, 300 Hz and up for example: the loop keeps its low end and is still mangled.",
+  "One effect of each family is enough, chosen by the job: a step-sequenced multi-effect for glitches and breaks, a grain or spectral one for ambient textures, a resonant filter that behaves like an object when the filter itself shall ring, a plain filter with many shapes for the rest, a cloudy reverb to set once and leave."
  ],
  "related": [
   "sliced-fills",

@@ -130,7 +130,8 @@
  "notes": [
   "Muted parts and all note data stay in a folder of their own until the track is out.",
   "Loops of 4, 8, 16 and 32 bars also keep a track open for DJs, who count in these units.",
-  "A peak that arrives late feels earned. The same peak after one minute is only loud."
+  "A peak that arrives late feels earned. The same peak after one minute is only loud.",
+  "Draw it before you build it: energy-map. Repeats that change together: linked-parts."
  ],
  "related": [
   "hooks",
@@ -142,7 +143,10 @@
   "techno-structure",
   "finishing",
   "live-set-from-stems",
-  "intensity-layers"
+  "intensity-layers",
+  "energy-map",
+  "linked-parts",
+  "build-ups"
  ],
  "terms": [
   "arrangement",

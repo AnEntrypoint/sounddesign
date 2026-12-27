@@ -163,6 +163,10 @@
   {
    "name": "Slow part of a psychedelic set",
    "change": "The same worn kick and crackle under a drone and single echoing plucks. See psydub-structure and atmosphere-from-a-recording."
+  },
+  {
+   "name": "From library loops",
+   "change": "Bed, two hits of a slap bass, one drum loop, one string stab, 80 BPM: the old-school way, with all steps in beat-from-loops."
   }
  ],
  "notes": [
@@ -179,7 +183,9 @@
   "breakbeats",
   "atmosphere-from-a-recording",
   "velocity-and-ghost-notes",
-  "kick-processing"
+  "kick-processing",
+  "beat-from-loops",
+  "tape-colour"
  ],
  "terms": [
   "lo-fi",

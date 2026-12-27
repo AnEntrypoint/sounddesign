@@ -133,6 +133,14 @@
   {
    "name": "Narrow tool on purpose",
    "change": "Entering notes step by step in a list, with no timeline and no mouse, gives acid, broken beats and old game patterns quickly, even on a laptop. It is wrong for long free pieces. See step-command-arp."
+  },
+  {
+   "name": "Roll only a few controls",
+   "change": "Lock the whole patch, release two or three settings and randomise just those. Small differences are often what turns a static sound into a moving one, and the character stays."
+  },
+  {
+   "name": "Write without the piano roll",
+   "change": "Geometric or LFO-driven pattern tools lead out of the habits of the hand. Record plenty, select little."
   }
  ],
  "notes": [
@@ -143,7 +151,8 @@
   "For music on commission read the brief two or three times and ask before you start, see trailer-score.",
   "Keep the phone out of the studio. A tool that runs on it brings its distractions along. A separate device with real buttons does not.",
   "Join each technique you learn with an idea of your own at once, or use it in another place. Then the result is yours and you keep what you learned.",
-  "What makes one idea stay in mind: hooks."
+  "What makes one idea stay in mind: hooks.",
+  "Try an unfamiliar tool or starting point regularly. Some of these ways become habits you keep."
  ],
  "related": [
   "finishing",
@@ -153,7 +162,9 @@
   "melody-and-scale",
   "resampling-and-freezing",
   "trailer-score",
-  "hooks"
+  "hooks",
+  "commit-to-audio",
+  "beat-from-loops"
  ],
  "terms": [
   "creativity",

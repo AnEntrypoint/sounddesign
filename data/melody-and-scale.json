@@ -238,6 +238,14 @@
   {
    "name": "Eastern colour in one place",
    "change": "Minor with the second note one semitone lower. Play this note only right beside the root and nowhere else, and the colour is there at once."
+  },
+  {
+   "name": "Notes laid out beside the loop",
+   "change": "Two linked copies of a clip of 8 bars. Lay the notes of the scale over several octaves just BEFORE the start of the clip: you see the rows and they do not sound. Natural minor: 0, 2, 3, 5, 7, 8, 10, 12. Let the drum loop run and put notes in at random, only on those rows, until something works. Write in C minor and shift all of it to the key of the track afterwards, then bring in the bass and check."
+  },
+  {
+   "name": "Theme that turns into a running line",
+   "change": "Version one: a sparse line of scale notes that holds the root back until its very last note. Version two: in front of each melody note two quick root notes, the low one and the one an octave higher: C1, C2, note, C1, C2, note. Where a melody note already takes a place leave C1 out and keep C2. End on a low root, move the whole pattern up an octave if it is too deep. One filter sweep over both. Version one before the build, version two after it: more energy and still the same theme."
   }
  ],
  "notes": [
@@ -277,7 +285,11 @@
   "Notes first and rhythm second gives tunes, rhythm first and notes second gives driving, acid-like lines.",
   "A line on root and octaves goes to any other track by moving it as a whole: D sharp to F is +2. The rhythm may still need small changes.",
   "Transpose on the track or channel and leave the written part readable in the key you know. Snap random pitch to a scale, or keep it for drums and effects.",
-  "Whole chords, voices and pace of changes: chords-and-voicing. What makes a line stay in mind: hooks."
+  "Whole chords, voices and pace of changes: chords-and-voicing. What makes a line stay in mind: hooks.",
+  "If the last note of a phrase is the bass note the line comes home and hits together with the bass. For the full effect do not use the root earlier in the phrase. Good for repeating themes. For open tension end elsewhere.",
+  "Minor is the default of dark club music, by one guess four tracks in five.",
+  "One-note lines with elaborate sounds are less remembered than a small theme. Have both: the theme ties the track together, the sound design holds those who listen for it.",
+  "Snap the keys to the scale and you can record a long line without fear and choose afterwards. Find the notes with a plain piano or string sound and give them to the synth later."
  ],
  "related": [
   "quantised-slide-lead",
@@ -294,7 +306,8 @@
   "register-choice",
   "tuning-recordings",
   "chords-and-voicing",
-  "hooks"
+  "hooks",
+  "energy-map"
  ],
  "terms": [
   "key",

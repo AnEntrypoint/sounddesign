@@ -1,0 +1,179 @@
+{
+ "slug": "gates-and-expanders",
+ "title": "Gates and expanders",
+ "section": "mix",
+ "summary": "Turning down what is quiet: silence between words, less room behind a drum, or a huge reverb that stops dead.",
+ "choose": "A gate for speech, hum and noise in pauses, and for the hard stop as an effect. An expander for drums, synths and everything musical, since something always stays. To hold loud peaks see compression-and-transients. If you made the sound yourself, shorten its envelope instead.",
+ "why": "A compressor lowers what is above a threshold, an expander lowers what is below it. A gate is an expander taken to its end, as a limiter is a compressor taken to its end. The jump from noise to nothing is what gives a gate away. If the quiet part is only lowered, the ear accepts it.",
+ "steps": [
+  "Loop a place that holds only what you want to lose: hum, room, music behind a voice.",
+  "Raise the threshold until nothing opens the gate any more.",
+  "Widen the loop to the whole recording. Single louder noises still open it: raise it a little more.",
+  "If ends of words or tails now vanish, you went too far. Go back and lower the ratio or limit the range.",
+  "Set the attack: fast for speech and drums, softer for singing.",
+  "Set hold and release so that no end is chopped and nothing flutters.",
+  "Place it at the START of the chain. Compression and drive come behind it.",
+  "Listen in the full track. Noise under the voice is covered there, only the pauses give it away."
+ ],
+ "settings": [
+  {
+   "name": "Threshold",
+   "sweet": "2 to 4 dB above the loudest unwanted noise",
+   "range": "1 to 10 dB above it",
+   "below": "noise opens it",
+   "above": "quiet word ends disappear",
+   "moves": "the way is taught, the dB are our estimate",
+   "basis": "estimate"
+  },
+  {
+   "name": "Range of an expander",
+   "sweet": "6 to 15 dB",
+   "range": "3 to 30 dB",
+   "below": "nothing changes",
+   "above": "sounds like a gate",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ratio of an expander",
+   "sweet": "1.5 to 3",
+   "range": "1.2 to 6",
+   "below": "nothing changes",
+   "above": "sounds like a gate",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack, speech and drums",
+   "sweet": "0.5 to 3 ms",
+   "range": "0.1 to 10 ms",
+   "below": "a click",
+   "above": "first consonant is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack, singing",
+   "sweet": "5 to 15 ms",
+   "range": "2 to 40 ms",
+   "below": "abrupt",
+   "above": "breath and start are lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hold",
+   "sweet": "20 to 60 ms",
+   "range": "0 to 200 ms",
+   "below": "flutters on uneven sounds",
+   "above": "noise hangs on",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release",
+   "sweet": "80 to 200 ms",
+   "range": "20 ms to 1 s",
+   "below": "chopped",
+   "above": "noise trails after each word",
+   "moves": "30 to 80 ms for the stopped reverb",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut in the detector",
+   "sweet": "100 to 200 Hz",
+   "range": "off to 400 Hz",
+   "below": "rumble opens it",
+   "above": "soft low hits do not open it",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "In the pauses you hear less, and at the starts nothing is missing.",
+  "Solo reveals the work of the gate, the full track doesn't.",
+  "The noise floor stays down when you switch the compressor and the drive on."
+ ],
+ "faults": [
+  {
+   "hear": "Noise as loud as the words after distortion",
+   "cause": "drive lifted what lay between the words",
+   "fix": "Gate in FRONT of the drive"
+  },
+  {
+   "hear": "The voice switches between two rooms",
+   "cause": "strong background noise, and a gate that shuts to nothing",
+   "fix": "Expander with a mild ratio or a limited range"
+  },
+  {
+   "hear": "Flutter at the end of a note",
+   "cause": "level swings round the threshold",
+   "fix": "Hold 30 to 60 ms, or a lower closing threshold"
+  },
+  {
+   "hear": "Noise still rides under the voice",
+   "cause": "both sound together, no gate removes that",
+   "fix": "Leave it, the track covers it. Otherwise repair the recording"
+  },
+  {
+   "hear": "Many quiet channels together hiss on the master",
+   "cause": "each has a small noise floor and make-up gain adds it up",
+   "fix": "Clean each source before compression"
+  },
+  {
+   "hear": "Filter moves change where the gate shuts",
+   "cause": "the filter stands in front of it",
+   "fix": "Filter behind the gate"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Huge stab with a reverb that stops",
+   "change": "A saw stack, 5 to 9 voices, 15 to 30 cents of detune, a short chord. Behind it a large reverb, 3 to 6 s, 40 to 70 % wet, then the gate, then a filter. Threshold so that the stab with its first room passes and the long tail is cut. The filter stands BEHIND the gate, so that cutoff moves do not change the level at which it works. The reverb gives size and tone, the gate takes its length, so it is very big and leaves the mix free. In bare sections let more tail through. The order is taught, all numbers are our estimate."
+  },
+  {
+   "name": "Tail sucked away",
+   "change": "The same with a limited range: the tail drops by 10 to 20 dB in place of vanishing. More natural, and the end seems to be drawn off."
+  },
+  {
+   "name": "Speech for psytrance",
+   "change": "Speech sample: gate first, then extreme drive, 20 to 35 dB, hard compression, maybe a band-pass at 400 Hz to 4 kHz. The gate keeps music and room between the words from becoming as loud as the words. The dB and Hz are our estimate."
+  },
+  {
+   "name": "Shorter room, stronger hit",
+   "change": "An expander on a drum or a drum loop: threshold just under the hits, range 6 to 10 dB, release 60 to 150 ms. Hits stand out and the room steps back. The numbers are our estimate."
+  },
+  {
+   "name": "Gate opened by another sound",
+   "change": "The detector listens to a hat or a pattern: a pad then speaks in that rhythm. See gated-chord-lead and sidechain-trigger."
+  }
+ ],
+ "notes": [
+  "Between a high ratio on an expander and a gate there is hardly a difference to hear.",
+  "A gate can also take a click away, by an attack that is too slow for it. See compression-and-transients.",
+  "Behind a gated line full of echoes an expander opens the gaps again, also described there.",
+  "Print a cleaned recording, then nobody has to think about the threshold again."
+ ],
+ "related": [
+  "compression-and-transients",
+  "vocal-chain",
+  "vocal-glitch",
+  "reverb-choices",
+  "rave-stab",
+  "repair-eq",
+  "recording-and-latency",
+  "snare-processing",
+  "sidechain-trigger"
+ ],
+ "terms": [
+  "noise gate",
+  "expander",
+  "gated reverb",
+  "noise floor",
+  "hum",
+  "clean up speech",
+  "threshold",
+  "downward expansion",
+  "dialogue sample"
+ ]
+}

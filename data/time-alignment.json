@@ -1,0 +1,165 @@
+{
+ "slug": "time-alignment",
+ "title": "Aligning by tiny delays",
+ "section": "mix",
+ "summary": "Moving a bass, a layer or an external synth by fractions of a millisecond up to some milliseconds, so that low waves join and hits fall together.",
+ "choose": "Use it when kick and bass are chosen, their phase inside the synth is fixed, and the join still has a kink. It keeps attack and tone untouched. If the notes simply overlap shorten them first, see kick-and-bass-fit. If every note comes out different fix the start phase first, see bass-phase-and-click.",
+ "why": "In the lows time is phase. At 50 Hz one cycle lasts 20 ms, so 3 to 4 ms is a sixth of a turn: nobody hears it as late, and yet the sum with the kick changes completely. Two separate events are only noticed from about 25 to 35 ms on. In between lies a wide range that is free to use.",
+ "steps": [
+  "Fix the start phase of the bass and print or freeze the kick, so that each beat is the same.",
+  "If the bass has layers mute the upper one. Look at kick plus sub on a scope over one beat.",
+  "Find the place where the falling tail of the kick meets the first bass note. A wiggle or an incomplete wave there is the fault.",
+  "Move the bass earlier or later in small steps until the join looks like one even sine.",
+  "If it has to go earlier delay the KICK, or use a tool that reports its delay to the program.",
+  "Bring the upper layers back. They get exactly the same shift.",
+  "Listen: the kick gets tighter and the long boom after it is shorter.",
+  "Repeat it for another kick, key or tempo."
+ ],
+ "settings": [
+  {
+   "name": "Shift of a bass against the kick",
+   "sweet": "0.5 to 5 ms",
+   "range": "0 to 10 ms, 25 ms at the very most",
+   "below": "no harm at this end",
+   "above": "the bass is heard as late",
+   "moves": "in one track 3.7 ms earlier was right. A whole cycle more or less looks the same",
+   "basis": "several"
+  },
+  {
+   "name": "Range of the delay control",
+   "sweet": "150 to 300 samples either way",
+   "range": "20 to 1000 samples",
+   "below": "20 samples were not enough",
+   "above": "2000 samples are audible",
+   "moves": "300 samples are 6.8 ms at 44.1 kHz",
+   "basis": "once"
+  },
+  {
+   "name": "Step while you search",
+   "sweet": "0.1 ms, about 5 samples",
+   "range": "1 sample to 0.5 ms",
+   "below": "endless",
+   "above": "you jump over the right place",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Border at which a delay is noticed",
+   "sweet": "25 to 35 ms",
+   "range": "10 ms on sharp fronts to 40 ms",
+   "below": "no harm at this end",
+   "above": "heard as an echo or as late",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Difference between bass layers",
+   "sweet": "0",
+   "range": "0",
+   "below": "no harm at this end",
+   "above": "the layers lose their relation",
+   "moves": "link the delays",
+   "basis": "once"
+  },
+  {
+   "name": "Late return of a hardware synth",
+   "sweet": "measured, often above 480 samples",
+   "range": "5 to 50 ms",
+   "below": "no harm at this end",
+   "above": "heard as an echo beside the software parts",
+   "moves": "converter, buffer and effects add up",
+   "basis": "once"
+  },
+  {
+   "name": "Fit of the join",
+   "sweet": "within 30 degrees",
+   "range": "within 60 degrees",
+   "below": "no harm at this end",
+   "above": "hole or bump at the first note",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "On the scope the low wave runs through the join without a kink, on every beat.",
+  "Kick alone and kick with bass have nearly the same peak.",
+  "At low volume nothing seems later than before."
+ ],
+ "faults": [
+  {
+   "hear": "Moving the bass only makes it worse",
+   "cause": "the wrong direction, mostly it has to go earlier",
+   "fix": "Delay the kick in its place, by the same amount"
+  },
+  {
+   "hear": "The ducking no longer meets the notes",
+   "cause": "a volume curve tied to the tempo stands in front of the shift",
+   "fix": "Shift first, volume curve behind it, or shift the curve too"
+  },
+  {
+   "hear": "Fine on one note, bent on the next",
+   "cause": "the line changes notes, and each needs another shift",
+   "fix": "Align the most frequent note, duck the rest, or leave the fundamental out under the kick"
+  },
+  {
+   "hear": "Fits today and not tomorrow",
+   "cause": "free running phase",
+   "fix": "Fix the start phase, or print"
+  },
+  {
+   "hear": "Sounds right here and booms elsewhere",
+   "cause": "rooms and headphones hide phase faults of the sub",
+   "fix": "Trust the scope for the join, and a second system for the level"
+  },
+  {
+   "hear": "Resampled bass drives less although all looks tidy",
+   "cause": "it starts a hair early",
+   "fix": "Look at kick and bass over each other and shift it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two-layer bass made for this",
+   "change": "Layer A: a sine as fundamental. Layer B: a saw without its fundamental, 1 voice. Each layer has its own envelope, so sub and click are shaped apart. Align the sine only, or both by the same value if the attack shall stay together. See bass-sub-and-harmonics."
+  },
+  {
+   "name": "Shift in place of a new start phase",
+   "change": "Leave the start phase at zero, which gives a click-free start, and find the fit by the delay. Finer than turning the phase and without a click."
+  },
+  {
+   "name": "External synth",
+   "change": "Put the delay on the group of ALL software parts and not on the synth. Play the kick and a hardware sequence, watch both on a scope with a beat grid, start at a delay that is clearly too large, 2000 samples, and turn it down until the hits meet. Fine-tune on the sixteenths, then check without the kick."
+  },
+  {
+   "name": "Drum layers",
+   "change": "The same with two kicks or a snare and a clap: first fronts together, then a shift of up to 0.5 ms until the sum is loudest. The number is our estimate."
+  }
+ ],
+ "notes": [
+  "Tuning the bass near the pitch of the kick's tail makes the overlap steadier but does not solve it alone.",
+  "Good rooms and headphones can still hide such faults. The picture of the wave is the better judge here.",
+  "Inside a synth a start phase away from zero often clicks, behind the synth a delay does not.",
+  "To turn phase and time together see kick-and-bass-fit. All methods aim at the same picture, a delay is the gentlest of them."
+ ],
+ "related": [
+  "kick-and-bass-fit",
+  "bass-phase-and-click",
+  "oscillator-phase",
+  "bass-sub-and-harmonics",
+  "recording-and-latency",
+  "band-splits-and-phase",
+  "audio-editing",
+  "sidechain-and-pumping"
+ ],
+ "terms": [
+  "sample delay",
+  "time shift",
+  "phase alignment",
+  "track delay",
+  "latency",
+  "nudge",
+  "samples",
+  "kick bass alignment",
+  "hardware sync"
+ ]
+}

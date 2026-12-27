@@ -1,0 +1,172 @@
+{
+ "slug": "beat-from-loops",
+ "title": "A beat from found loops",
+ "section": "music",
+ "summary": "Loops and one-shots from a library cut down to the few hits that carry the idea, brought to one key and tempo, and rebuilt into a groove of your own.",
+ "choose": "Choose it for hip-hop, breaks, lo-fi and quick sketches, and to get going when an empty project blocks you. If you need full control over notes and tone, build the parts. For one drum break see breakbeats, for a worn sound lo-fi-beat.",
+ "why": "A loop holds one or two moments that carry its idea, and much that only fills. Repeating just these moments turns a melodic phrase into a rhythm figure, and the holes leave room for the other loops. Sounds chosen while the track plays are chosen for the place, so they need less repair.",
+ "steps": [
+  "Fix tempo and key first. Start with a bed: a soulful pad or atmosphere, hardly edited.",
+  "Sort the library by kind (loop or one-shot), then key, then style.",
+  "Audition everything together with the running project, at its tempo and moved to its key. Never alone.",
+  "Find the root of each loop and shift it: C up to F is 5 semitones.",
+  "Cut the bass loop to its one or two main hits, mute the rest, repeat them.",
+  "Put these hits on the grid. Then move ONE of them a little ahead of the beat and compare.",
+  "Take a single stab out of a longer phrase and loop it.",
+  "One drum loop below. Leave a short gap at the end of the bar.",
+  "Notch single ringing tones out of the bass. High-pass all but bass and drums.",
+  "Change every sound until it is yours: pitch, cut, filter, room, reverse."
+ ],
+ "settings": [
+  {
+   "name": "Tempo, old-school hip-hop",
+   "sweet": "80 BPM",
+   "range": "75 to 95 BPM",
+   "below": "drags",
+   "above": "another style",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Layers",
+   "sweet": "4: bed, bass, drums, one stab",
+   "range": "3 to 6",
+   "below": "empty",
+   "above": "the holes are gone",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Hits kept from a phrase",
+   "sweet": "1 to 2",
+   "range": "1 to 4",
+   "below": "no harm at this end",
+   "above": "it stays somebody's loop",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Shift of a loop to the key",
+   "sweet": "up to 5 semitones",
+   "range": "up to 7 semitones",
+   "below": "none needed is best",
+   "above": "artefacts, chipmunk",
+   "moves": "drum one-shots need no shift",
+   "basis": "estimate"
+  },
+  {
+   "name": "Early hit",
+   "sweet": "10 to 25 ms ahead",
+   "range": "5 to 40 ms",
+   "below": "not felt",
+   "above": "a mistake",
+   "moves": "one hit per bar, all others on the grid",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gap at the end of the bar",
+   "sweet": "1/8 to 1/4",
+   "range": "1/16 to 1/2 bar",
+   "below": "no breath",
+   "above": "stumbles",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Effects on a found atmosphere",
+   "sweet": "3 to 5 in a row",
+   "range": "2 to 8",
+   "below": "the source is still recognised",
+   "above": "mush",
+   "moves": "until the source can no longer be heard",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fade at each cut",
+   "sweet": "2 to 5 ms",
+   "range": "0.5 to 20 ms",
+   "below": "clicks",
+   "above": "soft hits",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Muting any one layer leaves a hole.",
+  "Nobody who knows the library names the loop.",
+  "The head nods with drums and bass alone."
+ ],
+ "faults": [
+  {
+   "hear": "Loops fight each other",
+   "cause": "each is complete in itself",
+   "fix": "Mute three quarters of each"
+  },
+  {
+   "hear": "Groove feels wrong, not loose",
+   "cause": "many hits off the grid",
+   "fix": "All on the grid first, then one early hit"
+  },
+  {
+   "hear": "In key and still sour",
+   "cause": "found by name and not by ear, or tuned apart",
+   "fix": "Hold the root under it, correct by cents, see tuning-recordings"
+  },
+  {
+   "hear": "Bass bites",
+   "cause": "a ringing tone in the highs of the slap",
+   "fix": "One narrow cut, see repair-eq"
+  },
+  {
+   "hear": "Hours of browsing",
+   "cause": "sounds are heard alone",
+   "fix": "A loop running, key and tempo set, five candidates, choose"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Swap the loop, keep the cut",
+   "change": "Lay the same pattern of cuts and mutes over other loops. The best source is found in a minute, since only the tone changes."
+  },
+  {
+   "name": "Only the ending",
+   "change": "With a loop in slices mute the first beats and keep, for example, just the last beat of the bar, or rearrange single hits. No stretching is needed when the slices follow the grid."
+  },
+  {
+   "name": "One-shot as lead and as texture",
+   "change": "One synth hit in a sampler, transposed to the key. Print it twice: ordinary playback for a lead, grain mode for a wild effect layer over it. See one-sample-many-sounds."
+  },
+  {
+   "name": "Another style",
+   "change": "The method holds at any tempo. For house and techno two loops are enough, high-passed at 200 to 400 Hz over your own kick and bass. The Hz are our estimate."
+  }
+ ],
+ "notes": [
+  "Loose timing belongs to hip-hop, but the ear decides. In one case nearly all bass hits had to go to the grid and one early hit gave the feel.",
+  "Finding is quick once key and tempo stand. Before that every sound seems wrong.",
+  "Found sounds save time and are building blocks, not results.",
+  "Look at the licence of a sample before you release it."
+ ],
+ "related": [
+  "breakbeats",
+  "lo-fi-beat",
+  "percussion-loops",
+  "one-sample-many-sounds",
+  "audio-editing",
+  "tuning-recordings",
+  "polyrhythm-and-swing",
+  "repair-eq"
+ ],
+ "terms": [
+  "hip hop",
+  "boom bap",
+  "sampling",
+  "sample pack",
+  "loop chopping",
+  "slap bass",
+  "one-shot",
+  "crate digging",
+  "80 bpm",
+  "sample browser"
+ ]
+}

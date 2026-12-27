@@ -226,6 +226,10 @@
   {
    "name": "One knob from filter to space",
    "change": "On a group: a high-pass that rises, 30 Hz to 1 kHz, and with the same knob a reverb that opens, for synths also an echo whose feedback grows. The thinner the sound the more echo. It covers the hole that the lows leave and is more alive than a bare filter. The ends are our estimate, keep the feedback under 85 %."
+  },
+  {
+   "name": "Band-pass from busy to bare",
+   "change": "To land in kick and bass alone: percussion out, a band-pass over kick and bass swept from low to high, bass stays in, the lead carries the momentum. Cut the lead on the drop and leave its echo. See build-ups."
   }
  ],
  "notes": [
@@ -238,7 +242,8 @@
   "One clean filter with a single control behind a finished FM sequence, swept in and out, is enough of a transition. The sequence itself stays as it is.",
   "One single hit of a harsh signature lead right at the break is stronger than a line of it.",
   "Before you add a pad for the background raise reverb and feedback on a lead that is already there at the end of its part. The atmosphere then belongs to the track.",
-  "A pull into the drop made from your own bass or kick: reverse-and-swell."
+  "A pull into the drop made from your own bass or kick: reverse-and-swell.",
+  "Reverb on the lows is normally wrong. As a short gesture in builds and breaks it is good, if the one control that brings it also takes it away at once on the drop."
  ],
  "related": [
   "risers",
@@ -253,7 +258,8 @@
   "sync-lead",
   "sliced-fills",
   "pre-drop",
-  "reverb-as-instrument"
+  "reverb-as-instrument",
+  "build-ups"
  ],
  "terms": [
   "fill",

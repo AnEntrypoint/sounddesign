@@ -210,6 +210,10 @@
   {
    "name": "Single bands, different masters",
    "change": "On a synth group: a low shelf ducked by the bass, another band by the kick, and a high shelf that ducks itself for a slight pump. Room is made without the whole group dipping."
+  },
+  {
+   "name": "Shortest duck that works",
+   "change": "Look at kick plus bass on a scope and change the length of the duck. Too long: a clean picture, but the first note is gone and a roll of four notes becomes a gallop. Too short: a bent join that differs from beat to beat. Stop where the join first looks steady, then mend the rest with a tiny delay, see time-alignment."
   }
  ],
  "notes": [
@@ -235,7 +239,8 @@
   "techno-kick-and-rumble",
   "gated-chord-lead",
   "swampy-psytech-bass",
-  "sidechain-trigger"
+  "sidechain-trigger",
+  "time-alignment"
  ],
  "terms": [
   "ducking",

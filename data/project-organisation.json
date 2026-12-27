@@ -167,7 +167,10 @@
   "Look for daily tasks that take several clicks, render with effects, reverse, change the grid, change the layout, and give each a button with a plain name. The gain is less the seconds than that you keep thinking about the music.",
   "Let playback jump back to its start point on stop. For drums: play two bars, change, hear the same two bars again.",
   "Keep the editable originals muted at the start of the project and work with the joined copy.",
-  "Write tempo, key and scale into the file names or a note in the project."
+  "Write tempo, key and scale into the file names or a note in the project.",
+  "Find the key first: move kick and bass with ONE transpose control until they sit, then give the same value to all synths of the template.",
+  "One template per style, named after it. Fill it with placeholders that only mark a role: a sweep, an arpeggio, noise, a voice. Place it as the full main loop near minute two to three. Leave it unfinished, since parts that are too fixed stand in the way of variation, and renew it now and then.",
+  "Loading each instrument by hand makes many small breaks in the flow. That is the whole gain of a template."
  ],
  "related": [
   "preset-hygiene",
@@ -178,7 +181,10 @@
   "collaboration",
   "one-sample-many-sounds",
   "recording-and-latency",
-  "audio-editing"
+  "audio-editing",
+  "commit-to-audio",
+  "linked-parts",
+  "mix-in-steps"
  ],
  "terms": [
   "template",

@@ -1,0 +1,130 @@
+{
+ "slug": "linked-parts",
+ "title": "Linked copies and named versions",
+ "section": "work",
+ "summary": "Repeats that all change when one changes, and a small stock of named versions from which each section picks one.",
+ "choose": "For tracks built in blocks, where the same bass and drums return after every break. For free, through-composed pieces it brings little. How a part should vary stands in variation-over-bars.",
+ "why": "A track of seven minutes holds perhaps ten minutes of different material and forty of repeats. Without links each correction has to be made in every place, and one is always forgotten. With named versions arranging becomes choosing, which is faster than writing and easier to judge.",
+ "steps": [
+  "Collect loops and samples freely in a sketch area first.",
+  "Make 2 to 4 versions of each important part: straight bass, moving bass, bass with fill.",
+  "Name them by what they do.",
+  "Clear the sketch area away.",
+  "Go through the sections and ask of each one: which version does it need? Put a LINKED copy of it there.",
+  "Link across the breaks too: the bass of the first main part and that of the last one are the same part.",
+  "Unlink only the copies that shall differ, and give them a new name.",
+  "Keep filter moves and other automation as blocks of their own and place them like notes."
+ ],
+ "settings": [
+  {
+   "name": "Versions of one part",
+   "sweet": "2 to 4",
+   "range": "1 to 8",
+   "below": "the track is one loop",
+   "above": "nobody knows them apart",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Block length",
+   "sweet": "32 bars between breaks",
+   "range": "8 to 64 bars",
+   "below": "stop and go",
+   "above": "one long middle",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Share of copies that stay linked",
+   "sweet": "70 to 90 %",
+   "range": "50 to 100 %",
+   "below": "corrections by hand",
+   "above": "all sections sound alike",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of an automation block",
+   "sweet": "as long as the part, or one build of 8 or 16 bars",
+   "range": "1 to 32 bars",
+   "below": "too many pieces",
+   "above": "tied to one place again",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of a name",
+   "sweet": "two or three words: bass straight, bass gallop",
+   "range": "1 to 4 words",
+   "below": "says nothing",
+   "above": "nobody reads it",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "One correction of the bass is heard in every main section.",
+  "You can tell from the names alone what plays where.",
+  "No section is without at least one unlinked detail."
+ ],
+ "faults": [
+  {
+   "hear": "A correction changed the intro too",
+   "cause": "that copy should have been unlinked",
+   "fix": "Unlink it first, new name, then edit"
+  },
+  {
+   "hear": "Edit is heard only until the break",
+   "cause": "the loop fell apart into separate copies there",
+   "fix": "Link the parts on both sides of the break"
+  },
+  {
+   "hear": "Every section sounds the same",
+   "cause": "all copies linked and nothing added",
+   "fix": "Unlink fills and last bars, or put the change in a layer above"
+  },
+  {
+   "hear": "Filter sweep stays behind when a section moves",
+   "cause": "automation is tied to the timeline",
+   "fix": "Automation as a block of its own, or print the part"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Program without links",
+   "change": "Keep one master copy of each part, mute it, and paste from it only. After a change replace all copies in one go. Or play the part from a sampler or a pattern number."
+  },
+  {
+   "name": "Versions on one track",
+   "change": "Put the versions under each other on one track and switch between them while the section loops. See project-organisation."
+  },
+  {
+   "name": "Automation as an instrument",
+   "change": "A handful of finished moves, open in 8 bars, close in one, wobble, dip before the drop, each in a block. Place them on any part."
+  }
+ ],
+ "notes": [
+  "Make the variations in the last bar of each block and leave the first bars linked.",
+  "Separate writing from placing: when versions are missing go back to the sketch, do not write in the arrangement.",
+  "Clean up equal copies of an old project the same way: replace them by links before you mix."
+ ],
+ "related": [
+  "variation-over-bars",
+  "track-structure",
+  "energy-map",
+  "project-organisation",
+  "commit-to-audio",
+  "finishing"
+ ],
+ "terms": [
+  "alias",
+  "ghost copy",
+  "pattern",
+  "linked clips",
+  "versions",
+  "reuse",
+  "duplicate",
+  "clip automation",
+  "arrangement speed"
+ ]
+}

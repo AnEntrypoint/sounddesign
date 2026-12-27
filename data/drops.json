@@ -124,6 +124,11 @@
    "hear": "Second drop bores",
    "cause": "Same as the first",
    "fix": "Other bass pattern or lead an octave up, one new answer"
+  },
+  {
+   "hear": "Drop arrives without fullness",
+   "cause": "a synth with much low and middle filled the space of the bar before",
+   "fix": "Cut its lows and mids there, so that the drop brings them"
   }
  ],
  "variants": [
@@ -189,7 +194,9 @@
   "tone-into-rhythm",
   "pre-drop",
   "reverse-and-swell",
-  "track-structure"
+  "track-structure",
+  "build-ups",
+  "energy-map"
  ],
  "terms": [
   "climax",

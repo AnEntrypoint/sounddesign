@@ -206,7 +206,8 @@
   "snare-synthesis",
   "fm-bass",
   "sliced-fills",
-  "step-command-arp"
+  "step-command-arp",
+  "beat-from-loops"
  ],
  "terms": [
   "break",

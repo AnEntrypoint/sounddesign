@@ -195,6 +195,10 @@
   {
    "name": "Swapped patterns",
    "change": "At the end of a bar exchange for a moment which drum plays which pattern. Or give a second drum the empty steps of the first: the two always complete each other."
+  },
+  {
+   "name": "Toms and hand drums on the coming lead",
+   "change": "Toms on several tracks, bongos on the same rhythm, a percussion loop cut to it. The rhythm is taken from the lead that is about to enter. Chance pan left and right, one group with drive in bands: lows out, low mids lifted with tube colour, upper mids distorted, a little reverb. The full recipe with the rest of the break: build-ups."
   }
  ],
  "notes": [
@@ -209,7 +213,9 @@
   "Random fast repeats inside single steps of a kick, with changing density, pitch and level, make a fill. Keep them off the main pulse.",
   "Before a drop play only the fill, without the beat under it, and mute the acoustic crashes. See pre-drop.",
   "Repeat the TRIGGER and not a slice of audio when a synth plays the part. It keeps running, so cutoff and decay can still be turned during the roll and the fill gets a shape.",
-  "A roll or fill with the body of a drummer: drum-programming."
+  "A roll or fill with the body of a drummer: drum-programming.",
+  "A fill made for the breakdown can also lead into an ordinary change of section. Reuse it there.",
+  "Straight in front of a drop: kick at 1/32, printed, faded in, a couple of dB under the real kick, so that the first kick of the drop keeps its priority."
  ],
  "related": [
   "breakbeats",
@@ -220,7 +226,8 @@
   "delay-throws",
   "sliced-fills",
   "pre-drop",
-  "drum-programming"
+  "drum-programming",
+  "build-ups"
  ],
  "terms": [
   "snare roll",

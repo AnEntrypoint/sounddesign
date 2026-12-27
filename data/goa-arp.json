@@ -184,6 +184,10 @@
   {
    "name": "Laser line on the root",
    "change": "One saw, no detune, one voice. Low-pass, 40 to 60 % resonance, a filter envelope with no sustain and a decay of 60 to 150 ms: a short falling laser on every note. A synced LFO of 8 to 16 bars, NOT restarted by the notes, moves the same cutoff and also the DECAY, so the notes get longer as the filter opens. Turn both depths down when they share a target. Notes: only the root and its octave, a random rhythm over 2 bars. Ping-pong at dotted 1/8, lows cut, mix up to 40 %, feedback up to 70 %, a little reverb. It lies on top of a finished groove without a clash. The wiring, the notes and the echo are taught, filter and times are our estimate."
+  },
+  {
+   "name": "Melody between two roots",
+   "change": "A sparse theme becomes a running line: low root, root an octave up, melody note, over and over in sixteenths. The threes run against the four of the bar. Details in melody-and-scale."
   }
  ],
  "notes": [

@@ -23,7 +23,7 @@
    "below": "no practical harm down to about -20",
    "above": "no headroom",
    "moves": "",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Bass peak against kick",
@@ -169,6 +169,10 @@
   {
    "name": "Quiet plus sharp",
    "change": "A foreground sound with a sharp front and little level beats a loud soft one, especially over compressed, soft backgrounds."
+  },
+  {
+   "name": "Limiter on the output while you write",
+   "change": "Four habits work: always on, never, only at the end, or on the output but bypassed and switched on now and then. We advise the last. It shows early whether the kick gets lost once the track is limited, and that has to be mended in the mix and not after the final render. Compare at equal loudness, or the limiter always wins."
   }
  ],
  "notes": [
@@ -187,7 +191,8 @@
   "Balance right but the peak too high? Link all group faders and pull them down at once. A limiter on the output hides the real peak, so read it in front of it.",
   "Start new channels low, so there is always room to go up. Only finished masters stay at their own level.",
   "Level between stages does not matter in floating point, except for effects that copy analogue gear. They want an average of about -18 dBFS. See master-in-stages.",
-  "Clipping group by group, with one gain in front of all: group-clipping."
+  "Clipping group by group, with one gain in front of all: group-clipping.",
+  "The rule to keep the output empty comes from recording bands, where each element has to stay clean. In electronic music the loud bass and groove are part of the composition, so hearing something near the final loudness may guide decisions. Know the rule, then choose."
  ],
  "related": [
   "kick-and-bass-fit",
@@ -200,7 +205,8 @@
   "register-choice",
   "group-clipping",
   "mix-from-stems",
-  "master-in-stages"
+  "master-in-stages",
+  "mix-in-steps"
  ],
  "terms": [
   "gain staging",

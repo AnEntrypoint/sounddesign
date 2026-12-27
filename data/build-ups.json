@@ -1,0 +1,182 @@
+{
+ "slug": "build-ups",
+ "title": "Builds into a drop",
+ "section": "music",
+ "summary": "The 4 to 16 bars before a drop, made mostly from the drums of the track itself: the kick speeds up and thins out, the loop turns into a roll, the last beats are empty.",
+ "choose": "Use it when a break has to lead back to full energy, above all in psytrance and other fast club styles. Where a hard cut works leave it out. For single rising sounds see risers, for rolls alone drum-rolls-and-fills, for the empty bar pre-drop.",
+ "why": "Three things happen at once and point at one beat: events come faster, the low end leaves, and the sound narrows to one voice. The ear gets used to the missing bass within some bars, so its return is felt as size. Material from the track itself needs no introduction, so the attention stays on the speed.",
+ "steps": [
+  "Take the bass out. In the build the kick is alone below.",
+  "Copy the kick to a second track that plays only the hits IN BETWEEN: with both tracks the pattern runs at double speed.",
+  "Print this second track and give it one long fade-in over the build. The doubling creeps in and nobody hears where it starts.",
+  "Put a high-pass on the kick group and raise it slowly, 30 Hz to 300 to 600 Hz. Bypass it everywhere else, since even an open filter changes kick and bass.",
+  "Snare on its own track in the effects group: one hit per beat, then two, then four, all notes one sixteenth long. Give every second hit of the faster part a rising strength, so the doubling fades in.",
+  "Lower the percussion group while the roll comes up, with a gain device in the chain. The loop seems to turn into the roll.",
+  "Two or three noise risers over it, in another combination each time.",
+  "Take the kick out for the last beats. Leave one echo or a word in the hole.",
+  "Drop: all filters bypassed, bass back, first kick at full level."
+ ],
+ "settings": [
+  {
+   "name": "Length",
+   "sweet": "8 bars",
+   "range": "4 to 16 bars",
+   "below": "a fill",
+   "above": "energy leaks",
+   "moves": "longer after a long break",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick doubling",
+   "sweet": "from quarters to eighths over the whole build",
+   "range": "up to sixteenths in the last bar",
+   "below": "no speed",
+   "above": "a drill",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Fade of the added hits",
+   "sweet": "from silence to -3 dB under the main kick",
+   "range": "-12 to 0 dB at the end",
+   "below": "not noticed",
+   "above": "the step in speed is heard as a mistake",
+   "moves": "linear in time. The dB are our estimate",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass on the kick group",
+   "sweet": "30 Hz up to 300 to 600 Hz",
+   "range": "up to 1 kHz",
+   "below": "lows stay, drop is small",
+   "above": "only a tick is left",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Empty beats at the end",
+   "sweet": "4 beats without a kick",
+   "range": "1 to 8 beats",
+   "below": "no gap",
+   "above": "the floor stops",
+   "moves": "in slow styles fewer",
+   "basis": "once"
+  },
+  {
+   "name": "Percussion group during the roll",
+   "sweet": "down by 6 to 12 dB",
+   "range": "3 dB to silence",
+   "below": "two rhythms fight",
+   "above": "roll stands alone too early",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fast kick roll in front of the drop",
+   "sweet": "1/32, about 2 dB under the real kick",
+   "range": "1/24 to 1/64, 2 to 6 dB under",
+   "below": "no lift",
+   "above": "the first kick of the drop has no priority",
+   "moves": "with a fade-in. The dB are taught, the range is our estimate",
+   "basis": "once"
+  },
+  {
+   "name": "Noise risers in the stack",
+   "sweet": "2 to 3",
+   "range": "1 to 4",
+   "below": "thin",
+   "above": "one large hiss",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You could stop anywhere in the build and still say how far the drop is away.",
+  "No single step in speed or filter can be pointed at.",
+  "The first kick of the drop is the fullest sound for eight bars."
+ ],
+ "faults": [
+  {
+   "hear": "The first kick after the build is thin",
+   "cause": "the high-pass is still in the path",
+   "fix": "Switch it off at the drop and not only open"
+  },
+  {
+   "hear": "Risers and snare sink together with the drums",
+   "cause": "they sit in the group that is turned down",
+   "fix": "Effects group for all build sounds"
+  },
+  {
+   "hear": "The mix balance is lost after the break",
+   "cause": "the fader was automated",
+   "fix": "A separate gain device for the fall, the fader stays free for the mix"
+  },
+  {
+   "hear": "Doubling is heard as a jump",
+   "cause": "the second kick track starts at full level",
+   "fix": "Long fade-in on the print, or a strength ramp"
+  },
+  {
+   "hear": "Roll comes in from nowhere",
+   "cause": "no fade at its start",
+   "fix": "Print it, fade the first bar in"
+  },
+  {
+   "hear": "Build is louder than the drop",
+   "cause": "roll, risers and kick add up",
+   "fix": "Bass out, percussion down, kick roll under the real kick"
+  }
+ ],
+ "variants": [
+  {
+   "name": "From busy to bare",
+   "change": "To land in kick and bass alone: percussion out, a band-pass over kick and bass that sweeps from low to high while the bass stays in, the lead carries the momentum. On the drop cut the lead on beat one and let only its echo run on. The bass is kept in this version."
+  },
+  {
+   "name": "Whole groove through one filter",
+   "change": "Print kick, bass and percussion as one loop. A low-pass that closes brings the track down, a high-pass that rises thins it. In a row: low-pass down, echo, a short hole, echo again, then slowly back in to the drop."
+  },
+  {
+   "name": "Tom and hand drum break",
+   "change": "Toms on several tracks, bongos on the same rhythm and a percussion loop cut to that rhythm, taken from the lead that is about to enter. Pan by chance left and right. All in one group with drive in bands: lows out, low mids with tube colour and lifted, upper mids distorted for a trashy edge, a little reverb. The same fill can later lead into an ordinary section."
+  },
+  {
+   "name": "Snare on every beat, no roll",
+   "change": "Quarter notes on the snare for the whole build and only the filter moves. Older, calmer, good for goa and progressive."
+  },
+  {
+   "name": "Full bar of stutter",
+   "change": "For one bar a beat repeat or stutter over the kick roll. Filter some of the pieces and leave others whole. See sliced-fills."
+  }
+ ],
+ "notes": [
+  "Remove bass to make bass strong: some bars without it and the return hits harder at the same level. Taking percussion out says that something is about to happen.",
+  "Put a break before the FIRST large drop. Released tension that is built again carries more than a groove that just enters.",
+  "Stock risers are fine if you layer two or three in new combinations each time.",
+  "Build it a few bars earlier on the timeline where there is room, then move it with its automation.",
+  "A kick roll that becomes a rising tone is in risers."
+ ],
+ "related": [
+  "risers",
+  "drum-rolls-and-fills",
+  "pre-drop",
+  "drops",
+  "tension-and-release",
+  "transitions",
+  "intros-and-breaks",
+  "sliced-fills",
+  "energy-map"
+ ],
+ "terms": [
+  "build",
+  "buildup",
+  "snare roll",
+  "kick roll",
+  "breakdown",
+  "accelerating kick",
+  "high pass build",
+  "psytrance break",
+  "riser",
+  "drum build"
+ ]
+}

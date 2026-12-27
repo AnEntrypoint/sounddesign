@@ -94,8 +94,8 @@
    "range": "up to 3 dB",
    "below": "no harm at this end",
    "above": "attack flattens",
-   "moves": "a played or gliding bass takes 3 to 6 dB",
-   "basis": "once"
+   "moves": "a played or gliding bass takes 3 to 6 dB. None on a one-note roll. With changing notes just enough to match the peaks on a scope, and a little unevenness may stay",
+   "basis": "several"
   },
   {
    "name": "Lowest crossover of a multiband tool",

@@ -164,7 +164,8 @@
  "notes": [
   "Build the complexity after the chord: simple wave, chord, then drive. A complex wave in front of a chord sounds muddled.",
   "Distort the whole stack in ONE stage. A drive for each note on its own only gives three dirty saws and no growl between them.",
-  "A compressor behind the drive that pulls the attack forward is the usual last touch, see distortion-chains."
+  "A compressor behind the drive that pulls the attack forward is the usual last touch, see distortion-chains.",
+  "Compare a sampled guitar with a real record: what is missing is mostly width. Real ones are nearly always two takes, amps or microphones. Print twice, hard left and right, one up to 35 ms late, see stereo-width."
  ],
  "related": [
   "unison-and-detune",

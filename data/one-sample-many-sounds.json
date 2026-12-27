@@ -191,6 +191,10 @@
   {
    "name": "One loop through many rooms",
    "change": "The same with space: single hits of a percussion loop get a printed reverb each, never the same, two reverbs plus strong distortion on one. Shorten every hit again afterwards, with a curved fade-out, so that it stays percussive. Transpose, stretch or shrink some, move the start inside the slice, mute the last. Check the timing after each step. Leave some hits dry as a reference."
+  },
+  {
+   "name": "One hit, two playback modes",
+   "change": "A single synth hit in a sampler, transposed to the track. Print it twice: ordinary playback for a lead, a grain mode for a wild effect layer. Together they read as one sound."
   }
  ],
  "notes": [
@@ -214,7 +218,8 @@
   "recreating-a-sound",
   "multisampling",
   "additive-synthesis",
-  "audio-editing"
+  "audio-editing",
+  "beat-from-loops"
  ],
  "terms": [
   "sampling",

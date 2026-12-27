@@ -170,6 +170,13 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [A master in stages](mix/master-in-stages.html): One complete way through a master, tone first and dynamics second, with levels that are set again at every stage.
 - [The last mix from stems](mix/mix-from-stems.html): The project is printed to seven or eight stems and mixed once more in an empty session, with all faults repaired before anything reaches the master.
 - [Sounds chosen for their place](mix/produce-to-mix.html): Each sound is picked or built for a free spot in height, width and distance, so that the rough mix is already close to the final one.
+- [A mix in fixed steps](mix/mix-in-steps.html): One order for the whole mix, from tidy routing to the last fader, with pauses for the ear in it. Each step is finished and then left alone.
+- [Repair EQ: finding bad tones](mix/repair-eq.html): Finding the ringing, lumpy or piercing part of a sound and taking out only that, before a compressor or a drive gets hold of it.
+- [EQ that follows: harsh sweeps and hiss](mix/dynamic-eq.html): A cut that only works while the painful tone is there: a de-esser, a dynamic EQ, or a plain EQ band pulled down by a level follower.
+- [Gates and expanders](mix/gates-and-expanders.html): Turning down what is quiet: silence between words, less room behind a drum, or a huge reverb that stops dead.
+- [Aligning by tiny delays](mix/time-alignment.html): Moving a bass, a layer or an external synth by fractions of a millisecond up to some milliseconds, so that low waves join and hits fall together.
+- [Tape colour and a bed of noise](mix/tape-colour.html): Slight unsteadiness, soft limiting and a little hiss that make clean synths sound like a recording.
+- [Mixing a voice](mix/vocal-chain.html): A recorded voice made steady, clean and wide enough to stand in an electronic track, in a fixed order of effects.
 - [The psytrance grid](music/psytrance-grid.html): The top layer of full-on psytrance: many short sounds that share one rhythm so tightly that they read as one talking machine.
 - [Tension and release](music/tension-and-release.html): Making the listener want something and then giving it. It works with notes, rhythm, spectrum, space and density, and mostly by leaving things out.
 - [Call and response](music/call-and-response.html): Two sounds or phrases that speak in turn. The first opens, the second answers, and the space between them is part of the music.
@@ -193,6 +200,9 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Structure of a whole track](music/track-structure.html): Sections, their lengths and their order: how a loop becomes six minutes that lead somewhere, and what room to leave for a DJ.
 - [Hooks](music/hooks.html): The one part people remember: a clear melody, a clear rhythm or a clear sound, better two of the three.
 - [Intensity layers](music/intensity-layers.html): One loop written as about seven layers that can be faded in and out by a single value, for games, live sets and any part whose length nobody knows.
+- [Builds into a drop](music/build-ups.html): The 4 to 16 bars before a drop, made mostly from the drums of the track itself: the kick speeds up and thins out, the loop turns into a roll, the last beats are empty.
+- [Planning energy with empty blocks](music/energy-map.html): Drawing the whole track as coloured empty blocks, one row each for low end, percussion and synths, before any real part is moved.
+- [A beat from found loops](music/beat-from-loops.html): Loops and one-shots from a library cut down to the few hits that carry the idea, brought to one key and tempo, and rebuilt into a groove of your own.
 - [What makes a sound good](work/what-makes-a-sound-good.html): A sound is good when it does one job in the music that no other does, has one thing nobody forgets, and answers the player. The rest can be measured.
 - [Ideas and working modes](work/ideas-and-working-modes.html): Ways to get an idea and to keep it alive: limits, one mode at a time, mood before groove, and your own old tracks as material.
 - [Judging by ear](work/judging-by-ear.html): How to decide whether a sound is right without fooling yourself: equal loudness, several places, fresh ears, and numbers for what ears miss.
@@ -212,3 +222,5 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Editing audio](work/audio-editing.html): Cutting, warping, fading and fitting printed sounds on the timeline: small rules that keep hits sharp and joins silent.
 - [Recording and latency](work/recording-and-latency.html): Getting voices, instruments and hardware synths into the computer at a clean level and in time.
 - [Mixing finished tracks](work/dj-mixing.html): Joining mastered tracks in a set: prepared entry points, lows that are never doubled, and levels that only go down.
+- [Linked copies and named versions](work/linked-parts.html): Repeats that all change when one changes, and a small stock of named versions from which each section picks one.
+- [Printing as a decision](work/commit-to-audio.html): Turning a part into audio the moment it feels right, so that it is decided, and knowing when to leave it as notes.

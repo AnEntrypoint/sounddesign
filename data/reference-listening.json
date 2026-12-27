@@ -146,6 +146,10 @@
   {
    "name": "Notes out of a finished track",
    "change": "Bass: freeze the spectrum on each note, read the lowest strong peak, check it by playing along. Fast tunes: cut the loop, stretch it to twice the length or more, write the notes, then press the notes back to tempo. Find the key first, since stretching blurs the pitch. Compare with a plain, dry sound. Then change the pattern before you use it."
+  },
+  {
+   "name": "Four snapshots of a reference",
+   "change": "Store an averaged spectrum of the reference in four places: kick and bass alone, light percussion added, full percussion with hats and effects, the busiest build or drop. A short average fits short clips. Lay each curve over the same kind of section in your track, best with a reference in the same key so that the bass peaks meet. An average over a whole track hides which element is wrong."
   }
  ],
  "notes": [
@@ -160,7 +164,9 @@
   "Music with vocals has fuller mids than instrumental club music, so compare within the style. Own tracks mastered by somebody good are ideal. A fine curve suits clean electronic mixes, a coarse one shows only the general tone.",
   "A meter shows errors of 0.1 to 0.3 dB that no ear hears. Small steps matter on clean electronic low end, less elsewhere.",
   "Lay two FROZEN averages over each other, yours and the trusted one, once for a part with only kick and bass and once for a full part. Moving curves can not be compared from memory. More in mix-from-stems.",
-  "Two hollows are normal in finished dance music: about 2 to 6 kHz, where the ear is most sensitive, and about 200 to 800 Hz, which leaves room for kick and bass."
+  "Two hollows are normal in finished dance music: about 2 to 6 kHz, where the ear is most sensitive, and about 200 to 800 Hz, which leaves room for kick and bass.",
+  "Never let the matching EQ apply its own curve, it comes out far too strong. The graph names the place, 1.5 to 2 kHz for example, then look for the channels that cause it. In that case it was full-range drum hits and one gritty synth.",
+  "Mix by ear first, check after it. The curve helps most where the room lies, above all in the bass. Close is good enough."
  ],
  "related": [
   "recreating-a-sound",

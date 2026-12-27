@@ -230,7 +230,8 @@
   "The sub oscillator of a classic synth is mostly a square one or two octaves down: buzzy and weak as a real sub. For a deep, clean tone take a sine or a tuned filter that rings by itself.",
   "Drawn split for a psytrance bass: one layer without the first harmonic, one with only that harmonic. Raise or lower the second for more or less sub, or lower it and raise the whole for a line that lives in the mids.",
   "Taking the first harmonic out of a saw and giving it back as a sine: in one synth the sine had to stand at -24 dB to equal the level it had in the saw. Match it by eye on a scope, not by the dial.",
-  "The separate sine may have its own level envelope for punch. The filter of the upper layer then moves nothing in the lows. Let it take over at the pitch where the tail of the kick ends."
+  "The separate sine may have its own level envelope for punch. The filter of the upper layer then moves nothing in the lows. Let it take over at the pitch where the tail of the kick ends.",
+  "For aligning alone, two layers are enough: a sine as fundamental, a saw without it, each with its own envelope. Mute the saw, shift the sine against the kick tail, unmute. See time-alignment."
  ],
  "related": [
   "bass-processing",
@@ -239,7 +240,8 @@
   "swampy-psytech-bass",
   "stereo-width",
   "saturation-and-clipping",
-  "goa-bass"
+  "goa-bass",
+  "time-alignment"
  ],
  "terms": [
   "sub bass",

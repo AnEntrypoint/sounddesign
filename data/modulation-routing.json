@@ -183,7 +183,8 @@
   "A row of random steps on a stopped LFO is a list of scenes. Send it with plus to some targets and with minus to others, a few through curves with steps, ramps and bends. Each place differs in many things at once, and the way from one scene to the next is also worth hearing.",
   "If a tool will not do a job ask what the job is in the end, not what the block is called. An oscillator at 0 Hz is a stopped LFO, a looping envelope is an LFO with two slopes, an LFO at the speed of the note is FM.",
   "The same LFO on two targets, straight or turned over, sounds deliberate. One LFO for each is more chaotic. Choose on purpose.",
-  "When you swap the source of a hub check whether the new one goes one way or both ways, or all targets shift."
+  "When you swap the source of a hub check whether the new one goes one way or both ways, or all targets shift.",
+  "Several LFOs and step rows added into ONE signal and sent to one target give a movement no single LFO has, and it stays in time. Scale each of three sources to about a third, or the sum sticks at the ends. One slow, one stepped and a little chance are usually enough. The scaling is our estimate."
  ],
  "related": [
   "macros-and-playable-range",

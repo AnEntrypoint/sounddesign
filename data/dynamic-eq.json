@@ -1,0 +1,159 @@
+{
+ "slug": "dynamic-eq",
+ "title": "EQ that follows: harsh sweeps and hiss",
+ "section": "mix",
+ "summary": "A cut that only works while the painful tone is there: a de-esser, a dynamic EQ, or a plain EQ band pulled down by a level follower.",
+ "choose": "Choose it for resonant leads whose filter sweeps through the most sensitive range, for hiss in voices and for single notes that ring. If the tone is there all the time a fixed cut is simpler, see repair-eq. If the whole level swings and not one band, use a compressor.",
+ "why": "The ear is most alert at about 1 to 5 kHz, the range of screams. A narrow band-pass on a rich wave puts all its energy into one place, and when this place wanders through that range the same level seems far louder. A fixed cut there takes good high mids away during all the time the filter stands elsewhere.",
+ "steps": [
+  "Loop the passage that hurts, together with a passage that doesn't.",
+  "Put one band over the suspected range and lower the threshold until the meter moves.",
+  "Shift the band until the meter moves ONLY when it hurts. That also tells you the frequency.",
+  "Set the depth so that the peak comes level with its neighbours, not under them.",
+  "Set attack and release to the speed of the sweep: fast for a wobble, slower for a long rise.",
+  "Put echo and reverb behind it, so that they do not repeat the harsh moment.",
+  "Bypass at equal loudness. If the lead lost its nerve, halve the depth."
+ ],
+ "settings": [
+  {
+   "name": "Band for a painful sweep",
+   "sweet": "1 to 5 kHz",
+   "range": "700 Hz to 6 kHz",
+   "below": "takes body away",
+   "above": "takes air away, pain stays",
+   "moves": "find it by the meter and not by the number",
+   "basis": "several"
+  },
+  {
+   "name": "Band for hiss of S and T",
+   "sweet": "5 to 9 kHz",
+   "range": "4 to 12 kHz",
+   "below": "lisps",
+   "above": "hiss stays",
+   "moves": "5 to 20 kHz is taught as the range of the hiss itself. The band is our estimate",
+   "basis": "estimate"
+  },
+  {
+   "name": "Depth at the worst moment",
+   "sweet": "3 to 6 dB",
+   "range": "1 to 12 dB",
+   "below": "still hurts",
+   "above": "dead, muffled",
+   "moves": "deeper with a narrow band",
+   "basis": "estimate"
+  },
+  {
+   "name": "Width",
+   "sweet": "one octave",
+   "range": "a third to two octaves",
+   "below": "peak slips past it",
+   "above": "dulls the whole lead",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Attack",
+   "sweet": "2 to 10 ms",
+   "range": "0.5 to 30 ms",
+   "below": "takes the front of the note",
+   "above": "the sting gets through",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release",
+   "sweet": "60 to 200 ms",
+   "range": "30 to 500 ms",
+   "below": "crackles",
+   "above": "stays closed after the peak",
+   "moves": "about as long as the peak lasts",
+   "basis": "estimate"
+  },
+  {
+   "name": "Other dynamics on the same sound",
+   "sweet": "none",
+   "range": "one light compressor",
+   "below": "no harm at this end",
+   "above": "squeezed twice",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You can turn the whole lead up by 2 dB and it still does not hurt.",
+  "The meter rests while the filter is low.",
+  "On bypass the lead is not brighter, only more painful at one place."
+ ],
+ "faults": [
+  {
+   "hear": "Lead sounds covered all the time",
+   "cause": "band too wide or threshold too low",
+   "fix": "Threshold up until the meter rests between the peaks"
+  },
+  {
+   "hear": "It hurts in the echo",
+   "cause": "echo stands in front of the band",
+   "fix": "Band first, then echo and reverb"
+  },
+  {
+   "hear": "The pain moved upward",
+   "cause": "band too narrow",
+   "fix": "Widen it, or let the band follow the filter"
+  },
+  {
+   "hear": "A second harsh tone comes forward",
+   "cause": "it was hidden by the first",
+   "fix": "One more band, or less resonance in the patch"
+  },
+  {
+   "hear": "Everything seems too polite",
+   "cause": "dynamic EQ and compressor both work",
+   "fix": "Keep one of the two. Bigger moves belong in the patch"
+  }
+ ],
+ "variants": [
+  {
+   "name": "De-esser on a synth",
+   "change": "One band, quick, few controls. Move the band until it only reacts at the bad moment, set the threshold by hand. Enough in most cases."
+  },
+  {
+   "name": "Own dynamic EQ from two parts",
+   "change": "A plain EQ band on the harsh tone, its gain pulled down by an envelope follower that listens to the same sound. You choose attack and release yourself and fit them to the movement. In one comparison it beat the ready-made de-esser. Start with 6 dB of depth, attack 5 ms, release 120 ms, by our estimate."
+  },
+  {
+   "name": "Cure in the patch",
+   "change": "Lower the resonance while the cutoff passes 2 to 4 kHz: a curve on resonance from the same control, 20 to 40 % less at the worst place by our estimate. Nothing has to be repaired then."
+  },
+  {
+   "name": "Band tied to the filter",
+   "change": "If cutoff and EQ can share one control, let the dip travel with the cutoff and deepen it between 1 and 5 kHz."
+  }
+ ],
+ "notes": [
+  "Read the meter rather than your memory: a sweep passes a fixed band only for a moment.",
+  "The same tool holds one booming note of a bass or a hand drum: band at the note, slow release.",
+  "A band that lowers itself inside a generative patch is described in eq-and-masking.",
+  "Resonance suppressors do this in many narrow bands at once. Use a small share, or the texture is gone."
+ ],
+ "related": [
+  "repair-eq",
+  "eq-and-masking",
+  "distorted-resonant-lead",
+  "resonance",
+  "compression-and-transients",
+  "sidechain-trigger",
+  "vocal-chain",
+  "acid-lead"
+ ],
+ "terms": [
+  "de-esser",
+  "deesser",
+  "dynamic equaliser",
+  "harsh lead",
+  "shrill",
+  "screaming filter",
+  "sibilance",
+  "envelope follower eq",
+  "resonance suppressor"
+ ]
+}

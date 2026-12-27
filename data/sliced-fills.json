@@ -179,6 +179,10 @@
   {
    "name": "Drawn playback time per bar",
    "change": "A curve per bar for WHERE in the bar the player reads: a falling line slows down or runs back, steps repeat. On top of it one curve for pitch and one for formant. Roll the curves, keep the good ones as a bank of fills. Time and pitch have to act on the whole signal, every other effect in the row only on a band of its own."
+  },
+  {
+   "name": "Break out of three loops",
+   "change": "Print three loops of the track itself: kick and bass, percussion, lead. Load all three in slicers that jump between slices by chance, and let them run at once. Record 30 s or more while you turn the random controls. It seems nonsense, and holds one or two good bars: place those as a break of two bars and take the normal percussion out below."
   }
  ],
  "notes": [

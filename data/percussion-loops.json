@@ -267,7 +267,8 @@
   "In a loop played by a synth step the pitch with a stepped LFO in time with the track. The speed follows the pitch, and the glitches lock to the beat. Good for the bars before a change.",
   "Two layers, two jobs: an ordinary loop holds the groove, a second one with random pitch gives the psychedelic part. Neither has to do both.",
   "Check percussion with a tone against the bass note as soon as the groove stands. A clash is often noticed only weeks later.",
-  "Timing, borrowed grooves, warping: audio-editing. Accents and hands: drum-programming."
+  "Timing, borrowed grooves, warping: audio-editing. Accents and hands: drum-programming.",
+  "For a template: group one holds closed hat, offbeat open hat, snare and a clap-like second snare, which hardly change from track to track. Group two holds the odd and atmospheric percussion that gives each track its face. A third folder: crashes and big hits with reverb, ready to be reversed."
  ],
  "related": [
   "breakbeats",
@@ -283,7 +284,8 @@
   "sliced-fills",
   "frequency-shifting",
   "drum-programming",
-  "audio-editing"
+  "audio-editing",
+  "beat-from-loops"
  ],
  "terms": [
   "perc loop",

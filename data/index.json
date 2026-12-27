@@ -2833,7 +2833,9 @@
     "odd even harmonics",
     "stereo image",
     "haas",
-    "correlation"
+    "correlation",
+    "antiphase",
+    "double tracking"
    ]
   },
   {
@@ -3089,6 +3091,143 @@
     "analyser",
     "choose sounds",
     "arrangement mix"
+   ]
+  },
+  {
+   "slug": "mix-in-steps",
+   "title": "A mix in fixed steps",
+   "section": "mix",
+   "page": "mix/mix-in-steps.html",
+   "data": "data/mix-in-steps.json",
+   "summary": "One order for the whole mix, from tidy routing to the last fader, with pauses for the ear in it. Each step is finished and then left alone.",
+   "terms": [
+    "mixdown",
+    "mixing order",
+    "workflow",
+    "mix checklist",
+    "when to stop",
+    "mixing process",
+    "ear fatigue",
+    "steps"
+   ]
+  },
+  {
+   "slug": "repair-eq",
+   "title": "Repair EQ: finding bad tones",
+   "section": "mix",
+   "page": "mix/repair-eq.html",
+   "data": "data/repair-eq.json",
+   "summary": "Finding the ringing, lumpy or piercing part of a sound and taking out only that, before a compressor or a drive gets hold of it.",
+   "terms": [
+    "corrective eq",
+    "surgical eq",
+    "resonance hunting",
+    "sweep eq",
+    "harsh",
+    "ringing",
+    "notch",
+    "pre eq",
+    "post eq",
+    "boxy",
+    "piercing",
+    "clean up samples"
+   ]
+  },
+  {
+   "slug": "dynamic-eq",
+   "title": "EQ that follows: harsh sweeps and hiss",
+   "section": "mix",
+   "page": "mix/dynamic-eq.html",
+   "data": "data/dynamic-eq.json",
+   "summary": "A cut that only works while the painful tone is there: a de-esser, a dynamic EQ, or a plain EQ band pulled down by a level follower.",
+   "terms": [
+    "de-esser",
+    "deesser",
+    "dynamic equaliser",
+    "harsh lead",
+    "shrill",
+    "screaming filter",
+    "sibilance",
+    "envelope follower eq",
+    "resonance suppressor"
+   ]
+  },
+  {
+   "slug": "gates-and-expanders",
+   "title": "Gates and expanders",
+   "section": "mix",
+   "page": "mix/gates-and-expanders.html",
+   "data": "data/gates-and-expanders.json",
+   "summary": "Turning down what is quiet: silence between words, less room behind a drum, or a huge reverb that stops dead.",
+   "terms": [
+    "noise gate",
+    "expander",
+    "gated reverb",
+    "noise floor",
+    "hum",
+    "clean up speech",
+    "threshold",
+    "downward expansion",
+    "dialogue sample"
+   ]
+  },
+  {
+   "slug": "time-alignment",
+   "title": "Aligning by tiny delays",
+   "section": "mix",
+   "page": "mix/time-alignment.html",
+   "data": "data/time-alignment.json",
+   "summary": "Moving a bass, a layer or an external synth by fractions of a millisecond up to some milliseconds, so that low waves join and hits fall together.",
+   "terms": [
+    "sample delay",
+    "time shift",
+    "phase alignment",
+    "track delay",
+    "latency",
+    "nudge",
+    "samples",
+    "kick bass alignment",
+    "hardware sync"
+   ]
+  },
+  {
+   "slug": "tape-colour",
+   "title": "Tape colour and a bed of noise",
+   "section": "mix",
+   "page": "mix/tape-colour.html",
+   "data": "data/tape-colour.json",
+   "summary": "Slight unsteadiness, soft limiting and a little hiss that make clean synths sound like a recording.",
+   "terms": [
+    "tape",
+    "wow and flutter",
+    "hiss",
+    "tape saturation",
+    "vintage",
+    "analogue",
+    "noise floor",
+    "slapback",
+    "warmth",
+    "lo-fi"
+   ]
+  },
+  {
+   "slug": "vocal-chain",
+   "title": "Mixing a voice",
+   "section": "mix",
+   "page": "mix/vocal-chain.html",
+   "data": "data/vocal-chain.json",
+   "summary": "A recorded voice made steady, clean and wide enough to stand in an electronic track, in a fixed order of effects.",
+   "terms": [
+    "vocals",
+    "singing",
+    "voice processing",
+    "pitch correction",
+    "autotune",
+    "de-esser",
+    "harmony",
+    "double tracking",
+    "backing vocals",
+    "vocal mix"
    ]
   },
   {
@@ -3525,6 +3664,65 @@
    ]
   },
   {
+   "slug": "build-ups",
+   "title": "Builds into a drop",
+   "section": "music",
+   "page": "music/build-ups.html",
+   "data": "data/build-ups.json",
+   "summary": "The 4 to 16 bars before a drop, made mostly from the drums of the track itself: the kick speeds up and thins out, the loop turns into a roll, the last beats are empty.",
+   "terms": [
+    "build",
+    "buildup",
+    "snare roll",
+    "kick roll",
+    "breakdown",
+    "accelerating kick",
+    "high pass build",
+    "psytrance break",
+    "riser",
+    "drum build"
+   ]
+  },
+  {
+   "slug": "energy-map",
+   "title": "Planning energy with empty blocks",
+   "section": "music",
+   "page": "music/energy-map.html",
+   "data": "data/energy-map.json",
+   "summary": "Drawing the whole track as coloured empty blocks, one row each for low end, percussion and synths, before any real part is moved.",
+   "terms": [
+    "arrangement plan",
+    "energy curve",
+    "blank clips",
+    "sketch",
+    "arrangement map",
+    "sections",
+    "structure plan",
+    "blocks",
+    "outline"
+   ]
+  },
+  {
+   "slug": "beat-from-loops",
+   "title": "A beat from found loops",
+   "section": "music",
+   "page": "music/beat-from-loops.html",
+   "data": "data/beat-from-loops.json",
+   "summary": "Loops and one-shots from a library cut down to the few hits that carry the idea, brought to one key and tempo, and rebuilt into a groove of your own.",
+   "terms": [
+    "hip hop",
+    "boom bap",
+    "sampling",
+    "sample pack",
+    "loop chopping",
+    "slap bass",
+    "one-shot",
+    "crate digging",
+    "80 bpm",
+    "sample browser"
+   ]
+  },
+  {
    "slug": "what-makes-a-sound-good",
    "title": "What makes a sound good",
    "section": "work",
@@ -3891,6 +4089,45 @@
     "set preparation",
     "repitch",
     "crossfader"
+   ]
+  },
+  {
+   "slug": "linked-parts",
+   "title": "Linked copies and named versions",
+   "section": "work",
+   "page": "work/linked-parts.html",
+   "data": "data/linked-parts.json",
+   "summary": "Repeats that all change when one changes, and a small stock of named versions from which each section picks one.",
+   "terms": [
+    "alias",
+    "ghost copy",
+    "pattern",
+    "linked clips",
+    "versions",
+    "reuse",
+    "duplicate",
+    "clip automation",
+    "arrangement speed"
+   ]
+  },
+  {
+   "slug": "commit-to-audio",
+   "title": "Printing as a decision",
+   "section": "work",
+   "page": "work/commit-to-audio.html",
+   "data": "data/commit-to-audio.json",
+   "summary": "Turning a part into audio the moment it feels right, so that it is decided, and knowing when to leave it as notes.",
+   "terms": [
+    "render",
+    "bounce",
+    "commit",
+    "decide",
+    "freeze",
+    "print",
+    "audio or midi",
+    "perfectionism",
+    "cpu load",
+    "decision"
    ]
   }
  ]

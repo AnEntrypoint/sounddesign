@@ -301,7 +301,8 @@
   "stereo-width",
   "reverb-choices",
   "step-command-arp",
-  "sync-lead"
+  "sync-lead",
+  "dynamic-eq"
  ],
  "terms": [
   "303",

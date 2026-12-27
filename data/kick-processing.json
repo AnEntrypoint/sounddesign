@@ -176,7 +176,8 @@
   "A transient shaper adds level. Trim and compare at equal loudness, or you only like it for being louder.",
   "Check the start of a printed kick. A few samples of silence or effect delay make it late. Trim to the zero crossing.",
   "A compressor is the wrong tool against a tall front. With high ratio and low threshold it lets the click through and presses the body down: louder click, thinner kick. Its attack bends the front, its release the body. Use it for shape and a clipper for level.",
-  "A kick from a synth that was not made for kicks comes out a little different on each hit, since its envelopes are too fast for its control rate. Print one hit and use that. Turn it up first, so that the print is loud and clean, and balance it with the bass afterwards."
+  "A kick from a synth that was not made for kicks comes out a little different on each hit, since its envelopes are too fast for its control rate. Print one hit and use that. Turn it up first, so that the print is loud and clean, and balance it with the bass afterwards.",
+  "A limiter on a kick is only worth it in two cases: rolls in 1/16 to 1/64 that pile up energy, or a click that is too strong. Low cut first, or the unheard sub works the limiter: at the same threshold of -12 dB the cleaned kick pumped far less. Exaggerate, set the release, back off."
  ],
  "related": [
   "kick-synthesis",
@@ -185,7 +186,8 @@
   "kick-and-bass-fit",
   "eq-and-masking",
   "saturation-and-clipping",
-  "levels-and-loudness"
+  "levels-and-loudness",
+  "repair-eq"
  ],
  "terms": [
   "fix a kick",

@@ -239,6 +239,10 @@
   {
    "name": "Hand drum as a melody",
    "change": "Dry djembe hits in a sparse pattern into a resonator tuned to the root of the track, F for example: get near by the note, then fine by ear. Ring 200 to 600 ms, 40 to 70 % mix. Behind it a high-pass at 200 Hz or a band-pass, then an echo at dotted 1/8. Move the hits apart and let the echo fill: the drum reads as a synth line. The numbers are our estimate. A resonator belongs to the track only at its root."
+  },
+  {
+   "name": "Speech into a bed",
+   "change": "A speech sample into a tuned resonator, 60 to 100 % wet by our estimate, its pitch moved by an LFO or a slow random: an atmosphere that is nearly a pad. A new key and another LFO shape make a new sound of the same sample."
   }
  ],
  "notes": [

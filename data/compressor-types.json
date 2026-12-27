@@ -77,7 +77,7 @@
    "below": "you do not hear what the times do",
    "above": "no harm, it is only a test",
    "moves": "never leave the test settings in",
-   "basis": "once"
+   "basis": "several"
   }
  ],
  "right": [
@@ -142,7 +142,10 @@
   "The make-up gain is half of the effect: it is what brings the quiet parts up.",
   "A slow attack with strong reduction and gain gives even a flat tone a front. A compressor works the other way round from a synth envelope there: a longer attack is MORE click.",
   "The exaggerated setting is also the quickest way to compare an unknown compressor with one you know.",
-  "Do these settings with rested ears. Tired ones always ask for more."
+  "Do these settings with rested ears. Tired ones always ask for more.",
+  "Two jobs, two kinds. Repair: even out a level, hardly heard, needs a clean type. Colour: a multiband one from above and below, or a tube, adds saturation and edge. The usual mistake is to repair with a coloured one, which stamps its sound on the material. The multiband kind is sharp and dirty on drums and pleasant on synths.",
+  "By character: clean digital for even fronts, tube for sparkle and slap on percussion or a synth, the punchy FET kind for the mids of kick, bass and drums, where it can also turn muddy.",
+  "Soft knee and automatic make-up off, release at zero, threshold at the bottom, then attack, release, make-up to zero, ratio, threshold: the same search on every type."
  ],
  "related": [
   "compression-and-transients",

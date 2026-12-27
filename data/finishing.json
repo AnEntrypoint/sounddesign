@@ -89,6 +89,15 @@
    "above": "tired ears",
    "moves": "",
    "basis": "once"
+  },
+  {
+   "name": "Groove test: only kick, bass and one percussion part",
+   "sweet": "moves you for 8 bars",
+   "range": "4 to 32 bars",
+   "below": "more layers will not help",
+   "above": "no harm at this end",
+   "moves": "what is left when all detail is gone carries the track. The bars are our estimate",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -189,7 +198,8 @@
   "Before you want one more oscillator or filter look for the functions of the synth you never opened. A filter and a drive can always be added from outside.",
   "Near the end loop the piece for a long time and write down only what sticks out. Take away or mend, add nothing.",
   "A sensible order for a dance track: idea and hook, kick and bass, percussion, stabs and atmosphere, arrangement and effects, lead, transitions, refinement, mix.",
-  "Go through every channel once before the end and look for boosts from the writing phase that nobody needs any more."
+  "Go through every channel once before the end and look for boosts from the writing phase that nobody needs any more.",
+  "Plain older styles come back because listeners have had enough of overproduced tracks. Groove first, production tricks after."
  ],
  "related": [
   "judging-by-ear",
@@ -203,7 +213,10 @@
   "ideas-and-working-modes",
   "mix-bus-and-mastering",
   "track-structure",
-  "mix-from-stems"
+  "mix-from-stems",
+  "commit-to-audio",
+  "mix-in-steps",
+  "linked-parts"
  ],
  "terms": [
   "complete a track",

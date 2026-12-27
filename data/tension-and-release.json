@@ -194,7 +194,8 @@
   "Once a chord round has come back to its root several times the ear expects it. Change its last chords there and the next part gets a push.",
   "Further ways to the same rub: a stack whose detune opens, random notes at the end of the bar that snap back, a frequency shifter, a reverb whose size moves, extra stabs that fade into the holes of a gate pattern.",
   "To say this is the top let a line or a harmony rise. Sweeps and risers only support it. See the string figure in trailer-score.",
-  "Add the notes of a chord one bar after the other, root, third, fifth: a rise without a new instrument. A run of scale steps in the last bar does the work of a riser with notes, see orchestral-writing."
+  "Add the notes of a chord one bar after the other, root, third, fifth: a rise without a new instrument. A run of scale steps in the last bar does the work of a riser with notes, see orchestral-writing.",
+  "Contrast of kinds counts as much as of level: a soft, musical part with chords in front makes a hard technical bass part heavier."
  ],
  "related": [
   "drops",
@@ -210,7 +211,9 @@
   "pre-drop",
   "trailer-score",
   "chords-and-voicing",
-  "orchestral-writing"
+  "orchestral-writing",
+  "build-ups",
+  "energy-map"
  ],
  "terms": [
   "build",

@@ -197,7 +197,9 @@
   "compression-and-transients",
   "drum-rolls-and-fills",
   "eq-and-masking",
-  "group-clipping"
+  "group-clipping",
+  "repair-eq",
+  "gates-and-expanders"
  ],
  "terms": [
   "snare mix",

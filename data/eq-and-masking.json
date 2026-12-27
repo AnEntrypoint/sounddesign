@@ -22,7 +22,7 @@
    "range": "80 Hz to 1 kHz",
    "below": "mud under the bass",
    "above": "thin",
-   "moves": "225 to 250 Hz is taught for psytrance, 100 Hz for techno without a mid bass. Higher for wide or distorted sounds",
+   "moves": "225 to 250 Hz is taught for psytrance, 100 Hz for techno without a mid bass. Higher for wide or distorted sounds. Start at 250 to 300 Hz, lower if a growl is wanted, raise it until power goes and take it back a little. Up to 1 kHz on sweet mid and high synths is taught too. Steeper when lows still get through",
    "basis": "several"
   },
   {
@@ -171,6 +171,18 @@
   {
    "name": "Band that ducks itself",
    "change": "Split off a band and put a narrow dip in it whose depth follows the level of this very band. When it gets too loud it steps back. Two or more, slightly apart. It is a dynamic EQ from plain parts and tames resonances in generative patches."
+  },
+  {
+   "name": "Two synths, two halves",
+   "change": "Two synths that play together: look on a spectrum where each is strongest and give one the mids, the other the highs. Example: A has its energy near 600 Hz, so high-pass it at 200 Hz and dip its top. B is bright: high-pass it far up, dip it where A lives, leave its very highs. A third, mixed group may keep the low end that A does not use, without highs. Each cut in one is a place for another. Some overlap is fine."
+  },
+  {
+   "name": "Dense guitars or full-range chords",
+   "change": "Smooth low cut and gentle high cut from both sides as far as the sound can bear. High cut: when it begins to sound like a filter go back a little. Low cut: at 200 to 250 Hz it is lo-fi alone and right in the full track. In sparse sections open both again."
+  },
+  {
+   "name": "Listen below only",
+   "change": "A steep low-pass at 120 to 150 Hz on the output for a moment: you hear exactly what goes on below. Everything that rumbles there beside kick and bass gets a low cut. Then take the filter off. The Hz are our estimate."
   }
  ],
  "notes": [
@@ -191,7 +203,15 @@
   "Before any EQ check the octaves: register-choice. On whole mixes see mix-bus-and-mastering.",
   "To bring a range forward cut a little just BELOW it. No level is spent.",
   "A bell on the missing octave before a shelf: a shelf lifts everything above it too.",
-  "Wide sounds with much low end cover kick and bass even when they are quiet. Lower their lows, do not delete them. After each cut listen again: something that was hidden comes forward and needs its own correction."
+  "Wide sounds with much low end cover kick and bass even when they are quiet. Lower their lows, do not delete them. After each cut listen again: something that was hidden comes forward and needs its own correction.",
+  "Homes of the families, as a start: deep gritty FM in the low mids, squelches in the mids, pads high up, sub for kick and bass alone. Support a sound in its strongest region, or cut it there in all others.",
+  "Hiding, shown with noise: white noise over speech makes the words unclear. Take the mids out of the noise and every word is back, though the noise still plays. So cut the sound that matters less, only where the other one lives.",
+  "Bright sounds hide their own lows. A thin-sounding tom can reach down to 60 Hz. Look at the spectrum, do not trust solo listening.",
+  "No number fits an instrument in every style. In minimal techno, where kick and bass stay below 150 Hz, toms may keep more low mids: a cut at 150 to 175 Hz was enough, steeper than 12 to 18 dB per octave.",
+  "Per channel the change is small. With twenty channels the leftover overlaps add up to a layer of noise, and there the work pays off.",
+  "Knowing where a sound belongs does more for a mix than perfect compressor values. Single bad tones: repair-eq. Tones that come and go: dynamic-eq.",
+  "Linear phase is right for one thing below: a very fine trim of the sub, a low cut near 30 Hz for example, on a sound whose wave shape has to stay. Steep and strong ones ring before the note, see above. First find out by solo whether kick or bass has too much.",
+  "An old passive-type EQ is for character and not for exact cuts. Its first setting is usually too strong."
  ],
  "related": [
   "levels-and-loudness",
@@ -204,7 +224,10 @@
   "mix-bus-and-mastering",
   "band-splits-and-phase",
   "produce-to-mix",
-  "mix-from-stems"
+  "mix-from-stems",
+  "repair-eq",
+  "dynamic-eq",
+  "mix-in-steps"
  ],
  "terms": [
   "equaliser",

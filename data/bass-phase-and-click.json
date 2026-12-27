@@ -178,14 +178,16 @@
   "Two centres are taught, about 450 Hz and the note itself. The first gives a tight bite, the second a rounder chunk. Try both against the kick.",
   "With key tracking on, the smear follows the note while you render at several pitches. In the frozen wave it follows by itself.",
   "Wave warps such as bend or squeeze on the frozen wave move the balance between mids and highs. That is a free tone control.",
-  "Print colour and saturation as part of the sound, before the wave is frozen, rather than as mix processing afterwards."
+  "Print colour and saturation as part of the sound, before the wave is frozen, rather than as mix processing afterwards.",
+  "Start at zero and fit the bass to the kick by a tiny delay behind the synth: no click and finer control than a turned start phase. The delay with its values: time-alignment."
  ],
  "related": [
   "all-pass-dispersion",
   "oscillator-phase",
   "rolling-psytrance-bass",
   "kick-and-bass-fit",
-  "resampling-and-freezing"
+  "resampling-and-freezing",
+  "time-alignment"
  ],
  "terms": [
   "phase reset",

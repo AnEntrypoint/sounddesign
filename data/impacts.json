@@ -166,6 +166,10 @@
   {
    "name": "Crash from a snare",
    "change": "One snare hit printed with a very large reverb, then EQ, then printed again, so that its tail can be cut. In place of a crash on the first beat, or reversed in front of it. It belongs to the kit of the track."
+  },
+  {
+   "name": "Clap in a hall",
+   "change": "A clap is full of noise and so has the whole range. A very large reverb printed into it, 4 to 8 s by our estimate, low cut at 150 Hz: a splash for the start of a section."
   }
  ],
  "notes": [

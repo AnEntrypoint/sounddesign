@@ -1,0 +1,166 @@
+{
+ "slug": "energy-map",
+ "title": "Planning energy with empty blocks",
+ "section": "music",
+ "summary": "Drawing the whole track as coloured empty blocks, one row each for low end, percussion and synths, before any real part is moved.",
+ "choose": "Use it as soon as one or two good loops exist. It takes some minutes and shows faults of form that hours of copying hide. For lengths and order of sections see track-structure, for details inside a section variation-over-bars.",
+ "why": "Energy is not one line. Low end, rhythm and melody each have their own, and a section works because one is low while another is high. Real parts are heavy: moving them leaves pieces behind, so people stop trying other forms. Empty blocks weigh nothing.",
+ "steps": [
+  "Make three empty tracks: low end, percussion, synths and effects.",
+  "Lay blank blocks over the full length of the track. Strong colour is much energy, pale is little.",
+  "Put a reference track beside them and copy its outline by ear, one row after the other.",
+  "Check each section: at least one row is low, except in the last big part.",
+  "Move, stretch and delete blocks until the picture has two or three clear hills with a valley between them.",
+  "Place your finished main loop at its block, near minute three, and copy it to the left.",
+  "Take elements out until each block fits its colour: open hat first, then synths.",
+  "Leave one empty block for a short break and build, two if you want a calm pad part as well."
+ ],
+ "settings": [
+  {
+   "name": "Rows",
+   "sweet": "3: low end, percussion, synths and effects",
+   "range": "2 to 5",
+   "below": "one line hides everything",
+   "above": "a full arrangement again",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Steps of energy in one row",
+   "sweet": "4 colours",
+   "range": "3 to 6",
+   "below": "only on and off",
+   "above": "nobody can tell them apart",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Block length",
+   "sweet": "16 bars",
+   "range": "8 to 32 bars",
+   "below": "too much detail",
+   "above": "turns are missed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of the picture",
+   "sweet": "about 7 minutes in psytrance",
+   "range": "3 to 10 minutes",
+   "below": "no room for two hills",
+   "above": "one long middle",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Place of the main part",
+   "sweet": "bar 97, 2:40 to 3:00",
+   "range": "2 to 4 minutes",
+   "below": "not earned",
+   "above": "dancers have left",
+   "moves": "see track-structure",
+   "basis": "several"
+  },
+  {
+   "name": "Empty blocks before a drop",
+   "sweet": "1, or 2 with a calm pad part",
+   "range": "1 to 3 blocks of 8 to 16 bars",
+   "below": "no valley",
+   "above": "track stops",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Time for the plan",
+   "sweet": "5 to 15 minutes",
+   "range": "2 to 30 minutes",
+   "below": "guessing",
+   "above": "planning in place of writing",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can read the form from across the room.",
+  "No two neighbouring blocks have the same three colours.",
+  "The last hill is the only place where all three rows are full."
+ ],
+ "faults": [
+  {
+   "hear": "All rows rise and fall together",
+   "cause": "energy was drawn for the whole track",
+   "fix": "Draw each row alone"
+  },
+  {
+   "hear": "The big drop does nothing",
+   "cause": "synths, bass and drums were all full before it",
+   "fix": "Let the synths go nearly empty at the drop, the low end needs the room. They return over the next section"
+  },
+  {
+   "hear": "Section repeats the one before",
+   "cause": "it was copied",
+   "fix": "Mute some elements first, listen to what is left, then fill the hole with an effect"
+  },
+  {
+   "hear": "Good parts are left behind when a section moves",
+   "cause": "real audio was moved",
+   "fix": "Plan with blanks, move the parts once"
+  },
+  {
+   "hear": "Too many new sounds",
+   "cause": "each block got its own",
+   "fix": "Few sounds, many versions: filters, fades, rooms, effects"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bare drop, then a bigger one",
+   "change": "Build, build, drop to kick and bass alone for 16 to 32 bars by our estimate, build slowly again, then a drop with synths and percussion. The first is heavy because it is bare, the second because the first was."
+  },
+  {
+   "name": "Break drawn",
+   "change": "Percussion pale, low end pale, synths rising above their level in the main part. Then the drop: low end and percussion strong, synths nearly blank, growing over the next blocks."
+  },
+  {
+   "name": "Lively bass kept for last",
+   "change": "Write the strongest, moving bass line first and save a copy. Then work backwards: hint at it in the break through a high-pass that slowly comes down, drop into the plain one-note bass with hats, and let bits of the lively line in as the track goes on. When it arrives in full the ear already knows it."
+  },
+  {
+   "name": "Theme, first plain and then dense",
+   "change": "The same theme sparse before the break and in its running version after it. The second part has more energy and is still recognised. See melody-and-scale."
+  },
+  {
+   "name": "On paper",
+   "change": "The same rows in a notebook while you listen to favourite tracks. A page per track is a collection of forms."
+  }
+ ],
+ "notes": [
+  "One sound in many versions holds more interest than a new sound every eight bars: open, filtered, distant, chopped, reversed.",
+  "Carry something over each edge: a few hits and one synth run on into the break, and the arpeggio starts there with a long opening filter. The parts are then bound together.",
+  "Great contrast is a tool: a soft, musical intro with chords makes a hard technical bass part heavier.",
+  "In the pads of a break use the chords of the arpeggio and filter them in and out. Leave a space just before the drop for one big lead that comes in slowly.",
+  "The plan is a start. When the parts are in, the ear decides."
+ ],
+ "related": [
+  "track-structure",
+  "tension-and-release",
+  "drops",
+  "build-ups",
+  "intros-and-breaks",
+  "variation-over-bars",
+  "linked-parts",
+  "intensity-layers",
+  "reference-listening"
+ ],
+ "terms": [
+  "arrangement plan",
+  "energy curve",
+  "blank clips",
+  "sketch",
+  "arrangement map",
+  "sections",
+  "structure plan",
+  "blocks",
+  "outline"
+ ]
+}

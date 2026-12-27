@@ -243,7 +243,8 @@
   "For a lead in the background: vowel filter with strength and a random value on the vowel, chorus, distortion, echo, and a lift in the low mids. A formant filter that lets only its middle band pass talks most clearly. Types that keep lows and highs sound more real and talk less.",
   "An echo that suits a vowel lead: a dotted eighth made of two taps, spread left and right, behind a light feedback or movement distortion.",
   "Moving formants needs a smooth source. On a stepped, grainy one it only sounds like a bit crusher.",
-  "A vowel filter with two axes: an LFO on each, with different speeds, 0.1 to 0.5 Hz and about one and a half times that by our estimate. The vowels then do not repeat. Behind it phaser or flanger and a gate."
+  "A vowel filter with two axes: an LFO on each, with different speeds, 0.1 to 0.5 Hz and about one and a half times that by our estimate. The vowels then do not repeat. Behind it phaser or flanger and a gate.",
+  "Pitch and formant are two controls. Linked, a shifted voice stays itself. Unlinked, move the formant alone and the voice turns alien while the melody stays: up to about 3 semitones reads as another singer, 5 to 12 as a creature, by our estimate."
  ],
  "related": [
   "choir-and-vocal-pad",

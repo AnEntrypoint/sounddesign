@@ -188,7 +188,8 @@
   "Main controller on its own power supply and with a plug that can not slip out. A mute button at the sequencer saves the search for the right volume knob.",
   "Movement that people can see, such as rolls on a pad that lights up, works even on those who do not know what it controls.",
   "Groups of four on the controller in one fixed order: volume, amount of glitch, filter, each for kick and bass, percussion, synths and effects. What has a knob in hardware needs none on the controller.",
-  "The basic patch stays the same for each set, the random sources are left unplugged and patched in on stage. No set is like another and it still works. Send the pitch of the melody to a spare output, so that other voices can be tuned to it."
+  "The basic patch stays the same for each set, the random sources are left unplugged and patched in on stage. No set is like another and it still works. Send the pitch of the melody to a spare output, so that other voices can be tuned to it.",
+  "Let a finished track or loop run while you patch or improvise. If you get stuck there is still music. Any synth will do, a sequencer and random sources add most of the variety."
  ],
  "related": [
   "macros-and-playable-range",

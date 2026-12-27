@@ -118,6 +118,10 @@
   {
    "name": "One saw, one long hand",
    "change": "A sequence of 16 steps on one saw. The cutoff is drawn as a control curve over 32 bars or more, or recorded by hand, echo and reverb behind. The slow curve is the whole arrangement. Length and effects are our estimate."
+  },
+  {
+   "name": "Synth in time by delaying the rest",
+   "change": "A hardware synth comes back late by converter, buffer and effects. Put a sample delay on the group of all SOFTWARE parts. Play kick and hardware sequence, look at both on a scope with a beat grid, start at 2000 samples and turn down until they meet, one setup needed more than 480. Fine-tune on the sixteenths. See time-alignment."
   }
  ],
  "notes": [
@@ -132,7 +136,9 @@
   "audio-editing",
   "modular-voice",
   "vocoder-and-talkbox",
-  "bowed-and-blown-tones"
+  "bowed-and-blown-tones",
+  "time-alignment",
+  "vocal-chain"
  ],
  "terms": [
   "microphone",

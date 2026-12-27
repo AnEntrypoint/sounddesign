@@ -195,6 +195,10 @@
   {
    "name": "Croak from moving partials",
    "change": "An additive oscillator, all partials shifted up by 24 semitones so that the lowest stands two octaves above the note, and a limit on the highest one. One LFO with a small depth moves two things at once: the spacing of the partials, the fundamental stays put, and a high-pass that works on the partials themselves. No resonance is needed. Tape-type echo, a small room, then turn the band around 200 Hz down and the output up. Rate 2 to 8 Hz by our estimate."
+  },
+  {
+   "name": "Croak that opens from mono to wide",
+   "change": "A wavetable with its fundamental and first overtone removed, played 2 to 4 octaves down, so that a very low note croaks without filling the bass range. Unison of 3 to 7 voices with detune at almost nothing. One control raises cutoff and, by a very small amount, 0 to 10 cents, the detune: while the filter opens the voices begin to beat and the sound grows from mono to wide. Draw it slowly, one long move per part. The numbers are our estimate."
   }
  ],
  "notes": [

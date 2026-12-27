@@ -220,6 +220,10 @@
   {
    "name": "Drum voice as a lead",
    "change": "All FM and sweep at zero leave a plain sine. Send one fixed note, tune it by ear to the root of the bass, then bring the FM back. Strength moves the release, so each note is another length. Later one long held note under an arpeggiator. A drum synth is an FM synth with a pitch sweep."
+  },
+  {
+   "name": "Hits with a new pitch and length each time",
+   "change": "A one-shot sample played as a tonal voice, half synth, half effect. Three random sources that step at the SAME synced rate, 1/16 by our estimate, with different values: one on pitch, 3 to 7 semitones both ways, one on decay, one on sustain, the last two one way only so that they only add. Every hit gets a pitch and a length of its own and stays in rhythm. Few random notes in a step row, then transpose to the key and try the octaves. Try free pitch against semitones by ear. Record the result as notes, chop it and spread it between the other synths. The method is taught, the numbers are our estimate."
   }
  ],
  "notes": [

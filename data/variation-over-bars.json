@@ -178,6 +178,10 @@
   {
    "name": "From one loop to a form",
    "change": "Copy the pattern four times: three plain, the fourth with a fill made of its own first six steps, repeated. For the intro copy the loop and mute drums, break and bass, and let the bass return in the last quarter. Order: intro, main, break, main."
+  },
+  {
+   "name": "Take away first",
+   "change": "When a section repeats the one before, mute some of its parts, listen to what is left, and only then fill the hole with one effect. Such effects belong in small breaks too, not only before the main drop."
   }
  ],
  "notes": [
@@ -211,7 +215,9 @@
   "resampling-and-freezing",
   "psytrance-grid",
   "intros-and-breaks",
-  "track-structure"
+  "track-structure",
+  "linked-parts",
+  "energy-map"
  ],
  "terms": [
   "loop fatigue",

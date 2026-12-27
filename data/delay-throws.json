@@ -275,6 +275,22 @@
   {
    "name": "Wandering echoes",
    "change": "Two stereo echoes in a row, each with other times left and right. A bit crusher on the first only. In the feedback path a filter with a little resonance, its cutoff moved very slightly by an LFO at 1/8: each repeat comes back different. For random, sparse sounds in the background."
+  },
+  {
+   "name": "Ridden tail from a cut lead",
+   "change": "The lead stops on the first beat of the drop. Only a short piece of its line goes to a copy of the track with an analogue-type echo, 1/4 dotted by our estimate. Record the feedback by hand: up until it nearly runs away, back, several times. It fills the empty part with an atmosphere. Sweep the tone of the repeats at the same time and nudge the time: the tone is only heard in long tails. Time back to its synced value and feedback to zero end it."
+  },
+  {
+   "name": "Runaway voice",
+   "change": "A short spoken phrase, lows out, cut to its first part, printed. Echo in free ms and not in steps, mix 50 %, clean, feedback high. Behind it a hard limiter at -6 dB. First pass: record the feedback, slightly over 100 % and back before it explodes. Second pass: record the time for sweeps in pitch. The takes are a guide, redraw them, then print. In the full mix nobody hears a voice, only a synth effect."
+  },
+  {
+   "name": "Two beats of groove into dub",
+   "change": "Kick, bass and percussion printed together, cut to two beats, short fade-out, no tail. Dotted 1/4 or dotted 1/8 ping-pong with a filter in the loop. Feedback up to 50 %: above that the repeats of such a full sound begin to distort."
+  },
+  {
+   "name": "Echo cut into stutters",
+   "change": "An echo whose repeats are chopped, 1/32 to 1/64 by our estimate, gives a robotic glitch texture for experimental ambience. It does not replace an ordinary echo."
   }
  ],
  "notes": [
@@ -304,7 +320,10 @@
   "One mono lead with a well-chosen echo and one filtered room on a send can fill the space. Try that before you add layers.",
   "Send moments and not the channel: open the input of the echo for a slice of a long note or one hit of a break and leave its output on. Keep a quick way to kill the feedback.",
   "Phaser, chorus or a small reverb placed only IN the feedback path change the repeats and never the dry sound. Each pass adds up, so begin with 10 to 20 % by our estimate.",
-  "A different time for each band: spectral-delay."
+  "A different time for each band: spectral-delay.",
+  "Echo-out over a change: time 1/4, feedback very high, the send opened only for the LAST note. If a whole phrase feeds it, dry sound and repeats overlap and begin to phase. Watch that channel afterwards: feedback near endless goes on humming under the track unnoticed and ends up in the render.",
+  "Picture of an echo: a recorder with one record head, a playhead further on, and the output fed back. Moving the playhead changes the time and bends what is on the tape. Two playheads at different places, left and right, give an offset rhythm.",
+  "A limiter behind everything that can go over 100 % feedback, at -6 dB for example, BEFORE you play with it."
  ],
  "related": [
   "reverb-choices",
@@ -319,7 +338,9 @@
   "sequenced-effects",
   "frequency-shifting",
   "spectral-delay",
-  "reverb-as-instrument"
+  "reverb-as-instrument",
+  "commit-to-audio",
+  "tape-colour"
  ],
  "terms": [
   "echo",

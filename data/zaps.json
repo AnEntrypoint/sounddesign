@@ -209,6 +209,10 @@
   {
    "name": "Random grain",
    "change": "A noise or sample player with its pitch at the bottom of the range, a random value per note only upward from there. A band-pass whose cutoff takes another, unrelated random. Decay 40 to 150 ms by our estimate. A row of notes gives a row of grains, none alike."
+  },
+  {
+   "name": "Laser that follows another sound",
+   "change": "Any rhythmic audio, a synth, speech or a drum loop, into a resonant filter whose cutoff is pushed by the loudness of that same input. Resonance 60 to 85 %, travel 2 to 4 octaves, attack 1 to 20 ms, release 60 to 150 ms by our estimate. Mix it with the dry sound: a laser-like layer lies over the original and has its rhythm."
   }
  ],
  "notes": [

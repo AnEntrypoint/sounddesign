@@ -211,7 +211,10 @@
   "Store a safe and a bold version of a setting and switch while you listen. It proves that you improve something and gives a way back.",
   "Store the state of the whole mixer before you doubt a good mix, change freely, then compare by switching. Check first what your program stores: such a snapshot can wipe the automation of effects, so print strongly automated parts before.",
   "Decide on what you look at. Hide recording tracks and frozen synths. At the end show only the groups and judge the balance between them.",
-  "A track is thousands of tiny choices. The cutoff of one hat, or 6.3 against 8 kHz, is not heard alone, and together they are the quality. Be honest about whether you hear a change. Keep the oddities you repeat: they are your voice."
+  "A track is thousands of tiny choices. The cutoff of one hat, or 6.3 against 8 kHz, is not heard alone, and together they are the quality. Be honest about whether you hear a change. Keep the oddities you repeat: they are your voice.",
+  "A tool that promises better sound often only does more to the signal. That can please and be less true. Compare at equal loudness.",
+  "An analysing assistant mostly makes the sound louder and tidies EQ and hiss. Bring the level back down, then judge.",
+  "Pauses belong after the EQ stage and after the dynamics stage of a mix, 5 to 10 minutes, then two or three known tracks before you go on. See mix-in-steps."
  ],
  "related": [
   "what-makes-a-sound-good",
@@ -222,7 +225,8 @@
   "kick-and-bass-fit",
   "compression-and-transients",
   "ear-training",
-  "room-and-monitoring"
+  "room-and-monitoring",
+  "mix-in-steps"
  ],
  "terms": [
   "ab test",

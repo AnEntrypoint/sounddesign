@@ -86,6 +86,15 @@
    "above": "high impedance models stay quiet on a small output",
    "moves": "a separate amplifier solves both",
    "basis": "estimate"
+  },
+  {
+   "name": "Places measured round the seat",
+   "sweet": "about 30",
+   "range": "10 to 40",
+   "below": "one reading says little",
+   "above": "no harm, only time",
+   "moves": "distances to the speakers first, microphone with a known curve",
+   "basis": "once"
   }
  ],
  "right": [
@@ -149,7 +158,10 @@
   "Always at hand: a spectrum with the stored curve of a finished track, loudness and dynamics, the stereo field. Since they stay the same from project to project you learn what normal looks like.",
   "Always mixing too bright? Turn the tweeters up, and you will add less. A hard room is not cured by that, absorbers do it.",
   "Loudness, average level and dynamics meters disagree, since each averages in its own way. Compare them, mostly the lows against the rest, and never rely on one number.",
-  "Speakers on last and off first: an interface powered over USB can send a loud pop. See recording-and-latency."
+  "Speakers on last and off first: an interface powered over USB can send a loud pop. See recording-and-latency.",
+  "You learn the faults of your room and mix around them without knowing. When one room was evened out, old faults that had only shown in cars and on big systems were plain at the desk. If you can not correct the room keep the many cross-checks.",
+  "After a correction is switched on give the ears some days, and play known tracks before you mix.",
+  "A linear phase mode of the correction made bass and stereo detail clearer in one room. It costs delay, so not while you play. No curve fills a deep hole: placing and absorbers come first."
  ],
  "related": [
   "judging-by-ear",
@@ -158,7 +170,8 @@
   "levels-and-loudness",
   "mix-bus-and-mastering",
   "ear-training",
-  "recording-and-latency"
+  "recording-and-latency",
+  "mix-in-steps"
  ],
  "terms": [
   "monitoring",

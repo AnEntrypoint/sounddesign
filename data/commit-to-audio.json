@@ -1,0 +1,150 @@
+{
+ "slug": "commit-to-audio",
+ "title": "Printing as a decision",
+ "section": "work",
+ "summary": "Turning a part into audio the moment it feels right, so that it is decided, and knowing when to leave it as notes.",
+ "choose": "Use it when you keep changing sounds that were already good, when a project gets heavy, and for every long echo. If you decide quickly and the computer copes, print only what you want to cut. For the craft of printing, cutting and freezing see resampling-and-freezing.",
+ "why": "As long as notes and synth are open there is always one more knob. You tire of a sound that is still good, and change it for the worse. A file has no knobs left: what remains is where it stands and how loud it is, and that is arranging. A print also fixes the sound as it was, while live automation can slip out of place when parts are moved.",
+ "steps": [
+  "Decide by one question: does it feel right in the track? If yes, print now.",
+  "Before the print save the way back: the preset or the whole channel with notes and effects.",
+  "Print 2 to 4 variations in the same go: other filter, longer tail, one octave up.",
+  "Put the file on a prepared audio track with the same group, EQ and sends, so nothing else has to change.",
+  "Switch the source off and hide it in a folder. Do not delete it.",
+  "Print long echoes and reverbs apart from the dry sound, to the end of the tail.",
+  "Set a day on which the sources are no longer opened."
+ ],
+ "settings": [
+  {
+   "name": "Variations printed at once",
+   "sweet": "2 to 4",
+   "range": "1 to 8",
+   "below": "you reopen the synth for a trifle",
+   "above": "choosing takes longer than making",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time on one patch before the print",
+   "sweet": "5 to 20 minutes",
+   "range": "2 to 60 minutes",
+   "below": "taken before it was good",
+   "above": "you are polishing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tail printed",
+   "sweet": "to silence",
+   "range": "2 to 16 bars",
+   "below": "cut echo",
+   "above": "empty file",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts printed in one go",
+   "sweet": "one at a time",
+   "range": "a group that belongs together",
+   "below": "no harm at this end",
+   "above": "too little left to shape",
+   "moves": "one producer printed all channels at once and threw the track away",
+   "basis": "once"
+  },
+  {
+   "name": "Notes of a bass printed for a sampler",
+   "sweet": "every note you need, one file each",
+   "range": "3 to 25 notes",
+   "below": "stretched notes lose length and punch",
+   "above": "work for nothing",
+   "moves": "never stretch one note over the whole line",
+   "basis": "once"
+  },
+  {
+   "name": "Sessions",
+   "sweet": "one for sounds, one for the track",
+   "range": "1 to 3 for sounds",
+   "below": "mixed modes, slow",
+   "above": "a library and no track",
+   "moves": "for those who decide slowly",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You move and cut the part and do not miss the synth.",
+  "The project opens at once and sounds as it did last week.",
+  "If you need the source it is found in a minute."
+ ],
+ "faults": [
+  {
+   "hear": "You go back to the synth again and again",
+   "cause": "source too near at hand, no closing date",
+   "fix": "Hide it, set the day"
+  },
+  {
+   "hear": "Printed track feels stiff and cannot be saved",
+   "cause": "everything was printed before the form stood",
+   "fix": "Print part by part, keep the main lead open longest"
+  },
+  {
+   "hear": "Sound changed after moving a section",
+   "cause": "automation stayed behind",
+   "fix": "Print it, or move the automation with it"
+  },
+  {
+   "hear": "Echo of a live delay piles up under the track",
+   "cause": "it has no fixed end",
+   "fix": "Print the return, cut and fade it"
+  },
+  {
+   "hear": "Fear of printing",
+   "cause": "no way back",
+   "fix": "Save the whole channel first"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Prepared landing place",
+   "change": "Beside each kick or bass synth keep an empty sampler or audio track with the same routing. When the sound is ready, print it, drop it there and mute the synth. Nothing else in the mix has to be touched."
+  },
+  {
+   "name": "Effects as audio from the start",
+   "change": "Risers, sweeps and speech as audio clips and not as notes on a synth: they are stretched, cut and reversed in a second."
+  },
+  {
+   "name": "Chop-ready phrase",
+   "change": "Print a lead with its long echo when you want to cut that echo clean at the break, restart the phrase or chop it into glitches. With live notes this is laborious."
+  },
+  {
+   "name": "Stay live",
+   "change": "Main lead in search of its melody, parts whose tempo or key may still change, and everything that will be performed: keep the notes."
+  }
+ ],
+ "notes": [
+  "Printing is no duty. It solves two problems, indecision and load. If you have neither, print only what you want to edit.",
+  "The files of one session are a stock for later tracks. Put key and tempo in the names.",
+  "Clicks at printed cuts: a fade of a sample to some ms, see audio-editing."
+ ],
+ "related": [
+  "resampling-and-freezing",
+  "finishing",
+  "project-organisation",
+  "audio-editing",
+  "delay-throws",
+  "linked-parts",
+  "ideas-and-working-modes",
+  "multisampling"
+ ],
+ "terms": [
+  "render",
+  "bounce",
+  "commit",
+  "decide",
+  "freeze",
+  "print",
+  "audio or midi",
+  "perfectionism",
+  "cpu load",
+  "decision"
+ ]
+}
