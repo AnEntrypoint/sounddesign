@@ -181,7 +181,7 @@
   }
  ],
  "notes": [
-  "Smooth random with a rate in Hz gives drift, stepped random gives notes, chaos gives slow turns that seem intended. Raise smoothing on a stepped source to reach the middle.",
+  "Smooth random with a rate in Hz gives drift, stepped random gives notes, chaos gives slow turns that seem intended. Smoothing on a stepped source lies between.",
   "Random per voice makes a chord wide: each note reads another place in a sample or table.",
   "Several players from one line: play it on two or three similar sounds and give each its own small random velocity and timing. Small independent differences read as people.",
   "Random start position over a loop that is already in key makes a new riff on every pass. The same works with slices of a drum loop.",
@@ -193,10 +193,9 @@
   "Random pitch: limit it to the notes of one chord. A whole minor scale holds every passing note and sounds chaotic.",
   "A noise recording pitched so far down that no hiss is left is a smooth random source. Each recording has its own handwriting.",
   "What a stepped random does depends on its target: on a filter it bubbles, on a table position the whole tone changes. For the second use a table made from recordings. A saw to square table hardly changes and sounds dull.",
-  "The musical part is where a good moment stands beside your own lines.",
-  "Set the direction: one way keeps the value as the lowest point, both ways moves around it. Random pitch that only goes up sounds one-sided.",
+  "What counts is where a good moment stands beside your own lines.",
+  "Set the direction: one way keeps the value as the lowest point, both ways moves around it. Pitch that only goes up sounds one-sided.",
   "After some trials draw the steps you liked as a fixed shape over one or more bars. Good moments then come back, and accents fall where the groove needs them.",
-  "If one random value moves all targets by the same rule the sound only goes from less to more. Give each target its own curve.",
   "The simplest chance control: a random value that goes both ways, sent to a target that can not go under 0. About half of the notes stay untouched. Shift its centre to change the odds.",
   "The shape of the random matters: square jumps, rounded drifts, triangle and ramp lie between. Square and rounded are used most. A random curve fired once per note is a new odd envelope each time.",
   "A free pitch or tone becomes usable when a strict gate at 1/16 stands behind it: the content is free, the time is not.",
@@ -205,7 +204,6 @@
   "Random from your own list: draw a set of steps in an LFO that stands still and let a random value choose the place. Eight or sixteen fixed start points give jumps in a sequence that stay on the grid. Smoothing makes it softer.",
   "A quick part from any ready stab: a new random value per note on the filter control, a plain row of notes, then mute notes by hand. Afterwards raise the DEPTH of the random slowly through the section.",
   "Two kinds of random on one cutoff, a smooth one and a stepped one at 1/16, give drift and jumps together.",
-  "Turn the base value down before you add chance, or it has no room upward.",
   "Pure chance renders another take than the one you liked. A fixed seed gives the same row each time, and a new seed is a new variation. Without a seed print the good take at once."
  ],
  "related": [

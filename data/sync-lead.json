@@ -3,7 +3,7 @@
  "title": "Sync lead",
  "section": "leads",
  "summary": "Hard synced oscillator whose upper pitch is swept while the note stays put. Gives a tearing, vocal, very present lead.",
- "choose": "Choose it when a lead must bite through drums with one voice and no distortion. It is monophonic by nature: chords turn harsh. For a rounder metallic edge take the FM lead. For width take the unison lead.",
+ "choose": "Choose it when a lead must bite through drums with one voice and no distortion. It is monophonic by nature: chords turn harsh. For a rounder metallic edge take fm-lead. For width take the unison lead.",
  "why": "The slave wave is started again at each cycle of the master, so the period, and the pitch you hear, is that of the master. The slave frequency only decides the shape inside the period and puts a broad peak near itself. Sweeping it moves that peak like a formant, with the hard corner of the restart adding brightness.",
  "steps": [
   "Set a master saw or square at the note. Its output may stay off.",

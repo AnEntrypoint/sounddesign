@@ -167,6 +167,10 @@
   {
    "name": "Raw lead from a feedback oscillator",
    "change": "An oscillator of the virtual analog type that feeds a short tuned loop back into itself. It sounds driven already, so no distortion and no filter behind it. One voice, a little glide, the glide time drawn up for the last note of the phrase. Without such an oscillator: a saw into a comb that follows the keys, feedback 80 to 95 % (estimate)."
+  },
+  {
+   "name": "Texture from a plain lead",
+   "change": "A bare lead or pluck feeds a coloured delay without a pause, and only the delay is heard, 70 to 100 % wet. Feedback 70 to 90 %, time 100 to 600 ms in free ms, some smear or diffusion, high cut at 4 to 8 kHz. Move time and smear slowly by hand, one move in 4 to 8 bars. The input stays the same, all the interest comes from the echo, so the layer goes on changing over a steady techno groove. Low cut at 250 Hz, 10 to 16 dB under the drums. Estimate: all numbers."
   }
  ],
  "notes": [

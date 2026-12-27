@@ -9,7 +9,7 @@
   "Choose about 6 notes over the playing range, 3 to 4 semitones apart if the sound is bright, up to 7 if it is soft.",
   "Record each at 4 strengths and 4 times. That makes 96 files for 6 notes.",
   "Name every file at once with note, strength and take, such as F4_dyn2_rr3. Loading is then automatic.",
-  "Trim the start, tune each file to 5 cents, keep the level differences between the strengths.",
+  "Trim the start, tune each file to within 5 cents, keep the level differences between the strengths.",
   "Load them with the right root notes. Stretch each file up and down to the middle between neighbours.",
   "Let velocity choose the strength, and random or a fixed order choose the take.",
   "For held notes set a loop well inside the steady part with a cross-fade.",
@@ -84,9 +84,9 @@
    "name": "Tuning of each file",
    "sweet": "within 5 cents",
    "range": "within 15 cents",
-   "below": "dead, no life lost at 0",
+   "below": "no harm at this end",
    "above": "sour chords",
-   "moves": "",
+   "moves": "a drift inside the note may stay, it is life",
    "basis": "estimate"
   }
  ],

@@ -113,7 +113,7 @@
    "range": "20 s to 2 min",
    "below": "no picture has formed",
    "above": "listeners skip",
-   "moves": "older tracks waited longer. Clock times are a guide, the phrase decides. The range is an estimate",
+   "moves": "older tracks waited longer. Clock times are a guide, the phrase decides",
    "basis": "once"
   }
  ],
@@ -201,10 +201,6 @@
    "change": "One kick of the track in a long reverb on the first beat of the intro or the break. Print it with several bars of tail and not only the length of the hit, cut the lows of the tail at 100 to 200 Hz. The same kick and the same reverb as in the rest of the intro, so that all belongs together. A reversed version, led in by a reversed crash through the same room, closes the section."
   },
   {
-   "name": "High-pass fill",
-   "change": "A high-pass on the normal bass for intro bars, off in the drop."
-  },
-  {
    "name": "Way out of a break",
    "change": "Play the full progression, then only its first part once more, let that ring out while filter and echo feedback rise, then bring in kick and bass. It also leads into a break. Make sure that the notes have stopped, or the echo never dies."
   },
@@ -222,11 +218,11 @@
   },
   {
    "name": "Two controls for the opening filter",
-   "change": "High-pass on kick and bass: one automation for the cutoff, 300 to 600 Hz falling to 30 Hz (estimate), one for dry and wet. The second one fades the filter out cleanly before the drop, so no trace of it colours the first kick."
+   "change": "High-pass on kick and bass: one automation for the cutoff, 300 to 600 Hz falling to 30 Hz (estimate), one for dry and wet. The second one fades the filter out cleanly before the drop, so no trace of it colours the first kick. A high-pass on the bass alone marks single bars of the intro."
   },
   {
    "name": "Theme from one family",
-   "change": "Samples of one kind or one region, flutes, reed and other wood for example, set a theme at once and without research. What counts is what they make people think of. If a sound from elsewhere fits better, take it."
+   "change": "Samples of one kind or one region, flutes, reed and other wood for example, set a theme at once and without research. What counts is what they make people think of. A sound from elsewhere may fit better."
   },
   {
    "name": "One key for 32 bars",
@@ -238,7 +234,7 @@
   }
  ],
  "notes": [
-  "Sounds that are wrong for the drop, too soft, too long, too odd, are often right here. Keep them.",
+  "Sounds too soft, too long or too odd for the drop are often right here.",
   "Slower tempo makes the same delay throws last longer. Material for breaks can be made at half tempo.",
   "A short mute before a new layer makes it audible without raising it.",
   "A part can announce itself: its own loop with three of four hits muted and a long echo. See delay-throws.",
@@ -249,12 +245,11 @@
   "The intro needs a low end of its own. Parts borrowed from the main section had their lows cut for kick and bass, so put together they are thin. One low drone or pad in intro and breaks only, gone when the bass starts. See drone.",
   "Take the ducking off everything you borrow for a part without a kick: it still dips for a kick that is not there and loses its front. Work on a copy of the channel.",
   "Go through the finished track and stop where the colour changes strongly: a chant, a bongo loop, a squeak. One bit of each in the intro is enough to say what is coming. A colour that nobody hinted at seems to come from nowhere.",
-  "Hint and do not show. If the full sound has been heard in the intro its real entry has no interest left. That holds for the kick too: give intro kicks a channel of their own, a little softer and with fewer lows, or the ear adjusts to the real one and the drop brings nothing new.",
+  "If the full sound has been heard in the intro its real entry has no interest left. That holds for the kick too: give intro kicks a channel of their own, a little softer and with fewer lows, or the ear adjusts to the real one and the drop brings nothing new.",
   "The same atmosphere recordings in intro AND breaks tie the calm parts together. In or next to the key, turned down. See tuning-recordings.",
-  "For a DJ leave a stretch of plain kick before the part you want people to hear, and one at the end. See live-set-from-stems.",
+  "For a DJ leave a stretch of plain kick before the part you want people to hear and one at the end, and add one thing at a time: if all enter together two main parts are mixed over each other. See live-set-from-stems.",
   "Open with something ominous, a sub impact for example, let slight pieces of the main ideas fade in and out under a voice, and bring the risers toward the drop.",
-  "Chord sequences belong here: full in intro and break, only the root chord once the bass plays. See chords-and-voicing.",
-  "For a DJ the opening adds one thing at a time over raw kick and bass. If all enter together two main parts are mixed over each other. See track-structure.",
+  "Chord rows: full here, only the root chord once the bass plays. See chords-and-voicing.",
   "Strange, spacious effect sounds suit intro and break. Take them out when momentum builds.",
   "Write the intro last, since it needs what the rest has, but on a fresh day. Something thrown in because you are tired of the track costs the listeners you had.",
   "Repetition and empty space at the start ask for a pad or an atmosphere. Before you add more let the lead come in later.",

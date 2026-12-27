@@ -137,7 +137,7 @@
   {
    "hear": "Clicks at the end of notes",
    "cause": "Release 0 with a level that has not reached zero",
-   "fix": "Draw the curve to zero at the end of the sixteenth, or shorten the note by the release time, 15 to 25 ms"
+   "fix": "A one-shot curve that ends at zero, where the synth has one. Or a release of 15 to 25 ms and every note shorter by that time"
   },
   {
    "hear": "Some notes are weaker, duller or slightly distorted, often in a new patch",
@@ -213,10 +213,9 @@
   }
  ],
  "notes": [
-  "Two ways to close the note. A normal envelope with about 20 ms release needs every note shortened by those 20 ms. A one-shot curve that ends at zero needs nothing and is the better choice where the synth has it.",
   "If the synth's own envelopes are loose, use an LFO in one-shot mode with smoothing 0 for level and filter.",
   "Check the true minimum of the attack control. Some synths start slightly above zero.",
-  "Listeners new to the style take the line for a low arpeggio. It is a bass line and should be mixed as one.",
+  "New listeners take the line for a low arpeggio. Mix it as a bass.",
   "The per-harmonic decay also works on any ready bass wave in place of the saw. Turn its start phase again, since each wave fits the kick at another angle.",
   "Look at the tail with much gain: raise the level by 30 dB before the scope and lower it again behind it. Whatever is left of a note under the next one or under the kick disturbs the phase.",
   "To find the key of a reference, play your bass and move it until its lowest peak falls on theirs in the analyser.",

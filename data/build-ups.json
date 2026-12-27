@@ -41,7 +41,7 @@
    "range": "-12 to 0 dB at the end",
    "below": "not noticed",
    "above": "the step in speed is heard as a mistake",
-   "moves": "linear in time. Estimate: the dB",
+   "moves": "linear in time",
    "basis": "estimate"
   },
   {

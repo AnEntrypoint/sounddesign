@@ -3,7 +3,7 @@
  "title": "Glide lead",
  "section": "leads",
  "summary": "A mono line that slides between long notes. It is made wide by two detuned stacks and long by a delay that is louder than usual.",
- "choose": "Choose it for wide atmospheric themes, answers behind the main line, and breaks. It is a background voice when the delay is high. For fast riffs take the FM lead. When the slides must land on scale notes only, take the quantised slide lead.",
+ "choose": "Choose it for wide atmospheric themes, answers behind the main line, and breaks. It is a background voice when the delay is high. For fast riffs take fm-lead. When the slides must land on scale notes only, take quantised-slide-lead.",
  "why": "A slide joins two notes into one gesture, as a voice does. Legato keeps the envelope from starting again, so only the pitch moves. Detuned stacks beat slowly, and a distortion after them makes the beating audible as growl. A short pitch curve at new phrases gives the start a consonant.",
  "steps": [
   "Use two saw oscillators with 7 to 8 voices each. Spread one wide and one narrow. Set the narrow one slightly louder as the main one.",
@@ -195,7 +195,7 @@
  ],
  "notes": [
   "As an extra layer it works best with more delay than feels right alone.",
-  "A curve that ramps up into the note was preferred to one that falls into it.",
+  "A curve that ramps up into the note suits better than one that falls into it, which soon reads as a laser.",
   "Use the two detuned oscillators when the sound must stay in the middle and survive heavy drive. Use the two stacks when it may be wide and lie further back.",
   "Chords with a glide per voice: every voice slides from its old note to its new one, some up and some down. That sounds richer than one pair of oscillators that glides as a block. A dotted eighth echo and reverb are enough behind it. A synth without it is imitated with one mono track for each chord note.",
   "Distortion, a high-pass and glide make a melodic one-shot lead out of nearly any source. Spend the time on the notes."

@@ -194,7 +194,7 @@
   },
   {
    "name": "Speaker behind the drive",
-   "change": "Raw overdrive fizzes and sounds messy. A cabinet simulation behind it filters it into place. Use one cabinet and one room for all voices of the part, not one each. After each drive stage turn the output down, so that you hear tone and not loudness."
+   "change": "Raw overdrive fizzes and sounds messy. A cabinet simulation behind it filters it into place. Use one cabinet and one room for all voices of the part, not one each."
   },
   {
    "name": "Only the dirt is filtered",
@@ -218,26 +218,25 @@
   },
   {
    "name": "Drive with an envelope for each hit",
-   "change": "A low cut, then a phase distortion or another drive. A follower detects each note at the input and starts an envelope on the DRIVE: attack 0, decay 40 to 150 ms (estimate). Each hit bites and its tail clears up. An LFO of one or two bars, or a slow rise, on the tone of the distortion. No further filter is needed. For plucky lines. A held pad gives the follower nothing to detect."
+   "change": "A low cut, then a phase distortion or another drive. A follower detects each note at the input and starts an envelope on the DRIVE: attack 0, decay 40 to 150 ms (estimate). Each hit bites and its tail clears up. An LFO of one or two bars, or a slow rise, on the tone of the distortion. For plucky lines. A held pad gives the follower nothing to detect."
   }
  ],
  "notes": [
-  "Change the type of each stage before you add a stage.",
+  "Before you add a stage change the type of one. With spectral, time and bit effects try another ORDER first.",
   "A multiband compressor used as a last stage lifts hiss. That helps sirens and glitch sounds and hurts deep plucks.",
   "Add distortion after printing if the source has random jumps, so that the level can be evened first.",
   "Orders that worked for whole sounds. Bending resonant lead: soft clip, phaser, dotted ping-pong echo, reverb. Techno lead: hard clip nearly at full, chorus with frozen rate and without lows, a second shaper for grit, low cut, much of a very large reverb on a send. Acid: ensemble, distortion with phaser and EQ, dotted echo. Stepped FM line: comb, distortion, high-pass against boxiness, then a band-pass stepped note by note. Bowed resonator: low-pass, distortion, shimmer, echo, reverb.",
   "For guitar-like leads the last touch is a compressor that pulls the attack forward against the tails.",
-  "Distortion in front of the level stage keeps the dirt equal on each note and the pauses clean. Behind it a fading note gets cleaner. For voice-like leads the first was preferred.",
+  "Distortion in front of the level stage keeps the dirt equal on each note and the pauses clean. Behind it a fading note gets cleaner. Take the first for voice-like leads.",
   "A little reverb or chorus in front of a distortion makes it thicker and stranger. Low mix, and a high-pass behind it, since the low mud is driven too.",
   "High-pass in front of the drive, low-pass behind it: less low end hits the drive, so it bites, and one control behind it opens the build. Put both on macros and move them slowly over a whole section.",
   "A reverb in front of a distortion turns a plain saw into a dirty atmosphere. In the track lower its mix, and use a second clean one last for real space.",
-  "Drive in front of a filter adds overtones the filter can shape. Drive behind it reacts to what the filter lets through, so it gets louder and quieter with the sweep.",
+  "Drive in front of a filter gives it overtones to shape. Drive behind it changes with the sweep.",
   "Distortion refills what an EQ took out. EQ in front feeds it well, and a second one behind is needed again.",
   "A gentle tube stage on one rough low-mid band can make it simpler and smoother, while other bands get other dirt.",
   "A small bump at the corner of the low cut in front of the drive, Q about half, gives the drive more bite. For plain cleaning keep that Q low, or it lifts the very band you want to lower.",
   "Three effects finish most leads, plucks and growls: a little distortion, a little echo, a little reverb, in this order. Large reverbs and grain effects are for pads. Judge the patch dry first.",
   "In a row for a character that builds up, side by side for splits (low, mid, high or middle and sides), then one common compressor and filter for glue.",
-  "In a chain of spectral, time and bit effects try another ORDER before other settings.",
   "Overdrive, saturation and rate reduction each add other partials. A resonant band-pass between them picks what the next one gets. Harsh stages: little drive and a low mix.",
   "Drive on a moving filter throws up low peaks nobody asked for. Put the high-pass straight behind the drive and in front of the echoes.",
   "A slow, smooth random on the drive keeps a held lead alive. At 1/8 it was a little fast.",

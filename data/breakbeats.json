@@ -56,9 +56,9 @@
   {
    "name": "Stutter loop inside a slice",
    "sweet": "60 ms falling to 8 ms",
-   "range": "200 to 2 ms",
-   "below": "only a repeat",
-   "above": "a buzz with a pitch, 1 / length",
+   "range": "2 to 200 ms",
+   "below": "a buzz with a pitch, 1 / length",
+   "above": "only a repeat",
    "moves": "",
    "basis": "estimate"
   },
@@ -66,8 +66,8 @@
    "name": "Loop length at rest when modulated",
    "sweet": "half of its range",
    "range": "30 to 70 %",
-   "below": "only one direction to move",
-   "above": "only one direction to move",
+   "below": "it can only get longer",
+   "above": "it can only get shorter",
    "moves": "",
    "basis": "once"
   },
@@ -87,6 +87,15 @@
    "below": "clicks",
    "above": "soft hits",
    "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass beside another kick or a bass",
+   "sweet": "80 to 150 Hz",
+   "range": "0 to 300 Hz",
+   "below": "two kicks, a muddy floor",
+   "above": "the break loses its body",
+   "moves": "open when the break stands alone",
    "basis": "estimate"
   }
  ],
@@ -204,7 +213,6 @@
   "Shorten the ends of all samples until none runs over the snare. That alone tidies a groove.",
   "How to find the slices: the grid for programmed loops, transients for played ones, pitch changes for a piano or a melody. Set the sensitivity just under the highest peaks, then delete false slices and add missing ones by hand. Bring the loop to full level first, so that one sensitivity suits all loops.",
   "One sampler with all slices beats one sampler per slice: envelope, speed and filter change for the whole break in one move, with exceptions drawn on top. Separate pads only when each hit needs its own effects.",
-  "Stop at the end of the slice for tight chops, play on to the end of the file for a natural loop with other entry points, loop the slice for rolls.",
   "Grit of old samplers: mild saturation, a slight random deviation, fewer bits.",
   "A quick classic: mark the slices, move the marks close to the transients, play them in a new order on every second step and repeat some.",
   "Leave the pattern running and swap the break under it. With the same number of equal slices every loop plays the same edits, so pattern and sound are chosen apart and the best source for a groove shows within minutes.",

@@ -3,7 +3,7 @@
  "title": "Shimmer reverb",
  "section": "mix",
  "summary": "A room whose tail rises by one or two octaves. It turns any held sound into a glowing cloud above itself. Built here from separate parts, so that every part can be changed.",
- "choose": "Take it for pads, choirs, bells, guitars and intros, where little else plays above 1 kHz. In a full drop it covers hats and leads: use a plain room from reverb-choices there. For echoes that climb step by step take the pitch-shifting echo in delay-throws. For glassy tones that are played as notes see glass-textures.",
+ "choose": "Take it for pads, choirs, bells, guitars and intros, where little else plays above 1 kHz. In a full drop it covers hats and leads: use a plain room from reverb-choices there. For echoes that climb step by step take the pitch-shifting echo in echo-effects. For glassy tones that are played as notes see glass-textures.",
  "why": "A pitch shifter made of grains repeats the sound an octave up, but with a rough, chopped surface. A reverb behind it smears the grains, so only the glow is left. A small random difference in each grain keeps two copies from lying exactly on each other, which would ring like a comb.",
  "steps": [
   "Split the sound into three parallel paths: dry, high one and high two.",
@@ -97,6 +97,15 @@
    "above": "chords pile up",
    "moves": "slower harmony allows more",
    "basis": "estimate"
+  },
+  {
+   "name": "Low cut of the high paths",
+   "sweet": "300 to 600 Hz",
+   "range": "150 Hz to 1.5 kHz",
+   "below": "mud, the rooms fill up",
+   "above": "only a thin hiss above the chord",
+   "moves": "higher for deep sources",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -161,7 +170,7 @@
  ],
  "related": [
   "reverb-choices",
-  "delay-throws",
+  "echo-effects",
   "evolving-pad",
   "choir-and-vocal-pad",
   "glass-textures",

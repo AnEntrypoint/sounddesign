@@ -104,7 +104,7 @@
   {
    "hear": "Fast bass from a hardware synth wobbles in time",
    "cause": "notes and clock over USB share the line with other traffic and jitter",
-   "fix": "Clock as audio, see variants, or record one machine after another and set each on the grid"
+   "fix": "Clock as audio, see variants, or take the analogue clock output of the sequencer and leave only the notes on the digital cable. Or record one machine after another and set each on the grid. Test the clock before you search in the patch"
   },
   {
    "hear": "Hiss rises in the pauses although every send is closed",

@@ -65,8 +65,8 @@
    "name": "Range of a painted slide",
    "sweet": "12 semitones",
    "range": "2 to 12 semitones",
-   "below": "no harm at this end",
-   "above": "no harm at this end",
+   "below": "a bend and no slide",
+   "above": "an effect, the root is lost",
    "moves": "",
    "basis": "once"
   },
@@ -94,6 +94,24 @@
    "range": "80 to 250 Hz",
    "below": "two subs at once",
    "above": "no body",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive behind the filter",
+   "sweet": "6 to 12 dB",
+   "range": "0 to 24 dB",
+   "below": "polite, a plain filter",
+   "above": "hiss, the slides blur",
+   "moves": "less with high resonance",
+   "basis": "estimate"
+  },
+  {
+   "name": "Square an octave below the saw",
+   "sweet": "about 20 %",
+   "range": "0 to 50 %",
+   "below": "lighter, fine over a separate sub",
+   "above": "hollow, the squelch is covered",
    "moves": "",
    "basis": "estimate"
   }

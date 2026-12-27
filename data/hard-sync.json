@@ -6,7 +6,7 @@
  "choose": "Take it for tearing leads, bright plucks and stabs that need presence on small speakers. The finished lead is on sync-lead. For a smoother vocal colour take formants-and-vowels, for glassy or metallic take fm-basics. It is too edgy for pads and too thin alone for basses.",
  "why": "The second wave is cut off in the middle of its cycle and begins again, so the result repeats exactly at the rate of the first one. The cut makes a corner, and the corner carries many overtones. A strong region forms around the second oscillator's own frequency and moves with it like a formant.",
  "steps": [
-  "Take two oscillators. Listen only to the second one, the slave, and switch on sync to the first.",
+  "Take two oscillators. The first one, the master, sets the note. Listen only to the second one, the slave, and switch on its sync to the first.",
   "Tune the slave 7 to 12 semitones above the master. Below the master sync does little.",
   "Move the slave's pitch with an envelope: 12 to 24 semitones, falling in 200 to 500 ms, or rising slowly.",
   "Mix in 20 to 40 % of the clean master for body.",
@@ -57,7 +57,7 @@
    "range": "up to 0.4 of the sample rate",
    "below": "no harm at this end",
    "above": "tones that move against the note",
-   "moves": "needs a band-limited corner",
+   "moves": "higher only in a synth that limits its bandwidth, that is, leaves out overtones above half the sample rate",
    "basis": "ours"
   },
   {
@@ -95,6 +95,15 @@
    "above": "low mids disappear",
    "moves": "stop a swept lead at 75 %. The scale differs between synths",
    "basis": "several"
+  },
+  {
+   "name": "Low-pass behind it",
+   "sweet": "5 to 8 kHz",
+   "range": "3 to 14 kHz",
+   "below": "the tearing edge is gone",
+   "above": "hiss and a thin top",
+   "moves": "higher for stabs in an empty place",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -155,7 +164,6 @@
   "Unlike FM, sync can't get out of tune by its ratio: any slave pitch gives a harmonic tone.",
   "Detuned stacks should sync each voice to its own master, or the voices stop beating.",
   "A drive behind sync mostly adds hiss. In front of a drive a low-pass is worth more.",
-  "Most numbers here are estimates. Treat them as a start.",
   "Sync loses low mids as it goes up. A plain sine or an unsynced copy of the oscillator at the note gives them back. Leave that one unmoved.",
   "With FM held by sync jump the modulator by octaves: strong changes of colour, all in tune. A folder with a little feedback behind it adds more partials."
  ],

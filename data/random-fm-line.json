@@ -3,7 +3,7 @@
  "title": "Random FM line",
  "section": "leads",
  "summary": "One repeated root note where every step gets its own cutoff, FM depth, pan and length. The changes of tone are heard as a melody.",
- "choose": "Choose it for moving lines without harmony, for fills, and as a mine for one-shots. It stays in key by itself because the pitch never moves. For a line people hum, take the FM lead with written notes. For long flowing motion take the forest FM sequence.",
+ "choose": "Choose it for moving lines without harmony, for fills, and as a mine for one-shots. It stays in key by itself because the pitch never moves. For a line people hum, take the FM lead with written notes. For long flowing motion take forest-fm-sequence.",
  "why": "With constant pitch the ear follows the strongest partial. A new filter position or FM depth moves that partial, so a phrase appears. Values stored per note repeat with the pattern, which makes them a riff. Values drawn afresh on every pass never settle, which makes them a texture. A mix of both reads as playing.",
  "steps": [
   "Use a sine carrier. Modulate its phase with a harmonic rich wave tuned 12 or 24 semitones down, its own output off. Phase modulation stays milder under random values than strong frequency modulation. Depth 30 to 60 % at rest (estimate).",

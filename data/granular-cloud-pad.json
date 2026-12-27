@@ -3,17 +3,17 @@
  "title": "Granular cloud pad",
  "section": "space",
  "summary": "A pad of many short overlapping pieces of a recording, read around a nearly still point. It keeps the colour of the source but loses its beginning and end.",
- "choose": "Take it when a sound should be recognisable as material, not as a synth, and last for ever. For exact chords with a clear tone use the evolving pad. With a source full of melody it only fits its own key: then use the root and its octaves.",
+ "choose": "Take it when a sound should be recognisable as material, not as a synth, and last for ever. For exact chords with a clear tone use evolving-pad. With a source full of melody it only fits its own key: then use the root and its octaves.",
  "why": "A grain is a slice of 20 to 500 ms with a soft window. When enough grains overlap, their onsets vanish and only the average spectrum is heard. Random start, pan, level and direction stop the slices from adding up into a buzz at the grain rate.",
  "steps": [
   "Record or render source material that contains only the root in octaves and now and then a fifth. Leave no gaps; rhythm doesn't matter.",
   "Load it with the right root note, normalised, and stop the playback head.",
   "Set grain length to 100 to 400 ms and 5 to 10 grains sounding at once.",
   "Give each voice its own smooth random on the start point, over 2 to 10 % of the file.",
-  "Add random pan of 50 to 100 %, random level of 2 to 6 dB, and let a tenth to a third of the grains run backwards.",
+  "Add random pan over the full width, random level of 2 to 6 dB, and let 25 to 50 % of the grains run backwards, 10 to 30 % for a calm bed.",
   "Set amp attack 1 to 3 s and release 2 to 6 s.",
-  "Build three or four such players: tonal ones with long grains, percussive ones with short grains, and drift between them with two slow randoms on a cross-fade.",
-  "Let two more slow randoms move pan and the mix of a very large reverb, so that the sound walks back into the room and out again."
+  "Build 3 to 6 such players: tonal ones with long grains, percussive ones with short grains, and drift between them with two slow randoms on a cross-fade.",
+  "Let two more slow randoms move pan and the mix of a very large reverb, 8 to 20 s, 20 to 60 % (estimates), so that the sound walks back into the room and out again."
  ],
  "settings": [
   {
@@ -148,7 +148,7 @@
   },
   {
    "name": "Pad or drone from a piano or flute",
-   "change": "One clean note, tuned, looped forward over a chosen part. 5 to 10 grains, long, with a smooth or triangular window, loop edges cross-faded. Start point random over most of the file, pan, length and level random too, direction by chance. Random pitch only a few cents. Play it one or two octaves lower than recorded: deep, but without the slowed-down sound of a plain sampler. A little impulse reverb. The bare version: a recorded flute phrase, only one grain at a time per voice, 200 to 600 ms long, place set by hand, a little random offset, length and pan. Played far below what a flute can reach it is a drone that keeps the flutter of the breath, with one voice and legato it is a line. "
+   "change": "One clean note, tuned, looped forward over a chosen part. 5 to 10 grains, long, with a smooth or triangular window, loop edges cross-faded. Start point random over most of the file, pan, length and level random too, direction by chance. Random pitch only a few cents. Play it one or two octaves lower than recorded: deep, but without the slowed-down sound of a plain sampler. A little impulse reverb. The bare version: a recorded flute phrase, only one grain at a time per voice, 200 to 600 ms long, place set by hand, a little random offset, length and pan. Played far below what a flute can reach it is a drone that keeps the flutter of the breath, with one voice and legato it is a line."
   },
   {
    "name": "Frozen piano",

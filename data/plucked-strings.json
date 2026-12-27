@@ -3,7 +3,7 @@
  "title": "Plucked strings",
  "section": "space",
  "summary": "A string made from a short burst of noise and a tuned, damped delay. It gives plectrum, harp, lute and koto-like notes that react to touch.",
- "choose": "Take it when a pluck must sound like an object and not like a filter envelope. For a bright synth pluck use a resonant pluck lead. For struck bars and bells use bells and mallets.",
+ "choose": "Take it when a pluck must sound like an object and not like a filter envelope. For a bright synth pluck use resonant-pluck-lead. For struck bars and bells use bells-and-mallets.",
  "why": "The delay's length is one trip along the string, so it repeats the burst at the pitch. A low-pass inside the loop takes some highs at every trip, so high partials die first, as on a real string. That is what a fixed filter behind the sound can't do.",
  "steps": [
   "Make the exciter: a noise burst of 3 to 15 ms, or better a breathy natural noise sample with a random start on each note.",

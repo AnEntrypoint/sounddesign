@@ -226,7 +226,8 @@
   "Two sounds may share one place when they never sound together.",
   "Save sounds of your own under the place they fill.",
   "Choose the source for the density of the style. A very fat ladder type mono synth fills a slow techno track and is too heavy for a fast, dense one. A thinner source beats a fat one that is carved.",
-  "What a section lacks tells you which sound to make. If the mids are full of tunes the missing part is high, thin and rhythmic. Decide role and octave first, then search."
+  "What a section lacks tells you which sound to make. If the mids are full of tunes the missing part is high, thin and rhythmic. Decide role and octave first, then search.",
+  "A melodic layer shall come over a groove that already stands? First look which running layer can go, or only down by 3 to 6 dB (estimate). Often the fade is enough. Make the room before you write the part."
  ],
  "related": [
   "eq-and-masking",

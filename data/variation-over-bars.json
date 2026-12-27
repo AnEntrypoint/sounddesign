@@ -94,7 +94,7 @@
    "range": "0 to 10 %",
    "below": "a loop that runs a hundred times is heard as a copy",
    "above": "the drawn move loses its shape",
-   "moves": "the longer a loop stays, the more it helps. The bend between the points may vary as well. The range is an estimate",
+   "moves": "the longer a loop stays, the more it helps. The bend between the points may vary as well",
    "basis": "once"
   }
  ],

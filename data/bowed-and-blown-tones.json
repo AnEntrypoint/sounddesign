@@ -3,7 +3,7 @@
  "title": "Bowed and blown tones",
  "section": "space",
  "summary": "Sustained notes that are kept alive by friction or breath: strings, flutes, clarinet, duduk, brass-like bowed metal.",
- "choose": "Take them for themes that need a player's presence. Outside the register of the real instrument they stop being believable and become good synth sounds. For chords without breath use pads.",
+ "choose": "Take them for themes that need a player's presence. Outside the register of the real instrument they stop being believable and become good synth sounds. For chords without breath use evolving-pad.",
  "why": "Such instruments get energy all the time in small uneven portions, and the noise of that energy speaks before the tone. Two layers with different onsets, stable low partials and unsteady high ones, tell the ear that somebody plays.",
  "steps": [
   "Decide the split: a tone layer with the first 1 to 4 harmonics and a breath layer with everything above plus noise.",
@@ -72,7 +72,7 @@
   {
    "name": "Pitch and level flutter",
    "sweet": "2 to 6 cents and 0.5 to 1.5 dB at 0.7 to 1 Hz",
-   "range": "up to 15 cents",
+   "range": "0 to 15 cents, 0 to 3 dB, 0.3 to 3 Hz",
    "below": "dead",
    "above": "drunk",
    "basis": "estimate",
@@ -151,7 +151,7 @@
   },
   {
    "name": "Bow pad",
-   "change": "Sustained friction into a string model with long attack; slow random moves the bow position. See the comb pad."
+   "change": "Sustained friction into a string model with long attack; slow random moves the bow position. See comb-pad."
   },
   {
    "name": "Pan pipe from a struck metal",

@@ -3,7 +3,7 @@
  "title": "Unison supersaw lead",
  "section": "leads",
  "summary": "Many slightly detuned saws on one note. Broad, warm and simple to hear, in a clean, a resonant high-pass and a distorted form.",
- "choose": "Choose it for simple melodies that must sound big, for goa and uplifting lines and for chords in breaks. For mono safe width without beating take the wide lead. For fast dense patterns use fewer voices or a pluck, since detune blurs quick notes.",
+ "choose": "Choose it for simple melodies that must sound big, for goa and uplifting lines and for chords in breaks. For mono-safe width without beating take wide-lead. For fast dense patterns use fewer voices or a pluck, since detune blurs quick notes.",
  "why": "Detuned copies drift in and out of phase, so the sum shimmers and the ear hears a group. An odd number of voices keeps one voice at the true pitch in the middle, which holds pitch and mono level. A resonant high-pass on a dense saw moves a bright edge through all partials and leaves the lows free for the bass.",
  "steps": [
   "Take a saw with 7 voices, or 5 for fast notes. Use an odd number.",
@@ -122,7 +122,7 @@
   {
    "hear": "Built-in vibrato fights the melody",
    "cause": "a start patch often holds one",
-   "fix": "set the pitch depth of the slow oscillator to zero"
+   "fix": "set the depth of the LFO on the pitch to zero"
   },
   {
    "hear": "Muddy with drive",
@@ -133,7 +133,7 @@
  "variants": [
   {
    "name": "Goa form",
-   "change": "Super saw into a high-pass instead of a low-pass, resonance up, slow synced sine or a smooth random on the cutoff, release off, legato with a little glide, slow phaser, limiter pushed hard. Sixteenth patterns."
+   "change": "Supersaw into a high-pass instead of a low-pass, resonance up, slow synced sine or a smooth random on the cutoff, release off, legato with a little glide, slow phaser, limiter pushed hard. Sixteenth patterns."
   },
   {
    "name": "Detuned stab",
@@ -173,7 +173,7 @@
   }
  ],
  "notes": [
-  "Turn down feedback and any extra modulation of a ready super saw before you judge the filter.",
+  "Turn down feedback and any extra modulation of a ready supersaw before you judge the filter.",
   "Filter models differ a lot in level. Match the level before you compare them.",
   "A plain saw lead with much reverb, very quiet, once per phrase, is a good far accent.",
   "Gain in front of a distortion changes the tone, gain behind it the loudness. If the lead is too quiet, raise it behind."

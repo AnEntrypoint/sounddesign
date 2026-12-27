@@ -146,7 +146,7 @@
   },
   {
    "name": "Per-partial decay instead of a filter",
-   "change": "Give each harmonic of a saw or a phase-spread sine its own decay time, high ones short, low ones long. It plucks like a filter bass but the phase never moves, so every note is the same."
+   "change": "High harmonics of a saw or phase-spread sine short, low ones long. It plucks like a filter bass, but the phase never moves and every note is the same."
   },
   {
    "name": "Scale snapping",
@@ -206,15 +206,15 @@
   }
  ],
  "notes": [
-  "A narrower table range gives finer movement: 8 similar frames sound smoother than 32 different ones.",
+  "8 similar frames sound smoother than 32 different ones.",
   "A piano, a flute and a chord through the same curve table give three different instruments, so build the curve once and change the source.",
   "Key tracking on the ordinary low layer lets high notes open; a small amount is enough.",
   "Running a noisy sample through harmonic split, blur and frequency shift several times, each pass stronger, turns it into tonal water-like texture.",
-  "More resolution is not more quality. High resolution brings out single partials, with ringing and sparkle, and a boing on low material. Low resolution is rougher, as if driven. Start low for bass and vocoding, higher for real voices, and test both: a subtle low boost was once better at high resolution.",
+  "More resolution is not more quality. High resolution brings out single partials, with ringing and sparkle, and a boing on low material. Low resolution is rougher, as if driven. Start low for bass and vocoding, higher for real voices, and test both: a subtle low boost can be better at high resolution.",
   "Phase is part of the tone. The same curve in linear phase, minimum phase and untreated sounds different once it moves. Untreated phase adds a flanging motion: good for a reese bass, wrong for clean shaping.",
   "A curve made from the frames of a wave has only whole multiples of the note, so no metal and no bell can come out of it. Put narrow, strongly resonant bands that follow the keys at odd ratios beside it, and blend.",
-  "A splitter with all bands open gives back about the input. It gets interesting when most bands are muted and the borders move: think of it as a set of band-passes whose number is modulated.",
-  "Enrich in front, smooth behind. A static saw gives a thin result, so chorus and a trace of reverb go first. Reverb behind joins the steps. On drums leave both out, so that hits stay hits."
+  "A splitter with all bands open gives back about the input. It gets interesting when most bands are muted and the borders move: a set of band-passes whose number is modulated.",
+  "A static saw gives a thin result: chorus and a trace of reverb in front enrich it, reverb behind joins the steps. On drums leave both out."
  ],
  "related": [
   "filter-table-pad",

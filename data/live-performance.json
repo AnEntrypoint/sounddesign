@@ -168,6 +168,18 @@
   {
    "name": "Strength as fade time",
    "change": "A pad on a fader where a hard hit jumps to the new level and a soft one glides there. On level or filter one soft touch is a swell of 1 to 4 s (estimate), and both hands are free again."
+  },
+  {
+   "name": "Switches as a dub desk",
+   "change": "All voices into one mixer, behind it a row of switches: dry, echo, reverb, and one free place for a resonator or a glitch buffer. Each switch works in two ways: held, it throws one single hit into the effect, latched, it leaves the effect on. Echo and reverb stand in a unit with knobs, fully wet, so that time, feedback and size are played as well. Start: echo of dotted 1/8, feedback 40 to 60 %, reverb of 3 to 6 s, lows cut at 200 Hz (estimates)."
+  },
+  {
+   "name": "Roles in a slow, atmospheric rig",
+   "change": "A sampler with loops and slices on a pad grid is the backbone. One synth plays chords through a large reverb. One acid voice, one plain mono synth only for single bleeps, one or two odd voices from tables or drum models. One effect only for repeats and time jumps. A keyboard with a sequencer drives the synths. Each voice has one job, so both hands always know where to go."
+  },
+  {
+   "name": "Find the set by playing",
+   "change": "Put the loops and note clips of about five tracks into one project and play freely for an hour. It may be a mess. Record it, listen back, note the good and the bad moments, and build the real set only from the moves that worked. About 3 minutes from each project track, varied and repeated, can fill an hour."
   }
  ],
  "notes": [
@@ -184,11 +196,11 @@
   "Set limits that keep wrong notes out of reach: bend range in the scale, a locked scale, few keys. For a weak player that is a legitimate technique and not a crutch.",
   "A machine on which nearly every setting is usable leaves the head free: play five notes, loop them, transpose with the keys, move two sliders. One knob per function beats deep menus, and more sequencer options can take this away.",
   "Dry sound and reverb return on separate channels. Mute the dry part and its tail rings on, and the room itself can be switched like an event. Send the hats into the same room for a splash now and then. A mute each for kick, dry synth, hats and room turns one loop into a performance.",
-  "If every row follows one clock change only the tempo: the same patch lands in another style.",
+  "If every row follows one clock change only the tempo: the same patch lands in another style, at about 136 BPM for example it turns groovier and more progressive.",
   "One much better new track exposes the older ones in a set. Bring them up to its level or drop them.",
   "Playing your finished tracks as stems is another job: live-set-from-stems. Recording parts at half tempo: playing-parts-in.",
   "The few most used settings of each instrument sit on the same knobs every time. Record the movement as automation of the setting and not as note data. Lock the knobs to one effect while the mouse edits another.",
-  "One key transposes ALL sequences at once, chosen by note name and not by an unlabelled voltage: a pattern in C minor goes to F minor and all stays together.",
+  "One key transposes ALL sequences at once, chosen by note name and not by an unlabelled voltage: a pattern in C minor goes to F minor and all stays together. Easiest when ONE device sends pitch and clock to everything and transposes before its output. Then start, stop and key are one move each.",
   "Main controller on its own power supply and with a plug that can not slip out. A mute button at the sequencer saves the search for the right volume knob.",
   "Movement that people can see, such as rolls on a pad that lights up, works even on those who do not know what it controls.",
   "Groups of four on the controller in one fixed order: volume, amount of glitch, filter, each for kick and bass, percussion, synths and effects. What has a knob in hardware needs none on the controller.",
@@ -197,7 +209,10 @@
   "Endless stepped knobs do not give a smooth full sweep by hand. For talking sounds draw the curve as automation, off the grid, and let the hardware follow.",
   "Choose live gear by the way you already work. Who builds everything in the computer needs a box that plays and mangles finished clips at once. If you get no sound within minutes it does not fit your habits.",
   "Put key pressure on the control that holds the character, such as bow strength or chord type, and not only on level. To set its range hold the key at full pressure and raise the depth until the wanted end is reached, for example the last chord. More than that overshoots.",
-  "Give the bass a sequencer of its own that does nothing else. To rethink its pattern on a shared one while you play is too confusing. With kick and bass on simple, fixed machines the floor stands within seconds."
+  "Give the bass a sequencer of its own that does nothing else. To rethink its pattern on a shared one while you play is too confusing. With kick, bass and percussion ready on simple, fixed machines the floor stands within seconds and you can patch one or two main voices while it plays. If the kick itself needs cables first, patching in front of people hardly works.",
+  "Prepare the next part silently: a second half of a module, an empty track or a free clip row is set up while the first plays on. You need not know at the start what it will be.",
+  "Parts out of step late in a jam: press the reset of the sequencers and do not nudge single parts. Keep that button in reach.",
+  "In a pause listen from another place in the room. On analogue gear levels creep apart: check for one band that sticks out and for an image that leans to one side, then mend it by EQ and level."
  ],
  "related": [
   "macros-and-playable-range",
@@ -224,6 +239,8 @@
   "improvisation",
   "stage",
   "hands on",
-  "dawless"
+  "dawless",
+  "mute switch",
+  "dub desk"
  ]
 }

@@ -83,7 +83,7 @@
    "sweet": "+1 / -1 semitone",
    "range": "0.3 to 12 semitones",
    "below": "no harm at this end",
-   "above": "no harm at this end",
+   "above": "an effect, the root is lost",
    "moves": "small for leads, an octave for a dramatic turn",
    "basis": "once"
   },

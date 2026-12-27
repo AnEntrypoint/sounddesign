@@ -3,7 +3,7 @@
  "title": "Forest FM sequence",
  "section": "leads",
  "summary": "A long held FM tone that changes its colour on every sixteenth. One random value moves several targets through different curves.",
- "choose": "Choose it for the dark murmuring middle layer of forest and night psytrance, under or between sparse leads. Widen its octave range for very fast styles. It is no hook: for that take the FM lead. For separate hits take the random FM line.",
+ "choose": "Choose it for the dark murmuring middle layer of forest and night psytrance, under or between sparse leads. Widen its octave range for very fast styles. It is no hook: for that take fm-lead. For separate hits take random-fm-line.",
  "why": "A single random value per step keeps all changes together, so each step sounds like one event. Different response curves stop the targets from moving in parallel, so the same values are not heard as a loop. A level dip on each step that never reaches zero gives rhythm without cutting the tone.",
  "steps": [
   "Sine carrier, sine modulator two octaves lower and silent itself. FM depth about 65 % of a control that reaches full noise at the top.",

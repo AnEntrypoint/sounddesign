@@ -3,7 +3,7 @@
  "title": "Comb and resonator pad",
  "section": "space",
  "summary": "A pad made by feeding air, grains or loops into tuned resonators. It is half chord, half blown or struck object.",
- "choose": "Take it for pads with breath, wood or metal in them, and to turn a rhythm loop into harmony. For a clean synth chord use the evolving pad. For one clear plucked note use plucked strings.",
+ "choose": "Take it for pads with breath, wood or metal in them, and to turn a rhythm loop into harmony. For a clean synth chord use evolving-pad. For one clear plucked note use plucked-strings.",
  "why": "A comb filter is a short delay with feedback. It rings at one over the delay time and at the multiples of that, whatever goes in. So the pitch comes from the resonator and the character from the exciter: steady noise sounds bowed or blown, single grains sound struck.",
  "steps": [
   "Choose the exciter: noise, or a granular player on any lively recording such as a drum loop.",
@@ -105,6 +105,15 @@
    "above": "few partials left in the useful range, piercing",
    "moves": "key",
    "basis": "once"
+  },
+  {
+   "name": "Sharpness of the body band-passes, Q",
+   "sweet": "10 to 30",
+   "range": "4 to 100",
+   "below": "a plain EQ, no body",
+   "above": "each band sings a note of its own",
+   "moves": "Q is centre frequency over width. More bands want a lower Q",
+   "basis": "estimate"
   }
  ],
  "right": [

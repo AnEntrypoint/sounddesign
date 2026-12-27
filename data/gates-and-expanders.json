@@ -22,7 +22,7 @@
    "range": "1 to 10 dB above it",
    "below": "noise opens it",
    "above": "quiet word ends disappear",
-   "moves": "Estimate: the dB",
+   "moves": "",
    "basis": "estimate"
   },
   {

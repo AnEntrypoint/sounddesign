@@ -141,7 +141,7 @@
   },
   {
    "name": "Random effect storm",
-   "change": "A multi-effect with random settings and a limiter behind it. Record the wild feedback moments, filter them in as a join."
+   "change": "A multi-effect with random settings and a limiter behind it. Record the wild feedback moments, cut out the good bars and filter them in as a join. Never live over the track."
   },
   {
    "name": "Modulation as a warning",
@@ -214,13 +214,12 @@
  ],
  "notes": [
   "Check both directions of a change. Moving to flat may flow while flat to moving needs a link.",
-  "Slowing or speeding of anything (repeats, wobble, loop length) is understood by all listeners, since falling and rolling things behave like that.",
+  "All listeners understand slowing or speeding (repeats, wobble, loop length): falling and rolling things do it.",
   "For sweeps use the sample rate, since its mirrored tones move. For grit use bits.",
-  "Print a random effect chain, cut out the good bars and set them beside the clean beat. No live chaos over the track.",
   "Kick, bass and percussion in one bus with ONE control for filter and effect: the way into a break is then one line of automation.",
   "Stuck in a loop that sounds good and leads nowhere? Build the way out first. Throw a transition on it and listen where it goes. Keep three kinds ready: one that does everything with a switch, simple ones to combine, and detailed ones with controls for filter in, filter out and the effect. Give all of them the same main control, neutral at 0: one curve then drives any of them, and you can swap or stack them. Check that 0 really changes nothing.",
-  "One clean filter with a single control behind a finished FM sequence, swept in and out, is enough of a transition. The sequence itself stays as it is.",
-  "One single hit of a harsh signature lead right at the break is stronger than a line of it.",
+  "One clean filter with a single control behind a finished FM sequence, swept in and out, is enough of a transition.",
+  "One hit of a harsh signature lead right at the break is stronger than a line of it.",
   "Before you add a pad for the background raise reverb and feedback on a lead that is already there at the end of its part. The atmosphere then belongs to the track.",
   "Reverb on the lows is normally wrong. As a short gesture in builds and breaks it is good, if the one control that brings it also takes it away at once on the drop.",
   "For a transition: much distortion, a high-pass that opens inwards, slow panning through the bar, printed. Repeat one slice on the beat and let the last bit ring on.",

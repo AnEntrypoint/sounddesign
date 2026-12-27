@@ -142,7 +142,7 @@
   },
   {
    "name": "Two jobs for one movement",
-   "change": "The same LFO to two targets, one of them turned over, is a gesture. Two LFOs are weather."
+   "change": "The same LFO to two targets, one of them turned over, is a gesture. Two LFOs are weather. With a hand control: copy its voltage, scale each copy and send it through a curve of its own. One turn then moves several settings by unlike amounts, each at another point of the way."
   },
   {
    "name": "Low-pass gate voice that plays itself",

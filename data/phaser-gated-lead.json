@@ -3,12 +3,12 @@
  "title": "Phaser and gated leads",
  "section": "leads",
  "summary": "A long note whose colour is swept without steps, by a modulator in hertz or by the notches of a phaser, and which is cut into rhythm by gates.",
- "choose": "Choose it when rhythm shall come from cutting and not from playing, for precise technical lines and long developments on one note. For chords take the gated chord lead. For a line with melody take the FM lead.",
+ "choose": "Choose it when rhythm shall come from cutting and not from playing, for precise technical lines and long developments on one note. For chords take gated-chord-lead, for a line with melody fm-lead.",
  "why": "A gate copies its own rhythm onto any held tone, so tone and rhythm can be developed apart. Two gates in series with uneven pattern lengths drift against each other and give long patterns from short ones. A modulator moved in hertz slides through all ratios, so the timbre turns without jumps. Phaser notches moved once per cycle of the note add sidebands that stay in tune, which sounds like FM.",
  "steps": [
   "Hold one long root note on a sine or a saw.",
   "Modulate a sine carrier with a sine that does not follow the keys. Sweep that modulator smoothly from 0 Hz to 60 to 90 Hz.",
-  "Bend the curve of the sweep so it feels even. Let the same control raise the FM depth, so it gets wilder on the way up.",
+  "Bend the curve of the sweep so it feels even. Let the same control raise the FM depth, index 1 to 4 (estimate), so it gets wilder on the way up.",
   "Draw the control over the bars: mostly a steady tone, now and then a fall into slow wobble.",
   "A phaser behind it: 6 to 12 notches (estimate), feedback 30 to 60 %, 0.05 to 0.2 Hz, 50 % mix.",
   "Put a gate at 1/16 after it, attack 1 to 4 ms, open for 50 to 70 % of the step. Follow it with a gate at 1/32 with a longer drawn pattern and a roll at the end.",
@@ -25,6 +25,15 @@
    "above": "turns to clang and loses the note",
    "moves": "the upper end was set below 100 Hz",
    "basis": "once"
+  },
+  {
+   "name": "FM depth along the sweep",
+   "sweet": "index 1 at the bottom to 4 at the top",
+   "range": "0.5 to 8",
+   "below": "a plain sine, only the gate is heard",
+   "above": "noise without a root",
+   "moves": "index 1 swings the phase by 1 radian, about a sixth of a turn. Set it by ear: edgy, pitch still sure",
+   "basis": "estimate"
   },
   {
    "name": "First gate",
@@ -133,7 +142,7 @@
   },
   {
    "name": "Phaser at audio rate",
-   "change": "Use one saw with fixed start phase. Stop the phaser’s own movement and set its stereo offset to 0. Move its centre with a sine that follows the keys, so it turns once per cycle. Feedback adds bite. The result is a grindy FM like tone that stays in tune."
+   "change": "Use one saw with fixed start phase. Stop the phaser's own movement and set its stereo offset to 0. Move its centre with a sine that follows the keys, so it turns once per cycle. Feedback adds bite. The result is a grindy FM like tone that stays in tune."
   },
   {
    "name": "Stacked phaser tone",

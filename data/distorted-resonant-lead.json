@@ -3,7 +3,7 @@
  "title": "Distorted resonant lead",
  "section": "leads",
  "summary": "A simple wave through a filter that rings by itself, driven hard into several distortions. Each filter position gives another scream.",
- "choose": "Choose it for raw nineties style riffs, for loud breaks and for a single held note that must carry a bar. It fills the whole midrange, so it needs space. For a wet and controlled line take the acid lead. For one accent take the one-shot screech.",
+ "choose": "Choose it for raw nineties style riffs, for loud breaks and for a single held note that must carry a bar. It fills the whole midrange, so it needs space. For a wet and controlled line take acid-lead. For one accent take one-shot-screech.",
  "why": "The filter ring is a sine that does not belong to the note. Note and ring meet in the distortion and make sum and difference tones. Another cutoff gives other differences, so the cutoff picks the clash. Simple waves leave the distortion something ordered to work on. Rich waves come out as noise.",
  "steps": [
   "Mix a saw and a square. Bring in a second saw one octave up late, for whine. Route all into the filter.",

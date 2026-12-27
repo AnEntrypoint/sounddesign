@@ -103,7 +103,7 @@
    "range": "2 dB to silence, up to 80 ms",
    "below": "plain burst",
    "above": "flam",
-   "moves": "Estimate: its size",
+   "moves": "",
    "basis": "estimate"
   },
   {

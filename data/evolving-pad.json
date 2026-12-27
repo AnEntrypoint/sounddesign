@@ -3,7 +3,7 @@
  "title": "Evolving pad",
  "section": "space",
  "summary": "A sustained chord sound whose tone keeps changing for as long as it is held. It fills breaks and intros and sits behind leads without asking for attention.",
- "choose": "Take it when a chord must last 4 bars or more and stay interesting. For a texture without clear chords use a granular cloud. For a chord that answers the kick use a dub chord or a stab. For a pad drawn from a real instrument's overtones use the filter table pad.",
+ "choose": "Take it when a chord must last 4 bars or more and stay interesting. For a texture without clear chords use a granular cloud. For a chord that answers the kick use a dub chord or a stab. For a pad drawn from a real instrument's overtones use filter-table-pad.",
  "why": "The ear stops noticing a steady spectrum within a few seconds. Several slow movements with different periods never line up again, so the tone keeps giving small news while pitch and level stay calm. Long attacks remove the transient, so the ear hears a space instead of a struck note.",
  "steps": [
   "Pick a rich but soft source: 5 to 9 unison pulse or saw voices, or a wavetable whose frames blend smoothly. Leave out tables that jump between frames, they click.",

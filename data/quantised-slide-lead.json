@@ -3,7 +3,7 @@
  "title": "Quantised slide lead",
  "section": "leads",
  "summary": "A held note bent freely by hand, with the bend snapped to a scale. A short glide smooths the steps, so it plays like a riffing soloist who never hits a wrong note.",
- "choose": "Choose it for liquid psydub and psytrance solos, trills and improvised takes. For exact written melodies use normal notes. For slides that pass between the scale notes take the glide lead.",
+ "choose": "Choose it for liquid psydub and psytrance solos, trills and improvised takes. For exact written melodies use normal notes. For slides that pass between the scale notes take glide-lead.",
  "why": "The quantiser turns a smooth movement into scale steps, and the glide rounds each step. So the hand controls the contour and the scale controls the pitch. When the same movement also shifts a resonant band-pass, tone and pitch rise together, as they do in a voice or on a string.",
  "steps": [
   "Use one oscillator, one voice, legato. Saw or square works.",

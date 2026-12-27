@@ -3,7 +3,7 @@
  "title": "Bells and mallets",
  "section": "space",
  "summary": "Struck tones whose upper partials don't fit the harmonic series: bells, chimes, marimba, vibraphone, wood and metal bars.",
- "choose": "Take them for sparse melodies, sparkle on the first beat of a section, and plucks that must stay sweet. For strings with a full harmonic series use plucked strings. For long glassy clouds use glass textures.",
+ "choose": "Take them for sparse melodies, sparkle on the first beat of a section, and plucks that must stay sweet. For strings with a full harmonic series use plucked-strings. For long glassy clouds use glass-textures.",
  "why": "A bar or a bell vibrates at frequencies that are not whole multiples. The low tone gives the note, the odd high ones give the material. Since the high ones die first and grow with strength, a soft strike is almost a sine and a hard one is bright.",
  "steps": [
   "Start with a clean sine as the fundamental, amp attack 0, decay to a low level, release 1 to 3 s.",

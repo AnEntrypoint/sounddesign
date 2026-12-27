@@ -44,7 +44,7 @@
    "basis": "once"
   },
   {
-   "name": "Womp sweep",
+   "name": "Pitch sweep of a womp, a low one-shot with a falling start",
    "sweet": "24 semitones, over within the first quarter of the note",
    "range": "12 to 24 semitones",
    "below": "mild",
@@ -59,6 +59,15 @@
    "below": "a plain pluck",
    "above": "a separate swell",
    "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter decay and sustain on the copy",
+   "sweet": "200 to 400 ms, sustain 20 to 40 %",
+   "range": "100 ms to 1 s, 0 to 70 %",
+   "below": "the note has closed before the bend is heard",
+   "above": "a drone, the bend has no front",
+   "moves": "length of the bend",
    "basis": "estimate"
   },
   {
@@ -84,7 +93,7 @@
    "sweet": "0.3 to 2 semitones",
    "range": "0.1 to 3 semitones",
    "below": "not heard",
-   "above": "no harm at this end",
+   "above": "reads as a wrong note",
    "moves": "",
    "basis": "several"
   },

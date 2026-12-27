@@ -88,6 +88,15 @@
    "above": "the front of the slice is lost",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Lows that pass beside the chain",
+   "sweet": "below about 150 Hz",
+   "range": "80 to 300 Hz",
+   "below": "kick and sub are chopped",
+   "above": "the glitches sound thin",
+   "moves": "not needed on a loop without lows",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -179,7 +188,7 @@
  ],
  "notes": [
   "Set up the switching with empty slots first, then drop in random effects and keep what surprises.",
-  "Put a hub in front of the zone curves. Going from four to eight options then only needs more curves.",
+  "Put one shared control, a hub, in front of the zone curves, see modulation-routing. Going from four to eight options then only needs more curves.",
   "Fully wet to build it, overall mix for the track. Open it for one bar as a transition.",
   "Eight chains at once cost much computing power. Printed glitches also stay the same at each playback.",
   "Random patterns in such a tool are a fast way out of a block. Search first and refine afterwards.",

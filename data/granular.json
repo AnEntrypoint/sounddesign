@@ -3,7 +3,7 @@
  "title": "Granular synthesis",
  "section": "synthesis",
  "summary": "Playing a recording as many short pieces. Position, length, density and randomness of the pieces decide whether it is a stutter, a rhythm, a cloud or a steady pad.",
- "choose": "Choose it to hold a moment of a recording for ever, to make pads and loops from your own material, and to stutter a voice by hand. For a clean tuned lead take one looped cycle instead. For short clicks used as a pitch see the page on pitched microsound.",
+ "choose": "Choose it to hold a moment of a recording for ever, to make pads and loops from your own material, and to stutter a voice by hand. For a clean tuned lead take one looped cycle instead. For short clicks used as a pitch see granular-pitched-microsound.",
  "why": "Each piece has a soft window, so many of them overlap without clicks. Pitch comes from the material inside the piece, time from where the next piece is taken, so the two are separate. Long pieces keep the pitch of the source. Pieces shorter than a few cycles lose it and take the pitch of their own repeat rate. Small random differences hide the repeats.",
  "steps": [
   "Prepare the source: remove noise, low-cut the rumble, cut out silence, normalise, find its pitch and set the root key.",

@@ -3,7 +3,7 @@
  "title": "Macros and playable range",
  "section": "synthesis",
  "summary": "One control that moves several settings along chosen curves between chosen ends. It turns a patch into something that can be played, automated and varied without breaking.",
- "choose": "Use it on every sound that is swept, performed or randomised. A one-shot sound that never changes needs none. If a movement is always the same, an envelope or LFO is better than a hand.",
+ "choose": "Use it on every sound that is swept, performed or randomised. A one-shot sound that never changes needs none, and for one plain parameter a saved page of controls is quicker. If a movement is always the same, an envelope or LFO is better than a hand.",
  "why": "A good movement changes several things at once, as a real instrument does: louder is also brighter and longer. A control is playable when equal turns give equal change to the ear. Most raw parameters aren't like that: all the action sits in a small part of their travel.",
  "steps": [
   "Name the one gesture the sound lives on: opening, tearing, thinning, talking.",
@@ -109,7 +109,7 @@
   }
  ],
  "right": [
-  "Every place of every control is usable in the track.",
+  "Every place of every control is usable in the track: 0 is clean, 100 is still music.",
   "No click, silence or level jump over 6 dB anywhere on the way.",
   "A stranger can play the patch for a minute and find something."
  ],
@@ -228,7 +228,6 @@
   "Put a setting at its neutral end and let modulation go only away from it. Then 0 is the clean sound. A base in the middle covers the same range but has no clean position.",
   "Multiply two sources when one shall be the volume of the other: LFO times control, random times envelope. It also helps where a synth allows only one source per target.",
   "Group controls by what the ear hears: one for all movement, depth and speed together, and one for colour, all filters.",
-  "Test both ends of every control: 0 is clean, 100 is still music.",
   "Draw or step ONE control in the sequencer in place of automating each setting behind it. It only works if the control sounds good over its whole way. Glide per step is another good lane.",
   "For pitch, shift and warp take a control that rests in the middle and goes from -100 to +100. The middle is the clean sound. Nobody then has to know that the knob must stand at 50 %.",
   "A filter takes energy away. Tie a gain or oscillator level to the same control with a similar curve, start level a little lower, so that the sound stays even while the filter comes in.",
@@ -238,8 +237,7 @@
   "A control that you turn while you play wants gradual curves. Hard steps belong to controls that choose a state, a section or a pattern.",
   "The depth of a drawn melody is a switch and no knob: 0 or 100 %. In between all intervals shrink and land beside the scale. Automate it as a jump.",
   "Send LFOs to the named control and not to the hidden target behind it. The movement then takes over the range and the curve that you already found good, and in a year you still see what moves the filter.",
-  "Build into every random or sequenced filter a way to switch it off and take the cutoff in the hand. Breaks need it, and so does anybody else who plays the patch.",
-  "On a control you play give the good part of the range the whole travel, and let it move two or three things that belong together, cutoff and resonance for example. For one plain parameter a saved page of controls is quicker."
+  "Build into every random or sequenced filter a way to switch it off and take the cutoff in the hand. Breaks need it, and so does anybody else who plays the patch."
  ],
  "related": [
   "live-performance",

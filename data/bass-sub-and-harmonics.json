@@ -12,7 +12,7 @@
   "Top: a saw with harmonics 1 to 3 removed.",
   "Set levels to about 0.76, 0.70 and 1.0 if the synth normalises each wave. Trim until the sum matches the plain saw on a scope.",
   "Give every band its own level curve, one sixteenth long for a roll: top shortest, body longer, sub longest, all at zero before the next note.",
-  "Send the sub straight to the output, mono, with no effect.",
+  "Send the sub straight to the output, mono, no effect.",
   "Give the body light saturation and lower it afterwards by what the saturation added.",
   "Give the top what you like: filter, drive, chorus, unison, a very short room. Cut its lows below the third harmonic after the effects.",
   "Join the bands and shape the sum with one volume curve against the kick."
@@ -178,7 +178,7 @@
   },
   {
    "name": "Wrecked top, clean sub",
-   "change": "A saw whose first harmonic is set to zero in an additive editor, start phase fixed. It goes through distortion, reverb and compression, and LAST through a low-pass with a decaying envelope, so the grit is there and the pluck stays clear. A sine at the fundamental goes straight to the output past all of this. You can treat the upper part as badly as you like, since the low tone is never touched. Decay as for a rolling bass, 70 to 100 ms (estimate)."
+   "change": "A saw whose first harmonic is set to zero in an additive editor, start phase fixed. It goes through distortion, reverb and compression, and LAST through a low-pass with a decaying envelope, so the grit is there and the pluck stays clear. A sine at the fundamental goes straight to the output past all of this. Decay as for a rolling bass, 70 to 100 ms (estimate)."
   },
   {
    "name": "Fundamental on another pitch",
@@ -186,7 +186,7 @@
   },
   {
    "name": "Take the fundamental out by a turned sine",
-   "change": "A sine of the same pitch, level and start phase, polarity turned, cancels the first harmonic of a saw. Needs one voice each, no spread, fixed phases, and an exact level. It is the way for synths that can not edit harmonics, and it works live on any wave."
+   "change": "A sine of the same pitch, level and start phase, polarity turned, cancels the first harmonic of a saw. Needs one voice each, no spread, fixed phases, and an exact level. For synths that can not edit harmonics."
   },
   {
    "name": "Noise that speaks for the sub",
@@ -206,9 +206,7 @@
   }
  ],
  "notes": [
-  "The body can also have the same envelope as a filter would give: highest band shortest. The timing of highs, mids and sub alone forms the pluck.",
   "Two opposite orders both work. Top shortest and sub longest: the plucked roll, when the master is moderate and the kick ends early. Sub shortest and mids sustained: for loud masters, long offbeat notes and kicks with a tail, since the roll stays present without rumble.",
-  "If only the sub's phase has to match the kick, move only the sub. The upper bands keep their attack.",
   "If the separate sub is silent, the note lies above its low-pass: transpose the sine down.",
   "Put a level control between a hard driven stage and the next filter. You keep the tone of the drive without overloading what follows.",
   "A click layer must not follow the keys. Transposed clicks sound wrong on most notes.",
@@ -219,7 +217,7 @@
   "The sub oscillator of a classic synth is mostly a square one or two octaves down: buzzy and weak as a real sub. For a deep, clean tone take a sine or a tuned filter that rings by itself.",
   "Taking the first harmonic out of a saw and giving it back as a sine: in one synth the sine had to stand at -24 dB to equal the level it had in the saw. Match it by eye on a scope, not by the dial.",
   "The separate sine may have its own level envelope for punch. The filter of the upper layer then moves nothing in the lows. Let it take over at the pitch where the tail of the kick ends.",
-  "For aligning alone, two layers are enough: a sine as fundamental, a saw without it, each with its own envelope. Mute the saw, shift the sine against the kick tail, unmute. See time-alignment."
+  "For matching the phase to the kick two layers are enough: a sine as fundamental, a saw without it, each with its own envelope. Mute the saw, shift only the sine against the kick tail, unmute: the upper bands keep their attack. See time-alignment."
  ],
  "related": [
   "bass-processing",

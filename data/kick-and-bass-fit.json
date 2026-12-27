@@ -72,8 +72,8 @@
    "basis": "once"
   },
   {
-   "name": "Boost at the kick's top peak",
-   "sweet": "+1 to +2 dB, narrow, near 10 kHz",
+   "name": "Narrow lift on the BASS at the kick's top peak",
+   "sweet": "+1 to +2 dB near 10 kHz",
    "range": "5 to 12 kHz, up to +3 dB",
    "below": "no harm at this end",
    "above": "hiss",
@@ -101,7 +101,7 @@
  ],
  "right": [
   "The scope shows one continuous low wave through the beat, with no jump at the first bass note.",
-  "Kick alone -12 dB and bass alone -13 dB add up to about -12 dB, not -8 dB.",
+  "Kick alone -12 dB and bass alone -13 dB give together about -12 dB. If the sum is much higher, for example -8 dB, they overlap or add up in phase.",
   "Muting and unmuting the bass does not change how hard the kick hits.",
   "You can turn the pair up as a group and the limiter works evenly."
  ],
@@ -202,14 +202,13 @@
  ],
  "notes": [
   "Why the ear forgives the missing fundamental: the tail of the kick supplies the low tone at that moment.",
-  "With the fundamental removed from the first note, only light ducking is needed and the first note stays present.",
+  "Without its fundamental the first note needs only light ducking and stays present.",
   "Two reasons for leaving surgical EQ out: it rings, and it turns the phase of just the partials you aligned.",
   "In our own instrument every bass is measured with every kick set for low end and loudness before it is accepted. A bass that fits only one kick is not finished.",
-  "Peak values that serve as a start: kick -12 dB, bass -13 dB, both together again about -12 dB. If the sum is much higher, they overlap or add up in phase.",
   "Decide who owns the lowest octave. One good division for psytrance: the bass goes deepest and the kick sits a little above it. Then check the mids: dip the kick where the bass has its strong harmonic, and the other way round.",
   "At a rolling bass the kick should be over well before the offbeat eighth. A longer one runs into the bass and booms.",
-  "A longer or newly tuned kick needs a new ducking curve. Check the first bass note after it.",
-  "Pair them in a group with a scope on it and look at both together.",
+  "A longer or newly tuned kick needs a new ducking curve.",
+  "Pair them in a group with a scope on it.",
   "Set the fader of the kick and bass group first, with its peak at about -12 dB, before any other part is written. Read the spectrum of the sum and not of each. That saves repairs when the project is crowded.",
   "To line up a separate sine: mute the upper parts, look at sine and kick tail on a scope, turn the start phase of the sine only until both swing the same way, unmute. Removing the sine altogether while the kick sounds is stronger and needs no matching, see bass-sub-and-harmonics.",
   "If kick and bass take their hits from one pattern, so that a step can only belong to one of them, there is little to repair by ducking. They need two separate voices for this and not one player with one voice.",
@@ -220,7 +219,7 @@
   "Two rules about the phase of the bass, both right in their place. Changing the start phase IN the synth changes the click, so leave it alone. Turning the phase BEHIND the synth keeps the timing and most of the click. With samples it is the only way.",
   "Turn left and right by exactly the same values, or the low end falls apart. Read the correlation per frequency: near 1 is good, below the middle line the sides work against each other.",
   "Loudness of the pair by average level: let the 50 to 60 Hz of the kick stand slightly above the bass, 1 to 2 dB (estimate). Level with each other they turn into one dull rumble.",
-  "The narrow lift near 10 kHz in the table is on the BASS and small. It ties the bass to the click and does not brighten the kick, whose punch lies at 1 to 5 kHz.",
+  "The lift near 10 kHz ties the bass to the click. The punch of the kick lies at 1 to 5 kHz.",
   "When kick and sub are right alone, fit together and groove, half of the production is done, and what goes on top matters far less. Settle these two before you write the sounds above them.",
   "If the first note is ducked by a volume curve round its end, or the return clicks."
  ],

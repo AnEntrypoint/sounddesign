@@ -22,7 +22,7 @@
    "range": "20 to 400 ms",
    "below": "starts to sound robotic",
    "above": "does nothing",
-   "moves": "Estimate: the ms",
+   "moves": "",
    "basis": "estimate"
   },
   {
@@ -36,7 +36,7 @@
   },
   {
    "name": "Compression",
-   "sweet": "4 to 8 dB on loud words, ratio 3 to 4",
+   "sweet": "4 to 8 dB on loud words, ratio 3 to 4, attack 5 to 20 ms, release 60 to 150 ms",
    "range": "2 to 12 dB",
    "below": "quiet words are lost",
    "above": "breath as loud as words",
@@ -44,12 +44,12 @@
    "basis": "estimate"
   },
   {
-   "name": "De-esser band",
-   "sweet": "5 to 9 kHz, 3 to 6 dB",
-   "range": "4 to 12 kHz, up to 10 dB",
-   "below": "lisps",
-   "above": "hiss stays",
-   "moves": "",
+   "name": "De-esser, reduction at 5 to 9 kHz",
+   "sweet": "3 to 6 dB",
+   "range": "2 to 10 dB, band 4 to 12 kHz",
+   "below": "S still spits",
+   "above": "the singer lisps",
+   "moves": "a band set too low dulls the whole voice",
    "basis": "estimate"
   },
   {
@@ -59,6 +59,24 @@
    "below": "pops and rumble",
    "above": "thin",
    "moves": "higher for effect voices",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip in the EQ",
+   "sweet": "2 to 3 dB, 250 to 500 Hz if boxy, 2 to 4 kHz if hard",
+   "range": "0 to 6 dB",
+   "below": "the fault stays",
+   "above": "hollow or dull",
+   "moves": "one dip only, found by sweeping",
+   "basis": "estimate"
+  },
+  {
+   "name": "Air",
+   "sweet": "+1 to +3 dB from 10 kHz",
+   "range": "0 to +5 dB",
+   "below": "dark, may suit a dark track",
+   "above": "S and hiss come forward",
+   "moves": "",
    "basis": "estimate"
   },
   {
@@ -154,9 +172,8 @@
   }
  ],
  "notes": [
-  "Suggested settings from an analysing assistant are a start. Match the loudness, then decide.",
   "Order inside the chain matters more than the single tools.",
-  "Two compressors with 3 dB each are less audible than one with 6 dB. Estimate: this from general practice.",
+  "Two compressors with 3 dB each are less audible than one with 6 dB (estimate).",
   "Recording it well saves half of the chain: recording-and-latency."
  ],
  "related": [

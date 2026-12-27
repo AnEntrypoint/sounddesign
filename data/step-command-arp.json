@@ -135,7 +135,8 @@
  ],
  "notes": [
   "Orders on single steps beat a richer sound. Try them before you add an oscillator.",
-  "The limit is the point: without a timeline you think in patterns, and grooves come fast."
+  "The limit is the point: without a timeline you think in patterns, and grooves come fast.",
+  "A cut order need not stand behind each note. Put it once into the command table of the instrument, some rows down: every note then ends after the same time, and one entry sets the gate length of the whole part. On other synths take a one-shot level curve, which does not depend on the drawn length."
  ],
  "related": [
   "chip-arp",

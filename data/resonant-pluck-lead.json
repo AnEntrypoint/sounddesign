@@ -3,7 +3,7 @@
  "title": "Resonant pluck lead",
  "section": "leads",
  "summary": "A tiny click with random colour excites a tuned, ringing comb. The attack is always new and the tail is always in key.",
- "choose": "Choose it for sparse rhythmic lines on one note, for organic plucks between drums and for wet, half metallic accents. For long notes take the glide lead. For a filter that sweeps instead of rings take the filter squelch.",
+ "choose": "Choose it for sparse rhythmic lines on one note, for organic plucks between drums and for wet, half metallic accents. For long notes take glide-lead. For a filter that sweeps instead of rings take filter-squelch.",
  "why": "A comb filter repeats its input after one period of the note and feeds it back, so any short burst rings at the comb pitch. The burst only decides which overtones start loud. That separates tone from tuning: the exciter may be random, the comb keeps the key.",
  "steps": [
   "Use any oscillator. Its wave hardly matters. Let an envelope open its level: attack 0 to 1 ms, decay 5 to 20 ms, sustain 0. Velocity scales the amount.",

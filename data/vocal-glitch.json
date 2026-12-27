@@ -84,9 +84,9 @@
    "name": "Formant shift",
    "sweet": "-5 to +5 semitones",
    "range": "-12 to +12 semitones",
-   "below": "little child or insect above, giant below",
-   "above": "unreadable",
-   "moves": "pitch stays",
+   "below": "a giant, words are lost",
+   "above": "a small child or an insect, words are lost",
+   "moves": "the pitch stays",
    "basis": "estimate"
   },
   {
@@ -223,11 +223,10 @@
   "Quiet, noisy old speech loses its words after heavy chopping. Lift clarity and level first, print, then mangle.",
   "Use tiny parts: one whispered repeat, a stutter of two beats. Go from the small version to the wild one before a drop, and keep a slower one for the drop itself.",
   "Print the glitch, put an echo on the print, cut it and spread the pieces. One phrase gives many variations.",
-  "Speech from the public domain avoids claims.",
   "The fast hard pan left and right is typical for the style. Check in mono that no word is lost.",
   "Treatment sets the scene as much as the words: pitched down reads as techno, in grains as psychedelic. Choose it for the style and not for the sentence alone.",
   "Extreme voice effects also suit pads, atmospheres and synth lines. A sung voice that shall be understood: vocal-chain.",
-  "Spoken words from films and speeches belong to somebody. Film quotes are found and claimed by streaming services. For music that you release take your own recordings, or interviews and talks whose speaker agreed. For sung phrases a library sorted by pitch saves the transposing. In any case take speech without music under it. Creaking wood, rulers and room noises work as well, as long as the sound keeps changing."
+  "Spoken words from films and speeches belong to somebody. Film quotes are found and claimed by streaming services. For music that you release take your own recordings, speech in the public domain, or interviews and talks whose speaker agreed. For sung phrases a library sorted by pitch saves the transposing. In any case take speech without music under it. Creaking wood, rulers and room noises work as well, as long as the sound keeps changing."
  ],
  "related": [
   "vocal-chop",

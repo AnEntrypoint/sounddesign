@@ -85,7 +85,7 @@
    "range": "0 to 8 LU",
    "below": "drop can't rise",
    "above": "a stop",
-   "moves": "",
+   "moves": "1 LU is 1 dB of measured loudness",
    "basis": "estimate"
   }
  ],

@@ -35,10 +35,10 @@
   },
   {
    "name": "Rhythmic movement",
-   "sweet": "one turn in 1/4 to 2 beats",
-   "range": "1/32 to 16 beats",
-   "below": "slower than this it is a sweep, not a rhythm",
-   "above": "faster than 1/64 the steps fuse into a buzz",
+   "sweet": "one turn in 1/16 to 1/2 note",
+   "range": "1/32 note to 4 bars",
+   "below": "the steps fuse into a buzz",
+   "above": "a sweep and no longer a rhythm",
    "moves": "tempo",
    "basis": "ours"
   },

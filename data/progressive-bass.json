@@ -86,8 +86,8 @@
    "range": "-40 to 0 %",
    "below": "high notes too dull",
    "above": "high notes bring extra highs",
-   "moves": "Estimate: all numbers",
-   "basis": "once"
+   "moves": "",
+   "basis": "estimate"
   },
   {
    "name": "Low cut",

@@ -3,7 +3,7 @@
  "title": "Choir and vocal pad",
  "section": "space",
  "summary": "A pad that seems sung: either a synth tone behind two or three vowel resonances, or a cloud of real voice pieces.",
- "choose": "Take it when a break needs something human without words. For a singing solo line use a vowel lead. For words use a vocal chop or a vocoder.",
+ "choose": "Take it when a break needs something human without words. For a singing solo line use a vowel lead. For words use vocal-chop or vocoder-and-talkbox.",
  "why": "We hear a voice where two or three resonances sit at the places a mouth would give them, whatever drives them. When they move slowly from one vowel to another, a plain saw starts to sing. Slightly different timing and tuning of several voices makes it a choir.",
  "steps": [
   "Take 4 to 8 saw voices with 8 to 15 cents of detune and slow, small random pitch, 3 to 8 cents.",

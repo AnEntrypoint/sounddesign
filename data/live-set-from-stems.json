@@ -175,7 +175,8 @@
   "Colours: yellow, orange, red as it gets fuller, white for breaks, one marked line at the end of a track. Leave a synth loop running over the change so there is never silence.",
   "Lay out all rows with their empty blocks first and delete the empties later. A few stay as quick mutes.",
   "The bass needs more energy? Lower the others.",
-  "Do not master stems for the stage. Print them at nearly equal level with a light limiter on each or on the sum, and leave room for live hardware. A bit less punch than the record, but more dynamics, and listeners preferred it."
+  "Do not master stems for the stage. Print them at nearly equal level with a light limiter on each or on the sum, and leave room for live hardware. A bit less punch than the record, but more dynamics, which suits a loud room.",
+  "A sampler full of complete loops can confine you: if nothing else is played on top, mixing the finished masters and playing live over them gives more freedom. The sampler is then better used for single instruments, such as hand drums in several strengths, see multisampling."
  ],
  "related": [
   "live-performance",

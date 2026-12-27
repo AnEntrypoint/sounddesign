@@ -13,7 +13,7 @@
   "Compressor on the sum: look at the wave and set the threshold just above the hump of the bass, so that only the tips of the hits are caught. Its detector gets a low cut at about 100 Hz, so that the sub does not pump the mix.",
   "Push it until it clearly pumps, set attack, release and knee, since only now can you hear them, then back off to 1 to 3 dB on the tips. Two light stages of 0.5 to 1.5 dB are better than one.",
   "Listen to what it removes. Short separate ticks are right. The body of kick or bass in there means the threshold is too low.",
-  "Limiter last, true peak ceiling -0.1 to -0.2 dB. Raise the input until loudness AND dynamics lie in the middle of your references, then stop. In all it lifts by about 10 dB, though it takes only 1 to 3 dB off the peaks.",
+  "Limiter last, true peak ceiling -0.1 to -0.2 dB. Raise the input until loudness AND dynamics lie in the middle of your references, then stop. In all it lifts by 10 to 12 dB, though it takes only 1 to 3 dB off the peaks.",
   "Lower the master to the level of the untreated mix and compare. Take out every move you would not miss. Play the first beat after each break: it must not jump out.",
   "Oversampling to the highest value for the final render. Dither once, at the export."
  ],
@@ -176,7 +176,7 @@
   "The difference signal of the compressor holds only short ticks and now and then one sound that stuck out.",
   "At equal loudness the master is rounder and calmer, and nobody can name one move.",
   "The kick after a break comes in at the level the ear expects, and it stands a little in front of the bass.",
-  "The curve runs within about 3 dB of the reference average, and nobody had to bend the master to get there."
+  "The curve runs within about 3 dB of the reference average."
  ],
  "faults": [
   {
@@ -205,7 +205,7 @@
    "fix": "Halve the amount, middle character, then tune the threshold"
   },
   {
-   "hear": "Peak meter reads over full scale although the limiter is set to it",
+   "hear": "Peak meter goes over although the limiter is set",
    "cause": "the wave between two samples is higher than the samples",
    "fix": "True peak limiting, ceiling at -0.2 dB"
   },
@@ -226,11 +226,11 @@
   },
   {
    "name": "Compression in very many bands",
-   "change": "It evens the tone like a moving EQ. Fast and dirty is louder and nearer, clean is open and transparent. Amount up until you hear it, back until you do not, only then threshold and ratio. More hit only in the lowest band, balance in the others, make-up gain for each band by itself. If the setting is right but takes too much at one end, tilt all thresholds by 1 to 2 dB."
+   "change": "It evens the tone like a moving EQ. Fast and dirty is louder and nearer, clean is open and transparent. Amount up until you hear it, back until you do not, only then threshold and ratio. Hit and make-up gain as in the faults above. If the setting is right but takes too much at one end, tilt all thresholds by 1 to 2 dB."
   },
   {
    "name": "Dirt only while it is squeezed",
-   "change": "Saturation whose amount follows the reduction of its own band: the low end gets warm, the rest stays clean. Easily too much on a full mix. A plain compressor often wins."
+   "change": "Saturation whose amount follows the reduction of its own band: the low end gets warm, the rest stays clean. Easily too much, a plain compressor often wins."
   },
   {
    "name": "Noise as a ruler for the EQ",
@@ -248,11 +248,11 @@
   "An RMS detector follows the average and suits a whole mix, a peak detector suits a duck. A tool that rides the gain in front of the compressor helps an uneven recording and fights the breaks of an electronic track.",
   "Left and right linked keeps the image still. Unlinked lets each side be corrected alone on a wide mix, and moves the image when it works hard.",
   "Linear phase is the usual choice for band splits on a sum, minimum phase for single sounds, see band-splits-and-phase. Leave oversampling off on top of linear phase: both put a small ramp in front of each hit.",
-  "Oversampling reduces mirrored tones. The gain is small, a little larger under heavy limiting. While you work it only costs computing power.",
+  "Oversampling reduces mirrored tones, mostly under heavy limiting. While you work it only costs computing power.",
   "The program mostly dithers at the export: leave the dither in the limiter off then. A filter against DC offset is only for waves that sit above or below the zero line.",
-  "Self mastering is above all listening: name what is wrong and mend it in the mix. Half an hour to an hour of corrections there saves the problems that pile up here, and a mastering engineer can add character in place of repairs.",
-  "A limiter is set right when you hardly hear it at matched level, even with a lift of 10 to 12 dB. Compare several limiters at the same amount of reduction.",
-  "Match levels by hand before you compare: automatic make-up gain is not reliable. Notches fail on moving notes, so make only wide and shallow moves. If an EQ lift and a warm compressor together give boom, lower the lows on the way in."
+  "Self mastering: name what is wrong and mend it in the mix. Half an hour to an hour of corrections there saves the problems that pile up here, and a mastering engineer can add character in place of repairs.",
+  "A limiter is right when you hardly hear it at matched level. Compare several at the same amount of reduction.",
+  "Automatic make-up gain is not reliable, match by hand. Notches fail on moving notes, so make only wide and shallow moves. If an EQ lift and a warm compressor together give boom, lower the lows on the way in."
  ],
  "related": [
   "levels-and-loudness",

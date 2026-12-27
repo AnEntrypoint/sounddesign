@@ -7,7 +7,7 @@
  "why": "A live voice restarts its phase, filters and envelopes on each note, and small differences there are heard as weak hits. A file starts the same way each time. The envelope of the sampler then shapes only length and level, so a long body and a clean end are possible together.",
  "steps": [
   "Finish the voice: phase in order, transient and band shaping done. Switch off ducking and any EQ tuned to one note, leave the overall EQ on, no heavy EQ before the print.",
-  "Write one note per beat in semitone steps over two octaves from A1 or D, with gaps so that tails end. Channel at unity, peaks at -6 to -1 dB.",
+  "Write one note per beat in semitone steps over two octaves from the lowest root you use, A1 or D1 for example, with gaps so that tails end. Channel at unity, peaks at -6 to -1 dB.",
   "Print. Print once more with the filter 20 to 30 % more open and a longer decay: the hard layer.",
   "Effects delay the print a little. Slide the whole file once so that the first attack sits just behind the grid line, and only then cut on every beat.",
   "Set each start on the zero crossing just before the first jump. Drop each slice on its own key, EVERY semitone its own file.",
@@ -22,7 +22,7 @@
    "range": "3 to 36 notes",
    "below": "stretched notes change length, speed and tone",
    "above": "work for nothing",
-   "moves": "an octave up a sample lasts half as long and the punch is gone",
+   "moves": "an octave up a sample lasts half as long and the punch is gone. For wide ranges use the synth or one cycle, see variants",
    "basis": "several"
   },
   {
@@ -105,7 +105,6 @@
  ],
  "notes": [
   "Two or three such basses serve many tracks. Name them by key, tempo and character.",
-  "A bass note played as a sample changes its envelope with the pitch: an octave up lasts half as long, and the fine punch is gone. Play it from the synth, from one sample per key, or as one cycle with new envelopes.",
   "With evenly spaced notes in the file a sampler that cuts into equal slices does the mapping in one move: 32 notes a semitone apart, 32 slices, 32 keys from the lowest note up."
  ],
  "related": [

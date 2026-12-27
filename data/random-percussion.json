@@ -78,6 +78,15 @@
    "above": "tired ears",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Level under the regular drums",
+   "sweet": "6 to 10 dB lower",
+   "range": "3 to 18 dB lower",
+   "below": "covers the snare",
+   "above": "not missed when muted",
+   "moves": "more room in a break",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -123,7 +132,7 @@
   },
   {
    "name": "A whole library on the keys",
-   "change": "Load up to 88 random one-shots, one for each key, of which 5 to 6 octaves are useful. All of them get the SAME envelope: attack 0, sustain 0, decay 30 to 90 ms, so only the front of each is left. That one envelope makes unrelated samples a kit. Play them by an arpeggiator in random order over many held keys, or by a random row of up to 64 steps with swing and a part of the steps taken out. For a version in key send the result as the voice into a vocoder with a tuned synth side. Estimate: the ms."
+   "change": "Load up to 88 random one-shots, one for each key, of which 5 to 6 octaves are useful. All of them get the SAME envelope: attack 0, sustain 0, decay 30 to 90 ms, so only the front of each is left. Play them by an arpeggiator in random order over many held keys, or by a random row of up to 64 steps with swing and a part of the steps taken out. For a version in key send the result as the voice into a vocoder with a tuned synth side. Estimate: the ms."
   },
   {
    "name": "Eight random hits, one family",
@@ -139,11 +148,11 @@
   },
   {
    "name": "Ear candy without a key",
-   "change": "A chosen set of short, noisy sounds with hard fronts and no pitch, in a pattern that renews itself all the time. Clipper, multi-effect, clipper. It fits every key. The choice of sounds is the work, the order is left to chance."
+   "change": "A chosen set of short, noisy sounds with hard fronts and no pitch, in a pattern that renews itself all the time. Clipper, multi-effect, clipper. It fits every key."
   },
   {
    "name": "Slices in random order",
-   "change": "A drum loop, normalised and cut at every hit, one slice per key. Sixteenths with random pitch over four octaves: the order is chance. A held random value at 1/16 on the pitch of the slices, 2 to 5 semitones (estimate). Low cut just above 250 Hz, a dark echo with some noise and wobble. Print a while, keep the best bars as fills."
+   "change": "A drum loop, normalised and cut at every hit, one slice per key. Sixteenths with random NOTES over four octaves: each note calls another slice, so the order is chance. A second held random value at 1/16 tunes the slices, 2 to 5 semitones (estimate). Low cut just above 250 Hz, a dark echo with some noise and wobble. Print a while, keep the best bars as fills."
   },
   {
    "name": "Slices on rings",
@@ -164,6 +173,10 @@
   {
    "name": "Hits that melt into each other",
    "change": "Pairs of zaps and effect hits in a sampler that blends their spectra. A SMOOTH random, 0.3 to 2 Hz (estimate), moves the blend, so that each hit lies somewhere between two sounds, while length and pitch go in steps. Without such a sampler crossfade two layers of equal length by the same random."
+  },
+  {
+   "name": "One voice, another drum on each hit",
+   "change": "A digital oscillator with 4 to 8 drum models. On each hit one held random value picks the MODEL, a second the pitch, 1 to 2 octaves, and each further setting, tone, decay, noise, gets a random source of its own, 20 to 60 % of its travel. No sequence: the main clock divided to 1/8 or 1/16, then a chance gate, 30 to 60 %, on one knob that you play. Behind it a glitch buffer that repeats and drops pieces, 20 to 40 % wet. Print, since no hit comes back. Estimate: all numbers."
   }
  ],
  "notes": [

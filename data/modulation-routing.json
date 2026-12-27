@@ -12,7 +12,7 @@
   "For steps draw a staircase between source and target, one stair for each allowed value. Let the last stair end just below the maximum and the first start just above 0.",
   "For a smooth target bend the curve: flat where the target sounds bad, steep where it speaks.",
   "Hold the value at the start of the note if it must not change while the note sounds.",
-  "Send a control first to one hub and from there to all targets. Then a hand, an LFO or a random value can take its place with one change.",
+  "Send a control first to one hub, a named control or an empty modulator that only passes the value on, and from there to all targets. Then a hand, an LFO or a random value can take its place with one change.",
   "If two sources go to one target set each to half, or the sum sticks to the limit.",
   "Last give the depth its own control, from still to full."
  ],
@@ -64,11 +64,11 @@
   },
   {
    "name": "Glide between stored positions",
-   "sweet": "slew at about 84 %, or 20 to 80 ms",
+   "sweet": "20 to 80 ms (estimate), about 84 % on a slew control in percent",
    "range": "0 to 200 ms",
    "below": "a hard switch",
    "above": "positions smear into a sweep",
-   "moves": "Estimate: the ms",
+   "moves": "a slew is a limit on how fast a value may change",
    "basis": "once"
   },
   {

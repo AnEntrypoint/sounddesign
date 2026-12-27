@@ -3,7 +3,7 @@
  "title": "Filter table pad",
  "section": "space",
  "summary": "A pad in which the gain of every partial is redrawn all the time by a table of spectral shapes. It sounds like a very slow, very complex phaser on a real instrument.",
- "choose": "Take it when a pad must sound organic and electronic at once, with inner motion that no single filter gives. For a plain warm chord use the evolving pad. If the synth has no spectral filter, build the bank of bands below or use a slow phaser on a unison saw.",
+ "choose": "Take it when a pad must sound organic and electronic at once, with inner motion that no single filter gives. For a plain warm chord use evolving-pad. If the synth has no spectral filter, build the bank of bands below or use a slow phaser on a unison saw.",
  "why": "An ordinary filter has one shape that moves along the frequency axis. Here the shape itself changes: each frame of a table is read as a gain curve over frequency, so different partials rise and fall at once. Rippled frames act like comb notches that travel, which the ear reads as phasing.",
  "steps": [
   "Take a tonal recording: one steady note of flute, piano or voice, 2 to 6 s, looped forward and back so that no end is heard.",
