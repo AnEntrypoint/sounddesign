@@ -200,7 +200,8 @@
   "Bend the modulator and not the carrier: a sine that passes a phaser-like warp gains overtones, and the tone gets richer at the same depth. Depth and warp both at 75 to 80 % were used for a lead.",
   "Sine-like sources give clear metal or bubbles without any filter. Harmonics in the modulator are a second tone control.",
   "A sine moved by a sine gives a wobble with few highs. Add a separate layer of noise or a looped click for the grit, and the top can be mixed for itself.",
-  "A short envelope on the harmonics of the modulator, by table position, makes a pluck out of a wobble."
+  "A short envelope on the harmonics of the modulator, by table position, makes a pluck out of a wobble.",
+  "An oscillator that feeds itself goes from sine towards saw and then noise: start at 5 to 15 %. Two that modulate each other at the same time are chaotic: one of the two depths stays small."
  ],
  "related": [
   "fm-ratios-and-operators",

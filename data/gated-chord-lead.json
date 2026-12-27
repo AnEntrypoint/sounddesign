@@ -137,6 +137,10 @@
   {
    "name": "Supersaw chords, gated and plucked",
    "change": "One saw with 5 to 7 voices. A free LFO of about 0.4 Hz moves the detune, 5 to 20 cents. Driven ladder low-pass, cutoff low, 300 to 800 Hz, opened by a falling ramp at 1/16. A second, rounder shape goes to the same cutoff, and a smooth random value, new each 2/16 and one way only, changes the depth of one of them, so the pluck differs from step to step. Level attack 50 to 200 ms and release 200 to 500 ms before the gate, like strings. Gate on 32 steps, blocks of three open steps against short ones. Echo, then a washy reverb with its filters open. Two rhythms on one chord: the gate in level, the filter in tone. Old uplifting full-on. Cents, Hz and ms are our estimate."
+  },
+  {
+   "name": "Gate by grain length",
+   "change": "A vocal phrase or any held sound. Reverb FIRST, so that it becomes one unbroken stream. Then grains at a fixed rate of 1/16, their size NOT locked to the tempo. A drawn row of 16 steps over one bar, one way only, moves the size: some steps long, some short, some half. The length of the grain is the length of the gate, so the groove lies in long and short and not in on and off. The depth of the row scales the whole pattern. Behind it an echo with much feedback, mixed low, in a unit of its own, and a trace of reverb."
   }
  ],
  "notes": [
@@ -144,7 +148,9 @@
   "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
   "A chord that changes key needs a bass that follows, and that sounds uplifting. Over a bass on one root keep the key change for the break. See melody-and-scale.",
   "Many gates start with a soft attack. For a percussive result take it down to just above a click, 0 to 2 ms on material without lows, and mix tied steps with short ones.",
-  "Move the depth of a gate from 0 to full and the chop grows out of the held note. Switching it on is abrupt."
+  "Move the depth of a gate from 0 to full and the chop grows out of the held note. Switching it on is abrupt.",
+  "To turn a gated synth into a full lead raise only the SUSTAIN of its envelope over a few bars: short pulses grow into a held note.",
+  "A gate mixed below 100 % leaves part of the held sound standing. Right for a legato lead that stuck out of a rhythmic part."
  ],
  "related": [
   "phaser-gated-lead",

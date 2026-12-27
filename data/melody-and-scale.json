@@ -69,7 +69,7 @@
    "below": "without the 1 it is plain minor",
    "above": "a 2 beside the 1 blurs the colour",
    "moves": "the 0 to 1 step is the colour",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Harmonic minor, semitones",
@@ -78,7 +78,7 @@
    "below": "with 10 in place of 11 it is plain minor",
    "above": "long notes on 11 demand the root",
    "moves": "the raised seventh, 11, is the spice",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Minor pentatonic, semitones",
@@ -210,6 +210,14 @@
   {
    "name": "New voicing for the break",
    "change": "The same chord notes, some of them moved to other octaves. A break version without leaving the harmony."
+  },
+  {
+   "name": "Chord from a cluster",
+   "change": "One key makes all twelve semitones above it. Remove the notes that are not in the scale, or move each to the nearest third or fifth of it: automatic chords. Order: make the notes, snap to the scale of C, transpose to the key of the track at the end."
+  },
+  {
+   "name": "One changed note for the main line",
+   "change": "Bass, chords and stabs stay on the root in plain minor. Only the main lead gets one note changed, a half tone from the root: in C either D becomes C sharp, or A sharp becomes B. A line that comes to the root from above takes the first, one that comes from below or uses the seventh takes the second. Write it in plain minor, copy the clip, change the note in the copy and compare. It sticks out of the mix without more level. Always resolve it on the root."
   }
  ],
  "notes": [
@@ -229,7 +237,8 @@
   "Write in C and shift the whole player or channel, +7 for G. Transposing clip by clip ends in mistakes.",
   "Let the keys choose where a sequence STARTS, restart on, while the pitch stays. Jamming then gives phrases that are always in key. Start on the next quarter for loose playing, on the next bar or two for a safe stage.",
   "Colour the notes by name and show the notes of the scale: from far off you see how often root and third return, and wrong notes stand out.",
-  "Playing keys that transpose a running pattern of three notes works as an arpeggiator."
+  "Playing keys that transpose a running pattern of three notes works as an arpeggiator.",
+  "One change of mode in a section is enough, after a harmonically plain part, and then back. Much harmony draws attention from the rhythm. Changes far from the root are hardly noticed over a bass on one note."
  ],
  "related": [
   "quantised-slide-lead",

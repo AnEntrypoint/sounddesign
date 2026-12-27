@@ -193,7 +193,9 @@
   "Speech rhythm is as telling as the vowels. Uneven lengths sound more like talking than a perfect filter does.",
   "Two peaks at a fixed distance are enough for a vowel. Many exotic filters are plain ones combined.",
   "A formant filter with a cutoff of its own: start with the source 1 to 2 octaves down and the cutoff at the very bottom, and let the modulation open it. More harmonics lie under the peaks and the move has its full range.",
-  "Vowels without any filter: draw the levels of the partials with two humps and move the humps. See additive-synthesis."
+  "Vowels without any filter: draw the levels of the partials with two humps and move the humps. See additive-synthesis.",
+  "For a lead in the background: vowel filter with strength and a random value on the vowel, chorus, distortion, echo, and a lift in the low mids. A formant filter that lets only its middle band pass talks most clearly. Types that keep lows and highs sound more real and talk less.",
+  "An echo that suits a vowel lead: a dotted eighth made of two taps, spread left and right, behind a light feedback or movement distortion."
  ],
  "related": [
   "choir-and-vocal-pad",

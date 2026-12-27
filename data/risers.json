@@ -223,6 +223,14 @@
   {
    "name": "Melody that speeds up",
    "change": "A simple riff whose playback speed is free, in ms and not in steps. Raise it slowly through the build, from sixteenths to three or four times that rate by our estimate, until the drop. Common in psytrance. Random order of the notes on each sixteenth is a variation."
+  },
+  {
+   "name": "Growl as a riser stab",
+   "change": "Take the growl of the track. Slow its LFO down to one single rise over 1 to 2 bars, high-pass at 300 to 600 Hz so that only the crunchy top stays, large reverb. The bass patch has become a fill in the same family of tone. The numbers are our estimate."
+  },
+  {
+   "name": "Kick and lead slice in one loop",
+   "change": "Print a kick together with a short slice of the lead as one file. Loop it and raise its playback speed: it begins as chops in sixteenths and ends as a riser. Make versions with a filter and with echo. Lay a kick in a long reverb and a normal noise riser beside it."
   }
  ],
  "notes": [

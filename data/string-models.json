@@ -206,7 +206,9 @@
   "Imitate what the player's body moves, for example the hand position or the mouth, and give that one movement to one filter.",
   "Noise through an open filter is a hat. The same noise through a tuned loop is an instrument.",
   "Two loops tuned a few cents apart beat like a real pair of strings.",
-  "A natural string gets darker while it rings. Full brightness to the end sounds synthetic, so let the loop filter or a falling low-pass follow the decay."
+  "A natural string gets darker while it rings. Full brightness to the end sounds synthetic, so let the loop filter or a falling low-pass follow the decay.",
+  "A touch on the string at half of its length with no gap doubles the pitch. At a third you get an octave and a fifth, at a quarter two octaves: flageolets without a new tuning.",
+  "Choose the striker as carefully as the string. A closed hat gives a bright tick, a kick with its decay cut a dull knock, a cloud of grains a bowed or rolling surface. The string gives the note, the striker the rhythm and the front."
  ],
  "related": [
   "plucked-strings",

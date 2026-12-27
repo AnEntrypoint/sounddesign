@@ -155,13 +155,22 @@
   {
    "name": "Acoustic front on an electronic body",
    "change": "A synth kick with little click, plus two takes of a real kick: one cut to its front by a short envelope, one to its body by a longer one. An EQ of its own for each. Then treat the group as one kick: transient shaper with more attack, a touch more sustain and a much shorter release, which also cleans a furry tail. Take the added peak back with a trim. Broad EQ toward your reference. Last a limiter: gain up, ceiling down until front and body are even. For organic psytrance."
+  },
+  {
+   "name": "Click over clipped drums",
+   "change": "Heavy clipping gives tone and flattens the front. Lay a short, clicky sample on top, low in level, and clip once more so that the peak is the same as before: more punch at the same volume. Over a kick take a click without a sine in it or shift it by a little, or the two cancel. Adding is mostly better than replacing, since a swap leaves a small dip that is heard."
+  },
+  {
+   "name": "One click for the whole groove",
+   "change": "The same click texture on kick, snare, bass and lead: they seem recorded in one room. Vary all the rest: the snare gets extra noise and reverb, the kick stays dry, the bass is a sine with a little noise and a soft clip under it."
   }
  ],
  "notes": [
   "Look at the click on a scope with a high zoom. In a recording the large round waves are the object and the small spiky ones are the room. Cut where they turn spiky.",
   "Two kicks can also be blended by their settings instead of by their sound. Crossfading audio gives two drums, moving the settings gives one drum between them.",
   "The bass can take over a little of the click: a rise of 1 to 2 dB in the bass near the main tone of the click makes both read as one body.",
-  "Give each layer one job: front, body, or sub and tail. Trim and equalise it for that job, then process the group as one. Layers without a job mask each other."
+  "Give each layer one job: front, body, or sub and tail. Trim and equalise it for that job, then process the group as one. Layers without a job mask each other.",
+  "The figures for the click hold for a separate click layer. Measured on the finished kick the front may stand 0 to 4 dB above the body, since it is so short. It is the body that carries."
  ],
  "related": [
   "kick-synthesis",

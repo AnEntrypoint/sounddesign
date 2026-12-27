@@ -211,6 +211,22 @@
   {
    "name": "Typed word",
    "change": "Some synths speak a typed word into a table: position is then the playhead of the word. A ramp of ONE bar that rises once per note says it at normal speed. Bend or lower the ramp and parts are stretched, repeated or left out. One to two octaves down, a formant filter behind it for more vowel. Clear words are not the aim, speech tools do that better: scan it in another order or rhythm, for example as hits that echo the vocal of the track."
+  },
+  {
+   "name": "FM from your own recording",
+   "change": "Cut a short, steady tone out of a recording, turn it into a table with the phases of all frames aligned, and use it as carrier or as modulator against a plain second oscillator. Only tones without pitch movement and with many overtones are worth it: a source that turns out to be nearly a sine gives nothing."
+  },
+  {
+   "name": "Scrubbed cycles behind a gate",
+   "change": "A sampler loops single cycles, the left wave another one than the right. Move the place by hand or by a random value. Behind it first a repeat or glitch effect, then a gate at 1/16, which gives the rhythm back."
+  },
+  {
+   "name": "Sine to one rich frame",
+   "change": "Frame A a sine, frame B the single best frame of a rich table. A plain crossfade of level often works best, and an LFO moves it. Soft clip. If the synth has clusters, raise only groups of partials about certain octaves, and use only the settings that stay in tune. A low-pass or a drawn vowel curve behind it. A full bass with a sine at rest."
+  },
+  {
+   "name": "Voice as a lead or a robot",
+   "change": "A vocal sample as a table, the used part narrowed to a short, even stretch, so that a sweep passes only a few overtones at nearly equal level. One voice, legato, position moved, effects behind: a singing lead. For a robot growl add FM from a silent oscillator with a harmonic row, whose pitch sets the speed of the wobble, and a skew that borrows harmonics from other frames. The pitch stays steady in both, so they can play a tune."
   }
  ],
  "notes": [
@@ -226,7 +242,9 @@
   "A table that is flat in its first frame can still be a strong FM source further in. Scan it to the end before you judge it.",
   "Before you build a table load a saw or square and move one warp control. That is often enough. Inside a table you can give the warp another value on each key frame, for example none, much, none: a phase wobble that comes back to its start.",
   "Keep one plain sine beside a complex moving table. It holds pitch and weight at the positions where the table loses the note.",
-  "How to draw a cycle and correct its spectrum: see additive-synthesis."
+  "How to draw a cycle and correct its spectrum: see additive-synthesis.",
+  "Fast scans through many sampled frames flutter like a flute. Align the phases, keep only a few key frames and crossfade between them: smoother, with less detail.",
+  "For a table take a small, EVEN part of a sample, for example one vowel. A whole word runs through loud and quiet frames."
  ],
  "related": [
   "all-pass-dispersion",

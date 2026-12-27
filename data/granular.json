@@ -197,6 +197,18 @@
   {
    "name": "One noise layer, one tone layer",
    "change": "For live scenery. Layer one a real recording such as rain or leaves, layer two a pitched, restless one. Size and repeat rate of the grains on one two-way control. The read point still, or moved by a sine or a smoothed random. Each new grain jumps to another octave and another note of a minor or harmonic minor scale: any recording becomes an arpeggio in key. A second two-way control closes the filter while the reverb grows, so the sound walks away. Bring either layer in under a synth part by hand."
+  },
+  {
+   "name": "Held note, new melody",
+   "change": "The source is itself a sequence or a riff in key. Hold one note, random position: other steps of it are played, and a new melody comes out by itself. Shimmer suits deep sources with many harmonics, see shimmer-reverb."
+  },
+  {
+   "name": "Loop mangler",
+   "change": "Any source, grain rate locked to 1/16. A drawn stepped LFO on the position is the order of the slices: draw another shape and you have another loop. Good sources are a long take of a wobbling FM line or a row of quite different hits. One held root note plays the whole layer. More LFOs on size, pitch and pan."
+  },
+  {
+   "name": "Cutting window",
+   "change": "A noisy file of chopped voice. Window with a hard start and falling end, all random spread OFF: each grain repeats the same, and you get a clear, cutting buzz with rhythm. The same file with a soft window and spread on place and pan is a wide pad. Echo and a very long reverb for both. A hard window together with spread is messy."
   }
  ],
  "notes": [
@@ -208,7 +220,9 @@
   "Order for chance: place first, then pan, length, level. Pitch last, and for pads only some cents.",
   "What each control does: number of grains is thickness, size is smooth or buzzy, wander goes from synth to pad, a centred window is smooth, a skewed one plucky or reversed.",
   "Take a recording with changing events. One that sounds the same all through gives nothing when the place moves.",
-  "No material for a background? Print parts of the track and play them in grains. They fit in key and colour at once."
+  "No material for a background? Print parts of the track and play them in grains. They fit in key and colour at once.",
+  "To find ambiences hold one key, walk slowly through the position and record. A long file with change inside is worth more than a short clean one.",
+  "Another cure for noisy files without one key: let an analysis find the moments that have a clear pitch, cut out only those and put each on its own key. It works for speech, chops and loops. Atonal material gives nothing, so take another file. After moving a region check it against a reference tone."
  ],
  "related": [
   "granular-cloud-pad",

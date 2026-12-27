@@ -139,6 +139,10 @@
   {
    "name": "Metal donk",
    "change": "An additive wave into an FM stage whose modulator stands one step higher in ratio than for a round tone, 2 or 3 by our estimate. Then a decay per partial, short at the top. Order counts: FM first and decay behind it keeps the metal to the end of a clean pluck, and that is the donk. Decay first makes the FM die with the note, a dull tail."
+  },
+  {
+   "name": "Ugly modulator",
+   "change": "A sine as carrier. The modulator is a hand-drawn, irregular wave: two or three such drawings with a morph between them. Ratio in octaves, the modulator one octave up to begin with. Phases of the partials reset. The number of partials serves as a low-pass, fewer for a darker bass, 16 to 40 by our estimate. Soft clip in the oscillator, then a chorus with speed and depth near zero for a little tail, then a waveshaper and a filter that moves. The rougher the drawing, the more texture: the quickest way to a growl."
   }
  ],
  "notes": [

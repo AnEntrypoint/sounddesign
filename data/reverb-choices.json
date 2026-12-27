@@ -212,6 +212,10 @@
   {
    "name": "Distance as an arrangement",
    "change": "Draw the reverb mix of the lead: high in the break, where it stands far away, 40 to 60 % by our estimate, then slowly down to about 20 % as it takes the front."
+  },
+  {
+   "name": "Three ducked sends",
+   "change": "Small, medium and large, each with an EQ in front and behind, all under the same soft duck from the kick. Any new sound can then be sent there without a later clash. Percussion gets a room of its own."
   }
  ],
  "notes": [
@@ -230,7 +234,8 @@
   "reverse-and-swell",
   "lead-layering",
   "rave-stab",
-  "impacts"
+  "impacts",
+  "shimmer-reverb"
  ],
  "terms": [
   "reverb",

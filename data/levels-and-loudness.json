@@ -175,7 +175,9 @@
   "Loudness fools every comparison. 1 dB more always sounds better.",
   "A hidden layer can sit very low: a plain saw with a large reverb once in a phrase does its work 20 dB down.",
   "If dial positions change the loudness by more than 6 dB, cap the dial.",
-  "The sweep of a resonant filter changes level by many dB. Even it out at the source."
+  "The sweep of a resonant filter changes level by many dB. Even it out at the source.",
+  "Another taught start: kick peak -2 dB, bass about -12 dB, percussion lower. It is for writing without a limiter and only right when front and body of the kick are about equal. A kick with a click 10 dB over its body has its body at -12 dB with the same meter reading, and nobody hears it. The start with both near -12 dB is for a mix that keeps headroom and for a bass matched in phase.",
+  "Cure peaks on the sound that makes them. A limiter on the sum that catches one hot click also pumps the bass and everything else."
  ],
  "related": [
   "kick-and-bass-fit",

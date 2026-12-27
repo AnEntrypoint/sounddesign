@@ -131,7 +131,7 @@
   },
   {
    "name": "Overblow",
-   "change": "A control moves the read point of the recording to a spot rich in harmonics and nearly stops the random. An envelope that starts there and falls to the middle gives the initial puff."
+   "change": "A control moves the read point of the recording to a spot rich in harmonics and nearly stops the random. An envelope that starts there and falls to the middle gives the initial puff. Record or pick a note for this: one that begins plain and ends in blown, nearly distorted overtones. Its grains follow the keys, and the place in the file is then a wheel for how hard the player blows, forward is harder."
   },
   {
    "name": "Octave flute",
@@ -156,6 +156,14 @@
   {
    "name": "Pan pipe from a struck metal",
    "change": "The same split of a hand pan hit, but the noise part is rebuilt too, as pitched noise that follows the keys, and turned up to 6 to 12 dB under the tone. Pitched noise is the breath, the pure tone is the pipe."
+  },
+  {
+   "name": "Noise through a note and a wave shape",
+   "change": "No oscillator, only noise. First a comb or resonator with 100 % key tracking and a ring of 100 to 400 ms: it gives the pitch. Behind it a filter whose curve is the row of overtone levels of a recorded instrument, read from a table and also following the keys: it gives the wave shape. Slow attack of 30 to 100 ms for a pan pipe, 0 ms for a marimba, a brassy frame for a horn. Moving the frame changes the player, another table the instrument. Lower the fundamental in the curve and only the breathy overtones stay. The ms are our estimate."
+  },
+  {
+   "name": "Stabs and swells on the wheel",
+   "change": "A string model with a bow. It needs more attack, more release and more energy fed back than the plucked setting. Put bow pressure on a wheel and hold the note: small quick moves are a staccato rhythm, slow ones long strokes."
   }
  ],
  "notes": [

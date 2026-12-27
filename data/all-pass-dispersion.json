@@ -171,13 +171,23 @@
   {
    "name": "Haze in front of a space",
    "change": "A plain saw into an effect that is chorus, all-pass smear and reverb at once, close to a spring. The smear turns the attack into a small boing and gives depth without a long tail. Behind it grains and a reverb. Or split the signal: half to the haze, half to the grains. Side by side both stay clear, in a row they are one blurred cloud. Try both before you add another device."
+  },
+  {
+   "name": "Smear in front of the hit",
+   "change": "The chain runs backwards in time: reverse the drum, send it through the all-pass chain, 6 stages or more at one frequency, reverse again and move it back into place. The tail stays normal and the front is drawn out before the hit, a swoop into it in place of the pew behind it. For impacts, odd kicks and snares. Normal drums keep the forward version or none."
+  },
+  {
+   "name": "Wobble on a long raw wave",
+   "change": "One long note through the backwards chain is only a little unsteady. Put it in the loop of an echo with a small shift of pitch, and each round smears more."
   }
  ],
  "notes": [
   "A spectral smear and an EQ are independent. Decide the tone first, then the phase.",
   "A linear-phase EQ is not the answer to phase shift on bass, since it rings before the note.",
   "Any steep crossover or high-pass on a bass is also a small disperser, wanted or not.",
-  "Saturation behind a dispersed wave reacts more gently, since there is no single peak."
+  "Saturation behind a dispersed wave reacts more gently, since there is no single peak.",
+  "Turned polarity is no reversed phase. It puts the wave upside down and sounds the same alone. A reversed smear changes the order in which the frequencies arrive, and that is heard.",
+  "A live tool that rings in front of the sound needs delay, 743 ms for one unit in one case. Two in a row can pass what the host can correct. Print and place it by ear."
  ],
  "related": [
   "bass-phase-and-click",

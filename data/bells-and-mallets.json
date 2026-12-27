@@ -159,13 +159,22 @@
   {
    "name": "Glossy metal pluck",
    "change": "A sine or simple wave, phase modulated by a second one whose ratio is a high whole number, 7 to 14 by our estimate, locked to the pitch of the first. Level: decay 200 to 500 ms, little sustain. A much tighter envelope, 20 to 60 ms, on the modulation, a third small one on pitch or level of the modulator at the start. A slow random value of 0.2 to 1 Hz detunes the modulator in Hz and fades in only after the strike: exact at the front, alive in the tail. Velocity to the modulation and to the level. Ping-pong echo at dotted 1/8, reverb. The times are our estimate."
+  },
+  {
+   "name": "Mallet from partials",
+   "change": "8 to 24 drawn partials, slightly out of whole multiples, 0.3 to 2 %, high ones short. Only one effect: a long, diffuse reverb close to a dense echo. The numbers are our estimate."
+  },
+  {
+   "name": "Metal pluck under pressure",
+   "change": "One heard sine. Two silent oscillators move its phase, both at ratios that are no whole numbers. Two separate envelopes of different length: a short one of 20 to 60 ms is the strike, a long one of 300 to 900 ms the body. Some release on the level. Strength sets level and FM depth, and pressure adds to the same amount, so a note can swell after its hit. Bend the response curve: with a straight one soft notes were too strong and loud ones too weak. The ms are our estimate."
   }
  ],
  "notes": [
   "Velocity belongs mostly on the level of the upper group and on exciter brightness, only a little on decay. The fundamental stays strong when played softly.",
   "Doubling a resonator in series makes it ring longer. It is worth it only for the low partials.",
   "Bouncing a tuned metal recording an octave lower changes a tongue drum into a hand pan.",
-  "Struck tuned stones, as in a stone xylophone, are a rare tuned colour: a dry high knock with a short note, between wood and glass. Rebuild it with a bar model, ring 100 to 400 ms by our estimate."
+  "Struck tuned stones, as in a stone xylophone, are a rare tuned colour: a dry high knock with a short note, between wood and glass. Rebuild it with a bar model, ring 100 to 400 ms by our estimate.",
+  "A bell whose pitch slides is impossible in nature, since the body would have to change its size. The ear feels it as magic. A slow bend of single notes on a struck tone is a psychedelic effect of its own."
  ],
  "related": [
   "fm-ratios-and-operators",

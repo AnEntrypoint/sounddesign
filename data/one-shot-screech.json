@@ -167,6 +167,10 @@
   {
    "name": "Print and crush",
    "change": "Print the shot, then lower its sample rate with a moving low-pass in front. See crushed-formant-squelch."
+  },
+  {
+   "name": "Three sines, no effects",
+   "change": "A chain of three sines, each moving the phase of the next. The third is what adds the noisy, sparkling tones round the ring: two sines give only a plain ring. If there are only two operators give the modulator a slightly richer wave than a sine. Depth on a one-shot curve that falls in 100 to 400 ms, one step per octave for the ratios to begin with. The numbers are our estimate."
   }
  ],
  "notes": [

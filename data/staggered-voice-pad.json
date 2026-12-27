@@ -125,6 +125,10 @@
   {
    "name": "Eight circuits",
    "change": "One plain oscillator, no unison. Eight voices taken in turn, each with its own FIXED offsets: tuning up to 3 cents, pan, cutoff 1 to 4 semitones, envelope time 5 to 20 %. A very small vibrato whose speed and depth also differ per voice. Very quiet static noise in front of the low-pass roughens it. Velocity raises the sustain of level and filter. A little soft clip, echo, reverb. Play six-note chords, rather slow: with eight voices for six notes the same chord lands on other voices each time. For a plucked sequence use the same voices with short envelopes and no other movement, every step then comes from another circuit. Cutoff and time offsets are our estimate."
+  },
+  {
+   "name": "Voices that open in turn",
+   "change": "A plain saw into a low-pass. Its cutoff is moved by a slow, smooth random, and EACH VOICE has its own: 0.05 to 0.3 Hz, 12 to 30 semitones, one way up from the rest. While one note of the chord opens another closes, so a held chord moves inside. EQ, a short widener, echo, reverb. The numbers are our estimate."
   }
  ],
  "notes": [

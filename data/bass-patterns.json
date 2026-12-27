@@ -180,6 +180,10 @@
   {
    "name": "Chance writes, you edit",
    "change": "Put all cells in one group, all in key, and play a random one on each beat. A new one only every four beats is less lively. Record some minutes, keep the exact bars that groove, delete the rest, correct single notes by hand."
+  },
+  {
+   "name": "Offbeat to roll without a fade",
+   "change": "Copy the offbeat pattern and fill the gaps with the notes of the roll. Their strength climbs over 4 to 8 bars, by our estimate, from nearly nothing to full. No audio fade and no second track."
   }
  ],
  "notes": [

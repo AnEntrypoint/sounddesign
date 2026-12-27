@@ -165,7 +165,7 @@
   },
   {
    "name": "Raised feedback",
-   "change": "The delay on the lead gets more feedback in the last bar and falls back on the first beat."
+   "change": "The delay on the lead gets more feedback in the last bar and falls back on the first beat. Taken further on an acid line, feedback and mix both rise until only echoes are left: the line dissolves and the next part enters."
   },
   {
    "name": "Spectral fade back",
@@ -190,13 +190,22 @@
   {
    "name": "Drums through a heavy space",
    "change": "The drum loop through a granular and reverb chain for the last 1 to 2 bars, then back to dry on the drop. Strong contrast for no writing. The length is our estimate."
+  },
+  {
+   "name": "Drawn tape stop",
+   "change": "Draw the playback speed over a buffer: a flat line is normal, a ramp down to zero is a tape stop, a ramp up a start. Bend only the last slot of the bar, 1/4 to 1/2 a bar by our estimate, so that the groove stays. A curve that falls slowly first and then fast sounds like a real machine."
+  },
+  {
+   "name": "Lead that takes over a slowing gate",
+   "change": "In the break a gated pad slows down. Put one hit of the coming lead on top of each of its pulses by hand. The pulses drift apart, the lead stays and takes over at the drop. The bass pattern may change in the same place: time seems to stand still and the ear has lost the grid."
   }
  ],
  "notes": [
   "Check both directions of a change. Moving to flat may flow while flat to moving needs a link.",
   "Slowing or speeding of anything (repeats, wobble, loop length) is understood by all listeners, since falling and rolling things behave like that.",
   "For sweeps use the sample rate, since its mirrored tones move. For grit use bits.",
-  "Print the output of a random effect chain, cut the good bars and set them beside the clean beat. Do not leave the chaos live over the track."
+  "Print the output of a random effect chain, cut the good bars and set them beside the clean beat. Do not leave the chaos live over the track.",
+  "Kick, bass and percussion in one bus with ONE control for filter and effect: the way into a break is then one line of automation."
  ],
  "related": [
   "risers",

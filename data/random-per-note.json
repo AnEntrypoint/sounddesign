@@ -123,6 +123,11 @@
    "hear": "The good pass is gone",
    "cause": "free random is new on each pass",
    "fix": "render, or store the values as velocities or per-note data in the clip"
+  },
+  {
+   "hear": "A pad with random sounds like a wah pedal",
+   "cause": "one random source for all voices moves the whole chord",
+   "fix": "a separate source per voice for pads and scenery. The shared one is right for rhythm, leads and bass"
   }
  ],
  "variants": [
@@ -188,7 +193,9 @@
   "Set the direction: one way keeps the value as the lowest point, both ways moves around it. Random pitch that only goes up sounds one-sided.",
   "After some trials draw the steps you liked as a fixed shape over one or more bars. Good moments then come back, and accents fall where the groove needs them.",
   "If one random value moves all targets by the same rule the sound only goes from less to more. Give each target its own curve.",
-  "The simplest chance control: a random value that goes both ways, sent to a target that can not go under 0. About half of the notes stay untouched. Shift its centre to change the odds."
+  "The simplest chance control: a random value that goes both ways, sent to a target that can not go under 0. About half of the notes stay untouched. Shift its centre to change the odds.",
+  "The shape of the random matters: square jumps, rounded drifts, triangle and ramp lie between. Square and rounded are used most. A random curve fired once per note is a new odd envelope each time.",
+  "A free pitch or tone becomes usable when a strict gate at 1/16 stands behind it: the content is free, the time is not."
  ],
  "related": [
   "random-fm-line",

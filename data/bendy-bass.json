@@ -172,6 +172,10 @@
   {
    "name": "Synced dive",
    "change": "The same bass cut to one oscillator, no noise, no layers, filter still and slightly more open for body, ducker off. One held root note. A falling ramp locked to the tempo goes to the coarse pitch, one way only, depth typed in as exactly 24 semitones. One turn lasts 1/2 bar. Bend the ramp so that it falls fast and then settles near the note, with a short flat piece at the end exactly on the root. The listener then hears the root before kick and bass return, and the join sounds meant. The patch fits every tempo."
+  },
+  {
+   "name": "Foghorn",
+   "change": "A wave between sine and saw with a squeezing phase warp that moves. Long level envelope, 0.6 to 2 s, a clear fall of pitch at the start, 5 to 12 semitones in 60 to 200 ms. One low-pass in the voice and another behind it, both moving. Much distortion and compression, then echo and reverb. Without the effects it is only a long drum machine bass, with them a brass horn: for slow, tribal places and breaks. The numbers are our estimate."
   }
  ],
  "notes": [

@@ -167,7 +167,8 @@
   "Write with lively strengths first, then compress their range until the differences read as expression and not as missing notes.",
   "Strength to ring time or damping of a resonator feels more real than strength to level alone. Striking a model harder is more natural than turning it up.",
   "Switch strength and chance off while you set a patch, and give them back at the end.",
-  "With depth both ways round the set value, hard notes go above it and soft ones below. Always leave a floor."
+  "With depth both ways round the set value, hard notes go above it and soft ones below. Always leave a floor.",
+  "Strength to level alone is stiff. Multiply strength with pressure and a note can swell after its attack. Put a curve between hand and parameter before you blame the patch."
  ],
  "related": [
   "envelopes",

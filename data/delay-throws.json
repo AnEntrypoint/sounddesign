@@ -241,7 +241,8 @@
   "A live part and its printed or cut copy belong in one group with one echo and one reverb. Automate each before the group. The change from one to the other is then seamless.",
   "Automate the SEND and not the wet mix. A mix that opens reveals echoes that were already running, and cuts the tail when it closes. A send catches only what is played while it is open. Returns stay fully wet, or a dry copy adds level.",
   "Where the send is taken matters. In front of the filter: bright and even, for steady dub echoes. Behind it: follows the sound, for a room that darkens with the lead.",
-  "When the delay time moves, a repitch mode bends the pitch like tape, for movement you shall hear. A crossfade mode is soft and close to a reverb, for changes nobody shall notice."
+  "When the delay time moves, a repitch mode bends the pitch like tape, for movement you shall hear. A crossfade mode is soft and close to a reverb, for changes nobody shall notice.",
+  "Echo and reverb beside the voice with their own send levels, moved a little by chance, give changing depth without automation."
  ],
  "related": [
   "reverb-choices",

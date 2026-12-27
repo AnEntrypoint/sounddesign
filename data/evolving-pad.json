@@ -189,6 +189,14 @@
   {
    "name": "One voice slides over the chord",
    "change": "Load the same pad twice and split the keys just above the chord, near F3. Below: the chord, several voices. Above: one voice, legato, long glide of 300 ms to 1 s, or an octave higher. The chord stands and one singing line of the same tone moves over it. The glide time is our estimate."
+  },
+  {
+   "name": "Deep pad from partials",
+   "change": "32 to 64 partials, the levels of the upper ones drifting slowly. Two hand controls stay on the spectrum while you play, one for brightness, one for the place of a hump. A granular effect behind it, then one or two very large reverbs. The dry sound alone is not finished, and that is right here. The numbers are our estimate."
+  },
+  {
+   "name": "One chord, three rooms",
+   "change": "Play one large chord through some pad sounds and print them. Give one print a long echo, one a large reverb, and reverse a third. They glue at once, since all hold the same notes, and each can enter in another place."
   }
  ],
  "notes": [
@@ -212,7 +220,8 @@
   "wavetables",
   "additive-synthesis",
   "multi-tap-echo",
-  "multisampling"
+  "multisampling",
+  "shimmer-reverb"
  ],
  "terms": [
   "pad",

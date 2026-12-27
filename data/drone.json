@@ -144,6 +144,14 @@
   {
    "name": "Drone with its own rhythm",
    "change": "See wave-switching: an oscillator below hearing rate is a pulse pattern, and two slow LFOs keep changing it."
+  },
+  {
+   "name": "Dust through resonators",
+   "change": "A recording of random clicks sent through a bank of resonators, then used as grain source. Large grains of 200 to 500 ms give the drone, small ones pulses. Random start point, some grains reversed, random pan. Play it lower than recorded, high-pass at 80 to 150 Hz because pitching down piles up lows, and a natural room for size. With small grains the random start writes a sequence. The numbers are our estimate."
+  },
+  {
+   "name": "One tone without end",
+   "change": "One single note, stretched ten times, printed and stretched again, several rounds. Then a drawn threshold over the spectrum: all that lies under the curve is cut, until only a few partials are left. Print a piece and play it as grains."
   }
  ],
  "notes": [

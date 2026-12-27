@@ -167,7 +167,13 @@
   "While you search with random steps store each good one in the next empty slot before you press again, and leave the original alone. Sister versions with the same routing can be switched at the bar line.",
   "Keep phrases that did not fit, together with sound, effects and automation, under a name. Wrong here may be right in the next track.",
   "Make your own neutral start patch: one saw, open filter, no envelope depth, short release, no arpeggiator, one layer. Hidden modes in a borrowed start patch cost time.",
-  "Try sounds with the real melody, arpeggio and key locked while the track plays. The line shows whether envelope and register fit, a held test note does not."
+  "Try sounds with the real melody, arpeggio and key locked while the track plays. The line shows whether envelope and register fit, a held test note does not.",
+  "Random search with a lock: fix the part that holds the pitch and roll all others. The results surprise and still play in key.",
+  "Put the root note at the START of a sample name. The list then sorts by key, and you can step through sources while the patch stays in tune.",
+  "Keep bare oscillator settings too, an FM source, a vowel, a dispersed bass, each with one or two controls. A new growl then takes a minute.",
+  "Know a small set of your own by heart. A gap in the track then calls up a sound in seconds. What works stays as it is.",
+  "A small sorted sample folder beats a large one: drums, one-shots, loops, own prints. Choose the folder first and only then roll the dice.",
+  "Sort by role: grid sounds that are held on the root and move by modulation, melodic leads that react to each note, one-shots, pads, sequences, effects. While writing you step through one folder only, and nearly every choice works."
  ],
  "related": [
   "what-makes-a-sound-good",

@@ -158,6 +158,10 @@
   {
    "name": "Talking drop",
    "change": "The first beats belong to bass and voice in turn. See call-and-response."
+  },
+  {
+   "name": "Almost nothing before it",
+   "change": "Build up, then for the last beats only one quiet atmosphere, then the beat. It seems much louder than after constant noise. Cut pads exactly on the bar line. A printed file does that cleaner than the release of a synth."
   }
  ],
  "notes": [
@@ -166,7 +170,9 @@
   "Test it at low volume. If the drop only works loud, the arrangement is not doing its part.",
   "Let single notes or vowels of the coming hook appear sparsely in the section before. The drop then answers a voice the ear already knows.",
   "Put all energy into the main drop first. Then copy its bass and drums to the left and take parts away for the section before.",
-  "Stretch the build one or two bars beyond the expected end, with a fragment of the bass in it."
+  "Stretch the build one or two bars beyond the expected end, with a fragment of the bass in it.",
+  "Let the groove settle: in the first round only kick, bass and one or two atmospheres. The main lead comes in the second round. Avoid the stack where a new layer arrives every four bars.",
+  "Repeat a shortened slice of the lead through the build and play it whole at the drop."
  ],
  "related": [
   "tension-and-release",

@@ -199,7 +199,8 @@
   "At a rolling bass the kick should be over well before the offbeat eighth. A longer one runs into the bass and booms.",
   "A longer or newly tuned kick needs a new ducking curve. Check the first bass note after it.",
   "Pair them in a group with a scope on it and look at both together.",
-  "Set the fader of the kick and bass group first, with its peak at about -12 dB, before any other part is written. Read the spectrum of the sum and not of each. That saves repairs when the project is crowded."
+  "Set the fader of the kick and bass group first, with its peak at about -12 dB, before any other part is written. Read the spectrum of the sum and not of each. That saves repairs when the project is crowded.",
+  "To line up a separate sine: mute the upper parts, look at sine and kick tail on a scope, turn the start phase of the sine only until both swing the same way, unmute. Removing the sine altogether while the kick sounds is stronger and needs no matching, see bass-sub-and-harmonics."
  ],
  "related": [
   "rolling-psytrance-bass",

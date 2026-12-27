@@ -201,6 +201,10 @@
   {
    "name": "Bowed chord",
    "change": "The same bank without the strike, fed by steady friction noise: attack 100 to 400 ms, body as long as the key, a longer release on the level. Velocity to density of partials and brightness, so each note of a chord differs. Low register for depth. Shimmer first, then echo and reverb. Strike and friction together give two colours in one note. The ms are our estimate."
+  },
+  {
+   "name": "Twanging ruler or electric piano bar",
+   "change": "Change the string or bank to a stiff metal bar, partials near 1, 2.76, 5.4. One strike, long ring of the lowest partial, the upper ones short. Add a small dip in pitch in the first 100 ms for a ruler on a table edge, or a plain sine at the note for an electric piano. Low and dry it is a horror prop. The numbers are our estimate."
   }
  ],
  "notes": [
@@ -211,7 +215,8 @@
   "Anything may strike: speech, claps, bells, tails of a reverb, grains. The bank answers in its own pitch.",
   "An arpeggiator over a resonator patch sounds like a sampled object, since each strike rings into the next.",
   "Controls that most models share: brightness, how long the partials live, the place of the hit, and inharmonicity from string through wood to metal.",
-  "Two ringing stages or two long feedback echoes in a row build up. Keep one short."
+  "Two ringing stages or two long feedback echoes in a row build up. Keep one short.",
+  "Inharmonicity is a playing control. Sent from strength, harder notes get more metallic. Sent from the keyboard, the whole range drifts to wild bell pitches. Balance each tone control between strength and key."
  ],
  "related": [
   "bells-and-mallets",

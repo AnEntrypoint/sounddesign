@@ -200,6 +200,14 @@
   {
    "name": "Loop pitched by the keys, tempo fixed",
    "change": "A one-way percussion loop in a granular player locked to the tempo: notes change the pitch and not the speed. Read speed 200 %, then 400 %. Grains small, 10 to 40 ms by our estimate, with a quick front and a falling end. A simple loop becomes fast tuned percussion that stays on the grid."
+  },
+  {
+   "name": "A whole library on the keys",
+   "change": "Load up to 88 random one-shots, one for each key, of which 5 to 6 octaves are useful. All of them get the SAME envelope: attack 0, sustain 0, decay 30 to 90 ms, so only the front of each is left. That one envelope makes unrelated samples a kit. Play them by an arpeggiator in random order over many held keys, or by a random row of up to 64 steps with swing and a part of the steps taken out. For a version in key send the result as the voice into a vocoder with a tuned synth side. The ms are our estimate."
+  },
+  {
+   "name": "Loop rebuilt from its attacks",
+   "change": "Detect each attack of a drum loop and fire new parts from it. A trimmed, filtered click in place of the old front or on top of it. A sine at the root as an 808-type tail with a length of its own. A burst of noise as a clap. Around them a transient shaper, multiband compression up and down, reverb, a clipper. One order that worked: click, sub, clipper, then clap and reverb, at the end compression, low cut, a softer top and a mix with the dry loop. A transient shaper in front of the sub changes how it reacts."
   }
  ],
  "notes": [
@@ -219,7 +227,10 @@
   "Copy a hit and move its start point: with a tight envelope each copy is a new sound of the same family, good for fills. A long envelope gives the trick away.",
   "Cut the loop to less than a bar and it gallops against the kick. Slide the window until the accents suit kick and bass, double the length and change the end of the second half.",
   "Ghost notes without programming: a filtered ping-pong echo with little feedback. Turn it too loud to hear what it does, then back until you only feel it.",
-  "Pan by dialogue: call left, answer right, while the groove plays. No row from left to right."
+  "Pan by dialogue: call left, answer right, while the groove plays. No row from left to right.",
+  "Working with a random kit: make 4 bars, print, roll again, print again, and choose at the end. Lock the keys that are good and roll only the others, or change one hit for another of its own kind, clap for clap. The groove then varies and is not lost.",
+  "Two groups of percussion, set apart by dynamics. Main hits, open hat, snare or clap, crash: light ducking, light clipping. All else, loops, fills and second snares: more ducking, harder clipping, lower level. The shaved peaks of the second group let the main hits stand out, and the kick keeps the largest dynamics of all.",
+  "Detecting attacks keeps up with fast repeats, where a trigger on level misses some. A gate in front stops false hits. If the bass changes its note the fired sub has to follow."
  ],
  "related": [
   "breakbeats",

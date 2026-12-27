@@ -175,7 +175,8 @@
   "A cutoff recorded by hand over a phrase is more varied than an LFO. Write, play, move, switch writing off, listen. Repair single mistakes afterwards.",
   "One sampler with kick, bass and percussion as parts on their own channels takes less computing power than many plug-ins, and the effects can sit in it too.",
   "Two hands, two to four controls, the same ones on every instrument. Put the complicated routing behind them. For a whole breakdown cutoff, echo send and reverb send are enough. Record the moves and keep the best pass.",
-  "Catch a good random moment in a looper at once and go on while it plays. Fade from the old loop to the new one. That is a way to play a set: build, record, fade over, build the next."
+  "Catch a good random moment in a looper at once and go on while it plays. Fade from the old loop to the new one. That is a way to play a set: build, record, fade over, build the next.",
+  "Bend, pressure and tone for a single note of a chord is what acoustic players have and ordinary channel control lacks. No special keyboard is needed: draw the curves note by note. Set the bend range equal in sender and synth, for example 48 semitones in both, or a full bend misses the note."
  ],
  "related": [
   "macros-and-playable-range",

@@ -165,12 +165,17 @@
   {
    "name": "Two echoes",
    "change": "One sound twitches left, then right, by a stepped pan: a call and reply in half a beat."
+  },
+  {
+   "name": "Call on one, answer from two",
+   "change": "One large held hit on the root at the start of the bar, for example guitar-like and driven. The melodic lead answers from the second beat. Loop it and exchange BOTH sounds until they fit. A reliable first frame, to be left later."
   }
  ],
  "notes": [
   "Design the second sound while the first is playing. You hear at once whether it answers or only repeats.",
   "Record two played instruments in one pass when they answer each other, so that the timing stays human.",
-  "If you need a third voice, let it speak only once in 8 bars."
+  "If you need a third voice, let it speak only once in 8 bars.",
+  "Three simple sounds with their own room are enough. Fill the gaps with echo and reverb and not with a constant line of sixteenths."
  ],
  "related": [
   "psytrance-grid",

@@ -153,7 +153,11 @@
   "After an analysis you have three streams, level, pitch and noise. Each may be used, muted or sent elsewhere: a recording is also a modulator.",
   "Best for scenery, film beds and effects. Record long experiments and choose afterwards.",
   "Order inside the oscillator counts. Partial decay in front of an FM stage makes the FM die with the note, a dull tail. FM first and decay behind it keeps the metal to the end. See fm-bass.",
-  "Four ways to a new cycle: bend points, draw freely, draw partials, or lay an EQ curve over it. Free drawings are mostly harsh: lower the low mids and tilt the highs until it plays as a tone. A random cycle with this EQ is the quickest."
+  "Four ways to a new cycle: bend points, draw freely, draw partials, or lay an EQ curve over it. Free drawings are mostly harsh: lower the low mids and tilt the highs until it plays as a tone. A random cycle with this EQ is the quickest.",
+  "Its best jobs: partials that are not whole multiples or that move apart, so strings, mallets, plucks and slow pads. For a bass it can hold a phase smear or a vowel inside the oscillator.",
+  "Phase of the partials: a random phase for each one gives a robotic, comb-like colour that changes from note to note. Reset phases are steady, and a bass always needs them. A random start of the whole wave only shifts the beginning.",
+  "Three ways to morph between two frames. Crossfade: only levels change, safe. Moving the points of the curve: humps slide, livelier. Level point by point: the phase stands, right for a bass. Try all three on the same pair.",
+  "More partials are often not heard. A low note needs more of them than a high one: about 200 reach 10 kHz at 50 Hz, about 20 at 500 Hz. Fewer partials are a phase-free low-pass for a dark bass, and they save load."
  ],
  "related": [
   "modal-resonators",

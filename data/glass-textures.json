@@ -117,6 +117,10 @@
   {
    "name": "Glass drum",
    "change": "A short click into a resonator with metal or glass ratios, model shape moved by an envelope."
+  },
+  {
+   "name": "Cloud between the partials",
+   "change": "One bright table, 16 voices, detune range of 24 semitones fully open: the voices stand between the harmonics over two octaves, and no FM is needed. Fan out position and spectral stretch over the voices too. Play it an octave higher. A smooth random on position and stretch gives drifting haze, a fast sample and hold glassy tones. An LFO on the cutoff makes a gate of it: then leave the reverb off. Without the gate much reverb."
   }
  ],
  "notes": [

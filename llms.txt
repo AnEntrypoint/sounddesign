@@ -137,6 +137,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Sidechain and pumping](mix/sidechain-and-pumping.html): Turning one sound down in the rhythm of another, either unheard, to make room for kick and bass, or loudly, as a groove.
 - [Delay and throws](mix/delay-throws.html): Echo as rhythm, as a tail for sparse notes, and as an instrument that is thrown in for single hits.
 - [Reverb choices](mix/reverb-choices.html): Which room for which job: a shared one for glue, a short one for size, a huge one as an instrument, and when none is better.
+- [Shimmer reverb](mix/shimmer-reverb.html): A room whose tail rises by one or two octaves. It turns any held sound into a glowing cloud above itself. Built here from separate parts, so that every part can be changed.
 - [Stereo width](mix/stereo-width.html): Making sounds wide so that they are also right in mono, and deciding who owns the middle and who the sides.
 - [Modulation effects](mix/modulation-effects.html): Chorus, flanger, phaser, frequency shifter and very short moving delays: used slowly as life, frozen as a colour, and at audio rate as a sound source.
 - [Saturation and clipping](mix/saturation-and-clipping.html): Small amounts of distortion for density, loudness and evenness: tube or tape type curves, soft clip and hard clip.
@@ -152,6 +153,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Melody and scale](music/melody-and-scale.html): Which notes to use and how to make a line from them when the sounds are strong and the harmony is simple: one root, a dark scale, few steps.
 - [Polyrhythm and swing](music/polyrhythm-and-swing.html): Two ways to escape the straight grid: loops of other lengths that drift across the bar, and hits that come a little late on purpose.
 - [Probability and sequencers](music/probability-and-sequencers.html): Letting chance choose notes, colours or gaps inside fences you set. The machine offers, you choose and print.
+- [Several voices on one set of notes](music/shared-note-canon.html): Two to five voices read the same small set of notes in different orders, speeds and octaves. They always fit each other and never play the same thing, without anybody writing a second part.
 - [Psydub structure](music/psydub-structure.html): Slow, deep and organic: bass and drums carry the ground, the mixing desk plays the tune, and many small guests come and go.
 - [Techno structure](music/techno-structure.html): Few sounds, long arcs, one engine. The kick and what happens between its hits carry the track, and changes are felt before they are noticed.
 - [Music that follows a game](music/adaptive-game-music.html): Small synth voices driven by lists of notes and by values from the game, such as speed or place. The music is made while it plays and never needs a loop point.

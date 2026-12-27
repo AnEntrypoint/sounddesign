@@ -212,7 +212,8 @@
   "Change only the top layer, a sample or a synth click, and one low layer gives many kicks.",
   "Start at the crest of the sine for a harder edge, at zero for a softer one. The jump from silence to the crest is itself a click. Use it when no click layer goes on top, since with one it makes a needle at the front.",
   "Play the finished synth kick on neighbouring notes against the bass and choose by ear. It need not be the root: in one track in D the kick stood on G.",
-  "A triangle brings a few more harmonics and works as well as a sine. Other waves rarely fit."
+  "A triangle brings a few more harmonics and works as well as a sine. Other waves rarely fit.",
+  "Make the simple kick yourself and do not look for it. Resynthesis and random tools give noisy, thin results and lose the body. Building the same clean fall of a sine many times teaches more than a thousand samples."
  ],
  "related": [
   "kick-click-and-punch",

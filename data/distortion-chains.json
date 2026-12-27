@@ -203,6 +203,10 @@
   {
    "name": "Only the dirt is filtered",
    "change": "A distortion beside the clean sound, with a low and a high cut on the WET part only: dirt just above 1 kHz, or just at 100 to 500 Hz. Body and transient of the original stay. On a sine that glides upward the note is clean at one end and dirty at the other. A saw shows it badly, since it has partials in all bands. For basses and leads. The Hz are our estimate."
+  },
+  {
+   "name": "One voice in, thickness behind",
+   "change": "One wavetable oscillator, one voice, mono, its position moved by hand. Distortion, THEN a unison or chorus effect on the finished signal, a multiband compressor, echo. It is thick and the overtones stay clean. Several detuned voices into one drive beat and turn to mud. Take that order only for a growl."
   }
  ],
  "notes": [
@@ -218,7 +222,8 @@
   "Drive in front of a filter adds overtones the filter can shape. Drive behind it reacts to what the filter lets through, so it gets louder and quieter with the sweep.",
   "Distortion refills what an EQ took out. EQ in front feeds it well, and a second one behind is needed again.",
   "A gentle tube stage on one rough low-mid band can make it simpler and smoother, while other bands get other dirt.",
-  "A small bump at the corner of the low cut in front of the drive, Q about half, gives the drive more bite. For plain cleaning keep that Q low, or it lifts the very band you want to lower."
+  "A small bump at the corner of the low cut in front of the drive, Q about half, gives the drive more bite. For plain cleaning keep that Q low, or it lifts the very band you want to lower.",
+  "Three effects finish most leads, plucks and growls: a little distortion, a little echo, a little reverb, in this order. Large reverbs and grain effects are for pads. Judge the patch dry first."
  ],
  "related": [
   "waveshaping-and-folding",

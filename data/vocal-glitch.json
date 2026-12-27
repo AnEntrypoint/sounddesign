@@ -189,6 +189,10 @@
   {
    "name": "Rhythmic word repeats",
    "change": "The same repeater two octaves lower and with a row of steps in place of the arpeggiator: step size 1/16 or 1/8, any length. The voice stutters clearly and does not sing. An octave down halves the speed: about 1/64 becomes 1/32. A shift of the formants gives another speaker."
+  },
+  {
+   "name": "Choir as debris",
+   "change": "Send a choir patch through a repeater, then a rhythmic gate, and print. First place only small bits of it in the track, later the whole phrase. Reverse some, echo on others."
   }
  ],
  "notes": [

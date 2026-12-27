@@ -142,6 +142,14 @@
   {
    "name": "Sequence that changes its body",
    "change": "A noise burst into a resonator bank as in modal-resonators. A row of 6 values moves on by one with each played note and sets the blend of two bodies. A many-pointed envelope with its own loop points, its shapes morphed by a second row, moves the rest. Low-pass of 18 dB behind the bank, a quiet sine an octave below if it needs a floor, echo, then a grainy reverb. Six values over a 4/4 pattern shift at every round."
+  },
+  {
+   "name": "Cloud with a drifting clock",
+   "change": "One sine. Long attack, long decay, sustain about half, long release, 1 to 5 s each by our estimate, so the notes overlap. One held key runs a row of random pitches from a scale on a FREE clock. The rate of this clock is moved by a second sample and hold, smoothed in its rise and fall: the pattern speeds up and slows down. High-pass at 150 to 300 Hz behind it, since long sines pile up in the lows and mask everything. Shimmer last. Free time needs slow envelopes. Short plucks in free time sound like mistakes."
+  },
+  {
+   "name": "Random level picks the notes",
+   "change": "Oscillator level at zero. Hold many notes of ONE scale over several octaves. A slow smooth random, a separate one for each voice, lifts the levels: notes come and go, always in key, never on a grid. More notes and a slower random are denser and calmer. Low-pass, short widener, echo, reverb."
   }
  ],
  "notes": [
@@ -155,7 +163,11 @@
   "On a modular: split clock and pitch once at the start, so each later module gets them without unplugging. A passive split is fine for gates. A pitch voltage drops with each passive split and goes out of tune, so use a buffered one.",
   "Listen with echo and reverb on the monitor path, but record the dry signal. You hear the final space and can still change it.",
   "Let parts react to each other: the output level of one stage moves a setting of another, or the clock of one times the next. It is livelier than one LFO on all.",
-  "A whole track in one patch, kick, clap, cymbal and line from one held note, is a good exercise: every drum is an oscillator, an envelope and a source of rhythm. It is hard to mix."
+  "A whole track in one patch, kick, clap, cymbal and line from one held note, is a good exercise: every drum is an oscillator, an envelope and a source of rhythm. It is hard to mix.",
+  "Build a patch in blocks of one job each, sequence, voice, effects: one colour and one label for each, cables led around them, all controls in view. You will still understand it in a year.",
+  "A stereo cable carries two mono signals, pitch left and gate right, split at its end. Not for stereo sources.",
+  "Before one signal controls something else look at its range on a display. Multiply, for example by 2 to 4, add an offset so that it stays above 0, round it to the number of places of the target. Without that you get no movement or only jumps.",
+  "Hold the pitch on each new note. A pitch that runs freely changes under the sounding note."
  ],
  "related": [
   "random-per-note",
@@ -167,7 +179,8 @@
   "forest-bubble-line",
   "adaptive-game-music",
   "multi-tap-echo",
-  "wave-switching"
+  "wave-switching",
+  "shared-note-canon"
  ],
  "terms": [
   "self-playing",

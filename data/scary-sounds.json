@@ -157,6 +157,10 @@
   {
    "name": "Read point moved by hand",
    "change": "A granular player whose read point stands still. Move the place in the file by hand or by a slow drawn curve, and the pitch as well, up to an octave. Time that does not flow evenly sounds unnatural, and that is the unease."
+  },
+  {
+   "name": "Chord that slides out of harmony",
+   "change": "A chord held on ringing band-passes, see resonators-as-effects, fed by a loop whose slices are stretched and repeated in different ways. A very large reverb, 100 % wet. Now draw slow bends for SINGLE notes, away from the scale. The same patch goes from beautiful to threatening."
   }
  ],
  "notes": [

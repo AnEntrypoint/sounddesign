@@ -195,6 +195,18 @@
   {
    "name": "Lead dissolved into a rhythmic chord",
    "change": "A melodic lead into a granular effect, fully wet. One LFO moves number and size of the grains, its depth turned down until no grain is so long that the rhythm blurs. Then a string-type resonator tuned to the key or its scale, damping sets the ring. Echo and reverb. The grains turn the tune into a rhythm, the resonator turns the rhythm into a chord."
+  },
+  {
+   "name": "Single grains snapped to a scale",
+   "change": "A grain cloud with its rate turned down until single grains are heard, 4 to 10 a second by our estimate. Level, a boost somewhere in the mids, then a spectral snap to a minor pentatonic scale with high purity and its synthetic part low, level again, reverb. Any key now gives notes of the scale. The boost in front chooses which notes win. An LFO on the grain rate gives the breath."
+  },
+  {
+   "name": "Chord held on ringing band-passes",
+   "change": "No oscillator. A bongo loop or other hits go into EVERY voice of a polyphonic synth. In each voice one band-pass, resonance at maximum, key tracking 100 %. Set its cutoff to the exact pitch of the key you hold: 261.6 Hz for middle C, 440 Hz for A, or all chords are sour. 36 dB per octave rings nearly as a pure sine, 12 dB keeps more of the source. Pressure moves the resonance from a little lower to full. High-pass against lows. One comb and a shimmer BEHIND the sum. Transpose the chord until the source feeds it best."
+  },
+  {
+   "name": "Partials played as notes",
+   "change": "The same synth, but the notes are no chord: each is a partial of an imagined body, with a level, a place and a life of its own. Octaves and fifths sound musical, uneven distances like metal or glass. Source: a loop in grains locked to the tempo, its read point moved by steps, so accents change under the same notes. Some partials 100 % to one side, some 50 %, low ones in the middle: wide without chorus and safe in mono. A chance of about 70 % for each note on a repeated stack gives always the same object and never the same hit. Shimmer behind, and a short reverser of a quarter for a watery touch."
   }
  ],
  "notes": [
@@ -206,7 +218,9 @@
   "What strikes a resonator well: slow rows of pulses, grains, hits. Each impulse is a new stroke. A high steady tone gives little. High Q sings, low Q only colours.",
   "Resonators and combs pile up in the mids. Cut a wide dip there or tilt the sound darker BEFORE more reverb.",
   "Drive the notes of the bank from the chord part of the track, and noise or drums follow the harmony.",
-  "Notes foreign to the key are tension for a breakdown."
+  "Notes foreign to the key are tension for a breakdown.",
+  "Filters that make the pitch must sit inside the voice. A comb, a drive or a reverb that only adds colour stands once behind the sum: one clear colour and less load.",
+  "Machines and building noise are good input too. A saw 48 semitones or more under the keys is a row of clicks, and each one rings the bank."
  ],
  "related": [
   "comb-filters",

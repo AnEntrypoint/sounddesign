@@ -194,7 +194,9 @@
   "For a way into the drop, slow the rate of the modulation or turn its steps into ramps, record it, and use short cuts just before the line enters.",
   "Render the line dry, keep the delay on the audio channel, duplicate the synth, change one thing and render again. Four or five versions that share the notes keep a line alive over a whole track.",
   "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
-  "Judge the raw oscillators first, with filter and effects off. A filter hides a dull source."
+  "Judge the raw oscillators first, with filter and effects off. A filter hides a dull source.",
+  "For a transition: much distortion, a high-pass that opens inwards, slow panning through the bar, printed. Repeat one slice on the beat and let the last bit ring on.",
+  "A saw with two filters and drive speaks over the whole range and is right for a melody of many notes. FM patches sound best at a few pitches: use them for lines on one note and for effects."
  ],
  "related": [
   "random-fm-line",

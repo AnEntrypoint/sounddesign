@@ -1,0 +1,173 @@
+{
+ "slug": "shimmer-reverb",
+ "title": "Shimmer reverb",
+ "section": "mix",
+ "summary": "A room whose tail rises by one or two octaves. It turns any held sound into a glowing cloud above itself. Built here from separate parts, so that every part can be changed.",
+ "choose": "Take it for pads, choirs, bells, guitars and intros, where little else plays above 1 kHz. In a full drop it covers hats and leads: use a plain room from reverb-choices there. For echoes that climb step by step take the pitch-shifting echo in delay-throws. For glassy tones that are played as notes see glass-textures.",
+ "why": "A pitch shifter made of grains repeats the sound an octave up, but with a rough, chopped surface. A reverb behind it smears the grains, so only the glow is left. A small random difference in each grain keeps two copies from lying exactly on each other, which would ring like a comb.",
+ "steps": [
+  "Split the sound into three parallel paths: dry, high one and high two.",
+  "High one: a grain pitch shifter at +12 semitones with a little random position and some reversed grains.",
+  "High two: the same at +24 semitones, 6 dB lower to start with.",
+  "Pan high one 50 % to the left and high two 50 % to the right.",
+  "Send both into one short reverb or textured impulse, 100 % wet. This small space is the colour of the shimmer.",
+  "Behind it a delay of a dotted eighth.",
+  "Put one large master reverb last. The dry path goes straight into it as well, so all paths share one space.",
+  "Give each grain setting its own small random movement, so that grains never overlap in the same way.",
+  "Use the levels of the two high paths as the wet control. Low cut the high paths at 300 to 600 Hz."
+ ],
+ "settings": [
+  {
+   "name": "Pitch of the paths",
+   "sweet": "+12 and +24 semitones",
+   "range": "+7 to +24, or -12 for a dark version",
+   "below": "a fifth or a lower voice joins the chord",
+   "above": "thin whistle",
+   "moves": "octaves are safe under any chord, a fifth only over simple harmony",
+   "basis": "once"
+  },
+  {
+   "name": "Level of the +24 path against the +12 path",
+   "sweet": "-9 to -4 dB",
+   "range": "-20 to 0 dB",
+   "below": "no sparkle",
+   "above": "hiss and glare",
+   "moves": "bright sources need less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the high paths against the dry sound",
+   "sweet": "-18 to -8 dB",
+   "range": "-30 to 0 dB",
+   "below": "a plain reverb",
+   "above": "the source is gone",
+   "moves": "higher in a break, lower with every part that enters",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pan of the two high paths",
+   "sweet": "50 % left, 50 % right",
+   "range": "0 to 100 %",
+   "below": "narrow glow in the middle",
+   "above": "two separate choirs",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Grain size of the shifters",
+   "sweet": "60 to 150 ms",
+   "range": "30 to 300 ms",
+   "below": "buzz",
+   "above": "audible echoes, late attack",
+   "moves": "longer for low sources",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random position and share of reversed grains",
+   "sweet": "a little: 10 to 30 %",
+   "range": "0 to 60 %",
+   "below": "metallic ring",
+   "above": "the chord loses its beginning",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Colour reverb",
+   "sweet": "0.3 to 1.5 s, 100 % wet",
+   "range": "0.1 to 4 s",
+   "below": "grains are heard",
+   "above": "mud before the big room",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay between the two reverbs",
+   "sweet": "dotted 1/8",
+   "range": "1/16 to 1/4",
+   "below": "thickens only",
+   "above": "a separate echo",
+   "moves": "tempo",
+   "basis": "once"
+  },
+  {
+   "name": "Master reverb time",
+   "sweet": "5 to 12 s",
+   "range": "2 to 30 s",
+   "below": "no cloud",
+   "above": "chords pile up",
+   "moves": "slower harmony allows more",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You hear the source first, and the glow a moment later above it.",
+  "With the master reverb off, no single grain or stutter can be picked out behind the colour reverb.",
+  "When the chord changes the old glow is gone within one or two bars.",
+  "In mono the level of the glow falls by less than 3 dB."
+ ],
+ "faults": [
+  {
+   "hear": "Metallic, comb-like ring",
+   "cause": "both paths or their grains run in step",
+   "fix": "random movement on position and size of each grain, other sizes in the two shifters"
+  },
+  {
+   "hear": "Stutter above the sound",
+   "cause": "grains reach the big room unsmeared",
+   "fix": "colour reverb fully wet and a little longer, or grains above 80 ms"
+  },
+  {
+   "hear": "Harsh, glassy top",
+   "cause": "bright source or too much of the +24 path",
+   "fix": "low-pass the send at 4 to 6 kHz, lower the second path by 6 dB"
+  },
+  {
+   "hear": "Muddy",
+   "cause": "lows go through the shifters and all rooms",
+   "fix": "low cut the high paths at 300 to 600 Hz and the master send at 150 to 250 Hz"
+  },
+  {
+   "hear": "Sour after a chord change",
+   "cause": "the tail of the old chord still sounds an octave up",
+   "fix": "shorter master reverb, or common notes in neighbouring chords"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Other colour",
+   "change": "Exchange only the small impulse for another one: a spring, a wooden box, a metal pipe, a noise burst. The result is a completely different shimmer while levels and paths stay."
+  },
+  {
+   "name": "Room in front as well",
+   "change": "An optional short reverb before the split smears the attacks, so plucks bloom without any tick in the high paths."
+  },
+  {
+   "name": "Growing shimmer",
+   "change": "Feed a part of the master reverb, 10 to 40 % by our estimate, back to the +12 path. Each round climbs another octave. Low-pass in the loop and a limiter behind it."
+  },
+  {
+   "name": "Ready-made unit",
+   "change": "A single shimmer reverb does the same with fewer choices. Send level low, 10 to 25 % by our estimate, since every pass adds an octave."
+  }
+ ],
+ "notes": [
+  "Save the whole chain as a template. Changing the impulse and the levels is then enough for the next track.",
+  "Deep sources with many harmonics gain most. A bright bell has nothing missing up there.",
+  "A chain of grains, room, filter and second room without the pitch shift up is the same idea for dark beds: see atmosphere-from-a-recording."
+ ],
+ "related": [
+  "reverb-choices",
+  "delay-throws",
+  "evolving-pad",
+  "choir-and-vocal-pad",
+  "glass-textures",
+  "atmosphere-from-a-recording",
+  "granular"
+ ],
+ "terms": [
+  "shimmer",
+  "octave reverb",
+  "pitch-shifted reverb",
+  "crystal reverb"
+ ]
+}

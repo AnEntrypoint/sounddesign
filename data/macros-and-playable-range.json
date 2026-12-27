@@ -205,6 +205,10 @@
   {
    "name": "Two envelopes with a calm middle",
    "change": "One control crossfades a falling and a rising pitch envelope, with a dead zone of about a third in the middle where neither acts. Chosen by chance the attacks of a lead change and it seems to speak. The third is our estimate."
+  },
+  {
+   "name": "Hidden pad in the second half",
+   "change": "A granular layer of one struck note, its level at zero. The key pressure, or a wheel, opens it only from the middle of its travel, and pushes a little FM at the same time. One key plays the attack, pressing on brings the pad behind it."
   }
  ],
  "notes": [

@@ -159,6 +159,10 @@
   {
    "name": "Chopped",
    "change": "Render dry, repeat a short slice just before a note for a double hit, and keep a second version without these edits for calm sections. Effects go back on the audio track."
+  },
+  {
+   "name": "Plain table lead",
+   "change": "One lead-type wavetable, 1 voice, legato, glide 50 to 120 ms. Low-pass with an envelope on the cutoff, plus a small random value per note, 2 to 5 semitones, so no two notes match. Distortion behind it. The numbers are our estimate."
   }
  ],
  "notes": [

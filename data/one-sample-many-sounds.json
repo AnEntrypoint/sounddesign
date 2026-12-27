@@ -167,6 +167,14 @@
   {
    "name": "Swap the source",
    "change": "When a patch has much movement of its own, save it and load quite different samples: a choir, a click, a kick. Each gives a new relative."
+  },
+  {
+   "name": "One jam, one instrument",
+   "change": "A percussive take is cut at its onsets, one slice per key. One set of controls acts on all slices at once: playback speed, single-cycle loop, grain mode, decay, freeze. Every key then starts another table or grain source, and one hand on the position moves all of them."
+  },
+  {
+   "name": "Leftover reel",
+   "change": "Put all unused pieces of a session in random order into one long clip, print it and write date, key and tempo into its name. Load such reels into a random player later. They bring small arrangements and not single hits, which helps when you are stuck."
   }
  ],
  "notes": [
@@ -176,7 +184,9 @@
   "If the session drifts away from the plan, follow it. Keep what is good under a name that says what it is, not what you were looking for.",
   "Set such a splitter with one part playing alone. The default settings often lose the punch.",
   "Set loop points after the attack, where the sound is loud and steady, both ends at equal level, with a small fade. Check the root note of the file before you layer it.",
-  "For the same sound over a whole keyboard, with soft and hard takes, see multisampling."
+  "For the same sound over a whole keyboard, with soft and hard takes, see multisampling.",
+  "What to make of a recording. Steady pitch, many overtones, short: a wavetable. Moving pitch or tone: grains. Clear hits: slices on keys. If it is choppy as grains, stretch it far first, print, then load it.",
+  "Slices in one sampler share one envelope and one modulation: quick, and they move together. A pad for each hit has its own settings, but every change is done by hand. Choose by whether the sounds shall move as one."
  ],
  "related": [
   "resampling-and-freezing",

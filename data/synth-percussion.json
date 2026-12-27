@@ -188,6 +188,10 @@
   {
    "name": "Metal from a very short echo",
    "change": "The digital blip, or any dry hit, into an echo with sync off, both sides linked, time 2 to 12 ms, feedback 70 to 95 %, never 100 %. It rings like a tuned pipe: 5 ms is 200 Hz. The time sets the note, the feedback the length. The numbers are our estimate."
+  },
+  {
+   "name": "Batch of random FM hits",
+   "change": "Two FM oscillators. A one-shot falling curve on the pitch, another on the FM depth. New random values on each note for four things: time of the curves, FM depth, time of the pitch fall, depth of the pitch fall. Link time and depth so that long falls are shallower. Narrow the ranges until pure noise is rare. Write 32 short notes, print once, cut: 32 hits in a minute. Or hold all the pieces in an arpeggiator with random order for instant glitch percussion. Do it outside of track writing."
   }
  ],
  "notes": [

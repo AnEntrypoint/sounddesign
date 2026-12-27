@@ -232,6 +232,14 @@
   {
    "name": "Pattern does the work",
    "change": "A plain patch. Short notes on the root with some high ones. Take out some second notes, make the note before longer and bend its pitch inside the note to the next tone, on a curved path. High notes need not return to the root, the fifth is a good end. Lower all notes except the accents a little, with strength to level and cutoff. A small pan per note. Open the filter by hand over the loop."
+  },
+  {
+   "name": "New vowel on each note",
+   "change": "One saw, one voice, legato, glide 40 to 100 ms. A hand-drawn, symmetric waveshaper FIRST, so the filter has many partials to cut. Then a filter whose curve morphs through drawn shapes: low-pass, band-pass, vowels. Two separate smoothed random sources: one on the shape, set to the middle so that it goes both ways, one on the cutoff. The notes repeat, the mouth never does. Behind it a limiter with driven input and lowered ceiling, echo and a little reverb. The glide is our estimate."
+  },
+  {
+   "name": "Fast octave switch",
+   "change": "A bass-line machine pattern whose octave control is moved very quickly while the notes play, up and back in steps of 1/16 to 1/32 by our estimate: plinky, bubbling jumps. The old machines did not have it. The filter stays still while you do it."
   }
  ],
  "notes": [
@@ -248,7 +256,8 @@
   "For a long sweep the character of the filter matters more than the oscillators. One saw is enough.",
   "A limiter behind the resonance belongs to the sound: it holds the level while the filter opens.",
   "Two ways make an acid sound win: very close to the original with little modulation, or strong movement of its own while the resonant slide stays audible. If modulation hides that slide it is no longer acid.",
-  "Compare acid patches with the same note pattern, or you judge the melody."
+  "Compare acid patches with the same note pattern, or you judge the melody.",
+  "For a small link of two bars a plain version is enough: saw, resonant low-pass, distortion, reverb, echo. It then stays away until the next change."
  ],
  "related": [
   "distorted-resonant-lead",

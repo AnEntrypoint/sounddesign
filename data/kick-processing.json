@@ -50,7 +50,7 @@
    "below": "no harm at this end",
    "above": "weight and phase change, the body gets visibly shorter",
    "moves": "about 35 Hz is taught too, when a low lift follows it. With a root under 45 Hz stay at 25 Hz or lower",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Compressor on a kick",
@@ -78,6 +78,24 @@
    "above": "no headroom",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Peak of the front above the body",
+   "sweet": "0 to 4 dB",
+   "range": "-3 to 6 dB",
+   "below": "no definition",
+   "above": "the click uses the headroom: at 10 dB the body is inaudible in a full mix",
+   "moves": "the same holds for snares",
+   "basis": "once"
+  },
+  {
+   "name": "Clip point on a kick with a tall front",
+   "sweet": "at the peak of the body or just above; with a soft knee higher by the width of the knee, 2.5 to 3 dB",
+   "range": "body peak to 6 dB above it",
+   "below": "the body is squared off and buzzes",
+   "above": "the front stays too tall",
+   "moves": "zero attack and release",
+   "basis": "once"
   }
  ],
  "right": [
@@ -140,6 +158,10 @@
   {
    "name": "EQ points of a psytrance kick",
    "change": "Bite: a lift of 1 to 3 dB at 2.5 to 3 kHz, 2.7 kHz was used. Rumble: low cut at about 35 Hz, before any lift. Weight: a passive-type EQ that lifts and lowers the same band at 20 to 30 Hz at once, wide, other bands off: a hump with a dip above it. Compare with a reference curve and not by absolute numbers. The amount in dB is our estimate."
+  },
+  {
+   "name": "Clip the front down to the body",
+   "change": "A kick with its front at 0 dB and its body at -10 dB. A clipper, which has no attack or release, hard at -10 dB, or soft at -7 dB with a knee of about 3 dB. The distance falls from 10 to about 4.5 dB, the peak is about 5 dB lower and the kick sounds as loud as before. Then bring it up by those 4 to 5 dB. Watch the body: as long as it stays round nothing is heard. Print, and draw a small dip in level between front and body for more punch."
   }
  ],
  "notes": [
@@ -148,7 +170,8 @@
   "Reference values: a kick peaking at -12 dB and a bass at -13 dB summed to -8 dB when their low waves met. The same pair fitted well stays at -12 dB.",
   "Choose dry, plain sweeps as samples. They take any style. Kicks with noise layers, bright tops and much processing are good alone and hard to change.",
   "A transient shaper adds level. Trim and compare at equal loudness, or you only like it for being louder.",
-  "Check the start of a printed kick. A few samples of silence or effect delay make it late. Trim to the zero crossing."
+  "Check the start of a printed kick. A few samples of silence or effect delay make it late. Trim to the zero crossing.",
+  "A compressor is the wrong tool against a tall front. With high ratio and low threshold it lets the click through and presses the body down: louder click, thinner kick. Its attack bends the front, its release the body. Use it for shape and a clipper for level."
  ],
  "related": [
   "kick-synthesis",

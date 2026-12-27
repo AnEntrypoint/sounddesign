@@ -166,7 +166,8 @@
   "Saturation, then EQ, then printing is tone design. The same on the finished bass in the mix is repair.",
   "A temporary drive on the low end is a good test for mistakes in kick and sub.",
   "On a classic subtractive synth the level of the oscillators into the filter is a drive control. Above about 80 % it overdrives the filter a little: sweeter for leads, wrong for clean lush sounds. Many patches start with all of them at 100 %, so turn them down first.",
-  "Drive only the mids and highs: low cut in front of the driven path and the clean sound mixed back. Grit on top, clean low mids."
+  "Drive only the mids and highs: low cut in front of the driven path and the clean sound mixed back. Grit on top, clean low mids.",
+  "How much a sound takes depends on its frequency. Squared low waves are heard at once as distortion. Highs take far more and even seem livelier and louder at a lower peak. Look at one channel on a scope: while the body of the wave is round you are safe."
  ],
  "related": [
   "distortion-chains",

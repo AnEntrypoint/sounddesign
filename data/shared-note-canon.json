@@ -1,0 +1,163 @@
+{
+ "slug": "shared-note-canon",
+ "title": "Several voices on one set of notes",
+ "section": "music",
+ "summary": "Two to five voices read the same small set of notes in different orders, speeds and octaves. They always fit each other and never play the same thing, without anybody writing a second part.",
+ "choose": "Take it for arpeggios, ambient webs and grids that must run for minutes, and to get counterpoint from one idea. For a hook that people shall remember write the line and keep it, see melody-and-scale. For chance over single notes see probability-and-sequencers.",
+ "why": "Harmony comes from the set, not from the moment. If all notes belong to one scale or chord, any order and any overlap of them does too. The ear knows the notes from the first voice and hears the second as an answer.",
+ "steps": [
+  "Choose one scale and write 16 notes into a field of 4 by 4. Put the root in at least four places.",
+  "Voice one reads the field row by row on sixteenths or eighths.",
+  "Copy the whole voice. Let the copy read backwards, one octave higher, with another decay.",
+  "Give each voice its own chance that a step plays. Start at 50 % for each.",
+  "For more voices give each a different path or a slower clock.",
+  "Let a third voice take its place in the field from the pitches of the first two: scale both values to 0 to 1 and round them to four steps. It then only moves when they move.",
+  "Hold the pitch of every voice until its next note starts.",
+  "Send one incoming note to the transposition of all voices, so that a single key moves the whole web.",
+  "Give each voice its own sound or at least its own octave, pan and length. One reverb behind all."
+ ],
+ "settings": [
+  {
+   "name": "Number of voices",
+   "sweet": "2 for a clear counterpoint, 4 for a web",
+   "range": "2 to 5",
+   "below": "a plain sequence",
+   "above": "nobody can follow it, and the load grows with each copy",
+   "moves": "more voices need slower clocks and fewer notes",
+   "basis": "once"
+  },
+  {
+   "name": "Size of the note set",
+   "sweet": "16 notes, 4 by 4",
+   "range": "4 to 64",
+   "below": "every overlap is a unison",
+   "above": "no motif is recognised",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Different pitches in the set",
+   "sweet": "4 to 6",
+   "range": "3 to 7",
+   "below": "a bare chord",
+   "above": "no centre",
+   "moves": "fewer for ambient",
+   "basis": "estimate"
+  },
+  {
+   "name": "Clock",
+   "sweet": "1/8 for a web, 1/16 for a grid",
+   "range": "1/32 to 1 bar",
+   "below": "a texture",
+   "above": "single events",
+   "moves": "tempo",
+   "basis": "once"
+  },
+  {
+   "name": "Speed of the voices against each other",
+   "sweet": "1:1, then 1:2 or 2:3",
+   "range": "1:1 to 1:4",
+   "below": "voices walk in step",
+   "above": "the slow one reads as a pad",
+   "moves": "start with 1:1 and change one voice at a time",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chance per step",
+   "sweet": "40 to 60 % with 2 voices, 20 to 40 % with 4",
+   "range": "10 to 100 %",
+   "below": "holes",
+   "above": "a wall of notes",
+   "moves": "number of voices",
+   "basis": "estimate"
+  },
+  {
+   "name": "Octave between the voices",
+   "sweet": "1 octave",
+   "range": "0 to 3 octaves",
+   "below": "they cover each other",
+   "above": "the relation is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rounding of a control value for 4 places",
+   "sweet": "steps of 0.25 after scaling to 0 to 1",
+   "range": "1 divided by the number of places",
+   "below": "places are read between two notes",
+   "above": "some notes are never reached",
+   "moves": "length of a row",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Mute any voice and the rest still makes sense.",
+  "Changing one path gives a new variation in which you still know the tune.",
+  "No two voices strike together on more than about a third of the steps."
+ ],
+ "faults": [
+  {
+   "hear": "A crowd of notes, no line",
+   "cause": "all voices at full density",
+   "fix": "lower the chances first, then slow two of the voices down"
+  },
+  {
+   "hear": "Notes slide or change while they ring",
+   "cause": "the pitch runs freely behind the gate",
+   "fix": "sample and hold on the pitch, triggered by the note. Leave it out only if you want slides"
+  },
+  {
+   "hear": "The derived voice stands still or jumps wildly",
+   "cause": "the control signal was not fitted to the target",
+   "fix": "read its range on a display, multiply, add an offset until it lies between 0 and 1, then round"
+  },
+  {
+   "hear": "Drifts away from the bar",
+   "cause": "unequal speeds without a reset",
+   "fix": "restart all paths every 4 or 8 bars, or accept it in a break"
+  },
+  {
+   "hear": "Wrong notes when the key changes",
+   "cause": "voices were transposed one by one",
+   "fix": "one transposition behind all of them, scale first and key last"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Seven paths through a field",
+   "change": "Row by row, its reverse, snake (each second row backwards), the snake reversed, spiral inward, spiral outward, and a bouncing ball made of two mirrored ramps for across and down. Put all on one selector that changes both directions together and does not blend between choices. Change the path and not the notes for a variation."
+  },
+  {
+   "name": "Canon with itself",
+   "change": "Two copies: one forward, one backward. With four copies add two readings in between, for example half speed forward and half speed backward. Each has another octave, another decay and its own random value. Clock 1/8, steps by chance, filter and reverb behind."
+  },
+  {
+   "name": "One thing different per copy",
+   "change": "Duplicate the voice 2 to 5 times and offset only one setting: start place, direction, speed, octave, pan, decay or chance. All else stays shared, so one edit changes every voice."
+  },
+  {
+   "name": "Third voice made from two",
+   "change": "The pitch of voice one chooses the column and the pitch of voice two the row. The same trick works for colour: the pitch of a lead moves the filter of a pad."
+  }
+ ],
+ "notes": [
+  "Make it playable at the end: outside only a path and a rate for each voice and one amount. Defaults at 1:1, so it starts simple.",
+  "Without a modular tool do it with clips: write one bar of 16 notes, copy it, reverse the copy, shift it an octave, then loop one copy at 12 steps.",
+  "Several synths reading one set belong together at once, even with very different sounds."
+ ],
+ "related": [
+  "probability-and-sequencers",
+  "generative-patches",
+  "polyrhythm-and-swing",
+  "melody-and-scale",
+  "goa-arp",
+  "psytrance-grid"
+ ],
+ "terms": [
+  "canon",
+  "cartesian sequencer",
+  "counterpoint",
+  "note grid",
+  "voice stacking"
+ ]
+}

@@ -32,7 +32,7 @@
    "below": "a tick",
    "above": "the next note starts bright and blurred",
    "moves": "note length. Measure the first three quarters of the note in ms and start there; 107 ms was the taught example",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Bite decay",

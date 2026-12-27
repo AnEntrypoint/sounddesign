@@ -205,6 +205,10 @@
   {
    "name": "Triplet part",
    "change": "Still four kicks a bar. Each beat has three equal parts: the kick and two bass notes. Change the grid to 1/8 triplets and not the time signature. A bar of 3/4 is something else: three kicks, and everything loops earlier. It is rare in dance music."
+  },
+  {
+   "name": "Tone in five, notes in four",
+   "change": "Print one hit of an FM lead, so that each note is the same. Play it in a pattern of 4 steps. A high-pass behind it follows a row of 5 steps, with a second slow rise over the bar. Rhythm and colour meet again only after 20 steps. Roll the steps until the groove fits, then print."
   }
  ],
  "notes": [
@@ -217,7 +221,8 @@
   "Change the length of a loop over the track, for example from 16 steps to 6. The line develops slowly without a new note and falls back in line every few bars.",
   "Hats and arpeggio must share the swing of the sixteenths, or they rub.",
   "An odd gate mixed below 100 % shifts the accents and keeps the melody whole.",
-  "Odd loop lengths suit leads and arps over a firm kick and bass. Leave the bass in four."
+  "Odd loop lengths suit leads and arps over a firm kick and bass. Leave the bass in four.",
+  "Try parts against the plan. An effect that belongs on the bar line may work better a little earlier. Cut a part, slide it, listen, and keep what falls into place."
  ],
  "related": [
   "percussion-loops",

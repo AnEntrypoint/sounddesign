@@ -190,7 +190,8 @@
   "A patch with chance in it: print several full passes, keep the best and swap between them in the arrangement.",
   "With or without the echo in the print? Without it when pieces will be moved, reversed or chopped. With it when the point is to cut the tail to dead silence, or to reverse and slice the tail itself. A live echo rings over every gap.",
   "Sketch by recording: a found sound, trimmed, reversed and pitched down, is new material within a minute. Lower pitch makes the source seem bigger. Speed counts more than quality at this stage.",
-  "Several start points in one recording, played as a sequence, put a drum take in a new order on the spot."
+  "Several start points in one recording, played as a sequence, put a drum take in a new order on the spot.",
+  "A finished texture as the sample of a synth voice needs no other oscillator: envelope, filter and effects of the synth give it a new life. Some of the best pads are only that."
  ],
  "related": [
   "one-sample-many-sounds",

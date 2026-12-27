@@ -149,6 +149,10 @@
   {
    "name": "Gated choir from one sample",
    "change": "A vocal or synth pad sample, looped after its attack where the level is steady, short cross-fade. Low cut and a high-pass filter, since the mids pile up. Impulse reverb, then a step gate where each step is off, half, full or tied and has its own level, echo behind it. One voice with glide. Low octaves suited it better than high ones. Play the length of short and long steps live."
+  },
+  {
+   "name": "Choir whose gate changes speed",
+   "change": "Two granular layers of female vowels, one high, one from the middle register. Long grains, random position, timing, a little pan and level, so they blur. Shimmer behind it. Render ONE long note with a known root. Load it three times: hard left, centre, hard right, each with its own random. That is the width of a real choir, not a widened mono sound. Then no sixteenth gate: a free LFO with a falling saw shape pushes the level down and lets it back. Its speed is on a control, drawn while the chords run, slower and faster, and lands exactly on the beat at the end. Print it and move it so that the pulses fall on the offbeat and not on the kicks. Widener, filter, echo, reverb."
   }
  ],
  "notes": [
@@ -163,7 +167,8 @@
   "vocal-chop",
   "evolving-pad",
   "gated-chord-lead",
-  "reverb-choices"
+  "reverb-choices",
+  "shimmer-reverb"
  ],
  "terms": [
   "choir",

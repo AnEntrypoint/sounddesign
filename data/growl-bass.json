@@ -95,6 +95,15 @@
    "above": "crunch, the vowel is lost",
    "moves": "diode type first, soft clip second",
    "basis": "once"
+  },
+  {
+   "name": "Motion rate, modern techno and neuro",
+   "sweet": "1/16, a drawn looped curve",
+   "range": "1/32 to 1/8",
+   "below": "a slow mouth, another style",
+   "above": "a buzz without shape",
+   "moves": "tempo",
+   "basis": "once"
   }
  ],
  "right": [
@@ -169,6 +178,22 @@
   {
    "name": "Speech from a drum hit",
    "change": "Load a hand drum hit as a table with 256 frames and play it about two octaves lower. Use only the first part, where the strike is. Start at the far end of that part and let an LFO of 1/8 to 1/2 pull the position backwards. Wave folding with an uneven curve behind it. The strike holds quick changes of formant, and slowed down they sound like speech. The LFO rate is our estimate."
+  },
+  {
+   "name": "One LFO on a vowel table",
+   "change": "A table with vowel-like frames in a row, one LFO of 1/8 to 1/4 on the position, chorus, distortion. The LFO does all the work, no filter. Widen it behind the drive for a lead part, and leave the widener out where the bass must stay narrow."
+  },
+  {
+   "name": "Talker drawn as a spectrum",
+   "change": "Draw the LEVELS of the partials: three spikes are three vowel peaks. Draw a second and a third curve with the spikes moved, spread or pressed together, and morph between them in the rhythm of the bass. High spikes get too loud: lower them a little AND clip a little for a throaty tone. Clipping alone is too hard."
+  },
+  {
+   "name": "Distortion as a morph",
+   "change": "Curve A has the fundamental only. Curve B has the same fundamental plus some chosen harmonics, raised. Morph level by level, so partials only grow and no phase moves. The morph control is then the amount of distortion. A drawn, looped curve of 1/16 on it, both ways, with the control resting in the middle. Behind it soft clip, chorus, distortion, widener above the lows, a short spectral blur, EQ, limiter. For modern techno and neuro basses, and it replaces several oscillators."
+  },
+  {
+   "name": "Kick as a table",
+   "change": "A kick sample read as a wavetable, with a spectral warp, moved by a second oscillator from the same table that is not heard, and some feedback of the oscillator into itself for tone. Compressor first, a dense cluster of short echoes, compressor last. A low, tearing growl from a drum."
   }
  ],
  "notes": [

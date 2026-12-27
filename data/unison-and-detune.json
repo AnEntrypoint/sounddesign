@@ -133,6 +133,15 @@
    "above": "blurred, a trance stack",
    "moves": "an octave lower is fatter",
    "basis": "once"
+  },
+  {
+   "name": "Voices when tone and not pitch is fanned out",
+   "sweet": "16, detune 0",
+   "range": "7 to 16",
+   "below": "single colours are heard",
+   "above": "heavy load, no gain",
+   "moves": "fan out position, warp or filter",
+   "basis": "once"
   }
  ],
  "right": [
@@ -204,6 +213,10 @@
   {
    "name": "Dark stack under a bright layer",
    "change": "Many voices, little detune, highs cut by a low-pass, as the floor for a glassy spectral layer."
+  },
+  {
+   "name": "Each voice another tone, all on one pitch",
+   "change": "16 voices, detune at zero, only spread in the panorama, start phase fixed. Every voice gets another table position and another amount of spectral stretch, evenly fanned out over the stack. Set the base so that a single voice is nearly a sine: the lowest voice is then the clean sub and the highest the full rough colour. A little slow movement on the position, a moving low-pass, then distortion. A wide bass that does not beat and keeps its pitch, where 16 detuned voices would blur. 7 voices are often enough."
   }
  ],
  "notes": [
@@ -211,7 +224,10 @@
   "A chorus with frozen rate gives a similar static thickness with less loss of attack, see modulation-effects.",
   "Hyper-wide stacks are poor main leads in a dense track. They read as background.",
   "On a sine unison is no thickness but a rhythm: two sines a little apart swell and fade. Detune sets the speed, voices and spread the shape. See the sine stack in evolving-pad.",
-  "Little detune is close to one hard saw and pierces, much detune is broad and soft. Two layers with different detune do both jobs. The narrow one may be the louder, for a lead that cuts, or the quieter, as an edge on a wide stack. Both are taught."
+  "Little detune is close to one hard saw and pierces, much detune is broad and soft. Two layers with different detune do both jobs. The narrow one may be the louder, for a lead that cuts, or the quieter, as an edge on a wide stack. Both are taught.",
+  "Any value per voice can be fanned out: table position, warp, filter, FM depth. Detune 0 for a bass, 12 to 24 semitones for effects.",
+  "Do not fan out FM depth or detune FM voices for a melody: it is noise at once. One voice for an FM lead, the fan only where noise is wanted.",
+  "For a weak attack that must stay wide lay a quiet click on the start of each note, 2 to 10 ms, in place of less detune. See kick-click-and-punch."
  ],
  "related": [
   "wide-lead",

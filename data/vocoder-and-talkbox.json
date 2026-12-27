@@ -143,6 +143,11 @@
    "hear": "Howl on one note",
    "cause": "One band and the synth's harmonic meet",
    "fix": "Lower that band by 3 to 6 dB"
+  },
+  {
+   "hear": "Only a whisper, no note",
+   "cause": "the synth side is noise or has no overtones where speech lies",
+   "fix": "a saw or a saw chord as synth side. Mix in only a little noise, for the S and T sounds"
   }
  ],
  "variants": [
@@ -197,6 +202,10 @@
   {
    "name": "Grain voice on the keys",
    "change": "The vocoder as an oscillator. Modulator, not heard itself: grains of a voice pitched down, or of a synth wave, their place and pitch moved by chance and an LFO. Carrier: a plain synth tone that follows the keys. The pitch of the modulator only sets how quickly the pattern repeats, the key alone sets the note. Behind it a band-pass with a random cutoff, then a shimmer reverb. An alien lead, and any atonal texture becomes playable in key."
+  },
+  {
+   "name": "Chant chord from one key",
+   "change": "Voice: chant hits cut to quarter notes, all in one sampler, a new one chosen at random by each note. Synth: a plain saw, turned down, no filter, its own level envelope, 5 or 6 voices, detuned by 0 to 1 Hz. One key is copied to all voices, spread over an interval of up to 48 semitones, then snapped to a scale, melodic minor for example, and transposed to the key LAST. One control spreads the chord from a single note to four octaves. Few bands, 8 to 16, with fast attack and release and narrow bands sound robotic, 40 to 80 sound human. Fewer bands are louder, so turn down. Move formant and brightness by a control, an envelope or every second note. The band counts inside the range of 8 to 80 are our estimate."
   }
  ],
  "notes": [
@@ -205,7 +214,9 @@
   "Set the octave in the oscillator so that all your voice patches sit in the same place on the keys.",
   "Without a formant filter two band-passes side by side do the job. See formants-and-vowels.",
   "A spoken word stored as a wavetable is a third way: its position is the playhead, and rhythm and pitch are free of each other. See the speech tables in wavetables.",
-  "Treat the output of a vocoder as raw sound: plain carrier, busy modulator, then filter, envelope and effects behind it."
+  "Treat the output of a vocoder as raw sound: plain carrier, busy modulator, then filter, envelope and effects behind it.",
+  "Five controls are enough while you write: number of bands, width of the bands, attack and release together, formant, brightness. Limit each to its useful part, above all the width, and save that as your start.",
+  "Keep synth side and voice in one instrument. Linked tracks soon become a mess, and a bare oscillator costs less than a full synth."
  ],
  "related": [
   "formants-and-vowels",

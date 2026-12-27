@@ -192,6 +192,10 @@
   {
    "name": "Chance between designed values",
    "change": "Draw one low and one high step, or a few curves, and let chance only choose the order. On the level decay of sixteenths some notes stay short and some ring. Tighter than a free random value."
+  },
+  {
+   "name": "Weighted scale",
+   "change": "Give each note of the scale a chance of its own. Phrygian with the root and the flat second very likely, 80 to 100 %, the others at 5 to 20 % by our estimate: an acid line with a centre and a style. All notes equally likely only wander. Listen to it on a plain sine first, then on the acid patch."
   }
  ],
  "notes": [
@@ -207,7 +211,10 @@
   "Send all sequencers a reset once a bar. After live repatching they drift out of place without it.",
   "Before you press random protect the backbone: kick and snare, or the root notes, on a locked layer. Then decide WHAT may change, order, notes, effects or movement, and how far.",
   "Full random is for finding. A small amount on something you like gives usable relatives. Randomise only the LFOs and the tone stays while the movement is new.",
-  "When much is random keep stretch and pitch small and in one direction. They leave the musical area first. Switch assignments off one by one to hear which one disturbs."
+  "When much is random keep stretch and pitch small and in one direction. They leave the musical area first. Switch assignments off one by one to hear which one disturbs.",
+  "New pattern each bar, but limit how much of it may change, for example 2 to 4 steps. The groove then stays. Pitch, strength and gate rows of different lengths hardly ever repeat, at no cost.",
+  "Store good generators apart from the sound. The same row on another envelope is another piece.",
+  "A running gate from one held note: an arpeggiator at 1/16 whose steps are skipped by chance, 20 to 40 % by our estimate."
  ],
  "related": [
   "random-per-note",
@@ -219,7 +226,8 @@
   "generative-patches",
   "forest-bubble-line",
   "sliced-fills",
-  "adaptive-game-music"
+  "adaptive-game-music",
+  "shared-note-canon"
  ],
  "terms": [
   "chance",

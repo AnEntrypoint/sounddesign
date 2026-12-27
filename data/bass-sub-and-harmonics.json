@@ -199,11 +199,19 @@
   {
    "name": "Noise that speaks for the sub",
    "change": "For a sine or drum machine type bass under about 40 Hz that small speakers can not play. Copy it, multiply the copy by band-passed noise, 200 Hz to 1 kHz, then saturate it, and mix it in by part only, 15 to 25 dB under the sub. The noise takes on the rhythm and pitch flutter of the bass. Fade it in on small speakers until the line can just be followed. More level under 40 Hz only eats headroom. Band and level are our estimate."
+  },
+  {
+   "name": "Sine switched off under the kick",
+   "change": "Three oscillators from one bass wave: harmonic 1 as sine, harmonics 2 and 3, harmonics 4 and up. The filter works on the upper two only, the sine goes straight to the output, so its phase never moves. A square LFO of 1/4 with slightly rounded edges, 2 to 5 ms by our estimate, mutes the sine while the kick sounds. The other parts carry on, and the hole is hardly heard. This replaces the exact matching of phases. Top part: two voices, detune at or near 0, one left and one right."
+  },
+  {
+   "name": "Short sub under long mids",
+   "change": "Sub on its own channel, all else on another. The mids are legato, sustain near 97 % for long offbeat notes. The sub decays much earlier, and in the rolling version it is shorter again, set to the millisecond by ear, about 50 to 80 ms at 145 BPM by our estimate. Only the mid band gets a trace of chorus or width. EQ, a compressor that touches peaks only, EQ, a drawn duck. In a loud master the lowest partial swells and turns to mud if it lasts as long as the mids."
   }
  ],
  "notes": [
   "The body can also have the same envelope as a filter would give: highest band shortest. The timing of highs, mids and sub alone forms the pluck.",
-  "An alternative setting has a short sub and a sustained top. It keeps the roll present without rumble.",
+  "Two opposite orders are taught. Top shortest and sub longest: the plucked roll, when the master is moderate and the kick ends early. Sub shortest and mids sustained: for loud masters, long offbeat notes and kicks with a tail, since the roll stays present without rumble.",
   "If only the sub's phase has to match the kick, move only the sub. The upper bands keep their attack.",
   "Judge the sub's rhythm by playing it an octave higher for a moment.",
   "A distortion on the master can be switched on as a listening aid: it makes faults in the low end audible. Switch it off afterwards.",
@@ -213,7 +221,8 @@
   "A crossover or all-pass smear low in the bass, for example a split at 134 Hz, can add a metallic buzz. Nice in small amounts, but it fills the mids, so cut there afterwards.",
   "For a droning style: sine sub in the centre that never closes, and two saw voices with 3 to 6 cents of detune at the sides, filtered by themselves. Fat without beating against the sub. See goa-bass.",
   "A drop in level when you add a sub is the sign of cancellation. Fix both phases first.",
-  "If the sine shall be moved in semitones use a full oscillator for it. Many sub sections only offer octaves."
+  "If the sine shall be moved in semitones use a full oscillator for it. Many sub sections only offer octaves.",
+  "The three levels are an EQ without phase shift: the top part is a high shelf and changes much, the middle part changes little. If only the mids are wrong exchange the wave of the middle part."
  ],
  "related": [
   "bass-processing",

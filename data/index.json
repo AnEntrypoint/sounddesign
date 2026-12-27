@@ -2454,6 +2454,20 @@
    ]
   },
   {
+   "slug": "shimmer-reverb",
+   "title": "Shimmer reverb",
+   "section": "mix",
+   "page": "mix/shimmer-reverb.html",
+   "data": "data/shimmer-reverb.json",
+   "summary": "A room whose tail rises by one or two octaves. It turns any held sound into a glowing cloud above itself. Built here from separate parts, so that every part can be changed.",
+   "terms": [
+    "shimmer",
+    "octave reverb",
+    "pitch-shifted reverb",
+    "crystal reverb"
+   ]
+  },
+  {
    "slug": "stereo-width",
    "title": "Stereo width",
    "section": "mix",
@@ -2727,6 +2741,21 @@
     "ratchet",
     "turing",
     "density"
+   ]
+  },
+  {
+   "slug": "shared-note-canon",
+   "title": "Several voices on one set of notes",
+   "section": "music",
+   "page": "music/shared-note-canon.html",
+   "data": "data/shared-note-canon.json",
+   "summary": "Two to five voices read the same small set of notes in different orders, speeds and octaves. They always fit each other and never play the same thing, without anybody writing a second part.",
+   "terms": [
+    "canon",
+    "cartesian sequencer",
+    "counterpoint",
+    "note grid",
+    "voice stacking"
    ]
   },
   {

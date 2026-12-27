@@ -88,6 +88,15 @@
    "above": "soft starts",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Wet share of a time or grain effect over a loop",
+   "sweet": "10 to 30 %",
+   "range": "5 to 60 %",
+   "below": "nothing is noticed",
+   "above": "the pulse of the loop is lost",
+   "moves": "sparse loops bear more",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -138,12 +147,18 @@
   {
    "name": "Only the last bar",
    "change": "Keep the part as notes and print just the last bar of the phrase on the same track. Cut, repeat and reverse that bar. The rest stays easy to change and the project stays small."
+  },
+  {
+   "name": "Chosen beat repeat",
+   "change": "A buffer of one bar in four or eight slots. For each slot you choose which part is played: first beat normal, then a copy of it, last beat shuffled into sixteenths, and one or two slots backwards. A shorter buffer gives a tighter stutter. Always leave the first beat alone."
   }
  ],
  "notes": [
   "Treat a slice as a step of a sequencer: loop length, filter, pan and pitch each get a row. A plain loop then carries a second rhythm.",
   "For tight chops stop at the end of the slice. Let it run on for a natural loop where only the entry points change. Loop it for a roll.",
-  "Take a pattern you like and swap the loop, or keep the loop and make a new pattern. Change one half only and the result stays usable."
+  "Take a pattern you like and swap the loop, or keep the loop and make a new pattern. Change one half only and the result stays usable.",
+  "Make a time, glitch or grain effect far too strong first and then lower only its mix, until it is a movement round the dry loop. A plain acoustic loop or a percussion loop gets a psychedelic shimmer and keeps its pulse.",
+  "Cutting alone sounds mechanical. A filter and a reverb behind it join the pieces. Give every unit its own dry and wet, not one mix for the chain."
  ],
  "related": [
   "breakbeats",

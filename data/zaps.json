@@ -193,13 +193,18 @@
   {
    "name": "Filter alone, no oscillator",
    "change": "All oscillators off, resonance up until the filter rings by itself, an envelope on the cutoff: 24 to 60 semitones down in 60 to 200 ms. A very clean zap with no beating and no rest of a saw under it. With a saw running below you hear its body and wobble as well. The same with the cutoff low is a kick, see kick-synthesis. The numbers are our estimate."
+  },
+  {
+   "name": "Robot chatter",
+   "change": "Very random pitch on a simple wave, high register, with a tempo-locked gate behind it that puts it on the grid. Keep one phrase of half a bar and answer it once."
   }
  ],
  "notes": [
   "For grids, limit pitch moves of effects to octaves. The harmony then stays with the leads.",
   "Random blips become a rhythm once all random sources run from the same sixteenth clock. Free-running ones sound like a mistake.",
   "One zap patch gives a sweep too: replace the cycling curve by one single ramp and send it to several filters.",
-  "Sine for pitch movement, saw or noise for filter movement: a filter needs something to cut."
+  "Sine for pitch movement, saw or noise for filter movement: a filter needs something to cut.",
+  "A laser front on a lead that hurts: take the pitch zap away and lay a milder click there, 3 to 10 ms. The note stays defined."
  ],
  "related": [
   "downlifters-and-sweeps",

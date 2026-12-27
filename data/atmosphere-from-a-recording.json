@@ -87,6 +87,15 @@
    "above": "pumps like an effect",
    "moves": "after the EQ, before the reverb",
    "basis": "estimate"
+  },
+  {
+   "name": "Sample rate for material you will pitch down",
+   "sweet": "96 to 192 kHz",
+   "range": "44.1 to 192 kHz",
+   "below": "dull: at 44.1 kHz three octaves down nothing is left above about 2.7 kHz",
+   "above": "large files without use",
+   "moves": "only for metal, noise and other sources with much on top; a plain tone needs no more than usual",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -148,6 +157,18 @@
   {
    "name": "Frozen moment of the own synths",
    "change": "Send the whole synth group of the track into a granular or spectral texture effect, feedback up, its reverb up. Press freeze: it holds and repeats the piece it has just caught. Now move its controls for some minutes and record. The best part mostly comes late, so drop the first minutes. Behind it: a low cut that is high on the middle and lower on the sides, for example 400 and 200 Hz, an extra dip in the mids on both, and ducking in quarters below full depth, 3 to 8 dB. Lay it over the track, cut it every 8 bars and mute blocks as a test. Fade it out slowly after a drop, bring it back while the energy builds. The Hz and dB are our estimate."
+  },
+  {
+   "name": "Melody out of a held loop",
+   "change": "A guitar loop or a steady pad runs through a buffer that is cut into steps. Some steps are swapped, some reversed. Over it a drawn pitch curve in semitones: a flat step is a note of the scale, a ramp is a slide. Steps of 1/8 to 1/4 over one or two bars, by our estimate. Filter, reverb and slow movement behind the cutter bind it. The held sound sings a new tune."
+  },
+  {
+   "name": "Metal three octaves down",
+   "change": "Bowed rulers, springs and sheet metal, recorded at a high sample rate and played 1 to 3 octaves lower. They become huge and stay bright, because the file holds content above hearing. Hold one note, random position."
+  },
+  {
+   "name": "Anything to pad",
+   "change": "A row of four: reverb, then grains at -12 semitones with an echo inside, feedback fairly high, a little random place and some reversed grains, then a low-pass that takes the ringing top away, then a second reverb. The filter BETWEEN the two rooms is the point: the last room only spreads the soft part. High-pass at 100 to 200 Hz at the end if it booms."
   }
  ],
  "notes": [

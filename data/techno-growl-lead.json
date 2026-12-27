@@ -186,7 +186,8 @@
  "notes": [
   "The wheel movement is the composition. Make ten passes before you change the patch.",
   "For a melodic form leave the first saw louder. For a dark one the second.",
-  "The growl cut into pieces makes fills, fake basses and answers from one render."
+  "The growl cut into pieces makes fills, fake basses and answers from one render.",
+  "A quick version: a formant oscillator, its spectrum moved by hand, then distortion, a short reverb, echo and EQ. The hand is the riff."
  ],
  "related": [
   "growl-bass",

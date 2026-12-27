@@ -120,6 +120,11 @@
    "hear": "Files are lost later",
    "cause": "mapping and sounds stand in different places",
    "fix": "export both into one new, empty folder"
+  },
+  {
+   "hear": "Hiss that swells with each chord",
+   "cause": "the noise of one file is small, but it adds up with every voice and jumps in and out with the notes",
+   "fix": "clean the recording before you cut it: a gate per frequency band whose threshold is tilted like the noise, then only a part of the noisy residue. Taking all of it out makes the sound watery and kills the attack"
   }
  ],
  "variants": [
@@ -146,6 +151,10 @@
   {
    "name": "Chords from a voice that has only one",
    "change": "Record one or two notes of a flute, a reed, a mono synth or a modular patch and play chords with them. The quickest way to hear a mono patch as a pad."
+  },
+  {
+   "name": "Music box from one recording",
+   "change": "One recording of the whole tune. Remove the noise first, even out the level, then cut at the onsets. Delete double hits, clicks and bad takes, shorten silent ends, keep the full tails. Sort the pieces on 12 tracks, one for each note name, with a tuner, then by octave. Two or three takes of a note go to different strengths, the louder and brighter one to the high strengths, zones without overlap. Missing keys take the nearest note. Envelope attack and release open, so that the natural tail stays. Tone filter, chorus and a very large room behind. Several source notes, five in one example, sound more real than one that is stretched, since each has another resonance of the body. It works for all things with a fixed order or few pitches, such as a thumb piano."
   }
  ],
  "notes": [
@@ -155,7 +164,10 @@
   "Two layers under one set of controls need the same range and right root keys. Group them, so that one control moves both.",
   "Set the times of an envelope first and its bend after. The same times with another bend feel faster or slower.",
   "Play a C, read the tuner and correct before you add random pitch: a file recorded in D needs -2 semitones, one in G +5 or -7. Write the key into the name.",
-  "Save numbered versions before each change of the mapping."
+  "Save numbered versions before each change of the mapping.",
+  "Two takes per note are the useful minimum. A note that has only one may be thrown out: its better covered neighbour shifted by 1 semitone is rarely noticed, and change between takes does more for realism than the exact source pitch. Four takes are for a lead that repeats one note.",
+  "Level before cutting: a limiter with its ceiling between the quietest and the loudest note peaks, then gentle compression. Normalise the pieces afterwards, but only if strength is set by the zones and not by the files.",
+  "Save an empty instrument with attack, release, tone, chorus and reverb and the same folder order. The next one is then quick."
  ],
  "related": [
   "one-sample-many-sounds",

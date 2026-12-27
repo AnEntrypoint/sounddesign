@@ -160,6 +160,10 @@
   {
    "name": "Accents by odd modulation length",
    "change": "Keep the notes at 16 steps and loop another row, 6 or 14 steps, on colour, cutoff or a gate. Step it on by each PLAYED note and not by the clock, and it follows the rhythm of the melody. Send it to colour and not to pitch if the tune must stay clear."
+  },
+  {
+   "name": "Fixed notes, random mouth",
+   "change": "One saw. Two band-passes side by side, the cutoff of each moved by its own random source on the sixteenth. Distortion, chorus. Notes in sixteenths: root, fifth, root, third, root, fifth, second. The melody stands and the tone is chance: chaotic but tonal. From the print make a filtered way in, a version with echo, and a roll of one slice, 16 repeats at uneven distances, fading in."
   }
  ],
  "notes": [

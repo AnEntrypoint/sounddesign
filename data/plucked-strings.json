@@ -185,6 +185,10 @@
   {
    "name": "Real strike, synthetic body",
    "change": "A struck model for the attack. Plain oscillators beside it, in front of the output and not into the model, each with a decay envelope of its own, or a second layer only as tail. Velocity to the depth of these envelopes, both ways, so the touch sets the balance between model and synth. Vibrato on the pitch of all layers with a delay of 200 to 500 ms and a rise: the pluck lands straight, the wobble comes after. The ms are our estimate."
+  },
+  {
+   "name": "Prepared string, buzz that follows the strength",
+   "change": "A string model with a pick, and a second string tuned by a ratio, an octave up or down. A loose object lies under the string or hangs on it: rubber is dull, metal is sharp, a heavier one hangs on longer. The important control is the GAP: the string must swing that far before it touches. Loud notes buzz, soft ones and the end of each note are clean. Feed a little energy back so the note sustains. Random strengths, strength also on brightness, bends per note. This gives the sitar family without a sitar. No such model: put a clip or fold INSIDE the loop of a tuned delay, its threshold 6 to 12 dB under the peak of a hard note. The buzz must fade before the note does. The dB are our estimate."
   }
  ],
  "notes": [

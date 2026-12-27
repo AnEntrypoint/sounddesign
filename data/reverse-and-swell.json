@@ -148,12 +148,17 @@
   {
    "name": "Reversed impact",
    "change": "Print the low-passed kick with its large room, reverse it and cut off the kick itself at the end. A short fade out that ends slightly before the first beat. A backwards kick heard right in front of the first kick makes that kick weaker."
+  },
+  {
+   "name": "Reversed long front on a chord",
+   "change": "Lay a long, noisy attack sample on a chord, print and reverse. The front becomes a sweep into the hit, and it pulls well towards an offbeat."
   }
  ],
  "notes": [
   "Give reversed effects a track of their own with a colour of its own. They need other EQ than their originals.",
   "The pre-echo of a word, made by reversing the word, adding reverb, printing and turning it back, uses the same rule and suits vocals.",
-  "A tail made at a slower tempo is longer and gives more material."
+  "A tail made at a slower tempo is longer and gives more material.",
+  "The quickest matching sweep: cut the reverb tail of the pad that has just played and reverse it."
  ],
  "related": [
   "risers",

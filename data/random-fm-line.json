@@ -160,6 +160,10 @@
   {
    "name": "Four sources on one switch",
    "change": "A glitch lead. Four sources, for example four sine FM pairs or grains, a saw and a noisy table. One control picks exactly one of them by step-shaped curves, an LFO or a random value moves it on the 1/16. A second random, both ways round a target that can not go under 0, adds an effect now and then. A third control picks a falling pitch envelope, none, or a rising one. One stepped LFO goes to the octave of all four, each through another uneven curve. All into one filter. Redraw one or two step rows and the whole sound is new. See macros-and-playable-range for the curves."
+  },
+  {
+   "name": "Table that jumps",
+   "change": "A wavetable whose frames differ strongly. Stepped random at 1/16 on the frame, base in the middle of the table so that it goes both ways. A second, independent random on the pitch, and echo. For a tune let the random pitch move in whole octaves only and write some of the notes yourself."
   }
  ],
  "notes": [

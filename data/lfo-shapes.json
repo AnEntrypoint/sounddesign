@@ -194,6 +194,22 @@
   {
    "name": "Curves as frames",
    "change": "Draw 3 to 10 curves, steps, odd bends, a sine, and let a second, slow source morph from one to the next. Each curve keeps its rhythm, the whole never repeats exactly."
+  },
+  {
+   "name": "A synth as control source",
+   "change": "An oscillator that puts out a constant level, its volume moved by an LFO or a random source. A second synth reads this signal as modulation. Any curve of one tool can then drive any other. All effects off, since an EQ removes a constant level. Mute the way to the speakers first: a constant level can damage them. The same signal on a scope shows what a modulator really does."
+  },
+  {
+   "name": "Shape as the thing that changes",
+   "change": "A simple wave whose pitch is moved by an LFO. Do not touch its speed or depth: change its SHAPE live. Saw up is a riser, saw down a laser, sine a siren, triangle a wobble. Speed on a second control. Jumps between shapes sound like edits, morphs are smooth. Best on pitch and on a band-pass or low-pass. One sound then holds its own call and answer. As FM: a second, silent oscillator without key tracking as the LFO. If it does not go low enough transpose the patch by -48 semitones and the heard oscillator by +48."
+  },
+  {
+   "name": "Four shapes, one selector",
+   "change": "Four LFOs with one common speed. The depth of each goes through a step curve on ONE control, which is 1 only in its quarter: 0 to 25 %, 25 to 50 % and so on. All four add up to one sum, and that sum goes to filter, pitch and the rest. Smoothing low."
+  },
+  {
+   "name": "Read only a piece of a long curve",
+   "change": "LFO one stands still and holds four drawn shapes side by side, some with steps of 1/32, some with small ramps. LFO two, a plain ramp with its own speed, moves the phase of LFO one by exactly 0.25, so one quarter loops. A control adds 0, 0.25, 0.5 or 0.75 and picks the quarter. Smoothing 0 on both. One drawing with 4, 8 or 16 variations is an instrument. To the pitch and snapped to a scale it is an arpeggio, snapped to root and fifth with reverb a safe pad."
   }
  ],
  "notes": [
@@ -215,7 +231,8 @@
   "One way or both ways: one way keeps the base value as the lowest point, both ways moves the centre. Look here first when a pitch or speed seems off.",
   "One step pattern on many targets, each with a small depth: wave shape, decays, filter, effect. The parts move together and it sounds like a player. Another set of targets is another character.",
   "Type the depth of a pitch move in semitones, 12 or 24, and never set it by eye. The scale of a modulation list is often wider than you think.",
-  "A stepped LFO on pitch is an arpeggiator for a synth that has none. Prove tuning and speed with two or three steps, then draw denser shapes. Keep them: they are a library of patterns for every patch."
+  "A stepped LFO on pitch is an arpeggiator for a synth that has none. Prove tuning and speed with two or three steps, then draw denser shapes. Keep them: they are a library of patterns for every patch.",
+  "Draw a complex shape of many steps and set the rate to the length of ONE step, not of the whole: movements become fast and exact, and the LFO is an envelope with as many stages as you like."
  ],
  "related": [
   "envelopes",
