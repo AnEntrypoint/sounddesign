@@ -219,7 +219,9 @@
   "Choose the striker as carefully as the string. A closed hat gives a bright tick, a kick with its decay cut a dull knock, a cloud of grains a bowed or rolling surface. The string gives the note, the striker the rhythm and the front.",
   "Where a string is struck and where it is listened to removes or keeps certain overtones. Moving either place while it plays changes the tone in a way no low-pass can. A little chance on both places per hit gives natural differences.",
   "Stretching the overtones apart makes a string more like a bar. Small amounts read as a stiff string.",
-  "A very short delay with feedback behind any drum is a string too. See the snare that bends in comb-filters."
+  "A very short delay with feedback behind any drum is a string too. See the snare that bends in comb-filters.",
+  "A real instrument has two pitches: a body with a fixed resonance and strings that change. Let the tone and the resonator follow different notes, or mix a little of a plain oscillator with another tune behind the string. Out of tune now and then sounds alive, always out of tune is only wrong.",
+  "Length of the loop in ms is 1000 divided by the Hz: F at 87.3 Hz is about 11.5 ms."
  ],
  "related": [
   "plucked-strings",

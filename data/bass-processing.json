@@ -204,7 +204,8 @@
   "eq-and-masking",
   "saturation-and-clipping",
   "stereo-width",
-  "dub-bass"
+  "dub-bass",
+  "impulse-responses"
  ],
  "terms": [
   "bass eq",

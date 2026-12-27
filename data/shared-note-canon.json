@@ -138,6 +138,10 @@
   {
    "name": "Third voice made from two",
    "change": "The pitch of voice one chooses the column and the pitch of voice two the row. The same trick works for colour: the pitch of a lead moves the filter of a pad."
+  },
+  {
+   "name": "Tune and its shadow",
+   "change": "A slow LFO or a random value is written step by step into a small memory and snapped to a scale. One voice reads the present note, the other the one BEFORE it, each with its own rhythm: the tune chases itself. Move the reading place with another slow source. If that source loops, the tune loops too."
   }
  ],
  "notes": [

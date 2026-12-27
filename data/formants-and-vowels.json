@@ -206,6 +206,10 @@
   {
    "name": "One note, random vowels",
    "change": "A plain saw in a short row of notes on one pitch, through a resonator bank or filter with vowel maps. A random source changes the vowel from step to step. Formants by chance on a repeated note speak without a melody. A free LFO in place of the held value gives slow, steady speech."
+  },
+  {
+   "name": "Four unequal band-passes",
+   "change": "One saw, one voice, glide. Four band-passes side by side, their centres a little apart, each with another TYPE of drive. One control moves all four by different amounts, some up and some down, a random value moves this control. One common control for resonance, one for drive. Unequal types and opposite moves make it speak."
   }
  ],
  "notes": [
@@ -217,7 +221,8 @@
   "A formant filter with a cutoff of its own: start with the source 1 to 2 octaves down and the cutoff at the very bottom, and let the modulation open it. More harmonics lie under the peaks and the move has its full range.",
   "Vowels without any filter: draw the levels of the partials with two humps and move the humps. See additive-synthesis.",
   "For a lead in the background: vowel filter with strength and a random value on the vowel, chorus, distortion, echo, and a lift in the low mids. A formant filter that lets only its middle band pass talks most clearly. Types that keep lows and highs sound more real and talk less.",
-  "An echo that suits a vowel lead: a dotted eighth made of two taps, spread left and right, behind a light feedback or movement distortion."
+  "An echo that suits a vowel lead: a dotted eighth made of two taps, spread left and right, behind a light feedback or movement distortion.",
+  "Moving formants needs a smooth source. On a stepped, grainy one it only sounds like a bit crusher."
  ],
  "related": [
   "choir-and-vocal-pad",

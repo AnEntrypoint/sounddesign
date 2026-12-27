@@ -202,6 +202,10 @@
   {
    "name": "Seven combs in a row",
    "change": "Seven combs moved by one control, so they stay in tune with each other. Lower the level by about 5 dB between the groups, limiter last. One control fades the groups in one after the other: first one comb, then the next, at the end a lane with two or more extra ones. It behaves like feedback, but with a fade. All plus, all minus and all wide are three flavours. For gnarly basses, leads and effects."
+  },
+  {
+   "name": "Stepped short echo on a loop",
+   "change": "An audio loop into an echo in free time, not synced. Find the lowest usable time and step upward from there with a stepped LFO. At such short times each step is another pitch, so the loop turns into tuned glitches."
   }
  ],
  "notes": [
@@ -214,7 +218,9 @@
   "One LFO for all voices gives a common movement, one per voice a loose, wide one.",
   "A small offset between the left and right comb, 2 to 10 cents by our estimate, beats like unison. A large one gives two notes.",
   "Tune by time: delay in ms is 1000 divided by the Hz. 9.09 ms is A at 110 Hz, half of it is an octave up. Flanger, comb, echo and chorus can all play notes in this way.",
-  "Some delays click and tear when their time moves, others follow without a break. The first kind is for glitch, the second for bends, strings and grain-like clouds. Test which kind you have before you build on it."
+  "Some delays click and tear when their time moves, others follow without a break. The first kind is for glitch, the second for bends, strings and grain-like clouds. Test which kind you have before you build on it.",
+  "Comb, flanger, chorus, phaser, echo and string model are one thing at different times. A short time tuned to a note with feedback is a resonator, a longer one an echo. Nearly any time effect can be tuned and played.",
+  "To tune a flanger as a string: own rate 0, no offset between the sides, delay time following the key fully, base at a multiple of 12 semitones from the root."
  ],
  "related": [
   "string-models",

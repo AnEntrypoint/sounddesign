@@ -174,7 +174,8 @@
   "Lock the phase while you shape any short sound, also one that will run free later. Otherwise you can not tell your change from chance.",
   "A first half wave that pushes the speaker outward is felt as pressure, inward as weaker. That is a theory and depends on the polarity of the whole chain, so test it with an invert switch.",
   "Synths begin a drawn frame at different points, some in the middle, some at the left edge. The same wave at phase 0 may start at a peak, at the bottom or at zero. Look at the first cycles and do not carry the number over.",
-  "Choose the phase that makes the bass itself sound best. Its fit with the kick is made elsewhere, with timing, length or the end of the kick."
+  "Choose the phase that makes the bass itself sound best. Its fit with the kick is made elsewhere, with timing, length or the end of the kick.",
+  "A bass or arp that lacks attack may start exactly at zero: its first edge is hidden while the level opens. Move the start phase a little, so that the edge comes a moment later and is heard as a click."
  ],
  "related": [
   "bass-phase-and-click",

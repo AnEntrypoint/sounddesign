@@ -191,6 +191,10 @@
   {
    "name": "Basic FM hit",
    "change": "Oscillator A is heard, oscillator B is a sine at level 0, one octave down, and modulates A: depth 20 to 50 %, swept by hand until it speaks. Band-pass on A with a little drive and resonance, 20 to 40 %. An envelope on the cutoff with a short attack of 5 to 30 ms and a slightly lowered sustain gives a wash. Set cutoff and depth together by ear. Play it an octave lower than you think. Dotted eighth ping-pong echo. A band-pass sweep passes the whole spectrum from both sides, so FM gets grittier than with a low-pass. The numbers are our estimate. Record single hits over kick and bass, print, change the patch, print again: a set of related hits."
+  },
+  {
+   "name": "Staircase through a rich table",
+   "change": "A table full of overtones, 24 semitones down. A drawn staircase of 16 steps over one bar moves the position: one vowel per sixteenth. Start and end of the staircase on two controls that snap to the 16 steps: a loop of 3 or 4 steps repeats a small word, the full loop says the phrase. A band-pass behind it is an option."
   }
  ],
  "notes": [

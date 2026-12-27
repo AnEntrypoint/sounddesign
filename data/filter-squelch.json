@@ -204,6 +204,18 @@
   {
    "name": "Stepped sequence from one long note",
    "change": "The same patch, one voice, echo, drive and compression off while you build. The curve becomes a row of flat steps on a grid of 8 for each turn, 16 where you want double hits, restarted by the note. Pitch and filter jump together at each step: the shape is the melody and one long note plays it. Turn the cutoff by hand while it loops. When something works rebuild that move with a second, slow LFO of 2 to 8 bars. Save each variation as its own sound."
+  },
+  {
+   "name": "One ramp, two bent curves",
+   "change": "One oscillator, a high-pass with some resonance. ONE rising ramp LFO goes through two curves. Curve A moves the pitch: flat in the first half, the whole 24 semitones in the second. Curve B, of another shape, moves the cutoff. Pitch and filter go different ways and stay locked: change the one speed and both follow, while two LFOs would drift apart."
+  },
+  {
+   "name": "The same ramp as melody and gate",
+   "change": "Send curve A through scale stairs, natural minor or Phrygian. Add a second filter, cutoff low, opened by a curve of 8 or 16 fins with a steep front: that is the gate. Melody, gate and filter come from one LFO under one held note. Redraw the LFO for a new tune."
+  },
+  {
+   "name": "Two hands of one chaos",
+   "change": "One oscillator, gated, resonant filter. A chaotic generator with two outputs moves cutoff and pitch: they wander in a related way and never repeat. Hold both values at each clock step for a stepped version."
   }
  ],
  "notes": [

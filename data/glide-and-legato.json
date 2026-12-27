@@ -195,7 +195,9 @@
   "Glide or a drawn pitch curve? Glide for lines whose intervals change, since the notes set start and end. A curve locked to the tempo for one gesture that repeats and must land in time at any tempo.",
   "In a pad with glide keep the glide a little shorter than the attack: the slides hide in the fade-in. See evolving-pad.",
   "The usual range of 2 semitones both ways asks you to know which note may be bent in which direction. Ends that are scale notes land right on more keys. Set the range by the scale and not by habit.",
-  "Vibrato belongs on the hand: a very small maximum on the wheel, brought in late in long notes. At a fixed depth it sounds mechanical, and the first try is nearly always too much."
+  "Vibrato belongs on the hand: a very small maximum on the wheel, brought in late in long notes. At a fixed depth it sounds mechanical, and the first try is nearly always too much.",
+  "Change a chord without a new attack: hold it and bend only the notes that differ, snapped to semitones. The ear hears one living pad that changes its harmony.",
+  "Make a slide an event: a gate per step that turns the glide on only where wanted, separate times for up and down. Exponential glide suits pitch, a straight one other targets."
  ],
  "related": [
   "glide-lead",

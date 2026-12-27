@@ -185,7 +185,8 @@
   "EQ twice: the ring of a sound before echo and reverb, or they multiply it, and the balance of the mids after heavy processing. Before you render take only the lowest lows off and leave the big EQ for the audio.",
   "Solo EQ is a first guess. Set the low cut again when the sound lies on the kick and all plays.",
   "An ordinary EQ turns the phase round the place it lifts. On a kick, a bass or layers you aligned by hand the sum then changes. Do tone changes before the alignment, or use a spectral tool that changes height and not time. That one costs delay and may ring.",
-  "Put two parts as two curves in one analyser. Overlaps and gaps show at once, better than looking at one after the other."
+  "Put two parts as two curves in one analyser. Overlaps and gaps show at once, better than looking at one after the other.",
+  "Where the harmonics of a note lie for a tracked notch or boost: 2nd at +12 semitones, 3rd at +19, 4th at +24, 8th at +36. Taking a harmonic out of the wave itself is cleaner. The notch is useful behind a distortion that brings it back, and it need not go to full depth."
  ],
  "related": [
   "levels-and-loudness",

@@ -184,6 +184,10 @@
   {
    "name": "Whole set from one cymbal",
    "change": "One hat sample on the offbeat. The same sample again with a shorter decay and another curve as a running sixteenth. A shaker above it for air. It sounds like one player on one cymbal."
+  },
+  {
+   "name": "Strength as length",
+   "change": "A synth hat or snare with 16 notes to the bar. Strength moves the DECAY as well as the level. For hats random strengths. For a rolling snare set them by hand: loud and long against soft and short. Print, fix single hits, add a little drive."
   }
  ],
  "notes": [

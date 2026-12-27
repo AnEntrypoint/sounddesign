@@ -161,6 +161,14 @@
   {
    "name": "Gate that removes a click",
    "change": "For a drum that falls together with a kick. Raise the threshold until only the click passes. Lengthen the attack of the gate until that click is gone, 3 to 15 ms by our estimate. Then lower the threshold until the body and tail are back. Hearing the click alone first makes the setting easy. The hit now starts late: render it, cut the empty front off, fade in over 1 to 2 ms and set it on the grid. See snare-processing."
+  },
+  {
+   "name": "Attack in one lane, tail in the other",
+   "change": "Two parallel lanes with transient shapers, both on the SAME time setting, or there are gaps and doubles. Lane one: sustain fully down. Lane two: attack fully down. Take about 3 dB off the sum. Each lane now takes effects of its own, for example a tuned resonator on the attack and a pad treatment on the tail. See resonators-as-effects."
+  },
+  {
+   "name": "Filter that snaps with the hit",
+   "change": "A still filter on the kick and bass group is dull. Let a level follower on the same sound push the cutoff up: every hit gets a short bright front."
   }
  ],
  "notes": [
@@ -174,7 +182,8 @@
   "Set the limiter behind a resonant sweep so that it only touches the peaks while the filter is low. It then holds the level as the filter opens.",
   "A band-pass sweep or a crossfade of layers swings in level. Find its quietest place and set the limiter to that level: all louder places come down to it. Right for leads, wrong for sounds that live from their peak.",
   "Listen to what a compressor takes away. If the removed part contains something you like, back off. On a bass only loose, floppy bits should be in it. The EQ in front decides what triggers it: lower the bands that hit the threshold too hard, lift those that shall be held, and check the removed part again.",
-  "Put a limiter last before you press any button that rolls all settings of an effect. One roll in many is dangerously loud."
+  "Put a limiter last before you press any button that rolls all settings of an effect. One roll in many is dangerously loud.",
+  "Repeats and pitch jumps from a stutter have uneven peaks. Put a little compression directly behind it."
  ],
  "related": [
   "levels-and-loudness",

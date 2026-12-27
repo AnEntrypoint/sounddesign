@@ -163,7 +163,9 @@
   "Change glide time, wave or second filter at the end: the structure stays, the identity changes.",
   "Compare effects in an analyser for frequency, phase, impulse and level, one control at a time. Printed numbers can be scaled: a knob that said 90 Hz split at 95, one that said 500 split at 600. Match the curve and not the label. This works for effects, not for synths.",
   "What we call analog tone in a filter is mostly level loss, Q and roll-off that change with the cutoff. Copy these relations and not one still curve. Drive and noise are a second matter.",
-  "Published signal charts of good effects can be rebuilt from simple parts. Even a rough copy teaches more than a preset."
+  "Published signal charts of good effects can be rebuilt from simple parts. Even a rough copy teaches more than a preset.",
+  "The input of an audio interface often blocks DC and bends the wave you want to look at. Record several sources through the same path before you draw conclusions from a scope.",
+  "Learn an unknown synth by its signal path: oscillators, mixer, filters, output, and which modulators belong to each. Ask what feeds what, then send something unusual, such as an oscillator to the cutoff."
  ],
  "related": [
   "reference-listening",

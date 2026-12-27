@@ -168,6 +168,10 @@
   {
    "name": "Four small patterns, one slow hand",
    "change": "Four rows of one bar, one of them heard at a time through a selector. A very slow ramp over 16 to 32 bars moves the selector: pattern one several times, then two, three, four. All go through scale steps over 24 semitones. A long two-way square adds -12, 0 or +12. Nothing restarts at the notes, so hold long ones. Simple blocks, and the long form comes from a second, slow layer. The bars are our estimate."
+  },
+  {
+   "name": "Six notes that melt",
+   "change": "A droplet-like pluck in a cycle of six notes over 4/4. Raise reverb and effect share slowly until only the atmosphere is left, for the way into a break. Backwards it leads from the intro pad to the theme."
   }
  ],
  "notes": [
@@ -179,7 +183,8 @@
   "An arp holds a track together, so keep it in the scale. Short effects may leave it.",
   "An arpeggiator left alone sounds mechanical. Gaps make the rhythm, so print it and take notes out.",
   "Draw an arpeggio as a contour, low, high, middle, and let the held chord fill it. A new chord then keeps the identity of the riff.",
-  "Pan, bend and colour written per note in small amounts make a line feel played. Set them so that you only notice when they are switched off."
+  "Pan, bend and colour written per note in small amounts make a line feel played. Set them so that you only notice when they are switched off.",
+  "Five notes are enough if the resonance is near its top and each clock step draws a new cutoff. No filter value repeats, so the loop does not seem to loop. A square speaks more like a mouth, a saw is fuller."
  ],
  "related": [
   "unison-supersaw-lead",

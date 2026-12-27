@@ -195,6 +195,14 @@
   {
    "name": "Beat bent into a texture",
    "change": "A drum loop through one or more effects that shift the relation of the partials, for example by turning the spectrum round, stacked. The number of partials is a colour: many are clear, few are crushed and lo-fi. Then cut a new groove into the texture with a gate at another rate."
+  },
+  {
+   "name": "Picture as a filter",
+   "change": "A bank of very many narrow notches on a broad synth line. A cursor travels in tempo through a drawing, and the drawing decides which bands are taken out at each moment. Draw thick strokes: they are clear to the ear, thin lines get lost and many scribbles only sound busy. Rhythmic patterns are better music than pictures. One control mixes it with the untouched sound."
+  },
+  {
+   "name": "Only the strongest partials",
+   "change": "A gate for each partial: all below a threshold are gone and only the strongest blink through, like a bad call. A reverb behind it joins the lonely partials to a glassy cloud. See glass-textures."
   }
  ],
  "notes": [

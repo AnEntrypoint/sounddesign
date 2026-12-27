@@ -1,0 +1,187 @@
+{
+ "slug": "synth-guitar",
+ "title": "Synth guitar and power chords",
+ "section": "leads",
+ "summary": "A saw stacked in root, fifth and octave into hard distortion. One finger plays a guitar-like riff, a stab or the wide pad of an old game tune.",
+ "choose": "For riffs, dark stabs and calls that need weight and dirt with few notes. The stack fits on every note of the scale, because it says neither major nor minor. For full chords with a third keep the drive low, or take rave-stab. For a real picked string see plucked-strings.",
+ "why": "Root, fifth and octave stand at 2 to 3 to 4. Their overtones and the new tones that a distortion makes from them fall on one common row, whose root lies an octave below the lowest note. So the drive gets thick and stays a note. A third puts many more tones between them, and the result is mud.",
+ "steps": [
+  "One plain saw, one key at a time. Several unison voices at full level, stacked at 0, +7 and +12 semitones. Detune range at 0, start phase fixed.",
+  "Low-pass of 24 dB, resonance low. Its envelope: attack 0, decay 100 to 250 ms, sustain 0 to 20 %. That is the pick.",
+  "Level envelope: attack 0, decay 300 ms to 1 s, release 30 to 80 ms.",
+  "High-pass at about 100 Hz, so that the drive is not fed with lows.",
+  "Overdrive of the pedal type, drive high, then move its bias until the tone gets brutal. If you have only soft types, set two or three mild ones in a row.",
+  "Low-pass at 5 to 7 kHz or a speaker simulation behind the drive against the fizz.",
+  "Write a riff with one finger: root, a few scale notes, rests, some notes cut very short. Only then echo and a small room."
+ ],
+ "settings": [
+  {
+   "name": "Stack",
+   "sweet": "0, +7, +12 semitones",
+   "range": "0 and +7 up to 0, +7, +12, +19, +24",
+   "below": "octaves alone only thicken",
+   "above": "a third clashes on most notes",
+   "moves": "a fixed major or minor stack only fits on the root",
+   "basis": "several"
+  },
+  {
+   "name": "Detune range of the voices",
+   "sweet": "0",
+   "range": "0 to 5 cents",
+   "below": "none",
+   "above": "the chord beats and blurs under the drive",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Voices",
+   "sweet": "3 to 6, all at full level",
+   "range": "2 to 9",
+   "below": "thin",
+   "above": "uneven weight of the intervals",
+   "moves": "number of notes in the stack",
+   "basis": "estimate"
+  },
+  {
+   "name": "Source",
+   "sweet": "one plain saw",
+   "range": "saw, square or pulse",
+   "below": "a sine gives an organ",
+   "above": "a complex table gets muddy in a chord",
+   "moves": "the dirt comes after the chord",
+   "basis": "once"
+  },
+  {
+   "name": "Filter sustain",
+   "sweet": "0 to 20 %",
+   "range": "0 to 60 %",
+   "below": "only a tick",
+   "above": "no pick, an organ",
+   "moves": "higher for long chords",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter decay",
+   "sweet": "100 to 250 ms",
+   "range": "40 to 600 ms",
+   "below": "click without a chord",
+   "above": "the pick is lost",
+   "moves": "shorter at a fast tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drive",
+   "sweet": "20 to 35 dB in one hard stage, or 2 to 3 stages of 8 to 12 dB",
+   "range": "10 to 45 dB",
+   "below": "a clean synth",
+   "above": "noise between the notes",
+   "moves": "less on low notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bias of the drive",
+   "sweet": "15 to 35 % off the centre",
+   "range": "0 to 60 %",
+   "below": "even and polite",
+   "above": "gated and broken up",
+   "moves": "needs a cut of the offset behind it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut in front of the drive",
+   "sweet": "80 to 150 Hz",
+   "range": "40 to 300 Hz",
+   "below": "flabby, the bass is masked",
+   "above": "thin",
+   "moves": "higher when a bass plays",
+   "basis": "estimate"
+  },
+  {
+   "name": "High cut behind the drive",
+   "sweet": "5 to 7 kHz",
+   "range": "3 to 12 kHz",
+   "below": "dull",
+   "above": "fizz",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass of the pad version",
+   "sweet": "200 to 400 Hz",
+   "range": "100 to 800 Hz",
+   "below": "covers kick and bass",
+   "above": "only air is left",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "One key sounds like one instrument and not like three notes.",
+  "The stack fits on each scale note of the riff without a change.",
+  "The start of each note has a pick, also with the drive at full."
+ ],
+ "faults": [
+  {
+   "hear": "mud, no clear note",
+   "cause": "a third in the stack, detune, or a rich table in front of the drive",
+   "fix": "0, +7, +12, detune 0, a plain saw"
+  },
+  {
+   "hear": "polite, like an organ",
+   "cause": "the drive is a soft type or has no bias",
+   "fix": "a pedal type of overdrive with bias, or a second and third stage"
+  },
+  {
+   "hear": "fizz over everything",
+   "cause": "no speaker or high cut behind the drive",
+   "fix": "low-pass at 5 to 7 kHz or a speaker simulation"
+  },
+  {
+   "hear": "no attack",
+   "cause": "the drive levels the envelope",
+   "fix": "longer way of the filter envelope, or a transient shaper or short click after the drive"
+  },
+  {
+   "hear": "bass and kick get small",
+   "cause": "lows of the stack",
+   "fix": "low cut at 100 to 150 Hz, higher in the mix"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Old game tune",
+   "change": "No drive or a little, the stack with one more octave on top, long notes. It turns nearly any single note into the wide leads of early games."
+  },
+  {
+   "name": "High-passed pad",
+   "change": "Sustain up, attack 20 to 200 ms, high-pass at 200 to 400 Hz: the top layer over a sequence, see generative-patches."
+  },
+  {
+   "name": "Call for a dialogue",
+   "change": "One long hit on the root at the start of the bar, a lead answers. See call-and-response."
+  }
+ ],
+ "notes": [
+  "Build the complexity after the chord: simple wave, chord, then drive. A complex wave in front of a chord sounds muddled.",
+  "Distort the whole stack in ONE stage. A drive for each note on its own only gives three dirty saws and no growl between them.",
+  "A compressor behind the drive that pulls the attack forward is the usual last touch, see distortion-chains."
+ ],
+ "related": [
+  "unison-and-detune",
+  "distortion-chains",
+  "plucked-strings",
+  "grid-synth-stabs",
+  "rave-stab",
+  "call-and-response"
+ ],
+ "terms": [
+  "guitar",
+  "power chord",
+  "fifth",
+  "riff",
+  "overdrive",
+  "game music",
+  "metal",
+  "rock"
+ ]
+}

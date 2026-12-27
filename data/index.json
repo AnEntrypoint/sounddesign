@@ -1823,6 +1823,24 @@
    ]
   },
   {
+   "slug": "synth-guitar",
+   "title": "Synth guitar and power chords",
+   "section": "leads",
+   "page": "leads/synth-guitar.html",
+   "data": "data/synth-guitar.json",
+   "summary": "A saw stacked in root, fifth and octave into hard distortion. One finger plays a guitar-like riff, a stab or the wide pad of an old game tune.",
+   "terms": [
+    "guitar",
+    "power chord",
+    "fifth",
+    "riff",
+    "overdrive",
+    "game music",
+    "metal",
+    "rock"
+   ]
+  },
+  {
    "slug": "hoover",
    "title": "Hoover",
    "section": "leads",
@@ -2078,7 +2096,8 @@
     "tape loops",
     "endless",
     "space noises",
-    "random envelope"
+    "random envelope",
+    "krell"
    ]
   },
   {
@@ -2524,6 +2543,24 @@
     "send",
     "depth",
     "convolution"
+   ]
+  },
+  {
+   "slug": "impulse-responses",
+   "title": "Making your own impulse responses",
+   "section": "mix",
+   "page": "mix/impulse-responses.html",
+   "data": "data/impulse-responses.json",
+   "summary": "Play a sine sweep through a reverb, a spring or a whole effect rack, turn the recording into an impulse, and load it in a convolution reverb. Copies rooms well and turns everything else into strange new spaces.",
+   "terms": [
+    "impulse response",
+    "IR",
+    "convolution",
+    "deconvolve",
+    "sine sweep",
+    "spring",
+    "plate",
+    "capture"
    ]
   },
   {

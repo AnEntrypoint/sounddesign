@@ -152,7 +152,8 @@
   "Layer the free version with the in tune version for a full line.",
   "When you capture a sweep to a table, move only one thing. Afterwards use a smaller part of it, which gives finer steps through the good zone.",
   "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
-  "Any still sound becomes a riff under an exact gate. Save the pattern once and feed other held sounds through it."
+  "Any still sound becomes a riff under an exact gate. Save the pattern once and feed other held sounds through it.",
+  "Put the gate depth on a control to calm the rhythm, and one more control that switches all effects off. Record while you turn them, dry first, and cut out the parts that are too wild."
  ],
  "related": [
   "gated-chord-lead",

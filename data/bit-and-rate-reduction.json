@@ -152,6 +152,10 @@
   {
    "name": "Crushed micro-buffer",
    "change": "A memory of 64 slots. A counter writes the input into it and reads it back, without smoothing and without oversampling. The clock of the counter is the quality: at 1/32 notes only a rough control curve comes out, at some hundred Hz a crushed beat, a few octaves higher it is nearly clean. Use a pulse without key tracking, tuned up, as the clock. Close the write input by a gate and the last 64 values repeat as a buzzing loop. Read backwards, or run through the memory faster for a higher pitch. Restart it every 3/16 and not on the bar for a cross rhythm. Blend with the dry beat."
+  },
+  {
+   "name": "Wide crushed air",
+   "change": "A rate reducer on a copy of the percussion group, the rate slightly different left and right. High-pass behind it, then mix it quietly under the dry group. A wide top without a widener, and the punch is untouched, because the dry signal stays."
   }
  ],
  "notes": [

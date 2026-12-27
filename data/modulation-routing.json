@@ -60,7 +60,7 @@
    "below": "the stairs fall between the notes",
    "above": "the line leaves its range",
    "moves": "the total span must equal the span the stairs were drawn for",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Glide between stored positions",
@@ -150,6 +150,14 @@
   {
    "name": "Two weights for fixed and free",
    "change": "The same target gets a drawn pattern and a stepped random value. One control lowers the first depth while it raises the second. It rests at the pattern and goes free for fills."
+  },
+  {
+   "name": "Several things in turn from one ramp",
+   "change": "For words, chords or samples that follow each other. Each source gets two curves from the same ramp. Level: 1 only in its own part, a third for three sources. Position: a rise from 0 to full inside this part, flat outside. One LFO at any speed now plays the whole row in order. Redraw only this LFO, as steps or curves, and all parts follow. See vocoder-and-talkbox."
+  },
+  {
+   "name": "Stopped LFO as a second curve",
+   "change": "When a synth gives a control only one curve, let the control move the phase of an LFO that stands still. The drawn shape is then a new curve with outputs of its own. Several of them let one knob move stretch, echo mix and room mix in different ways, and one random value more than a hundred targets."
   }
  ],
  "notes": [
@@ -158,7 +166,11 @@
   "Two ways to a random value per note: a random source at speed 0 that draws a new value on each note, or a fast chaotic source behind a hold. The second repeats less audibly.",
   "The nearest-value mode is also a sound: on a morph between waves it makes hard changes of tone. With a stepped source that is wave switching in rhythm.",
   "Stored places beat free scrubbing. Find three to eight good spots in a sample or table, put each on one stair, and one knob can only land on a good one.",
-  "A curve that is flat over a part of the travel is the cure for a target that turns ugly there."
+  "A curve that is flat over a part of the travel is the cure for a target that turns ugly there.",
+  "The count of stairs must fit the depth: 24 stairs for 24 semitones one way, 48 for 24 up and 24 down. Any other count gives wrong notes.",
+  "If a gate opens while the pitch is still on its way you hear a slur. Send the ramp through as many stairs as there are gates, 8 or 16, and the pitch only changes when a gate opens.",
+  "Each modulation needs two controls, how much and from where. Set the offset first, where the sound sits, then raise the amount.",
+  "Modulation may push a value past the end of its knob, and several sources add up. Formants lower than the control allows, or a comb or flanger pushed far down until it is an audible echo, are reached in this way."
  ],
  "related": [
   "macros-and-playable-range",

@@ -202,6 +202,22 @@
   {
    "name": "Out and back into the same part",
    "change": "A transition need not lead to something new. Take the loop away with a low-pass plus distortion, or with a wash of reverb, and bring the same loop back: a bridge without new material."
+  },
+  {
+   "name": "Lead that dissolves on one control",
+   "change": "Behind the lead: echo, reverb, low cut, compressor. Echo mix, echo feedback and reverb rise over the whole travel. The low cut starts to move only near the end, and the compressor fades in late and lifts the tails against the dry part. Each has its own curve, and not all of them start at once. At 0 everything is off, so the lead can be printed dry."
+  },
+  {
+   "name": "Wash from a copy of the channel",
+   "change": "Copy the lead channel in place of a send, because a filter or fade on the source also changes what reaches a send. On the copy: a large reverb fully wet, a filter with drawn sweeps, a second and milder reverb not fully wet, near the end a little echo for rhythm. Print it. Turn it down, cut lows and low mids until only a high wash is left, duck it by the kick. Now dry and wet have their own automation: the dry one goes down, the wash comes up. The last sound of part A lives on as the background of part B, and the other way round on the way back."
+  },
+  {
+   "name": "Dirty filter on kick and bass",
+   "change": "High-pass of a gritty digital type, resonance and drive up, a chorus behind it for width. Control one is the cutoff, its range trimmed so that it can not run too far. Control two is the wet share of the whole lane: bring it in, sweep, and go back to dry for the drop. Fully open is not off: such a filter colours the lows at rest too, so the share is 0 outside the transition. A chorus adds level, check it."
+  },
+  {
+   "name": "Effects on the keys",
+   "change": "Load about twelve different effects, one on each key, on the kick and bass or on the whole mix. Play them by hand over the running part, record, keep the best take. Or draw it: one long filter sweep, then stutters in the last beats."
   }
  ],
  "notes": [
@@ -210,7 +226,10 @@
   "For sweeps use the sample rate, since its mirrored tones move. For grit use bits.",
   "Print the output of a random effect chain, cut the good bars and set them beside the clean beat. Do not leave the chaos live over the track.",
   "Kick, bass and percussion in one bus with ONE control for filter and effect: the way into a break is then one line of automation.",
-  "Stuck in a loop that sounds good and leads nowhere? Build the way out first. Throw a transition on it and listen where it goes. Keep three kinds ready: one that does everything with a switch, simple ones to combine, and detailed ones with controls for filter in, filter out and the effect."
+  "Stuck in a loop that sounds good and leads nowhere? Build the way out first. Throw a transition on it and listen where it goes. Keep three kinds ready: one that does everything with a switch, simple ones to combine, and detailed ones with controls for filter in, filter out and the effect.",
+  "One clean filter with a single control behind a finished FM sequence, swept in and out, is enough of a transition. The sequence itself stays as it is.",
+  "One single hit of a harsh signature lead right at the break is stronger than a line of it.",
+  "Before you add a pad for the background raise reverb and feedback on a lead that is already there at the end of its part. The atmosphere then belongs to the track."
  ],
  "related": [
   "risers",

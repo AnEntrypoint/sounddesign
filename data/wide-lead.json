@@ -154,6 +154,10 @@
   {
    "name": "Folding at the end",
    "change": "A stereo control behind it that folds the sides inward does the same as the pan control and can be automated."
+  },
+  {
+   "name": "Stack fanned over tone",
+   "change": "An FM type wavetable, several unison voices at one pitch, each at another table position. Then fan a bend warp over the voices too. One voice for the notes, legato, a little glide. A light chorus that stands still, ping-pong echo at dotted 1/8, both with EQ, some reverb. On a table that already sounds like FM do not add more FM, it turns to garble. Take the bend."
   }
  ],
  "notes": [

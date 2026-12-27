@@ -230,6 +230,10 @@
   {
    "name": "Tape-stop pieces from a loop",
    "change": "A drum loop into an echo at 100 ms whose time is moved by up to 50 % by a drawn row over two bars. Flat steps jump in pitch, curves between them slide and brake like tape. Two or three of these side by side behind gates that open on different steps, one of them at 1/32. Print and cut."
+  },
+  {
+   "name": "Echoes that get darker or thinner",
+   "change": "For a dry lead. Dotted eighth, feedback high, 60 to 80 % by our estimate, times left and right spread a little apart, low cut and high cut INSIDE the loop: each repeat has less body than the one before, so the tail clears itself out of the way."
   }
  ],
  "notes": [

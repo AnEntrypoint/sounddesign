@@ -237,10 +237,12 @@
   "If a layered lead sounds like several synths, less EQ and one room solves it more often than more EQ.",
   "Much echo and reverb on a pluck works while only kick, bass and percussion play. Take it down with every part that enters.",
   "Shape the tone in front of a reverb or a compressor and not only behind it, since they react to what comes in. For a drastic cut in front take a filter, not an EQ.",
-  "For hits written around their tail take an impulse of a recorded space. Its length can be stretched without losing the tone, and any wave file may serve as the impulse.",
+  "For hits written around their tail take an impulse of a recorded space. Its length can be stretched without losing the tone, and any wave file may serve as the impulse. Stretch in small steps, a long stretch of a spring sounds odd. To make your own see impulse-responses.",
   "What a reverb is made of. Smear: four or more short all-pass delays in a row, no two equal. Tail: the same plus a long delay with feedback. Width: other times for left and right or for middle and sides. A low and a high cut in the loop keep it from piling up.",
   "To build the loop yourself: add a copy of the end of the chain to its input, through a long delay and a level control. That level is the decay time. Begin with it closed and raise it slowly.",
-  "A plate is a sheet of metal with a driver on one spot and a pickup on another: dense, even, no clear room. Very short and fed with a click or a saw it is an instrument. See modal-resonators."
+  "A plate is a sheet of metal with a driver on one spot and a pickup on another: dense, even, no clear room. Very short and fed with a click or a saw it is an instrument. See modal-resonators.",
+  "A compressor behind echo and reverb lifts the tails against the dry note and makes a wash. With a low cut that rises at the same time the sound turns to air.",
+  "Filter behind the first reverb and a second, milder reverb behind the filter: the second one smooths the sweep, so it breathes."
  ],
  "related": [
   "delay-throws",
@@ -250,7 +252,8 @@
   "lead-layering",
   "rave-stab",
   "impacts",
-  "shimmer-reverb"
+  "shimmer-reverb",
+  "impulse-responses"
  ],
  "terms": [
   "reverb",

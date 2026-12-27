@@ -186,6 +186,10 @@
   {
    "name": "Drawn duck fired by the drums",
    "change": "A level follower on kick or snare does not duck the pad itself, it only FIRES a drawn volume curve. The timing comes from the drums, the shape is yours. Snappier than a compressor, and it follows broken beats where a fixed 1/4 shape fails. The same hits can draw a new random value, a delay time for example."
+  },
+  {
+   "name": "One kick, two directions",
+   "change": "Two followers on the kick. The inverted one ducks the bass. The plain one opens the filter of a synth, so it makes a stab at the start of each beat. The same kick pulls one part down and pushes another up."
   }
  ],
  "notes": [
@@ -195,7 +199,8 @@
   "In our own instrument every volume step is rounded over about 3 ms and begins before the beat, so that a note on the beat starts at full level.",
   "Draw the curve again whenever the kick changes its length.",
   "A bed or atmosphere ducked in quarters at partial depth joins the groove, and nobody hears it as a gate.",
-  "A bass that slides or is held for a beat needs the ducker off, or the slide is chopped. See bendy-bass."
+  "A bass that slides or is held for a beat needs the ducker off, or the slide is chopped. See bendy-bass.",
+  "A long tail under a busy part: duck it at each kick, or cut the print at each kick and give every piece a short fade-in. The second way pumps in time by itself."
  ],
  "related": [
   "kick-and-bass-fit",

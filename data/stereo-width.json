@@ -18,12 +18,12 @@
  "settings": [
   {
    "name": "Mono below",
-   "sweet": "120 Hz",
+   "sweet": "100 to 120 Hz",
    "range": "80 to 200 Hz",
    "below": "low end wanders",
    "above": "low synths get narrow",
    "moves": "",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Side under the middle, below 120 Hz",
@@ -192,6 +192,14 @@
   {
    "name": "Driven middle, wet sides",
    "change": "For a drum loop. Two lanes, one only middle, one only sides. Middle: EQ first, boomy lows down and snare mids up, then distortion, since the EQ decides what is driven. Sides: reverb, then chorus. The level of the loop turns this reverb down by 6 to 12 dB, by our estimate, so the hits stay dry and the space opens between them. Even a small share of the whole gives depth and excitement."
+  },
+  {
+   "name": "Hit in the middle, pad at the sides",
+   "change": "A punchy stereo synth line in two lanes, one only middle, one only sides. Sides: transient shaper with the attack down, an EQ that takes out the plucky range, gain back up, reverb. Middle: more attack, less sustain. The same line is a hit and a pad at once, and kick, snare and hats get room. First check with all effects off that both lanes together equal the original."
+  },
+  {
+   "name": "Opens left, closes right",
+   "change": "One lead voice, low-pass moved by a sine LFO whose phase on the right side is half a turn behind the left. Width by movement: the voice stays single. A smaller offset is calmer. The two LFO speeds may also differ a little. Echo behind it."
   }
  ],
  "notes": [

@@ -204,6 +204,10 @@
   {
    "name": "Dealt from one key",
    "change": "Collect short FM tones and laser-like zaps in ONE key, the key of the bass. Each hit of a rhythmic pattern may take another of them, by chance or by row. One simple echo over the whole group, turned down in the end. Because the sounds were chosen in one key any order fits. The choice is the design work."
+  },
+  {
+   "name": "Fill only what is free",
+   "change": "Work over the finished kick, bass and drums. Place a few notes of a short, dark, tuned one-shot until a rhythm sits. For the next sound copy these notes to its track and MUTE them: they stay visible as taken places. New notes go only into the gaps. Leave room for a third part, for example squelches."
   }
  ],
  "notes": [
@@ -218,7 +222,8 @@
   "Put one filter control per layer on a macro and one on decay, sustain and release of the gates. The same rhythm then fades voices in and out and gets softer or harder.",
   "For single hits use note strength and not automation: one number per note sets noise, depth and cutoff, so each accent is a fixed colour you can call again. Automation is for slow change.",
   "Before a drop or a break: copy the section backwards from the drop and take out pieces, more the earlier it is. Or put effects on single hits so that the energy grows.",
-  "Keep a small bank of note rhythms that have worked. Rhythm first, tone second."
+  "Keep a small bank of note rhythms that have worked. Rhythm first, tone second.",
+  "Grid hits, squelches and even glitch noises printed in all twelve keys can be played as tunes. Fix the root of the track first."
  ],
  "related": [
   "dark-chord-stab",

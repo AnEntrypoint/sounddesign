@@ -173,7 +173,8 @@
   "Drive only the mids and highs: low cut in front of the driven path and the clean sound mixed back. Grit on top, clean low mids.",
   "How much a sound takes depends on its frequency. Squared low waves are heard at once as distortion. Highs take far more and even seem livelier and louder at a lower peak. Look at one channel on a scope: while the body of the wave is round you are safe.",
   "If you like a harsh clip keep it harsh and mix dry sound back in. That gives more body than clipping less.",
-  "Glitches with hard peaks upset a mix. A clipper in front of and behind their effects tames them, and because they are noise-like hardly anything is lost. On tuned sounds the same clip is heard much sooner."
+  "Glitches with hard peaks upset a mix. A clipper in front of and behind their effects tames them, and because they are noise-like hardly anything is lost. On tuned sounds the same clip is heard much sooner.",
+  "An impulse response holds no distortion and no compression. To copy a driven rack see impulse-responses for what carries over."
  ],
  "related": [
   "distortion-chains",
@@ -181,7 +182,8 @@
   "levels-and-loudness",
   "bass-processing",
   "compression-and-transients",
-  "kick-processing"
+  "kick-processing",
+  "impulse-responses"
  ],
  "terms": [
   "soft clip",

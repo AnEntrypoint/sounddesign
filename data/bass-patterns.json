@@ -184,6 +184,14 @@
   {
    "name": "Offbeat to roll without a fade",
    "change": "Copy the offbeat pattern and fill the gaps with the notes of the roll. Their strength climbs over 4 to 8 bars, by our estimate, from nearly nothing to full. No audio fade and no second track."
+  },
+  {
+   "name": "Kick and bass from one ring",
+   "change": "One pattern of 16 steps with 4 even hits. The hits play the kick, all other steps the bass: the psytrance roll. A step belongs to one of them only, so they never start together. Add a kick hit by hand and the bass gives way on that step, take it out and the bass fills up again. One control turned at the end of a bar makes fills that can not sound like a mistake."
+  },
+  {
+   "name": "Two rings",
+   "change": "Kick and bass each on a ring of their own for more syncopation. They may now meet, so keep the bass notes short or duck there. A pitch row of 5 steps against the 16 gives another order of notes in each bar."
   }
  ],
  "notes": [
@@ -194,7 +202,9 @@
   "Congas, bongos or tabla in the same rhythm give each bass note another top. The line seems played by hand.",
   "Which of the three notes may move: the middle or the last. The first one after the kick carries the root. Change it only at the end of a bar or phrase: held back, it is a clear sign of a new round. Changed often, the line loses weight and direction.",
   "Character by interval: the flat root is pure drive, octave jumps are the dark, forest and night colour and not melodic, scale notes are melodic full-on. With busy melodic leads stay near the flat root.",
-  "Write in C and transpose the whole channel: +5 is F, +6 F sharp, +7 G. Check envelope and kick tuning by ear after each shift."
+  "Write in C and transpose the whole channel: +5 is F, +6 F sharp, +7 G. Check envelope and kick tuning by ear after each shift.",
+  "Keep a plain main bass and print a set of stranger bass sounds in the same key. Use them only for the last beats of a bar or in breaks.",
+  "If the lead has a moving line of notes let the bass take the same steps. The section then has a direction. One still note serves for one part, the same sound on a progression leads into the next."
  ],
  "related": [
   "rolling-psytrance-bass",

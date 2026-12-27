@@ -209,7 +209,8 @@
   "With one modulator the wave runs faster and slower inside each cycle. On a scope it is a sine stretched here and squeezed there, and each further layer adds folds. You build waves rather than choose them.",
   "In stacks of three, tiny steps count: between 3.99 and 4.05 on a scale of 10 the tone may already be another one. Set depth finely, move it over small ranges.",
   "A free matrix in place of fixed algorithms: all depths 0, all sines, no detune. Raise one connection at a time and listen. Every classic layout can be rebuilt and the ones between them found.",
-  "True frequency modulation stays in tune only with clean sines as modulators. Phase modulation also bears saws and tables and costs less computing power."
+  "True frequency modulation stays in tune only with clean sines as modulators. Phase modulation also bears saws and tables and costs less computing power.",
+  "The LFO at the pitch of the note that moves the phase can also move the cutoff: a rough, croaking voice. Its own start phase changes the tone a little."
  ],
  "related": [
   "fm-ratios-and-operators",

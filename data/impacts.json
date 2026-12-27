@@ -162,6 +162,10 @@
   {
    "name": "Tuned impact from a synth",
    "change": "One kick layer: a sine with a pitch bend of 12 to 36 semitones in 50 to 150 ms, decay 200 to 600 ms, ending on the root of the bass. A resonant filter or distortion for tone, few highs from the start, a click only if wanted. The same large impulse reverb. Tone, click and pitch are all yours. The numbers are our estimate."
+  },
+  {
+   "name": "Crash from a snare",
+   "change": "One snare hit printed with a very large reverb, then EQ, then printed again, so that its tail can be cut. In place of a crash on the first beat, or reversed in front of it. It belongs to the kit of the track."
   }
  ],
  "notes": [

@@ -42,7 +42,7 @@
    "below": "few partials above the window",
    "above": "few partials stored",
    "moves": "",
-   "basis": "estimate"
+   "basis": "several"
   },
   {
    "name": "Position movement, pad",
@@ -243,6 +243,18 @@
   {
    "name": "Dispersion that turns over",
    "change": "A drawn table of a few key frames, joined by plain or spectral crossfade. The phase smear is negative in the first frame and positive in the last, so a move through the table wobbles. A band-pass sweep can be drawn over the table as well, its gain lower where the resonance gets sharp. The real filter stays free. Cut the lowest one or two harmonics if a sine plays them."
+  },
+  {
+   "name": "Effect baked into the note",
+   "change": "An effect behind a synth stays at fixed frequencies and may not suit the key. Record one long note of known pitch, C2 for example, through it, make the level full, and load it as a table with the cycle length of that note. A tempo-locked LFO sweeps the position. The movement of the effect now follows the keys, and the table also works as an FM source. Fine detail is lost. Put the effect on the result once more if you want its fixed version back."
+  },
+  {
+   "name": "One word per table",
+   "change": "A table has a limited number of frames, 128 in one case. A whole sentence leaves few for each syllable, and played slowly or low you hear steps. Give each word its own table and oscillator and switch between them with one ramp, see modulation-routing."
+  },
+  {
+   "name": "Filter sweep drawn into the table",
+   "change": "A complex FM type cycle. On the first and on the last key frame set another phase shift, another filter, low, band, high or comb, and another warp or fold, in this order. An LFO on the position moves all of them at once, for example from distorted to pure. Try drive in front of the comb too. Vertical warp makes a sine squarer without a hard clip, horizontal warp sounds like FM, folding adds overtones, limiting the slope sounds stepped."
   }
  ],
  "notes": [
@@ -263,7 +275,12 @@
   "For a table take a small, EVEN part of a sample, for example one vowel. A whole word runs through loud and quiet frames.",
   "An oscillator is a list plus a ramp. Anything that holds a shape becomes an oscillator when a ramp at the speed of the note reads it. Slowed down the same thing is an LFO or a sequence. Use a pure phase source as the ramp.",
   "After heavy editing bring all frames to equal loudness, line up the phase of the fundamentals and remove offset. Otherwise the sweep jumps and the low end cancels in layers. Clicks between frames need a longer crossfade. For speech see the note on whole-table level above.",
-  "A sample cut into frames, a kick for example, wants short crossfades, or its attack is gone."
+  "A sample cut into frames, a kick for example, wants short crossfades, or its attack is gone.",
+  "Plain crossfades in time for natural instruments, spectral morphs smear them. Compare both by ear.",
+  "If the frame length fits the recorded pitch the position is a playhead: forwards, backwards, slower, frozen or in snippets, and the pitch stands apart from it.",
+  "To print a patch give it a slow sweep first, or all frames are the same. Set start and end inside the clean part. The cycle length found from the pitch sounds best, odd lengths such as 2056 or 5000 samples give more complex tables.",
+  "Two directions: put 16 related tables in a row and move the position in the table and the choice of the table. Set the position alone first, then add the choice. One held random value on both gives another digital tone at each step, for a mono glitch lead.",
+  "A table carries a complex patch into simpler hardware, which then plays tones its own oscillator can not make."
  ],
  "related": [
   "all-pass-dispersion",

@@ -155,6 +155,14 @@
   {
    "name": "Dissolve and cut again",
    "change": "First a spectral effect with few partials turns the beat into a texture, then a gate or a repeater at another rate cuts a new groove into it. See spectral-filtering."
+  },
+  {
+   "name": "Sixteen settings on one number",
+   "change": "A lead or one-shot in which each note has another effect chain. Every parameter of every effect gets its own curve with 16 different levels, some joined by ramps. One control reads all curves, and one held random value per note moves it. No two states should be alike. Order: drive and other tone shapers, then flanger, phaser, chorus, last echo and reverb. Many combinations are bad, some you would never have made: record long and cut out the good notes."
+  },
+  {
+   "name": "Filter row over a still lead",
+   "change": "A finished lead as audio. Four filter blocks in a row of steps, one active after the other, each of another type, low-pass, band-pass, an old high-pass, with another LFO shape and speed. Start with one block per beat, make it finer later, double a few steps. A phaser with a very slow sine runs over the whole length. Echo only on chosen steps, a stutter on a few, its rate gliding from fast to slow. Phaser and stutter stand in FRONT of the echo, so that the repeats carry their movement. A small offset between left and right in each block gives width. Then mix dry sound back in."
   }
  ],
  "notes": [
@@ -163,7 +171,10 @@
   "Fully wet to build it, overall mix for the track. Open it for one bar as a transition.",
   "Eight chains at once cost much computing power. Printed glitches also stay the same at each playback.",
   "Random patterns in such a tool are a fast way out of a block. Search first and refine afterwards.",
-  "Keep the working block small and with few named controls. The simple version is the one that gets used."
+  "Keep the working block small and with few named controls. The simple version is the one that gets used.",
+  "In front of an echo a movement is repeated by it. Behind the echo it colours everything at once. Change the order of the effects before you change their settings, it does more.",
+  "On a percussion bus: a rate reducer on all sixteenths for wide air, short retriggers only here and there. One loop then gives many variations.",
+  "Set an echo and a reverb in lanes of their own from the start. A filter on the tails, a parallel way or an overall mix can then be added without building it again."
  ],
  "related": [
   "sliced-fills",

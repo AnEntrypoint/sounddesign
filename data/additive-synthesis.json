@@ -157,7 +157,8 @@
   "Its best jobs: partials that are not whole multiples or that move apart, so strings, mallets, plucks and slow pads. For a bass it can hold a phase smear or a vowel inside the oscillator.",
   "Phase of the partials: a random phase for each one gives a robotic, comb-like colour that changes from note to note. Reset phases are steady, and a bass always needs them. A random start of the whole wave only shifts the beginning.",
   "Three ways to morph between two frames. Crossfade: only levels change, safe. Moving the points of the curve: humps slide, livelier. Level point by point: the phase stands, right for a bass. Try all three on the same pair.",
-  "More partials are often not heard. A low note needs more of them than a high one: about 200 reach 10 kHz at 50 Hz, about 20 at 500 Hz. Fewer partials are a phase-free low-pass for a dark bass, and they save load."
+  "More partials are often not heard. A low note needs more of them than a high one: about 200 reach 10 kHz at 50 Hz, about 20 at 500 Hz. Fewer partials are a phase-free low-pass for a dark bass, and they save load.",
+  "A filter only takes away what is there. A resynthesis can also go the other way and grow new partials from a plain or dull source, most useful after a sound was pitched far down."
  ],
  "related": [
   "modal-resonators",

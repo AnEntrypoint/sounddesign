@@ -160,6 +160,10 @@
   {
    "name": "Gate instead of hits",
    "change": "Hold the chord and let a pattern cut it, see gated-chord-lead."
+  },
+  {
+   "name": "Stab with a filter at audio rate",
+   "change": "The cutoff is moved by an oscillator and not by an LFO, which roughens the tone. One quick stab at the start of the bar, then a gliding note. The sound of old electro rave."
   }
  ],
  "notes": [

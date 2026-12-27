@@ -173,7 +173,12 @@
   "Randomness is there to come across a phrase. Repetition makes it music. Freeze first, then shape it with range, length and direction.",
   "Let a dice move the visible steps and not hidden values. You then see what came up and can correct one step.",
   "Feed a memory with a counter and not with a running ramp, or each cell is written many times in one round.",
-  "Building it once by hand is slower than a ready device, but afterwards anything can be sequenced, also a setting inside a sound. Build one engine, then copy it for pitch, gate and strength."
+  "Building it once by hand is slower than a ready device, but afterwards anything can be sequenced, also a setting inside a sound. Build one engine, then copy it for pitch, gate and strength.",
+  "3 against 4 by rule: AND fires only where both meet, rare and right for accents. OR joins both to a richer rhythm, the most musical. XOR leaves out the common hits. The inverted forms help less.",
+  "Let the scale snap take a new note at the same instant the envelope starts, or the pitch may jump inside the note. For the same reason restart a pulse width LFO with each pluck.",
+  "Kick on 4 of 16 steps and bass on all other steps of the SAME ring can never meet, see bass-patterns.",
+  "Add the gates of three running patterns, each with its own weight, and fire a pulse when the sum passes a threshold: an extra layer that fits, since it is made from what already plays.",
+  "Hat ratchets without programming: run a very fast clock and let a value change its division."
  ],
  "related": [
   "probability-and-sequencers",

@@ -153,12 +153,17 @@
   {
    "name": "Choir whose gate changes speed",
    "change": "Two granular layers of female vowels, one high, one from the middle register. Long grains, random position, timing, a little pan and level, so they blur. Shimmer behind it. Render ONE long note with a known root. Load it three times: hard left, centre, hard right, each with its own random. That is the width of a real choir, not a widened mono sound. Then no sixteenth gate: a free LFO with a falling saw shape pushes the level down and lets it back. Its speed is on a control, drawn while the chords run, slower and faster, and lands exactly on the beat at the end. Print it and move it so that the pulses fall on the offbeat and not on the kicks. Widener, filter, echo, reverb."
+  },
+  {
+   "name": "Sung vowels over a synth body",
+   "change": "Convincing voices are hard to synthesise, so take real ones. Layer A: two samplers with recorded vowels, ah and ee, both following the keys, mixed. Layer B: a synth, analog, additive, granular or wavetable, on the same notes. One control crossfades them: more voice is a choir, more synth a pad. A tape-type echo, then a recorded space, each on one control. For robotic speech take a formant oscillator in place of the samples."
   }
  ],
  "notes": [
   "Vowel positions in Hz from our own tested sounds: 230/520 to 330/830 for a round singer, 290/700 to 700/1100 for an opening one.",
   "One singer becomes a crowd by four small things: detuned moving copies, light chorus, two copies that pan against each other, and a second vowel at the same pitch. A formant filter gives a third character. Watch its resonance in the upper mids.",
-  "Check the root of each sample first, or the layers stand in odd intervals."
+  "Check the root of each sample first, or the layers stand in odd intervals.",
+  "A flat choir becomes goa when a rhythmic volume gate cuts it. Without the gate it is a filler for intros and empty places. Keep the tone natural, a light high-pass is enough."
  ],
  "related": [
   "formants-and-vowels",

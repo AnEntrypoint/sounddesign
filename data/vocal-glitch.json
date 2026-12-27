@@ -193,6 +193,10 @@
   {
    "name": "Choir as debris",
    "change": "Send a choir patch through a repeater, then a rhythmic gate, and print. First place only small bits of it in the track, later the whole phrase. Reverse some, echo on others."
+  },
+  {
+   "name": "Speech as a cloud",
+   "change": "A spoken sentence in a granular stretch, read slowly. Grains LONGER than the distance between them, so they overlap and act as a reverb. Pitch only at the root. A little bit reduction. A chorus whose rate goes up into the range of tones, faded in and out by a curve. The words stay as colour."
   }
  ],
  "notes": [

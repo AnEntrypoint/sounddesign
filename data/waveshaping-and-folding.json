@@ -189,7 +189,8 @@
   "A filter between two stages gives a more aggressive sound, a filter after both a cleaner top.",
   "Frozen modulation effects before the curve act as a comb filter and read like resonance.",
   "Bands of a multiband shaper turn phase at their borders. On bass use separate oscillators instead.",
-  "A spiky, noise-like FM wave gets even when the start phases of its operators are turned until the peaks match and a clip takes the rest."
+  "A spiky, noise-like FM wave gets even when the start phases of its operators are turned until the peaks match and a clip takes the rest.",
+  "Send a plain sound through a shaper with random settings, record what you like and load it as a table. A cheap source of new waves."
  ],
  "related": [
   "distortion-chains",

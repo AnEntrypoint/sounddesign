@@ -217,6 +217,14 @@
   {
    "name": "Loop that shrinks while it plays",
    "change": "A metallic comb-like table two octaves down, its position moved by a drawn row of two bars, a second row on the filter as a gate. Start and end of the loop are on two controls, snapped to 16 steps, and act on both rows alike. Shorten the loop while it plays: stutters and new cross rhythms from one pattern, always on the grid."
+  },
+  {
+   "name": "Ring turned against the kick",
+   "change": "Kick on every beat. Over it short, noisy hits, spread evenly by rule over the steps. Do not add hits to a stiff pattern: keep their number and turn the START of the ring by a step or more, so that they leave the full beats. A random value turns it a step now and then. The offbeat detail of techno."
+  },
+  {
+   "name": "Movable loop ends",
+   "change": "One drawn modulation bar. Loop start and loop end on two controls, snapped to 16 steps by stairs, or the rhythm falls off the grid. 3 or 4 steps repeat a small cell, more steps open the phrase, and moving both together walks through variations of one drawing."
   }
  ],
  "notes": [
@@ -231,7 +239,9 @@
   "An odd gate mixed below 100 % shifts the accents and keeps the melody whole.",
   "Odd loop lengths suit leads and arps over a firm kick and bass. Leave the bass in four.",
   "Try parts against the plan. An effect that belongs on the bar line may work better a little earlier. Cut a part, slide it, listen, and keep what falls into place.",
-  "Movement without a new note: draw the note length as a curve over the bar, give swing to single notes and not to the whole pattern, and split single steps into repeats."
+  "Movement without a new note: draw the note length as a curve over the bar, give swing to single notes and not to the whole pattern, and split single steps into repeats.",
+  "A shuffle delays two of every four sixteenths by a share of the step. Keep it constant, a moving shuffle soon sounds out of time.",
+  "Give each layer of a percussion loop its own number of steps. The starts meet only seldom, so it never seems to end, though every part is a strict loop."
  ],
  "related": [
   "percussion-loops",

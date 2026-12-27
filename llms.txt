@@ -103,6 +103,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Wide lead by split harmonics](leads/wide-lead.html): The same wave twice: odd harmonics on one side, even harmonics on the other. It fills the whole width without chorus or detune, and the mono sum is exactly the original wave.
 - [Techno growl and lead](leads/techno-growl-lead.html): Two relatives from dark and melodic techno: a long one-shot that growls as one overtone rises into a soft clip, and a repeated two-saw line whose detune is played by hand into a hard clip.
 - [Lead layering](leads/lead-layering.html): Two to four sounds on the same notes, each with its own band, place or job, joined by one room. It makes a large lead from simple parts.
+- [Synth guitar and power chords](leads/synth-guitar.html): A saw stacked in root, fifth and octave into hard distortion. One finger plays a guitar-like riff, a stab or the wide pad of an old game tune.
 - [Hoover](leads/hoover.html): A detuned saw stack played low, whose pitch climbs two octaves and falls back on every note. The classic howling rave sound.
 - [Evolving pad](space/evolving-pad.html): A sustained chord sound whose tone keeps changing for as long as it is held. It fills breaks and intros and sits behind leads without asking for attention.
 - [Filter table pad](space/filter-table-pad.html): A pad in which the gain of every partial is redrawn all the time by a table of spectral shapes. It sounds like a very slow, very complex phaser on a real instrument.
@@ -141,6 +142,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Sidechain and pumping](mix/sidechain-and-pumping.html): Turning one sound down in the rhythm of another, either unheard, to make room for kick and bass, or loudly, as a groove.
 - [Delay and throws](mix/delay-throws.html): Echo as rhythm, as a tail for sparse notes, and as an instrument that is thrown in for single hits.
 - [Reverb choices](mix/reverb-choices.html): Which room for which job: a shared one for glue, a short one for size, a huge one as an instrument, and when none is better.
+- [Making your own impulse responses](mix/impulse-responses.html): Play a sine sweep through a reverb, a spring or a whole effect rack, turn the recording into an impulse, and load it in a convolution reverb. Copies rooms well and turns everything else into strange new spaces.
 - [Shimmer reverb](mix/shimmer-reverb.html): A room whose tail rises by one or two octaves. It turns any held sound into a glowing cloud above itself. Built here from separate parts, so that every part can be changed.
 - [Stereo width](mix/stereo-width.html): Making sounds wide so that they are also right in mono, and deciding who owns the middle and who the sides.
 - [Modulation effects](mix/modulation-effects.html): Chorus, flanger, phaser, frequency shifter and very short moving delays: used slowly as life, frozen as a colour, and at audio rate as a sound source.

@@ -231,6 +231,10 @@
   {
    "name": "Kick and lead slice in one loop",
    "change": "Print a kick together with a short slice of the lead as one file. Loop it and raise its playback speed: it begins as chops in sixteenths and ends as a riser. Make versions with a filter and with echo. Lay a kick in a long reverb and a normal noise riser beside it."
+  },
+  {
+   "name": "Squelch as long as a bar",
+   "change": "A resonant filter whose rise takes exactly one bar, set in the patch, so no automation is needed. A standard sign before a new part in psytrance."
   }
  ],
  "notes": [
@@ -241,7 +245,8 @@
   "White noise has no key and may be pitched freely. A tonal riser has to end in key.",
   "Cut the lows of the noise inside the patch and not later.",
   "Print many: 4 and 8 bars, with and without pitch, other endings. Do not use the same riser twice in one track.",
-  "One hit with a row of rising echo taps is a build of one bar. See multi-tap-echo."
+  "One hit with a row of rising echo taps is a build of one bar. See multi-tap-echo.",
+  "The curve of a riser must run once and STAY at its last value. A ramp that loops falls back to zero at the end, and the feed of echo and reverb is cut with a jump."
  ],
  "related": [
   "downlifters-and-sweeps",

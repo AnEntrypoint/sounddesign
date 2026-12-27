@@ -192,6 +192,10 @@
   {
    "name": "Three peaks that travel apart",
    "change": "A saw into a boosting EQ with three raised peaks, start at about 500, 1500 and 2500 Hz. ONE control moves all three, each along its own drawn curve, one of them mostly against the others. Three more controls: all up or down, together or apart, and an offset between left and right. A complex, speaking sweep for neuro and psytrance leads and basses. Q 4 to 10 and 9 to 15 dB of lift are our estimate. For a clear vowel take band-passes side by side, see formants-and-vowels."
+  },
+  {
+   "name": "Low-pass and high-pass side by side",
+   "change": "A saw into both at the same time leaves a dip between them, a home-made notch. One control sweeps both cutoffs: a movement like a phaser. In a row the same pair is a band-pass. Send a sine sub straight to the output, past the filters, chorus, echo, reverb and drive on the saw, so that the bottom stays dry and mono."
   }
  ],
  "notes": [
@@ -208,7 +212,12 @@
   "Poles and slopes: 1 pole is 6 dB per octave, 2 are 12, 3 are 18, 4 are 24, 6 are 36. Characters come from stacking simple types: a peak filter that follows the cutoff makes a bump, and a curve on its gain lets the bump appear only in the middle of the sweep.",
   "To test a filter turn the resonance to the maximum and sweep. Many models get thin or dirty, a good one gets more musical. That one may be driven hard in a lead.",
   "Band-passes in a row leave almost nothing, side by side each adds its band. Boosting peaks may stand in a row, because they let the rest through.",
-  "A small offset of all filter points between left and right widens a synth without detune or delay. Keep the lows equal on both sides and check in mono."
+  "A small offset of all filter points between left and right widens a synth without detune or delay. Keep the lows equal on both sides and check in mono.",
+  "With drive and resonance low most filter types are nearly equal. Raise both first, match the loudness, and compare types only then.",
+  "Dirty filter for character where the source is thin, clean filter to cut lows and tails and for all that must not change. Often both, dirty first and clean after.",
+  "With full key tracking set the cutoff in semitones: you see at once whether it sits on root or octave, 0, 12, 24. Hertz only to copy another patch.",
+  "Which type for what: ladder for classic leads and basses, diode for acid, formant for throats, comb for resonators, phaser type for a phaser you play by hand.",
+  "A drawn LFO shape on the cutoff at several hundred Hz, up to about 1 kHz, with a little resonance grinds. The shape decides the texture."
  ],
  "related": [
   "resonance",

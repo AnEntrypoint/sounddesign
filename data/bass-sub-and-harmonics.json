@@ -222,7 +222,9 @@
   "For a droning style: sine sub in the centre that never closes, and two saw voices with 3 to 6 cents of detune at the sides, filtered by themselves. Fat without beating against the sub. See goa-bass.",
   "A drop in level when you add a sub is the sign of cancellation. Fix both phases first.",
   "If the sine shall be moved in semitones use a full oscillator for it. Many sub sections only offer octaves.",
-  "The three levels are an EQ without phase shift: the top part is a high shelf and changes much, the middle part changes little. If only the mids are wrong exchange the wave of the middle part."
+  "The three levels are an EQ without phase shift: the top part is a high shelf and changes much, the middle part changes little. If only the mids are wrong exchange the wave of the middle part.",
+  "The sub oscillator of a classic synth is mostly a square one or two octaves down: buzzy and weak as a real sub. For a deep, clean tone take a sine or a tuned filter that rings by itself.",
+  "Drawn split for a psytrance bass: one layer without the first harmonic, one with only that harmonic. Raise or lower the second for more or less sub, or lower it and raise the whole for a line that lives in the mids."
  ],
  "related": [
   "bass-processing",

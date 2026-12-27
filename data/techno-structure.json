@@ -181,6 +181,10 @@
   {
    "name": "Call for two",
    "change": "Kick and bass hold, a voice and a stab answer each other once in 4 bars."
+  },
+  {
+   "name": "Row that develops by its length",
+   "change": "One saw an octave up. Row one steps the pitch, snapped to notes. Row two moves a resonant high-pass. A low-pass behind it has its own envelope, apart from the level. Change the NUMBER of steps while it plays, one or two more or fewer: the pattern shifts against the bar, the accents wander and the groove stays. Good for a whole build. EQ, reverb and echo after it."
   }
  ],
  "notes": [

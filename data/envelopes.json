@@ -190,6 +190,10 @@
   {
    "name": "One wave, four instruments",
    "change": "Keep one plain wave and change only envelope and register. Bass: decay just inside the note, sustain 15 to 20 % on the cutoff. Pad: an octave or more up, attack and release 3 s, no filter move. Pluck: attack 0, very short decay, very low sustain, very long release, so that the quiet rest rings like a string. Mallet: the pluck with a sine. The same sine an octave or more down with full sustain and no release is a sub."
+  },
+  {
+   "name": "Pluck that opens into a long note",
+   "change": "One saw through a low-pass. The cutoff follows a table of drawn shapes, read once per note and stopped at its end. The first shape is a short decay, the last a long, open one. One control moves through the table AND slows the reading, so length and curvature change together, which moving single points can not do. Automate it slowly and the envelope grows over the track."
   }
  ],
  "notes": [
@@ -210,7 +214,10 @@
   "If a change of the decay does nothing, it is longer than the note. Many synths start at 1 s, and a rolling bass note lasts 100 to 200 ms. Measure the note, start there, and then move in steps of a few ms: 100 against 150 ms is a big change on a bass.",
   "Articulation first, wave and effects after: the ear names a sound by its shape in time more than by its wave.",
   "Times in ms are finer to set at a fixed tempo. Times in note values survive a change of tempo.",
-  "Cure a click with a hair of attack at the start or a hair of release at the end, and no more, or the pluck goes with it."
+  "Cure a click with a hair of attack at the start or a hair of release at the end, and no more, or the pluck goes with it.",
+  "Attack and decay envelopes want a short trigger, those with a sustain a held gate. The pulse at the end of an envelope can start it again, start another one or fire a drum.",
+  "Two curves for one hit: exponential on the level and straight on the cutoff, or the reverse. This changes the hit more than the times do.",
+  "If fast plucks differ from note to note on a scope look for a stage that is not exact to the sample. In one synth only the hold stage was loose. Draw the hold as a flat start of a one-shot curve in seconds."
  ],
  "related": [
   "lfo-shapes",

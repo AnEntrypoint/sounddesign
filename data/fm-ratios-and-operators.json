@@ -182,7 +182,8 @@
   "Lock the modulator to the pitch of the CARRIER and not to the key. When glide, pitch envelope or a sequence moves the carrier, the colour then stays the same.",
   "An offset in Hz on top of a locked ratio gives the same slow beating on every note. An offset in cents beats faster higher up.",
   "Let any drift fade in 100 to 500 ms after the attack (our estimate). The ear reads the pitch from the first moment.",
-  "Two operators have a limit. For sparkle and complex noise on top add a third, or give the modulator a richer wave."
+  "Two operators have a limit. For sparkle and complex noise on top add a third, or give the modulator a richer wave.",
+  "When the carrier has no clear pitch, a drum loop for example, the modulator decides what note is heard. Tune it to the root of the track."
  ],
  "related": [
   "fm-basics",

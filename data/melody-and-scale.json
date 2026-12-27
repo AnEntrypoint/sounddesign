@@ -218,6 +218,14 @@
   {
    "name": "One changed note for the main line",
    "change": "Bass, chords and stabs stay on the root in plain minor. Only the main lead gets one note changed, a half tone from the root: in C either D becomes C sharp, or A sharp becomes B. A line that comes to the root from above takes the first, one that comes from below or uses the seventh takes the second. Write it in plain minor, copy the clip, change the note in the copy and compare. It sticks out of the mix without more level. Always resolve it on the root."
+  },
+  {
+   "name": "Tune that turns into another",
+   "change": "Draw three loose pitch shapes, one at the start, one in the middle and one at the end of a table of LFO shapes, and let them crossfade. An LFO reads the shape forwards and backwards. Scale stairs come last and force each value into the key. One control moves through the table: every place between two tunes is a new and related tune."
+  },
+  {
+   "name": "Two sets of three notes",
+   "change": "Allow only two or three picked notes, then after some bars another two or three. In a scale snap the sets C, G, G sharp and D, D sharp, G are two chords. A random value, a slow LFO or loose knobs in front may be moved at any time: only the figure changes and never the harmony. Easier than choosing a full scale."
   }
  ],
  "notes": [
@@ -240,7 +248,11 @@
   "Playing keys that transpose a running pattern of three notes works as an arpeggiator.",
   "One change of mode in a section is enough, after a harmonically plain part, and then back. Much harmony draws attention from the rhythm. Changes far from the root are hardly noticed over a bass on one note.",
   "Sort basses and rhythmic synths by root note, they must share a key. Noise and glitch sounds go anywhere.",
-  "A pattern written in one key and moved by the held key can follow the chords of the track. See sequencer-logic."
+  "A pattern written in one key and moved by the held key can follow the chords of the track. See sequencer-logic.",
+  "Open voicing: raise the third of a minor triad by an octave, C, G, D sharp above. Three notes then sound wide and clear, and the movement of each one can be heard.",
+  "How melodic is one number: with little pitch depth in front of the scale stairs a line uses few notes and stays rhythm, with more depth it reaches more and higher notes over the same groove. A good single control for a build.",
+  "Choose the scale after the melody. If the snap is a block of its own a line in the wrong mode is repaired by loading other stairs, and its movement stays.",
+  "Tuning files for other temperaments shift each note away from the usual twelve steps. Check any other instrument in the track against them."
  ],
  "related": [
   "quantised-slide-lead",

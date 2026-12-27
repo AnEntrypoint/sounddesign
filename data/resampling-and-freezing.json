@@ -198,7 +198,9 @@
   "A finished texture as the sample of a synth voice needs no other oscillator: envelope, filter and effects of the synth give it a new life. Some of the best pads are only that.",
   "Print a bed or texture dry of reverb. How much room it needs depends on the arrangement, and a printed room can not be taken off. A dry bed can still become background, riser or instrument.",
   "A bass note played as a sample changes its envelope with the pitch: an octave up lasts half as long, and the fine punch is gone. Play it from the synth, from one sample per key, or as one cycle with new envelopes.",
-  "Record many plain notes of a hardware synth in one session. They are raw material for tables and samplers later."
+  "Record many plain notes of a hardware synth in one session. They are raw material for tables and samplers later.",
+  "A free-running oscillator starts each note at another phase. Record several single notes, choose the one with the best start, often a little after the beginning of the wave, cut it there and trigger only that one.",
+  "Render a pattern from a generator, roll again, render again. Four such loops in a row are one longer phrase."
  ],
  "related": [
   "one-sample-many-sounds",
@@ -208,7 +210,8 @@
   "finishing",
   "reverse-and-swell",
   "generative-patches",
-  "sliced-fills"
+  "sliced-fills",
+  "impulse-responses"
  ],
  "terms": [
   "bounce",

@@ -120,6 +120,10 @@
   {
    "name": "EQ or resonator per note",
    "change": "A narrow EQ curve or a comb that follows the key belongs in the voice: each chord note then gets its own bands. See eq-and-masking."
+  },
+  {
+   "name": "A curve of its own for each chord note",
+   "change": "For a still chord that moves inside. One saw per voice, closed low-pass. Put every note on its own MIDI channel and let the synth receive all of them. Draw for each note a pressure curve that opens its filter at its own time, one of them a slow rise, and a second controller, for example CC 74, for the depth of a slow vibrato. Three notes in open voicing or about six in roots and fifths over several octaves. Run reverb or drive once per VOICE: every note gets its own room. That costs one full rack per note, so use few voices and print it. Later bend single notes to new pitches, see glide-and-legato. No special keyboard is needed."
   }
  ],
  "notes": [

@@ -90,8 +90,8 @@
   },
   {
    "name": "Layers",
-   "sweet": "3 to 4",
-   "range": "1 to 6",
+   "sweet": "3 to 6",
+   "range": "1 to 8",
    "below": "one colour only",
    "above": "all colours blend to grey",
    "basis": "several",
@@ -157,6 +157,14 @@
   {
    "name": "Pad from your own printed bed",
    "change": "A finished texture, see the stretched beds in atmosphere-from-a-recording, its root known, silence cut from both ends so that the note speaks at once. Loaded in a granular player and played as chords, with unison and layers. An amp attack of 20 to 100 ms hides clicks. One long bed becomes an instrument."
+  },
+  {
+   "name": "Six layers of one file",
+   "change": "One recording split into six spectral layers, each a moving group of grains. Cut the link between them: own speed, own octave, own level envelope, so that the loudness passes from one to the next. Put the shrill layer an octave DOWN and another one an octave up, in place of an EQ. A little jitter of the position keeps the layers from sounding like one sample. A cloud-like room behind it."
+  },
+  {
+   "name": "Cloud from a wavetable oscillator",
+   "change": "One piano note at C2 loaded as a wavetable, frame length from its pitch, plain crossfade between frames. Stop the ramp that would play it and let a slow random value move the position. 5 to 9 voices by our estimate, detune near 0, but the spread of the table position up: each voice reads another moment of the note, like grains side by side, in tune and without chorus beating. A quick LFO over a small part of the position gives chopped, glitching pieces."
   }
  ],
  "notes": [
@@ -164,7 +172,8 @@
   "A wandering cross-fade between layers does more than any effect behind them.",
   "With one good set of values you can swap the file: another instrument with the same movement.",
   "Many grains times unison times chord notes is a heavy load for the computer. Lower unison first.",
-  "A still read point with a little wander does not sound musical on its own. Chords, slow movement of the place and an echo make it a pad."
+  "A still read point with a little wander does not sound musical on its own. Chords, slow movement of the place and an echo make it a pad.",
+  "Spread the voices over the TIME of the sample before you spread them over pitch. The pad stays in tune and still lives."
  ],
  "related": [
   "granular",

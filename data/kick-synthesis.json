@@ -221,7 +221,9 @@
   "Start at the crest of the sine for a harder edge, at zero for a softer one. The jump from silence to the crest is itself a click. Use it when no click layer goes on top, since with one it makes a needle at the front.",
   "Play the finished synth kick on neighbouring notes against the bass and choose by ear. It need not be the root: in one track in D the kick stood on G.",
   "A triangle brings a few more harmonics and works as well as a sine. Other waves rarely fit.",
-  "Make the simple kick yourself and do not look for it. Resynthesis and random tools give noisy, thin results and lose the body. Building the same clean fall of a sine many times teaches more than a thousand samples."
+  "Make the simple kick yourself and do not look for it. Resynthesis and random tools give noisy, thin results and lose the body. Building the same clean fall of a sine many times teaches more than a thousand samples.",
+  "On one control for the start height of the sweep nearly all character lies in the top 20 %: lower is goa, the very top is a modern click. About 97 % was one favourite. Give that part of the way more travel.",
+  "Two oscillators: the click cut loose from the keys and set once by ear in Hz, the body following the keys. Put the start phase of BOTH on one control to line the kick up with the bass."
  ],
  "related": [
   "kick-click-and-punch",

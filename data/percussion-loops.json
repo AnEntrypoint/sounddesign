@@ -18,12 +18,12 @@
  "settings": [
   {
    "name": "Loop length",
-   "sweet": "1 or 2 bars",
+   "sweet": "2 bars, 32 steps, or 1 bar",
    "range": "1/2 to 8 bars",
    "below": "tiring",
    "above": "not heard as a loop",
    "moves": "use an odd length such as 3 or 5 beats for drift",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Hits per bar",
@@ -212,6 +212,10 @@
   {
    "name": "Ear candy without a key",
    "change": "A chosen set of short, noisy sounds with hard fronts and no pitch, in a pattern that renews itself all the time. Clipper, multi-effect, clipper. It fits every key. The choice of sounds is the work, the order is left to chance."
+  },
+  {
+   "name": "Ticks with retriggers",
+   "change": "A set of one-shots with a strong high front, mostly hats. Cut the end of EVERY sample until only the front is left, with a short fade-out: a retriggered tick is a buzz or a zip, a retriggered full hat is wash. 32 steps in place of 16, each layer with its own length, so the layers drift. Random steps, retriggers, pitch, level, pan and density, with a lowest and a highest number of filled steps set before you roll. Kick and snare stay regular."
   }
  ],
  "notes": [
@@ -239,7 +243,8 @@
   "To play a loop at its own tempo on every key switch key tracking off and fix the pitch at the note where it runs at original speed: 440 Hz if that note is A4. Two loops behind a random switch give changing drums.",
   "Give each voice of a drum machine its own channel, and see that the doubled sum is muted. The snare can then have its own drive and one stab its own echo. The kick channel alone feeds the ducking.",
   "A pattern with separate sounds beats a printed loop: swap the kick, mute the bass, change the rhythm. After each swap match the level again.",
-  "When effects have eaten the body of a hit layer an untreated ordinary one on the same triggers, about half and half, and leave the effects as they are."
+  "When effects have eaten the body of a hit layer an untreated ordinary one on the same triggers, about half and half, and leave the effects as they are.",
+  "In a loop played by a synth step the pitch with a stepped LFO in time with the track. The speed follows the pitch, and the glitches lock to the beat. Good for the bars before a change."
  ],
  "related": [
   "breakbeats",

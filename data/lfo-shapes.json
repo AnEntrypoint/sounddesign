@@ -210,6 +210,10 @@
   {
    "name": "Read only a piece of a long curve",
    "change": "LFO one stands still and holds four drawn shapes side by side, some with steps of 1/32, some with small ramps. LFO two, a plain ramp with its own speed, moves the phase of LFO one by exactly 0.25, so one quarter loops. A control adds 0, 0.25, 0.5 or 0.75 and picks the quarter. Smoothing 0 on both. One drawing with 4, 8 or 16 variations is an instrument. To the pitch and snapped to a scale it is an arpeggio, snapped to root and fifth with reverb a safe pad."
+  },
+  {
+   "name": "Plucks that speed up and slow down",
+   "change": "Square wave, its pulse width moved by an LFO. A falling ramp LFO closes the cutoff, so each round is a pluck. A second LFO moves the SPEED of this ramp: the plucks bunch up and spread out. At the end of each round a pulse restarts the pulse width LFO, so all plucks begin with the same tone, moves a note row on by one and lets the scale snap take the new note. Simple version: a sine LFO into a threshold, each crossing fires an envelope."
   }
  ],
  "notes": [
@@ -234,7 +238,14 @@
   "A stepped LFO on pitch is an arpeggiator for a synth that has none. Prove tuning and speed with two or three steps, then draw denser shapes. Keep them: they are a library of patterns for every patch.",
   "Draw a complex shape of many steps and set the rate to the length of ONE step, not of the whole: movements become fast and exact, and the LFO is an envelope with as many stages as you like.",
   "Look at the shape and at the list of what moves what. By ear alone it is hard to tell which source is doing it. Draw complex shapes with a mouse and play the finished patch with knobs.",
-  "A slow wavetable or a long drawn curve is an LFO with a richer life than a sine. See the arp from three curves in generative-patches."
+  "A slow wavetable or a long drawn curve is an LFO with a richer life than a sine. See the arp from three curves in generative-patches.",
+  "Restart by the note or not? With a restart every note is the same, right for phrases that must repeat. Without it the pattern drifts against the notes and the loop never quite comes back, right for evolving leads.",
+  "One shape has five uses: once, for ever, as long as the key is held, forwards and back, or once forwards and then backwards. Another good mode plays the whole shape once and then loops only its last part.",
+  "When speed, loop range and restart rule are right leave them alone and exchange only the drawn shape. Many usable variations come fast.",
+  "A late and uneven movement: let the depth arrive after a delay, 2.6 s was one value, and modulate the smoothing of the LFO too. Legato decides whether an overlapped note starts it again.",
+  "Smooth bent curves whose drawing changes a little at each round sound more organic than plain LFOs.",
+  "A table of LFO shapes holds up to about 128 states. Step hard between them and it is a pattern selector for notes, gates or filters, morph and it is a slow change. One lane of automation then writes the variation of a whole track.",
+  "On a selector for movements keep the first quarter of the way still, so that the filter also has a calm position."
  ],
  "related": [
   "envelopes",

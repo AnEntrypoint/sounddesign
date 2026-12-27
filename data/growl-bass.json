@@ -198,6 +198,10 @@
   {
    "name": "Three warps from silent oscillators",
    "change": "A spectral table as the voice. Three silent oscillators at the same pitch push its phase by about 20 % each: one table bends up, one bends down, one makes it lopsided. The position in each of these tables is the amount of warp, on a control that rests in the middle, where nothing happens. A fourth silent one moves the level of the voice, which is turned down first. Warp modes are only phase modulation with special waves, so you can stack as many as you like."
+  },
+  {
+   "name": "Growl out of a soft texture",
+   "change": "A finished atmosphere sample, cut into grains and rebuilt from partials, played as an oscillator one to three octaves down, by our estimate. Down there it is dull. Now ADD overtones with a stage that makes new partials, in place of a filter that takes them away. Without such a tool use drive or FM behind the transposition. An ordinary low-pass last."
   }
  ],
  "notes": [

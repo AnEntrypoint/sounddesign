@@ -156,6 +156,10 @@
   {
    "name": "Singing glide version",
    "change": "Saw, plus a second saw one octave up, a slightly different one for variety, or square and pulse. High-pass of 24 dB, resonance about 65 %, a little drive. One voice with a long glide, 200 to 370 ms; the control stood at about 370, its unit was not told. The first note of every second beat overlaps its neighbour and only there it slides. The cutoff is played or drawn all the time: the peak is the singer, and the lows stay free for the bass. Then a squaring type of distortion at about 65 %, chorus, an optional second filter for builds, reverb. Serves hard night styles and bright morning ones. A close relative of acid-lead, with a high-pass."
+  },
+  {
+   "name": "Two movers on one high-pass",
+   "change": "One saw, a second one off or slightly detuned. High-pass with much resonance and drive inside the filter, an open low-pass after it. The cutoff gets a slow, FREE LFO and at the same time a step row in tempo, range as wide as it goes: the figure is never twice the same. A little reverb. Gritty and forward without more processing. Short decay, still more resonance and a dotted eighth echo turn it into pinging blips."
   }
  ],
  "notes": [

@@ -27,12 +27,12 @@
   },
   {
    "name": "Octave of a resonator on a lead or drums",
-   "sweet": "root between 100 and 400 Hz",
+   "sweet": "root in octave 2 or 3, about 65 to 250 Hz",
    "range": "40 Hz to 2 kHz",
    "below": "boom",
    "above": "whistle",
    "moves": "up is metallic, down is robotic",
-   "basis": "estimate"
+   "basis": "several"
   },
   {
    "name": "Blend",
@@ -219,6 +219,18 @@
   {
    "name": "Wild pitch held in a chord",
    "change": "One saw whose pitch is moved wildly, into the same fixed note bands. Whatever the pitch does, only partials that meet an open band are heard. Chaos that stays in key, for glitch leads and textures."
+  },
+  {
+   "name": "Attack into a note, tail into a pad",
+   "change": "Any rhythmic loop, split into attack and tail as in compression-and-transients. The attack strikes a resonator on the root in octave 2 or 3, then a filter opened by an envelope. The tail stays as a pad behind it. The loop now plays a synth."
+  },
+  {
+   "name": "Resonator played by a second tune",
+   "change": "A very short echo with feedback in front of the ordinary dotted echo on a lead. First snap its time to the root in all octaves. Then play it with notes: a random melody retunes it while the lead plays its own line. Two tunes in one sound, sometimes together, sometimes rubbing. The short echo is for tone, the long one for space, so keep them apart."
+  },
+  {
+   "name": "Percussion group in key",
+   "change": "A comb or tuned echo on the whole percussion bus, time snapped to the root, the octave found by ear. Bring the other parts in slowly to judge it. Drums without a clear pitch then belong to the key."
   }
  ],
  "notes": [
@@ -235,7 +247,8 @@
   "Machines and building noise are good input too. A saw 48 semitones or more under the keys is a row of clicks, and each one rings the bank.",
   "Narrow and steep means long ringing and blurred hits. Restore the attack behind it for drums, leave the ring for pads. Inputs with many frequencies work best, a pure tone between two bands nearly vanishes.",
   "Build one tuned set of bands and make the other eleven notes with one common offset. A chord is then a choice of three blocks. Many steep bands cost much computing power, so print.",
-  "When a note signal drives the tuning, the root of the tracking must be the resonator's own note in some octave, and depth must equal range: 120 semitones are 100 %, 60 are 50 %, 30 are 25 %. Check with a tuner."
+  "When a note signal drives the tuning, the root of the tracking must be the resonator's own note in some octave, and depth must equal range: 120 semitones are 100 %, 60 are 50 %, 30 are 25 %. Check with a tuner.",
+  "Look at the note of kick and bass first. It is the reference for every resonator, comb and tuned drum."
  ],
  "related": [
   "comb-filters",

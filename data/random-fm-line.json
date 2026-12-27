@@ -164,13 +164,20 @@
   {
    "name": "Table that jumps",
    "change": "A wavetable whose frames differ strongly. Stepped random at 1/16 on the frame, base in the middle of the table so that it goes both ways. A second, independent random on the pitch, and echo. For a tune let the random pitch move in whole octaves only and write some of the notes yourself."
+  },
+  {
+   "name": "Saw that sounds like FM",
+   "change": "One plain saw into a dirty, digital type of filter, resonance and drive high. A new random cutoff with every NOTE: a free random value at 1/16 drifts against the gate. Then a clean high-pass, since the dirty one lets lows through. The gate pattern stands behind the filters. Echo and reverb in a lane of their own, filtered."
   }
  ],
  "notes": [
   "Three moves shape a set of random values: spread sets how far apart they are, scale widens or narrows them, and the mean shifts them all while the shape stays.",
   "Long legato notes with a drawn curve in the cutoff lane are a good contrast to sixteenths. Playing a copy at double length gives a slower relative.",
   "Mix fixed and random notes in one pattern. All random soon becomes wallpaper.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
+  "When a random value picks one of four sources, send all of them through one filter with one pluck envelope. Each note then has another source and all have the same articulation.",
+  "A random value into loudness gives uneven accents. The same value through ten stairs, some at 0 and some at full, gives notes and rests at equal strength: each raised stair is 10 %.",
+  "Keep chorus and unison low on a fast random line. One voice cuts better and every step can be read."
  ],
  "related": [
   "fm-lead",

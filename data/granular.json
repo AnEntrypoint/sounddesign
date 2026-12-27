@@ -221,6 +221,14 @@
   {
    "name": "Bouncing grains",
    "change": "Tie the repeat rate to the grain length, so shorter grains repeat faster. An envelope or LFO on the length then speeds up and slows down like a dropped ball. In the last few ms the repeats turn into a tone. For rhythm lock the rate to the tempo in place of this, then length no longer changes the speed."
+  },
+  {
+   "name": "Beat in octave steps",
+   "change": "A drum loop in grains. A random curve that only acts by chance in each round moves the grain pitch, snapped to OCTAVES: the mangled beat then feels like half and double speed and stays rhythmic. Print a long stretch and keep the best half bars for a drop."
+  },
+  {
+   "name": "Loop length as the thing you play",
+   "change": "Record a few moments of the patch in low quality. Turn the loop length by hand: from a phrase to retriggers to a buzz of grains. A second control mixes live sound and loop. Echo or a grain effect behind it."
   }
  ],
  "notes": [
@@ -237,7 +245,10 @@
   "Another cure for noisy files without one key: let an analysis find the moments that have a clear pitch, cut out only those and put each on its own key. It works for speech, chops and loops. Atonal material gives nothing, so take another file. After moving a region check it against a reference tone.",
   "Length of a loop in beats: count the kicks a straight four would have in it. 16 kicks are 16 beats or 4 bars, and that is the length of the modulator. If hits are skipped the file is longer than you thought, so trim it to exact bars.",
   "Free random pitch is rarely musical. Lock it to octaves and you can play melodies in any key, or to a chord when you hold one note.",
-  "Once length, wander and movement work, lock them and go through the library: every file is a new instrument."
+  "Once length, wander and movement work, lock them and go through the library: every file is a new instrument.",
+  "Size against spacing: grains longer than their distance are smooth and like a reverb, shorter ones are separate clicks and stutters.",
+  "As an insert effect behind a synth you hear the grains while you design. Load a print into a granular player only if you want to play it with keys.",
+  "Grain pitch by material: only the root for speech, fifths or a scale for musical parts, octaves for beats."
  ],
  "related": [
   "granular-cloud-pad",

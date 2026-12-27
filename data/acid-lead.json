@@ -253,6 +253,10 @@
   {
    "name": "Squeaky square",
    "change": "One square, one voice. Low-pass of the old bass-line type with the resonance at or near its maximum: the squeak is only there with high resonance. Short envelope, a longer tail only on accents. Cutoff swept by hand over the phrase. A drive that suits the sound, then a low cut and the soft dip at about 3 kHz, then echo, a little reverb, limiter, ducking from the kick. Work on the two rows of slides and accents before you touch the filter. The saw is calmer and better for a bass line, the square also serves a progressive bass."
+  },
+  {
+   "name": "Phrygian line in two passes",
+   "change": "A full clip of sixteenths on the root. Pass one: by chance some notes go up 1 semitone and some down 2, the rest stays: root, flat second, flat seventh. Pass two: by chance some go up 12, some up 24. Random strengths in place of accents. Mute about half of the notes by chance. Every new roll is a usable line. The semitone gives the tension, the octave the energy."
   }
  ],
  "notes": [
@@ -272,7 +276,9 @@
   "Compare acid patches with the same note pattern, or you judge the melody.",
   "For a small link of two bars a plain version is enough: saw, resonant low-pass, distortion, reverb, echo. It then stays away until the next change.",
   "What we take for acid is less the wave than how the notes are joined. Few notes, few octaves, accent and slide: inside these limits you nearly always end up right. A free piano roll soon leaves the style.",
-  "For generated patterns set the scale, the number of notes and the share of accents and slides first. Then make two related patterns and switch between them. Minor Phrygian suits."
+  "For generated patterns set the scale, the number of notes and the share of accents and slides first. Then make two related patterns and switch between them. Minor Phrygian suits.",
+  "Accents that change slowly: fire them from two rhythms, the clock and an evenly spread pattern. A random value changes how fast an accent builds up or fades, but renew it only on steps WITHOUT an accent. The line then shifts from bar to bar and does not jump.",
+  "A patch in which LFOs play the line has a second job: switch most of them off and write the tune as notes."
  ],
  "related": [
   "distorted-resonant-lead",

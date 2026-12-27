@@ -178,7 +178,10 @@
   "Keep note repeaters and echoes that belong to a sound inside the patch. One key then gives the whole phrase.",
   "A big modular effect leads into a rabbit hole. Build the function once, show only the few controls you use, save it, and step through such small tools while mixing. Sort heavy and light ones apart.",
   "Tie the control to the first block and only then copy it. All copies keep the link and one knob moves the whole stack. After copying anything else check which targets each control still has.",
-  "Sort effects by job, filter, echo, space, and swap like for like. Set a rack by ear each time, none fits blindly."
+  "Sort effects by job, filter, echo, space, and swap like for like. Set a rack by ear each time, none fits blindly.",
+  "A good test for a finished patch: useful controls, wide and full by itself, playable without printing or heavy processing, a sequence that runs from one held note.",
+  "If you build the same grid hit or squelch for every track, print it once as a playable instrument with its processing. The time then goes into placing it.",
+  "Put each chore you repeat on one key: fill a clip with sixteenths, random strengths, random mutes. Ten to twenty presses become one, and you try far more versions."
  ],
  "related": [
   "what-makes-a-sound-good",

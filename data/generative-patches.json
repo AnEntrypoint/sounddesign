@@ -78,6 +78,24 @@
    "above": "filler stays in",
    "basis": "estimate",
    "moves": ""
+  },
+  {
+   "name": "Range of a random melody behind a scale",
+   "sweet": "24 semitones up and down",
+   "range": "12 to 36 semitones each way",
+   "below": "sounds like a short loop",
+   "above": "falls apart into single notes",
+   "moves": "smaller for a bass copy",
+   "basis": "once"
+  },
+  {
+   "name": "Random share on the speed of the clock",
+   "sweet": "20 to 60 %",
+   "range": "0 to 100 %",
+   "below": "a loop",
+   "above": "no phrase left",
+   "moves": "0 when it must stay on the grid",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -162,6 +180,14 @@
   {
    "name": "Noise as the composer",
    "change": "Quiet white noise, thinned until only rare peaks are left: by a crusher that lets just a tiny share of the samples pass, or by a gate with a high threshold. Each click fires a one-shot, fully replaced. Snap the hits to 1/32 with some tolerance and put a chance on top: 0 is silence, automate it open. A value drawn and held on each hit moves a frequency shifter, its mix above or below the middle, since the middle sounds like a flanger. If the hit has lost its body layer a plain hat on the same triggers at about half. Tiny moves of share and threshold make the difference between silence, natural rhythm and a steady buzz."
+  },
+  {
+   "name": "Random voice with its bass and its tick",
+   "change": "One sine under one held key. A rising ramp LFO is the clock: it reads a table of drawn level shapes, and a random value picks another shape for each round. A curve that is high only at the turn of the ramp gives a trigger. The trigger draws a new random value for the SPEED of the same ramp and for the pitch, so each note decides how long the next one lasts. Pitch through the stairs of a minor pentatonic scale, 24 semitones up and down. Shimmer reverb. Then copy the voice WITH all its modulation inputs, set the copy lower, give it its own level shape: a bass that always has the same tune. Last, a short noise tick on the same trigger: percussion that falls on each new note though nothing is on a grid."
+  },
+  {
+   "name": "Nearly a whole track from one key",
+   "change": "One random value at 1/16 is shared by two FM voices. Voice A, through a 24 dB band-pass, sounds only when the value is above 70 %, voice B only below 30 %. The 40 % between them are rests, and they make the groove. The same value moves the cutoff of A through another curve. Voice C plays a drawn row of 32 steps over two bars, 12 semitones up and down. Under it a high-passed stack of root, fifth and octave as a pad, see synth-guitar. Echo over all. Add kick, bass and percussion and take layers away to suit."
   }
  ],
  "notes": [
@@ -184,7 +210,10 @@
   "Snap random hits to 1/32 but leave a little of their own deviation. Then put a kick below at once: only against a beat can you judge them.",
   "Fixed gate and free melody already have a hook. It gets better if pitch and gate are sums that share one source, since phrase and rhythm then move together.",
   "Draw the signal flow before you build and set labelled empty blocks from source to mix. Keep a dry path to check with. Trying things out gives accidents, a plan gives what no ready tool has.",
-  "A patch you can only listen to takes the decisions away. It is a good break, and a source of ideas."
+  "A patch you can only listen to takes the decisions away. It is a good break, and a source of ideas.",
+  "One control on the random depth of the clock speed leads from grid to free time. At 0, with the clock locked to the song, the patch plays random notes in rhythm. At full it floats.",
+  "A second random value BEHIND the scale stairs with only three places, 12 down, 0 and 12 up, spreads the register without a wrong note.",
+  "Without scale stairs the same patch sounds microtonal and eerie. A control that crossfades between a straight line and the stairs gives both. Keep the stairs in one place outside the voices, so the scale of all layers is changed at once."
  ],
  "related": [
   "random-per-note",
@@ -198,7 +227,8 @@
   "multi-tap-echo",
   "wave-switching",
   "shared-note-canon",
-  "sequencer-logic"
+  "sequencer-logic",
+  "synth-guitar"
  ],
  "terms": [
   "self-playing",
@@ -207,6 +237,7 @@
   "tape loops",
   "endless",
   "space noises",
-  "random envelope"
+  "random envelope",
+  "krell"
  ]
 }

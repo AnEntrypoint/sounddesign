@@ -197,6 +197,14 @@
   {
    "name": "Robot chatter",
    "change": "Very random pitch on a simple wave, high register, with a tempo-locked gate behind it that puts it on the grid. Keep one phrase of half a bar and answer it once."
+  },
+  {
+   "name": "Dropped ball",
+   "change": "A wave with a stretch of its partials. One LFO on stretch, pitch and level plays its whole shape once and then loops only the last part while the key is held. The loop point sets the length of the bounce. The reverse, looping the first part and playing the rest on release, is a stutter with a tail."
+  },
+  {
+   "name": "Zap melted into a texture",
+   "change": "A laser with a fixed start phase, a phase smear and a bend like hard sync, printed to a wavetable and played as a gated line. Behind it a granular effect, moved by hand. Nobody hears that the soft texture began as a zap."
   }
  ],
  "notes": [

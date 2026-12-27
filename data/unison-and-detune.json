@@ -136,12 +136,12 @@
   },
   {
    "name": "Voices when tone and not pitch is fanned out",
-   "sweet": "16, detune 0",
-   "range": "7 to 16",
+   "sweet": "8 to 16, detune 0",
+   "range": "3 to 16",
    "below": "single colours are heard",
    "above": "heavy load, no gain",
    "moves": "fan out position, warp or filter",
-   "basis": "once"
+   "basis": "several"
   }
  ],
  "right": [
@@ -217,6 +217,14 @@
   {
    "name": "Each voice another tone, all on one pitch",
    "change": "16 voices, detune at zero, only spread in the panorama, start phase fixed. Every voice gets another table position and another amount of spectral stretch, evenly fanned out over the stack. Set the base so that a single voice is nearly a sine: the lowest voice is then the clean sub and the highest the full rough colour. A little slow movement on the position, a moving low-pass, then distortion. A wide bass that does not beat and keeps its pitch, where 16 detuned voices would blur. 7 voices are often enough."
+  },
+  {
+   "name": "Wall of saws by phase alone",
+   "change": "A plain saw, 8 voices, detune 0, a phase smear with another amount for each voice. Huge and wide without beating, and the pitch stays firm. It needs more than two voices, or the spread has nothing to work on."
+  },
+  {
+   "name": "Voices on the harmonic row",
+   "change": "Tune the voices to whole multiples of the note, or only to the odd ones, which adds a strange brightness for pads. Moving the detune range then slides all voices toward or away from their harmonics: an effect of its own."
   }
  ],
  "notes": [
@@ -229,7 +237,10 @@
   "Do not fan out FM depth or detune FM voices for a melody: it is noise at once. One voice for an FM lead, the fan only where noise is wanted.",
   "For a weak attack that must stay wide lay a quiet click on the start of each note, 2 to 10 ms, in place of less detune. See kick-click-and-punch.",
   "When the voices are tuned to a chord or to octaves leave detune at 0, or the notes drift from the root. Blending toward the lower or the upper voices works like an inversion.",
-  "Voices may differ in wave shape alone. They stay in tune, each has its own overtones, and a little pan makes it wide without beating."
+  "Voices may differ in wave shape alone. They stay in tune, each has its own overtones, and a little pan makes it wide without beating.",
+  "Two voices at the same pitch, left and right, are only wide if they differ in something: start phase, table position or warp.",
+  "Several copies of a saw with slightly different phase, each with its own warp or fold, summed inside ONE oscillator are close to unison. The result stands still and costs one voice.",
+  "For fast, cutting random leads leave unison off or low."
  ],
  "related": [
   "wide-lead",
@@ -238,7 +249,8 @@
   "stereo-width",
   "lead-layering",
   "reese-and-wobble",
-  "modulation-effects"
+  "modulation-effects",
+  "synth-guitar"
  ],
  "terms": [
   "supersaw",

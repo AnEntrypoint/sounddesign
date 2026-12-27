@@ -201,7 +201,8 @@
   "The shape of the random matters: square jumps, rounded drifts, triangle and ramp lie between. Square and rounded are used most. A random curve fired once per note is a new odd envelope each time.",
   "A free pitch or tone becomes usable when a strict gate at 1/16 stands behind it: the content is free, the time is not.",
   "Chance that is drawn when the project loads gives another patch every time. Before you build on a lucky one put its values into fixed controls or a stored row, or print it. Copying the track does not keep it.",
-  "To build such a memory in a modular: scan a row of eight steps fast, about 32 rounds a second, send step n to output n with a hard switch, and hold each output. All eight values then stand still beside each other, and new ones are only written on the button."
+  "To build such a memory in a modular: scan a row of eight steps fast, about 32 rounds a second, send step n to output n with a hard switch, and hold each output. All eight values then stand still beside each other, and new ones are only written on the button.",
+  "Random from your own list: draw a set of steps in an LFO that stands still and let a random value choose the place. Eight or sixteen fixed start points give jumps in a sequence that stay on the grid. Smoothing makes it softer."
  ],
  "related": [
   "random-fm-line",

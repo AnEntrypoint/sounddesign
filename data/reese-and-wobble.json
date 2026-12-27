@@ -175,7 +175,8 @@
   "An odd number of voices keeps one voice in the middle and so a firmer centre.",
   "For a reese with stable lows but wide mids, split odd and even harmonics to the sides and leave the first harmonic out.",
   "Voices panned fully apart can not beat against each other. Keep part of them near the middle.",
-  "Movement in front of the distortion becomes a moving tone. Behind it, it is only a moving level."
+  "Movement in front of the distortion becomes a moving tone. Behind it, it is only a moving level.",
+  "Check on a scope: with the first harmonic taken out of the wide saw and a mono sine in its place nothing moves sideways below about 100 Hz. Sine: one voice, start phase 0, no phase randomness, sent past the effects. The sub can then be tuned to the kick apart from the mids."
  ],
  "related": [
   "growl-bass",

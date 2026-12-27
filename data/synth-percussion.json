@@ -204,6 +204,14 @@
   {
    "name": "Four samples in turn",
    "change": "Four related hits, for example of a tabla, all at level 0. One control through four curves, each high in one quarter, so exactly one sounds. Each note pushes the control on a little, a hold keeps it still while a hit rings, note repeats stand in front. It sounds like a player and never like chance. See modulation-routing."
+  },
+  {
+   "name": "One key, many materials",
+   "change": "Many random values per note, so that one repeated C gives drops of water, metal and wood. Print a long take, choose the best hits, spread few of them over the bar, leave most of it empty, and only then add reverb, echo and EQ."
+  },
+  {
+   "name": "Lo-fi kit as a layer",
+   "change": "Two plain drawn-wave voices with tone and decay, a kick and a snare, one glue type distortion behind both. Too rough for the main kick of a psytrance track, good as an extra percussion layer."
   }
  ],
  "notes": [
