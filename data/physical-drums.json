@@ -183,7 +183,8 @@
   "Doubling a resonant filter in series lengthens its ring without more resonance.",
   "A traced drum plays clean at any pitch if both tone and noise follow the keys.",
   "To retune a recorded drum, shift it by hertz. The ratios change as on a skin that is tightened.",
-  "Programmed drums sound played by three things: tails that may ring, strengths that differ per hit and set the accent, and a tiny random change on each hit."
+  "Programmed drums sound played by three things: tails that may ring, strengths that differ per hit and set the accent, and a tiny random change on each hit.",
+  "Big drums by role, hits, accents and rolls on separate channels: trailer-score."
  ],
  "related": [
   "modal-resonators",
@@ -194,7 +195,8 @@
   "bells-and-mallets",
   "velocity-and-ghost-notes",
   "impacts",
-  "frequency-shifting"
+  "frequency-shifting",
+  "trailer-score"
  ],
  "terms": [
   "tabla",

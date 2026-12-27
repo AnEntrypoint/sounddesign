@@ -1,0 +1,187 @@
+{
+ "slug": "frozen-partial-textures",
+ "title": "Frozen partials as a texture",
+ "section": "space",
+ "summary": "A reverb that is no room: it picks single tones out of a sound, holds them and shows them one by one. From one saw note it makes an endless bed, from an arpeggio a rain of sparks.",
+ "choose": "For beds, breaks and sparkle over a plain part. For a real space take reverb-choices, for clouds from grains granular-cloud-pad, for smeared plucks glass-textures. Not for a sound that must keep its attack.",
+ "why": "A spectrum is taken apart into partials. A few are chosen by chance, frozen and faded in and out on their own clock. The pitches come from the input, so everything is in key. Few new tones per second are heard as events, many melt into a surface that the ear takes for a room.",
+ "steps": [
+  "Feed it something with many partials: a held saw, a chord, a dry arpeggio. A single note is enough for a drone.",
+  "Mix fully wet. The effect is the instrument now, the source only its raw material.",
+  "Freeze or infinite length: the note may stop, the tones go on.",
+  "Set the rate at which new tones are made very low, until single sparks fall.",
+  "Set how many sound at once, then the length of each.",
+  "Turn the envelope round for tones that swell in and stop.",
+  "Add a copy of some tones an octave up.",
+  "Limit the range in which tones are made: above 500 Hz over a busy mix.",
+  "Raise the level, since single tones are far quieter than their source.",
+  "Behind it an ordinary echo and a large, slowly moving reverb.",
+  "Turn the controls slowly while you record 5 to 10 minutes. Cut out the good parts."
+ ],
+ "settings": [
+  {
+   "name": "New tones, sparkle",
+   "sweet": "1 to 6 per second",
+   "range": "0.2 to 12 per second",
+   "below": "almost silence",
+   "above": "melts into a surface",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "New tones, room-like",
+   "sweet": "30 to 100 per second",
+   "range": "15 to 300 per second",
+   "below": "sparks are heard singly",
+   "above": "smooth and digital",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tones at once",
+   "sweet": "8 to 24",
+   "range": "1 to 128",
+   "below": "a lonely beep",
+   "above": "organ",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of a tone",
+   "sweet": "0.5 to 3 s",
+   "range": "80 ms to endless",
+   "below": "clicks",
+   "above": "no movement",
+   "moves": "short with a clear decay on the grid, long for beds",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rate on the grid",
+   "sweet": "1/4 to 1/16",
+   "range": "1/2 to 1/32",
+   "below": "slow bells",
+   "above": "a gate",
+   "moves": "grid for grooves, free Hz for clouds",
+   "basis": "once"
+  },
+  {
+   "name": "Make-up gain",
+   "sweet": "+6 to +15 dB",
+   "range": "0 to +24 dB",
+   "below": "not heard",
+   "above": "peaks when many tones meet, limiter behind it",
+   "moves": "sparse settings lose most",
+   "basis": "estimate"
+  },
+  {
+   "name": "Octave copy",
+   "sweet": "10 to 30 % of the tones",
+   "range": "0 to 100 %",
+   "below": "dark",
+   "above": "glitter that hides everything",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mix",
+   "sweet": "100 % on a texture",
+   "range": "30 to 100 %",
+   "below": "only an odd reverb",
+   "above": "there is no more than fully wet",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Range of the tones",
+   "sweet": "500 Hz to 6 kHz over a mix",
+   "range": "100 Hz to 12 kHz",
+   "below": "mud",
+   "above": "hiss",
+   "moves": "open it when the texture plays alone",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You cannot say what the source was, but it is in key.",
+  "The texture goes on when the source stops, and it never repeats exactly.",
+  "On the grid it opens and pulses with the drums, with an edge no gate has."
+ ],
+ "faults": [
+  {
+   "hear": "Sparks fall beside the beat",
+   "cause": "free rate",
+   "fix": "Lock the rate, or print and move them"
+  },
+  {
+   "hear": "Far too quiet",
+   "cause": "few partials chosen out of many",
+   "fix": "Make up the gain behind it, limiter after that"
+  },
+  {
+   "hear": "Sounds like a cheap reverb",
+   "cause": "too many tones, too little decay of their own",
+   "fix": "Lower the rate, shorten the tones"
+  },
+  {
+   "hear": "Beautiful alone, covers the lead",
+   "cause": "full range",
+   "fix": "Limit the range, high cut at 5 kHz, 3 to 6 dB down"
+  },
+  {
+   "hear": "The render differs from the take you liked",
+   "cause": "pure chance",
+   "fix": "Fixed seed, or print the take at once"
+  },
+  {
+   "hear": "Clash after a chord change",
+   "cause": "old tones are still frozen",
+   "fix": "Empty the freeze at the change, or keep to root and fifth"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Endless bed from one saw note",
+   "change": "Start patch, one saw, one note on the root in octave 2 or 3, held once. Length endless. Rate 2 to 10 a second, 12 to 24 tones, tones fade in over 0.5 to 2 s, 20 % octave copies. Then a very large moving reverb of 10 s and more. Stop the synth and only move rate, number and fade. The numbers are our estimate, the order is taught."
+  },
+  {
+   "name": "Sparks from an arpeggio",
+   "change": "A plain arpeggio as an audio loop, fully wet, rate very low for clouds or 1/4 to 1/16 for a pulse, each tone reversed or with a clear decay of 100 to 300 ms. Echo and a normal reverb behind it. A psychedelic layer from the track's own notes."
+  },
+  {
+   "name": "Sparks on a bouncing ball",
+   "change": "Let NOTES fire each spark, their strength is its level. Cut one long note into 12 to 24 slices whose spacing grows like a ball rolling out, then a mirrored copy that speeds up again. A large modulated echo and reverb behind. A gesture of one or two bars for transitions. The number of slices is our estimate."
+  },
+  {
+   "name": "On top of a dry pad",
+   "change": "30 to 50 % mix with tones in the upper octave: the pad gains air and grain and keeps its chord."
+  }
+ ],
+ "notes": [
+  "Most reverbs try to be a room. One that does not is a sound source: run it fully wet and put an ordinary room behind it.",
+  "An odd reverb does one thing well. A big plain one behind it turns the oddity into something tasteful.",
+  "Do not look for the one perfect setting of an endless texture. Record the way between settings.",
+  "The same can be done by hand: print, stretch, cut all but a few partials, see spectral-filtering and drone."
+ ],
+ "related": [
+  "glass-textures",
+  "drone",
+  "granular-cloud-pad",
+  "reverb-choices",
+  "spectral-filtering",
+  "shimmer-reverb",
+  "generative-patches",
+  "multi-tap-echo"
+ ],
+ "terms": [
+  "spectral reverb",
+  "freeze",
+  "sparkle",
+  "shimmer",
+  "ambient bed",
+  "partials",
+  "endless",
+  "texture",
+  "infinite reverb",
+  "glitter"
+ ]
+}

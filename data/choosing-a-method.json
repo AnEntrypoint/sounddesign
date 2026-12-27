@@ -147,7 +147,8 @@
  "notes": [
   "Real sounds are never one wave but a crowd of sines that come and go. That is why additive and resonator methods get near them.",
   "Resynthesis: a recording cut into single cycles that are played again at any pitch, then shaped with filter and effects.",
-  "In a physical model the exciter, a hammer, a pick or any short sample, sets the character of the attack."
+  "In a physical model the exciter, a hammer, a pick or any short sample, sets the character of the attack.",
+  "A synth with few effects is no loss, since effects can stand outside. Judge it by its sound source. To find rather than build, browse finished sounds."
  ],
  "related": [
   "filters-and-key-tracking",

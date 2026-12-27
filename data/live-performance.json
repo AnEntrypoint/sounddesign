@@ -181,7 +181,8 @@
   "A machine on which nearly every setting is usable leaves the head free: play five notes, loop them, transpose with the keys, move two sliders. One knob per function beats deep menus, and more sequencer options can take this away.",
   "Dry sound and reverb return on separate channels. Mute the dry part and its tail rings on, and the room itself can be switched like an event. Send the hats into the same room for a splash now and then. A mute each for kick, dry synth, hats and room turns one loop into a performance.",
   "If every row follows one clock change only the tempo: the same patch lands in another style.",
-  "One much better new track exposes the older ones in a set. Bring them up to its level or drop them."
+  "One much better new track exposes the older ones in a set. Bring them up to its level or drop them.",
+  "Playing your finished tracks as stems is another job: live-set-from-stems. Recording parts at half tempo: playing-parts-in."
  ],
  "related": [
   "macros-and-playable-range",
@@ -190,7 +191,9 @@
   "techno-structure",
   "psydub-structure",
   "resampling-and-freezing",
-  "preset-hygiene"
+  "preset-hygiene",
+  "live-set-from-stems",
+  "playing-parts-in"
  ],
  "terms": [
   "jam",

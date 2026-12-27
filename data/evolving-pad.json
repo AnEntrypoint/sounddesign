@@ -217,6 +217,10 @@
   {
    "name": "Any rhythm into a carpet",
    "change": "A wobble bass or any other rhythmic patch into a reverb with size and decay full up. What comes out is a string-like bed that still breathes with the pattern. Low cut, fully wet, printed."
+  },
+  {
+   "name": "Chord scored note by note",
+   "change": "Three or four saw voices, 2 detuned copies each, plus a sine sub, low-pass. Every note of the chord gets its own curves, written together with the notes and not afterwards. High note: starts at a low cutoff, 300 to 600 Hz, and opens over 1 to 3 s. Another note closes at the same time. Detune: 12 to 25 cents on the low notes, reese-like, 2 to 6 on the high ones, and rising toward the END of a note for a brass-like swell. Sub: up on the one note that is the root, down on all others, so the low end stays one voice and can be handed over. Vibrato 4 to 6 Hz faded in late, at another speed on each note. Then scale all curves down by a quarter. Echo, octave-up shimmer and reverb. Which curves go where is taught, the numbers are our estimate. How to route it stands in voices-and-summing."
   }
  ],
  "notes": [
@@ -228,7 +232,8 @@
   "Low cut before the last common reverb, not behind it.",
   "Save each stage you like before you go on. The first good version is easily lost under the second.",
   "Give level and cutoff two separate envelopes. With a shared one the brightness follows the loudness exactly, and the pad does not breathe.",
-  "A pad that lost its power with the low cut: leave more of the lows in and duck them on each kick. It keeps its weight, and the kick is free."
+  "A pad that lost its power with the low cut: leave more of the lows in and duck them on each kick. It keeps its weight, and the kick is free.",
+  "A pad that seems a little too dry gains air and grain from a granular layer an octave up, mixed low, in FRONT of its reverb."
  ],
  "related": [
   "filter-table-pad",
@@ -242,7 +247,9 @@
   "additive-synthesis",
   "multi-tap-echo",
   "multisampling",
-  "shimmer-reverb"
+  "shimmer-reverb",
+  "voices-and-summing",
+  "frozen-partial-textures"
  ],
  "terms": [
   "pad",

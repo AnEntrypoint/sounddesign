@@ -169,6 +169,10 @@
   {
    "name": "Call on one, answer from two",
    "change": "One large held hit on the root at the start of the bar, for example guitar-like and driven. The melodic lead answers from the second beat. Loop it and exchange BOTH sounds until they fit. A reliable first frame, to be left later."
+  },
+  {
+   "name": "Two running leads thinned out",
+   "change": "Both lines play through 32 bars and it is too much. Park a copy. Delete the last 16 bars, cut the rest on the grid and take out pieces so that holes of 3 to 4 sixteenths stay. Shift the pieces until the leads take turns. Now on the group: echo of 6 sixteenths, feedback raised to 50 to 65 % by our estimate. Its tail closes the holes and both read as one line with two voices. On the full line the same echo would be mush. The melodic lead may have echo and reverb, the FM one only reverb, so each stands in its own room."
   }
  ],
  "notes": [
@@ -176,7 +180,10 @@
   "Record two played instruments in one pass when they answer each other, so that the timing stays human.",
   "If you need a third voice, let it speak only once in 8 bars.",
   "Three simple sounds with their own room are enough. Fill the gaps with echo and reverb and not with a constant line of sixteenths.",
-  "Play with one gritty acid type lead, print several takes, and lay cut pieces as question and answer on a grid in place of automating one take."
+  "Play with one gritty acid type lead, print several takes, and lay cut pieces as question and answer on a grid in place of automating one take.",
+  "Cut by content and not only by the grid: a rising bit belongs at the end of a bar where it leads on, a small motif may repeat. Stay in notes for quick changes, print when pieces shall be reversed or stretched.",
+  "Put a stab where the drums are silent. Listen to the drum loop alone and mark the empty steps: they ask for something. Repeat it with one note moved up, low cut at 200 Hz and more.",
+  "Avoid the row of layers that enter one after the other every four bars. Let parts juggle, and bring more pieces later in the section."
  ],
  "related": [
   "psytrance-grid",

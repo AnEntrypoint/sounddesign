@@ -1,0 +1,166 @@
+{
+ "slug": "ideas-and-working-modes",
+ "title": "Ideas and working modes",
+ "section": "work",
+ "summary": "Ways to get an idea and to keep it alive: limits, one mode at a time, mood before groove, and your own old tracks as material.",
+ "choose": "Use it when you are stuck, when a loop has played for hours, or when all your tracks begin alike. When the idea stands, go on with finishing. For searching by play with one file there is one-sample-many-sounds.",
+ "why": "Inventing and judging use attention in opposite ways, and each switch costs the mood. Limits remove choices, so known jobs have to be solved in new ways. Practice turns decisions into habits, and what is habit no longer interrupts.",
+ "steps": [
+  "Say which mode you are in: play, choose, build or mix. One at a time.",
+  "For play set a limit: 30 to 60 minutes, two instruments, or a style you never make.",
+  "Use only a small trusted set of kicks, drums and voices. No browsing.",
+  "Begin from a mood: choose place and feeling, then a scale with that colour, tried on a plain piano or strings. Groove comes second.",
+  "Or begin from a shape: play with any source and effects, and ask afterwards whether it is a kick, a snare or a lead.",
+  "Make a copy before each variation. The first version is often the best one.",
+  "Test a line in a loop of 2 to 4 bars against the track and not alone.",
+  "When notes stand try several sounds on them. The same notes change a lot.",
+  "Stop, and judge on another day."
+ ],
+ "settings": [
+  {
+   "name": "Time for one exercise track",
+   "sweet": "30 to 60 minutes",
+   "range": "10 minutes to 3 hours",
+   "below": "no idea can unfold",
+   "above": "you start to polish",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Instruments allowed",
+   "sweet": "2, for example piano and drums",
+   "range": "1 to 4",
+   "below": "nothing to answer with",
+   "above": "the limit no longer bites",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Loop for testing a line",
+   "sweet": "2 to 4 bars with the track",
+   "range": "1 to 8 bars",
+   "below": "every line seems busy",
+   "above": "you forget the start",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Sounds within reach",
+   "sweet": "20 to 50",
+   "range": "5 to 100",
+   "below": "sameness",
+   "above": "searching",
+   "moves": "see project-organisation",
+   "basis": "once"
+  },
+  {
+   "name": "Share of exercises that become tracks",
+   "sweet": "1 in 5 to 10",
+   "range": "1 in 3 to 1 in 30",
+   "below": "you only do what you can",
+   "above": "too hard or too random",
+   "moves": "drop the limit when one is good",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time on one small decision while playing",
+   "sweet": "under 2 minutes",
+   "range": "up to 5 minutes",
+   "below": "none, first thought counts",
+   "above": "you have changed into mixing",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At the end of the session there is something that was not there before, however rough.",
+  "You can say in one line which mood it has.",
+  "You did not open an EQ while you were writing."
+ ],
+ "faults": [
+  {
+   "hear": "A loop plays for hours",
+   "cause": "making and judging are mixed",
+   "fix": "Print it, close it, decide tomorrow by a list"
+  },
+  {
+   "hear": "New sounds in the mix stage",
+   "cause": "still inventing, and now it destroys",
+   "fix": "Note the idea for the next track"
+  },
+  {
+   "hear": "All snares sound the same",
+   "cause": "you ask for a snare from the start",
+   "fix": "Form first, function later"
+  },
+  {
+   "hear": "Four or five layers by ear fight each other",
+   "cause": "no frame",
+   "fix": "Take a chord row that surely works, then change by ear the one chord you do not like"
+  },
+  {
+   "hear": "The good idea is gone after 20 minutes in the library",
+   "cause": "searching is judging",
+   "fix": "Placeholder now, search later"
+  },
+  {
+   "hear": "Old track is weak except for one loop",
+   "cause": "filler round one good idea",
+   "fix": "Remix it, see variants"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Remix your own weak track",
+   "change": "Split it or take its parts, keep the one good loop, delete all else and build round it. Again, if needed. It trains you to throw away."
+  },
+  {
+   "name": "Riser without a riser",
+   "change": "Solve a standard job with the allowed instruments: run up the piano, or reverse one long note."
+  },
+  {
+   "name": "Notes first or rhythm first",
+   "change": "Notes first, then rhythm: melodic lines. Rhythm first on one note, then pitches: driving, acid-like lines. Stuck in one, try the other."
+  },
+  {
+   "name": "Your own sketch as a bought loop",
+   "change": "Write a small theme with acoustic sounds, group it, duck the group and drop drums and bass under it. Unlike a loop from a shop its notes can still change. Leave drums out of the layers, so that you can transpose."
+  },
+  {
+   "name": "Loops for later",
+   "change": "Outside of any track make short harmonic loops, print them, and use them months later as chops for a break or as grain source. The point is the springboard."
+  },
+  {
+   "name": "Narrow tool on purpose",
+   "change": "Entering notes step by step in a list, with no timeline and no mouse, gives acid, broken beats and old game patterns quickly, even on a laptop. It is wrong for long free pieces. See step-command-arp."
+  }
+ ],
+ "notes": [
+  "Most exercises are practice, and that is their use. When one shines take the limit away and build it out.",
+  "Learning any instrument helps, keys and drums most: you decide faster and know more kinds of solutions.",
+  "Compare whole chord rows with each other and not only single chords.",
+  "The lack of a picture can help: a processor with a bare face makes you decide by ear.",
+  "For music on commission read the brief two or three times and ask before you start, see trailer-score."
+ ],
+ "related": [
+  "finishing",
+  "one-sample-many-sounds",
+  "project-organisation",
+  "judging-by-ear",
+  "melody-and-scale",
+  "resampling-and-freezing",
+  "trailer-score"
+ ],
+ "terms": [
+  "creativity",
+  "inspiration",
+  "writer's block",
+  "limits",
+  "workflow",
+  "stuck",
+  "brainstorm",
+  "mindset",
+  "exercise",
+  "sketch"
+ ]
+}

@@ -261,6 +261,10 @@
   {
    "name": "Lows out, then a pedal",
    "change": "The drive of the synth switched off. A low cut whose corner you raise until the boom in the drive is gone, 120 to 250 Hz by our estimate, then an overdrive of the green pedal kind with only drive and tone. Or a saturator with a low cut of its own, driven hard. The lows never reach the drive: the line is clear, cuts in the mids, is heard at a lower fader and leaves room for others. A tone control behind the drive does not do the same."
+  },
+  {
+   "name": "Accents before pitches",
+   "change": "Tap the accents of the bar on ONE note. Fill between them with softer notes an octave lower that lead into the accents. Only then change pitches, two or three of them. The line drives from the start, since its rhythm stood before its tune."
   }
  ],
  "notes": [
@@ -295,7 +299,9 @@
   "filters-and-key-tracking",
   "macros-and-playable-range",
   "stereo-width",
-  "reverb-choices"
+  "reverb-choices",
+  "step-command-arp",
+  "sync-lead"
  ],
  "terms": [
   "303",

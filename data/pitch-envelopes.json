@@ -208,7 +208,8 @@
   "A drawn curve is best judged by its result. Many editors stretch the first milliseconds on the time axis.",
   "The curve of a kick looks nearly the same in all styles. What tells them apart is the level envelope.",
   "Lower base pitch with a larger range sounds boomier than a high base with a small range.",
-  "One drawn curve can move pitch and several effect settings together. That makes a whole gesture from one shape."
+  "One drawn curve can move pitch and several effect settings together. That makes a whole gesture from one shape.",
+  "A sub hit that falls by exactly one octave keeps its key all the way. See the cleaned sub hit in bass-sub-and-harmonics."
  ],
  "related": [
   "kick-synthesis",

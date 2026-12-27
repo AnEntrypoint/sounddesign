@@ -203,7 +203,9 @@
   "To line up a separate sine: mute the upper parts, look at sine and kick tail on a scope, turn the start phase of the sine only until both swing the same way, unmute. Removing the sine altogether while the kick sounds is stronger and needs no matching, see bass-sub-and-harmonics.",
   "If kick and bass take their hits from one pattern, so that a step can only belong to one of them, there is little to repair by ducking. They need two separate voices for this and not one player with one voice.",
   "Order on the scope: phase right but the bass still sounding when the kick starts? First shorten or move the notes, and only then use a little ducking for the rest of the overlap.",
-  "With both parts printed as single clips the relation of their phases is the same on every beat."
+  "With both parts printed as single clips the relation of their phases is the same on every beat.",
+  "A long tuned kick tail and a bass that changes notes cancel on some notes and not on others. In the room you may miss it, on a big system you don't. If the fundamental of the bass never sounds together with the kick it can not happen, on any note, and no phase has to be aligned.",
+  "Cut the kick to end about halfway to the next one. To check mute first the kick and then the sub and look at the waves: one must fit into the gap of the other, and the upper part of the first bass note stays."
  ],
  "related": [
   "rolling-psytrance-bass",
@@ -211,7 +213,9 @@
   "sidechain-and-pumping",
   "bass-phase-and-click",
   "techno-kick-and-rumble",
-  "levels-and-loudness"
+  "levels-and-loudness",
+  "sidechain-trigger",
+  "band-splits-and-phase"
  ],
  "terms": [
   "low end",

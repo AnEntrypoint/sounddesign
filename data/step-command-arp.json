@@ -1,0 +1,157 @@
+{
+ "slug": "step-command-arp",
+ "title": "Step command line",
+ "section": "leads",
+ "summary": "One bare saw or pulse whose steps each carry their own orders: slide, cut, repeat, glide, level. The movement is in the grid and not in the patch.",
+ "choose": "For acid, psychedelic and game-coloured lines, broken beats, and for work without a mouse. For two layered old waves see chip-arp. For long free melodies play them in, see playing-parts-in.",
+ "why": "The ear follows change. If every step has another length, bend or repeat, a wave without any charm becomes a voice. Because the orders sit on the grid the line stays tight however odd it is.",
+ "steps": [
+  "Voice: a single cycle of a saw, one voice, two or three octaves up, no filter envelope.",
+  "Pattern of 32 steps. First the main notes, about every second step, three to five different ones.",
+  "Then short high notes in the gaps.",
+  "Give each note a length by a cut order: a tick, staccato, or open.",
+  "Add slides on some: up or down by a few semitones, or a glide to the next note.",
+  "On two or three steps a fast run through a chord, on one or two a repeat.",
+  "Set the level of each step with care.",
+  "Behind it one filter effect with character and a dotted echo."
+ ],
+ "settings": [
+  {
+   "name": "Steps",
+   "sweet": "32",
+   "range": "16 to 64",
+   "below": "the ear knows it after a bar",
+   "above": "no figure",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Cut after, click",
+   "sweet": "1 tick, about 1/12 of a step",
+   "range": "1 to 2 ticks",
+   "below": "there is no shorter",
+   "above": "a note",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Cut after, staccato",
+   "sweet": "4 ticks, about a third of a step",
+   "range": "3 to 6 ticks",
+   "below": "clicks",
+   "above": "tied",
+   "moves": "one tick is a twelfth of a step here, other divisions exist",
+   "basis": "once"
+  },
+  {
+   "name": "Share of steps with a slide",
+   "sweet": "20 to 30 %",
+   "range": "0 to 60 %",
+   "below": "stiff",
+   "above": "no key left",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slide",
+   "sweet": "2 to 12 semitones",
+   "range": "1 to 24 semitones",
+   "below": "not noticed",
+   "above": "a zap",
+   "moves": "down for ends, up for questions",
+   "basis": "estimate"
+  },
+  {
+   "name": "Repeat as a stutter",
+   "sweet": "every 4 to 8 ticks",
+   "range": "3 to 12 ticks",
+   "below": "turns into a tone",
+   "above": "a second note",
+   "moves": "every 1 to 2 ticks is a pitch",
+   "basis": "once"
+  },
+  {
+   "name": "Level of the notes in the gaps",
+   "sweet": "6 to 12 dB under the main ones",
+   "range": "3 to 18 dB under",
+   "below": "crowds the line",
+   "above": "holes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Resonance of the filter behind it",
+   "sweet": "50 to 75 %",
+   "range": "20 to 90 %",
+   "below": "plain chip tone",
+   "above": "whistle",
+   "moves": "sweep over 4 to 8 bars",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The bare wave with its orders holds your attention for 8 bars before any effect is on.",
+  "Take the orders away: a dull row of notes is left."
+ ],
+ "faults": [
+  {
+   "hear": "Everything twitches",
+   "cause": "an order on every step",
+   "fix": "Leave two thirds plain"
+  },
+  {
+   "hear": "Played notes land on wrong steps",
+   "cause": "live entry rounds them",
+   "fix": "Enter by hand"
+  },
+  {
+   "hear": "Line has no accents",
+   "cause": "all levels equal",
+   "fix": "Three levels: main, answer, ghost"
+  },
+  {
+   "hear": "Out of key",
+   "cause": "slides end between the notes",
+   "fix": "End them on scale notes, or make them so fast that no pitch is heard"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Three plain, one changed",
+   "change": "Three times the same pattern, the fourth with a fill: take its first six steps and repeat them to the end."
+  },
+  {
+   "name": "Ghosts and rolls on drums",
+   "change": "The same orders on a snare and hats, see breakbeats."
+  },
+  {
+   "name": "Old entry, new voice",
+   "change": "The step list drives a modern synth: the pattern comes from the narrow tool, the tone from the rich one."
+  }
+ ],
+ "notes": [
+  "Orders on single steps beat a richer sound. Try them before you add an oscillator.",
+  "The limit is the point: without a timeline you think in patterns, and grooves come fast."
+ ],
+ "related": [
+  "chip-arp",
+  "goa-arp",
+  "acid-lead",
+  "sliced-fills",
+  "breakbeats",
+  "velocity-and-ghost-notes",
+  "ideas-and-working-modes"
+ ],
+ "terms": [
+  "tracker",
+  "retrigger",
+  "step sequencer",
+  "arpeggio",
+  "note cut",
+  "slide",
+  "acid",
+  "per step",
+  "parameter lock",
+  "chiptune"
+ ]
+}

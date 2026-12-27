@@ -166,7 +166,7 @@
   },
   {
    "name": "Break hit",
-   "change": "One kick of the track in a long reverb on the first beat of the break."
+   "change": "One kick of the track in a long reverb on the first beat of the intro or the break. Print it with several bars of tail and not only the length of the hit, cut the lows of the tail at 100 to 200 Hz. The same kick and the same reverb as in the rest of the intro, so that all belongs together. A reversed version, led in by a reversed crash through the same room, closes the section."
   },
   {
    "name": "High-pass fill",
@@ -183,6 +183,18 @@
   {
    "name": "Hints of what will come",
    "change": "In the first bars place reversed, stretched and filtered bits of leads that enter later, with some foley. It keeps interest, and the later parts feel known."
+  },
+  {
+   "name": "Trace of the lead",
+   "change": "A short piece of a sound that enters later: its own echo off, printed, cut into single hits, most of them deleted. Strong low-pass at 500 Hz to 1.5 kHz, a large reverb that covers the direct sound. When the real sound comes in the ear knows its tone and it is still new. The Hz are our estimate."
+  },
+  {
+   "name": "Two controls for the opening filter",
+   "change": "High-pass on kick and bass: one automation for the cutoff, 300 to 600 Hz falling to 30 Hz by our estimate, one for dry and wet. The second one fades the filter out cleanly before the drop, so no trace of it colours the first kick."
+  },
+  {
+   "name": "Theme from one family",
+   "change": "Samples of one kind or one region, flutes, reed and other wood for example, set a theme at once and without research. What counts is what they make people think of. If a sound from elsewhere fits better, take it."
   }
  ],
  "notes": [
@@ -193,7 +205,14 @@
   "In goa the break often keeps the four kicks and only the bass leaves. The energy drops but the endless build is not broken.",
   "A layer that enters straight over bare kick and bass is abrupt. A snare roll of one bar with rising strength or an opening filter leads it in without a full break.",
   "Two versions of one melody: a simple one for the intro, a fuller one for the build.",
-  "For a build-up render the drums of the drop and filter them."
+  "For a build-up render the drums of the drop and filter them.",
+  "The intro needs a low end of its own. Parts borrowed from the main section had their lows cut for kick and bass, so put together they are thin. One low drone or pad in intro and breaks only, gone when the bass starts. See drone.",
+  "Take the ducking off everything you borrow for a part without a kick: it still dips for a kick that is not there and loses its front. Work on a copy of the channel.",
+  "Go through the finished track and stop where the colour changes strongly: a chant, a bongo loop, a squeak. One bit of each in the intro is enough to say what is coming. A colour that nobody hinted at seems to come from nowhere.",
+  "Hint and do not show. If the full sound has been heard in the intro its real entry has no interest left.",
+  "The same atmosphere recordings in intro AND breaks tie the calm parts together. In or next to the key, turned down. See tuning-recordings.",
+  "For a DJ leave a stretch of plain kick before the part you want people to hear, and one at the end. See live-set-from-stems.",
+  "Open with something ominous, a sub impact for example, let slight pieces of the main ideas fade in and out under a voice, and bring the risers toward the drop."
  ],
  "related": [
   "drops",
@@ -204,7 +223,10 @@
   "impacts",
   "tension-and-release",
   "generative-patches",
-  "drum-rolls-and-fills"
+  "drum-rolls-and-fills",
+  "pre-drop",
+  "tuning-recordings",
+  "live-set-from-stems"
  ],
  "terms": [
   "breakdown",

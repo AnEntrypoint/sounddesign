@@ -171,6 +171,10 @@
   {
    "name": "Three saws that arrive one after another",
    "change": "Three oscillators, all on saw, since a different wave makes one voice stick out. Each has a slightly different glide time, for example 60, 80 and 110 ms by our estimate. In the slide they spread, at rest they close up. A light LFO on the cutoff that fades in, a low high-pass with some resonance, distortion, echo, plate reverb. A square an octave below is an option."
+  },
+  {
+   "name": "Eastern trill lead",
+   "change": "One saw or narrow pulse, one voice, legato, glide 20 to 50 ms, short and snappy. Low-pass with 30 to 50 % resonance whose cutoff takes a small random value of 3 to 8 semitones on each note, light drive, dotted echo, a small reverb. Notes: minor with raised seventh. Overlap them, wiggle fast between two notes a semitone apart, B and C, D and D sharp, G and G sharp in C, and return to the root in between. Play several takes and keep the best ones. Voice, glide, random cutoff and notes are taught, the numbers are our estimate. See modal-and-microtonal-lines."
   }
  ],
  "notes": [
@@ -189,7 +193,8 @@
   "delay-throws",
   "distorted-resonant-lead",
   "lead-layering",
-  "call-and-response"
+  "call-and-response",
+  "modal-and-microtonal-lines"
  ],
  "terms": [
   "portamento",
@@ -201,6 +206,9 @@
   "melodic",
   "old-school lead",
   "full-on glide lead",
-  "slide lead"
+  "slide lead",
+  "snake charmer",
+  "eastern lead",
+  "trill"
  ]
 }

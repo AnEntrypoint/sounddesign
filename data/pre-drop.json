@@ -1,0 +1,165 @@
+{
+ "slug": "pre-drop",
+ "title": "The bar before the drop",
+ "section": "music",
+ "summary": "One bar or two in which the beat is gone and a single sound speaks: silence, a word, a flute, a drum fill. It decides how large the drop seems.",
+ "choose": "For music with a clear drop. If the break already ends in silence a gap of one beat is enough, see drops. In long flowing pieces leave it out. Use one kind per track, a second one for the last drop.",
+ "why": "Listeners count in blocks of four and eight bars and know when kick and bass are due. A promise broken at that moment makes them listen harder. Silence resets the ear, so the lone sound seems close and the first kick huge at the same level.",
+ "steps": [
+  "Finish the drop first. Its first kick and bass must be perfect, since everything points at them.",
+  "Build to the place where the drop is expected: bar 9, 17 or 33.",
+  "At that point take everything out. All tails cut or faded within a beat.",
+  "Leave a gap as long as the pre-drop itself, mostly one bar.",
+  "Set ONE sound into the next bar: a word, a drum fill, a gated lead or one organic instrument.",
+  "Let it end or echo into beat one, nothing louder than the kick to come.",
+  "For a stronger version start a second build in place of the drop, shorter and denser than the first, and only then the pre-drop."
+ ],
+ "settings": [
+  {
+   "name": "Gap before the pre-drop",
+   "sweet": "1 bar, as long as the pre-drop",
+   "range": "1 beat to 2 bars",
+   "below": "no attention",
+   "above": "people think it is over",
+   "moves": "shorter at slow tempo",
+   "basis": "once"
+  },
+  {
+   "name": "Length of the pre-drop",
+   "sweet": "1 bar",
+   "range": "2 beats to 2 bars",
+   "below": "reads as a fill",
+   "above": "the tension leaks",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Sounds in it",
+   "sweet": "1, or 2 one after the other",
+   "range": "1 to 2",
+   "below": "there is no less than one unless you want silence",
+   "above": "a mess",
+   "moves": "word, then flute",
+   "basis": "once"
+  },
+  {
+   "name": "Second build after a false drop",
+   "sweet": "4 to 8 bars",
+   "range": "2 to 16 bars",
+   "below": "not a build",
+   "above": "the first one is forgotten",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the lone sound",
+   "sweet": "3 to 6 dB under the drop",
+   "range": "0 to 12 dB under",
+   "below": "lost",
+   "above": "the drop has nothing left",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo of an organic phrase",
+   "sweet": "ping-pong, dotted 1/4",
+   "range": "1/8 to 1/2",
+   "below": "fills the gap",
+   "above": "rings into the drop",
+   "moves": "feedback 30 to 45 % by our estimate, cut at beat one",
+   "basis": "once"
+  },
+  {
+   "name": "Depth of a false drop trick",
+   "sweet": "once per track",
+   "range": "1 to 2 times",
+   "below": "no harm, the drop is only good",
+   "above": "expected, no effect",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Tapping along, you miss the real drop on the first listen and not on the second.",
+  "The first kick seems louder than all others though the meter shows the same.",
+  "The word or phrase can be understood without effort."
+ ],
+ "faults": [
+  {
+   "hear": "Drum fill sounds messy",
+   "cause": "beat and crashes of the fill are still in it",
+   "fix": "Play only the fill, mute the acoustic crashes, use your own electronic one"
+  },
+  {
+   "hear": "Pre-drop goes by unnoticed",
+   "cause": "no gap in front of it",
+   "fix": "One bar of silence, then even a busy roll works"
+  },
+  {
+   "hear": "Second build is weaker than the first",
+   "cause": "same means, less energy",
+   "fix": "Stack the risers used before: pitch, glitch and atmosphere"
+  },
+  {
+   "hear": "Drop is late but not stronger",
+   "cause": "the first build did not point clearly at a beat",
+   "fix": "Make the first point plain: roll, riser and last fill exactly on the block"
+  },
+  {
+   "hear": "Tail covers beat one",
+   "cause": "echo or reverb not cut",
+   "fix": "Cut at the bar line or duck it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Speaking table",
+   "change": "One word of computer speech turned into a wavetable, tuned to the root. One held root note. An LFO runs ONCE through the position in the length of the word, about 0.3 to 1 s, as a straight ramp. The word is spoken in the key of the track, alone, before the drop. The time is our estimate. See wavetables."
+  },
+  {
+   "name": "Lone flute",
+   "change": "One short phrase of a bamboo flute or any single string or woodwind, in the key of the track, 3 to 6 notes in half a bar. Ping-pong at a dotted quarter, mix 25 to 40 %, so that it echoes in rhythm into the beat. One organic instrument sets a theme at once."
+  },
+  {
+   "name": "Gated lead",
+   "change": "The main lead on one note through a 1/16 gate, reverb and echo far up, 50 to 70 % mix, cut on beat one."
+  },
+  {
+   "name": "Drum fill",
+   "change": "A roll or a few toms from a recorded kit or synth drums, only the last beats. See drum-rolls-and-fills."
+  },
+  {
+   "name": "False drop",
+   "change": "At the end of the bar where all expect kick and bass a new, stronger build starts. The drop comes 4 to 8 bars late and hits harder than on its regular place. Works for later breaks too."
+  },
+  {
+   "name": "Slow and sink",
+   "change": "In the bars before it one gesture for several parts: the low drone bends down 5 to 12 semitones while the stretched voice reads slower and slower. Everything seems to brake toward the gap."
+  }
+ ],
+ "notes": [
+  "A drop in its regular place is only good. A drop that was promised and withheld is remembered.",
+  "The gap also makes room: a roll that was too busy before may go back in once there is silence in front of it.",
+  "Build the whole passage a few bars early on the timeline where there is room, then move it with its group automation."
+ ],
+ "related": [
+  "drops",
+  "tension-and-release",
+  "intros-and-breaks",
+  "risers",
+  "drum-rolls-and-fills",
+  "vocal-glitch",
+  "transitions"
+ ],
+ "terms": [
+  "false drop",
+  "fake drop",
+  "fill",
+  "silence",
+  "gap",
+  "break before drop",
+  "vocal shout",
+  "one bar break",
+  "tension"
+ ]
+}

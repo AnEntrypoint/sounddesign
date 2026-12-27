@@ -86,6 +86,15 @@
    "above": "front gets soft",
    "moves": "",
    "basis": "ours"
+  },
+  {
+   "name": "Mix of a hard squeezed copy of a drum loop",
+   "sweet": "about 50 %",
+   "range": "20 to 70 %",
+   "below": "no density",
+   "above": "hits are gone",
+   "moves": "reduction in the squeezed copy may then pass 9 dB if its release adapts",
+   "basis": "once"
   }
  ],
  "right": [
@@ -169,6 +178,14 @@
   {
    "name": "Filter that snaps with the hit",
    "change": "A still filter on the kick and bass group is dull. Let a level follower on the same sound push the cutoff up: every hit gets a short bright front."
+  },
+  {
+   "name": "Clip first, give the hit back",
+   "change": "For snares and loops: transient shaper with the attack far up, 6 to 12 dB, then a clipper that cuts this attack off, then an expander that makes everything over a threshold louder, 3 to 6 dB, then a second clipper as a guard. The dirt of clipping with the dynamics kept. The speed of the first shaper changes the snare most. The order is taught, the dB are our estimate."
+  },
+  {
+   "name": "Recorded kit on one bus",
+   "change": "For hard rock-like drums: compression in many bands with the aggressive character, ratio 3 to 5, attack 10 to 30 ms, 4 to 8 dB of reduction by our estimate, then threshold and ratio by ear. Aim: kick and snare with a clearer front, toms that no longer differ wildly in level."
   }
  ],
  "notes": [
@@ -183,7 +200,10 @@
   "A band-pass sweep or a crossfade of layers swings in level. Find its quietest place and set the limiter to that level: all louder places come down to it. Right for leads, wrong for sounds that live from their peak.",
   "Listen to what a compressor takes away. If the removed part contains something you like, back off. On a bass only loose, floppy bits should be in it. The EQ in front decides what triggers it: lower the bands that hit the threshold too hard, lift those that shall be held, and check the removed part again.",
   "Put a limiter last before you press any button that rolls all settings of an effect. One roll in many is dangerously loud.",
-  "Repeats and pitch jumps from a stutter have uneven peaks. Put a little compression directly behind it."
+  "Repeats and pitch jumps from a stutter have uneven peaks. Put a little compression directly behind it.",
+  "Low cut in the detector only: a loop with a deep hit then no longer ducks everything at that hit. The sub stays in the sound. See sidechain-trigger.",
+  "A ceiling on the reduction lets you choose between a light touch and all out without touching the threshold.",
+  "A transient lift belongs on single sounds. On a full mix the first kick after a break jumps out and stray peaks trouble every later stage."
  ],
  "related": [
   "levels-and-loudness",
@@ -192,7 +212,9 @@
   "envelopes",
   "saturation-and-clipping",
   "snare-processing",
-  "bit-and-rate-reduction"
+  "bit-and-rate-reduction",
+  "sidechain-trigger",
+  "mix-bus-and-mastering"
  ],
  "terms": [
   "compressor",

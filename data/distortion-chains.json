@@ -247,7 +247,8 @@
   "A slow, smooth random on the drive keeps a held lead alive. At 1/8 it was a little fast.",
   "Switch the distortion inside a synth off and use one behind it when you want an EQ, a filter or a modulation in front of the drive.",
   "Work on one chain until it is yours, save it, and use it on many tracks. It becomes a part of your sound.",
-  "A microphone into guitar pedals: phantom power box if the microphone needs it, a PASSIVE DI box turned round, its low-impedance side as input and its jack side as output, then the pedal. An active box does not work backwards. You need an adapter, since the plugs are the wrong way round. For voices and small objects through drive, echo or filter pedals."
+  "A microphone into guitar pedals: phantom power box if the microphone needs it, a PASSIVE DI box turned round, its low-impedance side as input and its jack side as output, then the pedal. An active box does not work backwards. You need an adapter, since the plugs are the wrong way round. For voices and small objects through drive, echo or filter pedals.",
+  "Any one-band effect becomes a multiband one if the split holds a copy in each band with other settings, mildest in the lows. The splits turn phase, see band-splits-and-phase."
  ],
  "related": [
   "waveshaping-and-folding",
@@ -257,7 +258,8 @@
   "bit-and-rate-reduction",
   "modulation-effects",
   "one-shot-screech",
-  "synth-guitar"
+  "synth-guitar",
+  "band-splits-and-phase"
  ],
  "terms": [
   "drive",

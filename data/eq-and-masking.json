@@ -187,7 +187,8 @@
   "An ordinary EQ turns the phase round the place it lifts. On a kick, a bass or layers you aligned by hand the sum then changes. Do tone changes before the alignment, or use a spectral tool that changes height and not time. That one costs delay and may ring.",
   "Put two parts as two curves in one analyser. Overlaps and gaps show at once, better than looking at one after the other.",
   "Where the harmonics of a note lie for a tracked notch or boost: 2nd at +12 semitones, 3rd at +19, 4th at +24, 8th at +36. Taking a harmonic out of the wave itself is cleaner. The notch is useful behind a distortion that brings it back, and it need not go to full depth.",
-  "A moving filter with character is for sweeps, vowels and phase. Low cuts and corrections want a clean one that stands still. Do not let one tool do both."
+  "A moving filter with character is for sweeps, vowels and phase. Low cuts and corrections want a clean one that stands still. Do not let one tool do both.",
+  "Before any EQ check the octaves: register-choice. On whole mixes see mix-bus-and-mastering."
  ],
  "related": [
   "levels-and-loudness",
@@ -195,7 +196,10 @@
   "lead-layering",
   "bass-processing",
   "sidechain-and-pumping",
-  "reverb-choices"
+  "reverb-choices",
+  "register-choice",
+  "mix-bus-and-mastering",
+  "band-splits-and-phase"
  ],
  "terms": [
   "equaliser",

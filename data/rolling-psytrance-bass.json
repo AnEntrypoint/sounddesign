@@ -233,6 +233,10 @@
   {
    "name": "Several voices in place of one",
    "change": "Same patch with 2 or more voices, no glide, filter and its two decays INSIDE the voice, each note over before the next begins. Notes two and three then have the same click as note one. An all-pass smear in front of the filter must run per voice too. See voices-and-summing."
+  },
+  {
+   "name": "Smear from two resting multiband units",
+   "change": "One saw on low F, low-pass 24 dB, a very fast cutoff envelope of 30 to 60 ms that is the whole character, no drift. Behind it two three-band compressors that compress next to nothing. Only their splits work. Start at 100 Hz and 2.5 kHz in both, then move the corners of one against the other until the plain bass comes alive. The numbers are our estimate. Why it works: band-splits-and-phase."
   }
  ],
  "notes": [
@@ -248,7 +252,8 @@
   "One voice or several? One voice is right as long as every note truly ends before the next and the synth restarts cleanly. If the second note is softer than the first, take several.",
   "Which way the saw runs matters on such short notes. See oscillator-phase.",
   "By style: more click and top for full-on and progressive, deeper with less click for dark, a square-like wave for slower rhythmic music.",
-  "What a synth needs for this bass: exact, fast envelopes. That comes first. A wave editor is a bonus and effects inside are handy. After that choose by the way of working you like."
+  "What a synth needs for this bass: exact, fast envelopes. That comes first. A wave editor is a bonus and effects inside are handy. After that choose by the way of working you like.",
+  "Fast bass notes want an exact synth: every hit alike. Modelled drift, differences between voices and slow envelopes make it loose. Switch drift off or take another synth. On pads and leads the same drift is welcome."
  ],
  "related": [
   "bass-filter-envelope",
@@ -259,7 +264,8 @@
   "psytrance-grid",
   "resampling-and-freezing",
   "progressive-bass",
-  "voices-and-summing"
+  "voices-and-summing",
+  "band-splits-and-phase"
  ],
  "terms": [
   "psy bass",

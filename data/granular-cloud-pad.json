@@ -165,6 +165,14 @@
   {
    "name": "Cloud from a wavetable oscillator",
    "change": "One piano note at C2 loaded as a wavetable, frame length from its pitch, plain crossfade between frames. Stop the ramp that would play it and let a slow random value move the position. 5 to 9 voices by our estimate, detune near 0, but the spread of the table position up: each voice reads another moment of the note, like grains side by side, in tune and without chorus beating. A quick LFO over a small part of the position gives chopped, glitching pieces."
+  },
+  {
+   "name": "Chords as a scan line",
+   "change": "Print a loop of 4 to 8 chords with strings, for example in harmonic major. Load it into a granular player and hold the position by hand. Pieces of 150 to 400 ms, a little random start of 20 to 80 ms, random direction and random pan for each piece. Attack 300 ms to 1 s, release 1 to 3 s, reverb. The position control picks another chord while you hold one key: the harmony moves with one knob. Stop inside a chord and not on a change. The numbers are our estimate."
+  },
+  {
+   "name": "Arpeggio into atmosphere",
+   "change": "A plain arpeggio or lead, dry. First a granular block with an extra layer one octave up and a gentle low-pass at 4 to 8 kHz, then a very large reverb of 8 s and more, one overall mix. Turn a filter IN FRONT of all this by hand: the notes swell and sink inside the room like a crescendo, and the tail never cuts off hard. The numbers are our estimate."
   }
  ],
  "notes": [
@@ -183,7 +191,8 @@
   "drone",
   "choir-and-vocal-pad",
   "resampling-and-freezing",
-  "multisampling"
+  "multisampling",
+  "frozen-partial-textures"
  ],
  "terms": [
   "grain pad",

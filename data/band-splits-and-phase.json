@@ -1,0 +1,160 @@
+{
+ "slug": "band-splits-and-phase",
+ "title": "Band splits and phase",
+ "section": "mix",
+ "summary": "Every tool that cuts a sound into bands turns its phase, even when it seems to do nothing. When that matters, when it is a gift, and how to undo it.",
+ "choose": "Read it when kick and bass lose weight behind a multiband effect, when parallel lanes sound hollow, or when you choose between minimum and linear phase. For the same turn used as a sound see all-pass-dispersion. If nothing sounds wrong, leave it alone: phase rarely makes or breaks a track.",
+ "why": "A crossover that adds up to flat level is an all-pass filter: it delays the frequencies near and below the split more than those above. The spectrum looks untouched while the wave changes its shape. Two low sounds that you had lined up no longer meet, and peaks grow or shrink. A linear phase split keeps the wave but spreads part of each hit in front of the hit.",
+ "steps": [
+  "Put a saw or a click through the effect with its amount at zero and look at the wave on a scope. If the shape changed, the splits are turning phase.",
+  "Count the splits in the chain from the kick and bass to the output. One or two are fine. From five on you hear highs first and lows later.",
+  "Bypass whole units that sit there with nothing to do.",
+  "On kick, bass and their group: use one band, or splits that begin above 600 Hz, or a copy above the low part only.",
+  "On the finished sum choose linear phase, and check the kick alone for a faint shadow in front of the beat.",
+  "Need the exact wave back? Put an all-pass with the same corner behind the split, running backwards in time, one for each split. Adjust on a phase display until the saw is a saw again, then print.",
+  "Align kick and bass AFTER these tools stand, not before."
+ ],
+ "settings": [
+  {
+   "name": "Splits in a row on the low end",
+   "sweet": "0 to 2",
+   "range": "up to about 4",
+   "below": "no way to treat bands apart",
+   "above": "from 5 clearly smeared, 512 stages are an audible sweep",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Frequency under which a turn of phase is heard",
+   "sweet": "about 600 Hz",
+   "range": "300 Hz to 1 kHz",
+   "below": "you repair nothing worth hearing",
+   "above": "kick and bass drift apart unnoticed",
+   "moves": "later on headphones, sooner on big systems",
+   "basis": "once"
+  },
+  {
+   "name": "Turn near a split at 88 Hz",
+   "sweet": "165 degrees at 75 Hz, a full inversion a few notes higher",
+   "range": "any corner, the turn moves with it",
+   "below": "a lower split turns the kick",
+   "above": "a higher split turns the body of the bass",
+   "moves": "moves with the split",
+   "basis": "once"
+  },
+  {
+   "name": "Border under which a widener must do nothing",
+   "sweet": "100 to 125 Hz",
+   "range": "80 to 250 Hz, far higher on percussion",
+   "below": "the bass wanders between the sides from note to note",
+   "above": "the width gets thin",
+   "moves": "see stereo-width",
+   "basis": "once"
+  },
+  {
+   "name": "Delay of a reverse phase correction",
+   "sweet": "about 743 ms for two splits",
+   "range": "100 ms to 1.5 s",
+   "below": "the lowest split is not fully mended",
+   "above": "a live part can not be played",
+   "moves": "print it",
+   "basis": "once"
+  },
+  {
+   "name": "Stages of an all-pass chain as a sound",
+   "sweet": "up to about 50",
+   "range": "1 to 512",
+   "below": "no audible fall",
+   "above": "loud ringing chirps, put a limiter behind",
+   "moves": "few stages for basses, see all-pass-dispersion",
+   "basis": "once"
+  },
+  {
+   "name": "Steepness of a split on a sum",
+   "sweet": "12 to 24 dB per octave",
+   "range": "6 to 48 dB per octave",
+   "below": "bands overlap widely",
+   "above": "more turn, or more ringing before the hit",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The peak of kick and bass together is the same with the effect at zero and with the effect bypassed, within 0.5 dB.",
+  "The kick alone starts at once, with nothing in front of it.",
+  "A saw sent through still has one steep edge per cycle, or you decided that it need not."
+ ],
+ "faults": [
+  {
+   "hear": "Low end weaker since a multiband unit is on the group",
+   "cause": "its split turned the bass against the kick",
+   "fix": "Realign behind it, or take it off the low group"
+  },
+  {
+   "hear": "A whisper of the kick before the beat",
+   "cause": "linear phase splits",
+   "fix": "Minimum phase on that channel, fewer bands, no strong compression behind it"
+  },
+  {
+   "hear": "Transients soft after linear phase",
+   "cause": "part of the hit now comes early and lifts the compressor before the beat",
+   "fix": "Same as above. Two such splits with hard compression can raise the shadow nearly to the level of the hit"
+  },
+  {
+   "hear": "Parallel lanes sound hollow",
+   "cause": "one lane holds a split, the other does not",
+   "fix": "Same split in both lanes, amount at zero in the dry one"
+  },
+  {
+   "hear": "A corrected effect goes wrong when you move its corners",
+   "cause": "the correction is fixed",
+   "fix": "Match it again, or do not move corners"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Backwards copy as a correction",
+   "change": "Record the click response of the effect at zero, turn the file round and load it into a convolver behind the effect. The turn is undone for all splits at once. It fits only that one setting of the corners. See impulse-responses."
+  },
+  {
+   "name": "The smear as a sound",
+   "change": "Two three band units in a row at rest, their corners moved against each other until a short, plain saw bass comes alive. No all-pass tool needed. See rolling-psytrance-bass."
+  },
+  {
+   "name": "Split that turns nothing below the border",
+   "change": "A widener or shaper whose all-passes only begin above a given frequency is cleaner than a normal two band split in front of it. The old way, a low cut in front of the effect, also works if you can live without the lows: right for many leads."
+  },
+  {
+   "name": "One effect, three bands",
+   "change": "Lows, mids and highs each into a copy of the same distortion with other settings, mildest in the lows. Any effect becomes a multiband effect. Fine on synths and drums, watch the turn on basses."
+  }
+ ],
+ "notes": [
+  "An effect that is switched on but set to zero is the case the ear forgets. This is where a look at the screen beats listening. Decide by ear afterwards whether you mind.",
+  "Linear phase costs about as much delay as the correction does. Neither is free.",
+  "If you like the coloured version, keep it. The aim is to know what a tool does and not to have straight waves.",
+  "Raising a loud part always costs something somewhere: dynamics, phase or a band. Choose the price you hear least.",
+  "Every steep low cut on a bass turns phase as well."
+ ],
+ "related": [
+  "all-pass-dispersion",
+  "kick-and-bass-fit",
+  "eq-and-masking",
+  "mix-bus-and-mastering",
+  "stereo-width",
+  "bass-processing",
+  "impulse-responses"
+ ],
+ "terms": [
+  "crossover",
+  "phase shift",
+  "linear phase",
+  "minimum phase",
+  "pre-ringing",
+  "multiband",
+  "phase rotation",
+  "polarity",
+  "latency",
+  "band split"
+ ]
+}

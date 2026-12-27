@@ -1,0 +1,165 @@
+{
+ "slug": "sidechain-trigger",
+ "title": "Trigger and detector for ducking",
+ "section": "mix",
+ "summary": "What a compressor or ducker listens to decides how fast, how long and how evenly it works. A clean trigger click is worth more than a better compressor.",
+ "choose": "Take a compressor or ducker with a trigger where the ducking has to follow a kick that comes and goes: groups, pads, returns. For a bass under a steady kick a drawn volume curve is simpler and more exact, see sidechain-and-pumping.",
+ "why": "A detector reads level. A kick is loud for its whole body and tail, so the reduction lasts until the tail has gone, long after the click that you wanted to protect. Its lowest partial is also the strongest part, so the gain follows the sub and not the attack. Feed the detector a signal that is short and has no lows, and hold and release alone set the shape.",
+ "steps": [
+  "Send a copy of the kick to a channel of its own. Turn its fader fully down: nobody hears it.",
+  "On it: a transient shaper at its fastest setting, attack up, sustain down.",
+  "Then a gate with look-ahead. Shorten its hold until only the first tiny tick is left.",
+  "Gain until the tick reaches full scale.",
+  "Take the detector signal of the compressor from this channel BEFORE the fader.",
+  "Compressor on the part to be ducked: peak detector, left and right linked, attack as fast as it goes, look-ahead 2 to 3 ms.",
+  "Set hold and release until the gap grooves. To see it, put white noise on the ducked channel for a moment and look at it on a scope beside the kick.",
+  "Set the depth to silence first, listen with a long reverb on the part, then turn the depth back."
+ ],
+ "settings": [
+  {
+   "name": "Trigger length",
+   "sweet": "1 to 5 ms",
+   "range": "one cycle of a click to 20 ms",
+   "below": "the detector misses it",
+   "above": "the tail sets the length again",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Look-ahead or early trigger",
+   "sweet": "about 2.7 ms in the case taught",
+   "range": "1 to 6 ms",
+   "below": "a faint tick or lisp at the kick",
+   "above": "a hole in front of the beat",
+   "moves": "as much as routing and effects delay the duck",
+   "basis": "once"
+  },
+  {
+   "name": "Hold",
+   "sweet": "30 to 80 ms at 140 BPM",
+   "range": "0 to 150 ms",
+   "below": "the duck lets go during the kick's punch",
+   "above": "no room for the music",
+   "moves": "shorter at fast tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release",
+   "sweet": "60 to 180 ms",
+   "range": "20 to 400 ms",
+   "below": "clicks, chopping",
+   "above": "never back at full",
+   "moves": "until it swings with the bar",
+   "basis": "estimate"
+  },
+  {
+   "name": "Range of the ducker",
+   "sweet": "up to twice the level of the trigger for full silence",
+   "range": "6 dB to silence",
+   "below": "kick stays covered",
+   "above": "drastic, a hole",
+   "moves": "then turn back until it stops being an effect",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut in the detector when a loop drives it",
+   "sweet": "100 to 200 Hz",
+   "range": "60 to 400 Hz",
+   "below": "every sub hit ducks all",
+   "above": "reacts to hats",
+   "moves": "the sub stays in the sound, it only leaves the detector",
+   "basis": "estimate"
+  },
+  {
+   "name": "Channel link",
+   "sweet": "100 % linked for a duck",
+   "range": "unlinked only on a mix bus",
+   "below": "one side ducks more when the trigger is off centre",
+   "above": "there is no more than fully linked",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "On the scope the gap in the noise is as long as the punch of the kick and not as long as its tail.",
+  "Hold and release can be turned over their whole range and each place sounds different.",
+  "The kick itself sounds exactly as before."
+ ],
+ "faults": [
+  {
+   "hear": "Music comes back only at the end of the kick",
+   "cause": "the whole kick drives the detector",
+   "fix": "Tick made from the kick"
+  },
+  {
+   "hear": "Small click or lisp under the kick",
+   "cause": "the duck arrives some ms late",
+   "fix": "Look-ahead, earlier trigger, or print and mend with fades"
+  },
+  {
+   "hear": "Nothing ducks when the trigger channel is turned down",
+   "cause": "detector is fed after the fader",
+   "fix": "Switch it to before the fader"
+  },
+  {
+   "hear": "Uneven pumping on a drum loop",
+   "cause": "one deep hit drives the detector",
+   "fix": "Low cut in the detector only"
+  },
+  {
+   "hear": "Kick got worse while the ducking got better",
+   "cause": "the audible kick was bent for the detector",
+   "fix": "Do it on the silent copy"
+  },
+  {
+   "hear": "Some kicks do not duck",
+   "cause": "hand-copied trigger notes are missing",
+   "fix": "Take the tick from the audio of the kick"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Silent note track as a trigger",
+   "change": "A short click played by notes. Exact and free of the kick, also for ducking rhythms that the kick does not play. Each change of the kick has to be copied, and one gets forgotten."
+  },
+  {
+   "name": "Shaper or EQ for the copy",
+   "change": "An EQ that thins the lows of the copy works, but may shift its attack a little in time. A transient shaper is cleaner. Correct what is left with look-ahead."
+  },
+  {
+   "name": "Ducker for long rooms",
+   "change": "A long reverb under a hard duck shows every fault. Set the timing there, then use the same setting on all else."
+  },
+  {
+   "name": "Peaks between the samples",
+   "change": "A detector that also reads the wave between the samples reacts a touch snappier. RMS reads the average and is for a mix bus."
+  }
+ ],
+ "notes": [
+  "Which trigger when: a drawn curve for a bass that always ducks alike. A kick-driven tick for groups that must stop ducking when the kick stops. Notes for anything else.",
+  "Attack says how slowly the duck begins, look-ahead how early. They do not replace each other.",
+  "With look-ahead even a hard squeezed mix keeps the ticks of its transients.",
+  "An ordinary compressor hardly pulls a sound to silence, since its reduction hangs on the level of the trigger. That is why drawn curves became the usual tool.",
+  "Save the tick chain as one preset. It serves every project.",
+  "What a small ducker can not do is mostly solved by what you feed it."
+ ],
+ "related": [
+  "sidechain-and-pumping",
+  "compression-and-transients",
+  "kick-and-bass-fit",
+  "mix-bus-and-mastering",
+  "kick-tail-and-tuning"
+ ],
+ "terms": [
+  "sidechain",
+  "trigger",
+  "detector",
+  "ghost kick",
+  "key input",
+  "look-ahead",
+  "pre fader",
+  "ducker",
+  "external input",
+  "hold"
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "slug": "modal-and-microtonal-lines",
+ "title": "One root, modes and quarter tones",
+ "section": "music",
+ "summary": "Melody over a single held note: what a mode adds, why half steps sound eastern, and how notes between the keys become music.",
+ "choose": "For psychedelic, goa, dub and world-coloured parts over a one-note bass. If the piece moves through chords use melody-and-scale and stay with the twelve steps. Not every line needs this: a plain minor over the root is often enough.",
+ "why": "Over one low note every other note has a fixed distance to it, and the ear learns the row of distances as a colour. No chord comes to change the meaning, so even a quarter tone keeps its place. Under a chord change the same quarter tone is suddenly wrong, because chords fix the intervals between their notes.",
+ "steps": [
+  "Bass on one root, rhythm in its pattern and not in its notes.",
+  "Write in C and shift the notes on their way to the synth: +5 for F, +7 for G, +8 for G sharp.",
+  "Choose the mode by its half steps: the more pairs of neighbours a semitone apart, the more eastern.",
+  "Pick about five of its notes. Take out some neighbours a whole tone away from the half step pairs.",
+  "Lay them out like an arpeggio, with jumps of an octave.",
+  "Rest on the root and the fifth, pass quickly over the half steps, tie them with a short glide.",
+  "For quarter tones shift single keys by 50 cents, starting with the second or the third step, and leave gaps between groups of notes. Set them by ear while the bass sounds.",
+  "Check every LONG note against the root. A note that is fine in passing may clash when held.",
+  "Let the large form move: when the scale changes, how many layers play, small fills in the bass."
+ ],
+ "settings": [
+  {
+   "name": "Notes in use",
+   "sweet": "about 5",
+   "range": "3 to 7",
+   "below": "a signal",
+   "above": "a scale exercise",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Half step pairs in the scale",
+   "sweet": "3, as in harmonic minor",
+   "range": "1 to 4",
+   "below": "plain minor or pentatonic",
+   "above": "no resting place",
+   "moves": "C minor with a raised seventh: B and C, D and D sharp, G and G sharp",
+   "basis": "once"
+  },
+  {
+   "name": "Quarter tone shift",
+   "sweet": "about 50 cents",
+   "range": "30 to 70 cents",
+   "below": "out of tune",
+   "above": "the next key",
+   "moves": "to taste, on one or two keys only",
+   "basis": "once"
+  },
+  {
+   "name": "Trill between the pair",
+   "sweet": "1/32 or 12 to 16 notes a second",
+   "range": "6 to 20 a second",
+   "below": "a melody",
+   "above": "a buzz",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Glide in the trill",
+   "sweet": "15 to 40 ms",
+   "range": "5 to 80 ms",
+   "below": "steps",
+   "above": "never arrives",
+   "moves": "short and snappy",
+   "basis": "estimate"
+  },
+  {
+   "name": "Changes of mode in a piece",
+   "sweet": "1 to 3, at section borders",
+   "range": "0 to every 8 bars",
+   "below": "one colour throughout, fine for a groove",
+   "above": "the root loses its hold",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Held notes",
+   "sweet": "root, fifth, octave, minor third",
+   "range": "any that you have checked",
+   "below": "no rest",
+   "above": "sour",
+   "moves": "major seventh and minor second only in passing",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Alone the line sounds odd or even random, with the bass it is a tune.",
+  "You can sing where home is at any moment.",
+  "Take the bass away: the colour goes, not only the lows."
+ ],
+ "faults": [
+  {
+   "hear": "Quarter tones are fine in bar one and wrong at the chord change",
+   "cause": "chords underneath",
+   "fix": "One root, or keep the line to the twelve steps there"
+  },
+  {
+   "hear": "Line runs up and down without character",
+   "cause": "whole scale in use",
+   "fix": "Five notes and octave jumps"
+  },
+  {
+   "hear": "Eastern colour is missing",
+   "cause": "whole tones dominate",
+   "fix": "Lower the second step, or raise the seventh"
+  },
+  {
+   "hear": "Seventh clashes when the chord is held",
+   "cause": "B against C in a pad",
+   "fix": "Use the major or a plain minor chord at that place, leave the B to passing notes"
+  },
+  {
+   "hear": "Track sounds like uplifting trance",
+   "cause": "chord progressions",
+   "fix": "One root with flourishes over it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Plucked line with quarter tones",
+   "change": "Lute-type sample or a plain mono synth pluck, decay 150 to 400 ms. Notes in clusters as on the frets of a long lute: root, second a quarter tone low, minor third, a gap, fifth, sixth a quarter tone low, seventh. Eighths and sixteenths, ties across the beat. Under it a kick and a bass on one note. Which keys are shifted is our example, the ear decides."
+  },
+  {
+   "name": "Modes by colour",
+   "change": "Minor pentatonic: safe and harmonious. Phrygian, second step lowered: dark. Harmonic minor, seventh raised: eastern. Harmonic major, 0 2 4 5 7 8 11: heroic, mysterious, good for a scene. Try each on a plain piano or strings."
+  },
+  {
+   "name": "Quick wiggle lead",
+   "change": "See the eastern trill in glide-lead: fast changes between two notes a semitone apart, with the root in between."
+  },
+  {
+   "name": "Change the scale and not the root",
+   "change": "Bass stays, the lead goes from Phrygian to harmonic minor for the second half. A new light without a chord."
+  }
+ ],
+ "notes": [
+  "The one-note bass of psytrance is the drone of much older music. That is why these scales sit on it so easily.",
+  "In chord music three to five notes fit at each moment and they change with the chord. In modal music all notes of the scale fit all the time.",
+  "Think along time and not upwards: with one root interest comes from form, density and rhythm.",
+  "The twelve steps are one system among many. If a note sounds right it is right.",
+  "One track of chords that feeds bass, lead and arpeggio lets you change scale or chord for the whole piece at once and listen, in place of mending each part."
+ ],
+ "related": [
+  "melody-and-scale",
+  "drone",
+  "goa-arp",
+  "glide-lead",
+  "quantised-slide-lead",
+  "psydub-structure",
+  "plucked-strings",
+  "tension-and-release"
+ ],
+ "terms": [
+  "mode",
+  "microtonal",
+  "quarter tone",
+  "phrygian",
+  "harmonic minor",
+  "arabic scale",
+  "eastern",
+  "maqam",
+  "raga",
+  "drone",
+  "modal",
+  "half step"
+ ]
+}

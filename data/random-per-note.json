@@ -205,7 +205,8 @@
   "Random from your own list: draw a set of steps in an LFO that stands still and let a random value choose the place. Eight or sixteen fixed start points give jumps in a sequence that stay on the grid. Smoothing makes it softer.",
   "A quick part from any ready stab: a new random value per note on the filter control, a plain row of notes, then mute notes by hand. Afterwards raise the DEPTH of the random slowly through the section.",
   "Two kinds of random on one cutoff, a smooth one and a stepped one at 1/16, give drift and jumps together.",
-  "Turn the base value down before you add chance, or it has no room upward."
+  "Turn the base value down before you add chance, or it has no room upward.",
+  "Pure chance renders another take than the one you liked. A fixed seed gives the same row each time, and a new seed is a new variation. Without a seed print the good take at once."
  ],
  "related": [
   "random-fm-line",

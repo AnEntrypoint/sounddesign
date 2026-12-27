@@ -256,7 +256,8 @@
   "One hit with a row of rising echo taps is a build of one bar. See multi-tap-echo.",
   "The curve of a riser must run once and STAY at its last value. A ramp that loops falls back to zero at the end, and the feed of echo and reverb is cut with a jump.",
   "A tone that seems to rise for ever holds tension for as long as you want. Print it and draw the swell by level, since its pitch leads nowhere.",
-  "A held pad through a frequency shifter that is moved by a drawn curve or by chance is a riser too. See frequency-shifting."
+  "A held pad through a frequency shifter that is moved by a drawn curve or by chance is a riser too. See frequency-shifting.",
+  "Judge a riser from its real start. Begin playback inside its long note and it is silent, or its sweep starts anew and never reaches the end. Or print it."
  ],
  "related": [
   "downlifters-and-sweeps",
@@ -268,7 +269,8 @@
   "drum-rolls-and-fills",
   "macros-and-playable-range",
   "modulation-effects",
-  "tone-into-rhythm"
+  "tone-into-rhythm",
+  "pre-drop"
  ],
  "terms": [
   "uplifter",

@@ -205,6 +205,10 @@
   {
    "name": "Broken voice",
    "change": "A short vocal through a repeater with chance, then a frequency shifter that jumps to a new held value on the grid."
+  },
+  {
+   "name": "Voice that slows into the drop",
+   "change": "A spoken line in a granular stretch: pitch down 2 to 5 semitones, pieces of 40 to 80 ms, so that they are just heard. Reading speed 50 % at first, falling to 10 % over the last two bars, at the same moment as a low drone bends down. All seems to brake and sink toward the drop. The numbers are our estimate. See pre-drop."
   }
  ],
  "notes": [
@@ -216,7 +220,8 @@
   "Use tiny parts: one whispered repeat, a stutter of two beats. Go from the small version to the wild one before a drop, and keep a slower one for the drop itself.",
   "Print the glitch, put an echo on the print, cut it and spread the pieces. One phrase gives many variations.",
   "Speech from the public domain avoids claims.",
-  "The fast hard pan left and right is typical for the style. Check in mono that no word is lost."
+  "The fast hard pan left and right is typical for the style. Check in mono that no word is lost.",
+  "Treatment sets the scene as much as the words: pitched down reads as techno, in grains as psychedelic. Choose it for the style and not for the sentence alone."
  ],
  "related": [
   "vocal-chop",
@@ -227,7 +232,9 @@
   "scary-sounds",
   "formants-and-vowels",
   "ring-and-amplitude-modulation",
-  "sequenced-effects"
+  "sequenced-effects",
+  "tuning-recordings",
+  "pre-drop"
  ],
  "terms": [
   "stutter vocal",

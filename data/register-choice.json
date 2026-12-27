@@ -1,0 +1,154 @@
+{
+ "slug": "register-choice",
+ "title": "An octave for each part",
+ "section": "mix",
+ "summary": "Give every part its own register before you mix. Most muddy mixes are four good sounds written round the same note.",
+ "choose": "Do this as soon as three or more parts play together, and first of all when a mix seems crowded although each sound is good. If two parts must share a register, for example two halves of a dialogue, let them take turns: call-and-response. EQ comes after this step, see eq-and-masking.",
+ "why": "The fundamental is the lowest partial and the note you wrote. It decides where the ear places a sound. Resonant and driven sounds fill the whole spectrum, so an analyser shows them all everywhere, yet their fundamentals may all sit on the same octave. Move the fundamentals apart and the sounds seem to stand at different heights, with no equaliser at work.",
+ "steps": [
+  "Write down the octave of each part: lowest and usual note. For samples find the fundamental with a tuner first.",
+  "Mark all parts that share an octave. Two are fine, four are the reason for the mud.",
+  "Transpose the channel of one of them down an octave and one up, by a transposer in front of the synth. Do not rewrite notes yet.",
+  "Low-cut the part that went down so far that kick and bass are free. What is left is dense and gritty: a texture.",
+  "Low-cut the part that went up rather high as well, only its bite is needed.",
+  "Let two pads take two floors: one in the low mids at the sides, one two octaves higher as a faint sprinkle.",
+  "Listen to all together. Then fix panning, then EQ."
+ ],
+ "settings": [
+  {
+   "name": "Parts with their usual notes in one octave",
+   "sweet": "1 to 2",
+   "range": "up to 3 if they take turns",
+   "below": "empty floor",
+   "above": "one lump, nothing stands out",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Move to separate two parts",
+   "sweet": "one octave",
+   "range": "one to three octaves",
+   "below": "fifths change the harmony",
+   "above": "loses its character",
+   "moves": "down is grittier, up is brighter",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut of a part moved down",
+   "sweet": "150 to 300 Hz",
+   "range": "100 to 600 Hz",
+   "below": "clashes with the bass",
+   "above": "only fizz",
+   "moves": "until the kick is free, the grit grows with it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut of a part moved up",
+   "sweet": "300 to 800 Hz",
+   "range": "200 Hz to 2 kHz",
+   "below": "wood and body in the way",
+   "above": "a whistle",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance of two pads",
+   "sweet": "two octaves",
+   "range": "one to three octaves",
+   "below": "they melt into one",
+   "above": "the upper one has no root",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the high pad",
+   "sweet": "10 to 16 dB under the low one",
+   "range": "6 to 24 dB under",
+   "below": "sticks out",
+   "above": "not missed when muted",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slow auto-pan on a part with its own register",
+   "sweet": "10 to 20 % at 0.05 to 0.2 Hz",
+   "range": "5 to 50 %",
+   "below": "not noticed",
+   "above": "seasick",
+   "moves": "far less is needed once parts are apart",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can point to each part and say high, middle or low without thinking.",
+  "A very slight pan movement on one part is suddenly heard.",
+  "All EQs off, the mix is still readable."
+ ],
+ "faults": [
+  {
+   "hear": "Muddy although every sound is good",
+   "cause": "all fundamentals in one octave, often round C2",
+   "fix": "Move one part up, one down"
+  },
+  {
+   "hear": "The high pad seems absurd alone",
+   "cause": "it is judged without its partner",
+   "fix": "Judge it with the low one playing"
+  },
+  {
+   "hear": "The moved part lost its charm",
+   "cause": "its filter does not follow the keys, or the formant moved",
+   "fix": "Raise key tracking, or shift the cutoff by the same octave"
+  },
+  {
+   "hear": "Analyser shows no change",
+   "cause": "resonance and drive fill all bands anyway",
+   "fix": "Trust the fundamental and the ear, not the picture"
+  },
+  {
+   "hear": "Part moved down fights the kick",
+   "cause": "its lowest partials are still there",
+   "fix": "Low cut, or take the lowest harmonic out of the wave"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Gritty stab from a melody part",
+   "change": "Any mid-range stab with saw or FM tone: channel -12 semitones, 24 dB low cut at 180 to 250 Hz, a little drive of 3 to 6 dB, short decay of 100 to 250 ms. The missing bottom leaves close harmonics, heard as rough texture under the other parts. Octave and low cut are taught, the numbers are our estimate."
+  },
+  {
+   "name": "Old-school bright resonant line",
+   "change": "The same notes +12 or +24 semitones into a resonant low-pass, 50 to 75 % resonance, cutoff envelope of 2 to 3 octaves, decay 120 to 250 ms, low cut at 400 to 800 Hz. High fundamental and resonance do the work, only the bite stays. The numbers are our estimate. See goa-arp and filter-squelch."
+  },
+  {
+   "name": "Octave as an automation",
+   "change": "The same line an octave lower in the calm part and at its place in the drop: more light without another sound."
+  }
+ ],
+ "notes": [
+  "A choice made here never has to be made in the mix: if each part owns a range, nothing has to win a band.",
+  "Register first, stereo second. While all parts sit in one spot nobody hears where they stand in the picture.",
+  "The octave is a tone control: down plus low cut is texture, up is light. Try it on a dull sound before you open its patch.",
+  "EQ on parts in the same octave is a fight against your own writing. It can help late, it is the wrong first step."
+ ],
+ "related": [
+  "eq-and-masking",
+  "lead-layering",
+  "levels-and-loudness",
+  "stereo-width",
+  "call-and-response",
+  "goa-arp",
+  "melody-and-scale"
+ ],
+ "terms": [
+  "octave",
+  "register",
+  "muddy",
+  "frequency range",
+  "transpose",
+  "arrangement",
+  "separation",
+  "crowded mix",
+  "fundamental"
+ ]
+}

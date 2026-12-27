@@ -137,7 +137,8 @@
   "lead-layering",
   "bit-and-rate-reduction",
   "melody-and-scale",
-  "lfo-shapes"
+  "lfo-shapes",
+  "step-command-arp"
  ],
  "terms": [
   "chiptune",

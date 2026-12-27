@@ -293,7 +293,9 @@
   "If only the treated version shall be heard send in front of the fader and pull the fader of the source down.",
   "Tape or clean? Small moves of the time of a tape-type echo bend the pitch and make a plain patch deep: a colour for single psychedelic sounds. A clean ping-pong for long echoes and for parts that must stay clear.",
   "Echo and reverb pile up lows. Turn the band below about 200 Hz down at the end of the chain, restore the level and compare with the dry sound.",
-  "One mono lead with a well-chosen echo and one filtered room on a send can fill the space. Try that before you add layers."
+  "One mono lead with a well-chosen echo and one filtered room on a send can fill the space. Try that before you add layers.",
+  "Send moments and not the channel: open the input of the echo for a slice of a long note or one hit of a break and leave its output on. Keep a quick way to kill the feedback.",
+  "Phaser, chorus or a small reverb placed only IN the feedback path change the repeats and never the dry sound. Each pass adds up, so begin with 10 to 20 % by our estimate."
  ],
  "related": [
   "reverb-choices",

@@ -18,12 +18,12 @@
  "settings": [
   {
    "name": "Length before a section",
-   "sweet": "1 to 2 bars",
+   "sweet": "1 beat between two phrases, 1 to 2 bars into a break",
    "range": "1/2 beat to 8 bars",
    "below": "reads as a glitch",
    "above": "tension is spent",
-   "moves": "slow tempo allows more",
-   "basis": "estimate"
+   "moves": "the weight of the change decides",
+   "basis": "once"
   },
   {
    "name": "Length before a snare",
@@ -78,6 +78,15 @@
    "above": "no pull",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Overhang past the beat",
+   "sweet": "0 ms for a tight landing",
+   "range": "0 to 20 ms, up to 90 ms if a blur is wanted",
+   "below": "a hole in front of the hit",
+   "above": "runs over the beat, 87 ms was clearly heard",
+   "moves": "",
+   "basis": "once"
   }
  ],
  "right": [
@@ -152,13 +161,23 @@
   {
    "name": "Reversed long front on a chord",
    "change": "Lay a long, noisy attack sample on a chord, print and reverse. The front becomes a sweep into the hit, and it pulls well towards an offbeat."
+  },
+  {
+   "name": "Sweep from any short sample",
+   "change": "Take a drum hit or a word that belongs to the track. Reverb fully wet, 2 to 6 s, print, reverse. Now draw the volume: rising for a swell, steeper for one beat, points of your own for two swells. End exactly on the hit. Choose room size, brightness and pitch after the length stands. Because it is made of the track's own sound it leads into it naturally."
+  },
+  {
+   "name": "Drone from a word",
+   "change": "Keep the word forwards and turn only its reverb round. Volume FLAT instead of rising, 4 to 8 bars long, a fade of half a bar at the end: a held ghostly texture and no riser. With a rising volume on the same tail you get a second kind of sweep."
   }
  ],
  "notes": [
   "Give reversed effects a track of their own with a colour of its own. They need other EQ than their originals.",
   "The pre-echo of a word, made by reversing the word, adding reverb, printing and turning it back, uses the same rule and suits vocals.",
   "A tail made at a slower tempo is longer and gives more material.",
-  "The quickest matching sweep: cut the reverb tail of the pad that has just played and reverse it."
+  "The quickest matching sweep: cut the reverb tail of the pad that has just played and reverse it.",
+  "Printing and reversing by hand is final, so people use the same sample and room for ever. Keep the source and the reverb settings beside the print, or use a tool that keeps them live, and you try more.",
+  "A long sweep between two phrases is mostly wrong. One beat with a steep curve fits there, the long one belongs before the break."
  ],
  "related": [
   "risers",

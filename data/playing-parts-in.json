@@ -1,0 +1,160 @@
+{
+ "slug": "playing-parts-in",
+ "title": "Playing parts in",
+ "section": "work",
+ "summary": "Notes and movements played by hand and recorded, also by people who can not play fast: slow the tempo, record long, repair little.",
+ "choose": "Take it for leads, drums, filter rides and beds that sound stiff when drawn. For a bass that must be equal on each step, and for exact edits, draw. On stage see live-performance.",
+ "why": "A hand gives each note another strength and each move another curve, and all of them belong together because one person made them at once. Fingers are slower than ideas. At half tempo the hand has time, and notes and automation can be brought back to speed without a loss.",
+ "steps": [
+  "Set the tempo to about half to two thirds of the real one and check that echoes and synced movement still make sense, or switch them off.",
+  "Loop 8 to 16 bars of the backing and play through them without stopping. Keep accidents that sound good.",
+  "Play the filter or another control in a second pass, at the same slow tempo.",
+  "Bring the tempo back.",
+  "If all notes are late by the same amount, move the whole take to the left. Then listen before you quantise.",
+  "Spread the accents: some to the empty beginning, fewer at the busy end, since you add more the longer you play.",
+  "Record two to four takes and compare one played fast with one played slow."
+ ],
+ "settings": [
+  {
+   "name": "Tempo while recording",
+   "sweet": "about half, for example 75 for a track at 130 BPM",
+   "range": "40 to 80 % of the real tempo",
+   "below": "you lose the feel of the groove",
+   "above": "fingers fall behind",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of a pass",
+   "sweet": "8 to 16 bars",
+   "range": "4 to 64 bars",
+   "below": "copies in place of playing",
+   "above": "the attention goes",
+   "moves": "beds: several minutes",
+   "basis": "once"
+  },
+  {
+   "name": "Shift of the whole take",
+   "sweet": "10 to 25 ms to the left, or as much as your system is late",
+   "range": "0 to 60 ms",
+   "below": "still behind the beat",
+   "above": "rushes",
+   "moves": "measure it once for your system",
+   "basis": "estimate"
+  },
+  {
+   "name": "Quantise strength afterwards",
+   "sweet": "0 to 50 % for leads, 100 % for tight drums",
+   "range": "0 to 100 %",
+   "below": "loose",
+   "above": "stiff, but level still lives",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference in strength that stays",
+   "sweet": "10 to 25 of 127 between neighbours",
+   "range": "5 to 40",
+   "below": "mechanical",
+   "above": "holes",
+   "moves": "rolls: rising, then made uneven, since one hand is stronger",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random timing on generated parts",
+   "sweet": "2 to 8 ms",
+   "range": "0 to 15 ms",
+   "below": "machine",
+   "above": "sloppy",
+   "moves": "together with a little random strength",
+   "basis": "estimate"
+  },
+  {
+   "name": "Controls played at once",
+   "sweet": "4 on one XY pad or two hands",
+   "range": "1 to 4",
+   "below": "only one thing moves",
+   "above": "nobody can follow",
+   "moves": "see macros-and-playable-range",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The first or second take needed no notes moved.",
+  "Each accent of the filter ride falls on a note and has its own size.",
+  "Muted, the part leaves a hole of liveliness and not of notes."
+ ],
+ "faults": [
+  {
+   "hear": "Filter ride sounds coarse",
+   "cause": "recorded at full speed",
+   "fix": "Record it at half tempo as well"
+  },
+  {
+   "hear": "Everything drags",
+   "cause": "constant latency",
+   "fix": "One shift for all notes, no quantise"
+  },
+  {
+   "hear": "A pattern feels wrong though the notes are right",
+   "cause": "the notes drift against the grid",
+   "fix": "Look at them on a scope with the kick. Record live-generated notes and judge the recording"
+  },
+  {
+   "hear": "Bed sounds rigid",
+   "cause": "movement was drawn on the grid",
+   "fix": "Play four parameters by hand for some minutes, keep the best parts"
+  },
+  {
+   "hear": "Swells jump on a wind or bowed sound",
+   "cause": "loudness hangs on key strength",
+   "fix": "Put it on a wheel or breath control. The swell is then free of the attack. Key strength is for struck and plucked sounds"
+  },
+  {
+   "hear": "Rolls are uneven in time",
+   "cause": "played at full speed",
+   "fix": "Stretch the part to double length, play, quantise, squeeze back"
+  }
+ ],
+ "variants": [
+  {
+   "name": "When the tempo can not change",
+   "change": "Print the backing, stretch it to twice its length, play over it, then scale notes and automation to 50 %."
+  },
+  {
+   "name": "Tap the rhythm first",
+   "change": "Tap accents on one note, then add pitches. See acid-lead."
+  },
+  {
+   "name": "Hits and rolls apart",
+   "change": "Play main hits, accents and rolls in separate passes to separate channels, see trailer-score."
+  }
+ ],
+ "notes": [
+  "No idea is missing when a fast line fails, only muscle memory. The slow tempo also gives time to think where each note goes.",
+  "Quantising after a slow take does no harm, but often it is not needed.",
+  "Print the good take at once when chance is involved, or use random values from a fixed seed. See random-per-note."
+ ],
+ "related": [
+  "live-performance",
+  "velocity-and-ghost-notes",
+  "macros-and-playable-range",
+  "percussion-loops",
+  "polyrhythm-and-swing",
+  "melody-and-scale",
+  "trailer-score"
+ ],
+ "terms": [
+  "recording",
+  "midi",
+  "takes",
+  "quantise",
+  "latency",
+  "humanise",
+  "half tempo",
+  "performance",
+  "keyboard",
+  "expression",
+  "modulation wheel"
+ ]
+}

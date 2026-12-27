@@ -163,6 +163,10 @@
   {
    "name": "Filter row over a still lead",
    "change": "A finished lead as audio. Four filter blocks in a row of steps, one active after the other, each of another type, low-pass, band-pass, an old high-pass, with another LFO shape and speed. Start with one block per beat, make it finer later, double a few steps. A phaser with a very slow sine runs over the whole length. Echo only on chosen steps, a stutter on a few, its rate gliding from fast to slow. Phaser and stutter stand in FRONT of the echo, so that the repeats carry their movement. A small offset between left and right in each block gives width. Then mix dry sound back in."
+  },
+  {
+   "name": "Three chains on one phrase, then slices",
+   "change": "Three chains, for example driven filter, glitch, echo with reverb, behind one switch. Draw which one is open piece by piece over a loop of 1 to 2 bars. Try several orders live, print the best. Then cut the print: bent repeats, or slices of 1/8 on keys as a new instrument."
   }
  ],
  "notes": [
@@ -176,14 +180,17 @@
   "On a percussion bus: a rate reducer on all sixteenths for wide air, short retriggers only here and there. One loop then gives many variations.",
   "Set an echo and a reverb in lanes of their own from the start. A filter on the tails, a parallel way or an overall mix can then be added without building it again.",
   "After a chaotic row of filters and reverbs put a gate pattern last: the wash gets a rhythm.",
-  "A repeater with an own repeat time for each step works on an arpeggio too. In front of echo and reverb the tails stay smooth, behind them the tails are chopped with it."
+  "A repeater with an own repeat time for each step works on an arpeggio too. In front of echo and reverb the tails stay smooth, behind them the tails are chopped with it.",
+  "As long as effects only play along nothing is lost, so try orders first. When one works print it, switch the source off and go on in the audio.",
+  "One sound with a new effect every bar or half bar is the answering line known from psychedelic music. Eight effects in a selector do it on one channel, without eight copies."
  ],
  "related": [
   "sliced-fills",
   "vocal-glitch",
   "delay-throws",
   "modulation-routing",
-  "transitions"
+  "transitions",
+  "project-organisation"
  ],
  "terms": [
   "beat repeat",

@@ -1,0 +1,146 @@
+{
+ "slug": "tuning-recordings",
+ "title": "Fitting a recording into the key",
+ "section": "fx",
+ "summary": "A flute phrase, a chant or an atmosphere brought into the key of the track: shift the whole, then mend single notes, and know how exact is exact enough.",
+ "choose": "For any recording with a pitch. If only its rhythm or noise matters leave its pitch alone. For voices that shall sound like a machine see vocoder-and-talkbox. For percussion tuned by a resonator see resonators-as-effects.",
+ "why": "A phrase has its own scale. Moving it as a block puts its root right and leaves some of its other notes outside yours. Each shift also moves the resonances of the body or the throat, which is why a small shift goes unheard and a large one turns the player into a dwarf or a giant.",
+ "steps": [
+  "Find the root of the phrase: hold its last long note against a tuner or a sine.",
+  "Choose the shorter way to the key of the track, up or down.",
+  "Shift the whole phrase by that amount.",
+  "Listen over the bass. Mark the notes that still clash.",
+  "Cut the phrase into notes. Move only these to the nearest note of your scale. Hold or stretch a note where it helps.",
+  "Leave the small slides and the vibrato inside the notes. Flatten them only for an artificial voice.",
+  "Correct late or early syllables on the grid, not all of them.",
+  "In a full arrangement pull the part a few cents closer to the root, then print."
+ ],
+ "settings": [
+  {
+   "name": "Shift of a whole phrase",
+   "sweet": "0 to 2 semitones",
+   "range": "up to 5 semitones, more as an effect",
+   "below": "stays in its own key",
+   "above": "another instrument, grains are heard",
+   "moves": "1 semitone is hardly audible as damage",
+   "basis": "once"
+  },
+  {
+   "name": "Left-over error in tuning",
+   "sweet": "under 4 cents in a large arrangement",
+   "range": "up to 15 cents in a solo line",
+   "below": "no harm, only work",
+   "above": "sour chords",
+   "moves": "a little offset is nice when the player is alone",
+   "basis": "once"
+  },
+  {
+   "name": "Notes moved by hand",
+   "sweet": "10 to 30 % of them",
+   "range": "0 to 60 %",
+   "below": "clashes stay",
+   "above": "the player is gone, write it new",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch curve kept inside a note",
+   "sweet": "100 %",
+   "range": "60 to 100 %, 0 % as an effect",
+   "below": "machine voice",
+   "above": "there is no more than all of it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Formant shift against the pitch shift",
+   "sweet": "0 to 2 semitones back toward the original",
+   "range": "-12 to +12 as an effect",
+   "below": "giant",
+   "above": "dwarf",
+   "moves": "the throat size as a sound control",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speed of live correction",
+   "sweet": "20 to 60 ms",
+   "range": "0 to 200 ms",
+   "below": "robot steps",
+   "above": "does not arrive",
+   "moves": "editing notes offline sounds more natural",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The phrase can stand on a held root note and no note asks to be left out.",
+  "Nobody asks whether it was tuned.",
+  "With all parts playing the chord seems to click into place."
+ ],
+ "faults": [
+  {
+   "hear": "Single notes clash after the shift",
+   "cause": "its scale differs from yours",
+   "fix": "Move only those notes"
+  },
+  {
+   "hear": "Voice sounds small or huge",
+   "cause": "formants moved with the pitch",
+   "fix": "Shift the formants back, or choose the other direction"
+  },
+  {
+   "hear": "Robot-like",
+   "cause": "pitch curve flattened, all syllables on the grid",
+   "fix": "Keep slides and vibrato, quantise a third of the syllables"
+  },
+  {
+   "hear": "Whole mix a little sour",
+   "cause": "several parts each some cents off",
+   "fix": "Pull all pitched parts toward the root of the bass"
+  },
+  {
+   "hear": "Atmosphere fights the pads",
+   "cause": "it has a root nobody checked",
+   "fix": "Find it, choose one in or next to your key, turn it down"
+  }
+ ],
+ "variants": [
+  {
+   "name": "New tune from an old phrase",
+   "change": "Once the phrase lies cut into notes move them into another melody. The player stays, the tune is yours."
+  },
+  {
+   "name": "Atmosphere in key",
+   "change": "Choose background recordings in the key or one semitone away, shift by that one step, set them 15 to 25 dB under the lead by our estimate. One that grows can serve as a riser."
+  },
+  {
+   "name": "Resonator on an untuned source",
+   "change": "If a recording has no clear pitch give it one: a resonator on the root, found by note and then tuned finely by ear."
+  }
+ ],
+ "notes": [
+  "Editing after the fact keeps the formants better than a live corrector.",
+  "When a sample folder has the root at the start of each name this page is needed less often, see preset-hygiene.",
+  "Snapping to a scale keeps the contour of a melody and removes its wrong notes. Check the long notes by ear all the same."
+ ],
+ "related": [
+  "vocal-chop",
+  "vocal-glitch",
+  "bowed-and-blown-tones",
+  "melody-and-scale",
+  "resonators-as-effects",
+  "atmosphere-from-a-recording",
+  "one-sample-many-sounds"
+ ],
+ "terms": [
+  "pitch correction",
+  "transpose",
+  "key",
+  "sample tuning",
+  "formant",
+  "cents",
+  "flute sample",
+  "vocal tuning",
+  "out of tune",
+  "scale snap"
+ ]
+}

@@ -189,6 +189,10 @@
   {
    "name": "High two-note stab",
    "change": "A two-note stab on the last sixteenth before the bar fits even a dense texture."
+  },
+  {
+   "name": "Organic theme over an electronic beat",
+   "change": "Plucked lute, reed line, slow legato violins, gamelan or hand pan: one short theme, small random timing and strength on each, the reed in a large reverb. Two parts with patterns of different length, 5 against 8 steps for example, drift against each other. Group them and treat the group as one loop. Under it a clearly electronic kick, snare and bass that duck the group. Real instruments against machine drums: each side gains character from the other."
   }
  ],
  "notes": [

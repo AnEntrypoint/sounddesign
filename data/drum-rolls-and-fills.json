@@ -206,7 +206,8 @@
   "Keep fills on their own track with notes: strengths are easy to draw, and the fill gets its own EQ and a little room. Main kick and bass can stay audio.",
   "For a stutter from a printed loop, with a loop length for each slice, see sliced-fills.",
   "Rolls of unequal length: one gate starts the burst, a random value sets the number of hits, a regular kick runs below.",
-  "Random fast repeats inside single steps of a kick, with changing density, pitch and level, make a fill. Keep them off the main pulse."
+  "Random fast repeats inside single steps of a kick, with changing density, pitch and level, make a fill. Keep them off the main pulse.",
+  "Before a drop play only the fill, without the beat under it, and mute the acoustic crashes. See pre-drop."
  ],
  "related": [
   "breakbeats",
@@ -215,7 +216,8 @@
   "snare-synthesis",
   "transitions",
   "delay-throws",
-  "sliced-fills"
+  "sliced-fills",
+  "pre-drop"
  ],
  "terms": [
   "snare roll",

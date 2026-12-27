@@ -204,7 +204,9 @@
   "To judge an effect loop two bars, one with it and one without, on all channels it stands on.",
   "To judge a synth play it bare: saw, filter, a little reverb. If that is usable the base is good. Its presets show the skill of who made them.",
   "Some faults are only heard after they are gone. Take one band after another out and listen which one is not missed. Search in this way when something is wrong and you can not name it.",
-  "Test a new synth with a bass against one you trust: is it tight, do the envelopes snap? If they are fast enough for that they are fast enough for plucks and leads. Low computing load is a plus."
+  "Test a new synth with a bass against one you trust: is it tight, do the envelopes snap? If they are fast enough for that they are fast enough for plucks and leads. Low computing load is a plus.",
+  "How to train the skill itself: ear-training. How to build an honest path to the ears: room-and-monitoring.",
+  "When an effect does something though it stands at zero no ear warns you. Look at the wave for what a tool does, listen for whether you mind."
  ],
  "related": [
   "what-makes-a-sound-good",
@@ -213,7 +215,9 @@
   "eq-and-masking",
   "finishing",
   "kick-and-bass-fit",
-  "compression-and-transients"
+  "compression-and-transients",
+  "ear-training",
+  "room-and-monitoring"
  ],
  "terms": [
   "ab test",

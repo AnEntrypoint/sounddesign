@@ -200,6 +200,10 @@
   {
    "name": "One knob from still to eventful",
    "change": "A chord whose pitch comes from a random row. Cutoff, resonance and the slope, from 6 to 24 dB, each move a little. ONE smooth random source, or your hand, sets the spread of the row and the depth of all filter movements at once: turned up there are more notes and more change. For ambient."
+  },
+  {
+   "name": "Bed on one channel, played by hand",
+   "change": "A wavetable voice under a random note source: 32 steps, Phrygian with some notes left out, the root made more likely, locked to the tempo. Filter moved by an LFO of 0.05 to 0.2 Hz. The reverb send is taken in FRONT of that filter, so there are two layers: a moving one and a steady room. A selector with eight effects, one at a time, chosen by hand or by chance, with one overall mix. Echo with phaser, chorus and reverb only in its feedback path. Four main parameters on the corners of an XY pad: sweep by hand and record some minutes. The build is taught, the rate is our estimate."
   }
  ],
  "notes": [
@@ -242,7 +246,9 @@
   "wave-switching",
   "shared-note-canon",
   "sequencer-logic",
-  "synth-guitar"
+  "synth-guitar",
+  "frozen-partial-textures",
+  "playing-parts-in"
  ],
  "terms": [
   "self-playing",

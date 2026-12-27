@@ -260,7 +260,9 @@
   "Unknown scale? Move all roots until the first one is C, compare with the scales you know, work there and move everything back.",
   "A chance or LFO melody with only two to four notes open sounds like a riff or a chord and is hardly ever wrong.",
   "Write a tune as numbers: loop a row of steps and change the semitone of each until it works. It needs little theory.",
-  "Usual roots for full-on at 145 to 150 BPM: G, A, F, D and E."
+  "Usual roots for full-on at 145 to 150 BPM: G, A, F, D and E.",
+  "A chord on each key and a name on it: progressions are then written as single notes. Store the set and transpose it. Begin with minor triads and versions with one note moved up.",
+  "Notes first and rhythm second gives tunes, rhythm first and notes second gives driving, acid-like lines."
  ],
  "related": [
   "quantised-slide-lead",
@@ -272,7 +274,10 @@
   "psydub-structure",
   "drone",
   "echo-melody-lead",
-  "goa-arp"
+  "goa-arp",
+  "modal-and-microtonal-lines",
+  "register-choice",
+  "tuning-recordings"
  ],
  "terms": [
   "key",

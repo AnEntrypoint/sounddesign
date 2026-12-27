@@ -195,7 +195,8 @@
   "Bands of a multiband shaper turn phase at their borders. On bass use separate oscillators instead.",
   "A spiky, noise-like FM wave gets even when the start phases of its operators are turned until the peaks match and a clip takes the rest.",
   "Send a plain sound through a shaper with random settings, record what you like and load it as a table. A cheap source of new waves.",
-  "Folding that treats both halves of the wave alike is classic, round and hollow. Folding with a slanted, one-sided curve is grittier and comes near to FM without any modulator."
+  "Folding that treats both halves of the wave alike is classic, round and hollow. Folding with a slanted, one-sided curve is grittier and comes near to FM without any modulator.",
+  "A drawn curve that is the same for both halves of the wave sounds natural and adds odd harmonics. Two different halves sound stranger, add even ones and an offset, so a low cut goes behind it."
  ],
  "related": [
   "distortion-chains",

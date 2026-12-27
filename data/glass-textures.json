@@ -133,7 +133,8 @@
   "random-per-note",
   "spectral-filtering",
   "generative-patches",
-  "reverb-choices"
+  "reverb-choices",
+  "frozen-partial-textures"
  ],
  "terms": [
   "crystal",

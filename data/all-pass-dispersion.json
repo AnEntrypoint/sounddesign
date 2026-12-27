@@ -28,7 +28,7 @@
   {
    "name": "Stages",
    "sweet": "5 to 7",
-   "range": "2 to 20",
+   "range": "2 to 50 for a sound, up to 512 as an effect with a limiter behind it",
    "below": "no change",
    "above": "wobbly, a zap",
    "moves": "three stacked two-crossover splits give the same amount. 4 to 5 turns of phase were also taught as the amount for a plain saw bass",
@@ -179,6 +179,10 @@
   {
    "name": "Wobble on a long raw wave",
    "change": "One long note through the backwards chain is only a little unsteady. Put it in the loop of an echo with a small shift of pitch, and each round smears more."
+  },
+  {
+   "name": "Dispersed saw without its fundamental",
+   "change": "A table of two frames, a saw in both. Dispersion with a low amount in frame one and more in frame two, then a second moderate dose over both. LAST a very steep linear phase cut just above partial 1 on all frames, since every step before brings lows back. Position is then how much the wave is smeared, and a clean sine takes the bottom. See bass-sub-and-harmonics."
   }
  ],
  "notes": [
@@ -191,7 +195,8 @@
   "Tools for this start at extreme settings so that you notice them. For a bass go far down. Far more turns, and all of them squeezed toward one point, chirp and ring: keep that for acid leads and effects, where the squeeze is a good thing to modulate.",
   "What you see on a scope: a wobble that starts fast and slows down within each cycle, like a kick at a standing pitch. Partials and level are those of the saw.",
   "It is said that such a wave has no phase trouble with the kick, since it shows no straight sine. The fundamental is still there, so check the sum.",
-  "Clean band splitting with nothing in the bands is never neutral: flat level costs one turn of phase per crossover. Compression, saturation and clipping behind it react differently. Wanted on a bass, unwanted elsewhere."
+  "Clean band splitting with nothing in the bands is never neutral: flat level costs one turn of phase per crossover. Compression, saturation and clipping behind it react differently. Wanted on a bass, unwanted elsewhere.",
+  "Long chains show best on sounds with much attack, such as percussion. Forty stages are safe, far more can jump in level."
  ],
  "related": [
   "bass-phase-and-click",
@@ -200,7 +205,8 @@
   "oscillator-phase",
   "filter-squelch",
   "bass-processing",
-  "glass-textures"
+  "glass-textures",
+  "band-splits-and-phase"
  ],
  "terms": [
   "disperser",

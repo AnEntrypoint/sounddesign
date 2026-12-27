@@ -172,13 +172,18 @@
   {
    "name": "Rhythm from one hit",
    "change": "A vocal chop or a single bongo. Four delays side by side, each fully wet with feedback 0, so each is exactly one copy, and a dry lane beside them. Places 3, 5, 7 and 10 sixteenths, or 11 for the last: numbers that do not divide each other. Every tap has its own place, centre, left, right, centre, and its own filter. Behind the group one ordinary echo of 4/16 with feedback repeats the whole figure."
+  },
+  {
+   "name": "Pluck that grows into a room",
+   "change": "One pluck or lead hit. Each repeat of the echo is split into several taps: one tap is one pluck, three are three plucks in the same time. Many taps, 8 to 16, short delay time, level of the taps rising to the next repeat, so every echo swells. During the hit move diffusion from none to deep: the dry pluck ends as a large reverb hit. Low cut at 300 Hz and high cut at 6 kHz on the tail, taps on centre, right, left, a slow LFO of 0.1 to 0.3 Hz on their offset. Feedback very low for a rhythmic accent, high for the extreme. The numbers are our estimate."
   }
  ],
  "notes": [
   "Even taps make a groove, swung ones a player, bent ones a bounce, bunched ones a cloud. Even taps go with drums. Bent ones leave the beat, so keep them for breaks and beds.",
   "Still sides with a moving middle, or the other way round: a part of the taps always keeps the source clear.",
   "Reverb in front of the taps gives a soft, blurred loop, behind them a room around clear repeats. Try both.",
-  "A long loop wants a sparse source. Lower the chance of the notes before you lower the feedback."
+  "A long loop wants a sparse source. Lower the chance of the notes before you lower the feedback.",
+  "Several plain echoes one behind the other do the same with more work. It does not sound like a real echo, and in psychedelic music that is the point."
  ],
  "related": [
   "delay-throws",

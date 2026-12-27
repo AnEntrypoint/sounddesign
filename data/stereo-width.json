@@ -22,8 +22,8 @@
    "range": "80 to 200 Hz",
    "below": "low end wanders",
    "above": "low synths get narrow",
-   "moves": "",
-   "basis": "once"
+   "moves": "far higher on percussion, 1 to 3 kHz by our estimate: air on top, no phasey mids",
+   "basis": "several"
   },
   {
    "name": "Side under the middle, below 120 Hz",
@@ -208,6 +208,10 @@
   {
    "name": "Four bands, two sides",
    "change": "Four band-passes side by side at about 100, 200, 300 and 400 Hz, one pair to the left, the other to the right, one control over all of them. A stereo filter for pads. Mind the mono low end: add a plain sub in the middle or move the whole set up."
+  },
+  {
+   "name": "Widener from two dispersers",
+   "change": "What a mono widener does: a copy hard left and one hard right, each through its own all-pass chain. First one very high, 8 to 14 kHz by our estimate, amount nearly full, no squeeze, then one stage at the lowest frequency. Tune the right chain slightly off the left one. Blend with the dry sound: about 41 % wet equals the full setting of such a tool. For more add a few stages. Each frequency then leans to one side, peaks on the left where the right has dips. Kick and bass stay out of it."
   }
  ],
  "notes": [
@@ -224,7 +228,11 @@
   "Distorting the sides of drums mainly lifts the room and blurs the loop. Drive the middle.",
   "Width per band keeps the lows narrow while mids or highs open. Good on a group of sounds, doubtful on a master.",
   "In a frequency split leave each lane fully wet, since dry signal mixed back in spoils the split. With middle and sides a partial mix is fine.",
-  "Give each side its own copy of a filter and related movements, sine left and cosine right, not the same one. Or one filter with an offset between the sides. An offset between middle and sides keeps the centre steady and moves only the edges."
+  "Give each side its own copy of a filter and related movements, sine left and cosine right, not the same one. Or one filter with an offset between the sides. An offset between middle and sides keeps the centre steady and moves only the edges.",
+  "The first half of a widener's control only blends. Above it the phase turn itself grows, and it begins to sound unnatural.",
+  "With a widener on the whole bass the low notes wander between the sides as the line moves, like a piano heard from its stool. Let it work above 125 Hz only.",
+  "One-shot synth hits often hide much low end. They need the border as much as a bass. Wideners are made for mono sources, be sparing on stereo ones.",
+  "A display of width per frequency shows trouble in the lows at a glance."
  ],
  "related": [
   "wide-lead",
@@ -234,7 +242,8 @@
   "modulation-effects",
   "eq-and-masking",
   "reverb-choices",
-  "frequency-shifting"
+  "frequency-shifting",
+  "band-splits-and-phase"
  ],
  "terms": [
   "width",
@@ -244,6 +253,7 @@
   "widener",
   "odd even harmonics",
   "stereo image",
-  "haas"
+  "haas",
+  "correlation"
  ]
 }

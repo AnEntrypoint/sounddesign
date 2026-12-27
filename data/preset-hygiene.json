@@ -187,7 +187,8 @@
   "Low cut and output level belong INTO the patch. It then comes back at a normal level.",
   "Read the manual of the synths you use most. Many good functions stand nowhere else.",
   "A machine that mixes parts of your own presets, best of one kind such as leads, gives drafts. Usual repairs: release too long, modulations left over from the other parent, one voice in place of many so that overlapping notes do not click.",
-  "Save oscillator, comb effect, vowel filter and gate as ONE patch when the sound only lives in the chain."
+  "Save oscillator, comb effect, vowel filter and gate as ONE patch when the sound only lives in the chain.",
+  "Order of projects, templates and the sample library: project-organisation."
  ],
  "related": [
   "what-makes-a-sound-good",
@@ -195,7 +196,8 @@
   "judging-by-ear",
   "live-performance",
   "finishing",
-  "collaboration"
+  "collaboration",
+  "project-organisation"
  ],
  "terms": [
   "patch library",

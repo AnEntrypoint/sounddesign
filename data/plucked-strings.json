@@ -189,6 +189,10 @@
   {
    "name": "Prepared string, buzz that follows the strength",
    "change": "A string model with a pick, and a second string tuned by a ratio, an octave up or down. A loose object lies under the string or hangs on it: rubber is dull, metal is sharp, a heavier one hangs on longer. The important control is the GAP: the string must swing that far before it touches. Loud notes buzz, soft ones and the end of each note are clean. Feed a little energy back so the note sustains. Random strengths, strength also on brightness, bends per note. This gives the sitar family without a sitar. No such model: put a clip or fold INSIDE the loop of a tuned delay, its threshold 6 to 12 dB under the peak of a hard note. The buzz must fade before the note does. The dB are our estimate."
+  },
+  {
+   "name": "Instrument that does the impossible",
+   "change": "A realistic sampled lute, harp or mallet, bend range 12 semitones both ways in the sampler AND in the notes. Draw a pitch curve for each single note of a chord: one slides up a third while another falls into the next chord, 100 to 400 ms, late in the note. The ear believes the instrument first and then hears what no player can do. Some libraries ignore bends for single notes, so test one note first. Range and curves per note are taught, the times are our estimate."
   }
  ],
  "notes": [
@@ -208,7 +212,8 @@
   "comb-pad",
   "velocity-and-ghost-notes",
   "distortion-chains",
-  "synth-guitar"
+  "synth-guitar",
+  "modal-and-microtonal-lines"
  ],
  "terms": [
   "guitar",

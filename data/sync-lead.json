@@ -159,6 +159,10 @@
   {
    "name": "Washed background of the lead",
    "change": "A copy with fewer notes and no sync movement, the same chain, but echo mix, echo feedback and reverb mix far up: 50 to 80 % by our estimate. It always fits, since it has the tone of the lead."
+  },
+  {
+   "name": "Gliding sync lead with a wandering band",
+   "change": "Saw with a sync shape at about half its travel. A second plain saw three octaves lower, mixed in 10 to 15 dB down, since sync thins the bottom. Low-pass and high-pass close together make the band: 1.5 kHz and 600 Hz. One smooth random of 0.2 to 1 Hz moves both by one to two octaves, a looping second envelope moves the high-pass a little more, so the width breathes. One voice, legato, glide 60 to 120 ms, only on tied notes. Saturation of 3 to 6 dB, reverb, ping-pong at dotted 1/8. The build is taught, the numbers are our estimate."
   }
  ],
  "notes": [

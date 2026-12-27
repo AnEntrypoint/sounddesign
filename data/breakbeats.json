@@ -179,6 +179,10 @@
   {
    "name": "Fixed skeleton, free middle",
    "change": "Two copies of the same sliced break. Copy one plays only kick and snare and is never touched. Copy two plays all the rest: randomise its slices, effects and movement as far as you like. The listener keeps the backbeat, so anything may happen in between."
+  },
+  {
+   "name": "Ghosts and hat glitches by step orders",
+   "change": "Copy the main snare to weak steps, 10 to 18 dB quieter by our estimate, each with another level, cut off after a half or a third of a step, a few with a fast repeat. Hats: random hits of many samples on ONE channel, so each cuts the last, all short, some with repeats of different speed. A repeat every half step reads as a stutter, every few ms as a tone. The levels decide: ghosts only work when they are just right."
   }
  ],
  "notes": [
@@ -189,7 +193,8 @@
   "How to find the slices: the grid for programmed loops, transients for played ones, pitch changes for a piano or a melody. Set the sensitivity just under the highest peaks, then delete false slices and add missing ones by hand.",
   "One sampler with all slices beats one sampler per slice: envelope, speed and filter change for the whole break in one move, with exceptions drawn on top. Separate pads only when each hit needs its own effects.",
   "Stop at the end of the slice for tight chops, play on to the end of the file for a natural loop with other entry points, loop the slice for rolls.",
-  "Grit of old samplers: mild saturation, a slight random deviation, fewer bits."
+  "Grit of old samplers: mild saturation, a slight random deviation, fewer bits.",
+  "A quick classic: mark the slices, move the marks close to the transients, play them in a new order on every second step and repeat some."
  ],
  "related": [
   "percussion-loops",
@@ -200,7 +205,8 @@
   "compression-and-transients",
   "snare-synthesis",
   "fm-bass",
-  "sliced-fills"
+  "sliced-fills",
+  "step-command-arp"
  ],
  "terms": [
   "break",

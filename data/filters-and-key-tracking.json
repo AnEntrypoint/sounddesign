@@ -240,7 +240,8 @@
   "A resonance moved by chance or by the keys now and then bites far too hard. A clipper INSIDE the resonance path holds it: the peak then sounds like drive and not like a boosted sine. Without one put a limiter behind the filter and turn down before you test.",
   "Give the cutoff two inputs, an envelope and something else such as strength, chance or an LFO, and one way to turn the envelope over. Most dance patches need just that.",
   "A saw under a swept low-pass is worn out. Other things to sweep: the levels of the partials, drawn filter shapes, notches, two peaks.",
-  "A dull filter in the synth is no reason to change the synth: leave it open and move EQ bands behind it. Two humps are the quick way to a psychedelic lead."
+  "A dull filter in the synth is no reason to change the synth: leave it open and move EQ bands behind it. Two humps are the quick way to a psychedelic lead.",
+  "No band-pass? Low-pass and high-pass at nearly the same point, both moved by one source. Move one of them a little extra and the width of the band breathes. Check that the modulation reaches both."
  ],
  "related": [
   "resonance",

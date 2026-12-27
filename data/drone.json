@@ -164,6 +164,10 @@
   {
    "name": "Two sides on two paths",
    "change": "One long saw an octave down, its lowest lows cut first. Two equal low-passes of a rough old type, one for the left and one for the right. A point runs round a drawn figure, a circle or a star: its left-right place moves the left cutoff, its height the right one. The movements are related and never equal. Echo and reverb behind. A pair of simple waves in FM, the modulator an octave down, works as the source too."
+  },
+  {
+   "name": "Intro floor that falls into the drop",
+   "change": "Two detuned saws or a dark FM tone on the root at C2, 65 Hz, low-pass at 200 to 500 Hz, held through the whole intro. It is the ONE part of the intro that owns the lows while kick and bass are silent. In the last half to one bar its pitch bends down by 5 to 12 semitones and it fades: the bottom is cleared for the drop. The note, the hold and the fall are taught, wave, filter and bend are our estimate."
   }
  ],
  "notes": [
@@ -179,7 +183,9 @@
   "granular-cloud-pad",
   "fm-basics",
   "wave-switching",
-  "multi-tap-echo"
+  "multi-tap-echo",
+  "frozen-partial-textures",
+  "modal-and-microtonal-lines"
  ],
  "terms": [
   "root note",

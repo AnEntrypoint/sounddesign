@@ -1,0 +1,214 @@
+{
+ "slug": "mix-bus-and-mastering",
+ "title": "Mix bus and mastering",
+ "section": "mix",
+ "summary": "The last few decibels on the whole track: a compressor that only touches the tips, a tone that is compared with finished music, a limiter with a safe ceiling.",
+ "choose": "Use it when the balance stands and every part has had its own corrections. If one sound is wrong, go back and mend that sound. Kick and bass that do not fit are not a job for this page, see kick-and-bass-fit. For the balance itself see levels-and-loudness.",
+ "why": "The sum holds two kinds of peaks: sharp tips where kick, snare and hat fall together, and the broad humps of the bass. Taking off tips costs nothing that is heard and gives room for level. Pressing the humps takes away weight and the breathing of the groove. A band that is not squeezed hard needs no make-up gain either, which is why each band has to be treated by itself.",
+ "steps": [
+  "Clean the groups first: one light corrective EQ each on kick, bass, percussion and synths. Look at their curves side by side to see who fills the same zone. Then bypass all of them together and one by one. Keep only what is missed.",
+  "Compare the tone of the mix with an average of three or more finished tracks of the same style, at equal loudness. Mend differences at the part that causes them.",
+  "If the sum has too much sub turn kick and bass down together, in steps of 0.1 to 0.5 dB, before you touch an EQ.",
+  "Compressor on the sum: look at the wave. Set the threshold just above the hump of the bass, so that only the tips of the hits are caught.",
+  "Push it until it clearly pumps. Now set attack, release and knee, since only now can you hear them. Then back off until it is just right, by input gain, threshold or ratio.",
+  "Listen to what it removes. Short separate ticks are right. The body of kick or bass in there means the threshold is too low.",
+  "With several bands: more hit in the lowest band, only balance in the others, longer release below and shorter above, make-up gain for each band by itself.",
+  "Limiter last. Ceiling just below full scale, measured as true peak. Raise the input until loudness AND dynamics lie in the middle of your references, then stop.",
+  "Match the loudness before and after, bypass everything, and play the first beat after each break: it must not jump out."
+ ],
+ "settings": [
+  {
+   "name": "Threshold of the bus compressor",
+   "sweet": "just above the hump of the bass, only the tips are caught",
+   "range": "from the highest tips down to the top of the bass hump",
+   "below": "nothing happens",
+   "above": "kick and bass lose body, the pump of the track goes",
+   "moves": "set anew for each track, there is no fixed number",
+   "basis": "once"
+  },
+  {
+   "name": "Reduction on the sum",
+   "sweet": "1 to 3 dB on the tips",
+   "range": "0.5 to 6 dB",
+   "below": "no effect",
+   "above": "flat, tired",
+   "moves": "less when groups are already compressed",
+   "basis": "estimate"
+  },
+  {
+   "name": "Look-ahead for a snappier kick",
+   "sweet": "about 2 ms",
+   "range": "0 to 5 ms",
+   "below": "short hits are over before it reacts",
+   "above": "the hit turns dull",
+   "moves": "adds the same delay to the track",
+   "basis": "once"
+  },
+  {
+   "name": "Release, lowest band",
+   "sweet": "150 to 350 ms",
+   "range": "80 to 600 ms",
+   "below": "growl and distortion on the bass",
+   "above": "the band never comes back up",
+   "moves": "shorter at fast tempo; the taught rule is only: long below, short above",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release, top band",
+   "sweet": "30 to 100 ms",
+   "range": "10 to 200 ms",
+   "below": "rasp",
+   "above": "hats sink after each hit",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ceiling, true peak",
+   "sweet": "-0.1 to -0.2 dB",
+   "range": "-2 to -0.1 dB",
+   "below": "lost level",
+   "above": "peaks between the samples clip in the converter",
+   "moves": "about -1 dB for files that will be coded with loss",
+   "basis": "once"
+  },
+  {
+   "name": "Tracks in the reference average",
+   "sweet": "3 or more",
+   "range": "1 to 10",
+   "below": "you copy one record",
+   "above": "a grey mean of different styles",
+   "moves": "same style, finished masters",
+   "basis": "once"
+  },
+  {
+   "name": "Lowest frequency for an automatic or matching EQ",
+   "sweet": "100 Hz",
+   "range": "80 to 200 Hz",
+   "below": "it bends the weight of the track",
+   "above": "too little left to help",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Strength of such an EQ on the sum",
+   "sweet": "20 to 40 %",
+   "range": "0 to 60 %",
+   "below": "no effect",
+   "above": "top end sounds worked on",
+   "moves": "even less in the highs",
+   "basis": "estimate"
+  },
+  {
+   "name": "Harder pressing of the sides",
+   "sweet": "ratio 1.5 to 2 times that of the middle, 1 to 3 dB more reduction",
+   "range": "none to 4 dB more",
+   "below": "narrow",
+   "above": "the middle seems weak, mono loses a part",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The difference signal holds only short ticks and now and then one sound that stuck out.",
+  "At equal loudness you prefer the treated version for its calm and not for its size.",
+  "The kick after a break comes in at the level the ear expects.",
+  "The curve of the mix runs within about 3 dB of the reference average, and nobody had to bend the master to get there."
+ ],
+ "faults": [
+  {
+   "hear": "The punch of the low end is gone",
+   "cause": "every band was set for punch, so nothing stands out",
+   "fix": "Punch only in the lowest band, balance in the rest"
+  },
+  {
+   "hear": "Lows suddenly jump out after multiband compression",
+   "cause": "one make-up gain for all bands",
+   "fix": "Compensate each band by itself"
+  },
+  {
+   "hear": "First kick after the break is far too loud",
+   "cause": "a curve that lets the attack through has opened in the pause",
+   "fix": "Softer curve on the sum. Shape transients on the single sound"
+  },
+  {
+   "hear": "Treated version always wins",
+   "cause": "it is louder",
+   "fix": "Match by hand, automatic make-up gain is not reliable"
+  },
+  {
+   "hear": "Boxy although each part sounds fine alone",
+   "cause": "many small shares at 200 to 800 Hz add up",
+   "fix": "2 to 3 dB less there on the parts that need it least, and leave a small narrow lift near 1 kHz so the middle keeps its presence"
+  },
+  {
+   "hear": "Flat and lifeless",
+   "cause": "too much compression in many narrow bands",
+   "fix": "Halve the amount, middle character, then tune the threshold"
+  },
+  {
+   "hear": "Peak meter reads over full scale although the limiter is set to it",
+   "cause": "the wave between two samples is higher than the samples",
+   "fix": "True peak limiting, ceiling at -0.2 dB"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Kick opens and closes the sides",
+   "change": "The detector hears only the lows of the kick: high cut at 100 to 150 Hz by our estimate, a lift on the lows, listen to the detector alone first. Compress ONLY the sides with that signal, 2 to 4 dB, and leave the middle nearly alone. The width breathes with the beat, kick and bass stay firm. On the whole mix the same detector gives a clear, rhythmic pump."
+  },
+  {
+   "name": "Middle and sides apart",
+   "change": "Middle: soft knee, little compression, since low end, kick and percussion stand there. Sides: higher ratio, so the stereo field comes forward. Compare at equal loudness and in mono, where louder sides vanish."
+  },
+  {
+   "name": "Compression in very many bands",
+   "change": "It evens the tone like a moving EQ. Two characters: fast and dirty is louder and nearer, clean is open and transparent. Set it between the two, amount up until you hear it, back until you don't, and only then threshold and ratio."
+  },
+  {
+   "name": "Dirt only while it is squeezed",
+   "change": "Saturation whose amount follows the reduction of its own band: the low end gets warm, the rest stays clean. Easily too much on a full mix. In the case taught the plain compressor won."
+  },
+  {
+   "name": "Noise as a ruler for the EQ",
+   "change": "Send steady noise through an EQ after a tilt filter, so that it reads flat on your analyser. Pink noise falls by 3 dB per octave on a display without slope. Shape the EQ until the noise follows the reference curve. Save it as a start curve and use it at 20 to 40 % strength by our estimate."
+  },
+  {
+   "name": "Tilt in place of a new start",
+   "change": "If a multiband setting is right but takes a little too much at the top or the bottom, tilt all thresholds by 1 to 2 dB and leave the rest."
+  }
+ ],
+ "notes": [
+  "Usual trouble zones of a full mix: 200 to 400 Hz too thick, 2 to 4 kHz too hard. Against finished music the differences lie mostly at 300 to 800 Hz and 3 to 7 kHz.",
+  "More drive into the limiter always buys loudness with dynamics. Read both values at once. Music for a club or festival does not have to meet the loudness targets of streaming services, other music may have to.",
+  "Peak or RMS detector: peak follows each sample and suits a duck, RMS follows the average and suits a whole mix. See sidechain-trigger.",
+  "Left and right linked keeps the image still. Unlinked lets each side be corrected alone on a wide mix, and moves the image when it works hard.",
+  "Linear phase is the usual choice for band splits on a sum, minimum phase for single sounds. Both have a price, see band-splits-and-phase. Leave oversampling off on top of linear phase: both put a small ramp in front of each hit, and a clean compressor in the computer hardly needs it.",
+  "Set a band alone, judge it in the whole. Range, attack and release are found in solo, the amount is not.",
+  "Keep the good state in slot A and go on in slot B. The winner is the new A. Overcooking is normal, and turning back by hand never lands on the same place.",
+  "A tool that rides the gain in front of the compressor helps an uneven bass or guitar recording. On a finished electronic mix it fights the breaks, whose level should drop."
+ ],
+ "related": [
+  "levels-and-loudness",
+  "compression-and-transients",
+  "reference-listening",
+  "eq-and-masking",
+  "band-splits-and-phase",
+  "finishing",
+  "sidechain-trigger",
+  "judging-by-ear"
+ ],
+ "terms": [
+  "master",
+  "mastering",
+  "mix bus",
+  "master bus",
+  "glue",
+  "true peak",
+  "limiter ceiling",
+  "multiband compressor",
+  "mid side compression",
+  "loudness target",
+  "lufs",
+  "spectral balance"
+ ]
+}

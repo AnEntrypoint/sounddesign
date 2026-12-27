@@ -214,6 +214,10 @@
   {
    "name": "Bleeps from a voice",
    "change": "A talking robot without words. A follower on the voice opens the envelope of one oscillator, so it sounds only while somebody speaks. At each tick of a clock in tempo, 1/16 to begin with by our estimate, a sample and hold takes the level of the VOICE, not of noise, and that is the pitch. Saw, sine or triangle, since a square is too thick. Pitch and gate come from the same speech, so it chatters like one."
+  },
+  {
+   "name": "Voice whose throat jumps",
+   "change": "Carrier: one saw on the exact pitch of the sample, F sharp for example, so the result stays in tune. Modulator: the voice from a sampler with small grains, 20 to 60 ms. On each note a new random value, held until the next: it shifts the formants by -7 to +7 semitones and, in a smaller share, the grain size. Jump, do not glide. 16 to 24 bands. The ranges are our estimate."
   }
  ],
  "notes": [

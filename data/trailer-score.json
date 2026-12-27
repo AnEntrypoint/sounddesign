@@ -1,0 +1,182 @@
+{
+ "slug": "trailer-score",
+ "title": "Trailer and action score",
+ "section": "music",
+ "summary": "A slow, heavy pulse with fast figures inside it, big drums split by role, and a climax made of rising notes. For trailers, games and scenes with a given length.",
+ "choose": "Take it for commissioned pieces with a fixed duration and for epic breaks. For music that must react to play see adaptive-game-music. For dance music without a story keep to techno-structure or psytrance-grid.",
+ "why": "Weight comes from slow, large steps, energy from fast small ones. At 75 BPM both fit at once: big hits on the beat, sixteenths between them. The listener reads a line that climbs as growth, far more clearly than any sweep of noise, since it promises a goal, the root an octave higher.",
+ "steps": [
+  "Read the brief two or three times. Ask about everything that is open before you write a note. The result has to be the client's idea and yours together.",
+  "Map time before sound: length and tempo give the number of bars. 1:15 at 75 BPM is three parts of eight bars, with some seconds before and after for a sweep in and out.",
+  "Set empty markers: scene, intense part, wind-down. The job is now two loops and a variation.",
+  "Write the main low line and mark its accents.",
+  "Drums from it: a tuned sine hit doubles only the accents.",
+  "Play big drums in for 8 to 16 bars in separate passes: main hits, accents, rolls. Quantise to straight 1/16, rolls to 1/32.",
+  "Put a short string figure over it: low notes stay, the top note climbs one scale step at a time.",
+  "Lay a long driven power chord on beat one of each phrase.",
+  "Sweeps last and quiet. The music carries the peak.",
+  "Loop the whole for a long time and note only what sticks out. Add nothing more."
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "75 BPM",
+   "range": "60 to 95 BPM",
+   "below": "drags",
+   "above": "turns into a dance beat",
+   "moves": "the fast rhythm stays at 1/16 and 1/32",
+   "basis": "once"
+  },
+  {
+   "name": "Bars for a piece of 75 s",
+   "sweet": "24, three parts of 8",
+   "range": "16 to 32",
+   "below": "no development",
+   "above": "crowded",
+   "moves": "bars = seconds x BPM / 240 in 4/4",
+   "basis": "once"
+  },
+  {
+   "name": "Rolls",
+   "sweet": "1/32",
+   "range": "1/24 to 1/64",
+   "below": "reads as a rhythm",
+   "above": "buzz",
+   "moves": "crescendo in strength, then uneven, one hand is stronger",
+   "basis": "once"
+  },
+  {
+   "name": "Drum channels",
+   "sweet": "3: hits, accents, rolls",
+   "range": "2 to 5",
+   "below": "one limiter shapes all",
+   "above": "nobody keeps the balance",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Limiter on the main hits",
+   "sweet": "6 to 10 dB",
+   "range": "3 to 15 dB",
+   "below": "hits of unequal weight",
+   "above": "flat and small",
+   "moves": "only on this channel, accents stay free",
+   "basis": "estimate"
+  },
+  {
+   "name": "Step of the climbing top note",
+   "sweet": "one scale step every 1 to 2 bars",
+   "range": "every beat to every 4 bars",
+   "below": "no climb is felt",
+   "above": "arrives too early",
+   "moves": "so that the root is reached on the last bar",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch of the synthetic hit",
+   "sweet": "root of the piece, F at 43.7 Hz",
+   "range": "36 to 65 Hz",
+   "below": "only felt on big systems",
+   "above": "a tom",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Humanising per string layer",
+   "sweet": "3 to 12 ms and 5 to 15 % strength",
+   "range": "0 to 25 ms",
+   "below": "one machine",
+   "above": "untidy",
+   "moves": "small and different for each layer, on top of drawn accents",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The strongest bar is the one in which the top note arrives, and it needs no sweep to be recognised.",
+  "With the drums muted the string figure still goes somewhere.",
+  "The length fits to the second, and there is air before and after."
+ ],
+ "faults": [
+  {
+   "hear": "Two drum layers smear when they fall together",
+   "cause": "same moment, same range",
+   "fix": "Change one sound or delete one hit"
+  },
+  {
+   "hear": "Drums sound pasted",
+   "cause": "copied hits",
+   "fix": "Play 8 to 16 bars, every hit then takes another recording and strength"
+  },
+  {
+   "hear": "Everything busy at the end and empty at the start",
+   "cause": "you add more as you warm up",
+   "fix": "Move some accents to the beginning, thin the end"
+  },
+  {
+   "hear": "The chord bites too hard",
+   "cause": "the attack of the driven guitar",
+   "fix": "Transient shaper, attack down by 3 to 6 dB"
+  },
+  {
+   "hear": "Piece lacks weight",
+   "cause": "no part owns the sub",
+   "fix": "Lift the chord bed at 60 to 120 Hz by 2 to 3 dB, or let the sine hit ring longer"
+  },
+  {
+   "hear": "Weeks of rework",
+   "cause": "the brief was read once",
+   "fix": "Ask first"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Synthetic low hit on the accents",
+   "change": "Sine on the root, F, fast pitch fall of 12 to 24 semitones in 30 to 60 ms, level decay 300 to 700 ms, 3 to 8 dB of saturation. Copy the low line, delete its soft notes and transpose: the hit doubles only the strong ones. No sampled kick, so it stays in a machine world. Only the sine, the root and the copied accents are taught, the rest is our estimate."
+  },
+  {
+   "name": "Big drums in three layers",
+   "change": "One: large hits on the beat into a hard limiter. Two: accents on a channel of their own, no limiter. Three: rolls and answers at the end of the phrase. Low cut one layer at 60 to 90 Hz so that another one owns the sub. Use recordings with several strengths and alternates."
+  },
+  {
+   "name": "Sustained power chord bed",
+   "change": "Driven guitar or synth-guitar, root and fifth, held for the whole phrase from beat one. Attack softened, lows lifted slightly, grouped with the bass, one light compression over both, 2 to 4 dB."
+  },
+  {
+   "name": "Rising string figure",
+   "change": "Short notes in 1/16 or eighths: two or three low notes that never change, one top note that climbs scale step by scale step up to the root. High notes on violas and violins, low ones doubled by cello and bass, a tied note on the first of each group only. A crescendo made of notes."
+  },
+  {
+   "name": "Reversed hats at the very end",
+   "change": "Two or three reversed hats under the last sweep add sizzle and need no more level."
+  }
+ ],
+ "notes": [
+  "Placing a found sample becomes easy with markers: which part does it suit?",
+  "Record rolls at half speed and squeeze them back, see playing-parts-in.",
+  "Keep accidents that sound good.",
+  "Different channels for hits and accents mean different EQ too: hits want weight at 50 to 120 Hz, accents attack at 2 to 5 kHz (our estimate)."
+ ],
+ "related": [
+  "adaptive-game-music",
+  "physical-drums",
+  "synth-guitar",
+  "impacts",
+  "tension-and-release",
+  "risers",
+  "playing-parts-in",
+  "collaboration"
+ ],
+ "terms": [
+  "cinematic",
+  "epic",
+  "film music",
+  "game trailer",
+  "orchestral",
+  "action",
+  "brief",
+  "commission",
+  "ostinato",
+  "strings",
+  "big drums"
+ ]
+}

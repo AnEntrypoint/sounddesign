@@ -198,7 +198,8 @@
   "Give chops the reverb of the lead, so the voice belongs to the same band.",
   "Look for samples while your loop plays, in its key and tempo. A chant half a step off is heard at once.",
   "Dry phrase and gated copy on one bus with one EQ, echo and reverb read as one singer.",
-  "Put the pieces into a sampler and not on the timeline: a new one at random for each note, own pitch and envelope, and it fits the next track in a minute."
+  "Put the pieces into a sampler and not on the timeline: a new one at random for each note, own pitch and envelope, and it fits the next track in a minute.",
+  "To bring a voice into the key of the track see tuning-recordings."
  ],
  "related": [
   "vocal-glitch",
@@ -209,7 +210,8 @@
   "one-sample-many-sounds",
   "breakbeats",
   "polyrhythm-and-swing",
-  "gated-chord-lead"
+  "gated-chord-lead",
+  "tuning-recordings"
  ],
  "terms": [
   "vocal hook",

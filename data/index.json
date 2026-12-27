@@ -1534,7 +1534,10 @@
     "melodic",
     "old-school lead",
     "full-on glide lead",
-    "slide lead"
+    "slide lead",
+    "snake charmer",
+    "eastern lead",
+    "trill"
    ]
   },
   {
@@ -1916,6 +1919,26 @@
    ]
   },
   {
+   "slug": "step-command-arp",
+   "title": "Step command line",
+   "section": "leads",
+   "page": "leads/step-command-arp.html",
+   "data": "data/step-command-arp.json",
+   "summary": "One bare saw or pulse whose steps each carry their own orders: slide, cut, repeat, glide, level. The movement is in the grid and not in the patch.",
+   "terms": [
+    "tracker",
+    "retrigger",
+    "step sequencer",
+    "arpeggio",
+    "note cut",
+    "slide",
+    "acid",
+    "per step",
+    "parameter lock",
+    "chiptune"
+   ]
+  },
+  {
    "slug": "evolving-pad",
    "title": "Evolving pad",
    "section": "space",
@@ -2106,6 +2129,26 @@
     "additive",
     "dispersion",
     "tinkle"
+   ]
+  },
+  {
+   "slug": "frozen-partial-textures",
+   "title": "Frozen partials as a texture",
+   "section": "space",
+   "page": "space/frozen-partial-textures.html",
+   "data": "data/frozen-partial-textures.json",
+   "summary": "A reverb that is no room: it picks single tones out of a sound, holds them and shows them one by one. From one saw note it makes an endless bed, from an arpeggio a rain of sparks.",
+   "terms": [
+    "spectral reverb",
+    "freeze",
+    "sparkle",
+    "shimmer",
+    "ambient bed",
+    "partials",
+    "endless",
+    "texture",
+    "infinite reverb",
+    "glitter"
    ]
   },
   {
@@ -2334,6 +2377,26 @@
    ]
   },
   {
+   "slug": "tuning-recordings",
+   "title": "Fitting a recording into the key",
+   "section": "fx",
+   "page": "fx/tuning-recordings.html",
+   "data": "data/tuning-recordings.json",
+   "summary": "A flute phrase, a chant or an atmosphere brought into the key of the track: shift the whole, then mend single notes, and know how exact is exact enough.",
+   "terms": [
+    "pitch correction",
+    "transpose",
+    "key",
+    "sample tuning",
+    "formant",
+    "cents",
+    "flute sample",
+    "vocal tuning",
+    "out of tune",
+    "scale snap"
+   ]
+  },
+  {
    "slug": "scary-sounds",
    "title": "Scary sounds",
    "section": "fx",
@@ -2527,6 +2590,45 @@
    ]
   },
   {
+   "slug": "register-choice",
+   "title": "An octave for each part",
+   "section": "mix",
+   "page": "mix/register-choice.html",
+   "data": "data/register-choice.json",
+   "summary": "Give every part its own register before you mix. Most muddy mixes are four good sounds written round the same note.",
+   "terms": [
+    "octave",
+    "register",
+    "muddy",
+    "frequency range",
+    "transpose",
+    "arrangement",
+    "separation",
+    "crowded mix",
+    "fundamental"
+   ]
+  },
+  {
+   "slug": "band-splits-and-phase",
+   "title": "Band splits and phase",
+   "section": "mix",
+   "page": "mix/band-splits-and-phase.html",
+   "data": "data/band-splits-and-phase.json",
+   "summary": "Every tool that cuts a sound into bands turns its phase, even when it seems to do nothing. When that matters, when it is a gift, and how to undo it.",
+   "terms": [
+    "crossover",
+    "phase shift",
+    "linear phase",
+    "minimum phase",
+    "pre-ringing",
+    "multiband",
+    "phase rotation",
+    "polarity",
+    "latency",
+    "band split"
+   ]
+  },
+  {
    "slug": "compression-and-transients",
    "title": "Compression and transients",
    "section": "mix",
@@ -2561,6 +2663,26 @@
     "trance gate",
     "breathing",
     "kick ducks bass"
+   ]
+  },
+  {
+   "slug": "sidechain-trigger",
+   "title": "Trigger and detector for ducking",
+   "section": "mix",
+   "page": "mix/sidechain-trigger.html",
+   "data": "data/sidechain-trigger.json",
+   "summary": "What a compressor or ducker listens to decides how fast, how long and how evenly it works. A clean trigger click is worth more than a better compressor.",
+   "terms": [
+    "sidechain",
+    "trigger",
+    "detector",
+    "ghost kick",
+    "key input",
+    "look-ahead",
+    "pre fader",
+    "ducker",
+    "external input",
+    "hold"
    ]
   },
   {
@@ -2651,7 +2773,8 @@
     "widener",
     "odd even harmonics",
     "stereo image",
-    "haas"
+    "haas",
+    "correlation"
    ]
   },
   {
@@ -2710,6 +2833,28 @@
     "limiter",
     "mix order",
     "too quiet"
+   ]
+  },
+  {
+   "slug": "mix-bus-and-mastering",
+   "title": "Mix bus and mastering",
+   "section": "mix",
+   "page": "mix/mix-bus-and-mastering.html",
+   "data": "data/mix-bus-and-mastering.json",
+   "summary": "The last few decibels on the whole track: a compressor that only touches the tips, a tone that is compared with finished music, a limiter with a safe ceiling.",
+   "terms": [
+    "master",
+    "mastering",
+    "mix bus",
+    "master bus",
+    "glue",
+    "true peak",
+    "limiter ceiling",
+    "multiband compressor",
+    "mid side compression",
+    "loudness target",
+    "lufs",
+    "spectral balance"
    ]
   },
   {
@@ -2872,6 +3017,25 @@
    ]
   },
   {
+   "slug": "pre-drop",
+   "title": "The bar before the drop",
+   "section": "music",
+   "page": "music/pre-drop.html",
+   "data": "data/pre-drop.json",
+   "summary": "One bar or two in which the beat is gone and a single sound speaks: silence, a word, a flute, a drum fill. It decides how large the drop seems.",
+   "terms": [
+    "false drop",
+    "fake drop",
+    "fill",
+    "silence",
+    "gap",
+    "break before drop",
+    "vocal shout",
+    "one bar break",
+    "tension"
+   ]
+  },
+  {
    "slug": "melody-and-scale",
    "title": "Melody and scale",
    "section": "music",
@@ -2889,6 +3053,28 @@
     "tuning",
     "transpose",
     "riff writing"
+   ]
+  },
+  {
+   "slug": "modal-and-microtonal-lines",
+   "title": "One root, modes and quarter tones",
+   "section": "music",
+   "page": "music/modal-and-microtonal-lines.html",
+   "data": "data/modal-and-microtonal-lines.json",
+   "summary": "Melody over a single held note: what a mode adds, why half steps sound eastern, and how notes between the keys become music.",
+   "terms": [
+    "mode",
+    "microtonal",
+    "quarter tone",
+    "phrygian",
+    "harmonic minor",
+    "arabic scale",
+    "eastern",
+    "maqam",
+    "raga",
+    "drone",
+    "modal",
+    "half step"
    ]
   },
   {
@@ -3000,6 +3186,27 @@
    ]
   },
   {
+   "slug": "trailer-score",
+   "title": "Trailer and action score",
+   "section": "music",
+   "page": "music/trailer-score.html",
+   "data": "data/trailer-score.json",
+   "summary": "A slow, heavy pulse with fast figures inside it, big drums split by role, and a climax made of rising notes. For trailers, games and scenes with a given length.",
+   "terms": [
+    "cinematic",
+    "epic",
+    "film music",
+    "game trailer",
+    "orchestral",
+    "action",
+    "brief",
+    "commission",
+    "ostinato",
+    "strings",
+    "big drums"
+   ]
+  },
+  {
    "slug": "sequencer-logic",
    "title": "Sequencers from clocks, counters and logic",
    "section": "music",
@@ -3059,6 +3266,26 @@
    ]
   },
   {
+   "slug": "ideas-and-working-modes",
+   "title": "Ideas and working modes",
+   "section": "work",
+   "page": "work/ideas-and-working-modes.html",
+   "data": "data/ideas-and-working-modes.json",
+   "summary": "Ways to get an idea and to keep it alive: limits, one mode at a time, mood before groove, and your own old tracks as material.",
+   "terms": [
+    "creativity",
+    "inspiration",
+    "writer's block",
+    "limits",
+    "workflow",
+    "stuck",
+    "brainstorm",
+    "mindset",
+    "exercise",
+    "sketch"
+   ]
+  },
+  {
    "slug": "judging-by-ear",
    "title": "Judging by ear",
    "section": "work",
@@ -3075,6 +3302,44 @@
     "blind test",
     "critical listening",
     "verdict"
+   ]
+  },
+  {
+   "slug": "ear-training",
+   "title": "Training the ear",
+   "section": "work",
+   "page": "work/ear-training.html",
+   "data": "data/ear-training.json",
+   "summary": "Short daily drills that make mix decisions faster: rebuild a balance, copy an equaliser, find the room that differs, let go of the last version.",
+   "terms": [
+    "ear",
+    "practice",
+    "critical listening",
+    "frequency recognition",
+    "drill",
+    "balance",
+    "training",
+    "listening skills"
+   ]
+  },
+  {
+   "slug": "room-and-monitoring",
+   "title": "Room, headphones and listening path",
+   "section": "work",
+   "page": "work/room-and-monitoring.html",
+   "data": "data/room-and-monitoring.json",
+   "summary": "A fixed, honest way to hear the mix: a listening channel behind the master, one correction for each pair of speakers or headphones, the same meters in every project.",
+   "terms": [
+    "monitoring",
+    "headphones",
+    "speakers",
+    "room correction",
+    "control room",
+    "listen bus",
+    "analyser",
+    "studio setup",
+    "interface",
+    "impedance"
    ]
   },
   {
@@ -3186,6 +3451,28 @@
    ]
   },
   {
+   "slug": "project-organisation",
+   "title": "Projects, templates and your own library",
+   "section": "work",
+   "page": "work/project-organisation.html",
+   "data": "data/project-organisation.json",
+   "summary": "Order that saves thinking while you work: a template, few groups, sounds saved whole, a small library you trust.",
+   "terms": [
+    "template",
+    "workflow",
+    "library",
+    "folders",
+    "groups",
+    "routing",
+    "organise",
+    "favourites",
+    "save channel",
+    "naming",
+    "shortcuts",
+    "sample collection"
+   ]
+  },
+  {
    "slug": "live-performance",
    "title": "Live performance and jamming",
    "section": "work",
@@ -3203,6 +3490,47 @@
     "stage",
     "hands on",
     "dawless"
+   ]
+  },
+  {
+   "slug": "live-set-from-stems",
+   "title": "A set from your own stems",
+   "section": "work",
+   "page": "work/live-set-from-stems.html",
+   "data": "data/live-set-from-stems.json",
+   "summary": "Finished tracks cut into a few stems and loops, so that a set plays by itself and can be broken open at any moment.",
+   "terms": [
+    "dj set",
+    "live set",
+    "stems",
+    "clips",
+    "crossfade",
+    "tempo change",
+    "performance template",
+    "stage",
+    "mixing tracks",
+    "bpm"
+   ]
+  },
+  {
+   "slug": "playing-parts-in",
+   "title": "Playing parts in",
+   "section": "work",
+   "page": "work/playing-parts-in.html",
+   "data": "data/playing-parts-in.json",
+   "summary": "Notes and movements played by hand and recorded, also by people who can not play fast: slow the tempo, record long, repair little.",
+   "terms": [
+    "recording",
+    "midi",
+    "takes",
+    "quantise",
+    "latency",
+    "humanise",
+    "half tempo",
+    "performance",
+    "keyboard",
+    "expression",
+    "modulation wheel"
    ]
   },
   {

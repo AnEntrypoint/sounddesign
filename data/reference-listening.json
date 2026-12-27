@@ -20,12 +20,12 @@
  "settings": [
   {
    "name": "References",
-   "sweet": "2 to 3",
-   "range": "1 to 5",
+   "sweet": "2 to 3 to listen to, 3 or more averaged for a tone curve",
+   "range": "1 to 10",
    "below": "you copy it",
    "above": "you follow nobody",
    "moves": "",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Loudness match",
@@ -154,7 +154,11 @@
   "A style's typical sound often comes from the limits of its tools. Taking the same limit leads there faster than taking its presets.",
   "A new style: study one element at a time in several tracks, for example only how the bass moves. Failed first tries mostly carry habits of another style.",
   "Compare the lowest peak of a reference bass with the harmonics above it. If they do not belong to one pitch, the low tone was replaced or layered. A presence that you feel and can not name often comes from there.",
-  "Learn from other styles: bass music, for example, is strong at heavy automation that makes a sound talk. Bring the method home and not the style."
+  "Learn from other styles: bass music, for example, is strong at heavy automation that makes a sound talk. Bring the method home and not the style.",
+  "Ears adapt to bass above all. After an hour of too much sub a right mix seems thin, and from day to day bass seems louder or softer. A stored curve does not drift.",
+  "The average spectrum of finished tracks shows where a problem may be. Mend it at the part that causes it. Look at it slowly, between the slowest setting and frozen, and use it as a pointer, not to let a matching EQ bend the sound.",
+  "Music with vocals has fuller mids than instrumental club music, so compare within the style. Own tracks mastered by somebody good are ideal. A fine curve suits clean electronic mixes, a coarse one shows only the general tone.",
+  "A meter shows errors of 0.1 to 0.3 dB that no ear hears. Small steps matter on clean electronic low end, less elsewhere."
  ],
  "related": [
   "recreating-a-sound",
@@ -162,7 +166,10 @@
   "eq-and-masking",
   "levels-and-loudness",
   "intros-and-breaks",
-  "what-makes-a-sound-good"
+  "what-makes-a-sound-good",
+  "mix-bus-and-mastering",
+  "ear-training",
+  "room-and-monitoring"
  ],
  "terms": [
   "reference track",

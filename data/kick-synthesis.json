@@ -208,6 +208,10 @@
   {
    "name": "One looped cycle in a sampler",
    "change": "A sampler with a single period of a sine, looped, is a full kick synth. Level to 1/16. Pitch envelope on the same grid, resting on its note after about half of the kick, which is near 50 ms at 140 BPM. A scoop in the level half way. A low-pass with its own envelope closes just before the boomy part: a filter used as an EQ for one stretch of time. Tune the cycle to C, then transpose to the key."
+  },
+  {
+   "name": "Kick from one click",
+   "change": "No oscillator: a single click, one sample to 1 ms long, at the beat. Disperser with the centre at 80 to 150 Hz and its amount far up, 30 stages and more: all partials of the click arrive one after another, high ones first, and that already is a falling sweep. Transient shaper with the attack down 3 to 6 dB, a second disperser a little lower, gain of 12 dB and more, limiter, soft saturation. No envelope anywhere. The order is taught, the numbers are our estimate. Good for odd, hollow kicks, less for one that must be tuned. See all-pass-dispersion."
   }
  ],
  "notes": [

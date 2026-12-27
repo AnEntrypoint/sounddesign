@@ -179,6 +179,14 @@
   {
    "name": "One voice, three jobs",
    "change": "As a wavetable it is a talking lead, as a silent modulator of a sine it is a grown, organic tone, stretched it is a pad. A voice brings vowels, drift and noise that no oscillator has, and the three belong together."
+  },
+  {
+   "name": "Loop taken apart into stems",
+   "change": "Split a finished loop of your own into drums, bass and the rest with a stem separator. Its mistakes are the gain. The drum part holds the fronts of the synths: cut clicks, zips and tiny edits from it. The bass part holds tone and artefacts: an almost acoustic new bass texture, high cut and ducked. The rest: normalise, filter, dub echo, more reverb. New drums under it, and an old weak track is new material."
+  },
+  {
+   "name": "One effect for each hit",
+   "change": "Cut a loop into its hits, give every hit another effect and print it into the audio. Ten effects in a row cost nothing after the print, so extreme rows can be tried. Keep an untouched copy on another track and choose for each section. Never process the only copy."
   }
  ],
  "notes": [

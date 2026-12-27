@@ -226,6 +226,10 @@
   {
    "name": "Detuned resonances that part",
    "change": "A saw into several resonant filters in a row, each cutoff a little off the next, then three band-passes side by side at about 300, 600 and 900 Hz. ONE control moves them all, each by another amount and some the other way. The peaks travel at different speeds, so their distances change: that is what sounds like speech. With a fixed distance it is heard as one filter."
+  },
+  {
+   "name": "Narrowing pulse",
+   "change": "Draw ONE short pulse per cycle, the rest flat. Second frame: the same pulse squeezed to a third of its width. Moving between them raises a formant while the repeat rate, and so the pitch, stays. Move it by an envelope of 100 to 400 ms or a slow LFO. Low notes, 50 to 150 Hz, speak best. A plain table costs little, additive reading with many partials is needed only if spectral filters follow. The times are our estimate."
   }
  ],
  "notes": [

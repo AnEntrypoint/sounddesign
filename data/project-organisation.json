@@ -1,0 +1,179 @@
+{
+ "slug": "project-organisation",
+ "title": "Projects, templates and your own library",
+ "section": "work",
+ "summary": "Order that saves thinking while you work: a template, few groups, sounds saved whole, a small library you trust.",
+ "choose": "Set aside one evening for it outside a track, then a minute here and there. While an idea is hot, leave order alone: play first, name later. For the sounds themselves see preset-hygiene, for finishing a track finishing.",
+ "why": "Each search and each decision about cables takes attention from the music, and momentum that is lost does not come back by itself. What is decided once and stored costs nothing the next hundred times.",
+ "steps": [
+  "Make a start template: empty groups for kick and bass, percussion, synths and effects, their sends, the duck, the listening path of room-and-monitoring.",
+  "Give each group its own reverb and echo returns where they serve only that group. The group fader, its EQ and its stem then hold dry and wet together. One shared room for all stays global.",
+  "Keep the source of notes, the synth, its layers and its effects on ONE channel. Bring out about five controls. Store the channel whole, with notes.",
+  "Name it by its job, not by its mood.",
+  "Collect sounds by use: kicks, hats, atmospheres, effects for bass, effects for leads. Own and foreign ones together.",
+  "Whenever one disappoints in a track take it out at once. After a year only good ones are left.",
+  "Before a session drag the favourites of the day into one folder. During the session do not browse.",
+  "Before you cut into a part park a full copy outside the arrangement. Cutting is then easy.",
+  "Extend the template after each track with the one thing you missed."
+ ],
+ "settings": [
+  {
+   "name": "Main groups",
+   "sweet": "4: kick and bass, percussion, synths, effects",
+   "range": "3 to 8",
+   "below": "no overview",
+   "above": "groups that hold one channel",
+   "moves": "main leads apart from atmospheres are a common fifth",
+   "basis": "once"
+  },
+  {
+   "name": "Controls shown for a sound",
+   "sweet": "about 5",
+   "range": "3 to 8",
+   "below": "nothing to play",
+   "above": "you search again",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Kept sounds for one job",
+   "sweet": "20 to 50",
+   "range": "5 to 100",
+   "below": "you repeat yourself",
+   "above": "you browse in place of making",
+   "moves": "right sounds, not many",
+   "basis": "once"
+  },
+  {
+   "name": "Time to find a sound",
+   "sweet": "under 1 minute",
+   "range": "up to 3 minutes",
+   "below": "there is no less than at once",
+   "above": "the idea is gone",
+   "moves": "take a placeholder then",
+   "basis": "estimate"
+  },
+  {
+   "name": "Placeholder riser or fall",
+   "sweet": "any, 8 to 16 bars",
+   "range": "4 to 32 bars",
+   "below": "you hear a hole",
+   "above": "you get used to it",
+   "moves": "choose the real one when the section stands",
+   "basis": "estimate"
+  },
+  {
+   "name": "Saved states while working",
+   "sweet": "one at each step you like",
+   "range": "every 10 to 30 minutes",
+   "below": "work lost",
+   "above": "a list nobody reads",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sessions before you judge a new program",
+   "sweet": "several",
+   "range": "3 sessions to a year",
+   "below": "you only miss your old habits",
+   "above": "none, some ways only show after months",
+   "moves": "",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "A new project makes sound within a minute.",
+  "You can reopen a track after a year and know what each group is.",
+  "Any lead of an old track can be put into a new one with its movement and effects."
+ ],
+ "faults": [
+  {
+   "hear": "Hundreds of projects with random sounds, few tracks",
+   "cause": "order and names came before music",
+   "fix": "Open, play, name later. Decide after the session whether it becomes a track"
+  },
+  {
+   "hear": "You never delete what took much work",
+   "cause": "effort is taken for value",
+   "fix": "Park a copy, then cut freely"
+  },
+  {
+   "hear": "Filters jump at the wrong bar after moving a section",
+   "cause": "the automation of the group stayed behind",
+   "fix": "Select the group's automation too. Build a transition a little early and move it whole"
+  },
+  {
+   "hear": "Reverb of a part is left when you mute it",
+   "cause": "its return stands outside the group",
+   "fix": "Return inside the group"
+  },
+  {
+   "hear": "Twenty copies of one sound with other effects",
+   "cause": "variation by copying",
+   "fix": "One channel, effects behind a switch, see sequenced-effects"
+  },
+  {
+   "hear": "A riser is silent or ends too early when you start in the middle",
+   "cause": "long note begins before the play position, or restarts its sweep there",
+   "fix": "Judge it from its real start, or print it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Several versions on one track",
+   "change": "After a take start an empty one on the same track, play another, compare them inside the track. If both work use both in different places."
+  },
+  {
+   "name": "Kick and snare apart from the rest",
+   "change": "Even with one kit: one pattern for kick and snare, one for all other drums. Small percussion can go while the beat stays, or the reverse, without editing notes."
+  },
+  {
+   "name": "Work inside one group",
+   "change": "Show only the drums as if they were the project but keep hearing the whole. Solo only for detail."
+  },
+  {
+   "name": "Print and switch off",
+   "change": "A part that is settled becomes audio, its source is kept but off. The computer is free and the part is final."
+  },
+  {
+   "name": "Ready sounds as tools",
+   "change": "When you want to FIND a sound and not build one a browser of finished sounds is quicker. A split patch, one sound low and one high, gives two parts at once. See choosing-a-method for when to build."
+  },
+  {
+   "name": "Small tools",
+   "change": "If you never touch most controls of an effect, a version with three blocks and good defaults does the same job faster. Missing functions are often solved by routing round a simple tool. Save that routing."
+  }
+ ],
+ "notes": [
+  "The search for commands is the first shortcut to learn in any program. It teaches all the others.",
+  "Put the commands you use daily, reverse, print in place, one click or key away. Link record and play.",
+  "A new program: use the menus first, their names explain things and old finger habits don't trip you. Ask how a thing is done here and not where the old button is.",
+  "No program is better as such. The one in which you finish more is yours.",
+  "With one hour an evening each saved step counts double.",
+  "Load only what you use. Terabytes that nobody opens cost time at every start.",
+  "Colour, name and order the same in all projects. See also finishing."
+ ],
+ "related": [
+  "preset-hygiene",
+  "finishing",
+  "room-and-monitoring",
+  "ideas-and-working-modes",
+  "resampling-and-freezing",
+  "collaboration",
+  "one-sample-many-sounds"
+ ],
+ "terms": [
+  "template",
+  "workflow",
+  "library",
+  "folders",
+  "groups",
+  "routing",
+  "organise",
+  "favourites",
+  "save channel",
+  "naming",
+  "shortcuts",
+  "sample collection"
+ ]
+}

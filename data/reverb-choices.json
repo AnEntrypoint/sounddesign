@@ -254,7 +254,9 @@
   "A plain reverb gets good by what stands round it: a filter or a drive in front, a high-pass with a small bump behind it, widening, a gate. Reverb fully wet in its lane, then the blend. Judge the row and not the unit. Some tail effects cancel each other, so try them in pairs.",
   "Springs have strong mids that crowd a lead. A plate is smoother.",
   "Compress the tail and open it with a gate that listens to another sound, a hat for example: the room then moves in the rhythm of that sound. A gate in front of the reverb is the opposite: tails fill the gaps.",
-  "A send in front of the fader does not follow the fader: pull the dry sound down and only the room is left. For breaks, and to judge a room by itself."
+  "A send in front of the fader does not follow the fader: pull the dry sound down and only the room is left. For breaks, and to judge a room by itself.",
+  "Trying presets on a send: lock the mix at 100 % wet first, or each preset changes the balance.",
+  "From chorus to reverb is one line. Diffusion a little open thickens like a chorus, wide open it is a room. Automate along this line in place of switching effects."
  ],
  "related": [
   "delay-throws",
@@ -265,7 +267,8 @@
   "rave-stab",
   "impacts",
   "shimmer-reverb",
-  "impulse-responses"
+  "impulse-responses",
+  "frozen-partial-textures"
  ],
  "terms": [
   "reverb",

@@ -171,6 +171,10 @@
   {
    "name": "Swap long for short",
    "change": "Let the attacks be found and cut there. Replace most of the LONG pieces at random by short ones and the line feels faster at the same tempo and tone. Only long ones and it calms down. The share of long and short is a quick control of energy. A short fade-out at the end of every piece."
+  },
+  {
+   "name": "Bent repeats of a phrase",
+   "change": "Cut one note or a short phrase of a lead into about 12 to 16 repeats and bend their spacing, slow to fast or the other way. Begin on a strong transient. Turn the bend until the LAST repeat falls exactly on the grid, so it slots back into the groove. Fade each slice out over 3 to 10 ms. Then slice to single notes: shorter each, own pitch from the melody, own filter value, or a chance on each. Mirror the clip for the opposite gesture. Print, add a slight rise in volume of 3 to 6 dB, and a pitch slide if wanted. Fades and dB are our estimate."
   }
  ],
  "notes": [

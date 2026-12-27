@@ -131,7 +131,8 @@
   "One voice is no fault in itself. If every note ends in time it sounds the same as many voices, and slides need it. The trouble only starts when tails reach into the next note.",
   "The fault is easily missed at normal level. It comes out later, when the bass is compressed and driven in the full mix.",
   "An effect over the sum treats a chord as one sound, an effect per voice treats every note as one. The first glues, the second keeps apart.",
-  "Three places for a filter or effect in a large patch: in each voice or key group for separate treatment, on a layer, on the whole for glue. Seen as one more effect the filter may stand anywhere in the chain."
+  "Three places for a filter or effect in a large patch: in each voice or key group for separate treatment, on a layer, on the whole for glue. Seen as one more effect the filter may stand anywhere in the chain.",
+  "Deciding cutoff, detune, sub and vibrato for each note while you write is closer to scoring for players than to turning knobs afterwards. Draw it a little too strong, then scale the whole down."
  ],
  "related": [
   "rolling-psytrance-bass",

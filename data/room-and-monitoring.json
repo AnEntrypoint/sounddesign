@@ -1,0 +1,169 @@
+{
+ "slug": "room-and-monitoring",
+ "title": "Room, headphones and listening path",
+ "section": "work",
+ "summary": "A fixed, honest way to hear the mix: a listening channel behind the master, one correction for each pair of speakers or headphones, the same meters in every project.",
+ "choose": "Set it up once, before the next track, and keep it in the start template. For the act of comparing see reference-listening, for deciding see judging-by-ear. If you can only do one thing, learn how finished music sounds on what you have.",
+ "why": "A room or a headphone adds a curve of its own, and you mix against it without knowing. A correction takes this curve away for your ears only. If it sits on the master it is printed into the file and is wrong everywhere else. A path behind the master separates what you hear from what you deliver.",
+ "steps": [
+  "Leave the master for things that belong to the music. Everything that serves listening goes behind it.",
+  "Make one listening channel for the speakers and one for the headphones, both fed from the master after its fader, each to its own output pair, both at 0 dB.",
+  "Put the correction curve of the room on the first and that of the headphones on the second. Changing over is then only a matter of putting the headphones on.",
+  "Put a limiter last on each, to protect ears and speakers.",
+  "Put the analysers on a third channel fed in the same way, with its output turned down: you see all and hear nothing of it.",
+  "One spectrum with four coloured curves: kick and bass, percussion, synths, effects. Beside it a scope for kick and bass and one for the full mix on the same clock, and a peak value for each group.",
+  "Render once and compare the file with what you heard, corrections off. Then save all as template."
+ ],
+ "settings": [
+  {
+   "name": "Level of the listening channel",
+   "sweet": "0 dB",
+   "range": "0 dB, volume is set at the interface",
+   "below": "the mix seems too quiet and you push it",
+   "above": "the safety limiter works",
+   "moves": "check it, some programs start new channels at -10 dB",
+   "basis": "once"
+  },
+  {
+   "name": "Listening channels",
+   "sweet": "2, one for each playback system",
+   "range": "1 to 4",
+   "below": "curves have to be switched and are forgotten",
+   "above": "nobody keeps them up",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Ceiling of the safety limiter",
+   "sweet": "-1 dB",
+   "range": "-6 to -0.3 dB",
+   "below": "you hear it working",
+   "above": "no protection",
+   "moves": "it should never work in normal use",
+   "basis": "estimate"
+  },
+  {
+   "name": "Correction strength",
+   "sweet": "70 to 100 %",
+   "range": "30 to 100 %, not above about 400 Hz in a rough room",
+   "below": "the room still lies",
+   "above": "holes filled by force, distortion",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Curves in one spectrum",
+   "sweet": "4 groups",
+   "range": "2 to 6",
+   "below": "you do not see who covers whom",
+   "above": "a tangle",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Slope of the analyser",
+   "sweet": "4.5 dB per octave",
+   "range": "3 to 6 dB per octave",
+   "below": "a good mix looks dark",
+   "above": "a good mix looks bright",
+   "moves": "keep one value for ever, then its look means something",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speed of the analyser for tone",
+   "sweet": "slow, average of 3 to 10 s",
+   "range": "1 s to frozen",
+   "below": "flickers",
+   "above": "does not follow the section",
+   "moves": "fast for faults, slow for balance",
+   "basis": "estimate"
+  },
+  {
+   "name": "Output impedance against headphones",
+   "sweet": "headphones with at least 8 times the output impedance",
+   "range": "4 times and more",
+   "below": "tone of the headphones changes with their impedance",
+   "above": "high impedance models stay quiet on a small output",
+   "moves": "a separate amplifier solves both",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A file rendered with the listening channels muted is identical to one rendered with them on.",
+  "Changing between speakers and headphones changes size and place and not your opinion of the bass.",
+  "A finished record sounds right on it. If it does not, the path is wrong and not the record."
+ ],
+ "faults": [
+  {
+   "hear": "The rendered file is dull or thin elsewhere",
+   "cause": "the room curve was left on the master",
+   "fix": "Move it behind the master"
+  },
+  {
+   "hear": "Everything seems too quiet in one program",
+   "cause": "new channel starts below 0 dB",
+   "fix": "Set it to 0 dB"
+  },
+  {
+   "hear": "Loud garbage in the speakers or on a stream while rendering",
+   "cause": "a fast render is sent out through the master",
+   "fix": "Feed speakers and stream from the listening channel, limiter last"
+  },
+  {
+   "hear": "Headphones stay too quiet to judge",
+   "cause": "high impedance on a weak output, for example one of 33 ohms",
+   "fix": "A headphone amplifier. High impedance says nothing about quality"
+  },
+  {
+   "hear": "No sound from the condenser microphone after a restart",
+   "cause": "phantom power went off with the restart",
+   "fix": "Check it before each recording"
+  },
+  {
+   "hear": "Mix good at home, boomy outside",
+   "cause": "room mode or missing treatment",
+   "fix": "Judge the lows on headphones and in the frequency display, see reference-listening"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Small and mobile",
+   "change": "Headphones you know, their curve on one listening channel, one analyser, one reference track. Enough for most decisions."
+  },
+  {
+   "name": "Listening aids on keys",
+   "change": "Mono, sides only, lows only below 120 Hz, a small speaker curve from 300 Hz to 5 kHz: each as a switch on the listening channel, never on the master."
+  },
+  {
+   "name": "Louder than the final",
+   "change": "A loudness limiter on the listening path shows roughly how the track will stand among finished ones. It never enters the file."
+  }
+ ],
+ "notes": [
+  "The correction of a room is right in this room only.",
+  "The same analyser in the same place in every project teaches your eye more than a better one that changes.",
+  "Judge equipment after months of use. First impressions are about novelty, small faults only show in daily work.",
+  "For travel the plain things count: direct monitoring, loopback, a spare port.",
+  "A correct setup that takes too many clicks is skipped. That is the real reason for a template."
+ ],
+ "related": [
+  "judging-by-ear",
+  "reference-listening",
+  "project-organisation",
+  "levels-and-loudness",
+  "mix-bus-and-mastering",
+  "ear-training"
+ ],
+ "terms": [
+  "monitoring",
+  "headphones",
+  "speakers",
+  "room correction",
+  "control room",
+  "listen bus",
+  "analyser",
+  "studio setup",
+  "interface",
+  "impedance"
+ ]
+}

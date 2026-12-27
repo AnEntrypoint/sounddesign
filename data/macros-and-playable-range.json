@@ -247,7 +247,8 @@
   "A control that you turn while you play wants gradual curves. Hard steps belong to controls that choose a state, a section or a pattern.",
   "The depth of a drawn melody is a switch and no knob: 0 or 100 %. In between all intervals shrink and land beside the scale. Automate it as a jump.",
   "Send LFOs to the named control and not to the hidden target behind it. The movement then takes over the range and the curve that you already found good, and in a year you still see what moves the filter.",
-  "Build into every random or sequenced filter a way to switch it off and take the cutoff in the hand. Breaks need it, and so does anybody else who plays the patch."
+  "Build into every random or sequenced filter a way to switch it off and take the cutoff in the hand. Breaks need it, and so does anybody else who plays the patch.",
+  "On a control you play give the good part of the range the whole travel, and let it move two or three things that belong together, cutoff and resonance for example. For one plain parameter a saved page of controls is quicker."
  ],
  "related": [
   "live-performance",

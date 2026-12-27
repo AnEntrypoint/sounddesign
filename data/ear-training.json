@@ -1,0 +1,135 @@
+{
+ "slug": "ear-training",
+ "title": "Training the ear",
+ "section": "work",
+ "summary": "Short daily drills that make mix decisions faster: rebuild a balance, copy an equaliser, find the room that differs, let go of the last version.",
+ "choose": "Do it for some weeks when you are often surprised by your mixes elsewhere. It is no replacement for references or for a good room. For the decision at hand use judging-by-ear.",
+ "why": "The ear hears what it expects. Someone who always makes loud drums hears loud drums even where they are soft. A drill with a known answer shows the gap between expectation and sound, and only a shown gap can close.",
+ "steps": [
+  "Balance: listen to a short mix of 4 to 8 stems. Close it, pull all faders down and rebuild the balance from memory. Compare with the original.",
+  "Read two results apart: the relations between the stems, and the level of the whole.",
+  "Equaliser: let somebody, or a random button, set three bands on a source and hide them. Set your own until both sound alike. Then look.",
+  "Room: play four sounds of which one has another reverb time or size. Name it and say how it differs.",
+  "Reset: listen to a second version of the same mix. Between them play another track, so that the first one leaves the memory.",
+  "Write down hits and misses. Spend the next days on the drill you are worst at."
+ ],
+ "settings": [
+  {
+   "name": "Daily time",
+   "sweet": "10 to 15 minutes",
+   "range": "5 to 30 minutes",
+   "below": "no progress",
+   "above": "tired ears learn wrong",
+   "moves": "before work and not after",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stems in a balance drill",
+   "sweet": "4 to 6",
+   "range": "2 to 10",
+   "below": "too easy",
+   "above": "guessing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Error to aim for in balance",
+   "sweet": "under 2 dB per stem",
+   "range": "3 to 1 dB",
+   "below": "finer than the ear needs",
+   "above": "your mixes miss in the same way",
+   "moves": "levels first, then width",
+   "basis": "estimate"
+  },
+  {
+   "name": "Boost or cut in the first EQ drills",
+   "sweet": "6 to 9 dB, one octave wide",
+   "range": "12 down to 2 dB",
+   "below": "you can not hear it yet",
+   "above": "trains nothing any more",
+   "moves": "halve it when you hit 8 of 10",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bands to know by heart",
+   "sweet": "100, 250, 500 Hz, 1, 2, 4, 8 kHz",
+   "range": "5 to 10 bands",
+   "below": "large gaps between known places",
+   "above": "nobody hears that finely",
+   "moves": "one octave apart",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pause between two versions",
+   "sweet": "30 s to 2 minutes with other music",
+   "range": "10 s to a day",
+   "below": "the first still rings in your head",
+   "above": "you forgot both",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You name a band before you reach for the analyser and are mostly right.",
+  "Your first balance of a new track stands closer to the last one than it did a month ago."
+ ],
+ "faults": [
+  {
+   "hear": "Right relations, wrong level of the whole",
+   "cause": "balance and level are judged as one",
+   "fix": "Match the level first, compare again"
+  },
+  {
+   "hear": "Drums always too loud",
+   "cause": "habit fills the gap",
+   "fix": "Rebuild mixes of other styles"
+  },
+  {
+   "hear": "The new version is always worse",
+   "cause": "the old one is still in your ear",
+   "fix": "Other music in between, then listen fresh"
+  },
+  {
+   "hear": "No progress",
+   "cause": "you train what you are already good at",
+   "fix": "Weakest drill first"
+  }
+ ],
+ "variants": [
+  {
+   "name": "With your own tracks",
+   "change": "Export stems of a finished track of yours or a friend's. The answer is known and the material is what you work with."
+  },
+  {
+   "name": "Test a reverb by moving it",
+   "change": "Play a sound and turn size, time and damping: a poor unit crunches or steps, a good one stays smooth. A drill for the ear and a test for the tool. Lock what you want to keep before you roll random settings."
+  },
+  {
+   "name": "Measure after guessing",
+   "change": "Generator in front, analyser behind an unknown effect: first say what it does, then look. Frequency curve and phase tell what a fancy front hides. See recreating-a-sound."
+  }
+ ],
+ "notes": [
+  "Skills differ in one and the same person: one hears EQ and rooms well and balance badly. You find out only by testing.",
+  "In your own mix the same thing happens as in the reset drill. You get used to it and stop judging.",
+  "Trained decisions come fast. That is worth more in a session than being exact to the decibel."
+ ],
+ "related": [
+  "judging-by-ear",
+  "reference-listening",
+  "levels-and-loudness",
+  "eq-and-masking",
+  "room-and-monitoring",
+  "recreating-a-sound"
+ ],
+ "terms": [
+  "ear",
+  "practice",
+  "critical listening",
+  "frequency recognition",
+  "drill",
+  "balance",
+  "training",
+  "listening skills"
+ ]
+}

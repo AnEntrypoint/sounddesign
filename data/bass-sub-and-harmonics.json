@@ -198,7 +198,7 @@
   },
   {
    "name": "Noise that speaks for the sub",
-   "change": "For a sine or drum machine type bass under about 40 Hz that small speakers can not play. Copy it, multiply the copy by band-passed noise, 200 Hz to 1 kHz, then saturate it, and mix it in by part only, 15 to 25 dB under the sub. The noise takes on the rhythm and pitch flutter of the bass. Fade it in on small speakers until the line can just be followed. More level under 40 Hz only eats headroom. Band and level are our estimate."
+   "change": "For a sine or drum machine type bass that small speakers can not play, above all when the line goes down. Copy it, multiply the copy by band-passed noise, 200 Hz to 1 kHz, and add it 15 to 25 dB under the sub. The noise takes on the wave of the bass and is heard as part of the note. Then a drawn curve over the whole, the SAME for both halves of the wave, round with a slight edge, driven hard: bite without much fizz. If it is too bright drive less. A clipper last, with gain before and behind it. Fade the noise in on small speakers until the line can just be followed. More level under 40 Hz only eats headroom. Band and level are our estimate."
   },
   {
    "name": "Sine switched off under the kick",
@@ -207,6 +207,10 @@
   {
    "name": "Short sub under long mids",
    "change": "Sub on its own channel, all else on another. The mids are legato, sustain near 97 % for long offbeat notes. The sub decays much earlier, and in the rolling version it is shorter again, set to the millisecond by ear, about 50 to 80 ms at 145 BPM by our estimate. Only the mid band gets a trace of chorus or width. EQ, a compressor that touches peaks only, EQ, a drawn duck. In a loud master the lowest partial swells and turns to mud if it lasts as long as the mids."
+  },
+  {
+   "name": "Sub hit cleaned in time",
+   "change": "For garage, house and breaks. One sine on the root, for example G sharp at 51.9 Hz. Pitch envelope of exactly ONE octave down in 30 to 80 ms: punch. A little distortion. Then a drawn volume curve with a dip of 3 to 8 dB at the moment the falling pitch passes the boomy place, mostly near 70 to 90 Hz, 20 to 40 ms wide: an EQ in time that cleans the hit and leaves the note. The curve holds while the key is down. Notes follow the roots of the chord stab. The octave and the dip are taught, the numbers are our estimate."
   }
  ],
  "notes": [
@@ -224,7 +228,9 @@
   "If the sine shall be moved in semitones use a full oscillator for it. Many sub sections only offer octaves.",
   "The three levels are an EQ without phase shift: the top part is a high shelf and changes much, the middle part changes little. If only the mids are wrong exchange the wave of the middle part.",
   "The sub oscillator of a classic synth is mostly a square one or two octaves down: buzzy and weak as a real sub. For a deep, clean tone take a sine or a tuned filter that rings by itself.",
-  "Drawn split for a psytrance bass: one layer without the first harmonic, one with only that harmonic. Raise or lower the second for more or less sub, or lower it and raise the whole for a line that lives in the mids."
+  "Drawn split for a psytrance bass: one layer without the first harmonic, one with only that harmonic. Raise or lower the second for more or less sub, or lower it and raise the whole for a line that lives in the mids.",
+  "Taking the first harmonic out of a saw and giving it back as a sine: in one synth the sine had to stand at -24 dB to equal the level it had in the saw. Match it by eye on a scope, not by the dial.",
+  "The separate sine may have its own level envelope for punch. The filter of the upper layer then moves nothing in the lows. Let it take over at the pitch where the tail of the kick ends."
  ],
  "related": [
   "bass-processing",
