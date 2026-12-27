@@ -195,7 +195,9 @@
   "Percussion may sound weak alone after its low cut. Other sounds fill that place.",
   "Kick, bass and percussion together peaked at about -10 dB in one worked example. Get near such values, then go on by ear.",
   "Switch between the group alone and the whole track. A layer that is too bright alone can be right in the mix.",
-  "Test the monitor and recording path before you judge width. One wrong switch makes everything mono."
+  "Test the monitor and recording path before you judge width. One wrong switch makes everything mono.",
+  "Put a limiter behind what you explore. It guards your ears and stops you from choosing the louder version. Watch that it does not work so hard that it becomes the sound.",
+  "Turn an effect too far to learn what it does, then set it where it only shows in the mix. Judge a bass tone with the kick and not alone."
  ],
  "related": [
   "what-makes-a-sound-good",

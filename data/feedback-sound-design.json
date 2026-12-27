@@ -168,7 +168,9 @@
  "notes": [
   "Work with feedback under the hand and not under an LFO: a person hears when it is about to tip over.",
   "In our own instrument feedback above 95 % counts only while a key is held. Letting go always brings the echo back under control.",
-  "A frozen reverb should run without loss and without movement, else it slowly changes colour."
+  "A frozen reverb should run without loss and without movement, else it slowly changes colour.",
+  "Series, parallel, split by band, dry and wet, and feedback are five different instruments made of the same effects. Split low, mid and high with a chain each and you can wreck the top while the floor stands. A feedback line round a whole chain gives results no single effect has.",
+  "A chain in a loop has a smallest delay of its own, about 20 ms. That length is also heard as a tone."
  ],
  "related": [
   "delay-throws",
@@ -177,7 +179,8 @@
   "risers",
   "transitions",
   "saturation-and-clipping",
-  "resampling-and-freezing"
+  "resampling-and-freezing",
+  "multi-tap-echo"
  ],
  "terms": [
   "self oscillation",

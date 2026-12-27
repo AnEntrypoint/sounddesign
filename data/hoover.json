@@ -1,0 +1,157 @@
+{
+ "slug": "hoover",
+ "title": "Hoover",
+ "section": "leads",
+ "summary": "A detuned saw stack played low, whose pitch climbs two octaves and falls back on every note. The classic howling rave sound.",
+ "choose": "Take it for long, sparse notes that fill a whole bar with one gesture, in rave, hard trance and techno with a nineties colour. It is a poor choice for fast lines, since the climb needs time. For a chord hit take the rave stab, for a steady wide lead the unison supersaw lead, for a tearing sweep without pitch movement the sync lead.",
+ "why": "Many slightly detuned saws never move exactly together, so a fast glide smears into a howl instead of a clean siren. Because the pitch comes back down, the note still has a home pitch, and the ear hears one wailing voice and not a scale run.",
+ "steps": [
+  "Set a detuned saw stack with the side voices up, 7 voices, 15 to 30 cents outer detune, and transpose it one octave down.",
+  "Put an attack and decay envelope with sustain 0 on the pitch, depth 24 semitones, one way up.",
+  "Make the attack a little shorter than the decay: 150 ms up and 220 ms down to start with.",
+  "Give the level 0 to 5 ms attack, full sustain and 200 to 500 ms release, so that the note fades and does not stop dead.",
+  "Leave the filter open and lift the treble by 2 to 4 dB.",
+  "Send it to a large reverb of its own, without an echo.",
+  "Duck sound and reverb from the kick.",
+  "Write long notes with gaps. One or two in a bar are enough."
+ ],
+ "settings": [
+  {
+   "name": "Pitch envelope depth",
+   "sweet": "24 semitones",
+   "range": "12 to 36 semitones",
+   "below": "reads as a scoop, not a howl",
+   "above": "a siren, the home note is lost",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Attack of the pitch",
+   "sweet": "120 to 200 ms, a little shorter than the decay",
+   "range": "40 to 500 ms",
+   "below": "a chirp",
+   "above": "the howl arrives after the beat",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay of the pitch",
+   "sweet": "180 to 300 ms",
+   "range": "60 ms to 1 s",
+   "below": "a zap",
+   "above": "the note never settles",
+   "moves": "note length: at least a third of the note stays at the home pitch",
+   "basis": "estimate"
+  },
+  {
+   "name": "Register",
+   "sweet": "one octave under the lead register",
+   "range": "half an octave to two octaves under it",
+   "below": "a mere rumble while it climbs",
+   "above": "thin and shrill at the top of the climb",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Outer detune",
+   "sweet": "15 to 30 cents",
+   "range": "8 to 50 cents",
+   "below": "a clean slide, no smear",
+   "above": "pitch is lost",
+   "moves": "fewer cents with more voices",
+   "basis": "estimate"
+  },
+  {
+   "name": "Release",
+   "sweet": "200 to 500 ms",
+   "range": "80 ms to 2 s",
+   "below": "breaks off",
+   "above": "runs into the next note",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb",
+   "sweet": "2 to 4 s at 20 to 35 %",
+   "range": "1 to 8 s, 10 to 60 %",
+   "below": "small and dry, sounds like a preset",
+   "above": "washes out the climb",
+   "moves": "one reverb for this sound alone, no echo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "150 to 250 Hz",
+   "range": "100 to 400 Hz",
+   "below": "fights kick and bass",
+   "above": "the body is gone",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A tuner shows the written note for the last part of each note.",
+  "You hear one howl per note and no steps on the way.",
+  "Between the notes the reverb falls under the kick."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like a toy siren",
+   "cause": "too few voices or no detune",
+   "fix": "7 voices and at least 15 cents"
+  },
+  {
+   "hear": "Note ends in a click or a hole",
+   "cause": "no release",
+   "fix": "200 ms release or more"
+  },
+  {
+   "hear": "Busy and tiring",
+   "cause": "notes too close",
+   "fix": "long notes, leave half of the bars empty"
+  },
+  {
+   "hear": "Out of tune with the chord",
+   "cause": "the pitch is still falling when the next note comes",
+   "fix": "shorten the decay, or write longer notes"
+  },
+  {
+   "hear": "Muddy break",
+   "cause": "reverb of low saws",
+   "fix": "cut the lows before the reverb"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Fall only",
+   "change": "Attack 0, depth 12 to 24 semitones, decay 100 to 200 ms: the note drops in from above. Better for short hits. The numbers are our estimate."
+  },
+  {
+   "name": "Darker and lower",
+   "change": "One more octave down, no pitch envelope, low-pass of 12 dB: the same stack is then a reese. See reese-and-wobble."
+  },
+  {
+   "name": "One hoover as an answer",
+   "change": "A single long note every second bar in the gap of the main line. See call-and-response."
+  }
+ ],
+ "notes": [
+  "The depth, the octave and the order of attack and decay are taught. The times in ms are our estimate.",
+  "A pulse wave with moving width beside the saws gives the older, hollower type. Mix it in at 20 to 40 %, by our estimate."
+ ],
+ "related": [
+  "unison-supersaw-lead",
+  "rave-stab",
+  "pitch-envelopes",
+  "reese-and-wobble",
+  "sync-lead"
+ ],
+ "terms": [
+  "rave",
+  "howl",
+  "siren saw",
+  "pitch climb",
+  "wail",
+  "nineties"
+ ]
+}

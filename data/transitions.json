@@ -67,8 +67,8 @@
    "range": "50 to 105 %",
    "below": "no lift",
    "above": "runs away",
-   "moves": "close it on the beat",
-   "basis": "estimate"
+   "moves": "close it on the beat. 95 % holds a wash for several bars",
+   "basis": "once"
   },
   {
    "name": "Slice repeats, spacing",
@@ -182,12 +182,21 @@
   {
    "name": "Pitch glitch from tiny slices",
    "change": "For the last beats before a drop. Take the tail of a rendered lead, keep every second sixteenth and cut each to a different tiny length, 3 to 25 ms by our estimate. Repeat each slice end to end until its gap is full. A slice of 5 ms repeated is a tone of 200 Hz, so the lengths make the pitches. Off the grid is fine here. Swap the order by ear and set the last block to 1/64 on the grid, so that the groove locks before the drop. Equal lengths sound static. No take can be repeated exactly, so aim for the type."
+  },
+  {
+   "name": "Caught wash",
+   "change": "One short burst at the end of the bar into an echo with 95 % feedback, a reverb behind it. Then the lead or its filter goes down and stays down, while the caught echo runs on into the breakdown. Limiter behind it."
+  },
+  {
+   "name": "Drums through a heavy space",
+   "change": "The drum loop through a granular and reverb chain for the last 1 to 2 bars, then back to dry on the drop. Strong contrast for no writing. The length is our estimate."
   }
  ],
  "notes": [
   "Check both directions of a change. Moving to flat may flow while flat to moving needs a link.",
   "Slowing or speeding of anything (repeats, wobble, loop length) is understood by all listeners, since falling and rolling things behave like that.",
-  "For sweeps use the sample rate, since its mirrored tones move. For grit use bits."
+  "For sweeps use the sample rate, since its mirrored tones move. For grit use bits.",
+  "Print the output of a random effect chain, cut the good bars and set them beside the clean beat. Do not leave the chaos live over the track."
  ],
  "related": [
   "risers",
@@ -199,7 +208,8 @@
   "drum-rolls-and-fills",
   "delay-throws",
   "goa-arp",
-  "sync-lead"
+  "sync-lead",
+  "sliced-fills"
  ],
  "terms": [
   "fill",

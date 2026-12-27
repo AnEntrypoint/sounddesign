@@ -24,7 +24,9 @@
     "swell",
     "click",
     "snappy",
-    "envelope follower"
+    "envelope follower",
+    "sustain level",
+    "decay time"
    ]
   },
   {
@@ -581,6 +583,59 @@
     "scaling",
     "mapping",
     "knob"
+   ]
+  },
+  {
+   "slug": "multisampling",
+   "title": "Multisampled instruments",
+   "section": "synthesis",
+   "page": "synthesis/multisampling.html",
+   "data": "data/multisampling.json",
+   "summary": "A real instrument or a finished patch recorded note by note, at several strengths and with several takes of each, so that it plays like the original.",
+   "terms": [
+    "sampler",
+    "round robin",
+    "velocity layers",
+    "key switch",
+    "soundfont",
+    "sfz",
+    "release sample",
+    "key zones",
+    "music box"
+   ]
+  },
+  {
+   "slug": "additive-synthesis",
+   "title": "Additive synthesis and resynthesis",
+   "section": "synthesis",
+   "page": "synthesis/additive-synthesis.html",
+   "data": "data/additive-synthesis.json",
+   "summary": "A tone built from many single sines, drawn by hand or read from a recording. Level, pitch, decay and noise of each partial are free, so changes that need several filters elsewhere happen inside the oscillator.",
+   "terms": [
+    "partials",
+    "harmonics",
+    "resynthesis",
+    "sine bank",
+    "analysis",
+    "spectral oscillator",
+    "inharmonic",
+    "drawn spectrum"
+   ]
+  },
+  {
+   "slug": "wave-switching",
+   "title": "Wave switching inside the cycle",
+   "section": "synthesis",
+   "page": "synthesis/wave-switching.html",
+   "data": "data/wave-switching.json",
+   "summary": "One voice jumps between two waves within each cycle, or every few cycles. It gives FM-like edges, chopped noise and built-in rhythm without an FM stage or an effect.",
+   "terms": [
+    "chopped oscillator",
+    "duty",
+    "window",
+    "glitch oscillator",
+    "switched waves",
+    "digital edge"
    ]
   },
   {
@@ -1731,6 +1786,22 @@
    ]
   },
   {
+   "slug": "hoover",
+   "title": "Hoover",
+   "section": "leads",
+   "page": "leads/hoover.html",
+   "data": "data/hoover.json",
+   "summary": "A detuned saw stack played low, whose pitch climbs two octaves and falls back on every note. The classic howling rave sound.",
+   "terms": [
+    "rave",
+    "howl",
+    "siren saw",
+    "pitch climb",
+    "wail",
+    "nineties"
+   ]
+  },
+  {
    "slug": "evolving-pad",
    "title": "Evolving pad",
    "section": "space",
@@ -2229,6 +2300,25 @@
    ]
   },
   {
+   "slug": "sliced-fills",
+   "title": "Sliced fills and beat repeats",
+   "section": "fx",
+   "page": "fx/sliced-fills.html",
+   "data": "data/sliced-fills.json",
+   "summary": "A finished loop is cut into equal slices, and each slice gets its own place, loop length, filter or pan. Out comes a stutter or fill that is related to the part it came from.",
+   "terms": [
+    "stutter",
+    "beat repeat",
+    "slicer",
+    "glitch fill",
+    "retrigger",
+    "chop",
+    "buffer",
+    "re-sequence",
+    "ratchet"
+   ]
+  },
+  {
    "slug": "distortion-chains",
    "title": "Distortion chains",
    "section": "mix",
@@ -2458,6 +2548,24 @@
    ]
   },
   {
+   "slug": "multi-tap-echo",
+   "title": "Multi-tap echo and tape loops",
+   "section": "mix",
+   "page": "mix/multi-tap-echo.html",
+   "data": "data/multi-tap-echo.json",
+   "summary": "One loop of delay read at several places. The row of taps is a sequencer, a cloud or a slowly decaying tape loop, depending on how the taps are spaced and how much is fed back.",
+   "terms": [
+    "tape loop",
+    "multitap",
+    "heads",
+    "taps",
+    "ambient loop",
+    "tape echo",
+    "ping-pong",
+    "self-running texture"
+   ]
+  },
+  {
    "slug": "psytrance-grid",
    "title": "The psytrance grid",
    "section": "music",
@@ -2654,6 +2762,23 @@
     "loop techno",
     "arrangement",
     "tech house"
+   ]
+  },
+  {
+   "slug": "adaptive-game-music",
+   "title": "Music that follows a game",
+   "section": "music",
+   "page": "music/adaptive-game-music.html",
+   "data": "data/adaptive-game-music.json",
+   "summary": "Small synth voices driven by lists of notes and by values from the game, such as speed or place. The music is made while it plays and never needs a loop point.",
+   "terms": [
+    "game audio",
+    "procedural",
+    "interactive",
+    "generative",
+    "reactive",
+    "speed",
+    "zone"
    ]
   },
   {

@@ -156,6 +156,10 @@
   {
    "name": "Printed pluck arp with slides",
    "change": "Two oscillators, only ONE of them with unison and sync at 35 to 45 %, so the other stays firm. Filter on a second envelope: sustain 0, short decay, 80 to 180 ms. A minor triad and the same triad an octave higher, arpeggiator downwards, so the run covers two octaves. In the third round the fifth goes up a semitone. Now print the arpeggiator to notes, switch it and any transposition off and check that it sounds the same. Mute some notes at random for the groove, make every second or third note of one pitch longer, then one voice with 60 to 120 ms glide: long notes slide into the next, short ones stay plucked. With several voices the same edit only blurs. Decay and glide are our estimate."
+  },
+  {
+   "name": "Accents by odd modulation length",
+   "change": "Keep the notes at 16 steps and loop another row, 6 or 14 steps, on colour, cutoff or a gate. Step it on by each PLAYED note and not by the clock, and it follows the rhythm of the melody. Send it to colour and not to pitch if the tune must stay clear."
   }
  ],
  "notes": [
@@ -165,7 +169,9 @@
   "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
   "Climb in small steps. A line that goes fifth, sixth, seventh, octave makes the ear wait for the top note. A straight jump to the octave gives it away.",
   "An arp holds a track together, so keep it in the scale. Short effects may leave it.",
-  "An arpeggiator left alone sounds mechanical. Gaps make the rhythm, so print it and take notes out."
+  "An arpeggiator left alone sounds mechanical. Gaps make the rhythm, so print it and take notes out.",
+  "Draw an arpeggio as a contour, low, high, middle, and let the held chord fill it. A new chord then keeps the identity of the riff.",
+  "Pan, bend and colour written per note in small amounts make a line feel played. Set them so that you only notice when they are switched off."
  ],
  "related": [
   "unison-supersaw-lead",

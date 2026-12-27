@@ -179,7 +179,9 @@
   "A saw played far below its useful range and then high-passed gives dense, quirky mids and highs with no bass to clash. The EQ may stand anywhere in the chain, also in front of a distortion.",
   "If a new part seems a little off, compare its key with the bass before you touch the EQ. Transposing it often settles it at once.",
   "EQ twice: the ring of a sound before echo and reverb, or they multiply it, and the balance of the mids after heavy processing. Before you render take only the lowest lows off and leave the big EQ for the audio.",
-  "Solo EQ is a first guess. Set the low cut again when the sound lies on the kick and all plays."
+  "Solo EQ is a first guess. Set the low cut again when the sound lies on the kick and all plays.",
+  "An ordinary EQ turns the phase round the place it lifts. On a kick, a bass or layers you aligned by hand the sum then changes. Do tone changes before the alignment, or use a spectral tool that changes height and not time. That one costs delay and may ring.",
+  "Put two parts as two curves in one analyser. Overlaps and gaps show at once, better than looking at one after the other."
  ],
  "related": [
   "levels-and-loudness",

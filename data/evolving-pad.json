@@ -177,6 +177,18 @@
   {
    "name": "Reese below, pure tones on top",
    "change": "A big atmosphere built by band. Low: a detuned reese, two saws 10 to 25 cents apart, low-pass at 200 to 400 Hz. Mids: related reese layers, high-passed at 250 Hz. Top: something quite different, for example sine tones that wander in pan, one turn in 4 to 12 s. A moving filter only on the top layer. The slow beating below and the pure moving tones above are the contrast. Listen to the top alone with its filter open and judge its movement. The numbers are our estimate."
+  },
+  {
+   "name": "Drawn table with random drift",
+   "change": "A table of a few drawn cycles, a sine first, then two or three of your own. 9 unison voices spread wide, random pitch drift for each voice, 3 to 10 cents. A clean sine beside it at the note or an octave up, which holds the pitch where the table loses it. Slow LFO on the position, moderate depth, another on the low-pass. Reverb. The drift hides the hollow comb sound that complex waves get in unison. The cents are our estimate."
+  },
+  {
+   "name": "Big supersaw pad with hidden slides",
+   "change": "One detuned saw stack, side voices up. Low-pass set low, key tracking on, so that each chord note has its own opening. Attack and release of the level near the maximum, 3 to 6 s. The filter envelope rises a little faster than the level and sinks to a lower sustain while the note holds: it opens, then slowly closes. A trace of LFO on pitch, a second slow one on the cutoff. Glide in poly mode, a little SHORTER than the attack, so that the slides hide in the fade-in. Move the top note of the chord. Chorus, echo, several long soft reverbs. You feel movement and hear no slide. The seconds are our estimate."
+  },
+  {
+   "name": "One voice slides over the chord",
+   "change": "Load the same pad twice and split the keys just above the chord, near F3. Below: the chord, several voices. Above: one voice, legato, long glide of 300 ms to 1 s, or an octave higher. The chord stands and one singing line of the same tone moves over it. The glide time is our estimate."
   }
  ],
  "notes": [
@@ -186,7 +198,8 @@
   "Placing the chord wide, with the tight interval at the top, makes it bigger than more unison does.",
   "Browsing pads: switch off their own effects first, so you hear the bare sound.",
   "Low cut before the last common reverb, not behind it.",
-  "Save each stage you like before you go on. The first good version is easily lost under the second."
+  "Save each stage you like before you go on. The first good version is easily lost under the second.",
+  "Give level and cutoff two separate envelopes. With a shared one the brightness follows the loudness exactly, and the pad does not breathe."
  ],
  "related": [
   "filter-table-pad",
@@ -196,7 +209,10 @@
   "drone",
   "reverb-choices",
   "lfo-shapes",
-  "wavetables"
+  "wavetables",
+  "additive-synthesis",
+  "multi-tap-echo",
+  "multisampling"
  ],
  "terms": [
   "pad",

@@ -95,7 +95,7 @@
    "range": "0 to 60 %",
    "below": "like one machine",
    "above": "loose, late notes",
-   "moves": "envelope times, cutoff and pan",
+   "moves": "envelope times, cutoff and pan. Tuning is the exception: 0 to 3 cents, see staggered-voice-pad",
    "basis": "ours"
   },
   {
@@ -210,7 +210,8 @@
   "Detune in cents beats faster on higher notes. If a part covers three octaves, let detune fall with pitch.",
   "A chorus with frozen rate gives a similar static thickness with less loss of attack, see modulation-effects.",
   "Hyper-wide stacks are poor main leads in a dense track. They read as background.",
-  "On a sine unison is no thickness but a rhythm: two sines a little apart swell and fade. Detune sets the speed, voices and spread the shape. See the sine stack in evolving-pad."
+  "On a sine unison is no thickness but a rhythm: two sines a little apart swell and fade. Detune sets the speed, voices and spread the shape. See the sine stack in evolving-pad.",
+  "Little detune is close to one hard saw and pierces, much detune is broad and soft. Two layers with different detune do both jobs. The narrow one may be the louder, for a lead that cuts, or the quieter, as an edge on a wide stack. Both are taught."
  ],
  "related": [
   "wide-lead",

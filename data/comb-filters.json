@@ -181,6 +181,10 @@
   {
    "name": "Loop as player",
    "change": "A percussion loop with its floor gated strikes the comb, notes come from the bass line an octave or more up. The loop says when, the notes say which."
+  },
+  {
+   "name": "String from two filters in a row",
+   "change": "Any oscillator into a band-pass, then into a comb with its feedback near full. A short envelope with sustain 0 opens only the LEVEL into the comb, so the oscillator is just the pick and the whole tail is the comb. Amp release 2 to 5 s. One slow LFO, shared by all voices, moves the comb pitch by a few cents. Seconds and cents are our estimate."
   }
  ],
  "notes": [
@@ -188,7 +192,10 @@
   "The best place to modulate is in front of the comb: pitch, filter or frequency shift of the source changes the tone and can never be out of tune.",
   "A comb after a glitch chain pulls it into the key at about 30 % wet.",
   "Saw-like and square-like resonators are just the two signs of the feedback. The saw one clicks more, the square one is hollow.",
-  "An echo with sync off, very short, both sides linked and its feedback high but never at 100 % is a comb: any dry blip turns into metal percussion. See synth-percussion."
+  "An echo with sync off, very short, both sides linked and its feedback high but never at 100 % is a comb: any dry blip turns into metal percussion. See synth-percussion.",
+  "If a comb with much feedback seems dead lengthen the amp release first. Then shorten the source and not the tail.",
+  "One LFO for all voices gives a common movement, one per voice a loose, wide one.",
+  "A small offset between the left and right comb, 2 to 10 cents by our estimate, beats like unison. A large one gives two notes."
  ],
  "related": [
   "string-models",

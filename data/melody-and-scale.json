@@ -225,7 +225,11 @@
   "A sequencer with equal steps and few options brings a good pattern faster than an open piano roll. Scroll to an octave where you see no note names and enter by feel. Record each good loop as notes before you go on.",
   "Show a long line in steps over 16 bars: three notes, four, three again, then all of it. The listener half knows the end, so it feels right.",
   "Echoes of notes from one scale overlap to chords. One foreign note clashes in the tail.",
-  "The chord part can also feed its own arpeggio: its notes in 1/16 or 1/32 over a few octaves, with echo, printed."
+  "The chord part can also feed its own arpeggio: its notes in 1/16 or 1/32 over a few octaves, with echo, printed.",
+  "Write in C and shift the whole player or channel, +7 for G. Transposing clip by clip ends in mistakes.",
+  "Let the keys choose where a sequence STARTS, restart on, while the pitch stays. Jamming then gives phrases that are always in key. Start on the next quarter for loose playing, on the next bar or two for a safe stage.",
+  "Colour the notes by name and show the notes of the scale: from far off you see how often root and third return, and wrong notes stand out.",
+  "Playing keys that transpose a running pattern of three notes works as an arpeggiator."
  ],
  "related": [
   "quantised-slide-lead",

@@ -103,7 +103,7 @@
    "range": "any length except 4, 8 and 16",
    "below": "loops drift too fast to follow",
    "above": "the difference is not noticed",
-   "moves": "12 against 16 meets again after 48 steps",
+   "moves": "12 against 16 meets again after 48 steps, 14 against 16 after 112",
    "basis": "several"
   },
   {
@@ -215,7 +215,9 @@
   "Keep pitch and trigger in two separate loops. The same notes under another gate are a new phrase, and with unequal lengths each note falls on another hit at every round while the pace stays even.",
   "Gates of odd length and very small random changes of their decay and sustain never repeat exactly. That suits goa, which builds without an end.",
   "Change the length of a loop over the track, for example from 16 steps to 6. The line develops slowly without a new note and falls back in line every few bars.",
-  "Hats and arpeggio must share the swing of the sixteenths, or they rub."
+  "Hats and arpeggio must share the swing of the sixteenths, or they rub.",
+  "An odd gate mixed below 100 % shifts the accents and keeps the melody whole.",
+  "Odd loop lengths suit leads and arps over a firm kick and bass. Leave the bass in four."
  ],
  "related": [
   "percussion-loops",

@@ -134,6 +134,14 @@
   {
    "name": "Three voices from one chance source",
    "change": "Low and rough: a saw drives the frequency of a sine an octave or more below, a square of the same oscillator restarts it so the pitch holds, and a random value sets the FM depth of each note. High and clean: a sine, a short one-shot envelope on another trigger, an echo with random time. Behind both: the whole mix through a granular player whose four main settings follow random values, about half wet. Other register, other envelope, same notes."
+  },
+  {
+   "name": "Cloud of a held chord",
+   "change": "Hold many notes and let an arpeggiator pick them at random, very slowly, 1/2 to 2 notes a second by our estimate, each with a random colour. A random generator that is always in key."
+  },
+  {
+   "name": "Sequence that changes its body",
+   "change": "A noise burst into a resonator bank as in modal-resonators. A row of 6 values moves on by one with each played note and sets the blend of two bodies. A many-pointed envelope with its own loop points, its shapes morphed by a second row, moves the rest. Low-pass of 18 dB behind the bank, a quiet sine an octave below if it needs a floor, echo, then a grainy reverb. Six values over a 4/4 pattern shift at every round."
   }
  ],
  "notes": [
@@ -145,7 +153,9 @@
   "Keep a mute and a low output level in front of the speakers while you patch, and look at a modulation on a scope before you listen.",
   "Lock all chance to the tempo: gates, decays and cutoffs then sit in the groove. Judge it over kick and bass, not alone. If it is too loose, take evenly spread hits for the gates and leave only the tone to chance.",
   "On a modular: split clock and pitch once at the start, so each later module gets them without unplugging. A passive split is fine for gates. A pitch voltage drops with each passive split and goes out of tune, so use a buffered one.",
-  "Listen with echo and reverb on the monitor path, but record the dry signal. You hear the final space and can still change it."
+  "Listen with echo and reverb on the monitor path, but record the dry signal. You hear the final space and can still change it.",
+  "Let parts react to each other: the output level of one stage moves a setting of another, or the clock of one times the next. It is livelier than one LFO on all.",
+  "A whole track in one patch, kick, clap, cymbal and line from one held note, is a good exercise: every drum is an oscillator, an envelope and a source of rhythm. It is hard to mix."
  ],
  "related": [
   "random-per-note",
@@ -154,7 +164,10 @@
   "glass-textures",
   "polyrhythm-and-swing",
   "resampling-and-freezing",
-  "forest-bubble-line"
+  "forest-bubble-line",
+  "adaptive-game-music",
+  "multi-tap-echo",
+  "wave-switching"
  ],
  "terms": [
   "self-playing",

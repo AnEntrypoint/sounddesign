@@ -186,6 +186,14 @@
   {
    "name": "Sparkle by arpeggio",
    "change": "A saw arpeggio lies quietly on top of a held sound: one or two octaves up, sixteenths, 12 to 18 dB under it by our estimate. It gives the still sound a fine moving texture."
+  },
+  {
+   "name": "Morph through four leads",
+   "change": "Four raw lead shapes, one croaky, one FM, two others, all on the same note, octave and loudness matched, their own filters, LFOs, echo and reverb off. Each goes through its own band-pass, resonance slightly up, key tracking low, base about 260 Hz, sweep up to about 90 semitones on a bent curve. One control fades from one to the next and drives the filters at the same time: the outgoing layer sweeps up while the next one comes down into place. Let the last curve start a little late. Behind the sum: gain, a limiter set to the level of the quietest dips, a dotted 1/4 echo, reverb. For long held notes over many bars. Move the control more slowly than the notes."
+  },
+  {
+   "name": "Two waves in turn",
+   "change": "Square and saw, never together. A row of 32 random on and off steps switches A, the same row inverted switches B. The band-pass or low-pass is switched OFF on each third or fourth note: the full tone is the accent. Chorus on some notes only, phaser on others, from the same steps. A held random value on the decay. Question and answer inside one patch, no automation. Lengths of 3, 4 and 5 steps keep it from repeating soon. Keep the bass out of it."
   }
  ],
  "notes": [
@@ -198,7 +206,9 @@
   "Why a lead disappears: too much echo and reverb smears its start, or other plucks sound at the same moment and draw the ear. First move or thin the plucks, then take effect away, and only then add an attack.",
   "A narrow band-passed lead leaves holes as it moves. A quiet unison saw through a high-pass fills them. With a high-pass there both layers never vanish at once.",
   "Copy a recorded sweep to the second layer, then reduce its range and move its centre. Full travel on a high-pass empties the sound.",
-  "Repeat a catchy line with a second sound for the build-up. The listener knows it already, and it feels bigger."
+  "Repeat a catchy line with a second sound for the build-up. The listener knows it already, and it feels bigger.",
+  "For a morph strip every layer of its own effects. One filter movement, one limiter and one room behind the sum, or tails and LFOs clash and you hear four sounds.",
+  "A finished sound is raw material too: remove modulation, filter and space, look at the bare shape and build on it. Write down which one it was."
  ],
  "related": [
   "wide-lead",

@@ -86,6 +86,15 @@
    "above": "no harm at this end",
    "moves": "small for leads, an octave for a dramatic turn",
    "basis": "once"
+  },
+  {
+   "name": "Low-pass slope",
+   "sweet": "12 dB per octave",
+   "range": "12 to 24 dB per octave",
+   "below": "raw saws on top",
+   "above": "dark, the movement is no longer heard",
+   "moves": "the soft slope lets the moving mids through above the low end",
+   "basis": "once"
   }
  ],
  "right": [
@@ -140,6 +149,18 @@
   {
    "name": "Moving table",
    "change": "Sweep a dispersed saw through filters, clipping and dispersion, render it each time into a table, keep about ten different frames and move the position. The motion is then part of the oscillator."
+  },
+  {
+   "name": "Supersaw reese",
+   "change": "A supersaw two octaves down, no pitch envelope, low-pass of 12 dB with a low cutoff, treble down. One voice, legato, 40 to 100 ms glide, one long note. Ducked by the kick. It comes in too loud, so start 6 dB lower. Glide and level are our estimate."
+  },
+  {
+   "name": "Physical reese",
+   "change": "Noise feeds tuned resonators without a break, in two layers. A drawn curve in each note, not one LFO for all, opens the level of the noise, so every hit has its own swell. Another row moves the inharmonicity of the upper layer by a few percent."
+  },
+  {
+   "name": "Groove and free sweep on one control",
+   "change": "See the wobble that hands over in macros-and-playable-range: the LFO works while the control is down and lets go as soon as you turn it."
   }
  ],
  "notes": [
@@ -152,7 +173,8 @@
   "bass-sub-and-harmonics",
   "lfo-shapes",
   "techno-growl-lead",
-  "distortion-chains"
+  "distortion-chains",
+  "hoover"
  ],
  "terms": [
   "reese",

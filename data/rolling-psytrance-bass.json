@@ -10,7 +10,7 @@
   "Put the start point at the beginning of the cycle. With a saw drawn as an upward ramp this is 0 degrees. With a saw that falls, start a few degrees before the jump.",
   "Transpose so that the lowest harmonic of the root lies between 40 and 50 Hz.",
   "Send it through a low-pass of 18 dB per octave, resonance 0 %, key tracking 100 %, base cutoff at the note itself. The sweep then always ends on the fundamental and never closes below it.",
-  "Add envelope A (body) to the cutoff: attack 0 ms, decay about the length of the sixteenth, sustain 0 to 30 %, depth about 3 octaves.",
+  "Add envelope A (body) to the cutoff: attack 0 ms, decay about the length of the sixteenth, sustain 15 to 20 %, depth about 3 octaves.",
   "Add envelope B (bite) to the same cutoff: attack 0 ms, decay about 15 ms, sustain 0, depth about 1.5 octaves, upward only.",
   "Shape the level with one tempo-synced curve exactly one sixteenth long: full at once, rounded body, zero at the end. Smoothing off. No release stage is needed.",
   "Write three equal sixteenths after each kick on the root. Leave the sixteenth of the kick empty.",
@@ -24,7 +24,7 @@
    "range": "37 to 73 Hz, D to D",
    "below": "small speakers lose the line",
    "above": "no weight, reads as a low lead",
-   "moves": "key of the track. Two answers are taught: 40 to 50 Hz, and the middle of the octave from D to D, near A at 55 Hz",
+   "moves": "key of the track. Three answers are taught: 40 to 50 Hz; E, F, F sharp or G, 41 to 49 Hz, as the safe keys with F or F sharp to start; and the middle of the octave from D to D, near A at 55 Hz. Lower than E many systems can not follow, higher the bottom loses power",
    "basis": "several"
   },
   {
@@ -92,12 +92,12 @@
   },
   {
    "name": "Body sustain",
-   "sweet": "0 to 30 %",
+   "sweet": "15 to 20 %",
    "range": "0 to 50 %",
    "below": "very punchy, little tone",
    "above": "buzzes through, less attack",
-   "moves": "lower for punch, higher for body",
-   "basis": "estimate"
+   "moves": "start at 20 %. 15 % gives more punch and less body, 30 % is round and longer",
+   "basis": "once"
   },
   {
    "name": "Level curve length",

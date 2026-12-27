@@ -154,7 +154,8 @@
   "For stereo field takes listen to left and right alone. Copy the more direct side to both: mono-safe and drier than a sum of both.",
   "To find where a found sound ends, raise the display gain: large round waves are the object, small spiky ones are the room. Cut where they turn spiky.",
   "Steady the pitch of a found sound only as far as needed. A little drift and the untouched transient keep it alive.",
-  "A bed made from the lead of the track hints at that lead when it plays in the intro."
+  "A bed made from the lead of the track hints at that lead when it plays in the intro.",
+  "How you hold an object is part of its sound: every point of contact damps it. Hold it with little skin or through rubber, or grip it on purpose for a short dry hit."
  ],
  "related": [
   "granular-cloud-pad",

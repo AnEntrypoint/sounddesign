@@ -195,6 +195,10 @@
   {
    "name": "String in an even rhythm, drive first",
    "change": "The same string into a distortion, THEN the filter, then the level. Hits spread evenly by rule over 16 steps, 5 or 7 of them, open the level directly: more order than random gates. Random values on the tone of the string and on the cutoff. Compression last. Drive in front of the filter gives grit that can still be darkened. The number of hits is our estimate."
+  },
+  {
+   "name": "Long plastic tube",
+   "change": "The same strike into a tube model in place of a string, open or closed at the end, no brightness control, ring 200 to 600 ms by our estimate, arpeggiator on it. Closed is hollow and an octave lower."
   }
  ],
  "notes": [

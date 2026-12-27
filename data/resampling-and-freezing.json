@@ -188,7 +188,9 @@
   "Print dry and with echo, cut both files at the same places and alternate the pieces.",
   "Performed takes usually get better towards the end. Record minutes and listen from the back.",
   "A patch with chance in it: print several full passes, keep the best and swap between them in the arrangement.",
-  "With or without the echo in the print? Without it when pieces will be moved, reversed or chopped. With it when the point is to cut the tail to dead silence, or to reverse and slice the tail itself. A live echo rings over every gap."
+  "With or without the echo in the print? Without it when pieces will be moved, reversed or chopped. With it when the point is to cut the tail to dead silence, or to reverse and slice the tail itself. A live echo rings over every gap.",
+  "Sketch by recording: a found sound, trimmed, reversed and pitched down, is new material within a minute. Lower pitch makes the source seem bigger. Speed counts more than quality at this stage.",
+  "Several start points in one recording, played as a sequence, put a drum take in a new order on the spot."
  ],
  "related": [
   "one-sample-many-sounds",
@@ -197,7 +199,8 @@
   "variation-over-bars",
   "finishing",
   "reverse-and-swell",
-  "generative-patches"
+  "generative-patches",
+  "sliced-fills"
  ],
  "terms": [
   "bounce",

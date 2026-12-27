@@ -144,12 +144,17 @@
   {
    "name": "Crusher in a rhythm",
    "change": "Move the rate by the same random steps as the pitch, keep the mix low and open it by a step pattern of another length than the main gate. The dry part keeps its rhythm, the dirt adds a second one. See forest-bubble-line."
+  },
+  {
+   "name": "Drum debris from a codec",
+   "change": "A running beat into a codec degrader, which imitates a file of very low bit rate, 8 to 32 kbit/s by our estimate, and is no rate reducer. BEHIND it a splitter that keeps only the tonal or only the percussive part. The watery errors of the codec are thus sorted into tones and ticks, and a drum loop is effect material. Print and cut."
   }
  ],
  "notes": [
   "Don't mix an 8-bit sound with smooth high-definition ones unless the contrast is the idea.",
   "Sample rate reduction may be printed into the sound. Room effects should be added later in the place where it is used.",
-  "Downsample first for a sound that sings, lower bits first for a sound that spits."
+  "Downsample first for a sound that sings, lower bits first for a sound that spits.",
+  "As an entrance: automate the rate reducer from strong to clean, like a filter that opens. As a constant effect on a loop keep it light and lift the highs behind it with an EQ."
  ],
  "related": [
   "crushed-formant-squelch",

@@ -179,7 +179,8 @@
   "If overlaps give chords instead of slides, the voice count is not 1.",
   "A very short amp decay hides every slide. More glide needs more sustain.",
   "Put slides on a fixed place, for example only from the first note of every second beat, and leave the other notes apart. The ear learns where the bend comes and waits for it.",
-  "Glide or a drawn pitch curve? Glide for lines whose intervals change, since the notes set start and end. A curve locked to the tempo for one gesture that repeats and must land in time at any tempo."
+  "Glide or a drawn pitch curve? Glide for lines whose intervals change, since the notes set start and end. A curve locked to the tempo for one gesture that repeats and must land in time at any tempo.",
+  "In a pad with glide keep the glide a little shorter than the attack: the slides hide in the fade-in. See evolving-pad."
  ],
  "related": [
   "glide-lead",

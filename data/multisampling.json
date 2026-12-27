@@ -1,0 +1,178 @@
+{
+ "slug": "multisampling",
+ "title": "Multisampled instruments",
+ "section": "synthesis",
+ "summary": "A real instrument or a finished patch recorded note by note, at several strengths and with several takes of each, so that it plays like the original.",
+ "choose": "Take it when a real tone must carry a melody, or when a patch is too heavy to run live. For one hit or one texture a single file is enough, see one-sample-many-sounds. If only the attack has to be real, record that and let a synth hold the note.",
+ "why": "A harder stroke changes the spectrum and not only the level, and no player repeats a note exactly. One stretched file has neither: it changes size with pitch and repeats like a machine.",
+ "steps": [
+  "Choose about 6 notes over the playing range, 3 to 4 semitones apart if the sound is bright, up to 7 if it is soft.",
+  "Record each at 4 strengths and 4 times. That makes 96 files for 6 notes.",
+  "Name every file at once with note, strength and take, such as F4_dyn2_rr3. Loading is then automatic.",
+  "Trim the start, tune each file to 5 cents, keep the level differences between the strengths.",
+  "Load them with the right root notes. Stretch each file up and down to the middle between neighbours.",
+  "Let velocity choose the strength, and random or a fixed order choose the take.",
+  "For held notes set a loop well inside the steady part with a cross-fade.",
+  "Add echo and reverb behind the sampler, not in the files.",
+  "Play a scale, then one note eight times. No jump in tone, no two equal hits."
+ ],
+ "settings": [
+  {
+   "name": "Distance between recorded notes",
+   "sweet": "3 to 4 semitones",
+   "range": "1 to 7 semitones",
+   "below": "more work, no gain",
+   "above": "stretched and small or giant",
+   "moves": "soft layers get by with root and fifth of each octave",
+   "basis": "estimate"
+  },
+  {
+   "name": "Strength steps",
+   "sweet": "4",
+   "range": "1 to 8",
+   "below": "harder is only louder",
+   "above": "work for differences nobody hears",
+   "moves": "sustained tones gain most",
+   "basis": "once"
+  },
+  {
+   "name": "Takes of each",
+   "sweet": "4",
+   "range": "1 to 8",
+   "below": "machine gun",
+   "above": "large set",
+   "moves": "percussion gains most",
+   "basis": "once"
+  },
+  {
+   "name": "Notes for a soft layer",
+   "sweet": "2 in each octave, root and fifth",
+   "range": "1 to 4",
+   "below": "tone changes over the keys",
+   "above": "no gain",
+   "moves": "bright sources need more",
+   "basis": "once"
+  },
+  {
+   "name": "Loop start and end",
+   "sweet": "well inside the sound, 20 to 80 % of the length",
+   "range": "after the attack to before the fade",
+   "below": "the attack repeats",
+   "above": "the loop pulses at the fade",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Cross-fade of the loop",
+   "sweet": "50 to 300 ms",
+   "range": "10 ms to half of the loop",
+   "below": "a click or a pulse",
+   "above": "movement is blurred",
+   "moves": "long loops take more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sound at key release",
+   "sweet": "12 to 24 dB under the note",
+   "range": "8 to 36 dB under it",
+   "below": "cannot be heard",
+   "above": "a second note",
+   "moves": "make the amp release longer, or it stays silent",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tuning of each file",
+   "sweet": "within 5 cents",
+   "range": "within 15 cents",
+   "below": "dead, no life lost at 0",
+   "above": "sour chords",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A scale has no step where one file gives way to the next.",
+  "Eight equal notes sound like a player.",
+  "Soft and hard differ in tone at equal loudness."
+ ],
+ "faults": [
+  {
+   "hear": "Some notes are wrong",
+   "cause": "the import sorted files by the alphabet and not by pitch",
+   "fix": "names with note names or numbers, check the lowest and highest key"
+  },
+  {
+   "hear": "Fast repeats sound like a loop",
+   "cause": "a fixed order of 4 over sixteenths",
+   "fix": "random choice, or 5 takes"
+  },
+  {
+   "hear": "Sustain control does nothing",
+   "cause": "a pluck or one-shot has no held part",
+   "fix": "use attack and release only, or add a looped layer"
+  },
+  {
+   "hear": "The release noise is not heard",
+   "cause": "the voice is already closed",
+   "fix": "longer amp release"
+  },
+  {
+   "hear": "Files are lost later",
+   "cause": "mapping and sounds stand in different places",
+   "fix": "export both into one new, empty folder"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Six note flute",
+   "change": "6 notes, 4 strengths, 4 takes, stretched to the middle between neighbours, echo and reverb behind. Natural enough for a lead."
+  },
+  {
+   "name": "Halo under a music box",
+   "change": "Record some held notes of a pluck itself, root and fifth over several octaves, about C0 to G4, with its reverb on, and normalise them. Stretch each extremely, 10 to 50 times, with a smearing stretcher until only a cloud of its partials is left. Load the cloud under the dry pluck on the same keys, loop it inside with a cross-fade. Attack 0.2 to 1 s, release 1 to 4 s, both with an adjustable bend. Two level controls, pluck and halo. The pad has the tuning and colour of the pluck, since it is the pluck. Stretch and times are our estimate."
+  },
+  {
+   "name": "Other sound for hard hits",
+   "change": "Soft notes play breath, hard ones an overblown tone, or two unrelated sounds. Strength alone then makes a track expressive."
+  },
+  {
+   "name": "Styles on switch keys",
+   "change": "Groups for legato, staccato, very short and flutter, chosen by keys in the octave below the range. One hand picks the style, the other plays. A change within a phrase gives more life than a filter move."
+  },
+  {
+   "name": "Real front, synthetic body",
+   "change": "The recording for the attack, a table or grains for body and tail. Fade the recording out over 50 to 200 ms, by our estimate."
+  },
+  {
+   "name": "Chords from a voice that has only one",
+   "change": "Record one or two notes of a flute, a reed, a mono synth or a modular patch and play chords with them. The quickest way to hear a mono patch as a pad."
+  }
+ ],
+ "notes": [
+  "Three levels of realism, to be added in this order until it is enough: several notes, several strengths, several takes.",
+  "Random takes suit melodies. A fixed order never plays the same file twice in a row, but the ear may find the cycle.",
+  "For a raw sound and its treated version two levels or one mix control play better than a menu. Keep a menu for sounds that have nothing to do with each other.",
+  "Two layers under one set of controls need the same range and right root keys. Group them, so that one control moves both.",
+  "Set the times of an envelope first and its bend after. The same times with another bend feel faster or slower.",
+  "Play a C, read the tuner and correct before you add random pitch: a file recorded in D needs -2 semitones, one in G +5 or -7. Write the key into the name.",
+  "Save numbered versions before each change of the mapping."
+ ],
+ "related": [
+  "one-sample-many-sounds",
+  "velocity-and-ghost-notes",
+  "bowed-and-blown-tones",
+  "bells-and-mallets",
+  "resampling-and-freezing"
+ ],
+ "terms": [
+  "sampler",
+  "round robin",
+  "velocity layers",
+  "key switch",
+  "soundfont",
+  "sfz",
+  "release sample",
+  "key zones",
+  "music box"
+ ]
+}

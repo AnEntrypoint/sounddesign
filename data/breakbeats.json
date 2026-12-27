@@ -23,7 +23,7 @@
    "range": "8 to 64",
    "below": "cannot be reordered finely",
    "above": "attacks and tails fall apart",
-   "moves": "use transient slicing for loose playing",
+   "moves": "use transient slicing for loose playing. 64 for a busy percussion loop, 16 for a melodic one",
    "basis": "once"
   },
   {
@@ -159,13 +159,37 @@
   {
    "name": "Dirty sine for it",
    "change": "A sine with a few voices, moved by FM, much glide, heavy distortion, some highs off, and beside it a clean sub straight to the output, since a driven sine loses its lowest tone. It answers a plainer retro bass. FM depth 10 to 40 %, glide 80 to 200 ms, by our estimate. See fm-bass."
+  },
+  {
+   "name": "Own speed for the snares",
+   "change": "Slow the whole break down by 10 to 30 %, so that the kicks gain weight. A value per slice then raises the speed for the snares only: they keep their high, snappy pitch. One amp envelope over all slices. Kick and snare are tuned apart though they come from one file. For breakbeat and breakcore. The percent are our estimate."
+  },
+  {
+   "name": "Ratchets from held notes",
+   "change": "Every slice loops as long as its note is held. A value per slice raises its speed: a shorter loop, faster repeats and a higher pitch. A second value pulls the loop end in for tighter rolls. Sustain up, so that the fast ones keep sounding. Write a longer note where a roll shall stand. No extra notes needed."
+  },
+  {
+   "name": "Own metal pitch for each slice",
+   "change": "An echo behind the sampler, some feedback and mix. A value per slice moves its time within a small range of 1 to 15 ms, so each slice rings on another note. Works best with fast slices. A wide range of times sounds like dub echoes in place of metal. The ms are our estimate."
+  },
+  {
+   "name": "Random comb hits by send",
+   "change": "The break sliced, played faster. Send one: ping-pong at dotted 1/8 with much feedback. Send two: a comb filter whose pitch takes a new random value on each note, or drifts by a slow chaos. Two rows of one bar choose which slices go where. The dry break stays whole."
+  },
+  {
+   "name": "Fixed skeleton, free middle",
+   "change": "Two copies of the same sliced break. Copy one plays only kick and snare and is never touched. Copy two plays all the rest: randomise its slices, effects and movement as far as you like. The listener keeps the backbeat, so anything may happen in between."
   }
  ],
  "notes": [
   "Reverse and forward loop per step give fills without new samples.",
   "Old fast breaks and sped-up voices come from short sampler memory: sounds were recorded fast to fit. Working inside that limit leads to that style.",
   "A sub oscillator under the slices replaces a weak recorded kick.",
-  "Shorten the ends of all samples until none runs over the snare. That alone tidies a groove."
+  "Shorten the ends of all samples until none runs over the snare. That alone tidies a groove.",
+  "How to find the slices: the grid for programmed loops, transients for played ones, pitch changes for a piano or a melody. Set the sensitivity just under the highest peaks, then delete false slices and add missing ones by hand.",
+  "One sampler with all slices beats one sampler per slice: envelope, speed and filter change for the whole break in one move, with exceptions drawn on top. Separate pads only when each hit needs its own effects.",
+  "Stop at the end of the slice for tight chops, play on to the end of the file for a natural loop with other entry points, loop the slice for rolls.",
+  "Grit of old samplers: mild saturation, a slight random deviation, fewer bits."
  ],
  "related": [
   "percussion-loops",
@@ -175,7 +199,8 @@
   "polyrhythm-and-swing",
   "compression-and-transients",
   "snare-synthesis",
-  "fm-bass"
+  "fm-bass",
+  "sliced-fills"
  ],
  "terms": [
   "break",

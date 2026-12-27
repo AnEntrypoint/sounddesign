@@ -153,6 +153,10 @@
   {
    "name": "Noise into cloud",
    "change": "A large granular cloud of an object, random start and length, chord of minor seconds."
+  },
+  {
+   "name": "Read point moved by hand",
+   "change": "A granular player whose read point stands still. Move the place in the file by hand or by a slow drawn curve, and the pitch as well, up to an octave. Time that does not flow evenly sounds unnatural, and that is the unease."
   }
  ],
  "notes": [

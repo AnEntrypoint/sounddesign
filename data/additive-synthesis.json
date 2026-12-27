@@ -1,0 +1,176 @@
+{
+ "slug": "additive-synthesis",
+ "title": "Additive synthesis and resynthesis",
+ "section": "synthesis",
+ "summary": "A tone built from many single sines, drawn by hand or read from a recording. Level, pitch, decay and noise of each partial are free, so changes that need several filters elsewhere happen inside the oscillator.",
+ "choose": "Take it for clean evolving tones, for vowel movements without a filter, and to put the behaviour of a recorded sound on notes in key. A plain bass or lead is made faster with a saw and a filter. For struck wood, metal and skins modal-resonators react more naturally.",
+ "why": "A wavetable with single cycles locks all partials to whole multiples, which is exact and a little lifeless. Real strings, glass and voices deviate slightly and have faint sound between their partials. With separate partials both are possible, and each may move by itself.",
+ "steps": [
+  "Decide the source: a drawn row of levels, or an analysed recording.",
+  "Drawn: set the levels of 16 to 64 partials with two or three humps. Copy this frame, shift the humps by a few partials, and morph slowly between the two. That is a moving vowel.",
+  "Give each partial a decay time: low ones 300 ms to 1 s, high ones 30 to 100 ms.",
+  "Analysed: cut one clear note and type in its true fundamental in Hz.",
+  "Listen to the result with the level data alone. The partials then lie exactly on the key.",
+  "Bring back a little of the pitch data for a natural tone, and a little of the noise data for the mid range.",
+  "Loop a small part of the recording and move the read point very slowly, 20 to 60 s for the way.",
+  "Spread the partials over the stereo field by their number, low in the middle.",
+  "Add drive only behind it, reverb last."
+ ],
+ "settings": [
+  {
+   "name": "Partials",
+   "sweet": "32 to 64",
+   "range": "8 to 512",
+   "below": "dull, organ like",
+   "above": "no gain above 16 kHz",
+   "moves": "fewer for high notes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance of a hump between two frames",
+   "sweet": "2 to 5 partials",
+   "range": "1 to 12",
+   "below": "no vowel change",
+   "above": "two different sounds",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Decay, partial 1 against partial 16",
+   "sweet": "8 to 1",
+   "range": "2 to 1 up to 30 to 1",
+   "below": "an organ that stops",
+   "above": "only a click above a sine",
+   "moves": "humps in the curve give a squelch",
+   "basis": "estimate"
+  },
+  {
+   "name": "Deviation from whole multiples",
+   "sweet": "0.1 to 1 % for string and wood",
+   "range": "0 to 15 %",
+   "below": "exact, for bass and leads in a mix",
+   "above": "metal and bells, pitch unclear",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Noise data from the recording",
+   "sweet": "5 to 25 %",
+   "range": "0 to 100 %",
+   "below": "pure and clean",
+   "above": "breath and hiss cover the tone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Speed of the read point",
+   "sweet": "20 to 60 s for the file",
+   "range": "2 s to standing still",
+   "below": "the recording is recognised",
+   "above": "static",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Phase offset of ripples over the spectrum",
+   "sweet": "one full turn from lowest to highest partial",
+   "range": "a quarter to four turns",
+   "below": "all partials swell together",
+   "above": "a hiss of single pips",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fundamental for the analysis",
+   "sweet": "the true root, and check one octave up and down",
+   "range": "one octave either way",
+   "below": "blurred, extra lines",
+   "above": "every second partial is missing",
+   "moves": "D is 73.4, 146.8 or 293.7 Hz",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Without pitch data a wild source plays in tune with a sine.",
+  "A held note changes for 20 s and no partial whistles.",
+  "High notes are free of rough false tones."
+ ],
+ "faults": [
+  {
+   "hear": "Broken, bubbling partials",
+   "cause": "wrong octave for the analysis",
+   "fix": "try half and double the Hz, look for the lowest strong line"
+  },
+  {
+   "hear": "Lifeless",
+   "cause": "all partials exact and with the same envelope",
+   "fix": "deviation of 0.3 %, different decays, a trace of noise"
+  },
+  {
+   "hear": "Whistling note in the tail",
+   "cause": "one partial decays much later than its neighbours",
+   "fix": "lower it, or smooth the decay curve"
+  },
+  {
+   "hear": "Unclear pitch in the mix",
+   "cause": "partials too far off",
+   "fix": "level data only, no pitch data"
+  },
+  {
+   "hear": "Unnatural chirps",
+   "cause": "random too fast on single partials",
+   "fix": "slow it to under 1 Hz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Squelchy pluck without a filter",
+   "change": "A drawn wave, and a second curve as a map: across is the partial, up is its decay time. Start with a fall from 600 ms to 40 ms and draw one or two humps in the middle. Partials under a hump ring on, and that is the squelch. No filter, no envelope, no movement needed. The ms are our estimate."
+  },
+  {
+   "name": "Vowel from two frames",
+   "change": "Draw the LEVELS of the partials and not the wave: two humps. Copy, shift the humps a little, put the copy at the far end and morph. For leads and pads."
+  },
+  {
+   "name": "Slow, scattered voice",
+   "change": "A sung phrase analysed. Little modulation between partials and little noise, for a pure tone. Loop one vowel and move the read point by a slow ramp. In a large room each partial has its own place: pitch sets the height, slow LFOs the other two directions, the whole turns slowly. Wide without any chorus."
+  },
+  {
+   "name": "Ripples through the spectrum",
+   "change": "The same bank. One looping envelope or LFO for each partial, 0.1 to 1 Hz, its start shifted a little from partial to partial, depth drawn per band, a little random. The same movement also changes the distance in the room. Very long reverb behind. A pattern without notes. The rate is our estimate."
+  },
+  {
+   "name": "Scraped metal bass",
+   "change": "A bowed or scraped piece of metal analysed with its right root. Use only the levels over time and leave the pitch data out: the harmonics then lie on the key. Add 5 to 15 % noise data for the mids. A waveshaper behind it, no filter. The outline of a wild sound on harmonics that are in tune. The percent is our estimate."
+  },
+  {
+   "name": "Scraped metal scenery",
+   "change": "The same material played slowly with its pitch data and a big reverb: organic, though it is made of sines."
+  }
+ ],
+ "notes": [
+  "Additive or modal? Additive is exact, digital and other-worldly. Modal, tuned filters struck by noise, sounds organic and reacts to the stroke.",
+  "After an analysis you have three streams, level, pitch and noise. Each may be used, muted or sent elsewhere: a recording is also a modulator.",
+  "Best for scenery, film beds and effects. Record long experiments and choose afterwards.",
+  "Order inside the oscillator counts. Partial decay in front of an FM stage makes the FM die with the note, a dull tail. FM first and decay behind it keeps the metal to the end. See fm-bass.",
+  "Four ways to a new cycle: bend points, draw freely, draw partials, or lay an EQ curve over it. Free drawings are mostly harsh: lower the low mids and tilt the highs until it plays as a tone. A random cycle with this EQ is the quickest."
+ ],
+ "related": [
+  "modal-resonators",
+  "spectral-filtering",
+  "wavetables",
+  "formants-and-vowels",
+  "choir-and-vocal-pad",
+  "recreating-a-sound"
+ ],
+ "terms": [
+  "partials",
+  "harmonics",
+  "resynthesis",
+  "sine bank",
+  "analysis",
+  "spectral oscillator",
+  "inharmonic",
+  "drawn spectrum"
+ ]
+}

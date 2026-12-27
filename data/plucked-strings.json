@@ -181,6 +181,10 @@
   {
    "name": "Overdriven guitar",
    "change": "A string model struck by a recorded pick. Mix: mostly string, a little of the pick itself, a trace of white noise. Pick position by ear. Brightness at about 70 %, loop cutoff lowered so that upper harmonics die first, decay shortened to 1 to 3 s. Every string is a voice of its own: one voice, glide in proportion to the distance, a range of about two octaves, slightly other glide times. Vibrato on pitch, small, fading in after 300 to 600 ms, depth AND speed by key pressure. All strings into ONE chain: overdrive with input and drive at full and its output down, a second crunch at about 30 %, output down, then a speaker cabinet with a condenser microphone, plate reverb. The cabinet turns the fizz into a guitar. Seconds and ms are our estimate."
+  },
+  {
+   "name": "Real strike, synthetic body",
+   "change": "A struck model for the attack. Plain oscillators beside it, in front of the output and not into the model, each with a decay envelope of its own, or a second layer only as tail. Velocity to the depth of these envelopes, both ways, so the touch sets the balance between model and synth. Vibrato on the pitch of all layers with a delay of 200 to 500 ms and a rise: the pluck lands straight, the wobble comes after. The ms are our estimate."
   }
  ],
  "notes": [
@@ -188,7 +192,9 @@
   "Two short all-pass stages in series, doubled with slightly different times, make a small spring-like space inside the patch.",
   "Pan, distance and attack set players apart more than other notes do.",
   "Keep a little of the raw strike in the mix: the pick for a guitar, the mallet for a marimba. It makes the model believable.",
-  "Vibrato comes late and small. Too much is heard at once."
+  "Vibrato comes late and small. Too much is heard at once.",
+  "Velocity into the strength of the strike beats velocity on the output level. Keep a floor so soft notes are still there.",
+  "Constant vibrato on a struck sound feels alien. Delayed and rising it reads as a player."
  ],
  "related": [
   "string-models",

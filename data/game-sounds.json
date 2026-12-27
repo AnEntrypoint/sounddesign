@@ -173,13 +173,18 @@
   {
    "name": "Flying saucer",
    "change": "Pitch moved by a chaotic, looping random source."
+  },
+  {
+   "name": "Spell from a knocked object",
+   "change": "One knock on a household object, recorded close. Loop a tiny part of it, 5 to 60 ms, and move start and end of the loop while it plays. An LFO on pitch, 3 to 8 Hz and a few semitones. Old sampler models, stretch and glitch modes add dirt. A granular echo, then a long reverb. A very short loop over a recording sounds like grains without a granular engine. The numbers are our estimate."
   }
  ],
  "notes": [
   "Alerts and music can also be kept apart by dynamics: music soft in attack and even, alerts sharp. Then nobody has to be louder.",
   "Colour effects (chorus, flanger, phaser, distortion, rate reduction) may be printed, space effects not.",
   "Placeholders first. Come back when all sounds can be heard together.",
-  "Not everything has to be synthesised. A layered recording is often quicker and richer."
+  "Not everything has to be synthesised. A layered recording is often quicker and richer.",
+  "Placed or not: music stays with the listener, machines and magic objects get a place in space, see adaptive-game-music."
  ],
  "related": [
   "zaps",
@@ -187,7 +192,8 @@
   "pitch-envelopes",
   "bit-and-rate-reduction",
   "finishing",
-  "fm-ratios-and-operators"
+  "fm-ratios-and-operators",
+  "adaptive-game-music"
  ],
  "terms": [
   "sound effect",

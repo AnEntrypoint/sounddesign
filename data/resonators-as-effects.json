@@ -175,6 +175,26 @@
   {
    "name": "Printed and frozen",
    "change": "Record the ring of one hit and use it as a wave or a pad."
+  },
+  {
+   "name": "Low saw through a chord",
+   "change": "One saw so low that single cycles are heard as a beat, 10 to 30 Hz. A bank of tuned filters on a minor triad, for example F, A flat, C with the root in octave 3. Few octaves are dark, many are bright. The bank has its own attack and release. An LFO on the PITCH of the saw is heard as change of rhythm and texture, since the bank makes the harmony. For ambient pads and colourful basses. The Hz are our estimate."
+  },
+  {
+   "name": "Glitter over the held chord",
+   "change": "The same bank, and an arpeggiator that steps through its notes on top of the held chord, tempo lock off for uneven sparkle. Multiband compression behind raises the small hits."
+  },
+  {
+   "name": "Bells from grains",
+   "change": "Any file in a looping granular player into the bank, then a lot of very long reverb. Hundreds of small strikes ring the chord."
+  },
+  {
+   "name": "Moved partials",
+   "change": "Shift the spacing of the bank: a strong stretch is like a formant shift, a small shift like unison, add slow drift. An LFO on both, its shape rounded from square to nearly sine. Low cut, high cut, a wide dip in the mids."
+  },
+  {
+   "name": "Lead dissolved into a rhythmic chord",
+   "change": "A melodic lead into a granular effect, fully wet. One LFO moves number and size of the grains, its depth turned down until no grain is so long that the rhythm blurs. Then a string-type resonator tuned to the key or its scale, damping sets the ring. Echo and reverb. The grains turn the tune into a rhythm, the resonator turns the rhythm into a chord."
   }
  ],
  "notes": [
@@ -182,7 +202,11 @@
   "Plus feedback gives all harmonics, minus feedback only the odd ones, hollow and an octave lower.",
   "Put a comb with some movement behind a static FM tone, very low in the mix, and it lives.",
   "Echo and reverb after a resonator can be louder than usual, since everything is in key.",
-  "Order for pads: smear, resonate, filter, space. Reverb in front hides attacks and feeds the resonator evenly. The voice version stands in comb-pad."
+  "Order for pads: smear, resonate, filter, space. Reverb in front hides attacks and feeds the resonator evenly. The voice version stands in comb-pad.",
+  "What strikes a resonator well: slow rows of pulses, grains, hits. Each impulse is a new stroke. A high steady tone gives little. High Q sings, low Q only colours.",
+  "Resonators and combs pile up in the mids. Cut a wide dip there or tilt the sound darker BEFORE more reverb.",
+  "Drive the notes of the bank from the chord part of the track, and noise or drums follow the harmony.",
+  "Notes foreign to the key are tension for a breakdown."
  ],
  "related": [
   "comb-filters",
@@ -191,7 +215,9 @@
   "feedback-sound-design",
   "vocal-chop",
   "spectral-filtering",
-  "modulation-effects"
+  "modulation-effects",
+  "multi-tap-echo",
+  "drone"
  ],
  "terms": [
   "comb filter effect",

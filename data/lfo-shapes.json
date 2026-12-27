@@ -190,6 +190,10 @@
   {
    "name": "Filter and noise in one move",
    "change": "One drawn curve of two bars on a high-pass cutoff and on the level of a noise layer together. One large gesture in place of two small ones."
+  },
+  {
+   "name": "Curves as frames",
+   "change": "Draw 3 to 10 curves, steps, odd bends, a sine, and let a second, slow source morph from one to the next. Each curve keeps its rhythm, the whole never repeats exactly."
   }
  ],
  "notes": [

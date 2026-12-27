@@ -180,7 +180,8 @@
   "Key tracking keeps the peak on the same harmonic, so a line has one colour. Without tracking the peak makes its own melody against the notes.",
   "A filter that rings by itself is not a clean sine: it gets brighter and less exact as it rises and has a wider range. Take it for organic sounds and an oscillator where the tuning must be right. See forest-bubble-line.",
   "To tune it: resonance full, key tracking 100 %, then find the cutoff at which it whistles the played note. That number differs in every synth. Some models must be struck once before they ring.",
-  "A filter that rings by itself is one more sine oscillator. Its pitch is the cutoff, so an envelope on the cutoff is a pitch envelope. With all oscillators off nothing beats against it."
+  "A filter that rings by itself is one more sine oscillator. Its pitch is the cutoff, so an envelope on the cutoff is a pitch envelope. With all oscillators off nothing beats against it.",
+  "Saturation inside the resonance decides the kind of ring. Clean: a liquid sine that may spike by 10 to 20 dB (our estimate). Hard or folding: the peak stays in place and grows harmonics, for aggression. Very soft: hardly any ring, and all of it in the lows."
  ],
  "related": [
   "filters-and-key-tracking",

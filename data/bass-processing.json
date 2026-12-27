@@ -184,7 +184,8 @@
   "All-pass smear on boxy low mids makes them rounder at about 30 % wet. At 100 % it was too much.",
   "Drive, saturation, compression and EQ are safe on a bass. Echo, reverb and widening are not. First a good mono bass, then experiments.",
   "If only a linear-phase EQ will do, print the bass and cut the sample after the ringing in front of the note.",
-  "For a hump under a thin bass see the lift and cut in eq-and-masking."
+  "For a hump under a thin bass see the lift and cut in eq-and-masking.",
+  "Two small tone moves on a finished bass, best with a spectral tool that changes level and not phase. More sub: split between the first and second harmonic and lift the low side, in place of a new sub layer. More bite: split at 1.2 kHz and lift the high side by 1 to 2 dB. The tiny click hardly shows alone and helps in the full mix. The split points are taught, the dB are our estimate."
  ],
  "related": [
   "bass-sub-and-harmonics",

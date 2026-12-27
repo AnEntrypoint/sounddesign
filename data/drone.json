@@ -132,6 +132,18 @@
   {
    "name": "Saw moved by a voice",
    "change": "One saw through a low-pass. A short piece of a spoken sample, itself silent and pitched very low, moves the cutoff at audio rate: only then its movement is heard. Attack of 0.5 to 2 s. A slow LFO changes the loop length of the sample very little, so that the repeat never comes exactly. The ear waits for it, and that is eerie. Large amounts are heard as jumps. Then the smear, resonator and space of the voice pad in comb-pad."
+  },
+  {
+   "name": "Recording tuned by a resonator",
+   "change": "An untuned recording in a granular player, pieces of 80 to 300 ms. A comb or low-pass with very high Q, set by name to a note of the track, F3 is about 175 Hz. Then grains or a smear, then reverb. How much dry sound you mix in decides between horror and harmony. A very low saw works as a source too. Grain length is our estimate."
+  },
+  {
+   "name": "Two sides, one ring",
+   "change": "The same resonator with left and right tuned slightly apart, 3 to 15 cents: wide, with a slow beating like unison. Far apart it gives two notes, for example root and fifth. The cents are our estimate."
+  },
+  {
+   "name": "Drone with its own rhythm",
+   "change": "See wave-switching: an oscillator below hearing rate is a pulse pattern, and two slow LFOs keep changing it."
   }
  ],
  "notes": [
@@ -145,7 +157,9 @@
   "scary-sounds",
   "atmosphere-from-a-recording",
   "granular-cloud-pad",
-  "fm-basics"
+  "fm-basics",
+  "wave-switching",
+  "multi-tap-echo"
  ],
  "terms": [
   "root note",

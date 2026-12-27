@@ -19,12 +19,12 @@
  "settings": [
   {
    "name": "Bands",
-   "sweet": "16",
-   "range": "8 to 40",
+   "sweet": "16 to 24",
+   "range": "8 to 100; a spectral vocoder has about 1000",
    "below": "words lost, very robotic",
    "above": "natural but thin, less machine",
-   "moves": "",
-   "basis": "once"
+   "moves": "more bands are smoother and clearer, few are blocky and robotic. Very high resolution adds ringing overtones, so stay in the lower half of a spectral one",
+   "basis": "several"
   },
   {
    "name": "Follower release",
@@ -185,6 +185,18 @@
   {
    "name": "Vowel in the oscillator",
    "change": "A speech-type oscillator straight into the level stage, no filter behind it, random on its controls. Distortion before the level stage keeps the dirt equal on every note."
+  },
+  {
+   "name": "The lead itself speaks",
+   "change": "A dry spoken phrase gives the shape, the whole lead group of the track is the carrier, taken in front of the fader, so the leads may be muted. A spectral vocoder at lower resolution. Unlink the shift of low and high band and move only the upper one by 1 to 5 semitones until the texture on top speaks. Reverb behind. Laid over the same leads it blends by itself and is always in key. The semitones are our estimate."
+  },
+  {
+   "name": "Creature and dark machine",
+   "change": "A rather high speaking voice, formants shifted down by 4 to 10 semitones: big and heavy. With noise as carrier it is a whispering robot, a bit like a frequency shifter. With a low synth as carrier it comes closer to a helmeted villain. The semitones are our estimate."
+  },
+  {
+   "name": "Grain voice on the keys",
+   "change": "The vocoder as an oscillator. Modulator, not heard itself: grains of a voice pitched down, or of a synth wave, their place and pitch moved by chance and an LFO. Carrier: a plain synth tone that follows the keys. The pitch of the modulator only sets how quickly the pattern repeats, the key alone sets the note. Behind it a band-pass with a random cutoff, then a shimmer reverb. An alien lead, and any atonal texture becomes playable in key."
   }
  ],
  "notes": [
@@ -192,7 +204,8 @@
   "Listen to single bands alone once: you learn which ones carry the words.",
   "Set the octave in the oscillator so that all your voice patches sit in the same place on the keys.",
   "Without a formant filter two band-passes side by side do the job. See formants-and-vowels.",
-  "A spoken word stored as a wavetable is a third way: its position is the playhead, and rhythm and pitch are free of each other. See the speech tables in wavetables."
+  "A spoken word stored as a wavetable is a third way: its position is the playhead, and rhythm and pitch are free of each other. See the speech tables in wavetables.",
+  "Treat the output of a vocoder as raw sound: plain carrier, busy modulator, then filter, envelope and effects behind it."
  ],
  "related": [
   "formants-and-vowels",

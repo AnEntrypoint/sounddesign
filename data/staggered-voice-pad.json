@@ -76,6 +76,15 @@
    "above": "next chord blurs",
    "basis": "once",
    "moves": ""
+  },
+  {
+   "name": "Fixed tuning offset per voice",
+   "sweet": "0 to 3 cents",
+   "range": "0 to 5 cents",
+   "below": "no life",
+   "above": "heard as detune, fine if you want that",
+   "moves": "on plucks a different envelope time is heard first, cutoff next",
+   "basis": "once"
   }
  ],
  "right": [
@@ -112,10 +121,19 @@
   {
    "name": "Old machine voices",
    "change": "Fixed small offsets per voice for pan, drift, fine tune, envelope time and cutoff, and an LFO whose rate is moved by another LFO."
+  },
+  {
+   "name": "Eight circuits",
+   "change": "One plain oscillator, no unison. Eight voices taken in turn, each with its own FIXED offsets: tuning up to 3 cents, pan, cutoff 1 to 4 semitones, envelope time 5 to 20 %. A very small vibrato whose speed and depth also differ per voice. Very quiet static noise in front of the low-pass roughens it. Velocity raises the sustain of level and filter. A little soft clip, echo, reverb. Play six-note chords, rather slow: with eight voices for six notes the same chord lands on other voices each time. For a plucked sequence use the same voices with short envelopes and no other movement, every step then comes from another circuit. Cutoff and time offsets are our estimate."
   }
  ],
  "notes": [
-  "Sliding chords need a scale plan: keep to chords of one mode and test the order on a plain piano first."
+  "Sliding chords need a scale plan: keep to chords of one mode and test the order on a plain piano first.",
+  "Fixed offsets belong to the voice and not to the note: that is how old hardware behaves. New random values per note are looser, more obvious and quicker to set up.",
+  "Number of voices equal to the number of chord notes: each note keeps its character, repeatable. More voices than notes: the pattern wanders. The second is closer to old hardware.",
+  "One LFO in step on a whole chord sounds like an effect. Other speed and depth per voice keeps the beating from locking. Leave it off if the chord must stand exact and firm.",
+  "Leave noise out of the per-voice differences, static and low.",
+  "When all else in a mix is exact, one part with small faults gets attention without more level. Simple triads are enough then."
  ],
  "related": [
   "evolving-pad",

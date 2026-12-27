@@ -177,7 +177,11 @@
  "notes": [
   "Tuning by numbers: +7 semitones is close to 1.5, +19 close to 3, +28 close to 5. The small errors make a slow beat.",
   "Moving the modulator is usually better than moving the carrier: the note stays.",
-  "A sample instrument without FM can be brought to clang by ring modulation at the same odd ratios, see ring-and-amplitude-modulation."
+  "A sample instrument without FM can be brought to clang by ring modulation at the same odd ratios, see ring-and-amplitude-modulation.",
+  "Whole numbers as intervals: 1 is the note, 2 the octave, 3 octave and fifth, 4 two octaves, 5 two octaves and a major third. Any whole number belongs to the note, so try them quickly by ear. Others give bells and clang.",
+  "Lock the modulator to the pitch of the CARRIER and not to the key. When glide, pitch envelope or a sequence moves the carrier, the colour then stays the same.",
+  "An offset in Hz on top of a locked ratio gives the same slow beating on every note. An offset in cents beats faster higher up.",
+  "Let any drift fade in 100 to 500 ms after the attack (our estimate). The ear reads the pitch from the first moment."
  ],
  "related": [
   "fm-basics",

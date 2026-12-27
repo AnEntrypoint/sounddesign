@@ -162,7 +162,12 @@
   "An unbroken line of sixteenths grooves as long as the strengths differ and change the tone, not only the level.",
   "Strength as tail length: weak notes are ticks, strong ones ring. Set all low first, then lift a few and mute some steps.",
   "Strength sent to FM depth instead of level or cutoff: every note gets another tone, which the ear does not expect.",
-  "Strength on decay, cutoff and resonance together: soft hits are short and closed, hard ones long and open. The whole groove is then shaped in one row of numbers."
+  "Strength on decay, cutoff and resonance together: soft hits are short and closed, hard ones long and open. The whole groove is then shaped in one row of numbers.",
+  "Accents by taking away: choose the accent notes and lower all others by 10 to 30 % (our estimate). Raising the accents runs out of headroom.",
+  "Write with lively strengths first, then compress their range until the differences read as expression and not as missing notes.",
+  "Strength to ring time or damping of a resonator feels more real than strength to level alone. Striking a model harder is more natural than turning it up.",
+  "Switch strength and chance off while you set a patch, and give them back at the end.",
+  "With depth both ways round the set value, hard notes go above it and soft ones below. Always leave a floor."
  ],
  "related": [
   "envelopes",

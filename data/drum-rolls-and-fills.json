@@ -195,7 +195,8 @@
   "Fill or its opposite. Into a stronger part: an even roll that gets faster, percussion keeps running. Into a break: uneven accents, bass and percussion out. Taking percussion out and back gives a stop and go that belongs more to full-on than to goa.",
   "The peak belongs on the first beat after the fill. If roll, bass and percussion all pile up before it, that beat feels small. Thin out just before.",
   "Take some low end out of the kicks of the roll but leave its first hit whole. The full kick after the fill then feels bigger.",
-  "Keep fills on their own track with notes: strengths are easy to draw, and the fill gets its own EQ and a little room. Main kick and bass can stay audio."
+  "Keep fills on their own track with notes: strengths are easy to draw, and the fill gets its own EQ and a little room. Main kick and bass can stay audio.",
+  "For a stutter from a printed loop, with a loop length for each slice, see sliced-fills."
  ],
  "related": [
   "breakbeats",
@@ -203,7 +204,8 @@
   "tension-and-release",
   "snare-synthesis",
   "transitions",
-  "delay-throws"
+  "delay-throws",
+  "sliced-fills"
  ],
  "terms": [
   "snare roll",

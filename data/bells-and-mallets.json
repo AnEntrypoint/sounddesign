@@ -143,6 +143,22 @@
   {
    "name": "Hand pan as a pluck",
    "change": "One recorded hit, split into strike and tone. The strike is closed after 20 to 80 ms, so the room is gone. The tone is rebuilt from sines, follows the keys and keeps its natural tail, its purity set between clangy and clean. Artificial reverb of 1.5 to 3 s. For chill-out melodies."
+  },
+  {
+   "name": "Sine mallet",
+   "change": "One plain sine. Attack 0, decay 40 to 120 ms, sustain under 10 %, release 1 to 3 s, C4 to C6: a soft marimba or thumb piano. The times are our estimate."
+  },
+  {
+   "name": "Gamelan-like metal",
+   "change": "A string or bar model struck by a very short impulse. Raise the inharmonicity until the tone turns strange, then lower brightness and the ring of the upper partials until it is calm, then tune the whole again by ear, since the pitch has moved. Bright and inharmonic is only odd, dark and tuned it is metal percussion."
+  },
+  {
+   "name": "Water bowl",
+   "change": "A metal bowl with a little water, struck. Then tilt it: the moving water bends the pitch. Hold it through a rubber glove, since bare skin on the rim damps it. Play the take reversed, or as a loop that runs forward and backward. For a pad cut the strike off, 50 to 150 ms by our estimate, and give the ringing body an attack and a release. Reverb. Any resonant object without its strike is a pad."
+  },
+  {
+   "name": "Glossy metal pluck",
+   "change": "A sine or simple wave, phase modulated by a second one whose ratio is a high whole number, 7 to 14 by our estimate, locked to the pitch of the first. Level: decay 200 to 500 ms, little sustain. A much tighter envelope, 20 to 60 ms, on the modulation, a third small one on pitch or level of the modulator at the start. A slow random value of 0.2 to 1 Hz detunes the modulator in Hz and fades in only after the strike: exact at the front, alive in the tail. Velocity to the modulation and to the level. Ping-pong echo at dotted 1/8, reverb. The times are our estimate."
   }
  ],
  "notes": [
@@ -157,7 +173,8 @@
   "glass-textures",
   "plucked-strings",
   "synth-percussion",
-  "velocity-and-ghost-notes"
+  "velocity-and-ghost-notes",
+  "multisampling"
  ],
  "terms": [
   "chime",

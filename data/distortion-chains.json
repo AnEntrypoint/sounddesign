@@ -199,6 +199,10 @@
   {
    "name": "Speaker behind the drive",
    "change": "Raw overdrive fizzes and sounds messy. A cabinet simulation behind it filters it into place. Use one cabinet and one room for all voices of the part, not one each. After each drive stage turn the output down, so that you hear tone and not loudness."
+  },
+  {
+   "name": "Only the dirt is filtered",
+   "change": "A distortion beside the clean sound, with a low and a high cut on the WET part only: dirt just above 1 kHz, or just at 100 to 500 Hz. Body and transient of the original stay. On a sine that glides upward the note is clean at one end and dirty at the other. A saw shows it badly, since it has partials in all bands. For basses and leads. The Hz are our estimate."
   }
  ],
  "notes": [

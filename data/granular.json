@@ -185,13 +185,30 @@
   {
    "name": "Two pitch shifters for their grain",
    "change": "Run two in parallel, one an octave up and one at the original pitch, and move their grain sizes at random. Use them for the texture, not the pitch."
+  },
+  {
+   "name": "Pitch corrected cloud",
+   "change": "Some players find the root for each moment of a melody. Grains from anywhere are then shifted to the played chord: a melody as source, a chord without wrong notes as result. Low-pass at 2 to 5 kHz takes the bell strike away, reverb behind. Unpitched noise gives the analysis nothing to hold on to. The Hz are our estimate."
+  },
+  {
+   "name": "Slices as rooms",
+   "change": "Grains stay inside one slice of the file. A control or the velocity picks the slice, the keys stay free for chords, and each slice has its own cutoff. Changing the slice changes the colour while the chord stands."
+  },
+  {
+   "name": "One noise layer, one tone layer",
+   "change": "For live scenery. Layer one a real recording such as rain or leaves, layer two a pitched, restless one. Size and repeat rate of the grains on one two-way control. The read point still, or moved by a sine or a smoothed random. Each new grain jumps to another octave and another note of a minor or harmonic minor scale: any recording becomes an arpeggio in key. A second two-way control closes the filter while the reverb grows, so the sound walks away. Bring either layer in under a synth part by hand."
   }
  ],
  "notes": [
   "Loud differences in the source are welcome in a texture and unwelcome in a pad.",
   "For a long horror drone stretch a low bowed take, play two stretched copies with different amounts at once, load the print and play it an octave or more down.",
   "Bundles of foley, creaks and scrapes work as well as notes.",
-  "Alien voices: one knob for pitch in both directions with the original in the middle."
+  "Alien voices: one knob for pitch in both directions with the original in the middle.",
+  "Why chords from a loop go sour: every key shifts the whole melody in it. Only root and fifth are safe. Cures: a source with one note, one note cut out with its root set by hand, or a player that finds the pitch per place. Left alone it is a good horror sound.",
+  "Order for chance: place first, then pan, length, level. Pitch last, and for pads only some cents.",
+  "What each control does: number of grains is thickness, size is smooth or buzzy, wander goes from synth to pad, a centred window is smooth, a skewed one plucky or reversed.",
+  "Take a recording with changing events. One that sounds the same all through gives nothing when the place moves.",
+  "No material for a background? Print parts of the track and play them in grains. They fit in key and colour at once."
  ],
  "related": [
   "granular-cloud-pad",

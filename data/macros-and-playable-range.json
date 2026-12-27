@@ -69,7 +69,7 @@
    "below": "dry",
    "above": "notes drown",
    "moves": "lows cut in the return",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Speed-up of several rates together",
@@ -97,6 +97,15 @@
    "above": "no room for a slow sweep",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Travel in which an effect mix is complete",
+   "sweet": "the first 6 % of the control",
+   "range": "2 to 20 %",
+   "below": "a click at the first touch",
+   "above": "the start sounds half filtered, half dry",
+   "moves": "so that 0 is truly dry and the rest of the travel plays the other settings",
+   "basis": "once"
   }
  ],
  "right": [
@@ -180,6 +189,22 @@
   {
    "name": "Depth from zero",
    "change": "Give each wild modulation, shift, FM, pitch wobble, its own depth control. Find its best place by ear, then scale it from zero. The sound rests for most of the bar and the wildness is a gesture at its end."
+  },
+  {
+   "name": "Dry at zero, everything from the first touch",
+   "change": "For a clean lead. One control: filter mix from 0 to full within the first 6 % of the way, cutoff falling evenly or a little late, resonance low for most of the way and rising at the end, but not to self-ringing, echo and reverb mix up to 50 % at most. Each target has its own curve. Soften a curve that comes in too early."
+  },
+  {
+   "name": "Wobble that hands over",
+   "change": "A tempo-locked LFO on the cutoff. One control opens the cutoff and, through a reversed curve, takes the depth of the LFO to 0 as soon as it is touched. Down is the groove, up is a free sweep by hand, and the two never fight. For basses and leads."
+  },
+  {
+   "name": "Switch between states",
+   "change": "Step-shaped curves make a control choose between 2 to 5 sounds: in each part of the way one source is at 100 % and the others at 0. A fade of 2 to 5 ms at the steps avoids clicks. Let the last point return to 0, or all sources sound together at the end. Slow automation gives sections, a random value gives glitches. The ms are our estimate."
+  },
+  {
+   "name": "Two envelopes with a calm middle",
+   "change": "One control crossfades a falling and a rising pitch envelope, with a dead zone of about a third in the middle where neither acts. Chosen by chance the attacks of a lead change and it seems to speak. The third is our estimate."
   }
  ],
  "notes": [
@@ -194,7 +219,12 @@
   "Two sources on one target run into its limit and differences vanish. Lower the first when you add a second.",
   "When a control raises feedback let it lower the mix at the same time, or the tail takes over.",
   "One control on two filters works when each has its own start point, so that both stay in their useful range over the whole turn.",
-  "Worked example of a limit: a sync amount that turns shrill above 75 % is stopped at 75 %. Any automation of the control is then safe."
+  "Worked example of a limit: a sync amount that turns shrill above 75 % is stopped at 75 %. Any automation of the control is then safe.",
+  "Move the DEPTH of a modulation and not only its target. One control on the depth fades a whole set of movements in and out over a phrase.",
+  "Put a setting at its neutral end and let modulation go only away from it. Then 0 is the clean sound. A base in the middle covers the same range but has no clean position.",
+  "Multiply two sources when one shall be the volume of the other: LFO times control, random times envelope. It also helps where a synth allows only one source per target.",
+  "Group controls by what the ear hears: one for all movement, depth and speed together, and one for colour, all filters.",
+  "Test both ends of every control: 0 is clean, 100 is still music."
  ],
  "related": [
   "live-performance",
@@ -202,7 +232,8 @@
   "lfo-shapes",
   "random-per-note",
   "preset-hygiene",
-  "filters-and-key-tracking"
+  "filters-and-key-tracking",
+  "sliced-fills"
  ],
  "terms": [
   "macro",

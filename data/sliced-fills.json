@@ -1,0 +1,168 @@
+{
+ "slug": "sliced-fills",
+ "title": "Sliced fills and beat repeats",
+ "section": "fx",
+ "summary": "A finished loop is cut into equal slices, and each slice gets its own place, loop length, filter or pan. Out comes a stutter or fill that is related to the part it came from.",
+ "choose": "Take it for the last bar of a phrase, for glitch lines and for breakdowns that shall fall apart in time. It needs a loop with some change in it. For broken drum loops see breakbeats, for voices vocal-glitch, for one hit that is repeated drum-rolls-and-fills.",
+ "why": "The slices keep the tone and the level of the source, so any order still sounds like the same part. A slice that loops on a short piece turns into a buzz whose pitch is one divided by the length of the piece, so rhythm and tone come from one setting.",
+ "steps": [
+  "Print a bar or two of a lively synth fill, dry.",
+  "Cut it into 16 equal slices if it is a melody, into 64 if it is busy percussion.",
+  "Make two rows of 16 steps: one says WHEN a slice starts, the other WHICH slice. Randomise both until one version works, then fix it.",
+  "Let every slice loop forward inside itself with the loop length at 100 %. That is the untouched sound.",
+  "Draw one value per slice that shortens the loop, from 0 down to -100 %. Leave about half of the slices at 0.",
+  "Put the DEPTH of this row on one control. At 0 the loop is clean, at full depth the whole stutter pattern plays.",
+  "Send the same control to a second row, for example a cutoff per slice.",
+  "Add a step pan: base in the centre, both ways, about 50 %.",
+  "Raise the control through the last bar, print, cut the best bars and put echo and reverb on the print."
+ ],
+ "settings": [
+  {
+   "name": "Slices, melodic fill",
+   "sweet": "16 in the loop",
+   "range": "8 to 32",
+   "below": "too few to rearrange",
+   "above": "the phrase is no longer recognised",
+   "moves": "adjust by hand afterwards",
+   "basis": "once"
+  },
+  {
+   "name": "Slices, busy percussion",
+   "sweet": "64, one per hit",
+   "range": "32 to 128",
+   "below": "two hits in one slice",
+   "above": "cuts inside a hit",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Loop length per slice",
+   "sweet": "100 % at rest, pulled down by up to 100 %",
+   "range": "2 to 100 %",
+   "below": "under about 3 ms only a click or a whistle",
+   "above": "no repeat within the slice",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Depth of a step pan",
+   "sweet": "50 % both ways from the centre",
+   "range": "20 to 100 %",
+   "below": "not noticed",
+   "above": "tiring, and holes on one side",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Share of slices left whole",
+   "sweet": "40 to 60 %",
+   "range": "20 to 90 %",
+   "below": "noise without a line",
+   "above": "hardly a fill",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Beat repeat, shortest division",
+   "sweet": "1/32, or 10 to 30 ms for a buzz",
+   "range": "2 ms to 1/4",
+   "below": "a plain tone",
+   "above": "an echo and not a stutter",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "How often a random repeat fires",
+   "sweet": "one step in four to eight",
+   "range": "one in two to one in 32",
+   "below": "never noticed",
+   "above": "the loop is only stutter",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fades at the slices",
+   "sweet": "1 to 3 ms",
+   "range": "0 to 10 ms",
+   "below": "clicks",
+   "above": "soft starts",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the control at 0 the original loop plays, bit for bit.",
+  "You can still hum the source after the slices are mixed.",
+  "The first beat after the fill feels firm."
+ ],
+ "faults": [
+  {
+   "hear": "Clicks at the cuts",
+   "cause": "no fades, or the loop jumps",
+   "fix": "1 to 3 ms fade, loop points at zero crossings"
+  },
+  {
+   "hear": "No clean position on the control",
+   "cause": "the base sits in the middle, 50 % with 50 % both ways",
+   "fix": "base at 100 %, movement only downwards"
+  },
+  {
+   "hear": "Everything stutters and nothing stands out",
+   "cause": "every slice has a short loop",
+   "fix": "set half of them back to 0"
+  },
+  {
+   "hear": "Breakdown loses its floor",
+   "cause": "the repeat also grabs the lows",
+   "fix": "repeat only mids or highs, lows pass"
+  },
+  {
+   "hear": "Sounds broken, not wild",
+   "cause": "pitch and stretch are random too",
+   "fix": "limit stretch to one direction, switch off one assignment after the other"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Repeat on one band only",
+   "change": "Split the loop or the whole mix into low, mid and high. A repeater stands only on the mids or the highs. A row of random steps switches it on and off: set its depth so that it just passes the switching point now and then. A second random or a smooth random picks the division. Very short divisions in ms give a pitched buzz. Lows run through, so the breakdown glitches and keeps its floor."
+  },
+  {
+   "name": "Random in place of the hand",
+   "change": "Replace the control by an LFO or a random value, and multiply it by the control. At 0 all is clean, at full the random decides. See macros-and-playable-range."
+  },
+  {
+   "name": "Mixed percussion stream",
+   "change": "64 slices of a percussion loop, start and choice random. Filter, echo and reverb in this order, behind them a repeater with chance. A slow random of 0.05 to 0.3 Hz changes the mix of each effect, another one the pan both ways, a third one the stretch, only shorter and never longer. Each setting has its own random, not one for all. The rates are our estimate."
+  },
+  {
+   "name": "Only the last bar",
+   "change": "Keep the part as notes and print just the last bar of the phrase on the same track. Cut, repeat and reverse that bar. The rest stays easy to change and the project stays small."
+  }
+ ],
+ "notes": [
+  "Treat a slice as a step of a sequencer: loop length, filter, pan and pitch each get a row. A plain loop then carries a second rhythm.",
+  "For tight chops stop at the end of the slice. Let it run on for a natural loop where only the entry points change. Loop it for a roll.",
+  "Take a pattern you like and swap the loop, or keep the loop and make a new pattern. Change one half only and the result stays usable."
+ ],
+ "related": [
+  "breakbeats",
+  "drum-rolls-and-fills",
+  "transitions",
+  "vocal-glitch",
+  "resampling-and-freezing",
+  "percussion-loops",
+  "macros-and-playable-range"
+ ],
+ "terms": [
+  "stutter",
+  "beat repeat",
+  "slicer",
+  "glitch fill",
+  "retrigger",
+  "chop",
+  "buffer",
+  "re-sequence",
+  "ratchet"
+ ]
+}

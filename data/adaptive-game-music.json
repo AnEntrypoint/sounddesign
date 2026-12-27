@@ -1,0 +1,146 @@
+{
+ "slug": "adaptive-game-music",
+ "title": "Music that follows a game",
+ "section": "music",
+ "summary": "Small synth voices driven by lists of notes and by values from the game, such as speed or place. The music is made while it plays and never needs a loop point.",
+ "choose": "Take it when music must react at once: speed, danger, entering a zone. A written track is better for scenes with a fixed length. For single effects see game-sounds, for free running patches without a game generative-patches.",
+ "why": "Notes from one small set fit in any order, so the game may choose when they sound. A steady root under a changing upper note is heard as harmony. More notes in a second read as more energy, long before anything gets louder.",
+ "steps": [
+  "Build one voice: a sine at MIDI note 60 plus an offset, multiplied by an envelope with attack and decay only.",
+  "Set the decay to 0.2 s and the level well under full, since raw oscillators are loud.",
+  "Leave only trigger, note, decay and level open as inputs. Copy this block for further voices.",
+  "Voice one plays the root on each step. Voice two takes the next offset from a list, in order or shuffled, for example 0, 7, 8. Set one of them an octave lower, note 48.",
+  "Start voice two 15 to 40 ms late, a little different each time, for a strummed feel.",
+  "Scale the game value to 0 to 1 at its source. Turn it round and map it to the time between notes: 0.38 s standing, 0.15 s at full speed.",
+  "Change the list of offsets when the player crosses a border.",
+  "Mix to stereo, reverb behind the mix."
+ ],
+ "settings": [
+  {
+   "name": "Decay of the pluck",
+   "sweet": "0.2 s",
+   "range": "0.08 to 0.5 s",
+   "below": "a tick",
+   "above": "notes run together",
+   "moves": "time between notes",
+   "basis": "once"
+  },
+  {
+   "name": "Time between notes, slow to fast",
+   "sweet": "0.38 to 0.15 s",
+   "range": "1 s to 0.05 s",
+   "below": "no movement felt",
+   "above": "a buzz, no single notes",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Lateness of the second voice",
+   "sweet": "15 to 40 ms",
+   "range": "10 to 100 ms",
+   "below": "hardly felt",
+   "above": "falls apart, 100 ms was judged too much",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes in a list",
+   "sweet": "3 to 5",
+   "range": "2 to 7",
+   "below": "a bell signal",
+   "above": "no mood of its own",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Lists that work",
+   "sweet": "0 7 8 for tension; 0 3 5 7 12 and 0 7 8 10 12 for minor",
+   "range": "any set with the same root",
+   "below": "under two notes there is no harmony",
+   "above": "clashes when lists change",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Voices",
+   "sweet": "2",
+   "range": "1 to 5",
+   "below": "no harmony",
+   "above": "hides the sounds of the game",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Update of the game value",
+   "sweet": "every 50 to 100 ms",
+   "range": "10 to 500 ms",
+   "below": "costs computing time",
+   "above": "reacts late",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can change the list at any moment and no note sounds wrong.",
+  "With eyes closed you hear whether the player stands or runs.",
+  "Speech and alerts stay clear over it."
+ ],
+ "faults": [
+  {
+   "hear": "Music slows down when the player speeds up",
+   "cause": "a faster pace needs a SHORTER time",
+   "fix": "turn the scaled value round, 1 minus the value"
+  },
+  {
+   "hear": "Distorted from the start",
+   "cause": "raw oscillators at full level",
+   "fix": "multiply by 0.2 to 0.4 first"
+  },
+  {
+   "hear": "Breaks when the game changes its numbers",
+   "cause": "musical range set in the game",
+   "fix": "send 0 to 1 only, set the range inside the sound"
+  },
+  {
+   "hear": "Mood change is a jolt",
+   "cause": "lists with different roots",
+   "fix": "same root in all lists"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Smallest pluck",
+   "change": "One sine, one decay of 0.2 s, one multiplication, a gain below 1, reverb behind the mix. All other voices are copies."
+  },
+  {
+   "name": "Speed as the conductor",
+   "change": "Movement speed, 0 to 1, sets the time between notes and picks the list. Standing: three notes, wide apart. Running: five notes, close."
+  },
+  {
+   "name": "Placed or not placed",
+   "change": "Music is stereo and stays with the listener. Radar, machines and magic objects get a place in space with loss by distance, dull air and walls. Their pulse or pitch rises as the player comes near."
+  }
+ ],
+ "notes": [
+  "Work on density before loudness: more and faster notes are tension, fewer and slower ones calm.",
+  "The same list upwards and downwards already sounds like two parts.",
+  "Changes in the first block reach all copies, so keep blocks small and with few inputs.",
+  "Any value may lead: speed, distance, direction of view, danger."
+ ],
+ "related": [
+  "game-sounds",
+  "generative-patches",
+  "probability-and-sequencers",
+  "melody-and-scale",
+  "tension-and-release"
+ ],
+ "terms": [
+  "game audio",
+  "procedural",
+  "interactive",
+  "generative",
+  "reactive",
+  "speed",
+  "zone"
+ ]
+}

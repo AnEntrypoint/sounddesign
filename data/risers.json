@@ -219,6 +219,10 @@
   {
    "name": "Slice of the lead into a tone",
    "change": "Print a metallic lead, take one steady slice, loop it without end in a sampler. Pitch envelope at full depth with an attack as long as the phrase, about 12 s for 8 bars, a little bent. The slice repeats ever faster until the rhythm is a tone. Near the top it breaks up digitally: keep that, or make the attack longer than the note, or lower the depth. Fade it in, since the loop starts abruptly. Echo, reverb."
+  },
+  {
+   "name": "Melody that speeds up",
+   "change": "A simple riff whose playback speed is free, in ms and not in steps. Raise it slowly through the build, from sixteenths to three or four times that rate by our estimate, until the drop. Common in psytrance. Random order of the notes on each sixteenth is a variation."
   }
  ],
  "notes": [
@@ -228,7 +232,8 @@
   "In our own instrument a movement that needs 5 to 7 s to reach its full depth reads as a build, 0.5 to 2 s as a swell.",
   "White noise has no key and may be pitched freely. A tonal riser has to end in key.",
   "Cut the lows of the noise inside the patch and not later.",
-  "Print many: 4 and 8 bars, with and without pitch, other endings. Do not use the same riser twice in one track."
+  "Print many: 4 and 8 bars, with and without pitch, other endings. Do not use the same riser twice in one track.",
+  "One hit with a row of rising echo taps is a build of one bar. See multi-tap-echo."
  ],
  "related": [
   "downlifters-and-sweeps",

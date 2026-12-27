@@ -150,13 +150,22 @@
   {
    "name": "Offset chord hits",
    "change": "Plain detuned saws, 5 to 7 voices, 10 to 20 cents, for glitch hop and other mid-tempo styles where a mellow chord sound is too soft. Find the progression by trying chords, then push single hits off the bar line, a sixteenth or an eighth early or late, for the groove. Decay 200 to 600 ms. The same chord notes also give an arpeggio in 1/16 or 1/32 over two or three octaves with an echo for size, printed to audio. Voices, cents and ms are our estimate."
+  },
+  {
+   "name": "Goa saw with a 14 step gate",
+   "change": "Oscillator one: a supersaw with the side voices up. Oscillator two: a plain saw an octave higher, mixed in for the top. High-pass of 24 dB, 400 Hz to 1.5 kHz, with raised resonance: thin, whining, cutting, with room below. A low-pass is warmer, a band-pass works too. Slow LFO on the cutoff, its rate raised by hand into a transition. One voice, legato, 30 to 60 ms glide, short release. Slow rich chorus, mild distortion with its input turned down, a gate row of 14 steps against 16 at 60 to 80 % mix, a quiet echo. Leave sweeps for the arrangement to a second filter behind the synth. Hz, ms and mix are our estimate."
+  },
+  {
+   "name": "Two layer pluck",
+   "change": "Layer A: a supersaw, wide detune. Layer B: a second one with its side voices up and very little detune, brittle and cutting, 3 to 6 dB lower, an octave up. The same low-pass with an envelope on both, decay 150 to 300 ms, sustain down but not to zero. Attack up by a hair against the click, release a little longer. Velocity opens both cutoffs, its range narrowed. One control moves both cutoffs for sweeps. Chorus, treble up, a little saturation. For late nineties trance. The times and dB are our estimate."
   }
  ],
  "notes": [
   "Turn down feedback and any extra modulation of a ready super saw before you judge the filter.",
   "Filter models differ a lot in level. Match the level before you compare them.",
   "A plain saw lead with much reverb, very quiet, once per phrase, is a good far accent.",
-  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise."
+  "Rows marked once or several: the sweet spot is the taught value. The furthest ends are our estimate, unless a note here says otherwise.",
+  "Gain in front of a distortion changes the tone, gain behind it the loudness. If the lead is too quiet, raise it behind."
  ],
  "related": [
   "unison-and-detune",
@@ -167,7 +176,8 @@
   "rave-stab",
   "high-pass-pluck-lead",
   "pitch-kick-lead",
-  "chopped-bass"
+  "chopped-bass",
+  "hoover"
  ],
  "terms": [
   "supersaw",

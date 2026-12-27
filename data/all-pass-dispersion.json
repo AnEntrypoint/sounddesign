@@ -167,6 +167,10 @@
   {
    "name": "Glass smear",
    "change": "Each band gets its own delay from a slowly changing curve. Plucks turn into swells that seem reversed. See glass-textures."
+  },
+  {
+   "name": "Haze in front of a space",
+   "change": "A plain saw into an effect that is chorus, all-pass smear and reverb at once, close to a spring. The smear turns the attack into a small boing and gives depth without a long tail. Behind it grains and a reverb. Or split the signal: half to the haze, half to the grains. Side by side both stay clear, in a row they are one blurred cloud. Try both before you add another device."
   }
  ],
  "notes": [

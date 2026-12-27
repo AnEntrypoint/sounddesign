@@ -165,6 +165,10 @@
   {
    "name": "Three ways to a stepped random",
    "change": "1: a sample and hold on a clock, 1/16 or a quarter, under a held note. 2: a square LFO on the grid, a second LFO on its depth, and a third, very slow one of about four bars on the speed of the second. It seems random and never leaves the grid, and it works where no random source exists. 3: a random value at each note start. That needs separate notes, for example six sixteenths and a gap, attack at 0, and the notes decide where the change falls."
+  },
+  {
+   "name": "One random value, a path for each target",
+   "change": "A line with a new colour on every note. Two table oscillators, position one way and warp amount the other, and a filter with cutoff and resonance. Draw a path through each of these fields. One random value per note picks the place on all paths at once. The same number means something else for each, so the variations stay related. Keep the path of the filter away from the top corner, where resonance bites, and from the bottom, where the sound is gone. Shift the whole path up for a wetter version."
   }
  ],
  "notes": [
@@ -182,7 +186,9 @@
   "What a stepped random does depends on its target: on a filter it bubbles, on a table position the whole tone changes. For the second use a table made from recordings. A saw to square table hardly changes and sounds dull.",
   "The machine offers, you choose. The musical part is where a good moment stands beside your own lines.",
   "Set the direction: one way keeps the value as the lowest point, both ways moves around it. Random pitch that only goes up sounds one-sided.",
-  "After some trials draw the steps you liked as a fixed shape over one or more bars. Good moments then come back, and accents fall where the groove needs them."
+  "After some trials draw the steps you liked as a fixed shape over one or more bars. Good moments then come back, and accents fall where the groove needs them.",
+  "If one random value moves all targets by the same rule the sound only goes from less to more. Give each target its own curve.",
+  "The simplest chance control: a random value that goes both ways, sent to a target that can not go under 0. About half of the notes stay untouched. Shift its centre to change the odds."
  ],
  "related": [
   "random-fm-line",

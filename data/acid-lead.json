@@ -224,6 +224,14 @@
   {
    "name": "Main lead with a peak at each end",
    "change": "One saw or pulse, two octaves down. Two resonant filters: a low-pass of 24 dB with about 30 % resonance and a high-pass of 24 dB with about 50 %. The peak of the high-pass is the second voice. Level: sustain 0, decay 300 to 600 ms. A second envelope on the low-pass, strong, about 70 % of the depth, decay about two thirds of the level decay, sustain about 10 %. Then record a long sweep of the low-pass by hand and correct it afterwards. Tube drive about half, mix about half, compression with the output raised for a loud, overdriven tone, an old-style ensemble chorus at 40 % mix, a small reverb at 15 %, low cut at 250 Hz. Outside: widener at 115 to 120 %, echo, a second reverb at about 20 %. Get the grit inside the sound before you mix. The percents are taught, the decay times in ms are our estimate."
+  },
+  {
+   "name": "Wave of the old box",
+   "change": "Before the filter bend the raw wave: a plain saw plus a sine at the same pitch, its phase a little shifted. The sum turns the straight ramp into the rounded, uneven one of the original, and filter and drive then react like it. Do the same for the square. Start with the sine 12 dB under the saw and 30 to 60 degrees, and turn both until the scope shows the bow. The numbers are our estimate."
+  },
+  {
+   "name": "Pattern does the work",
+   "change": "A plain patch. Short notes on the root with some high ones. Take out some second notes, make the note before longer and bend its pitch inside the note to the next tone, on a curved path. High notes need not return to the root, the fifth is a good end. Lower all notes except the accents a little, with strength to level and cutoff. A small pan per note. Open the filter by hand over the loop."
   }
  ],
  "notes": [
@@ -238,7 +246,9 @@
   "Record the notes once with ALL gates on. You can take notes out later, but not put them back.",
   "Echo with one or two repeats is width. Long feedback is atmosphere and covers the groove. Decide which one you want.",
   "For a long sweep the character of the filter matters more than the oscillators. One saw is enough.",
-  "A limiter behind the resonance belongs to the sound: it holds the level while the filter opens."
+  "A limiter behind the resonance belongs to the sound: it holds the level while the filter opens.",
+  "Two ways make an acid sound win: very close to the original with little modulation, or strong movement of its own while the resonant slide stays audible. If modulation hides that slide it is no longer acid.",
+  "Compare acid patches with the same note pattern, or you judge the melody."
  ],
  "related": [
   "distorted-resonant-lead",

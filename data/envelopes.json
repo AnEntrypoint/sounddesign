@@ -186,6 +186,10 @@
   {
    "name": "Decay by crossfade",
    "change": "No control input for the decay: two envelopes from the same gate, one of about 60 ms and one of 400 ms, each through its own level stage, summed. The value of the step sets how much of the long one is added."
+  },
+  {
+   "name": "One wave, four instruments",
+   "change": "Keep one plain wave and change only envelope and register. Bass: decay just inside the note, sustain 15 to 20 % on the cutoff. Pad: an octave or more up, attack and release 3 s, no filter move. Pluck: attack 0, very short decay, very low sustain, very long release, so that the quiet rest rings like a string. Mallet: the pluck with a sine. The same sine an octave or more down with full sustain and no release is a sub."
   }
  ],
  "notes": [
@@ -201,7 +205,12 @@
   "For percussive noise a level stage with an exponential response sounds more natural than a straight one. The decay seems shorter after the switch, so set the times again.",
   "A patch that is cut into rhythm by an LFO under one long note often has a slow attack. Played with separate sixteenths it needs attack 0 and no gate. Add the pumping as its own stage.",
   "A drawn gate and a slow attack above it work on two time scales: the gate cuts every step, an attack of about half a second softens the start of the phrase.",
-  "One hit with a start and an end: envelope. A motion that goes round under a held note: LFO. Decide before you turn a knob."
+  "One hit with a start and an end: envelope. A motion that goes round under a held note: LFO. Decide before you turn a knob.",
+  "Decay is a time, sustain is a height. A sustain of 50 % on a sweep from 200 to 100 Hz with 50 ms decay means: down to 150 Hz in 50 ms, and it stays there until the key is released. Release starts from whatever level is reached.",
+  "If a change of the decay does nothing, it is longer than the note. Many synths start at 1 s, and a rolling bass note lasts 100 to 200 ms. Measure the note, start there, and then move in steps of a few ms: 100 against 150 ms is a big change on a bass.",
+  "Articulation first, wave and effects after: the ear names a sound by its shape in time more than by its wave.",
+  "Times in ms are finer to set at a fixed tempo. Times in note values survive a change of tempo.",
+  "Cure a click with a hair of attack at the start or a hair of release at the end, and no more, or the pluck goes with it."
  ],
  "related": [
   "lfo-shapes",
@@ -223,6 +232,8 @@
   "swell",
   "click",
   "snappy",
-  "envelope follower"
+  "envelope follower",
+  "sustain level",
+  "decay time"
  ]
 }

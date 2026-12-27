@@ -106,6 +106,24 @@
    "above": "consonants blur",
    "moves": "",
    "basis": "once"
+  },
+  {
+   "name": "Frames cut from a percussive recording",
+   "sweet": "256 for a growl, 4 for a nearly steady tone",
+   "range": "2 to 256",
+   "below": "no movement",
+   "above": "noise between frames that are too alike",
+   "moves": "use only the stretch that sounds good",
+   "basis": "once"
+  },
+  {
+   "name": "Register of a table made from audio",
+   "sweet": "two octaves under the usual place",
+   "range": "1 to 3 octaves down",
+   "below": "thin and shrill, aliasing",
+   "above": "muddy, single cycles are heard",
+   "moves": "more partials fall into the audible band, less false tones",
+   "basis": "once"
   }
  ],
  "right": [
@@ -205,7 +223,10 @@
   "The table can also be a loop: one click of a recording, repeated at the played pitch. See croak-lead.",
   "Level of the frames: the whole table by its loudest frame for speech and smooth travel, each frame by itself for steps and random jumps. Compressing the source first makes it even too, but uneven frames respond with more life.",
   "Any one-shot can become a table: a synth, a bass, a drum.",
-  "A table that is flat in its first frame can still be a strong FM source further in. Scan it to the end before you judge it."
+  "A table that is flat in its first frame can still be a strong FM source further in. Scan it to the end before you judge it.",
+  "Before you build a table load a saw or square and move one warp control. That is often enough. Inside a table you can give the warp another value on each key frame, for example none, much, none: a phase wobble that comes back to its start.",
+  "Keep one plain sine beside a complex moving table. It holds pitch and weight at the positions where the table loses the note.",
+  "How to draw a cycle and correct its spectrum: see additive-synthesis."
  ],
  "related": [
   "all-pass-dispersion",
@@ -217,7 +238,9 @@
   "bass-phase-and-click",
   "vocal-glitch",
   "formants-and-vowels",
-  "vocoder-and-talkbox"
+  "vocoder-and-talkbox",
+  "additive-synthesis",
+  "wave-switching"
  ],
  "terms": [
   "resample",

@@ -1,0 +1,188 @@
+{
+ "slug": "multi-tap-echo",
+ "title": "Multi-tap echo and tape loops",
+ "section": "mix",
+ "summary": "One loop of delay read at several places. The row of taps is a sequencer, a cloud or a slowly decaying tape loop, depending on how the taps are spaced and how much is fed back.",
+ "choose": "Take it when the echo itself shall be the part: a melody from one pluck, a build from one hit, or an ambient bed from three notes. For one echo behind a line use delay-throws. For a melody that answers itself with a plain echo see echo-melody-lead.",
+ "why": "Taps far apart are heard one by one, as rhythm. Closer than about 20 to 60 ms they fuse into a texture like grains. With feedback each round passes the same wobble, filter and pitch again, so a small setting grows with every pass.",
+ "steps": [
+  "Start with one short pluck, a single note, dry.",
+  "Set 8 taps over one bar, locked to the tempo, feedback 0.",
+  "Give each tap a level, a pan and, if wanted, a pitch from the scale. The muted taps make the rhythm.",
+  "Pan them left and right in turn, or centre, right, left, centre.",
+  "Loosen it: 54 to 58 % swing, 5 to 15 ms between left and right.",
+  "For a bed raise the feedback of the WHOLE loop to 50 to 80 %, soften the attack of the source and play few notes.",
+  "Let the times of the middle taps wobble slowly and very little. Leave the outer taps still.",
+  "Low-pass behind the taps against small clicks, then a long reverb.",
+  "Limiter at the end before you touch the feedback again."
+ ],
+ "settings": [
+  {
+   "name": "Number of taps",
+   "sweet": "8",
+   "range": "3 to 16",
+   "below": "a plain echo",
+   "above": "blurs unless the taps are quiet",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Length of the row for a rhythm",
+   "sweet": "one bar",
+   "range": "1/2 to 4 bars",
+   "below": "sounds like a roll",
+   "above": "the pattern is not understood",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Feedback behind a loop",
+   "sweet": "0",
+   "range": "0 to 20 %",
+   "below": "no lower end",
+   "above": "the repeats cover the loop",
+   "moves": "single hits and beds take more",
+   "basis": "once"
+  },
+  {
+   "name": "Feedback for a bed",
+   "sweet": "50 to 80 %",
+   "range": "30 to 95 %",
+   "below": "dies too soon",
+   "above": "builds up, needs a limiter",
+   "moves": "fewer notes allow more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wobble of the tap time",
+   "sweet": "0.05 to 0.3 Hz, 0.1 to 1 ms",
+   "range": "up to 10 ms",
+   "below": "flat and digital",
+   "above": "seasick pitch, an effect of its own",
+   "moves": "stop when you hear space, before you hear pitch",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spacing for a cloud",
+   "sweet": "5 to 40 ms, free of the tempo",
+   "range": "1 to 60 ms",
+   "below": "a tone",
+   "above": "separate hits",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shortest round of a feedback chain",
+   "sweet": "20 ms",
+   "range": "10 to 50 ms",
+   "below": "the tool allows no less",
+   "above": "heard as an echo",
+   "moves": "20 ms is also heard as a tone near 50 Hz",
+   "basis": "once"
+  },
+  {
+   "name": "Low-pass before the reverb",
+   "sweet": "4 to 8 kHz",
+   "range": "1.5 to 14 kHz",
+   "below": "dull",
+   "above": "clicks of the taps ring in the room",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chance that a note plays",
+   "sweet": "40 to 70 %",
+   "range": "15 to 100 %",
+   "below": "the loop runs empty",
+   "above": "no room for repeats",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With a single note you hear a finished bar.",
+  "Outer taps keep the source readable while the middle moves.",
+  "The bed changes for a minute without a new note and never gets louder."
+ ],
+ "faults": [
+  {
+   "hear": "Howl after some seconds",
+   "cause": "a tuned resonator inside the loop",
+   "fix": "shorten its decay, lower the feedback"
+  },
+  {
+   "hear": "Loop locks and repeats one piece",
+   "cause": "the time stopped moving while the feedback is high",
+   "fix": "keep a small movement, or lower the feedback first"
+  },
+  {
+   "hear": "Small clicks in the reverb",
+   "cause": "heads jump",
+   "fix": "low-pass between taps and reverb, source with softer attack"
+  },
+  {
+   "hear": "Mud",
+   "cause": "too many notes for the feedback",
+   "fix": "fewer notes, or play them by chance"
+  },
+  {
+   "hear": "Level jumps after a random setting",
+   "cause": "random reached the feedback too",
+   "fix": "limiter always on, take feedback out of the random"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bar from one note",
+   "change": "A short pluck on beat 1. 8 taps as eighths or sixteenths, each with its own scale step, fade over the row, ping-pong, a little swing. No feedback. One key plays a bar of melody."
+  },
+  {
+   "name": "Crescendo from one hit",
+   "change": "The same row with the level rising from the first tap to the last. Put the hit at the start of the bar: the loudest tap falls just before the next one. A build without a reversed file."
+  },
+  {
+   "name": "Cloud without grains",
+   "change": "Taps in ms, pushed together and bent to one side, so that each gap is shorter than the last, 40 down to 5 ms. Fade in and out over the row, no pitch, a trace of tape wobble. A melody turns into a haze. The ms are our estimate."
+  },
+  {
+   "name": "Tape loop with eight heads",
+   "change": "Eight heads spread evenly over a loop of 4 to 12 s that feeds back as a whole. Each head has its own place, pan, pitch and mute. A simple pattern with a soft attack, notes by chance, later a dry piano. Slow tiny wobble on all, or only on the middle heads. Each round adds another layer of wobble, so the repeats drift away from the source. Loop length is our estimate."
+  },
+  {
+   "name": "Rhythm by muted heads",
+   "change": "A slower loop, no wobble, heads centre, right, left, centre, or every second one muted. The pattern of the open heads is the groove."
+  },
+  {
+   "name": "Echoes through tuned pipes",
+   "change": "Send two or three of the eight taps through a pipe-like resonator, tuned by the pitch of the tap to root, fifth or octave. Ring short, 100 to 400 ms by our estimate. The echo changes between plain and pitched. Low-pass, then a long soft reverb."
+  },
+  {
+   "name": "Texture that runs by itself",
+   "change": "8 bunched, bent, ping-pong taps with a fade into a granular effect, its output back to the input of the taps. A smaller feedback loop may sit inside the large one, and the dry signal may enter in the middle. Raise the feedback slowly to just under the point where it grows, filter inside, limiter behind. One pluck runs for minutes and changes in every round."
+  }
+ ],
+ "notes": [
+  "Even taps make a groove, swung ones a player, bent ones a bounce, bunched ones a cloud. Even taps go with drums. Bent ones leave the beat, so keep them for breaks and beds.",
+  "Still sides with a moving middle, or the other way round: a part of the taps always keeps the source clear.",
+  "Reverb in front of the taps gives a soft, blurred loop, behind them a room around clear repeats. Try both.",
+  "A long loop wants a sparse source. Lower the chance of the notes before you lower the feedback."
+ ],
+ "related": [
+  "delay-throws",
+  "feedback-sound-design",
+  "granular",
+  "generative-patches",
+  "echo-melody-lead",
+  "resonators-as-effects"
+ ],
+ "terms": [
+  "tape loop",
+  "multitap",
+  "heads",
+  "taps",
+  "ambient loop",
+  "tape echo",
+  "ping-pong",
+  "self-running texture"
+ ]
+}

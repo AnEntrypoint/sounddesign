@@ -1,0 +1,141 @@
+{
+ "slug": "wave-switching",
+ "title": "Wave switching inside the cycle",
+ "section": "synthesis",
+ "summary": "One voice jumps between two waves within each cycle, or every few cycles. It gives FM-like edges, chopped noise and built-in rhythm without an FM stage or an effect.",
+ "choose": "Take it for digital glitter, odd basses and patterns that come out of the oscillator itself. If you want a clear metal tone with exact control take FM. If you want a hard edge with a sweep take hard-sync. Without such an oscillator use a gate at audio rate on two oscillators in opposite phase.",
+ "why": "Each jump puts a corner into the wave, and the row of jumps has its own frequency. Both add partials beside those of the two waves, as in FM. When the jumps come slower than about 20 a second the ear hears a rhythm in place of a tone.",
+ "steps": [
+  "Choose two different waves for one voice, for example saw and square.",
+  "Set the share of A against B to 50 %.",
+  "Set the number of switches per cycle to 1, then try 1/2, which is every second cycle, and 4.",
+  "Tune wave B 12 to 24 semitones above A: the tone gets bright and FM-like.",
+  "Move share, number and inner tuning, one at a time, by an LFO of 0.1 to 2 Hz or an envelope of 50 to 300 ms.",
+  "Lay a plain sine under it on the root, since the chopped voice loses its floor.",
+  "Join both with 3 to 9 dB of saturation. A filter is not needed.",
+  "Low cut the chopped voice at 150 to 250 Hz."
+ ],
+ "settings": [
+  {
+   "name": "Share of wave A",
+   "sweet": "30 to 70 %",
+   "range": "2 to 98 %",
+   "below": "only B is heard",
+   "above": "only A is heard",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Switches per cycle",
+   "sweet": "1/2, 1, 2 or 4",
+   "range": "1/16 to 16",
+   "below": "rhythm and no tone",
+   "above": "thin buzz, false tones",
+   "moves": "whole numbers and halves keep the pitch",
+   "basis": "once"
+  },
+  {
+   "name": "Inner tuning of wave B",
+   "sweet": "12 to 24 semitones up",
+   "range": "-24 to +48",
+   "below": "little change",
+   "above": "glassy, needs oversampling",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Movement of share or tuning",
+   "sweet": "0.1 to 2 Hz",
+   "range": "0.02 to 12 Hz",
+   "below": "static",
+   "above": "noisy",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level under a plain sine",
+   "sweet": "-15 to -8 dB",
+   "range": "-24 to 0 dB",
+   "below": "no talking",
+   "above": "the bass loses its note",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rate where tone turns into pattern",
+   "sweet": "under about 20 switches a second",
+   "range": "0.5 to 30",
+   "below": "single jumps",
+   "above": "a rough low tone",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At rest the note can still be named.",
+  "Moving the share sounds like a talking edge and not like a volume change."
+ ],
+ "faults": [
+  {
+   "hear": "Pitch is gone",
+   "cause": "switch rate is no simple ratio to the note",
+   "fix": "1/2, 1, 2 or 4 per cycle"
+  },
+  {
+   "hear": "Whistling false tones",
+   "cause": "switches too fast on high notes",
+   "fix": "fewer switches or oversampling"
+  },
+  {
+   "hear": "No weight",
+   "cause": "the lows are cut to pieces",
+   "fix": "plain sine below, low cut on the chopped voice"
+  },
+  {
+   "hear": "You cannot tell what it does",
+   "cause": "the source oscillators cover it",
+   "fix": "switch them off and listen to the product alone, then mix them back"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Noise in rhythm",
+   "change": "One side a tone, the other noise, switches so slow that they are heard as pulses, 4 to 16 a second. A noise pattern locked to the oscillator. The rate is our estimate."
+  },
+  {
+   "name": "Glitch over a wobbling bass",
+   "change": "Three voices. One: the chopped oscillator, low in the mix. Two: a plain sine on the root, a slow chop added later. Three: a very high sine, quiet, with its own chop. Sub oscillator down, saturator in place of a filter. The sine carries, the chopped voice talks, the drive joins them."
+  },
+  {
+   "name": "Glitter from a ring product",
+   "change": "Only the product of two such oscillators is heard, both sources are off. Odd tunings, share and number of switches changed by hand. It sounds like a beat repeater and is made in the oscillator. One control sets how much. Mix a source back in if the pitch is missing."
+  },
+  {
+   "name": "Unison from one voice",
+   "change": "A gentle ring mode, the inner waves 3 to 10 cents apart, attack 0.5 to 2 s, release 1 to 3 s, a filter that follows. A mono voice that beats like a stack. The numbers are our estimate."
+  },
+  {
+   "name": "Drone with a changing rhythm",
+   "change": "Switch rate under 20 a second, one LFO on the inner tuning of wave A and another with a different rate on wave B. The pulse pattern changes all the time and no sequencer runs."
+  }
+ ],
+ "notes": [
+  "Record odd cycles into a wavetable and play them in the synth you know best: new source, old habits.",
+  "Any oscillator tuned below hearing is a rhythm machine. An LFO on that tuning is variation."
+ ],
+ "related": [
+  "hard-sync",
+  "ring-and-amplitude-modulation",
+  "phase-distortion-and-warps",
+  "fm-basics",
+  "wavetables"
+ ],
+ "terms": [
+  "chopped oscillator",
+  "duty",
+  "window",
+  "glitch oscillator",
+  "switched waves",
+  "digital edge"
+ ]
+}

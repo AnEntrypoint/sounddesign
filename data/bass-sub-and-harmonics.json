@@ -195,6 +195,10 @@
   {
    "name": "Take the fundamental out by a turned sine",
    "change": "A sine of the same pitch, level and start phase, polarity turned, cancels the first harmonic of a saw. Needs one voice each, no spread, fixed phases, and an exact level. It is the way for synths that can not edit harmonics, and it works live on any wave."
+  },
+  {
+   "name": "Noise that speaks for the sub",
+   "change": "For a sine or drum machine type bass under about 40 Hz that small speakers can not play. Copy it, multiply the copy by band-passed noise, 200 Hz to 1 kHz, then saturate it, and mix it in by part only, 15 to 25 dB under the sub. The noise takes on the rhythm and pitch flutter of the bass. Fade it in on small speakers until the line can just be followed. More level under 40 Hz only eats headroom. Band and level are our estimate."
   }
  ],
  "notes": [

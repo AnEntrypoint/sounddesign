@@ -163,6 +163,14 @@
   {
    "name": "Low saw instead of a click",
    "change": "A saw four octaves down is a click train too. The sample version has no low end to clean up and offers other clicks. See croak-lead."
+  },
+  {
+   "name": "Lead or bass from glitches",
+   "change": "Any percussion or glitch file. Grains so short that their repeats are the pitch, length tied to the keys: one divided by the frequency, so 3.8 ms for C4 at 262 Hz. Fine tune with a tuner on C. One voice, legato, glide. The place in the file is now the timbre, like a table position. The tone comes from the rate and not from the file, so atonal material works."
+  },
+  {
+   "name": "Grain FM lead",
+   "change": "The same source, its frequency moved by a sine that follows the keys, 5 to 30 % by our estimate, or a clip or spectral warp on the grains. It needs no further effect."
   }
  ],
  "notes": [

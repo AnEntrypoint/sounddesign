@@ -188,7 +188,8 @@
   "Noise through a distortion gets hectic. Send it round the drive and duck it with the same curve as the tone, so that it stays part of the sound.",
   "A noise sample played lower gets darker: a free filter where the layer goes round the main one.",
   "A noise burst as attack starts from level zero, and only a short envelope opens it. What is left over is a constant hiss.",
-  "Noise, a filter and movement are enough for hats, snares, percussion and odd lines. The filter and how it moves make the character. The kind of noise is a small difference."
+  "Noise, a filter and movement are enough for hats, snares, percussion and odd lines. The filter and how it moves make the character. The kind of noise is a small difference.",
+  "Rhythm locked to an oscillator: let a voice switch slowly between tone and noise, see wave-switching."
  ],
  "related": [
   "modal-resonators",

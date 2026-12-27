@@ -198,7 +198,8 @@
   "Two different layers panned left and right with the main hit in the middle are wider than one sound through a widener.",
   "Check the width before you add a widener. Resonated and multi-layer pads are mostly wide already.",
   "Several wideners at small amounts, a unison effect, a chorus and a short stereo delay at 15 to 25 % each, add width without smearing. One at full does smear.",
-  "Unison is filler. Use it where little else plays. With many parts keep each to one voice, or they clash at the sides."
+  "Unison is filler. Use it where little else plays. With many parts keep each to one voice, or they clash at the sides.",
+  "Echo taps: move only some and leave the others still. Still sides with a moving centre keep the source clear and give width. See multi-tap-echo."
  ],
  "related": [
   "wide-lead",

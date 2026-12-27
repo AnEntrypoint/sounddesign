@@ -170,6 +170,14 @@
   {
    "name": "Pump at the output of a squeezed compressor",
    "change": "Compress a sound with its reverb hard, 10 dB and more, then duck the make-up gain with a drawn curve once per beat. The room rises in each gap. For techno pads and stabs. The dB are our estimate."
+  },
+  {
+   "name": "Tops ducked too",
+   "change": "A volume shape in quarters on the percussion group, 20 to 50 % deep by our estimate: a light pump, and the transient of the kick stays free."
+  },
+  {
+   "name": "Two loops that answer",
+   "change": "The level of loop A moves volume, stretch or pitch of loop B, and the level of B does the same to A. A rhythm nobody programmed. Limit the depth, 10 to 40 % by our estimate, and stretch in one direction only."
   }
  ],
  "notes": [

@@ -192,6 +192,14 @@
   {
    "name": "Shaker with a constant room",
    "change": "A shaker loop, high-passed hard, 500 Hz and up, ducked in time with the kick. A copy on a second channel with a lot of reverb runs quietly through the whole track. It glues dry samples into one space. For dark, atmospheric techno. The Hz are our estimate."
+  },
+  {
+   "name": "Eight random hits, one family",
+   "change": "Eight half-random percussion samples. Give each a chain that suits it, distortion, a random multi-effect or a very short echo, and print. Cut each very short, 30 to 120 ms, and pitch it until the source is no longer recognised. A band-pass per hit, each in a range of its own, a high-pass for claps and snares. No low-pass, since then nothing would be left. Each hit has another place, answers on opposite sides. On the group: lows cut, light compression, a volume duck in quarters, slight rate reduction with the highs lifted behind it, a very quiet filtered ping-pong echo with little feedback. Own window and own place: eight sounds, no mud. The ms are our estimate."
+  },
+  {
+   "name": "Loop pitched by the keys, tempo fixed",
+   "change": "A one-way percussion loop in a granular player locked to the tempo: notes change the pitch and not the speed. Read speed 200 %, then 400 %. Grains small, 10 to 40 ms by our estimate, with a quick front and a falling end. A simple loop becomes fast tuned percussion that stays on the grid."
   }
  ],
  "notes": [
@@ -206,7 +214,12 @@
   "Set the places roughly at first, and finely when the groove runs.",
   "Save the routing of four groups as an empty rack and swap the samples.",
   "A stiff kick, snare and hat pattern is common in psytrance. An irregular layer of samples on top brings the human part.",
-  "A conga or bongo loop cut in pieces, each pitched by hand with a controller, is the older way to the bubbling hand-drum line. One hit with a random pitch per note comes close, see synth-percussion."
+  "A conga or bongo loop cut in pieces, each pitched by hand with a controller, is the older way to the bubbling hand-drum line. One hit with a random pitch per note comes close, see synth-percussion.",
+  "Sort samples by effect: send all hits through one chain, keep those that gain, and move the others to the next track with another chain. Print and hide the sources.",
+  "Copy a hit and move its start point: with a tight envelope each copy is a new sound of the same family, good for fills. A long envelope gives the trick away.",
+  "Cut the loop to less than a bar and it gallops against the kick. Slide the window until the accents suit kick and bass, double the length and change the end of the second half.",
+  "Ghost notes without programming: a filtered ping-pong echo with little feedback. Turn it too loud to hear what it does, then back until you only feel it.",
+  "Pan by dialogue: call left, answer right, while the groove plays. No row from left to right."
  ],
  "related": [
   "breakbeats",
@@ -218,7 +231,8 @@
   "resonators-as-effects",
   "claps",
   "stereo-width",
-  "compression-and-transients"
+  "compression-and-transients",
+  "sliced-fills"
  ],
  "terms": [
   "perc loop",

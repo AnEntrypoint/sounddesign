@@ -165,7 +165,8 @@
   "filters-and-key-tracking",
   "one-sample-many-sounds",
   "judging-by-ear",
-  "bowed-and-blown-tones"
+  "bowed-and-blown-tones",
+  "additive-synthesis"
  ],
  "terms": [
   "resynthesis",

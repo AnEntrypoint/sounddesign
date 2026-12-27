@@ -7,7 +7,7 @@
  "why": "When a sine and one of its own harmonics go into a clipper together, the clipper makes a full set of new harmonics whose pattern depends on their balance. Moving the level of just the one harmonic therefore changes the whole spectrum, as moving a mouth does. The sub stays apart, because it would lose its evenness in the clipper.",
  "steps": [
   "Oscillator 1: a sine on the root. Restart its phase.",
-  "Oscillator 2: one single higher harmonic of the same root (start with the 5th to 9th) at full amplitude, from a harmonic-series table parked exactly on a frame.",
+  "Oscillator 2: one single higher harmonic of the same root (the 10th to 12th for a tearing sound, the 5th to 9th for a rounder one) at full amplitude, from a harmonic-series table parked exactly on a frame.",
   "Bring oscillator 2 from 0 up to about 70 %, where it is as loud as oscillator 1. This move is the growl. Draw it as an uneven shape in the rhythm, several rises and falls per bar.",
   "Lower the input of a soft clipper by 6 dB and give it 15 to 25 dB of drive.",
   "Cut the lows of the result at 80 to 120 Hz and add a clean mono sine as sub.",
@@ -26,12 +26,12 @@
   },
   {
    "name": "Harmonic number",
-   "sweet": "5 to 9",
+   "sweet": "10 to 12",
    "range": "2 to 24",
    "below": "a hum",
    "above": "a whistle",
-   "moves": "lower roots allow higher numbers",
-   "basis": "estimate"
+   "moves": "for a tearing growl. 5 to 9 is rounder, by our estimate. Lower roots allow higher numbers",
+   "basis": "once"
   },
   {
    "name": "Table position",
@@ -86,6 +86,15 @@
    "above": "no harm at this end",
    "moves": "only without harmonic 1",
    "basis": "estimate"
+  },
+  {
+   "name": "Two drive stages in a row",
+   "sweet": "about 30 % each",
+   "range": "15 to 60 % each",
+   "below": "the sines stay apart",
+   "above": "crunch, the vowel is lost",
+   "moves": "diode type first, soft clip second",
+   "basis": "once"
   }
  ],
  "right": [
@@ -152,12 +161,21 @@
   {
    "name": "Low saw growl for single hits",
    "change": "A saw in a low octave, modulated by a sine one octave below it that is not heard itself: FM depth 20 to 50 %. Low-pass with an envelope of 100 to 300 ms, low cut at 100 to 150 Hz so that it does not fight the bass. Print several hits, change the wave, print again: a handful of related growls gives call and answer without a new patch. For techno. The numbers are our estimate."
+  },
+  {
+   "name": "Sine against sine",
+   "change": "Oscillator one: a steady low sine. Oscillator two: a sine at 10, 11 or 12 times the note. An LFO of 1/8 to 1/4 moves only the LEVEL of the second one in and out: its loudness is the opening mouth. Diode distortion at about 30 %, soft clip at a similar drive, multiband compression, low cut at 80 to 120 Hz, a clean sub beside it, reverb on the rest only. Another harmonic number is another vowel. LFO rate, second drive and cut are our estimate."
+  },
+  {
+   "name": "Speech from a drum hit",
+   "change": "Load a hand drum hit as a table with 256 frames and play it about two octaves lower. Use only the first part, where the strike is. Start at the far end of that part and let an LFO of 1/8 to 1/2 pull the position backwards. Wave folding with an uneven curve behind it. The strike holds quick changes of formant, and slowed down they sound like speech. The LFO rate is our estimate."
   }
  ],
  "notes": [
   "Raising the level of one harmonic sounds as if the distortion opened up. That is the cheapest way to get motion.",
   "Keep the filter out at first. The clipper gives enough shape.",
-  "Bounce with the reverb left outside, so that cuts stay clean."
+  "Bounce with the reverb left outside, so that cuts stay clean.",
+  "Two mild stages and a multiband compressor are fuller and easier to control than one stage at full."
  ],
  "related": [
   "techno-growl-lead",
@@ -167,7 +185,8 @@
   "wavetables",
   "one-sample-many-sounds",
   "call-and-response",
-  "chopped-bass"
+  "chopped-bass",
+  "fm-ratios-and-operators"
  ],
  "terms": [
   "growl",

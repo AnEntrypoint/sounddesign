@@ -172,6 +172,14 @@
   {
    "name": "Shorter loop in each drop",
    "change": "From the main line loop only the first two kicks after one drop and an even shorter piece in the next. More drive without a new note."
+  },
+  {
+   "name": "Cells of one beat",
+   "change": "A cell is a gap on the kick and three sixteenths. Make a handful: flat root, middle note an octave up, last note an octave up, one with a scale note. In C these were G sharp, G and D sharp. Chain them, A A B A or A B C B, and join them to a phrase of 1 or 2 bars. Small blocks give a groove faster than a long line written by hand."
+  },
+  {
+   "name": "Chance writes, you edit",
+   "change": "Put all cells in one group, all in key, and play a random one on each beat. A new one only every four beats is less lively. Record some minutes, keep the exact bars that groove, delete the rest, correct single notes by hand."
   }
  ],
  "notes": [
@@ -179,7 +187,10 @@
   "Changing the note an octave up is also a way to give the second half of an eight bar phrase more light.",
   "In a short pattern for the end of four bars, three endings work: +1 then -2, a short gallop an octave up, or the last note an octave up.",
   "A low root and a kick can live in one multisample, bass in the low octaves and kicks in the high ones, so that one sequence plays both. Useful for live sets.",
-  "Congas, bongos or tabla in the same rhythm give each bass note another top. The line seems played by hand."
+  "Congas, bongos or tabla in the same rhythm give each bass note another top. The line seems played by hand.",
+  "Which of the three notes may move: the middle or the last. The first one after the kick carries the root. Change it only at the end of a bar or phrase: held back, it is a clear sign of a new round. Changed often, the line loses weight and direction.",
+  "Character by interval: the flat root is pure drive, octave jumps are the dark, forest and night colour and not melodic, scale notes are melodic full-on. With busy melodic leads stay near the flat root.",
+  "Write in C and transpose the whole channel: +5 is F, +6 F sharp, +7 G. Check envelope and kick tuning by ear after each shift."
  ],
  "related": [
   "rolling-psytrance-bass",

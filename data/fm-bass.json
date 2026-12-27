@@ -135,6 +135,10 @@
   {
    "name": "Sliding dirty mids",
    "change": "Sine with 2 to 4 voices, FM depth moved slowly, one voice, 80 to 200 ms glide, heavy drive, top slightly cut. A clean sine sub passes the effects. For breakbeat and slower styles. The numbers are our estimate."
+  },
+  {
+   "name": "Metal donk",
+   "change": "An additive wave into an FM stage whose modulator stands one step higher in ratio than for a round tone, 2 or 3 by our estimate. Then a decay per partial, short at the top. Order counts: FM first and decay behind it keeps the metal to the end of a clean pluck, and that is the donk. Decay first makes the FM die with the note, a dull tail."
   }
  ],
  "notes": [
@@ -147,7 +151,8 @@
   "growl-bass",
   "bendy-bass",
   "random-fm-line",
-  "bells-and-mallets"
+  "bells-and-mallets",
+  "additive-synthesis"
  ],
  "terms": [
   "donk",

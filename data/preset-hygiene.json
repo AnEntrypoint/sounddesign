@@ -163,7 +163,11 @@
   "A patch that holds several layers, each with its own pitch loop, gate and effects, all played by one held note, is a whole bed of chords and lead. Save it. In a new project change key and a few settings: a quick start in your own handwriting.",
   "A multisampled bass can grow with your tracks: tune only the keys the current track uses, compare with references, save, and go on with the next track. After some projects the whole range is good.",
   "A well chosen preset for the one standout lead is fine, above all in a style you do not know yet, when the rest is your own.",
-  "Changed glide time, wave and filter give a copied structure its own face."
+  "Changed glide time, wave and filter give a copied structure its own face.",
+  "While you search with random steps store each good one in the next empty slot before you press again, and leave the original alone. Sister versions with the same routing can be switched at the bar line.",
+  "Keep phrases that did not fit, together with sound, effects and automation, under a name. Wrong here may be right in the next track.",
+  "Make your own neutral start patch: one saw, open filter, no envelope depth, short release, no arpeggiator, one layer. Hidden modes in a borrowed start patch cost time.",
+  "Try sounds with the real melody, arpeggio and key locked while the track plays. The line shows whether envelope and register fit, a held test note does not."
  ],
  "related": [
   "what-makes-a-sound-good",

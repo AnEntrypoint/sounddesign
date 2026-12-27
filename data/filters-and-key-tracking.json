@@ -180,6 +180,10 @@
   {
    "name": "Two equal filters in a row or side by side",
    "change": "Two band-passes in a row leave only what both let through: narrow and sharp. Side by side both peaks stay whole: a clear vowel. When you copy a filter check that the second one is fed by the clean source and not by the first."
+  },
+  {
+   "name": "Free LFO from wobble to tone",
+   "change": "One saw, one voice, glide 40 to 120 ms. A resonant filter with saturation inside its resonance, the cutoff moved by a sine LFO that does not follow the keys. Start at 3 to 6 Hz and speed it up by hand: past about 20 Hz the wobble is no longer movement but a new, screaming wave. Useful up to some kHz, near 20 kHz it is only noise. A second slow LFO morphs the filter type from low-pass through band-pass to high-pass. High oversampling is smooth, low oversampling adds bright digital side tones, so it is a colour control here. From acid to industrial. Glide and first rate are our estimate."
   }
  ],
  "notes": [
@@ -188,7 +192,10 @@
   "A sweep by hand or by a slow curve on any resonant filter is a riser. Cut its lows, add reverb.",
   "A filter whose cutoff goes up with velocity gives accents. Keep the range small when a slow sweep has to fit on top.",
   "A key-tracked EQ after a bass is a way round. Lowering that harmonic in the wave gives the same result without delay or phase.",
-  "A standard envelope falls. On a low-pass that is a pluck. On a high-pass it lets more and more body in, the opposite of a pluck. Turn it upside down or leave it off."
+  "A standard envelope falls. On a low-pass that is a pluck. On a high-pass it lets more and more body in, the opposite of a pluck. Turn it upside down or leave it off.",
+  "Fast modulation that turns to mush needs more oversampling before it needs another patch. For grit lower it on purpose. Decide at the end, since it costs computing time.",
+  "Key tracking on chords separates the notes: without it a cutoff that is right for the low notes swallows the high ones.",
+  "A bass that has to speak on small speakers takes 12 dB, which lets some mids through. 24 dB is cleaner and darker."
  ],
  "related": [
   "resonance",

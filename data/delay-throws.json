@@ -49,8 +49,8 @@
    "range": "50 to 99 %",
    "below": "gone too soon",
    "above": "self-oscillation above 100 %",
-   "moves": "limiter behind it",
-   "basis": "estimate"
+   "moves": "95 % is taught to hold a wash for bars. 80 to 90 % is a long dub tail by our estimate. Limiter behind it, and back down before the drop",
+   "basis": "once"
   },
   {
    "name": "Mix as an insert on the line",
@@ -218,6 +218,10 @@
   {
    "name": "A quarter of the hits",
    "change": "Take a running sixteenth texture, printed dry, cut it into equal slices and leave every fourth. A long echo with much feedback fills the gaps. The part announces itself in the intro with its own sound."
+  },
+  {
+   "name": "Two sends opened by a drawn curve",
+   "change": "A saw lead through a low-pass with an envelope; velocity sets its depth and decay. Compression and a small room on the main path. Send one: ping-pong at dotted 1/8, much feedback, fully wet. Send two: a large impulse reverb, fully wet, its return turned down. A curve of one bar that runs with the song opens each send for one or two short moments, edges rounded by a few ms, the reverb on another note than the echo. Only chosen notes throw, tails ring out, the line stays clean."
   }
  ],
  "notes": [
@@ -234,7 +238,10 @@
   "A limiter BEHIND the echo presses the note down and lifts the repeats, so both carry the tune. See echo-melody-lead.",
   "To make an echo felt and not heard turn it down until single repeats are no longer noticed. Width and sparkle stay.",
   "A thin sound can take a wetter echo. When a part changes from a full filter to a narrow band-pass, raise the mix with it.",
-  "A live part and its printed or cut copy belong in one group with one echo and one reverb. Automate each before the group. The change from one to the other is then seamless."
+  "A live part and its printed or cut copy belong in one group with one echo and one reverb. Automate each before the group. The change from one to the other is then seamless.",
+  "Automate the SEND and not the wet mix. A mix that opens reveals echoes that were already running, and cuts the tail when it closes. A send catches only what is played while it is open. Returns stay fully wet, or a dry copy adds level.",
+  "Where the send is taken matters. In front of the filter: bright and even, for steady dub echoes. Behind it: follows the sound, for a room that darkens with the lead.",
+  "When the delay time moves, a repitch mode bends the pitch like tape, for movement you shall hear. A crossfade mode is soft and close to a reverb, for changes nobody shall notice."
  ],
  "related": [
   "reverb-choices",
@@ -244,7 +251,8 @@
   "drum-rolls-and-fills",
   "percussion-loops",
   "sidechain-and-pumping",
-  "echo-melody-lead"
+  "echo-melody-lead",
+  "multi-tap-echo"
  ],
  "terms": [
   "echo",

@@ -204,7 +204,10 @@
   "Enter pitch and rhythm apart: a gate on each sixteenth, then notes, octaves, accents and slides, and only then switch gates off. One melody gives many rhythms. A piano roll ties the two together and leads elsewhere.",
   "Record the notes a sequencer sends, once with all gates on. The clip then plays any other synth.",
   "Four on the floor needs no sequencer row: take every fourth step from a clock divider. The free rows can set release, accents or other values per step. A row need not trigger notes.",
-  "Send all sequencers a reset once a bar. After live repatching they drift out of place without it."
+  "Send all sequencers a reset once a bar. After live repatching they drift out of place without it.",
+  "Before you press random protect the backbone: kick and snare, or the root notes, on a locked layer. Then decide WHAT may change, order, notes, effects or movement, and how far.",
+  "Full random is for finding. A small amount on something you like gives usable relatives. Randomise only the LFOs and the tone stays while the movement is new.",
+  "When much is random keep stretch and pitch small and in one direction. They leave the musical area first. Switch assignments off one by one to hear which one disturbs."
  ],
  "related": [
   "random-per-note",
@@ -214,7 +217,9 @@
   "variation-over-bars",
   "psytrance-grid",
   "generative-patches",
-  "forest-bubble-line"
+  "forest-bubble-line",
+  "sliced-fills",
+  "adaptive-game-music"
  ],
  "terms": [
   "chance",

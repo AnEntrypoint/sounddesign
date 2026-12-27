@@ -163,13 +163,22 @@
   {
    "name": "Listening to what a tamer removes",
    "change": "Put a dynamic resonance tamer on a layer and use only what it takes out as a new layer. The plucky resonance is isolated. Give the other layer the same settings, so that a gap waits for it. Do this before delay and reverb."
+  },
+  {
+   "name": "Bubbling spectral echo",
+   "change": "An echo that works on each frequency band by itself. Time free of the tempo, 60 to 400 ms, moved by a slow smooth random of 0.1 to 0.5 Hz: pitched bubbles. Blur spreads the bands into a strange room. A freeze control holds the tail or only some bands. A small analysis size makes it coarse. Feedback 40 to 70 %. The numbers are our estimate."
+  },
+  {
+   "name": "Denoiser with the wrong target",
+   "change": "Teach a noise remover the music itself as noise and dial the reduction for lows, mids and highs. What is left is thin, watery and spectral. A repair tool as a creative filter."
   }
  ],
  "notes": [
   "A narrower table range gives finer movement: 8 similar frames sound smoother than 32 different ones.",
   "A piano, a flute and a chord through the same curve table give three different instruments, so build the curve once and change the source.",
   "Key tracking on the ordinary low layer lets high notes open; a small amount is enough.",
-  "Running a noisy sample through harmonic split, blur and frequency shift several times, each pass stronger, turns it into tonal water-like texture."
+  "Running a noisy sample through harmonic split, blur and frequency shift several times, each pass stronger, turns it into tonal water-like texture.",
+  "More resolution is not more quality. High resolution brings out single partials, with ringing and sparkle, and a boing on low material. Low resolution is rougher, as if driven. Start low for bass and vocoding, higher for real voices, and test both: a subtle low boost was once better at high resolution."
  ],
  "related": [
   "filter-table-pad",
@@ -179,7 +188,8 @@
   "rolling-psytrance-bass",
   "phaser-filters",
   "resampling-and-freezing",
-  "stereo-width"
+  "stereo-width",
+  "additive-synthesis"
  ],
  "terms": [
   "spectral",
