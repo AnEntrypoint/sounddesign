@@ -169,6 +169,10 @@
   {
    "name": "Four layers by band",
    "change": "Four different soft sounds on the same notes: one very deep and low, one high and noisy, two that only fill the middle. Start with the two extremes, listen to the pair, then add only what is missing between them. None is large alone, the sum is full. One channel and one set of effects make them one instrument."
+  },
+  {
+   "name": "Beating sine stack",
+   "change": "Three to five units, each a sine with 3 to 7 voices of its own, on different octaves or harmonics, detune 2 to 8 cents and spread a little different in each. The same settings on all would swell together. A little audio-rate phase modulation from one unit into another. Three free LFOs of 0.03 to 0.15 Hz with tiny depth, crossed: LFO one on the detune of unit A and the spread of unit B, and so on. Units split over two lanes, each with a ping-pong echo and reverb at slightly other settings, both into one lane with a low cut and a shared reverb. One voice with glide, so that notes melt. No filter. If a low oscillator only serves to move the others, keep it and cut its lows in the EQ. Voices, cents and rates are our estimate."
   }
  ],
  "notes": [
@@ -176,7 +180,9 @@
   "A synth whose shortest attack can still be heard is wrong for plucks but no worse for pads, since pads live at the slow end.",
   "A sampled flute layer needs no filter at all under a pad, only its own row of reverb.",
   "Placing the chord wide, with the tight interval at the top, makes it bigger than more unison does.",
-  "Browsing pads: switch off their own effects first, so you hear the bare sound."
+  "Browsing pads: switch off their own effects first, so you hear the bare sound.",
+  "Low cut before the last common reverb, not behind it.",
+  "Save each stage you like before you go on. The first good version is easily lost under the second."
  ],
  "related": [
   "filter-table-pad",
@@ -195,6 +201,8 @@
   "moving pad",
   "swell",
   "ambient",
-  "layered pad"
+  "layered pad",
+  "sine pad",
+  "beating"
  ]
 }

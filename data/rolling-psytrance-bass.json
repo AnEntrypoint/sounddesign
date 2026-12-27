@@ -20,12 +20,12 @@
  "settings": [
   {
    "name": "Root, lowest harmonic",
-   "sweet": "40 to 50 Hz",
-   "range": "36 to 62 Hz (estimate)",
+   "sweet": "40 to 55 Hz",
+   "range": "37 to 73 Hz, D to D",
    "below": "small speakers lose the line",
    "above": "no weight, reads as a low lead",
-   "moves": "key of the track",
-   "basis": "once"
+   "moves": "key of the track. Two answers are taught: 40 to 50 Hz, and the middle of the octave from D to D, near A at 55 Hz",
+   "basis": "several"
   },
   {
    "name": "Phase randomness",
@@ -116,6 +116,15 @@
    "above": "the low end wanders and drops in mono",
    "moves": "",
    "basis": "ours"
+  },
+  {
+   "name": "Drawn note length with a normal envelope",
+   "sweet": "a little shorter than a sixteenth, by the release time",
+   "range": "70 to 100 % of a sixteenth",
+   "below": "holes",
+   "above": "the rest of the note lies under the next one",
+   "moves": "shorten the note first and the release only after that, since a very short release clicks",
+   "basis": "once"
   }
  ],
  "right": [
@@ -185,6 +194,14 @@
   {
    "name": "Accents by velocity",
    "change": "Let velocity open the filter and the level a little. Order open, closed, closed, open over four notes gives a groove on one pitch."
+  },
+  {
+   "name": "Copied envelope",
+   "change": "The simplest build. One saw, fixed phase, low-pass with resonance 0. Shape the level envelope: attack 0, decay 80 to 120 ms, sustain 20 to 50 %, release as short as it goes without a click. Copy it to the cutoff and only lower the sustain there. Both then move with the same timing. The numbers are our estimate."
+  },
+  {
+   "name": "Printed notes",
+   "change": "Print each note of the finished bass, two to three octaves from D upward, one sample per note, at a healthy level. Set each start on the zero crossing just before the first jump. Play them with the envelope of the sampler, two decays: a slow one for the body and a fast one for the end. That gives the long body and the clean end together, which a live envelope does not. Two or three such basses serve many tracks."
   }
  ],
  "notes": [
@@ -192,7 +209,10 @@
   "If the synth's own envelopes are loose, use an LFO in one-shot mode with smoothing 0 for level and filter.",
   "Check the true minimum of the attack control. Some synths start slightly above zero.",
   "Listeners new to the style take the line for a low arpeggio. It is a bass line and should be mixed as one.",
-  "The per-harmonic decay also works on any ready bass wave in place of the saw. Turn its start phase again, since each wave fits the kick at another angle."
+  "The per-harmonic decay also works on any ready bass wave in place of the saw. Turn its start phase again, since each wave fits the kick at another angle.",
+  "Look at the tail with much gain: raise the level by 30 dB before the scope and lower it again behind it. Whatever is left of a note under the next one or under the kick disturbs the phase.",
+  "Order of work: voice with its phase in order, transient and band shaping, print some octaves, load them in the track, choose the notes, EQ against this kick, check phase and timing again. No heavy EQ before printing, since that depends on the track.",
+  "To find the key of a reference, play your bass and move it until its lowest peak falls on theirs in the analyser."
  ],
  "related": [
   "bass-filter-envelope",
@@ -209,6 +229,7 @@
   "sixteenth bass",
   "kbbb",
   "saw pluck bass",
-  "triplet feel bass"
+  "triplet feel bass",
+  "basic psytrance bass"
  ]
 }

@@ -177,7 +177,9 @@
   "From our own instrument work: eight equal notes should not be eight equal sounds. Small random differences downwards from the best value are safe, since no hit becomes harsher than designed.",
   "A random patch is raw material. Arrangement starts when you group its good moments into a calm and a busy phrase.",
   "No filter left in the patch: automate an EQ low-pass placed before delay and reverb.",
-  "An arp feels less mechanical when its LFOs run free and don't restart on each note."
+  "An arp feels less mechanical when its LFOs run free and don't restart on each note.",
+  "Move a long lead with a high-pass and not with the usual low-pass. It gets thinner and fuller but stays bright.",
+  "Two time scales in one loop: a new value on each sixteenth and one slow sweep over 8 bars. The slow one gives the direction."
  ],
  "related": [
   "transitions",

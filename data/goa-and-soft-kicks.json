@@ -49,7 +49,7 @@
    "range": "0 to 10 ms",
    "below": "clicky",
    "above": "sluggish",
-   "moves": "",
+   "moves": "10 to 25 ms, curved, for the chesty type in the variants",
    "basis": "estimate"
   },
   {
@@ -137,6 +137,10 @@
   {
    "name": "Dub kick",
    "change": "Start 150 to 300 Hz, no click, tail 250 to 400 ms, drive 2 dB. The bass line is the tune, the kick only leans on it."
+  },
+  {
+   "name": "Chesty middle",
+   "change": "For slow organic psytech. The usual sine sweep, but its level starts almost at zero and curves in over 10 to 25 ms. The high part of the sweep is hidden, the loudest point lies in the middle, 40 to 80 ms after the start. A round punch with hardly a click. The slow start is taught, the times are our estimate."
   }
  ],
  "notes": [

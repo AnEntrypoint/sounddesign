@@ -147,6 +147,11 @@
    "hear": "Drawn snap sounds painfully sharp",
    "cause": "smoothing 0 on a very steep curve",
    "fix": "raise the smoothing by a hair, or bend the first segment"
+  },
+  {
+   "hear": "The start tone comes back at the end of a drum or pluck",
+   "cause": "The envelope on FM depth or pitch ends before the level does",
+   "fix": "A longer release or a hold on that envelope"
   }
  ],
  "variants": [
@@ -177,6 +182,10 @@
   {
    "name": "Tied decays for slides",
    "change": "Put sustain and glide time on one control: short plucks don't slide, long ones do."
+  },
+  {
+   "name": "Decay by crossfade",
+   "change": "No control input for the decay: two envelopes from the same gate, one of about 60 ms and one of 400 ms, each through its own level stage, summed. The value of the step sets how much of the long one is added."
   }
  ],
  "notes": [
@@ -187,7 +196,8 @@
   "In our own work a one-voice sound that is struck again fades what was still sounding in 1 ms while the wave restarts; that is short enough to hide and long enough not to click. Edges of volume gates are rounded over about 3 ms.",
   "A drum sampler works better with an attack-triggered envelope with its own short decay than with an envelope follower, because the follower copies the tail of the drum.",
   "If a synth's shortest attack is still audible, or it clicks at the end of a decay to zero, it is the wrong one for plucks. Use it for pads, or leave its level open and shape the sound with a separate level stage after the filter.",
-  "Where the drive stands matters: a level stage behind the distortion keeps the dirt equal until the end of the note. In front of it the tone gets cleaner as the note fades, and noise stays up between notes."
+  "Where the drive stands matters: a level stage behind the distortion keeps the dirt equal until the end of the note. In front of it the tone gets cleaner as the note fades, and noise stays up between notes.",
+  "Pitch alone gives an endless tone that changes its notes. The rhythm comes from the gate, through an envelope, into the level. Build in this order and listen after each part."
  ],
  "related": [
   "lfo-shapes",

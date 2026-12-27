@@ -168,6 +168,18 @@
   {
    "name": "EQ around a reverb",
    "change": "Before it cut lows and sharp highs, after it shape the tail."
+  },
+  {
+   "name": "Cutoff moved at the speed of the note",
+   "change": "A second, silent oscillator that follows the keys moves the cutoff at audio rate. At the note itself a rasp that stays in tune. At 4, 8 or 16 times the note, 8 was best once, a plain resonant filter gets a ringing, spoken quality. More resonance shows it better. Many effects can not do it, since their modulation is too slow. See croak-lead."
+  },
+  {
+   "name": "Smallest voice",
+   "change": "One saw, low-pass, level stage. One gate starts two envelopes, one for the level and one for the cutoff, a slow LFO adds to the cutoff, a quiet echo behind it. A complete psytrance lead, and a base for all others."
+  },
+  {
+   "name": "Two equal filters in a row or side by side",
+   "change": "Two band-passes in a row leave only what both let through: narrow and sharp. Side by side both peaks stay whole: a clear vowel. When you copy a filter check that the second one is fed by the clean source and not by the first."
   }
  ],
  "notes": [

@@ -158,7 +158,8 @@
   "Approve a sound only after a second person has played it.",
   "Limits for level, brightness, length and pitch, measured once when the sound was approved, show later whether an update of the synth or an edit has changed it. Our own set is guarded in that way: the mean of three to six notes, with some room for chance.",
   "Any new parameter should mean as before at its zero, so old sounds stay as they were.",
-  "Fixed numbers for sounds, not places in a list, keep saved songs intact when the list changes."
+  "Fixed numbers for sounds, not places in a list, keep saved songs intact when the list changes.",
+  "Save each version you like at once, before you experiment on it."
  ],
  "related": [
   "what-makes-a-sound-good",

@@ -1,0 +1,158 @@
+{
+ "slug": "claps",
+ "title": "Claps",
+ "section": "drums",
+ "summary": "Several short noise bursts close together, or two different clap samples side by side. A clap marks beats 2 and 4 wider and lighter than a snare.",
+ "choose": "Take it where a snare is too heavy or too narrow: organic and slow psytrance, house, techno, breaks. For weight and a pitch take snare-synthesis. Both together work if the snare holds the middle and the clap the sides.",
+ "why": "Many hands never meet at the same moment. The ear hears three or more bursts within about 30 ms as one event made by several people. When left and right differ by some milliseconds, the people stand in different places.",
+ "steps": [
+  "Take two claps or snaps that differ, one of them realistic. Trim both starts.",
+  "Shorten the tail of the noisy one, so that no recorded room is left.",
+  "Or build one: white noise through a band-pass at 1 to 1.5 kHz, three bursts of 5 to 8 ms at 0, 10 and 20 ms, then a last one that decays over 80 to 200 ms.",
+  "Soften the click: attack up by 0.5 to 2 ms, no more.",
+  "Take the rest of the click away with an all-pass smear or a transient shaper on each layer. Try both orders.",
+  "Delay one side of layer one by some milliseconds, and one side of layer two by another time.",
+  "Low cut at 200 to 400 Hz, then a short room for both.",
+  "Press mono and listen for a hollow tone."
+ ],
+ "settings": [
+  {
+   "name": "Attack fade",
+   "sweet": "0.5 to 2 ms",
+   "range": "0 to 4 ms",
+   "below": "sharp digital click",
+   "above": "the hit is gone",
+   "moves": "take the rest of the click away by a smear",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay between the sides",
+   "sweet": "6 to 18 ms, another time for each layer",
+   "range": "1 to 30 ms",
+   "below": "only shifts the place",
+   "above": "an echo",
+   "moves": "the method is taught, the times are ours",
+   "basis": "estimate"
+  },
+  {
+   "name": "Number of layers",
+   "sweet": "2",
+   "range": "1 to 4",
+   "below": "flat",
+   "above": "a blur",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Bursts in a synthetic clap",
+   "sweet": "3 within 20 to 30 ms, then the tail",
+   "range": "2 to 6 within 80 ms",
+   "below": "a snare without a body",
+   "above": "a rattle",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Centre of the noise",
+   "sweet": "1 to 1.5 kHz",
+   "range": "700 Hz to 3 kHz",
+   "below": "boxy",
+   "above": "thin, like a hat",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length",
+   "sweet": "100 to 250 ms",
+   "range": "50 to 600 ms",
+   "below": "a tick",
+   "above": "washes over the next eighth",
+   "moves": "tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Smear by all-pass stages",
+   "sweet": "spread over 2 to 6 ms",
+   "range": "0 to 15 ms",
+   "below": "dry click",
+   "above": "a chirp",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "200 to 400 Hz",
+   "range": "120 to 800 Hz",
+   "below": "clouds the kick",
+   "above": "paper",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "It sounds like more than one person.",
+  "In mono it keeps its punch and loses only size.",
+  "The kick on the same beat stays as strong as on beats 1 and 3."
+ ],
+ "faults": [
+  {
+   "hear": "No punch",
+   "cause": "The attack fade is too long",
+   "fix": "Back to 1 ms, treat the click by smear or shaper"
+  },
+  {
+   "hear": "Hollow in mono",
+   "cause": "The delay between the sides makes a comb",
+   "fix": "Another time, or a dry layer in the middle"
+  },
+  {
+   "hear": "Flam",
+   "cause": "Silence at the start of one layer",
+   "fix": "Trim both to the first front"
+  },
+  {
+   "hear": "Roomy and cheap",
+   "cause": "Reverb in the sample",
+   "fix": "Shorten the tail and add your own room"
+  },
+  {
+   "hear": "Two claps in the same place",
+   "cause": "Both layers have the same delay",
+   "fix": "Another time or the other side for the second"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Clap over snare",
+   "change": "Snare in the middle, clap 6 to 10 dB lower at the sides and up to 5 ms later. The snare gives the weight."
+  },
+  {
+   "name": "Snap",
+   "change": "Finger snap in place of the second clap, high-passed at 800 Hz. Drier and closer, for slow styles."
+  },
+  {
+   "name": "Loose hands",
+   "change": "Shift every hit by up to 8 ms and change the gain by 1 to 2 dB. Organic grooves only."
+  }
+ ],
+ "notes": [
+  "The attack fade is a blunt tool: past a tiny amount the hit is gone. A smear spreads the click over a few milliseconds and keeps its energy.",
+  "Noise that sounds like a clap without being meant to has three or more separate bursts. See noise-as-a-source."
+ ],
+ "related": [
+  "snare-synthesis",
+  "snare-processing",
+  "all-pass-dispersion",
+  "stereo-width",
+  "percussion-loops",
+  "hi-hats-and-noise"
+ ],
+ "terms": [
+  "clap",
+  "handclap",
+  "snap",
+  "finger snap",
+  "haas",
+  "backbeat"
+ ]
+}

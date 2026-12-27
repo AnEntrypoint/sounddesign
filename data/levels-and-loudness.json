@@ -32,7 +32,7 @@
    "below": "kick alone",
    "above": "drags",
    "moves": "style",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Sum peak of both",
@@ -41,7 +41,7 @@
    "below": "no harm at this end",
    "above": "limiter pumps on each beat",
    "moves": "unfitted low waves sum to -8 dBFS",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Lead against the kick, peak",
@@ -105,6 +105,15 @@
    "above": "front lost",
    "moves": "style",
    "basis": "estimate"
+  },
+  {
+   "name": "Kick, bass and percussion together, peak",
+   "sweet": "about -10 dBFS",
+   "range": "-12 to -8 dBFS",
+   "below": "no harm at this end",
+   "above": "headroom is gone before the leads",
+   "moves": "rough start value",
+   "basis": "once"
   }
  ],
  "right": [

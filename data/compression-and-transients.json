@@ -158,7 +158,10 @@
  "notes": [
   "After a synth's multiband stage everything sounds finished. Judge it again the next day at 20 % mix.",
   "Random hits are best printed and levelled before the echo, so that the echo does not repeat the outliers.",
-  "On acoustic models use the compressor without make-up gain, just to keep the strike down."
+  "On acoustic models use the compressor without make-up gain, just to keep the strike down.",
+  "Choose the attack by what shall be heard. Slow: the first peak passes and stands out against the tail. Fast: the whole hit is held. A transient shaper reaches a similar result more directly.",
+  "Balance layers by level and envelope first, then separate by EQ, then compress, then colour. Effects on a wrong balance repair the wrong thing.",
+  "On drums a lower bit depth also evens the level. See bit-and-rate-reduction."
  ],
  "related": [
   "levels-and-loudness",
@@ -166,7 +169,8 @@
   "kick-click-and-punch",
   "envelopes",
   "saturation-and-clipping",
-  "snare-processing"
+  "snare-processing",
+  "bit-and-rate-reduction"
  ],
  "terms": [
   "compressor",

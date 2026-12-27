@@ -45,11 +45,11 @@
   },
   {
    "name": "Low cut on the bass",
-   "sweet": "none",
-   "range": "up to 25 Hz",
+   "sweet": "none on a clean synth bass; about 20 to 25 Hz, minimum phase, where rumble shows on the analyser",
+   "range": "up to 30 Hz",
    "below": "no harm at this end",
    "above": "only lowers the note itself",
-   "moves": "root near 50 Hz",
+   "moves": "root near 50 Hz. Both ways are taught: no low cut, because it lowers the note, and always one, against rumble. A cut an octave under the root serves both",
    "basis": "once"
   },
   {
@@ -96,6 +96,15 @@
    "above": "attack flattens",
    "moves": "a played or gliding bass takes 3 to 6 dB",
    "basis": "once"
+  },
+  {
+   "name": "Lowest crossover of a multiband tool",
+   "sweet": "450 to 600 Hz",
+   "range": "400 Hz to 1 kHz",
+   "below": "the bass wave changes, though the tool does nothing. 225 Hz was plainly bad",
+   "above": "the low band holds too much",
+   "moves": "upper crossover near 3 kHz. More release in the low band, more attack in mids and highs",
+   "basis": "once"
   }
  ],
  "right": [
@@ -133,6 +142,11 @@
    "hear": "Wide bass disappears in mono",
    "cause": "Fundamental on one side or chorus on the lows",
    "fix": "Take harmonic 1 out of the wide part, put a centred sine under it"
+  },
+  {
+   "hear": "Stereo in the low end",
+   "cause": "Two short delays or a widener on the whole bass, meant to fatten it",
+   "fix": "Bass mono. For width a second, higher layer without lows, or let other parts be wide"
   }
  ],
  "variants": [
@@ -167,7 +181,10 @@
   "A short distortion on the sub, switched on for checking only, makes low-end errors audible.",
   "If a part is carried by harmonics 1 to 3, raise harmonic 1 by 1 to 3 dB in the wave for weight, not by a low shelf.",
   "Smear only the upper band: split the bass, leave the low band dry and mono, and put all-pass smear, some reverb and transient shaping on the upper one, mixed in a little. Space and wetness without a loss in the lows.",
-  "All-pass smear on boxy low mids makes them rounder at about 30 % wet. At 100 % it was too much."
+  "All-pass smear on boxy low mids makes them rounder at about 30 % wet. At 100 % it was too much.",
+  "Drive, saturation, compression and EQ are safe on a bass. Echo, reverb and widening are not. First a good mono bass, then experiments.",
+  "If only a linear-phase EQ will do, print the bass and cut the sample after the ringing in front of the note.",
+  "For a hump under a thin bass see the lift and cut in eq-and-masking."
  ],
  "related": [
   "bass-sub-and-harmonics",

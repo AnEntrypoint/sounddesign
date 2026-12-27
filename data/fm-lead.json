@@ -170,6 +170,10 @@
   {
    "name": "Chewy to round",
    "change": "Feed the modulator with a wave that morphs between a sine and a squeezed sine. Send an envelope to FM depth and let velocity change the curve of that envelope, not its amount: soft notes click, hard notes are full. Follow with a comb, distortion, a high-pass against boxiness, and a filter that takes a new fixed cutoff from a list on each note."
+  },
+  {
+   "name": "Grinding mono lead",
+   "change": "Sine carrier, saw modulator, tuned to it in octaves by ear. Push the depth on purpose past the clear range, to the edge of noise, then stop before the pitch goes. Band-pass, shaper, band-pass with some feedback round them, see distortion-chains. A random value on each 1/8 moves both cutoffs. Mono, some glide. Sixteenths with uneven strengths. Echo of 1/8 on one side and dotted 1/4 on the other, feedback a little up. Low cut."
   }
  ],
  "notes": [

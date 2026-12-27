@@ -152,6 +152,10 @@
   {
    "name": "Random velocity instead of random modulation",
    "change": "Send velocity to one control that moves the tone. Roll velocities until the riff is good. It is as varied as true chance, but it repeats and can be edited."
+  },
+  {
+   "name": "Metallic sixteenths",
+   "change": "Modulator: a saw without its first two harmonics, two octaves down, so that it is more a row of clicks than a tone, with hard sync that repeats this texture several times in each cycle. Carrier: a plain wave an octave down. A new random value per note goes to the sync amount of the MODULATOR, its range small enough that all hits belong to one family. Level decay 40 to 100 ms, sustain 0. Sixteenths on one note right through. Flanger with one cycle over 8 bars and little feedback, then echo. Each hit is another metal on the same pitch, and the flanger gives the row a direction. Eighths or a broken pattern draw other values."
   }
  ],
  "notes": [
@@ -166,7 +170,9 @@
   "random-per-note",
   "velocity-and-ghost-notes",
   "variation-over-bars",
-  "one-sample-many-sounds"
+  "one-sample-many-sounds",
+  "forest-bubble-line",
+  "frequency-shift-lead"
  ],
  "terms": [
   "generative",

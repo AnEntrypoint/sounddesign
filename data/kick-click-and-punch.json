@@ -87,6 +87,15 @@
    "above": "the front of the next part softens",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Fade-in of the body under a separate punch layer",
+   "sweet": "25 to 30 ms",
+   "range": "10 to 50 ms",
+   "below": "the start clips and gets messy",
+   "above": "the kick is soft in the middle",
+   "moves": "with a click only, 1 to 4 ms is enough",
+   "basis": "once"
   }
  ],
  "right": [
@@ -142,12 +151,17 @@
   {
    "name": "Original front kept",
    "change": "When a kick was rebuilt from a record, blend the first few milliseconds of the source back in, by taste."
+  },
+  {
+   "name": "Acoustic front on an electronic body",
+   "change": "A synth kick with little click, plus two takes of a real kick: one cut to its front by a short envelope, one to its body by a longer one. An EQ of its own for each. Then treat the group as one kick: transient shaper with more attack, a touch more sustain and a much shorter release, which also cleans a furry tail. Take the added peak back with a trim. Broad EQ toward your reference. Last a limiter: gain up, ceiling down until front and body are even. For organic psytrance."
   }
  ],
  "notes": [
   "Look at the click on a scope with a high zoom. In a recording the large round waves are the object and the small spiky ones are the room. Cut where they turn spiky.",
   "Two kicks can also be blended by their settings instead of by their sound. Crossfading audio gives two drums, moving the settings gives one drum between them.",
-  "The bass can take over a little of the click: a rise of 1 to 2 dB in the bass near the main tone of the click makes both read as one body."
+  "The bass can take over a little of the click: a rise of 1 to 2 dB in the bass near the main tone of the click makes both read as one body.",
+  "Give each layer one job: front, body, or sub and tail. Trim and equalise it for that job, then process the group as one. Layers without a job mask each other."
  ],
  "related": [
   "kick-synthesis",

@@ -172,7 +172,9 @@
  ],
  "notes": [
   "Percussion that has no job in the groove should not key-track. Percussion that answers the lead should.",
-  "Record minutes of a random patch without delay, keep the best 5 %, put the delay on the cuts."
+  "Record minutes of a random patch without delay, keep the best 5 %, put the delay on the cuts.",
+  "A bubbling random line with a short level envelope is percussion too. See forest-bubble-line.",
+  "For a drum that goes without a seam from pure tone to noise see the FM voice in snare-synthesis."
  ],
  "related": [
   "physical-drums",

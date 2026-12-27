@@ -78,6 +78,24 @@
    "above": "the limiter works on every beat",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Key follow of the click",
+   "sweet": "0 %",
+   "range": "0 to 20 %",
+   "below": "no harm at this end",
+   "above": "the front sounds noisy and foreign",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Start of the fall in a looped tail",
+   "sweet": "about one sixteenth",
+   "range": "half to one and a half sixteenths",
+   "below": "no gain over the original tail",
+   "above": "runs into the bass",
+   "moves": "tempo",
+   "basis": "once"
   }
  ],
  "right": [
@@ -115,6 +133,11 @@
    "hear": "Tail droops",
    "cause": "The pitch curve ends below the root",
    "fix": "Pull the last points up"
+  },
+  {
+   "hear": "Transposed kick lost its character",
+   "cause": "The click moved with the tail, and the ear notices it there first",
+   "fix": "Split click and body. Move the body only"
   }
  ],
  "variants": [
@@ -129,12 +152,21 @@
   {
    "name": "Half a beat of tail",
    "change": "For sparse grooves with an offbeat bass. The tail may last up to 1/8 and carries the weight alone."
+  },
+  {
+   "name": "Longer tail from one cycle",
+   "change": "Split a finished kick into its noisy front and its tonal body, with only the body playing while you set the split, until it is a clean low tone that still has the punch. Loop a single late cycle of the body, both loop points on zero crossings, or it buzzes. Now its level envelope sets the length. Let it fall from about one sixteenth on. The bass then needs a new ducking curve, above all for its first note."
+  },
+  {
+   "name": "New key for an old kick",
+   "change": "Click at 0 % key follow, body transposed to the root of the bass, for example from C up 6 semitones to F sharp. Done well, this alone can bring kick and bass into phase."
   }
  ],
  "notes": [
   "Tuning by ear at 50 Hz is hard. Play the kick two octaves up, tune it against the root, and return.",
   "If one bass note after the kick has no fundamental, the tail may be longer and louder. The ear fills in the missing tone, because the tail supplies it.",
-  "If the pitch of a sampled kick cannot be moved without harm, a shift of all partials by a few hertz tunes it more naturally than transposing."
+  "If the pitch of a sampled kick cannot be moved without harm, a shift of all partials by a few hertz tunes it more naturally than transposing.",
+  "When a kick has been made for the track, try the fifth as well as the root. In C, a kick on G was judged better once."
  ],
  "related": [
   "kick-and-bass-fit",

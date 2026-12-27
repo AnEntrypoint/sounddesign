@@ -103,7 +103,7 @@
    "range": "1 to 35 ms",
    "below": "comb tone",
    "above": "echo",
-   "moves": "",
+   "moves": "very short on claps and thin one-voice effect leads, a different time for each layer. The times are our estimate",
    "basis": "estimate"
   }
  ],
@@ -180,13 +180,19 @@
   {
    "name": "Opposite shifts",
    "change": "A frequency shifter or a flanger that runs the other way on the right. For drums and pads, not for the lead."
+  },
+  {
+   "name": "One side a hair late",
+   "change": "For a thin single voice with wild movement, and for claps: copy one side and delay it by 5 to 25 ms. It turns wide and fat. Under about 1 ms it only shifts the place, over 30 ms it is an echo. Check in mono, since the sum gets a comb colour. It is the one time effect that may be printed before cutting."
   }
  ],
  "notes": [
   "Hard panning one layer left, one right and one centre is the rough version of the same idea and often enough.",
   "For recordings from crossed microphones: check each side alone, copy the drier one to both sides. That is mono-safe and dry.",
   "In our own instrument the right side of a phaser gets notches of its own, since equal ones on both sides gave low stabs no width.",
-  "Decide the width of a sound in mono first. If it fails there, no widener will save it."
+  "Decide the width of a sound in mono first. If it fails there, no widener will save it.",
+  "Two different layers panned left and right with the main hit in the middle are wider than one sound through a widener.",
+  "Check the width before you add a widener. Resonated and multi-layer pads are mostly wide already."
  ],
  "related": [
   "wide-lead",

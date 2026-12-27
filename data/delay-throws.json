@@ -96,6 +96,15 @@
    "above": "no relation",
    "moves": "each tap with its own level",
    "basis": "once"
+  },
+  {
+   "name": "Two unequal sides",
+   "sweet": "1/8 left, dotted 1/4 right, a little feedback",
+   "range": "any two different steps from 1/16 to 1/2",
+   "below": "echo on the note, no pattern",
+   "above": "the sides fall apart",
+   "moves": "makes a pattern out of plain sixteenths",
+   "basis": "once"
   }
  ],
  "right": [
@@ -133,6 +142,11 @@
    "hear": "Click or pitch jump when the time moves",
    "cause": "Tape-like repitching",
    "fix": "Use it on purpose, or a mode that crossfades"
+  },
+  {
+   "hear": "The tail does not die at the drop",
+   "cause": "Notes still play into the echo while the feedback is up",
+   "fix": "Stop the notes first, then look at the echo"
   }
  ],
  "variants": [
@@ -187,13 +201,23 @@
   {
    "name": "Dub hit",
    "change": "Feedback just past self-hold on a snare, plus a spring. See snare-processing."
+  },
+  {
+   "name": "Echo that bends by itself",
+   "change": "High sine blips into a stereo echo whose time takes random values: the repeats jump and bend in pitch. For spacey, free scenes."
+  },
+  {
+   "name": "A quarter of the hits",
+   "change": "Take a running sixteenth texture, printed dry, cut it into equal slices and leave every fourth. A long echo with much feedback fills the gaps. The part announces itself in the intro with its own sound."
   }
  ],
  "notes": [
   "Raising the feedback for the last bar is the simplest transition there is.",
   "An echo rate of dotted 1/8 plus a reverb on the echo only makes a large space with a clean dry sound.",
   "With a dotted echo, place the notes sparsely. A note on each sixteenth leaves no gap for an answer.",
-  "Put the mix on a macro that ends at about 50 %."
+  "Put the mix on a macro that ends at about 50 %.",
+  "One repeat, fully wet, feedback 0 is no echo but a shift in time. Use it to push a layer back by some milliseconds, or to place a room on the offbeat. Set it in steps first, then fine in ms against a hat.",
+  "Let the tail duck under its own notes, see sidechain-and-pumping."
  ],
  "related": [
   "reverb-choices",

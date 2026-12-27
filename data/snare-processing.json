@@ -18,12 +18,12 @@
  "settings": [
   {
    "name": "Low cut",
-   "sweet": "100 to 180 Hz",
-   "range": "60 to 300 Hz",
+   "sweet": "100 to 180 Hz for a full snare, about 250 Hz or higher in dense psytrance",
+   "range": "60 to 400 Hz",
    "below": "mud with the kick",
    "above": "no size",
-   "moves": "higher in dense mixes",
-   "basis": "estimate"
+   "moves": "higher in dense mixes. The 250 Hz are taught, the full version is our estimate",
+   "basis": "once"
   },
   {
    "name": "Shift for tuning",
@@ -87,6 +87,15 @@
    "above": "becomes a tuned plate",
    "moves": "tune it to the root or fifth",
    "basis": "estimate"
+  },
+  {
+   "name": "Fade-in on the snare that falls on a kick",
+   "sweet": "2 to 8 ms, curved",
+   "range": "0 to 15 ms",
+   "below": "kick and snare fronts add up",
+   "above": "half of the snare is gone",
+   "moves": "not on ghost snares between the kicks",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -119,6 +128,11 @@
    "hear": "Echo runs away in a live set",
    "cause": "Feedback over 100 % with nothing to stop it",
    "fix": "Print it, or keep a limiter and one hand on the feedback"
+  },
+  {
+   "hear": "The kick loses tone on beats 2 and 4 after mastering",
+   "cause": "Snare and kick start together and the limiter ducks both",
+   "fix": "Fade the snare in so that it speaks after the kick, or shape less attack and more sustain. Test with an exaggerated limiter. The snare should make it work slightly less than the open hat does"
   }
  ],
  "variants": [
@@ -137,11 +151,21 @@
   {
    "name": "Snare from kick",
    "change": "A traced drum plays clean at any pitch when both its tone and its noise part follow the keys. One snare gives a whole tuned set."
+  },
+  {
+   "name": "Dirt under the drums",
+   "change": "Send drums to a bus: cut the lows, distort hard by 15 to 30 dB, then a rhythmic gate that cuts the dirty tails, back into the drum group. Main snare at full send, second snare less, closed hats a hint, open hat none. The front stays clean, and the send is the amount of dirt for each drum. The levels are our estimate."
+  },
+  {
+   "name": "Pick-up from the same snare",
+   "change": "Reverse it, cut it just before its own front, fade it in, set it lower and place it before a normal hit. Only the forward front is heard. See reverse-and-swell."
   }
  ],
  "notes": [
   "A shifter moves all partials by the same number of hertz. Their ratios change, as they do on a real drum when the skin is tightened. Transposing keeps the ratios, and that sounds like a slowed or sped recording.",
-  "In our own kits the spring is struck by rim and snare with a strength set for each kit, so it is part of the drum and not of the mix."
+  "In our own kits the spring is struck by rim and snare with a strength set for each kit, so it is part of the drum and not of the mix.",
+  "Keep the hump that carries the punch and dip the band just above it, to make room for the synths.",
+  "Fewer bits, about 12, hold a snare together without dulling it. See bit-and-rate-reduction."
  ],
  "related": [
   "snare-synthesis",

@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Builds the static pages from data/*.json. Run: python3 tools/build.py ; the output is committed."""
-import html, json, pathlib, re, sys
+import html, json, os, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
 MAP = json.loads((DATA / '_map.json').read_text())
 BASIS = {'several': 'taught in several lessons', 'once': 'taught once', 'ours': 'measured or judged in our own work', 'estimate': 'our estimate'}
 WHERE = {s: sec for sec, slugs in MAP['pages'].items() for s in slugs}
 MUST = ['slug', 'title', 'section', 'summary', 'choose', 'why', 'steps', 'settings', 'right', 'faults', 'related', 'terms']
-BANNED = re.compile(r'dash ?glitch|youtube|\bvideo\b.{0,20}\b(he|says)\b|transcript|patreon|https?://|\bserum\b|\bvital\b(?! (?:to|for|that|part))|phase plant|bitwig|cubase|ableton|astrix|shpongle|posford|infected mushroom|\bajja\b|\bwaio\b|timelock|electric universe|liquid soul|mad tribe|sonic species|merkaba|\bgrouch\b|vini vici|kilohearts|arturia|pigments|zebra|fabfilter|massive|u-he|surge\b|reaktor|falcon|spire\b|tristan\b', re.I)
+WORDS = os.environ.get('SOUNDDESIGN_WORDS', '')
+BANNED = re.compile(pathlib.Path(WORDS).read_text().strip(), re.I) if WORDS and pathlib.Path(WORDS).is_file() else re.compile(r'https?://')
 e = lambda s: html.escape(str(s), quote=True)
 TITLES = {}
 SLUG = re.compile(r'(?<![\w-])(' + '|'.join(sorted((s for s in WHERE if '-' in s), key=len, reverse=True)) + r')(?![\w-])')

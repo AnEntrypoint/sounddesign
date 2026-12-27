@@ -158,13 +158,22 @@
   {
    "name": "Smooth duck for dub",
    "change": "Curves without any sudden step, 4 to 8 dB, in the rhythm of the kick."
+  },
+  {
+   "name": "Duck the effect, not the note",
+   "change": "An envelope follower on the dry sound turns down the wet lane, echo and reverb together, by 6 to 15 dB, attack 2 to 10 ms, release 150 to 400 ms. The tail steps back while a note plays and swells in the gaps. Large rooms without mud, right for acid and other busy lines. The numbers are our estimate."
+  },
+  {
+   "name": "Pump drawn inside the patch",
+   "change": "The oscillator level is at zero and a drawn duck shape of a quarter opens it, locked to the song and not restarted by the notes, smoothing just above zero. A second, more open shape on the same level: one control fades from the first to the second."
   }
  ],
  "notes": [
   "Do not use a compressor for ducking a synth bass. The curve does it earlier, and in the same way each time.",
   "Without a fundamental on the first note nearly no ducking is needed. With all three notes at full it is the opposite.",
   "To hear what a sub curve does, tune the sub up an octave while you draw.",
-  "In our own instrument every volume step is rounded over about 3 ms and begins before the beat, so that a note on the beat starts at full level."
+  "In our own instrument every volume step is rounded over about 3 ms and begins before the beat, so that a note on the beat starts at full level.",
+  "Draw the curve again whenever the kick changes its length."
  ],
  "related": [
   "kick-and-bass-fit",

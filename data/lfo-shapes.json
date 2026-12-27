@@ -169,6 +169,10 @@
   {
    "name": "One-way ramp for sweeps",
    "change": "Change a cyclic LFO to one single ramp and send it to several filters at once: any squelch patch becomes a sweep."
+  },
+  {
+   "name": "Two amplifiers, one inverted",
+   "change": "Split a signal to two level stages, left and right, one LFO to both, inverted for one: an autopan. The same trick crossfades any two sounds or two envelopes."
   }
  ],
  "notes": [
@@ -179,7 +183,9 @@
   "A pan sequence of several centre steps, then left, right, left, right, then centre again is heard as juggling; the same steps can also throw the octave of an FM modulator.",
   "Movement of about 1 s on pitch and level together, so small that it is barely audible, gives a copied acoustic tone its life. Let strength set its depth.",
   "When a slow LFO is so slow that it almost stands (0.001 Hz) it serves as a random starting place for each phrase.",
-  "On a constant stream of sixteenths a stepped LFO on the decay makes better accents than one on the level: 1/4 long at first, then two bars."
+  "On a constant stream of sixteenths a stepped LFO on the decay makes better accents than one on the level: 1/4 long at first, then two bars.",
+  "Use an LFO as a sequencer when you look for surprises. When the rhythm is already set by the bass write notes, they are exact and easy to compare.",
+  "For a movement that shall repeat each bar one slow LFO is enough. Drawn automation tempts into detail that hides the groove."
  ],
  "related": [
   "envelopes",

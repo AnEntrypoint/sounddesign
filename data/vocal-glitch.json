@@ -168,6 +168,10 @@
   {
    "name": "Reordered sentence",
    "change": "Words as single samples behind one key, forwards, backwards or random. See vocoder-and-talkbox."
+  },
+  {
+   "name": "Watery voice",
+   "change": "A voice in a sampler with a very short endless loop, 20 to 60 ms, and some cross-fade. A slow envelope moves the loop start, so the word is stretched. The voice is then multiplied by a sine, and at the same time it bends the phase of that very sine. Too much of it gets wobbly. Try the sine in semitones and whole harmonics against the voice. Two to four voices of the sine give a moving stereo texture. The same envelope takes them down over the note, so the width moves too. An LFO on the pitch of the sine for extremes."
   }
  ],
  "notes": [
@@ -182,7 +186,8 @@
   "delay-throws",
   "intros-and-breaks",
   "scary-sounds",
-  "formants-and-vowels"
+  "formants-and-vowels",
+  "ring-and-amplitude-modulation"
  ],
  "terms": [
   "stutter vocal",

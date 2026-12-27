@@ -176,13 +176,19 @@
   {
    "name": "Exponential stretch",
    "change": "A drawn curve whose late points are pulled apart: quick start, long tail, same shape."
+  },
+  {
+   "name": "Depth from zero",
+   "change": "Give each wild modulation, shift, FM, pitch wobble, its own depth control. Find its best place by ear, then scale it from zero. The sound rests for most of the bar and the wildness is a gesture at its end."
   }
  ],
  "notes": [
   "Switch off what you tried and did not like. A forgotten modulation is the usual reason for a patch that is out of tune.",
   "Record long passes with both hands on macros and one held note. The best 10 % are the sound.",
   "In our own instrument each dial starts at the sound's own value, so a first turn in either direction is heard.",
-  "Tune the patch, not the hand: set the octave in the oscillator, so every preset fits the same place on the keys."
+  "Tune the patch, not the hand: set the octave in the oscillator, so every preset fits the same place on the keys.",
+  "For a dangerous target such as feedback turn the control to 100 % first, then raise the target as far as you ever want to go. The full travel is then safe on stage.",
+  "If two rates belong together one control moves both, with scaled ranges. Check both ends by ear."
  ],
  "related": [
   "live-performance",

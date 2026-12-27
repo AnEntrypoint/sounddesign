@@ -595,7 +595,8 @@
     "sixteenth bass",
     "kbbb",
     "saw pluck bass",
-    "triplet feel bass"
+    "triplet feel bass",
+    "basic psytrance bass"
    ]
   },
   {
@@ -954,7 +955,11 @@
     "wires",
     "acoustic snare",
     "industrial snare",
-    "backbeat"
+    "backbeat",
+    "slap snare",
+    "fm snare",
+    "piccolo snare",
+    "film hit"
    ]
   },
   {
@@ -975,6 +980,22 @@
    ]
   },
   {
+   "slug": "claps",
+   "title": "Claps",
+   "section": "drums",
+   "page": "drums/claps.html",
+   "data": "data/claps.json",
+   "summary": "Several short noise bursts close together, or two different clap samples side by side. A clap marks beats 2 and 4 wider and lighter than a snare.",
+   "terms": [
+    "clap",
+    "handclap",
+    "snap",
+    "finger snap",
+    "haas",
+    "backbeat"
+   ]
+  },
+  {
    "slug": "hi-hats-and-noise",
    "title": "Hi-hats and noise",
    "section": "drums",
@@ -990,7 +1011,9 @@
     "shaker",
     "white noise hat",
     "cymbal",
-    "offbeat hat"
+    "offbeat hat",
+    "swing",
+    "shuffle hats"
    ]
   },
   {
@@ -1154,6 +1177,45 @@
     "stepped",
     "chaos",
     "sample and hold"
+   ]
+  },
+  {
+   "slug": "forest-bubble-line",
+   "title": "Forest bubble line",
+   "section": "leads",
+   "page": "leads/forest-bubble-line.html",
+   "data": "data/forest-bubble-line.json",
+   "summary": "One pure tone, a sine or a filter that rings by itself, whose pitch jumps by chance on every sixteenth and slides between the values. It bubbles, chirps and tweets on one held note: the most typical voice of forest psytrance.",
+   "terms": [
+    "forest psytrance",
+    "bubbles",
+    "self oscillation",
+    "sample and hold",
+    "slew",
+    "bird",
+    "tweet",
+    "chirp",
+    "turing",
+    "shift register",
+    "random melody",
+    "ringing filter"
+   ]
+  },
+  {
+   "slug": "frequency-shift-lead",
+   "title": "Frequency shift lead",
+   "section": "leads",
+   "page": "leads/frequency-shift-lead.html",
+   "data": "data/frequency-shift-lead.json",
+   "summary": "A plain wave made rough by a lower one, then moved by a frequency shifter and a pitch wobble whose speed changes by chance. Steady for most of the bar and wild at its end. A night-time and hitech sound.",
+   "terms": [
+    "hitech",
+    "night psytrance",
+    "frequency shifter",
+    "random lead",
+    "haas",
+    "psycore",
+    "wild fill"
    ]
   },
   {
@@ -1475,7 +1537,9 @@
     "legato squelch",
     "forest lead",
     "ribbit",
-    "rattle"
+    "rattle",
+    "toad",
+    "audio-rate filter"
    ]
   },
   {
@@ -1549,7 +1613,8 @@
     "mid side",
     "one reverb",
     "question and answer",
-    "double"
+    "double",
+    "saw and fm"
    ]
   },
   {
@@ -1566,7 +1631,9 @@
     "moving pad",
     "swell",
     "ambient",
-    "layered pad"
+    "layered pad",
+    "sine pad",
+    "beating"
    ]
   },
   {
@@ -1777,7 +1844,9 @@
     "ambient machine",
     "chaos",
     "tape loops",
-    "endless"
+    "endless",
+    "space noises",
+    "random envelope"
    ]
   },
   {

@@ -169,7 +169,9 @@
   "The filter, chorus and distortion behind FM often do more for a lead than the operators. FM can stand still while a resonant high-pass in front of a drive is played.",
   "Do not distort FM chords. Every note's partials react with every other's.",
   "The amount is the best single place for a random value per note, together with the cutoff.",
-  "The pitch bend and glide must reach both oscillators, or the ratio breaks."
+  "The pitch bend and glide must reach both oscillators, or the ratio breaks.",
+  "A saw as modulator on a sine carrier gives grind at once. Take its two lowest harmonics away and pitch it down an octave or two, and it is a click texture: that gives metal and grit in place of plain roughness.",
+  "In a chain of modulators up to three still sound like a synth voice, the fourth makes noise. See the snare in snare-synthesis."
  ],
  "related": [
   "fm-ratios-and-operators",

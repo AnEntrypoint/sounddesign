@@ -153,6 +153,14 @@
   {
    "name": "New value on each hit of a drum loop",
    "change": "Let the input open a gate that triggers the sample-and-hold, so each hit draws a new delay time or filter place."
+  },
+  {
+   "name": "Random on the depth",
+   "change": "Leave the LFO on the cutoff regular and let a smooth random value change only how deep it goes, new each 1/8, one way only, or the movement turns upside down now and then. The rhythm stays, each step differs a little."
+  },
+  {
+   "name": "One way from a safe place",
+   "change": "Put the setting where it sounds right and let chance move it in one direction only. Many hits stay clean and some go wild."
   }
  ],
  "notes": [
@@ -164,7 +172,9 @@
   "Two very different patches with the same notes and a 30 % chance each juggle the line between them.",
   "Leave random pitch free and correct it afterwards with a scale-snapping spectral effect; the result keeps its gestures and lands in key.",
   "In our own engine variation is never put on pitch or phase, so basses stay exact while their colour differs.",
-  "Clock every random source from the sixteenths, even wild ones on pitch, tone type or decay. On the clock it still counts as rhythm, free running it sounds like an accident."
+  "Clock every random source from the sixteenths, even wild ones on pitch, tone type or decay. On the clock it still counts as rhythm, free running it sounds like an accident.",
+  "Random pitch: limit it to the notes of one chord. A whole minor scale holds every passing note and sounds chaotic.",
+  "A noise recording pitched so far down that no hiss is left is a smooth random source. Each recording has its own handwriting."
  ],
  "related": [
   "random-fm-line",
@@ -173,7 +183,8 @@
   "velocity-and-ghost-notes",
   "lfo-shapes",
   "band-pass-ringing",
-  "what-makes-a-sound-good"
+  "what-makes-a-sound-good",
+  "forest-bubble-line"
  ],
  "terms": [
   "sample and hold",

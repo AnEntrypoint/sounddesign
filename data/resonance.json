@@ -177,7 +177,9 @@
   "A resonant filter on a sine or a low note without harmonics is wasted. It needs something to bite on.",
   "Percent values differ between synths. The place where it begins to whistle is the common reference.",
   "Resonance and comb feedback behave alike under velocity: harder notes may ring longer.",
-  "Key tracking keeps the peak on the same harmonic, so a line has one colour. Without tracking the peak makes its own melody against the notes."
+  "Key tracking keeps the peak on the same harmonic, so a line has one colour. Without tracking the peak makes its own melody against the notes.",
+  "A filter that rings by itself is not a clean sine: it gets brighter and less exact as it rises and has a wider range. Take it for organic sounds and an oscillator where the tuning must be right. See forest-bubble-line.",
+  "To tune it: resonance full, key tracking 100 %, then find the cutoff at which it whistles the played note. That number differs in every synth. Some models must be struck once before they ring."
  ],
  "related": [
   "filters-and-key-tracking",
@@ -186,7 +188,8 @@
   "acid-lead",
   "comb-filters",
   "filter-squelch",
-  "formants-and-vowels"
+  "formants-and-vowels",
+  "forest-bubble-line"
  ],
  "terms": [
   "q",

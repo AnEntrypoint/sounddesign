@@ -136,6 +136,14 @@
   {
    "name": "Lossy codec colour",
    "change": "A spectral remover that drops weak bands gives the sound of a bad call. It also softens harsh ringing after scale snapping."
+  },
+  {
+   "name": "Few bits as level control",
+   "change": "About 12 bits, as in old samplers, on snare and closed hats only. It presses the level range together and leaves the spectrum whole. It adds level, so take about 3 dB off behind it. On the whole drum group it sounds lo-fi and hurts crash and tribal loops."
+  },
+  {
+   "name": "Crusher in a rhythm",
+   "change": "Move the rate by the same random steps as the pitch, keep the mix low and open it by a step pattern of another length than the main gate. The dry part keeps its rhythm, the dirt adds a second one. See forest-bubble-line."
   }
  ],
  "notes": [
@@ -149,7 +157,8 @@
   "game-sounds",
   "waveshaping-and-folding",
   "formants-and-vowels",
-  "scary-sounds"
+  "scary-sounds",
+  "forest-bubble-line"
  ],
  "terms": [
   "bitcrusher",

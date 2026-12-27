@@ -1,0 +1,241 @@
+{
+ "slug": "forest-bubble-line",
+ "title": "Forest bubble line",
+ "section": "leads",
+ "summary": "One pure tone, a sine or a filter that rings by itself, whose pitch jumps by chance on every sixteenth and slides between the values. It bubbles, chirps and tweets on one held note: the most typical voice of forest psytrance.",
+ "choose": "Take it as a living middle or top layer in forest, dark and hitech tracks, and as raw material for fills and percussion. For changes of tone on a still pitch take random-fm-line, for a dark murmur forest-fm-sequence. For a tune that people remember write notes: this one is only a tune while its chance is locked.",
+ "why": "A pure tone has nothing but its pitch, so every jump is clear even when it is fast. A slide after each jump turns steps into gestures, as an animal makes them. When rise and fall take different times the result stops sounding like a sequencer. Values limited to the notes of one chord always fit, whatever chance picks.",
+ "steps": [
+  "Choose the tone. Filter: oscillators at zero, low-pass 24 dB, resonance full, key follow 100 %. Or a plain sine, 1 to 2 octaves down.",
+  "Tune it. With the filter, move the cutoff until it whistles the played note. Each synth has its own number for that.",
+  "If the filter stays silent, send one short burst of an oscillator through it and turn the oscillator down again.",
+  "Hold one root note for some bars.",
+  "Send a random value, new on each 1/16, to the pitch or cutoff, 12 to 36 semitones wide.",
+  "Limit the values to root, minor third and fifth. Leave the limit out for darker styles.",
+  "Put a slew behind the random value: a quick rise of 5 to 20 ms, a slower fall of 30 to 90 ms, or the other way round.",
+  "Let a second random value, one step a bar, lengthen the rise and shorten the fall.",
+  "Give it gaps: a short level envelope on the clock, fired by a gate that opens by chance.",
+  "Low cut at 200 to 400 Hz first in the channel, then echo, then a large reverb.",
+  "Play step rate, slew and range by hand for several minutes. Record without echo and reverb, cut the best parts, put the effects back."
+ ],
+ "settings": [
+  {
+   "name": "Step clock",
+   "sweet": "1/16",
+   "range": "1/32 to 1/4",
+   "below": "single events",
+   "above": "a rattle",
+   "moves": "riding it by hand is the main performance control",
+   "basis": "several"
+  },
+  {
+   "name": "Width of the random pitch",
+   "sweet": "12 to 36 semitones",
+   "range": "5 to 60 semitones",
+   "below": "a trill",
+   "above": "unrelated chirps",
+   "moves": "narrower with a scale limit",
+   "basis": "estimate"
+  },
+  {
+   "name": "Allowed notes",
+   "sweet": "root, minor third, fifth",
+   "range": "one chord to free",
+   "below": "too plain with the root alone",
+   "above": "a full minor scale already sounds chaotic, free is wild",
+   "moves": "free for dark forest, a chord for all else",
+   "basis": "several"
+  },
+  {
+   "name": "Slew, rise / fall",
+   "sweet": "5 to 20 ms / 30 to 90 ms",
+   "range": "0 to 300 ms each",
+   "below": "plain steps",
+   "above": "never arrives at the next value",
+   "moves": "must differ from each other. Slew before the scale limit gives runs, behind it gives slides",
+   "basis": "estimate"
+  },
+  {
+   "name": "Key follow of a ringing filter",
+   "sweet": "100 %",
+   "range": "100 %",
+   "below": "out of tune",
+   "above": "out of tune",
+   "moves": "the whistle point is the played note",
+   "basis": "once"
+  },
+  {
+   "name": "Slow random on the slew times",
+   "sweet": "one step a bar, opposite on rise and fall",
+   "range": "1/2 to 4 bars",
+   "below": "restless",
+   "above": "the loop is heard",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Chance that a step sounds",
+   "sweet": "50 to 75 %",
+   "range": "25 to 100 %",
+   "below": "lonely drops",
+   "above": "a stream that tires",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Steps in a gate pattern",
+   "sweet": "6 against 4/4",
+   "range": "3 to 15, not 4, 8 or 16",
+   "below": "too short a figure, a trill",
+   "above": "the shift against the bar is not noticed",
+   "moves": "mix steps that always play with steps that play by chance",
+   "basis": "several"
+  },
+  {
+   "name": "Second random stage, free",
+   "sweet": "3 to 12 steps a second",
+   "range": "1 to 40",
+   "below": "hardly changes the line",
+   "above": "noise",
+   "moves": "at twice or four times the beat when it should groove",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level length per step",
+   "sweet": "40 to 120 ms",
+   "range": "15 ms to held",
+   "below": "ticks",
+   "above": "no pulse",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "200 to 400 Hz",
+   "range": "120 to 800 Hz",
+   "below": "the sweep reaches the sub",
+   "above": "thin whistle",
+   "moves": "before echo and reverb",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb",
+   "sweet": "20 to 40 % of a large room",
+   "range": "5 to 70 %",
+   "below": "harsh and bare",
+   "above": "a haze",
+   "moves": "louder only when little else plays",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "It sounds like a creature and not like dice.",
+  "You hear sixteenths although no two bars are alike.",
+  "Nothing of it is left below 200 Hz.",
+  "After a minute there are several bars that you want to keep."
+ ],
+ "faults": [
+  {
+   "hear": "Chaotic, as if in the wrong key",
+   "cause": "A full scale has too many passing notes",
+   "fix": "Three notes of the minor chord only, or no limit at all in dark styles"
+  },
+  {
+   "hear": "A sequencer, not a creature",
+   "cause": "Steps without a slide, or equal rise and fall",
+   "fix": "Slew with two different times"
+  },
+  {
+   "hear": "Tires after a few bars",
+   "cause": "One endless tone without gaps",
+   "fix": "A short level envelope on the clock and a gate with chance"
+  },
+  {
+   "hear": "Dull loop",
+   "cause": "The random values are locked for too long",
+   "fix": "Let a little free chance into the locked loop"
+  },
+  {
+   "hear": "Formless",
+   "cause": "Everything is free",
+   "fix": "Lock one source to a loop of 8 or 16 steps"
+  },
+  {
+   "hear": "Silence",
+   "cause": "The filter does not start to ring",
+   "fix": "One short burst through it, or use a sine"
+  },
+  {
+   "hear": "Thumps in the low end",
+   "cause": "The range goes down as far as up",
+   "fix": "Lower the centre less, cut the lows"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Filter or sine",
+   "change": "A sine is even and exact over its range. A ringing filter gets brighter and less exact as it rises and reaches further up and down, so it sounds more natural. Filter for organic sounds, sine where the tuning counts or the filter will not ring."
+  },
+  {
+   "name": "Three kinds of chance",
+   "change": "A sine two octaves down. Source one: a random loop of 8 to 16 steps at 1/16 that renews each step only with a set chance, to pitch. Source two: sample and hold at 1/16 with separate rise and fall, to pitch as well. Source three: on or off by chance at 1/16, starts a percussive level envelope. One is the tune, one the disturbance, one decides whether a note sounds. High chance of renewal to search, zero to lock a good line."
+  },
+  {
+   "name": "Climbing run",
+   "change": "Random value very slow with a long slew, scale limit BEHIND it: the slide steps up and down through the chord notes like an arpeggio."
+  },
+  {
+   "name": "Two stages, two clocks",
+   "change": "The slewed random value of a 1/16 clock goes into a second sample and hold that runs freely. It catches the slide at the wrong moments: zips and stairs that never line up again. With a short level envelope it is loose percussion. The rate of the second stage is the control to play. A phaser with many stages, about 12, behind the filter gives it a feathered texture."
+  },
+  {
+   "name": "Chatter by slow noise",
+   "change": "A sine, pitch by sample and hold at 1/16. A noise recording, itself silent, also moves the frequency of the sine, but pitched so far down that it is no hiss any more, only a smooth random wobble. A soft, organ-like noise worked best. Small depth is a living vibrato, large depth is chaos. A short upward chirp on each step, at the same rate as the steps. Three controls: rate of steps and chirps together, pitch of the noise, depth of the chirp. Behind it a slow phaser, low cut, echo, reverb."
+  },
+  {
+   "name": "Hand drum from one held note",
+   "change": "The ringing filter plus a saw an octave up that follows the same random value with another depth, so the two land on different chord notes. Level by a drawn gate at 1/16, six steps, 100 % deep, some thin, some long, one doubled. A second pattern of another length on the mix of a rate crusher, whose rate follows a random value. Then a frozen or slow phaser with feedback of about 85 %, its mix low. Very short envelopes make bongo-like hits of it."
+  },
+  {
+   "name": "Band-pass drone in six",
+   "change": "Two oscillators, one modulating the other, on one long low root. Band-pass with raised resonance. A step sequencer cut to six steps sends its values to the cutoff and its gates to a short level envelope. Mix sample and hold of noise into the cutoff slowly. Switch the clock between 1/8, 1/16 and 1/32 while it plays."
+  },
+  {
+   "name": "Chopped texture",
+   "change": "A long dry take, reversed, stretched, pitched and cut, then a random stutter mixed in below 100 %. The stutter gives the nonsense a pulse. New echo and reverb on the result. For fills and backgrounds."
+  }
+ ],
+ "notes": [
+  "Sample and hold needs three things: noise, a clock and a hold stage. Louder noise gives a wider range. Look at the value on a scope before it moves a pitch.",
+  "If one part is missing, build it: a slew stage for glide, a sine for a filter that will not ring, a row of sixteenth notes for a clock.",
+  "When step rate and chirp rate belong together, move both with one control, and check both ends by ear, since their scales differ.",
+  "Gate the effect as well as the sound. Its own pattern makes a second rhythm while the dry part keeps the first.",
+  "Extreme settings such as feedback above 80 % work when the mix is low. They are then a texture.",
+  "The same idea sounds different in each synth. Look for the strong point of the one you have."
+ ],
+ "related": [
+  "forest-fm-sequence",
+  "random-fm-line",
+  "random-per-note",
+  "probability-and-sequencers",
+  "resonance",
+  "band-pass-ringing",
+  "generative-patches",
+  "animal-and-nature-sounds",
+  "frequency-shift-lead"
+ ],
+ "terms": [
+  "forest psytrance",
+  "bubbles",
+  "self oscillation",
+  "sample and hold",
+  "slew",
+  "bird",
+  "tweet",
+  "chirp",
+  "turing",
+  "shift register",
+  "random melody",
+  "ringing filter"
+ ]
+}

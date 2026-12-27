@@ -28,11 +28,11 @@
   },
   {
    "name": "Start phase",
-   "sweet": "0 degrees of an upward ramp",
-   "range": "345 to 15 degrees (estimate)",
+   "sweet": "0 degrees of an upward ramp for click and pluck, about 180 degrees for a fuller body",
+   "range": "0 or 180, 15 degrees either way (estimate)",
    "below": "no harm at this end",
-   "above": "starting in mid-cycle gives a hard click or loses the hit",
-   "moves": "the wave; turn it by ear and scope",
+   "above": "starting away from a zero crossing gives a hard click or loses the hit",
+   "moves": "the wave. Turn it by ear and scope, then keep it fixed",
    "basis": "several"
   },
   {
@@ -88,6 +88,15 @@
    "above": "notes smear into one another",
    "moves": "",
    "basis": "ours"
+  },
+  {
+   "name": "Delay on the bass channel to line it up with the kick",
+   "sweet": "a few samples, up to one half cycle, 10 ms",
+   "range": "0 to 25 ms, 35 at most",
+   "below": "no harm at this end",
+   "above": "the bass is heard as late",
+   "moves": "the start of the note stays as it is, only its place moves",
+   "basis": "once"
   }
  ],
  "right": [
@@ -155,6 +164,10 @@
   {
    "name": "Hard click wanted",
    "change": "Start at 90 degrees. Only useful where the level opens at once, a faded entry hides it."
+  },
+  {
+   "name": "Body start",
+   "change": "Start the saw half a cycle after its jump. The note begins softer and rounder and the first jump comes one half cycle later. For kicks that bring much click of their own."
   }
  ],
  "notes": [

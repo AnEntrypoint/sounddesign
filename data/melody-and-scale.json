@@ -198,6 +198,10 @@
   {
    "name": "From a player",
    "change": "Turn a recorded guitar figure into notes, clean one good cycle, correct the timing, loop it. No bend data."
+  },
+  {
+   "name": "Key change over a steady bass",
+   "change": "Chords that change key need a bass that follows, and a moving bass sounds uplifting. A bass on one root sounds more psychedelic. To have both, change key only in the break, where no bass plays. The steady bass hits harder when it returns."
   }
  ],
  "notes": [
@@ -205,7 +209,9 @@
   "Octaves are always right for effects.",
   "With glide, the notes' overlaps are part of the melody. See glide-and-legato.",
   "Try the root and also the fifth for a kick's tail. The fifth is sometimes better.",
-  "Learning keys can wait: play in one scale and move the channel."
+  "Learning keys can wait: play in one scale and move the channel.",
+  "Learn the shapes of C minor and C Phrygian, write there and transpose the track.",
+  "One note can be the whole melody if the filter has a new value on each hit. There is no wrong note then."
  ],
  "related": [
   "quantised-slide-lead",

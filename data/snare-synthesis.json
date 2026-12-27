@@ -96,6 +96,24 @@
    "above": "sounds like a broken drum",
    "moves": "",
    "basis": "ours"
+  },
+  {
+   "name": "Dip in the noise layer after the hit",
+   "sweet": "4 to 10 dB, from 5 to 20 ms after the start, back by 40 ms",
+   "range": "2 dB to silence, up to 80 ms",
+   "below": "plain burst",
+   "above": "flam",
+   "moves": "the dip is taught, its size is our estimate",
+   "basis": "estimate"
+  },
+  {
+   "name": "Transposition of the tonal part of a found hit",
+   "sweet": "+12 semitones, so that it punches in the mids",
+   "range": "0 to +24 semitones",
+   "below": "rumble of a tom",
+   "above": "pings",
+   "moves": "tune it to the track by MIDI, with the noise part fixed",
+   "basis": "once"
   }
  ],
  "right": [
@@ -133,6 +151,11 @@
    "hear": "Tone buzzes",
    "cause": "Sine too hot into the drive",
    "fix": "Pull the sine down before the distortion, not after"
+  },
+  {
+   "hear": "A distorted lump when layers are added",
+   "cause": "All layers came in at full level",
+   "fix": "Bring each new layer up from silence and stop when it changes the sound"
   }
  ],
  "variants": [
@@ -151,12 +174,26 @@
   {
    "name": "Rim into snare",
    "change": "Build both as parameters of the same model and move all settings between them, instead of crossfading two sounds. Good for rolls that open up."
+  },
+  {
+   "name": "Slap from a recording",
+   "change": "Any short, loud, noisy hit: a slap, a door, a hit from the room. Cut at the first front, on a zero crossing, normalise all takes to the same peak. Split it into noise and tone. Noise part: no key follow, level with a dip right after the hit, so the ear gets a crack and then the body. Tone part: cleaned until it is nearly a sine, +12 semitones, key follow on, a filter with a short envelope of 60 to 120 ms, light distortion. Same start point for both, or they smear. Two other takes panned hard left and right, the main hit in the middle. The split also lets you leave out room noise and hum."
+  },
+  {
+   "name": "Tone that turns into noise, one FM voice",
+   "change": "A chain of five sines, each moving the phase of the next, only the last one heard. Up to three modulators it still sounds like a robot, with the fourth it is noise. Turn the start phases until the peaks are even. An envelope on the depth of the last modulation: 0 at the hit, full after 3 to 10 ms, so the hit starts as a pure tone. Pitch envelope 12 to 24 semitones, 10 to 20 ms. Level decay 80 to 200 ms. The depth envelope needs a longer release than the level, or the sine comes back at the end. High-pass with some resonance as an artificial ring. Distortion right behind the voice to even the peaks, mono, then a small damped reverb of 0.3 to 0.6 s. Tone and noise are one oscillator, so their phase and balance always fit, and it plays melodies. Times are our estimate."
+  },
+  {
+   "name": "The same with two oscillators",
+   "change": "Modulate a saw with a saw, print it into a wavetable, load it and modulate again, twice over. This table is the noise on one oscillator, a sine is the body on the other. Second envelope on the noise level, third on pitch, upward only, both with sustain 0 and short release."
   }
  ],
  "notes": [
   "Quick variations of the modelled snare come from the delay times of the wires. Hits get their life from strength on level, attack curve and stretch.",
   "Make drums in batches. Save the finished snare as a template, make many variants in one sitting, throw most of them away the next day.",
-  "Partials that are stretched, not whole multiples, are what the ear takes as a skin instead of a string."
+  "Partials that are stretched, not whole multiples, are what the ear takes as a skin instead of a string.",
+  "Strength should change more than level: much on the tone part, little on the noise, and a little on the decay, about a fifth of its range. Hard hits then open.",
+  "Name the controls of a drum patch by what you hear and let each move two or three settings: transient (less FM envelope, higher pitch), tight, tone (filter), dirt, decay (level decay, a little sustain, release). One patch then gives a whole kit."
  ],
  "related": [
   "snare-processing",
@@ -164,7 +201,9 @@
   "drum-rolls-and-fills",
   "noise-as-a-source",
   "modal-resonators",
-  "synth-percussion"
+  "synth-percussion",
+  "claps",
+  "fm-ratios-and-operators"
  ],
  "terms": [
   "snare drum",
@@ -174,6 +213,10 @@
   "wires",
   "acoustic snare",
   "industrial snare",
-  "backbeat"
+  "backbeat",
+  "slap snare",
+  "fm snare",
+  "piccolo snare",
+  "film hit"
  ]
 }

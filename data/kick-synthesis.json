@@ -46,21 +46,21 @@
   },
   {
    "name": "Time to the resting pitch",
-   "sweet": "60 to 90 ms",
+   "sweet": "about a quarter of the kick's length, 40 to 60 ms; up to 90 ms for a long sweep",
    "range": "30 to 160 ms",
    "below": "thin body",
    "above": "the tail glides audibly and has no clear note",
-   "moves": "shorter at high tempo",
-   "basis": "estimate"
+   "moves": "shorter at high tempo. The quarter is taught, the ms are worked out from it",
+   "basis": "once"
   },
   {
    "name": "Total length at 140 to 148 BPM",
    "sweet": "100 to 190 ms",
-   "range": "70 to 260 ms",
+   "range": "70 ms to just under an eighth, 205 ms at 146 BPM, with a rolling bass; to 260 ms or more only without one",
    "below": "a tock without weight",
    "above": "covers the first bass note",
-   "moves": "ends near the first or second sixteenth, one sixteenth lasts 15000 / BPM ms",
-   "basis": "estimate"
+   "moves": "ends near the first or second sixteenth, one sixteenth lasts 15000 / BPM ms. The eighth as the limit is taught, the rest is our estimate",
+   "basis": "once"
   },
   {
    "name": "Level attack of the body",
@@ -68,7 +68,7 @@
    "range": "0 to 8 ms",
    "below": "no harm at this end",
    "above": "the front goes soft",
-   "moves": "longer when a sampled click goes first",
+   "moves": "1 to 4 ms when a sampled click goes first, 25 to 30 ms when a separate punch sine carries the front",
    "basis": "estimate"
   },
   {
@@ -97,6 +97,15 @@
    "above": "the low end breathes and the bass no longer fits",
    "moves": "other drums want variation",
    "basis": "ours"
+  },
+  {
+   "name": "Depth of the pitch envelope, with a separate click",
+   "sweet": "30 to 40 semitones on the body, 40 to 50 on the punch",
+   "range": "24 to 72 semitones",
+   "below": "dull thud",
+   "above": "a laser in front",
+   "moves": "without a click sample the sweep has to start much higher",
+   "basis": "once"
   }
  ],
  "right": [
@@ -135,6 +144,16 @@
    "hear": "Every hit is different",
    "cause": "Free running oscillator or added noise",
    "fix": "Restart the phase, or record a row of hits and use the best one"
+  },
+  {
+   "hear": "A piercing tone that stays",
+   "cause": "The pitch envelope has a sustain above 0, so the pitch never comes down",
+   "fix": "Sustain 0. Set this envelope at low volume"
+  },
+  {
+   "hear": "Soft in the middle, or messy and clipping at the start",
+   "cause": "In a layered kick the body fades in too late, or too early",
+   "fix": "Body attack 25 to 30 ms. Shorter if it is soft, longer if it is messy"
   }
  ],
  "variants": [
@@ -157,13 +176,24 @@
   {
    "name": "Three recordings in a row",
    "change": "Click from one drum, body from another, long tail from a third, joined in time. See kick-click-and-punch."
+  },
+  {
+   "name": "Three layers, one moment each",
+   "change": "Body: sine two octaves under the played note, level attack 25 to 30 ms, decay 150 to 200 ms, sustain low. Punch: sine one octave higher, attack 0, decay 30 to 60 ms, sustain near 0. Click: the first 5 to 10 ms of a sampled kick, pitch fixed. One short pitch envelope with a bent curve and sustain 0 moves both sines, 30 to 40 semitones on the body and 40 to 50 on the punch. First balance with levels and envelopes only, each layer in solo once. Then separate: highs and the very lowest part off the body, lows off punch and click. Then a slow compressor attack on the body, a fast one on the punch, some distortion mixed into the click. Each layer has its own chain straight to the output. Print one hit."
+  },
+  {
+   "name": "Level curves by style",
+   "change": "The pitch curve hardly differs between styles, the level curve does. Full-on: short, front, body and tail within about 3 dB, 100 to 170 ms. Forest: full front, a small dip of 2 to 4 dB into the body, then a very quick stab of tail with a boxy end, 90 to 130 ms, the most punch. Progressive: strong click, a deep hole of 8 to 15 dB at 10 to 40 ms where the body would be, then a long tail of 220 to 350 ms, soft and deep. Slow organic psytech: hardly any click, see goa-and-soft-kicks. The shapes are taught, the numbers are our estimate."
   }
  ],
  "notes": [
   "Moving the late points of the level curve up gives more sustain. Lowering the early ones gives more snap for the same peak.",
   "A slightly triangular wave adds low mids for small speakers. A pure sine is cleaner and easier to fit to a bass.",
   "In our own instrument hard hits bend further and carry more noise on all drums, but the kick keeps the same tuning on every hit.",
-  "A kick stays almost the same for a whole track. Prepare it once with care, print it to one sample, and spend live modules and voices on sounds that change."
+  "A kick stays almost the same for a whole track. Prepare it once with care, print it to one sample, and spend live modules and voices on sounds that change.",
+  "Time is frequency in a sweep. A shorter tail removes boom, a fade-in removes click, a dip in the middle removes body. Do it here before you reach for an EQ or a compressor.",
+  "The first milliseconds of a sweep stand out in level. Lower them in the level curve first. Otherwise a limiter reacts to them and not to the body, and differently at each pitch.",
+  "If one curve can not bend enough, add a second and much shorter envelope to the pitch: 20 semitones in about 10 ms for the click, 4 more in about 80 ms for the body."
  ],
  "related": [
   "kick-click-and-punch",

@@ -178,6 +178,14 @@
   {
    "name": "Printed chain",
    "change": "Record chorus, hard clip and a moving high-pass into the oscillator, clear the effects, add an ordinary filter and a second distortion, record again. Each round is cleaner to play than the full chain."
+  },
+  {
+   "name": "Between two band-passes, with feedback",
+   "change": "Band-pass, shaper, second band-pass, and part of the result back to the input. It squeezes FM into a vocal band and keeps it snarling. Both centres 500 Hz to 2.5 kHz, moved together by a random value each 1/8. Raise the feedback from zero, with a limiter behind it. Some synths need a routing with feedback before that control does anything. The Hz values are our estimate."
+  },
+  {
+   "name": "Dirt by bands",
+   "change": "Split into three bands, another distortion on each, the lowest one clean, echo and reverb behind it. Borders at about 150 Hz and 1.5 to 2.5 kHz. For acid leads. The borders are our estimate."
   }
  ],
  "notes": [
@@ -185,7 +193,9 @@
   "A multiband compressor used as a last stage lifts hiss. That helps sirens and glitch sounds and hurts deep plucks.",
   "Add distortion after printing if the source has random jumps, so that the level can be evened first.",
   "Orders that worked for whole sounds. Bending resonant lead: soft clip, phaser, dotted ping-pong echo, reverb. Techno lead: hard clip nearly at full, chorus with frozen rate and without lows, a second shaper for grit, low cut, much of a very large reverb on a send. Acid: ensemble, distortion with phaser and EQ, dotted echo. Stepped FM line: comb, distortion, high-pass against boxiness, then a band-pass stepped note by note. Bowed resonator: low-pass, distortion, shimmer, echo, reverb.",
-  "For guitar-like leads the last touch is a compressor that pulls the attack forward against the tails."
+  "For guitar-like leads the last touch is a compressor that pulls the attack forward against the tails.",
+  "Distortion in front of the level stage keeps the dirt equal on each note and the pauses clean. Behind it a fading note gets cleaner. For voice-like leads the first was preferred.",
+  "A little reverb or chorus in front of a distortion makes it thicker and stranger. Low mix, and a high-pass behind it, since the low mud is driven too."
  ],
  "related": [
   "waveshaping-and-folding",

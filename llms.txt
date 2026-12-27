@@ -56,6 +56,7 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [Techno kick and rumble](drums/techno-kick-and-rumble.html): A kick that owns the low end by itself: short and dry with a sub locked to it, or wide and dark with a rumble made from its own reverb.
 - [Snare synthesis](drums/snare-synthesis.html): A snare is a short falling tone for the body, a noise burst for the attack and a second, washier noise for the tail. Each layer owns one stretch of time.
 - [Snare processing](drums/snare-processing.html): Making an existing snare fit: tuning, tone, tail, room, echo and the jump forward in the mix.
+- [Claps](drums/claps.html): Several short noise bursts close together, or two different clap samples side by side. A clap marks beats 2 and 4 wider and lighter than a snare.
 - [Hi-hats and noise](drums/hi-hats-and-noise.html): Short bright noise or metal that carries the time between the kicks. Closed hats mark the sixteenths, the open hat marks the offbeat.
 - [Synth percussion](drums/synth-percussion.html): Small tuned or half-tuned hits between kick and hat: blips, pings, wood, metal and clangs, made from an oscillator, a ringing filter or FM.
 - [Liquid drums](drums/liquid-drums.html): Hand-drum loops that seem to swim: every hit bends, wobbles and leaves a watery trail while the rhythm stays readable.
@@ -66,6 +67,8 @@ In `settings`, `sweet` is the value to start from, `range` the furthest usable e
 - [FM lead](leads/fm-lead.html): A two operator FM tone turned into a lead by what follows it: a slow chorus, a folder or distortion, and a resonant high-pass that is played by hand. It cuts through a full mix with very little low end.
 - [Random FM line](leads/random-fm-line.html): One repeated root note where every step gets its own cutoff, FM depth, pan and length. The changes of tone are heard as a melody.
 - [Forest FM sequence](leads/forest-fm-sequence.html): A long held FM tone that changes its colour on every sixteenth. One random value moves several targets through different curves.
+- [Forest bubble line](leads/forest-bubble-line.html): One pure tone, a sine or a filter that rings by itself, whose pitch jumps by chance on every sixteenth and slides between the values. It bubbles, chirps and tweets on one held note: the most typical voice of forest psytrance.
+- [Frequency shift lead](leads/frequency-shift-lead.html): A plain wave made rough by a lower one, then moved by a frequency shifter and a pitch wobble whose speed changes by chance. Steady for most of the bar and wild at its end. A night-time and hitech sound.
 - [Phaser and gated leads](leads/phaser-gated-lead.html): A long note whose colour is swept without steps, by a modulator in hertz or by the notches of a phaser, and which is cut into rhythm by gates.
 - [Resonant pluck lead](leads/resonant-pluck-lead.html): A tiny click with random colour excites a tuned, ringing comb. The attack is always new and the tail is always in key.
 - [Distorted resonant lead](leads/distorted-resonant-lead.html): A simple wave through a filter that rings by itself, driven hard into several distortions. Each filter position gives another scream.

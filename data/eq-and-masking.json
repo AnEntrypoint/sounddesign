@@ -159,13 +159,23 @@
   {
    "name": "EQ after a sweep",
    "change": "Automate an EQ low-pass before echo and reverb if a sound has no free filter."
+  },
+  {
+   "name": "Drums one by one",
+   "change": "Closed hat: cut upward until only the sparkle is left. Open hat: low cut with 24 dB per octave, most mids out, a narrow dip at the harsh place between 2 and 4 kHz. Snare: low cut at about 250 Hz or higher, keep the hump of the punch, dip just above it for the synths. Crash: low cut very high, 1 kHz and more. One low cut on the group is the cheap version."
+  },
+  {
+   "name": "Lift and cut at the same low place",
+   "change": "On a passive style EQ raise and lower the same low frequency with a wide band, its tube stage off. That makes a hump with a dip above it. It gives back weight and warmth to a thin bass. It is easily too much: 1 to 3 dB, and move the low cut to balance it. The amount is our estimate."
   }
  ],
  "notes": [
   "Separate by dynamics too: background soft in attack and compressed, foreground with sharp attacks. It then stands out without being louder.",
   "For alerts, hits and signals in games put energy at 1 to 3 kHz and keep music away from there. A gunshot may have bass if it also has much of that band.",
   "Give each new part another register, another tone and a free place in the bar. If all three are the same as an old part, EQ will not save it.",
-  "A bass and a kick that never sound together may share a peak. There a narrow boost at the same frequency joins them."
+  "A bass and a kick that never sound together may share a peak. There a narrow boost at the same frequency joins them.",
+  "Resonators, reverbs and resonant sweeps pile up low energy that small speakers hide. Low cut first in the channel, before echo and reverb.",
+  "Phase of low cuts: linear phase rings before the hit, on a bass even into the note before. Minimum phase is the better choice there."
  ],
  "related": [
   "levels-and-loudness",

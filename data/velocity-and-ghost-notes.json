@@ -149,7 +149,9 @@
   "Octave jumps in a bass are uneven in level by nature. Clipping just above the level of the low notes evens them better than velocity, because it gives the upper notes bite as well.",
   "Values taught for one bass and kick: peaks of -12 and -13 dB add up to -8 dB when the first note keeps its fundamental. Ducking that note enough to hold -12 dB made the gallop too obvious.",
   "A roll of 24 repeats inside one note works with a strength curve that falls or rises along it, and reverb that fades in at the end.",
-  "Our own bar for a finished sound: at strengths 40, 80 and 120 the tone differs, not only the level."
+  "Our own bar for a finished sound: at strengths 40, 80 and 120 the tone differs, not only the level.",
+  "An unbroken line of sixteenths grooves as long as the strengths differ and change the tone, not only the level.",
+  "Strength as tail length: weak notes are ticks, strong ones ring. Set all low first, then lift a few and mute some steps."
  ],
  "related": [
   "envelopes",

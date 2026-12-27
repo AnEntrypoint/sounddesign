@@ -126,12 +126,23 @@
   {
    "name": "Still pitch, moving tone",
    "change": "Two sines modulate each other's phase and hold the root. A gate that sends each clock step to one of two outputs by chance opens the level. One random source is tried on several inputs and kept where it sounds best. The ear follows the tone as if it were a melody."
+  },
+  {
+   "name": "Envelope that asks for its next value",
+   "change": "One sine, a rise and fall envelope that runs again and again opens its level. At the end of each cycle it sends a pulse, and that draws a new random value for the next pitch and for the next rise and fall. Notes never overlap and never repeat. Short base times of 50 to 300 ms with a large random amount give lively, uneven phrases, long ones of 1 to 5 s slow swells. Large reverb. No tempo, no notes. The times are our estimate."
+  },
+  {
+   "name": "Three voices from one chance source",
+   "change": "Low and rough: a saw drives the frequency of a sine an octave or more below, a square of the same oscillator restarts it so the pitch holds, and a random value sets the FM depth of each note. High and clean: a sine, a short one-shot envelope on another trigger, an echo with random time. Behind both: the whole mix through a granular player whose four main settings follow random values, about half wet. Other register, other envelope, same notes."
   }
  ],
  "notes": [
   "Turn delay and reverb off when you record a random patch that will be cut on the grid. Add them again on the finished cut.",
   "Different scaling curves per target hide that all movement comes from one random source.",
-  "Record dry and wet in the same pass, since a random patch never repeats. The dry take serves as a sharp part, the wet one as scenery."
+  "Record dry and wet in the same pass, since a random patch never repeats. The dry take serves as a sharp part, the wet one as scenery.",
+  "A scale limit with few notes, root, third and seventh, is the switch between music and noise. Place it behind the slew, so slides step through the notes.",
+  "One random module can drive times, pitch, FM depth, filter, echo and grains. All of it changes at the end of a cycle, which sounds composed. Give each target its own amount.",
+  "Keep a mute and a low output level in front of the speakers while you patch, and look at a modulation on a scope before you listen."
  ],
  "related": [
   "random-per-note",
@@ -139,13 +150,16 @@
   "granular-cloud-pad",
   "glass-textures",
   "polyrhythm-and-swing",
-  "resampling-and-freezing"
+  "resampling-and-freezing",
+  "forest-bubble-line"
  ],
  "terms": [
   "self-playing",
   "ambient machine",
   "chaos",
   "tape loops",
-  "endless"
+  "endless",
+  "space noises",
+  "random envelope"
  ]
 }

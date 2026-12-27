@@ -128,6 +128,10 @@
   {
    "name": "Tube phrases",
    "change": "Recorded phrases of a blown tube with screeching overtones. Such an instrument has one pitch, set by its length, so choose the set in the root of the bass. The overtones carry the rhythm. Medium share of the common reverb."
+  },
+  {
+   "name": "Saw moved by a voice",
+   "change": "One saw through a low-pass. A short piece of a spoken sample, itself silent and pitched very low, moves the cutoff at audio rate: only then its movement is heard. Attack of 0.5 to 2 s. A slow LFO changes the loop length of the sample very little, so that the repeat never comes exactly. The ear waits for it, and that is eerie. Large amounts are heard as jumps. Then the smear, resonator and space of the voice pad in comb-pad."
   }
  ],
  "notes": [

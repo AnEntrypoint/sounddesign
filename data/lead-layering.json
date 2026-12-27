@@ -169,6 +169,10 @@
   {
    "name": "Same tune, other player",
    "change": "Three similar sounds left, right and centre with small random strengths and timing: a group of players."
+  },
+  {
+   "name": "Saw for the note, FM for the grind",
+   "change": "Two full patches on the same notes. One: a plain saw into a hard clip. Two: one oscillator modulating another, index 2 to 5, some feedback, into a sine folder. Each has a high-pass of 150 to 300 Hz in front of its shaper and its own distortion of another type. Then one common chain of echo and reverb. Turn the levels down, since the sum clips. For long passages move a high-pass on the channel instead of a low-pass: the lead thins and fills again but stays bright. The numbers are our estimate."
   }
  ],
  "notes": [
@@ -195,6 +199,7 @@
   "mid side",
   "one reverb",
   "question and answer",
-  "double"
+  "double",
+  "saw and fm"
  ]
 }

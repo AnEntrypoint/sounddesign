@@ -45,12 +45,12 @@
   },
   {
    "name": "Low cut",
-   "sweet": "none",
+   "sweet": "none on your own kick, about 20 Hz on a found sample",
    "range": "up to 25 Hz, 12 dB per octave",
    "below": "no harm at this end",
-   "above": "weight and phase change",
+   "above": "weight and phase change, the body gets visibly shorter",
    "moves": "",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Compressor on a kick",
@@ -128,12 +128,23 @@
   {
    "name": "Rebuilt instead of repaired",
    "change": "Trace the sample as sine plus front. All corrections then become curve points."
+  },
+  {
+   "name": "Long old sample made tight",
+   "change": "A plain, long sine sweep. Cut the tail so that it ends before the eighth: that removes the lows, since they come last. A tiny dip at the very start takes the spike, no EQ. Low cut at about 20 Hz. Dip the mids only where the bass has its strongest harmonics."
+  },
+  {
+   "name": "Compressor on layers",
+   "change": "On the body a slow attack, 20 to 40 ms, so that front and ring come out. On the punch a fast one, 0.1 to 3 ms, to hold the whole hit. A transient shaper after it: a little attack, a little sustain. A compressor over the whole kick: slow the attack until the first peak passes, then the front stands out against the tail. The order is taught, the ms are our estimate."
   }
  ],
  "notes": [
   "Synth, drive, distortion and EQ all off is a complete kick in minimal styles. Nothing here is a duty.",
   "Percussion, room and pad belong on other channels than the kick. Decide the routing before you play, so that a wash can be muted without touching the beat.",
-  "Reference values: a kick peaking at -12 dB and a bass at -13 dB summed to -8 dB when their low waves met. The same pair fitted well stays at -12 dB."
+  "Reference values: a kick peaking at -12 dB and a bass at -13 dB summed to -8 dB when their low waves met. The same pair fitted well stays at -12 dB.",
+  "Choose dry, plain sweeps as samples. They take any style. Kicks with noise layers, bright tops and much processing are good alone and hard to change.",
+  "A transient shaper adds level. Trim and compare at equal loudness, or you only like it for being louder.",
+  "Check the start of a printed kick. A few samples of silence or effect delay make it late. Trim to the zero crossing."
  ],
  "related": [
   "kick-synthesis",

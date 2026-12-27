@@ -1,0 +1,187 @@
+{
+ "slug": "frequency-shift-lead",
+ "title": "Frequency shift lead",
+ "section": "leads",
+ "summary": "A plain wave made rough by a lower one, then moved by a frequency shifter and a pitch wobble whose speed changes by chance. Steady for most of the bar and wild at its end. A night-time and hitech sound.",
+ "choose": "Take it for fast night styles from about 150 BPM, for wild fills in any psytrance and as raw material for zaps. For a line with a clear tune take fm-lead. If the movement should stay in key take random-fm-line, since a shifter leaves the harmonic series.",
+ "why": "A shifter adds the same number of hertz to each partial, so whole ratios break and the tone turns to metal without a new note. A wobble whose speed changes gives patterns inside the chaos: the ear hears a gesture that rushes and slows, not single random values.",
+ "steps": [
+  "Oscillator one: a plain wave, for example a saw, an octave down. A sample works too.",
+  "Oscillator two, silent, an octave below the first. Let it modulate the phase of the first at about 78 % of the range.",
+  "A slow sine LFO to the pitch of oscillator one, running free, not restarted by the notes.",
+  "A slow random value to the speed of this LFO, one way only, so that it gets faster than the set speed and never slower.",
+  "A frequency shifter behind it, its shift moved by a random value every quarter note.",
+  "Write sixteenths right through with a few gaps.",
+  "Put shift depth, phase depth and wobble depth on three controls that begin at zero.",
+  "Play: near zero for most of the bar, up at its end.",
+  "Copy one side with a delay of some milliseconds for width. No echo, no reverb yet.",
+  "Record several bars up to a whole track. Cut out the best, mute weak pieces, loop, and only then add echo and reverb."
+ ],
+ "settings": [
+  {
+   "name": "Pitch of the modulator",
+   "sweet": "one octave below the sounding wave",
+   "range": "0 to 3 octaves below",
+   "below": "clean and tame",
+   "above": "separate wobbles",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Phase modulation depth",
+   "sweet": "78 % of the range",
+   "range": "40 to 90 %",
+   "below": "tame",
+   "above": "at 100 % too gritty, the note goes",
+   "moves": "what your control calls full",
+   "basis": "once"
+  },
+  {
+   "name": "Random step of the shift",
+   "sweet": "1/4",
+   "range": "1/16 to 1 bar",
+   "below": "nervous",
+   "above": "a section, not a gesture",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Range of the shift",
+   "sweet": "20 to 300 Hz",
+   "range": "5 Hz to 1.5 kHz",
+   "below": "slow phasing",
+   "above": "only metal",
+   "moves": "higher notes bear more",
+   "basis": "estimate"
+  },
+  {
+   "name": "Set speed of the wobble",
+   "sweet": "2 to 5 Hz",
+   "range": "0.5 to 12 Hz",
+   "below": "a bend",
+   "above": "a rough tone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Random on the speed",
+   "sweet": "up to 3 times faster, upward only",
+   "range": "1.5 to 8 times",
+   "below": "even vibrato",
+   "above": "a buzz",
+   "moves": "new value every 1/2 to 2 bars",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wobble depth",
+   "sweet": "0 at rest, 5 to 12 semitones in the gesture",
+   "range": "0 to 36 semitones",
+   "below": "stiff",
+   "above": "no note left",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share of the bar that is wild",
+   "sweet": "the last quarter",
+   "range": "1/8 bar to half",
+   "below": "missed",
+   "above": "no home to come back to",
+   "moves": "all the time only in effects",
+   "basis": "estimate"
+  },
+  {
+   "name": "Delay between the sides",
+   "sweet": "8 to 18 ms",
+   "range": "5 to 25 ms",
+   "below": "stays in the middle",
+   "above": "an echo",
+   "moves": "check in mono",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kept share of the recording",
+   "sweet": "5 to 15 %",
+   "range": "2 to 40 %",
+   "below": "nothing to choose from",
+   "above": "filler",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The first three beats have a note, the last one has a gesture.",
+  "You can place it against the bass without a clash, since it rests on the root.",
+  "The good cuts work without any echo."
+ ],
+ "faults": [
+  {
+   "hear": "Only noise",
+   "cause": "Phase depth at 100 %, or all three controls up",
+   "fix": "Back to about 78 %, one control at a time"
+  },
+  {
+   "hear": "Restless, no groove",
+   "cause": "The wild part never ends",
+   "fix": "Return all depths to zero for most of the bar"
+  },
+  {
+   "hear": "The wobble starts the same on each note",
+   "cause": "The LFO restarts with the notes",
+   "fix": "Restart off"
+  },
+  {
+   "hear": "It sags now and then",
+   "cause": "Random moves the speed both ways",
+   "fix": "One way only, upward"
+  },
+  {
+   "hear": "Thin spot in the middle",
+   "cause": "One simple wave in one place",
+   "fix": "A small delay on one side, or slight drive"
+  },
+  {
+   "hear": "Echoes are chopped",
+   "cause": "Echo was printed",
+   "fix": "Record dry, add echo after the cutting"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Random band-pass",
+   "change": "Same source and notes, shifter still. The wobble with the random speed goes to the cutoff of a band-pass in place of the pitch, 12 to 24 dB, resonance 50 to 80 %. Slight distortion in front of the filter. Record a long stretch without touching the controls. A related second voice for answers."
+  },
+  {
+   "name": "Zaps from it",
+   "change": "Single cuts of 50 to 200 ms, reversed or pitched. See zaps."
+  },
+  {
+   "name": "Other source",
+   "change": "A voice, a drum or a chord in place of the wave. The movement gives the character, so each source gives a relative of the first sound."
+  }
+ ],
+ "notes": [
+  "Neither the patch nor the pattern has to be perfect, because all of it gets cut.",
+  "A long found moment may stay whole. Not every piece has to be chopped.",
+  "Moving the same modulation to another target is the quickest way to a second voice of the same family."
+ ],
+ "related": [
+  "random-fm-line",
+  "forest-bubble-line",
+  "zaps",
+  "ring-and-amplitude-modulation",
+  "macros-and-playable-range",
+  "resampling-and-freezing",
+  "fm-lead",
+  "stereo-width"
+ ],
+ "terms": [
+  "hitech",
+  "night psytrance",
+  "frequency shifter",
+  "random lead",
+  "haas",
+  "psycore",
+  "wild fill"
+ ]
+}

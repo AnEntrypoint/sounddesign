@@ -173,7 +173,8 @@
   "Change one thing at a time while printing a wavetable, in one straight ramp.",
   "A random multi-effect needs a limiter behind it. Render its wild feedback moments, filter them in as a transition.",
   "Synth effects work on any loop: load the loop as a sample, hold its original note, attack 0, and send it through chorus, phaser and filters. Name the file with its tempo.",
-  "An effect inside a feedback loop is another matter, see feedback-sound-design."
+  "An effect inside a feedback loop is another matter, see feedback-sound-design.",
+  "A flanger with one cycle over 8 bars and little feedback gives a random or static sixteenth row a direction. More feedback whistles by itself."
  ],
  "related": [
   "phaser-filters",

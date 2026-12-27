@@ -180,13 +180,18 @@
   {
    "name": "Vowel by crusher",
    "change": "Lower the sample rate of a moving squelch: the mirrored tones act like formants. See crushed-formant-squelch."
+  },
+  {
+   "name": "Talking pluck from two band-passes",
+   "change": "One saw. Two band-passes with the same raised resonance, Q 8 to 15, their centres 5 to 9 semitones apart, linked, so that one control moves both and the gap stays. Side by side for a vowel, in a row for a sharper tone. Level: sustain 0, decay 80 to 200 ms. A new random value for each note moves both; set its range so that the lowest value does not boom, or cut the lows. Sixteenths on the root alone. Echo and quite much reverb, if only kick, bass and percussion play beside it. For psytrance, dub and chill-out. The numbers are our estimate."
   }
  ],
  "notes": [
   "Only a few vowels are needed. Two that are far apart, such as I and O, say more than all five.",
   "Set the octave in the oscillator, so that every version of the patch sits right in the same place on the keyboard.",
   "To copy a famous talking instrument, read its controls and find the ordinary part behind each one. Vowel, size, bend, glide and echo come down to a saw, a formant filter and a delay.",
-  "Speech rhythm is as telling as the vowels. Uneven lengths sound more like talking than a perfect filter does."
+  "Speech rhythm is as telling as the vowels. Uneven lengths sound more like talking than a perfect filter does.",
+  "Two peaks at a fixed distance are enough for a vowel. Many exotic filters are plain ones combined."
  ],
  "related": [
   "choir-and-vocal-pad",

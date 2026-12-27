@@ -171,12 +171,17 @@
   {
    "name": "High-pass fill",
    "change": "A high-pass on the normal bass for intro bars, off in the drop."
+  },
+  {
+   "name": "Way out of a break",
+   "change": "Play the full progression, then only its first part once more, let that ring out while filter and echo feedback rise, then bring in kick and bass. It also leads into a break. Make sure that the notes have stopped, or the echo never dies."
   }
  ],
  "notes": [
   "Sounds that are wrong for the drop, too soft, too long, too odd, are often right here. Keep them.",
   "Slower tempo makes the same delay throws last longer. Material for breaks can be made at half tempo.",
-  "A short mute before a new layer makes it audible without raising it."
+  "A short mute before a new layer makes it audible without raising it.",
+  "A part can announce itself: its own loop with three of four hits muted and a long echo. See delay-throws."
  ],
  "related": [
   "drops",

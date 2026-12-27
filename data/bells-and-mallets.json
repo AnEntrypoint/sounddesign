@@ -139,6 +139,10 @@
   {
    "name": "Opening gong",
    "change": "Several gongs layered into one hit, very long reverb, small tuned cymbals or crotales with less reverb. Use it where a crash would stand."
+  },
+  {
+   "name": "Hand pan as a pluck",
+   "change": "One recorded hit, split into strike and tone. The strike is closed after 20 to 80 ms, so the room is gone. The tone is rebuilt from sines, follows the keys and keeps its natural tail, its purity set between clangy and clean. Artificial reverb of 1.5 to 3 s. For chill-out melodies."
   }
  ],
  "notes": [

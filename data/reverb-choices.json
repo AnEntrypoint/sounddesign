@@ -188,13 +188,30 @@
   {
    "name": "Depth as a performance",
    "change": "Pan and reverb mix on a two-way pad: the sound moves back into the room and returns dry. Two slow randoms can steer it."
+  },
+  {
+   "name": "Two rooms into one",
+   "change": "Give two groups of layers their own echo and reverb with slightly different settings, then send both to one shared reverb. Depth and glue together. Low cut before the last one."
+  },
+  {
+   "name": "One room for a family",
+   "change": "Instruments from many recordings become one band on one common send. Distance by send level: little for percussion, medium for a drone, most for plucked strings. Return it to the same group, so that one fader moves dry and wet. EQ before and after it, and a slight ducking curve in quarters, so the kick stays clear."
+  },
+  {
+   "name": "Only the top of the tail",
+   "change": "Low cut on the wet signal at 1.5 to 3 kHz, so just a bit of high tail is heard. Less digital, and the room for bass and kick stays free. The Hz are our estimate."
+  },
+  {
+   "name": "Dirty first, clean behind",
+   "change": "A grainy, metallic space such as a chorus with rate 0 and raised feedback as part of the sound, then a natural reverb to make it larger. Each alone is too harsh or too plain."
   }
  ],
  "notes": [
   "Convolution is best for one hit that is written around its tail. A synthetic one is easier to move.",
   "Low-pass the input of a large reverb and lean on late reflections if the source is bright and clicky.",
   "Fully wet reverb first and distortion behind it makes a wall. The other way round is a space.",
-  "If a layered lead sounds like several synths, less EQ and one room solves it more often than more EQ."
+  "If a layered lead sounds like several synths, less EQ and one room solves it more often than more EQ.",
+  "Much echo and reverb on a pluck works while only kick, bass and percussion play. Take it down with every part that enters."
  ],
  "related": [
   "delay-throws",

@@ -152,6 +152,10 @@
   {
    "name": "Bow pad",
    "change": "Sustained friction into a string model with long attack; slow random moves the bow position. See the comb pad."
+  },
+  {
+   "name": "Pan pipe from a struck metal",
+   "change": "The same split of a hand pan hit, but the noise part is rebuilt too, as pitched noise that follows the keys, and turned up to 6 to 12 dB under the tone. Pitched noise is the breath, the pure tone is the pipe."
   }
  ],
  "notes": [

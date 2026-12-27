@@ -159,13 +159,22 @@
   {
    "name": "Tube",
    "change": "A cardboard tube: octave down and a moving peak is a didgeridoo, high keys a pan flute. The longer the tube, the closer to the real one."
+  },
+  {
+   "name": "Split into tone and noise",
+   "change": "A splitter gives a noise part (strike, air, room) and a tonal part that is rebuilt from sines. Close the noise with a short envelope of 20 to 80 ms: the strike stays and the room goes. Do not remove it by hard denoising, that takes the front too. The tone keeps its full tail and plays over the keys, and a purity control goes from dissonant to clean. Add your own reverb. A bass sample works in the same way: as little pitch as possible in the noise part, its key follow at 0, and a level envelope that ends exactly at the sixteenth. Then it can play a progression."
+  },
+  {
+   "name": "Swap the source",
+   "change": "When a patch has much movement of its own, save it and load quite different samples: a choir, a click, a kick. Each gives a new relative."
   }
  ],
  "notes": [
   "A sound that is hard to synthesise is often easy from a similar real object.",
   "Choose between takes by character, clicky or warm, and keep the others.",
   "Limits shape styles: short memory once led to sped-up voices and chopped breaks. Take one limit on purpose.",
-  "If the session drifts away from the plan, follow it. Keep what is good under a name that says what it is, not what you were looking for."
+  "If the session drifts away from the plan, follow it. Keep what is good under a name that says what it is, not what you were looking for.",
+  "Set such a splitter with one part playing alone. The default settings often lose the punch."
  ],
  "related": [
   "resampling-and-freezing",

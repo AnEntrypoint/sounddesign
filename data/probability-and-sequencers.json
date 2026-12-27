@@ -184,13 +184,23 @@
   {
    "name": "Retrigger by chance",
    "change": "A repeater with chance on an effects bus, dry signal blocked. Record only its output for minutes and place the best bits against the dry drums."
+  },
+  {
+   "name": "Loop that can be locked",
+   "change": "A random generator with a memory: it repeats a loop of set length, 8 or 16 steps, and renews each step with a set chance. Raise the chance to search, 20 to 60 %, put it at 0 when the line is good. Plain sample and hold has no memory and can not do this. Add a little of it to the locked loop, or the line gets dull. The numbers are our estimate."
+  },
+  {
+   "name": "Chance between designed values",
+   "change": "Draw one low and one high step, or a few curves, and let chance only choose the order. On the level decay of sixteenths some notes stay short and some ring. Tighter than a free random value."
   }
  ],
  "notes": [
   "Values stored in the notes beat live random: single steps can be corrected instead of rolled again.",
   "Same source, two tempos: a copy at double length is a slower relative.",
   "Mix fixed notes with random ones in one pattern. Chance is clearest next to certainty.",
-  "Slice a long random take at the step length of its randomiser. Every cut then falls on a change."
+  "Slice a long random take at the step length of its randomiser. Every cut then falls on a change.",
+  "A gate by chance needs an envelope that runs once. In loop mode it goes on by itself.",
+  "A random line soon settles if part of it repeats each bar: pair a random value with a decay pattern of one bar."
  ],
  "related": [
   "random-per-note",
@@ -199,7 +209,8 @@
   "polyrhythm-and-swing",
   "variation-over-bars",
   "psytrance-grid",
-  "generative-patches"
+  "generative-patches",
+  "forest-bubble-line"
  ],
  "terms": [
   "chance",

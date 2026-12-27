@@ -166,6 +166,14 @@
   {
    "name": "Self-made strike noise",
    "change": "Noise bent into the wave: draw random points on a sine and blend to the clean sine in the first moments. The hiss then follows the note's pitch."
+  },
+  {
+   "name": "Noise made of sines",
+   "change": "Five sines in a chain, each moving the phase of the next. With four modulators the result is noise, and every step back in depth brings tone back. It follows the keys. Short envelope, distortion to even the peaks, low cut, small damped reverb: snare, hat or percussion. See snare-synthesis."
+  },
+  {
+   "name": "Noise as a slow hand",
+   "change": "Pitch a noise recording down until it is no longer heard as hiss, mute it, and let it move the pitch of a tone. Small: a living vibrato. Large: chaos. At its normal pitch it only makes the tone hoarse."
   }
  ],
  "notes": [

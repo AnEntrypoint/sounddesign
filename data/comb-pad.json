@@ -96,6 +96,15 @@
    "above": "chords pile up",
    "basis": "estimate",
    "moves": ""
+  },
+  {
+   "name": "Resonator behind a voice, tuning",
+   "sweet": "root in a low octave, 40 to 130 Hz",
+   "range": "30 to 260 Hz",
+   "below": "boom",
+   "above": "few partials left in the useful range, piercing",
+   "moves": "key",
+   "basis": "once"
   }
  ],
  "right": [
@@ -123,6 +132,11 @@
    "hear": "only noise",
    "cause": "feedback too low or exciter too steady and bright",
    "fix": "raise feedback, low-pass the exciter"
+  },
+  {
+   "hear": "A piercing ring on top",
+   "cause": "Intensity and decay of the resonator are both high",
+   "fix": "Low-pass behind it, slowly swept. Then the strong ring can stay"
   }
  ],
  "variants": [
@@ -149,6 +163,10 @@
   {
    "name": "Struck again and again",
    "change": "The exciter's level curve runs as a repeating tempo-synced shape in place of a one-shot. The string is hit before it dies, the overlapping rings add up to a pad that pulses. A second LFO moves another layer. A chorus with frozen rate and raised feedback behind it adds a dirty digital room, a natural reverb after that adds size."
+  },
+  {
+   "name": "Voice into a chord-like drone",
+   "change": "A looped spoken phrase, played from notes. In this order: a reverb of 3 to 6 s that smears the words, a resonator on the root in a low octave with raised intensity and decay, a low-pass at 2 to 5 kHz that moves slowly, echo and a second reverb. A clear low cut at 150 to 250 Hz, a narrow dip where it bites. With the reverb only at the end the words stay recognisable. It is wide enough without a widener. Any sample becomes a pad in key. The Hz and s are our estimate."
   }
  ],
  "notes": [

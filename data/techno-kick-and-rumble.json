@@ -96,6 +96,15 @@
    "above": "groove disappears",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Rumble as one late copy",
+   "sweet": "delay of 2/16, fully wet, feedback 0",
+   "range": "1/16 to 3/16, then fine-tuned in ms",
+   "below": "lies on the kick",
+   "above": "lies on the next kick",
+   "moves": "tune it against the offbeat hat until both hit together",
+   "basis": "once"
   }
  ],
  "right": [
@@ -128,6 +137,11 @@
    "hear": "Rumble has a wrong note",
    "cause": "Room tone of the reverb or a click with pitch",
    "fix": "Feed it only the tail of the kick, or filter the send"
+  },
+  {
+   "hear": "The kick lost its punch as soon as reverb was added",
+   "cause": "The reverb sits on the kick itself",
+   "fix": "Dry kick alone in its lane, reverb only on a copy that is silent while the kick hits"
   }
  ],
  "variants": [
@@ -150,6 +164,14 @@
   {
    "name": "Mid layer over the sub",
    "change": "Write the sub groove first. Then let an acid line without lows play only the accents of it."
+  },
+  {
+   "name": "The room answers on the offbeat",
+   "change": "A kick in the style of an old drum machine on each quarter, untouched in lane one. Lane two: some lows cut, reverb fully wet, then a gain that is closed and opened by an envelope with a slow attack of 40 to 120 ms, triggered by the kick. If one gain stage does not close fully, put two in a row. Then the delay of 2/16 with feedback 0, a little second reverb, a low cut, and a compressor ducked by the dry kick. Both lanes into one dynamics stage that brings them closer in level, then a transient shaper: its sustain sets how much of the whoosh stays. The attack time is our estimate."
+  },
+  {
+   "name": "Kick of an old drum machine, rebuilt",
+   "change": "One sine, resting pitch 45 to 50 Hz, for example G. Two pitch envelopes added: +20 semitones in about 10 ms with a very steep curve, that is the click, and +4 semitones in about 80 ms, that is the body. Level: copy the outline of a sample, a long fall of 300 to 600 ms. Compressor with an attack slow enough for the first punch. Match in this order: note of the tail, outline, time until the cycles stop growing (80 to 100 ms), length of the first cycle (about 6 ms)."
   }
  ],
  "notes": [

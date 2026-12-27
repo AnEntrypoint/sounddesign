@@ -19,12 +19,12 @@
  "settings": [
   {
    "name": "Length",
-   "sweet": "4 bars before a drop, 1 to 2 bars inside a part",
+   "sweet": "4 to 8 bars before a drop, 1 to 2 bars inside a part",
    "range": "1 beat to 16 bars",
    "below": "a swoosh, no expectation",
    "above": "the listener gives up waiting",
    "moves": "tempo",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Filter travel, noise riser",
@@ -82,12 +82,12 @@
   },
   {
    "name": "Silence before the hit",
-   "sweet": "1/16 to 1/8",
-   "range": "0 to 1/2 bar",
+   "sweet": "1/16 to 1/8, or the whole last bar for a very large drop",
+   "range": "0 to 1 bar",
    "below": "hit is blurred by the tail",
    "above": "energy drops",
-   "moves": "longer in slow music",
-   "basis": "estimate"
+   "moves": "for the long gap the synths stop too. Longer in slow music",
+   "basis": "once"
   },
   {
    "name": "Attack of a loop sample",
@@ -135,6 +135,11 @@
    "hear": "Muddy before the hit",
    "cause": "Lows and reverb stay to the end",
    "fix": "Raise the low cut with the sweep, close the reverb send in the last beat"
+  },
+  {
+   "hear": "Pitch and reverb fall back just before the drop",
+   "cause": "The curve is a repeating LFO that starts again",
+   "fix": "Let it run once and hold its end. The reverb tail then rings at the end value"
   }
  ],
  "variants": [
@@ -189,6 +194,14 @@
   {
    "name": "Falling cells upward",
    "change": "Loop a three-step random cell, move its average with each repeat, widen its range, then play the row in reverse to climb back."
+  },
+  {
+   "name": "Kick into a tone",
+   "change": "A short loop of the kicks of the track at double time, cut exactly to tempo or it drifts, played endlessly by one long note, attack 0. One rising curve over 8 bars, one way only, runs once: it raises speed and pitch together until the beat is a buzz, opens a high-pass with a little resonance and adds some reverb, long, large, low-cut. Stop the pitch a little short of its maximum, at about 90 %, since the last part gets ugly."
+  },
+  {
+   "name": "Beyond hearing",
+   "change": "The same loop with a frequency shift, up to about half of its range, on top of the rise in pitch, through a high-pass of 24 dB, over 8 bars. The shift adds range and metal. Let it peak a bar before the drop, fall, and then leave silence."
   }
  ],
  "notes": [

@@ -106,6 +106,24 @@
    "above": "thin",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Speed of a moving detune",
+   "sweet": "about 0.4 Hz, free",
+   "range": "0.1 to 1 Hz",
+   "below": "no movement heard",
+   "above": "seasick",
+   "moves": "for held chords",
+   "basis": "once"
+  },
+  {
+   "name": "Beating of detuned sines",
+   "sweet": "0.1 to 3 Hz between neighbours",
+   "range": "0.02 to 8 Hz",
+   "below": "stands still",
+   "above": "rough above about 10 Hz",
+   "moves": "the speed is the difference in Hz and doubles with each octave",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -182,7 +200,8 @@
  "notes": [
   "Detune in cents beats faster on higher notes. If a part covers three octaves, let detune fall with pitch.",
   "A chorus with frozen rate gives a similar static thickness with less loss of attack, see modulation-effects.",
-  "Hyper-wide stacks are poor main leads in a dense track. They read as background."
+  "Hyper-wide stacks are poor main leads in a dense track. They read as background.",
+  "On a sine unison is no thickness but a rhythm: two sines a little apart swell and fade. Detune sets the speed, voices and spread the shape. See the sine stack in evolving-pad."
  ],
  "related": [
   "wide-lead",

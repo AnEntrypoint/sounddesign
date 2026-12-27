@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claps | sounddesign</title>
+<meta name="description" content="Several short noise bursts close together, or two different clap samples side by side. A clap marks beats 2 and 4 wider and lighter than a snare.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../index.html">sounddesign</a><nav><a href="../index.html#synthesis">Synthesis</a><a href="../index.html#bass">Bass</a><a href="../index.html#drums">Drums</a><a href="../index.html#leads">Leads and stabs</a><a href="../index.html#space">Pads and atmospheres</a><a href="../index.html#fx">Effects and one-shots</a><a href="../index.html#mix">Mixing and processing</a><a href="../index.html#music">Arrangement and rhythm</a><a href="../index.html#work">Ways of working</a></nav></header>
+<main>
+<p class="crumb"><a href="../index.html#drums">Drums</a></p>
+<h1>Claps</h1>
+<p class="lead">Several short noise bursts close together, or two different clap samples side by side. A clap marks beats 2 and 4 wider and lighter than a snare.</p>
+<h2 id="choose">When to choose it</h2><p>Take it where a snare is too heavy or too narrow: organic and slow psytrance, house, techno, breaks. For weight and a pitch take <a href="../drums/snare-synthesis.html">Snare synthesis</a>. Both together work if the snare holds the middle and the clap the sides.</p>
+<h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table><thead><tr><th>Setting</th><th>Sweet spot</th><th>Furthest usable</th><th>Too low</th><th>Too high</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>
+<tr><th scope="row">Attack fade</th><td class="sweet">0.5 to 2 ms</td><td>0 to 4 ms</td><td>sharp digital click</td><td>the hit is gone</td><td>take the rest of the click away by a smear</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Delay between the sides</th><td class="sweet">6 to 18 ms, another time for each layer</td><td>1 to 30 ms</td><td>only shifts the place</td><td>an echo</td><td>the method is taught, the times are ours</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Number of layers</th><td class="sweet">2</td><td>1 to 4</td><td>flat</td><td>a blur</td><td></td><td><span class="b once" title="taught once">once</span></td></tr>
+<tr><th scope="row">Bursts in a synthetic clap</th><td class="sweet">3 within 20 to 30 ms, then the tail</td><td>2 to 6 within 80 ms</td><td>a snare without a body</td><td>a rattle</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Centre of the noise</th><td class="sweet">1 to 1.5 kHz</td><td>700 Hz to 3 kHz</td><td>boxy</td><td>thin, like a hat</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Length</th><td class="sweet">100 to 250 ms</td><td>50 to 600 ms</td><td>a tick</td><td>washes over the next eighth</td><td>tempo</td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Smear by all-pass stages</th><td class="sweet">spread over 2 to 6 ms</td><td>0 to 15 ms</td><td>dry click</td><td>a chirp</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+<tr><th scope="row">Low cut</th><td class="sweet">200 to 400 Hz</td><td>120 to 800 Hz</td><td>clouds the kick</td><td>paper</td><td></td><td><span class="b estimate" title="our estimate">estimate</span></td></tr>
+</tbody></table></div>
+<h2 id="steps">Build it</h2><ol><li>Take two claps or snaps that differ, one of them realistic. Trim both starts.</li><li>Shorten the tail of the noisy one, so that no recorded room is left.</li><li>Or build one: white noise through a band-pass at 1 to 1.5 kHz, three bursts of 5 to 8 ms at 0, 10 and 20 ms, then a last one that decays over 80 to 200 ms.</li><li>Soften the click: attack up by 0.5 to 2 ms, no more.</li><li>Take the rest of the click away with an all-pass smear or a transient shaper on each layer. Try both orders.</li><li>Delay one side of layer one by some milliseconds, and one side of layer two by another time.</li><li>Low cut at 200 to 400 Hz, then a short room for both.</li><li>Press mono and listen for a hollow tone.</li></ol><h2 id="why">Why it works</h2><p>Many hands never meet at the same moment. The ear hears three or more bursts within about 30 ms as one event made by several people. When left and right differ by some milliseconds, the people stand in different places.</p><h2 id="right">How to tell it is right</h2><ul><li>It sounds like more than one person.</li><li>In mono it keeps its punch and loses only size.</li><li>The kick on the same beat stays as strong as on beats 1 and 3.</li></ul>
+<h2 id="faults">Faults and fixes</h2><div class="wide"><table><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody><tr><td>No punch</td><td>The attack fade is too long</td><td>Back to 1 ms, treat the click by smear or shaper</td></tr><tr><td>Hollow in mono</td><td>The delay between the sides makes a comb</td><td>Another time, or a dry layer in the middle</td></tr><tr><td>Flam</td><td>Silence at the start of one layer</td><td>Trim both to the first front</td></tr><tr><td>Roomy and cheap</td><td>Reverb in the sample</td><td>Shorten the tail and add your own room</td></tr><tr><td>Two claps in the same place</td><td>Both layers have the same delay</td><td>Another time or the other side for the second</td></tr></tbody></table></div>
+<h2 id="variants">Variants</h2><dl><dt>Clap over snare</dt><dd>Snare in the middle, clap 6 to 10 dB lower at the sides and up to 5 ms later. The snare gives the weight.</dd><dt>Snap</dt><dd>Finger snap in place of the second clap, high-passed at 800 Hz. Drier and closer, for slow styles.</dd><dt>Loose hands</dt><dd>Shift every hit by up to 8 ms and change the gain by 1 to 2 dB. Organic grooves only.</dd></dl>
+<h2 id="notes">Further notes</h2><ul><li>The attack fade is a blunt tool: past a tiny amount the hit is gone. A smear spreads the click over a few milliseconds and keeps its energy.</li><li>Noise that sounds like a clap without being meant to has three or more separate bursts. See <a href="../synthesis/noise-as-a-source.html">Noise as a source</a>.</li></ul>
+<h2 id="related">Related</h2><p class="rel"><a href="../drums/snare-synthesis.html">Snare synthesis</a> <a href="../drums/snare-processing.html">Snare processing</a> <a href="../synthesis/all-pass-dispersion.html">All-pass dispersion</a> <a href="../mix/stereo-width.html">Stereo width</a> <a href="../drums/percussion-loops.html">Percussion loops</a> <a href="../drums/hi-hats-and-noise.html">Hi-hats and noise</a></p>
+<p class="raw"><a href="../data/claps.json">This page as JSON</a></p>
+</main>
+<footer>A working reference for building sounds. Values are what we expect to hold; each one is marked with what it rests on.</footer>
+</body>
+</html>

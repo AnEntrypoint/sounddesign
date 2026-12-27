@@ -152,7 +152,8 @@
  "notes": [
   "Tool names in a description matter little. Look for what the part does: a phaser with a frozen rate is a fixed comb, an LFO in one-shot mode is an envelope, a delay of a few ms with feedback is a string.",
   "Rebuild first, then move it: other octave, other source, one new movement. A pure copy is an exercise.",
-  "If a sound seems impossible, it may be two sounds in turn, or audio that was cut and reversed."
+  "If a sound seems impossible, it may be two sounds in turn, or audio that was cut and reversed.",
+  "The same idea sounds similar and not equal in another synth. Models of analog parts answer less evenly than plain digital random. Take the difference and look for the strong point of the synth you have."
  ],
  "related": [
   "reference-listening",

@@ -98,6 +98,24 @@
    "above": "slur",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Speed of the cutoff modulation",
+   "sweet": "8 times the note",
+   "range": "4, 8 or 16 times",
+   "below": "rough",
+   "above": "thin",
+   "moves": "whole multiples only, so it stays in tune",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut behind a full low saw",
+   "sweet": "about 250 Hz",
+   "range": "150 to 400 Hz",
+   "below": "much sub that small speakers hide",
+   "above": "no throat",
+   "moves": "not needed if the low harmonics are removed in the wave",
+   "basis": "once"
   }
  ],
  "right": [
@@ -161,13 +179,26 @@
   {
    "name": "Lower and slower",
    "change": "Rate 6 to 15 per second: a door. Good before a break."
+  },
+  {
+   "name": "Toad",
+   "change": "One saw so low that it is a row of clicks, all harmonics left in. High-pass with raised resonance, its cutoff moved at audio rate by a silent oscillator at 8 times the note. Each click makes the filter ring, the fast movement gives the throat. A random value, one way only, on the cutoff changes the vowel. One voice, glide mode with time 0, so notes never overlap. Then a widener, echo, low cut at about 250 Hz. A chorus or phaser behind it was worse: it let an ugly plain tone out."
+  },
+  {
+   "name": "Thicker toad",
+   "change": "Two distortions of different kinds, one in front of the filter and one behind, each with its own mix and width. The first makes harmonics for the filter, the second roughens what is left."
+  },
+  {
+   "name": "Three throats",
+   "change": "The same saw side by side into a high-pass, a gentle band-pass and a low-pass, all moved by the one fast oscillator, their cutoffs slightly apart and on one control. Each has its own EQ and effects and goes straight out. A saved LFO shape or a random value moves them, scaled by a second control that is at zero for most of the bar. A frequency shifter moved by that shape is the wiggle at the end of the bar. Written line, some notes overlapping, glide on. It says wow and oh."
   }
  ],
  "notes": [
   "The rougher the source, the less the filter has to do. A clicky take beats a warm one.",
   "The very low saw has the same wealth of clicks as a sample but needs its lows removed. The sample is clean but fixed in colour.",
   "Tune last, with the track running. Something can be in tune with itself and still sit off key.",
-  "If a session leaves the croak and finds something better, keep that."
+  "If a session leaves the croak and finds something better, keep that.",
+  "Random keeps it moving and is never the same. A drawn shape gives the same fill each time, which the ear takes as a phrase. Take the drawn one for fills."
  ],
  "related": [
   "granular-pitched-microsound",
@@ -187,6 +218,8 @@
   "legato squelch",
   "forest lead",
   "ribbit",
-  "rattle"
+  "rattle",
+  "toad",
+  "audio-rate filter"
  ]
 }

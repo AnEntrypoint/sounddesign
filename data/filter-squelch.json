@@ -96,8 +96,8 @@
    "range": "one note plus octaves",
    "below": "no harm at this end",
    "above": "fights the lead",
-   "moves": "change of pitch 0 %",
-   "basis": "once"
+   "moves": "change of pitch 0 %. It passes through many pitches anyway, and another note changes the tone of the hit",
+   "basis": "several"
   },
   {
    "name": "Slot in the bar",
@@ -144,6 +144,11 @@
    "hear": "Clashes with the chord",
    "cause": "Pitch curve ends off the note, unwanted",
    "fix": "End it on the root, or limit the moves to octaves"
+  },
+  {
+   "hear": "Long notes leave a thin high whistle",
+   "cause": "The pitch falls to a note that is itself high",
+   "fix": "Set the end pitch two octaves lower and make the envelope deeper by as much"
   }
  ],
  "variants": [
@@ -178,6 +183,10 @@
   {
    "name": "Sliced",
    "change": "Record a bar, slice it, play the slices in a new order with a shrinking loop. See breakbeats."
+  },
+  {
+   "name": "Locked to the accents of the bass",
+   "change": "One saw, high-pass with raised resonance, which takes the body out. Pitch from high down to the note, 24 to 48 semitones in 80 to 250 ms, one way, with a bent curve and 5 to 15 ms of attack for a small whoa at the front. An envelope on the cutoff too, up or down. A one-bar LFO on the depth. Rhythm: copy the bass clip, delete the root notes, put the rest on one pitch. Short, quiet ghost notes between, strength to cutoff or level. Then mute, not delete, what crowds the groove. Low cut before any other work on it. The numbers are our estimate."
   }
  ],
  "notes": [
@@ -185,7 +194,8 @@
   "Make the second version while the first is playing. You hear whether it answers or only repeats.",
   "In organic and tribal styles the hits may sit slightly off the grid. Lock only the last one before a change.",
   "Pitch moves by octaves are always safe. Free pitch is a spice.",
-  "Turn delay and reverb off while rendering. Tails cut at the edit are the usual flaw."
+  "Turn delay and reverb off while rendering. Tails cut at the edit are the usual flaw.",
+  "Where it falls counts as much as how it sounds. On the same places as the jumps of the bass a few squelches make a strong groove."
  ],
  "related": [
   "rubber-squelch",

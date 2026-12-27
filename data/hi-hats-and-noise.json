@@ -87,6 +87,24 @@
    "above": "tires the ear",
    "moves": "style",
    "basis": "estimate"
+  },
+  {
+   "name": "Narrow dip in an open hat",
+   "sweet": "where it hurts, between 2 and 4 kHz, 3 to 8 dB",
+   "range": "1.5 to 6 kHz",
+   "below": "no harm at this end",
+   "above": "dull, distant",
+   "moves": "find it by boosting and sweeping",
+   "basis": "once"
+  },
+  {
+   "name": "Lateness of every second sixteenth",
+   "sweet": "from about 10 ms upward in tiny steps",
+   "range": "3 to 35 ms",
+   "below": "straight",
+   "above": "sounds late",
+   "moves": "set once for the track, then leave it",
+   "basis": "once"
   }
  ],
  "right": [
@@ -146,12 +164,24 @@
   {
    "name": "Hat as trigger",
    "change": "Even the first tick of a hat is enough to start a self-feeding delay, see feedback-sound-design."
+  },
+  {
+   "name": "Swinging hats from one gate",
+   "change": "White noise, one held note, high-pass at 6 to 8 kHz. Split into two gates at 1/16: A opens on the odd steps, B on the even ones, decay 20 to 60 ms each. A stepped LFO moves the decay of A, first a beat long, then slowed to two bars. A copy of it with another start point moves the decay of B. Behind B a delay, fully wet, feedback 0, from 10 ms upward: that is no echo but lateness, so it swings. A third gate that opens each second or third step, with a moving filter only there, adds a polyrhythm of colour."
+  },
+  {
+   "name": "Ticks from the timing delay",
+   "change": "Open the feedback of that short delay now and then, by a third stepped LFO. At about 10 ms it rings at about 100 Hz with all its overtones, a metal tick on single hits."
   }
  ],
  "notes": [
   "In our own drums the closed hat has a short fixed metal part and beside it a noise loop that starts anywhere. That keeps the attack steady and the rest alive.",
   "White noise on the offbeat, percussive envelope and nothing else is a complete techno hat.",
-  "The kick may be exact on every hit. The hats may not."
+  "The kick may be exact on every hit. The hats may not.",
+  "With constant sixteenths, move the length and not the level. That makes accents and lets the hats breathe.",
+  "Four lanes, one for each sixteenth of the beat, let every step have its own decay, effect and lateness.",
+  "Good hat samples are short, clean and like white noise. Resonant, rattling or lo-fi ones cannot be repaired.",
+  "The same gates on a tuned oscillator give a synth part with the same groove. Fade between noise and synth with one control."
  ],
  "related": [
   "noise-as-a-source",
@@ -170,6 +200,8 @@
   "shaker",
   "white noise hat",
   "cymbal",
-  "offbeat hat"
+  "offbeat hat",
+  "swing",
+  "shuffle hats"
  ]
 }

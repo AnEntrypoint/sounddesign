@@ -181,7 +181,8 @@
   "A comb rings as long as the voice lives. Inside a synth the release must be long. As an effect it does not matter.",
   "Plus feedback gives all harmonics, minus feedback only the odd ones, hollow and an octave lower.",
   "Put a comb with some movement behind a static FM tone, very low in the mix, and it lives.",
-  "Echo and reverb after a resonator can be louder than usual, since everything is in key."
+  "Echo and reverb after a resonator can be louder than usual, since everything is in key.",
+  "Order for pads: smear, resonate, filter, space. Reverb in front hides attacks and feeds the resonator evenly. The voice version stands in comb-pad."
  ],
  "related": [
   "comb-filters",

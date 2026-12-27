@@ -140,6 +140,11 @@
    "hear": "The bass change of note alters the tone",
    "cause": "A fixed EQ cut hits another harmonic on each note",
    "fix": "Lower that harmonic in the wave"
+  },
+  {
+   "hear": "The bass sounds different after a multiband tool, even when that is idle",
+   "cause": "A crossover below 400 to 500 Hz turns the phase of the low wave, also with the band bypassed",
+   "fix": "Lowest crossover at 450 Hz or higher, or no multiband tool"
   }
  ],
  "variants": [
@@ -170,6 +175,14 @@
   {
    "name": "Together on the beat",
    "change": "In slow psytech and Brazilian types the bass plays on the kick and ducks. For a bass that leads the track don't duck to silence: rounded corners against clicks, a slow return. A dip that is too deep is heard as a hole."
+  },
+  {
+   "name": "Delay instead of phase",
+   "change": "If the kick must not change, delay the bass channel by some samples until its cycle takes over from the tail without a jump. The attack stays the same, which a new start phase would not allow. Up to about 25 ms is not heard as late."
+  },
+  {
+   "name": "Only the first note down",
+   "change": "Tight modern kicks need little ducking, kicks with long tails need more. Lower only the first bass note after the kick, not to silence, so that notes two and three carry the most energy."
   }
  ],
  "notes": [
@@ -179,7 +192,9 @@
   "In our own instrument every bass is measured with every kick set for low end and loudness before it is accepted. A bass that fits only one kick is not finished.",
   "Peak values that serve as a start: kick -12 dB, bass -13 dB, both together again about -12 dB. If the sum is much higher, they overlap or add up in phase.",
   "Decide who owns the lowest octave. One good division for psytrance: the bass goes deepest and the kick sits a little above it. Then check the mids: dip the kick where the bass has its strong harmonic, and the other way round.",
-  "At a rolling bass the kick should be over well before the offbeat eighth. A longer one runs into the bass and booms."
+  "At a rolling bass the kick should be over well before the offbeat eighth. A longer one runs into the bass and booms.",
+  "A longer or newly tuned kick needs a new ducking curve. Check the first bass note after it.",
+  "Pair them in a group with a scope on it and look at both together."
  ],
  "related": [
   "rolling-psytrance-bass",
