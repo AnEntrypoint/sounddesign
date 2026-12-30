@@ -1,0 +1,74 @@
+[
+ {
+  "file": "sd-01-one-sound-five-questions",
+  "title": "One sound, five questions",
+  "says": "The five things to ask about any sound, in order.",
+  "seconds": 101
+ },
+ {
+  "file": "sd-02-the-shape-of-a-note",
+  "title": "The shape of a note",
+  "says": "Attack, decay, sustain and release, on a pluck and on a pad.",
+  "seconds": 124
+ },
+ {
+  "file": "sd-03-filters",
+  "title": "What a filter takes away",
+  "says": "Low-pass, high-pass, slope and resonance, seen and heard.",
+  "seconds": 104
+ },
+ {
+  "file": "sd-04-punch",
+  "title": "Where punch comes from",
+  "says": "Why some basses hit: the fall of the filter in the first instants.",
+  "seconds": 103
+ },
+ {
+  "file": "sd-05-the-kick",
+  "title": "A kick from one sine",
+  "says": "Build a kick from one sine: where it lands, how fast, how long.",
+  "seconds": 95
+ },
+ {
+  "file": "sd-06-kick-and-bass",
+  "title": "Kick and bass, one engine",
+  "says": "Fit a bass around a kick so that the two sound like one.",
+  "seconds": 92
+ },
+ {
+  "file": "sd-07-movement",
+  "title": "Sounds that move",
+  "says": "Slow and fast movement, tied to the beat or drifting.",
+  "seconds": 132
+ },
+ {
+  "file": "sd-08-wide-and-thick",
+  "title": "Wide and thick",
+  "says": "Detune, voices and width, and why never on the lows.",
+  "seconds": 103
+ },
+ {
+  "file": "sd-09-two-sines",
+  "title": "FM: metal from two sines",
+  "says": "Bells and metal from two sines: ratio and amount.",
+  "seconds": 102
+ },
+ {
+  "file": "sd-10-dirt",
+  "title": "Dirt that helps",
+  "says": "How much drive, where to put it, and how to compare fairly.",
+  "seconds": 102
+ },
+ {
+  "file": "sd-11-space",
+  "title": "Rooms and echoes",
+  "says": "Room size, pre-delay and echoes in time.",
+  "seconds": 111
+ },
+ {
+  "file": "sd-12-zaps-and-risers",
+  "title": "Zaps, risers, landings",
+  "says": "Zaps, risers and impacts from one falling or rising pitch.",
+  "seconds": 112
+ }
+]

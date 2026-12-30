@@ -1,0 +1,105 @@
+WEBVTT
+
+00:00:06.173 --> 00:00:08.904
+The oscillator and the
+filter never changed.
+
+00:00:08.904 --> 00:00:10.786
+Only the level did, over time.
+
+00:00:10.786 --> 00:00:13.503
+Your ear names a sound by how it starts.
+
+00:00:14.015 --> 00:00:16.480
+Attack is the time from nothing to full.
+
+00:00:16.480 --> 00:00:18.885
+For a bass or a pluck, keep it at zero.
+
+00:00:18.885 --> 00:00:21.169
+Three milliseconds is already softer.
+
+00:00:21.169 --> 00:00:23.635
+Past that, it falls behind the beat.
+
+00:00:31.164 --> 00:00:33.128
+Decay is the fall after the hit.
+
+00:00:33.128 --> 00:00:36.522
+For a stab, somewhere between
+a tenth and half a second.
+
+00:00:36.522 --> 00:00:37.951
+Shorter is just a tick.
+
+00:00:37.951 --> 00:00:40.752
+Longer, and it covers whatever comes next.
+
+00:00:48.281 --> 00:00:49.632
+Sustain isn’t a time.
+
+00:00:49.632 --> 00:00:50.492
+It’s a level:
+
+00:00:50.492 --> 00:00:53.132
+how loud the note stays while you hold it.
+
+00:00:53.132 --> 00:00:54.913
+At zero, the note is a drum.
+
+00:00:54.913 --> 00:00:56.621
+At full, it’s an organ.
+
+00:01:04.157 --> 00:01:06.489
+Release is what’s left after you let go.
+
+00:01:06.489 --> 00:01:09.049
+On short notes, five to
+twenty milliseconds.
+
+00:01:09.049 --> 00:01:12.007
+At nothing at all, you can
+hear a click at the end.
+
+00:01:12.007 --> 00:01:14.804
+Too long, and the notes
+run into each other.
+
+00:01:22.337 --> 00:01:23.964
+A pad is the other extreme.
+
+00:01:23.964 --> 00:01:27.509
+Here, attack and release are
+two and a half to four seconds.
+
+00:01:27.509 --> 00:01:31.347
+Below half a second it still
+sounds like a chord on an organ.
+
+00:01:41.551 --> 00:01:42.442
+One more thing.
+
+00:01:42.442 --> 00:01:44.779
+Real strings lose their brightness first,
+
+00:01:44.779 --> 00:01:46.060
+and their level later.
+
+00:01:46.060 --> 00:01:48.453
+So give the filter an envelope of its own,
+
+00:01:48.453 --> 00:01:50.795
+and make it shorter than the level’s.
+
+00:01:55.808 --> 00:01:59.463
+So when a sound feels wrong, look
+at its first fifty milliseconds
+
+00:01:59.463 --> 00:02:01.347
+before you look at anything else.
+
+00:02:01.347 --> 00:02:01.679
+Next:
+
+00:02:01.679 --> 00:02:02.576
+the filter.

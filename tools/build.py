@@ -4,6 +4,7 @@ import html, json, os, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
 MAP = json.loads((DATA / '_map.json').read_text())
+FILMS = json.loads((DATA / '_films.json').read_text())
 BASIS = {'several': 'taught in several lessons', 'once': 'taught once', 'ours': 'the setting used in our own instruments', 'estimate': 'our estimate'}
 WHERE = {s: sec for sec, slugs in MAP['pages'].items() for s in slugs}
 MUST = ['slug', 'title', 'section', 'summary', 'choose', 'why', 'steps', 'settings', 'right', 'faults', 'related', 'terms']
@@ -53,7 +54,7 @@ def shell(title, body, up, desc=''):
 <link rel="stylesheet" href="{up}style.css">
 </head>
 <body>
-<header><a class="home" href="{up}index.html">sounddesign</a><nav>{''.join(f'<a href="{up}index.html#{s}">{e(t)}</a>' for s, t, _ in MAP['sections'] if any((DATA / f'{x}.json').exists() for x in MAP['pages'][s]))}</nav></header>
+<header><a class="home" href="{up}index.html">sounddesign</a><nav>{''.join(f'<a href="{up}index.html#{s}">{e(t)}</a>' for s, t, _ in MAP['sections'] if any((DATA / f'{x}.json').exists() for x in MAP['pages'][s]))}<a href="{up}videos.html">Videos</a></nav></header>
 <main>
 {body}
 </main>
@@ -80,6 +81,14 @@ def page(p, pages):
     b.append(f'<p class="raw"><a href="../data/{p["slug"]}.json">This page as JSON</a></p>')
     return shell(p['title'] + ' | sounddesign', '\n'.join(b), '../', p['summary'])
 
+def films():
+    out = []
+    for i, f in enumerate(FILMS, 1):
+        for end in ('mp4', 'vtt', 'webp'):
+            if not (ROOT / 'films' / f'{f["file"]}.{end}').is_file(): print('FAIL films/' + f'{f["file"]}.{end}', 'is missing'); sys.exit(1)
+        out.append(f'<li class="film" id="lesson-{i}"><h2>{i}. {e(f["title"])}</h2><p>{e(f["says"])} {f["seconds"] // 60}:{f["seconds"] % 60:02d}</p><video controls preload="none" width="1920" height="1080" poster="films/{f["file"]}.webp" src="films/{f["file"]}.mp4" aria-label="{e(f["title"])}"><track kind="captions" srclang="en" label="English" src="films/{f["file"]}.vtt"></video></li>')
+    return '<h1>Videos</h1><p class="lead">Twelve short lessons, in order. Each one changes one thing at a time, so that you hear what it does.</p><p class="key">The words are in the picture too. For small text, use the full-screen button.</p><ol class="films">' + ''.join(out) + '</ol><script src="films.js" defer></script>'
+
 def main():
     pages, bad = load()
     TITLES.update({k: p['title'] for k, p in pages.items()})
@@ -90,7 +99,7 @@ def main():
         for old in d.glob('*.html'): old.unlink()
         if any(x in pages for x in MAP['pages'][sec]): d.mkdir(exist_ok=True)
     for s, p in pages.items(): (ROOT / p['section'] / f'{s}.html').write_text(page(p, pages))
-    body = ['<h1>sounddesign</h1><p class="lead">How to build sounds on any synth: steps, the sweet spot of each setting, how far it can go, and what breaks past the ends.</p>',
+    body = ['<h1>sounddesign</h1><p class="lead">How to build sounds on any synth: steps, the sweet spot of each setting, how far it can go, and what breaks past the ends.</p><p>New to this? <a href="videos.html">Twelve short videos</a> let you hear the basics first.</p>',
             '<p><label for="q">Find a sound, technique or fault</label><input id="q" type="search" autocomplete="off" placeholder="squelch, 80 ms, harsh, kick tail"></p>',
             '<p class="key">Each value says what it rests on: ' + ' '.join(f'<span class="b {k}">{k}</span> {v}.' for k, v in BASIS.items()) + ' It counts for the sweet spot. The furthest usable ends are our estimate, unless the value is marked ours.</p>']
     index = []
@@ -111,6 +120,7 @@ function f(){const w=q.value.toLowerCase().split(/\\s+/).filter(Boolean);let n=0
 q.addEventListener('input',f);if(q.value)f();
 </script>''')
     (ROOT / 'index.html').write_text(shell('sounddesign', '\n'.join(body), '', 'How to build sounds on any synth: steps, sweet spots, ranges and faults.'))
+    (ROOT / 'videos.html').write_text(shell('Videos | sounddesign', films(), '', 'Twelve short lessons, in order. Each one changes one thing at a time, so that you hear what it does.'))
     (DATA / 'index.json').write_text(json.dumps({'basis': BASIS, 'pages': index}, ensure_ascii=False, indent=1) + '\n')
     (ROOT / 'llms.txt').write_text('# sounddesign\n\nReference for building sounds on any synth. Fetch data/index.json, pick pages by title and terms, then read data/<slug>.json.\nIn `settings`, `sweet` is the value to start from, `range` the furthest usable ends, `below` and `above` what goes wrong past them, `basis` what the sweet spot rests on (the ends of the range are our estimate unless the basis is ours) (' + ', '.join(f'{k}: {v}' for k, v in BASIS.items()) + ').\n\n' + '\n'.join(f'- [{i["title"]}]({i["page"]}): {i["summary"]}' for i in index) + '\n')
     todo = [s for s in WHERE if s not in pages]
